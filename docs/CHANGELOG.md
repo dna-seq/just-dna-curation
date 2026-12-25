@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- bones_joints_pain 0.1.4 on the polygon (digest 2e5292f52b53, content signature 4f478bd43075): the two wrong README sentences
+  that production 0.1.3 still has are corrected, 14 frailty study cells are in plain words, the description says "a large study"
+  and no longer the largest, and the module has an icon. No result changed. Not in production.
 - thrombophilia 3.0.8 on the polygon (digest fdc1f0e4c4b9, content signature 462adcddbc11): two copies of a rare antithrombin,
   protein C or protein S fault read "not studied" in 72 results and carry no figure; the description says "large" studies
   where it claimed "the largest", which nobody had checked. Not in production, which holds 3.0.7.

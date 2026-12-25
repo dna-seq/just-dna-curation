@@ -1,4 +1,4 @@
-# Bones, joints and pain, version 0.1.3
+# Bones, joints and pain, version 0.1.4
 
 A module about painful joints, long-lasting back pain, migraine, a squeezed nerve at the wrist, broken bones and
 fingers that curl into the palm. Each row says which version of a DNA spot went, on average, with higher or
@@ -120,6 +120,15 @@ one person. "Not yet found" means no estimate has been published, or none has be
 The hip and knee figures come from one twin study of 992 women whose joints were read from X-rays. They are twin
 estimates of everything inherited, not the share these spots explain, and the two kinds of figure are not
 comparable with each other.
+
+## What changed in 0.1.4
+
+- **Two sentences about the studies were wrong and are corrected.** The osteoarthritis study had up to 489,975 people with
+  the condition, and not roughly 100,000. The section on migraine said that
+  fourteen rows tell migraine with aura from migraine without; none of them does.
+- The study details of 14 frailty rows say that the same result is counted in health problems, out of 49.
+- The module says that each condition is read from a large study, and no longer from the largest one.
+- No spot was added or removed, and no figure, direction or headline changed.
 
 ## What changed in 0.1.3
 
