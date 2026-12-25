@@ -663,3 +663,20 @@ do not use" (Anton, the same day).
 are likely just overfitting". A module takes the best-graded score under 100,000 variants, and none where only larger
 ones exist. The number is the lead's reading. The cost is small where both exist: for heart disease 3,000 variants
 reach an AUROC of 0.757 and 1.1 million reach 0.792.
+
+## D46 — Cognitive intelligence carries two scores graded Low; amends D45 for that module (2026-12-25)
+
+Anton: "Cognitive intelligence must have prses on intelligence", and of the report that listed them apart, "Why do not i
+see prses in intelligence report?" The catalogue holds five scores for the fluid intelligence test and grades every one
+Low, so D45's rule, which rests on his own words of the morning, would leave the module with none. The later and more
+specific word decides, for this module.
+
+**What it carries:** PGS001232 and PGS001919, the two under D45's 100,000 variants, marked `research_only`, each
+saying in plain words that it is weak and that the two often place one person differently. That last part is the lead's
+reading: it lifts, for these two, D39's rule against showing scores that contradict each other.
+
+**How it is kept narrow:** `modules/<name>/low_scores.csv` names each such score with its reason. It waives the grade
+and nothing else.
+
+**The alternatives rejected:** all five, since three read about a million variants, which he does not trust; one
+alone, since it hides the disagreement; and dropping the rule on Low scores for every module.

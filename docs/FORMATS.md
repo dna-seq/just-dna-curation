@@ -116,6 +116,9 @@ One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`).
   `state` (`risk`, `protective`, `neutral`), `phenotype` (the reader's headline, at most six words),
   `conclusion` (plain words, every claim about the effect resting on a cite of the row), and `weight` only on a
   `legacy` row: the seed's hand-set weight, as the requirements keep it.
+  `effect_size` is written on a genotype only where a study gives that genotype a figure of its own, as two copies of
+  factor V Leiden have (11.45, where one copy has 4.22). The export then writes it on that line in place of the row's. A
+  study of the row must state the same figure, allele and measure with its `effect_unit`, and the row's scale must weigh nothing.
   The headline and the conclusion give the study's real value where it reports one: the effect per copy of the named
   allele (a beta with its unit, or an OR), its comparator allele, the p-value and the number of people studied. Where
   the source gives a direction only, the text says so once, plainly. A Z statistic or a p-value is never presented as
@@ -465,6 +468,10 @@ nothing and -1 is rows that are all backwards, with the 95 % range. A range whol
 as does a single row whose people go the other way beyond chance after counting how many rows were tried. A range that
 holds both 0 and -1 is "cannot tell" (exit 4). A/T and C/G variants are left out, because a file's strand cannot be read
 off them.
+
+A polygenic score that just-prs grades Low is refused by `curate check scores`, unless `modules/<name>/low_scores.csv`
+(`pgs_id,reason`) declares it on the person's own word and `spec/pgs.csv` marks it `research_only` (D46). The declaration
+covers the grade and nothing else: an excluded score, one of 100,000 variants or more and one tested on another trait fail.
 
 ## The export: `curate export MODULE [--out DIR]`
 

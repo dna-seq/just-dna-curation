@@ -212,6 +212,7 @@ verdicts only.
   100,000 variants or more, or when the test its grade comes from was of another trait (PGS005315, built for lean
   mass, was tested on heart failure). The grades are `index/prs_grades.csv`, written by `scripts/prs_index.py` in just-prs's
   environment, so the grade is theirs and never a copy of their formula; rerun it when their catalogue moves.
+  One graded Low passes only where `modules/<name>/low_scores.csv` declares it on the person's word (D46).
 - `uv run curate check quotes [--module M]`: each note's quotes found verbatim in `$CURATION_CACHE` (no text is
   unknown, exit 4).
 - `uv run curate check alleles [MODULE ...] [--seed]`: each row's alleles (with `--seed`, each seed variant no row replaces too) against the variant's GRCh38 record and its 1000 Genomes

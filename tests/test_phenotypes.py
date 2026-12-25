@@ -70,12 +70,16 @@ def test_mirror_letters_are_left_out_and_the_other_strand_is_turned() -> None:
     assert ph.lean(rows, *_people(rows, 2000)).verdict is Verdict.CANNOT_TELL
 
 
-def test_someone_whose_file_holds_few_of_the_places_is_counted_as_not_called() -> None:
-    rows = [_variant(i) for i in range(10)]
-    has, lacks = _people(rows, 400)
-    thin = [{"rs0": "AA"}] * 7
-    res = ph.lean(rows, has + thin, lacks)
-    assert any("(under half of those places read): 7" in x for x in res.lines)
+def test_files_that_hold_few_of_the_places_still_tell_and_one_that_holds_none_is_counted() -> None:
+    """A consumer file holds about one in six of a scan's rows. An absent place is unread, never "not carried"."""
+    rows, rng = [_variant(i) for i in range(12)], random.Random(5)
+    sides = [[{rs: g for rs, g in p.items() if rng.random() < 0.2} for p in side] for side in _people(rows, 6000)]
+    empty = sum(not p for side in sides for p in side)
+    res = ph.lean(rows, *sides)
+    assert res.verdict is Verdict.WITH and empty > 0
+    assert any(f"(none of those places read): {empty}" in x for x in res.lines)
+    line = next(x for x in res.lines if x.startswith("the rows together"))
+    assert float(line.split()[3].rstrip(",")) == pytest.approx(1, abs=0.3)
 
 
 @pytest.mark.parametrize(("line", "expected"), [

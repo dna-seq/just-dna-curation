@@ -31,13 +31,12 @@ from enum import StrEnum
 from functools import partial
 from multiprocessing import get_context
 from pathlib import Path
-from statistics import NormalDist, fmean, variance
+from statistics import NormalDist, fmean, median, variance
 
 import yaml
 
 RULES = "phenotypes.yaml"
 FOLDER = "CURATION_OPENSNP"
-HALF_READ = 0.5  # a person whose file holds fewer of the usable rows than this is not summed: "could not be called"
 SAME_PERSON = (40, 0.98)  # two accounts sharing this many read places, alike at this share of them, are one person
 FEWEST = 10  # people on each side below which nothing is said
 Z95 = NormalDist().inv_cdf(0.975)
@@ -307,11 +306,13 @@ def lean(variants: list[Variant], has: list[dict[str, str]], lacks: list[dict[st
     copies = [[{v.rsid: g.count(v.effect_allele) for v in usable
                 if v.rsid in p and (g := on_rows_strand(p[v.rsid], v))} for p in side] for side in (has, lacks)]
     on_file = {rs for side in copies for p in side for rs in p}
-    kept = [[p for p in side if on_file and len(p) >= HALF_READ * len(on_file)] for side in copies]
+    kept = [[p for p in side if p] for side in copies]  # a place not read adds nothing to a sum, and is never "not carried"
     n1, n0 = map(len, kept)
     res.lines.append(f"places on at least one file: {len(on_file)} of {len(usable)}")
-    res.lines.append(f"people compared: {n1} who report it, {n0} who do not; could not be called (under half of those "
+    res.lines.append(f"people compared: {n1} who report it, {n0} who do not; could not be called (none of those "
                      f"places read): {sum(map(len, copies)) - n1 - n0}")
+    if n1 or n0:
+        res.lines.append(f"of those places, half of the people's files hold {median(len(p) for side in kept for p in side):g} or fewer")
     if min(n1, n0) < FEWEST:
         res.lines.append(f"fewer than {FEWEST} people on a side: nothing is computed")
         return res

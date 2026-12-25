@@ -1,5 +1,13 @@
 ## 2026-12-25
 
+- **A genotype may carry its own `effect_size`**, written on its line in place of the row's: two copies of factor V Leiden are
+  11.45 times the odds, and our export gave that line the 4.22 of one copy. A study of the row must state the figure. The
+  published format already allowed it. The two thrombophilia rows that need it are the curator's to fill.
+- **cognitive_intelligence may carry two intelligence scores although they are graded Low** (D46), on Anton's word:
+  `curate check scores` reads `modules/<name>/low_scores.csv`, which waives the grade and nothing else.
+- **`curate check phenotypes MODULE`** holds a module's rows against what people who published their genome say about
+  themselves (RM39). The answer classes were committed before any genotype was read (77af2d464). One rule changed after the
+  first run: a person needed half of a section's places read, and consumer files hold about one in six of them.
 - bones_joints_pain: the 30 study cells the review of 0.1.2 named say their method in words: the grip rows' pooling of 22 groups, the frailty rows' second figure and how uncertain it is, and the joint test near FGFRL1, with no program's name and no "p-value". No figure changed.
 - coronary: the points for 2.4.9 from the review of 2.4.8. The 61 study cells that printed a P value, an acronym (OR, HR, CI, MAF, CAD, MI), a quote key or a word about the row itself now say the same thing in words, with every odds ratio and range kept. The 65 hand-written headlines take the form the other 596 have, "1 G (1.19× odds/copy)". rs2943634's text no longer reads as giving this spot a size: it says none was measured here and that the 4 % is the nearby spot's. The heritability note says what the figure is rather than "liability scale". No figure in a field, tier or direction changed.
 - thrombophilia: the points for 3.0.7 from the review of 3.0.6. The 72 rows on faults in antithrombin, protein C and protein S open in plain words (which protein the gene makes, that the reader carries a change, how ClinVar classes it) and end with the technical name and the ClinVar record for a doctor or a laboratory. Study cells say "blood clots in the veins" for VTE, say methods in words, and carry no catalogue record numbers; the 23 cells an earlier sweep had cut are whole. Headline figures have at most two decimals and no trailing zero. Eight deletions read "change not carried", "1 copy" and "2 copies". rs4524, a tier C hint, moves from the well-known clotting changes to the section of smaller or less certain effects. The vocabulary's tier S line no longer names the ABO tag, which its row grades A. No figure in a field, tier or direction changed.

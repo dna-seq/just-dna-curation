@@ -397,6 +397,8 @@ def variant_lines(row: dict, path: Path, seed_for: list[dict[str, str]], ctx: _C
             weight = genotype_weight(scale, w, g["genotype"].split("/").count(allele))
         values = {**shared, "genotype": g["genotype"], "weight": weight, "state": g["state"],
                   "direction": g["state"], "phenotype": g.get("phenotype") or genotype_headline(row, g, ctx.vocab), "conclusion": " ".join(str(g["conclusion"]).split())}
+        if "effect_size" in g:  # this genotype's own figure in place of the row's (check.own_figure_problems)
+            values["effect_size"] = _number(g["effect_size"])
         lines.append({k: cell(v) for k, v in values.items()})
     return sorted(lines, key=lambda x: x["genotype"])
 
