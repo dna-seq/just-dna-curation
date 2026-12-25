@@ -88,9 +88,10 @@ ancestry only, so they say less about anyone else. The gap between the two numbe
 - **Source.** Keaton 2024 (PMID 38689001), the main-text Tables 1 to 3: the 113 loci the paper reports as new,
   each under the trait it calls primary. The 1,723 signals it reports as known (Supplementary Table 4) wait for a
   later version.
-- **Tiers.** All 113 rows are tier B: a lead of the source study, significant there only, because the study has no
-  replication stage. The flag `stricter_threshold` marks the spots that also clear the paper's own stricter line for
-  a single-stage study.
+- **Tiers.** The letter says how well a spot's link to blood pressure is supported, never how large its effect is. **B**: found in
+  one very large study, which did not test its spots again in a separate group of people. Every result in this module has the letter B.
+- **Stricter line.** The flag `stricter_threshold` marks the spots that also clear the paper's own stricter line for a
+  single-stage study.
 - **Effect alleles are not re-oriented.** The effect allele is exactly the one the paper prints. Re-orienting by an
   Ensembl frequency would fill a value from the same source that `curate check alleles` checks it against.
 - **Strand.** Five A/T or C/G spots at a frequency near one half carry `strand_unconfirmed`: for them, a reader with
