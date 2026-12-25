@@ -83,7 +83,7 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Supplementary Table 26, worry: beta 0.01565 for A, frequency 0.2557; the worry lead of its locus (Supplementary Table 27)"
   statistical_test: >-
-    Worry: for A, frequency 0.2557; the worry lead of its locus ()
+    Worry, for the version A; the strongest variant for worry in its region
   sample_size: 337603
   sample_unit: individuals
   curator: claude-opus-5-5

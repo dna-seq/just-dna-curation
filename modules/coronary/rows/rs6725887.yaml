@@ -111,7 +111,8 @@ studies:
   quote: q3
   role: 'null'
   population: >-
-    101 angiography-positive coronary artery disease patients and 98 controls (91 in), Iran
+    101 people in Iran whose heart arteries were seen to be narrowed, and 98 without; 91 of the 98 are in the
+    results table
   stat_significance: not_significant
   study_design: candidate_gene_case_control
   analysis_note: "genotype and allele frequencies compared by logistic regression; the paper's allele labels (C common, about 90 %) do not match European frequencies, so no effect allele is given here"

@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- Study cells that an earlier sweep of mine had cut mid-phrase are whole again, in big_five_personality_snps, thrombophilia,
+  gut_liver_teeth, skin_looks, coronary, statin_response and bones_joints_pain. rs2146180's headline now says that its result
+  was not confirmed, instead of naming a direction.
 - dog_traits: five coat rows, which makes ten rows across six genes. Brown is three changes in TYRP1, solid black is CBD103 and
   red to yellow is MC1R; each position was checked by translating the gene on CanFam3.1. The solid-black and red rows cannot
   be carried to ROS_Cfam_1.0 yet: the dog that assembly was made from carries both changes. The joint index is regenerated;

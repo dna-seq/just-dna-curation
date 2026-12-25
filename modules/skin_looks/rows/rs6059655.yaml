@@ -153,7 +153,7 @@ studies:
     How deep the skin colour looks in a photograph per copy of the effect allele
   study_design: gwas
   statistical_test: >-
-    Univariate additive linear regression, sex, age and, allowing for ancestry ()
+    Linear regression of one variant at a time, allowing for sex, age and ancestry
   sample_size: 5857
   sample_unit: individuals
   curator: claude-opus-5-5

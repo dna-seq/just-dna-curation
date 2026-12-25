@@ -90,5 +90,5 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Table 1: A1/A2 A/G, standardised beta -0.03 (SE 0.004); the paper does not say which allele the beta is for"
   statistical_test: >-
-    : A1/A2 A/G, standardised (); the paper does not say which allele the beta is for'
+    Several studies pooled; the paper does not say which version of the variant its figure is for
   curator: claude-opus-5-5

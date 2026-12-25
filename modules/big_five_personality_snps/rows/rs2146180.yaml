@@ -24,32 +24,32 @@ genotypes:
   state: neutral
   phenotype: "Openness: 0 G copies"
   conclusion: >-
-    At this spot near the PTPRD gene you carry two copies of the A version. In one study of 1,089 young Korean women,
-    the G version went with lower openness scores and the A version with higher ones. The same group then tested the
-    spot in 2,090 other women and found nothing, so the result stands on the first sample alone. P = 1.7e-08 in that
-    first sample. The newest and largest personality study, of about 1.1 million people, does not list this spot among
-    its lead variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
-    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the PTPRD gene you carry two copies of the A version. In one study of 1,089 young Korean
+    women, the G version went with lower openness scores and the A version with higher ones. The same group then
+    tested the spot in 2,090 other women and found nothing, so the result stands on the first sample alone. The
+    newest and largest personality study, of about 1.1 million people, does not list this spot among its lead
+    variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot,
+    and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
-  phenotype: "Lower openness: 1 G"
+  phenotype: "Openness: one G copy, not confirmed"
   conclusion: >-
     At this spot near the PTPRD gene you carry one copy of the G version and one of the A version. In one study of
     1,089 young Korean women, each G copy went with a lower openness score. The same group then tested the spot in
-    2,090 other women and found nothing, so the result stands on the first sample alone. P = 1.7e-08 in that first
-    sample. The newest and largest personality study, of about 1.1 million people, does not list this spot among its
-    lead variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
-    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    2,090 other women and found nothing, so the result stands on the first sample alone. The newest and largest
+    personality study, of about 1.1 million people, does not list this spot among its lead variants. Personality is
+    shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says
+    nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Lower openness: 2 G"
+  phenotype: "Openness: two G copies, not confirmed"
   conclusion: >-
-    At this spot near the PTPRD gene you carry two copies of the G version. In one study of 1,089 young Korean women,
-    the G version went with lower openness scores than the A version. The same group then tested the spot in 2,090
-    other women and found nothing, so the result stands on the first sample alone. P = 1.7e-08 in that first sample.
-    The newest and largest personality study, of about 1.1 million people, does not list this spot among its lead
-    variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot,
-    and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the PTPRD gene you carry two copies of the G version. In one study of 1,089 young Korean
+    women, the G version went with lower openness scores than the A version. The same group then tested the spot in
+    2,090 other women and found nothing, so the result stands on the first sample alone. The newest and largest
+    personality study, of about 1.1 million people, does not list this spot among its lead variants. Personality is
+    shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says
+    nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 studies:
 - note: pmid-23903073
   quote: q4
@@ -66,7 +66,7 @@ studies:
   study_design: gwas
   analysis_note: "linear regression on the NEO-PI-R openness score, Table 2; beta -0.31, standard error 0.05, for the minor allele G"
   statistical_test: >-
-    Linear regression on the NEO-PI-R openness score, standard error 0.05, for the minor allele G'
+    Linear regression on the openness score of a personality questionnaire, for the version G
   sample_size: 1089
   sample_unit: individuals
   curator: claude-opus-5
@@ -86,8 +86,7 @@ studies:
   study_design: gwas
   analysis_note: "the same 40 variants genotyped in an independent sample, Table 2; beta -0.06, standard error 0.04, for G; the paper's own sentence prints this probability as 0.13 and the table as 0.14"
   statistical_test: >-
-    The same 40 variants genotyped in an independent sample, standard error 0.04, for G; the paper''s own sentence
-    prints this probability as 0.13 and thes 0.14'
+    The same 40 variants tested again in a second, independent group of women
   sample_size: 2090
   sample_unit: individuals
   curator: claude-opus-5

@@ -143,8 +143,8 @@ studies:
   study_design: gwas
   analysis_note: "not read: the seed's GWAS Catalog record GCST010123 for 'Sensitivity to environmental stress and adversity', P 7e-14, effect 0.01856, allele T"
   statistical_test: >-
-    Not read: the seed''s GWAS Catalog record GCST010123 for ''Sensitivity to environmental stress and adversity'',
-    P 7e-14, effect 0.01856, allele T'
+    Paper not read: taken from its GWAS Catalog record, which names the trait as sensitivity to environmental stress
+    and adversity
   curator: claude-opus-5-5
 - note: pmid-34054130
   quote: q10
@@ -181,7 +181,7 @@ studies:
   study_design: gwas
   analysis_note: "linear regression (PLINK 2.0), Table 1; beta -0.01405 for T on the four-point sociability score"
   statistical_test: >-
-    Linear regression (PLINK 2.0) for T on the four-point sociability score'
+    Linear regression (PLINK 2.0) for T on the four-point sociability score
   sample_size: 342461
   sample_unit: individuals
   curator: claude-opus-5

@@ -110,8 +110,8 @@ studies:
   study_design: rct
   analysis_note: "Table 4's adjusted model, which accounts for which arm of the trial a person was in and for the last muscle enzyme reading; the abstract prints the same figure with a different interval, and this row follows the table"
   statistical_test: >-
-    's adjusted model, which accounts for which arm of the trial a person was in and for the last muscle enzyme
-    reading; the abstract prints the same figure with a different interval, and this row follows the
+    Compared allowing for which arm of the trial a person was in and for the last muscle enzyme reading; the
+    abstract prints the same figure with a different interval, and this row follows the results table
   stat_significance: significant
   curator: claude-opus-5
   effect_allele: T

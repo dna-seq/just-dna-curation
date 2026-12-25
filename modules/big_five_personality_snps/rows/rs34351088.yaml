@@ -139,6 +139,6 @@ studies:
   study_design: gwas
   analysis_note: "not read: the seed's GWAS Catalog record GCST010123 for 'Sensitivity to environmental stress and adversity', P 6e-17, effect 0.01946, allele C"
   statistical_test: >-
-    Not read: the seed''s GWAS Catalog record GCST010123 for ''Sensitivity to environmental stress and adversity'',
-    P 6e-17, effect 0.01946, allele C'
+    Paper not read: taken from its GWAS Catalog record, which names the trait as sensitivity to environmental stress
+    and adversity
   curator: claude-opus-5-5
