@@ -4,11 +4,16 @@ Anton, 2026-12-25: "we trust what we made in our parquets so if things are bad q
 "I actually trust PRS scores with hundreds of thousands params little". So a score fails when just-prs excludes it,
 grades it Low, does not hold it, or when it reads 100,000 variants or more. Coronary had published two excluded scores
 and nothing had compared them. The grades are `index/prs_grades.csv`, written by `scripts/prs_index.py`.
+
+A grade comes from one test, and the test may be of something else: PGS005315 is built for lean mass, and its Moderate
+grade is for new heart failure. So a score also fails when the trait it is named for and the trait of that test share no
+telling word. Two traits that share one and still differ pass here: this reads names, it does not judge them.
 """
 
 from __future__ import annotations
 
 import csv
+import re
 from pathlib import Path
 
 from .check import Finding, Kind, module_names
@@ -16,6 +21,23 @@ from .check import Finding, Kind, module_names
 GRADES = Path("index") / "prs_grades.csv"
 USED = frozenset({"High", "Normal", "Moderate"})
 MOST_VARIANTS = 100_000   # the lead's reading of "hundreds of thousands" (D45)
+
+# Words too common to show that two names mean one trait.
+COMMON = frozenset({"and", "for", "the", "with", "disease", "disorder", "level", "levels", "serum", "blood", "body",
+                    "heart", "incident", "risk", "time", "event", "tte", "measurement", "other", "natural", "before"})
+# One trait under two names that share no word: (what the score is named for, what its test is named).
+SAME_TRAIT = frozenset({("Alzheimer's disease", "AD")})
+
+
+def _words(name: str) -> set[str]:
+    words = {w for w in re.findall(r"[a-z0-9]+", name.lower()) if len(w) > 2} - COMMON
+    return {w.removesuffix("s") for w in words}   # triglycerides, triglyceride
+
+
+def same_trait(trait: str, tested_on: str) -> bool:
+    """Whether the two names share a telling word, are the same name, or are listed as one trait."""
+    return (trait.strip().lower() == tested_on.strip().lower() or (trait, tested_on) in SAME_TRAIT
+            or bool(_words(trait) & _words(tested_on)))
 
 
 def fault(score: str, grades: dict[str, dict[str, str]]) -> str | None:
@@ -31,6 +53,11 @@ def fault(score: str, grades: dict[str, dict[str, str]]) -> str | None:
         return "how many variants this score reads is not known"
     if int(known["n_variants"]) >= MOST_VARIANTS:
         return f"it reads {int(known['n_variants']):,} variants, where a module takes fewer than {MOST_VARIANTS:,}"
+    if not known["tested_on"]:
+        return "just-prs holds no test of this score, so what its grade rests on is not known"
+    if not same_trait(known["trait"], known["tested_on"]):
+        return (f"it is named for {known['trait']!r} and its grade comes from a test on {known['tested_on']!r}; "
+                "if those are one trait, add the pair to SAME_TRAIT in scores.py")
     return None
 
 

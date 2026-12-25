@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- `curate check scores` also fails a score whose grade comes from a test on another trait. `index/prs_grades.csv` carries
+  that trait as `tested_on`. The module seat found the first one by hand, PGS005315, and asked for the check.
 - RM53: PGS005315 leaves the score list. It is built for lean mass and was tested only on heart failure and on stopping a
   drug, so its Moderate grade says nothing about muscle; bodybuilding carries no score.
 - bodybuilding 2.0.5 on the polygon (digest 836b854c7b0a): its nine polygenic scores are out. just-prs grades eight Low; the ninth, PGS005315, was only ever tested on heart failure and on stopping a blood pressure drug, never on muscle, so RM53's "HR 1.06" for lean mass is not a lean mass figure. The curator's plain-language study cells ride along.

@@ -424,7 +424,7 @@ def scores_cmd(
     verbose: bool = typer.Option(False, "--verbose", "-v", help="List warnings and computed values too."),
 ) -> None:
     """Each polygenic score a module carries against just-prs's own grades: one excluded, graded Low, unknown to it,
-    or reading 100,000 variants or more fails."""
+    reading 100,000 variants or more, or tested on another trait than its own fails."""
     from just_dna_curation.scores import score_findings
     _report(_run(score_findings, root, modules or None), verbose, root)
 

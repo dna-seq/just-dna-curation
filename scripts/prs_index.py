@@ -1,4 +1,5 @@
-"""Writes index/prs_grades.csv: every polygenic score just-prs holds, with its grade, size and whether it is excluded.
+"""Writes index/prs_grades.csv: every polygenic score just-prs holds, with its grade, size, whether it is excluded,
+and the trait of the test its grade comes from.
 
 Run in just-prs's own environment, never this repository's, so the grade is theirs and not a copy of it:
 
@@ -23,11 +24,11 @@ for r in catalog.scores(include_excluded=True).collect().sort("pgs_id").iter_row
                                     or_estimate=p.get("or_estimate"), hr_estimate=p.get("hr_estimate"),
                                     beta_estimate=p.get("beta_estimate"), n_individuals=p.get("n_individuals"))
     rows.append([r["pgs_id"], r["trait_reported"], r["n_variants"], classify_synthetic_quality(grade)[0],
-                 round(grade, 1), "yes" if r["pgs_id"] in excluded else "no"])
+                 round(grade, 1), "yes" if r["pgs_id"] in excluded else "no", p.get("trait_reported") or ""])
 if not rows or not excluded:
     sys.exit("the catalogue or its excluded list came back empty: nothing written")
 with out.open("w", encoding="utf-8", newline="") as fh:
     w = csv.writer(fh, lineterminator="\n")
-    w.writerow(["pgs_id", "trait", "n_variants", "grade", "synthetic_score", "excluded"])
+    w.writerow(["pgs_id", "trait", "n_variants", "grade", "synthetic_score", "excluded", "tested_on"])
     w.writerows(rows)
 print(f"{len(rows)} scores, {len(excluded)} excluded")

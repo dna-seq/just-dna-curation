@@ -194,7 +194,8 @@ verdicts only.
   template is a warning rather than a failure.
 - `uv run curate check scores [MODULE ...]`: each polygenic score in a module's `spec/pgs.csv` against just-prs's own
   grades (RM53, D45). A score fails when just-prs excludes it, grades it Low or does not hold it, or when it reads
-  100,000 variants or more. The grades are `index/prs_grades.csv`, written by `scripts/prs_index.py` in just-prs's
+  100,000 variants or more, or when the test its grade comes from was of another trait (PGS005315, built for lean
+  mass, was tested on heart failure). The grades are `index/prs_grades.csv`, written by `scripts/prs_index.py` in just-prs's
   environment, so the grade is theirs and never a copy of their formula; rerun it when their catalogue moves.
 - `uv run curate check quotes [--module M]`: each note's quotes found verbatim in `$CURATION_CACHE` (no text is
   unknown, exit 4).
