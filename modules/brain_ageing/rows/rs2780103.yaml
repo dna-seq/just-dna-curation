@@ -4,33 +4,25 @@ group: generalised_epilepsy_lead
 trait: generalised_epilepsy
 verdict: added
 verdict_reason: >-
-  A lead of the International League Against Epilepsy consortium's 2023 meta-analysis, Table 1 (pmid-37653029#q16):
-  the table prints T against C at a frequency of 0.26, with a Z score of -6.93 and a probability of 4.34x10−12. That
-  scan weighted each contributing study by how many people it had rather than by how large the effect was, so it
-  publishes no effect size at all, and the figure here comes instead from FinnGen's public results, release R12
-  (db-finngen-r12#q32): 1690 cases of generalised epilepsy, where a seizure takes in the whole brain from the start
-  against 484697 controls, odds ratio 1.017 per copy of T with an interval of 0.941-1.100, probability 0.666762.
-  FinnGen counts its figure for the same letter the paper counts, so nothing was turned. Tier B: FinnGen points the
-  other way, with an interval that crosses one, so the place rests on the scan that found it and this figure settles
-  nothing. The figure was measured in Finland alone and the diagnosis comes from national health registers rather
-  than from a specialist's classification, which is why the row carries `single_study` and says both in the reader's
-  own words. No weight. Gene: RMI1, the nearest label the paper gives, never a claim about cause.
+  A lead of the International League Against Epilepsy consortium's 2023 meta-analysis, Table 1
+  (pmid-37653029#q16): the table prints T against C at a frequency of 0.26, with a Z score of -6.93 and a
+  probability of 4.34x10−12. That scan weighted each contributing study by how many people it had rather than by
+  how large the effect was, so it publishes no effect size at all, and the figure here comes instead from
+  FinnGen's public results, release R12 (db-finngen-r12#q32): 1690 cases of generalised epilepsy, where a seizure
+  takes in the whole brain from the start against 484697 controls, odds ratio 1.017 per copy of T with an interval
+  of 0.941-1.100, probability 0.666762. FinnGen counts its figure for the same letter the paper counts, so nothing
+  was turned. Tier B: FinnGen points the other way, with an interval that crosses one, so the place rests on the
+  scan that found it and this figure settles nothing. The figure was measured in Finland alone and the diagnosis
+  comes from national health registers rather than from a specialist's classification, which is why the row
+  carries `single_study` and says both in the reader's own words. No weight. Gene: RMI1, the nearest label the
+  paper gives, never a claim about cause. Corrected 2026-12-25, on the lead's reading (654982260): the row's
+  direction is the scan's, lower for T from its Z score of -6.93, and the FinnGen figure is no longer the row's
+  effect, because its interval crosses one and it points the other way. It stays in this record only: the row has no effect entry, and the headline prints no figure.
 tier:
   value: B
   cites:
   - db-finngen-r12#q32
   - pmid-37653029#q16
-effect:
-  effect_allele: T
-  effect_size: 1.017
-  effect_measure: OR
-  effect_unit: >-
-    odds ratio per copy of T in FinnGen's Finnish, with a 95 per cent confidence interval of 0.941-1.100
-  effect_model: per_allele
-  direction: higher
-  weight_scale: none
-  cites:
-  - db-finngen-r12#q32
 flags:
 - token: 'single_study'
   cites:
@@ -38,43 +30,41 @@ flags:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Higher generalised-seizure odds: 2 T (1.02×/copy)'
+  phenotype: 'Lower generalised-seizure odds: 2 T'
   conclusion: >-
     At this spot, in or beside the gene RMI1, you carry two copies of T. A scan of nearly thirty thousand people
-    with epilepsy found this place, and it published no figure for how much the spot moves the odds, so the figure
-    here was measured separately in Finland. There, 1,690 people with generalised epilepsy, where a seizure takes
-    in the whole brain from the start, were compared with 484,697 people without it. Each copy of T went with
-    1.017 times the odds, about 1.7% higher odds per copy. Finnish families are more closely related to one
-    another than most European populations are, and the diagnosis was read from health registers, so the figure
-    may be larger or smaller elsewhere. This is an average difference between large groups and says nothing about
-    whether you have epilepsy or will get it, which is a diagnosis a doctor makes after seizures. Nothing here is
-    a reason to start, stop or change any treatment.
+    with epilepsy found this place: there the T version went with lower odds of generalised epilepsy. The scan
+    published no figure for how much. The same spot was then looked at in Finland, where 1,690 people with
+    generalised epilepsy, where a seizure takes in the whole brain from the start, were compared with 484,697
+    people without it. The Finnish figure leaned the other way and was too uncertain to show an effect, so the
+    Finnish data could not confirm what the scan found. For that reason no figure is given here. This is an
+    average difference between large groups and says nothing about whether you have epilepsy or will get it, which
+    is a diagnosis a doctor makes after seizures. Nothing here is a reason to start, stop or change any treatment.
 - genotype: C/T
   state: neutral
-  phenotype: 'Higher generalised-seizure odds: 1 T (1.02×/copy)'
+  phenotype: 'Lower generalised-seizure odds: 1 T'
   conclusion: >-
     At this spot, in or beside the gene RMI1, you carry one copy of T and one of C. A scan of nearly thirty
-    thousand people with epilepsy found this place, and it published no figure for how much the spot moves the
-    odds, so the figure here was measured separately in Finland. There, 1,690 people with generalised epilepsy,
-    where a seizure takes in the whole brain from the start, were compared with 484,697 people without it. Each
-    copy of T went with 1.017 times the odds, about 1.7% higher odds per copy. Finnish families are more closely
-    related to one another than most European populations are, and the diagnosis was read from health registers,
-    so the figure may be larger or smaller elsewhere. This is an average difference between large groups and says
-    nothing about whether you have epilepsy or will get it, which is a diagnosis a doctor makes after seizures.
-    Nothing here is a reason to start, stop or change any treatment.
+    thousand people with epilepsy found this place: there the T version went with lower odds of generalised
+    epilepsy. The scan published no figure for how much. The same spot was then looked at in Finland, where 1,690
+    people with generalised epilepsy, where a seizure takes in the whole brain from the start, were compared with
+    484,697 people without it. The Finnish figure leaned the other way and was too uncertain to show an effect, so
+    the Finnish data could not confirm what the scan found. For that reason no figure is given here. This is an
+    average difference between large groups and says nothing about whether you have epilepsy or will get it, which
+    is a diagnosis a doctor makes after seizures. Nothing here is a reason to start, stop or change any treatment.
 - genotype: C/C
   state: neutral
   phenotype: 'Generalised seizures: 0 T copies'
   conclusion: >-
     At this spot, in or beside the gene RMI1, you carry two copies of C and none of the T version. A scan of
-    nearly thirty thousand people with epilepsy found this place, and it published no figure for how much the spot
-    moves the odds, so the figure here was measured separately in Finland. There, 1,690 people with generalised
-    epilepsy, where a seizure takes in the whole brain from the start, were compared with 484,697 people without
-    it. Each copy of T went with 1.017 times the odds, about 1.7% higher odds per copy. Finnish families are more
-    closely related to one another than most European populations are, and the diagnosis was read from health
-    registers, so the figure may be larger or smaller elsewhere. This is an average difference between large
-    groups and says nothing about whether you have epilepsy or will get it, which is a diagnosis a doctor makes
-    after seizures. Nothing here is a reason to start, stop or change any treatment.
+    nearly thirty thousand people with epilepsy found this place: there the T version went with lower odds of
+    generalised epilepsy. The scan published no figure for how much. The same spot was then looked at in Finland,
+    where 1,690 people with generalised epilepsy, where a seizure takes in the whole brain from the start, were
+    compared with 484,697 people without it. The Finnish figure leaned the other way and was too uncertain to show
+    an effect, so the Finnish data could not confirm what the scan found. For that reason no figure is given here.
+    This is an average difference between large groups and says nothing about whether you have epilepsy or will
+    get it, which is a diagnosis a doctor makes after seizures. Nothing here is a reason to start, stop or change
+    any treatment.
 studies:
 - note: pmid-37653029
   quote: q16
@@ -91,6 +81,7 @@ studies:
   p_value: '4.34x10−12'
   p_value_num: 4.34e-12
   stat_significance: significant
+  effect_allele: T
   statistical_test: >-
     A scan of the whole genome that weighted each contributing study by how many people it had, which gives the
     strength of the result and no size
