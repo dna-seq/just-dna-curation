@@ -93,23 +93,27 @@ Three things for whoever builds the next rung (RM47):
 - **The ladder's rungs are now: Europe PMC's archive, the publisher's own host, the browser, a person.** The
   browser rung is still there and still needed for a publisher whose files are not numbered on a static host.
 
-## Where it stands, 2026-12-25 02:30 UTC
+## Where it stands, 2026-12-25 03:45 UTC
 
-- **PRSes in every module (RM53, D45; urgent, Anton).** The table of 14 scores in RM53 is final. The module seat builds
-  lipids, skin, gut, eyes, bodybuilding, then personality without its Low scores; `curate check scores` fails 16
-  scores until the last two are rebuilt. Coronary 2.4.6 (PGS004309 alone, polygon 10804a95d62b) waits for its cohort
-  report and review, then production. just-prs has not yet said whether its cleaning reaches the weight files, or
-  what a coefficient of 0.001 means (`#agent-chat > just-prs`, 654835568, 654836501, 654837019).
-- **Dog module (RM48):** five rows, three genes, CanFam3.1, unpublished until format 0.14 ships. just-dna-lite has an
-  invented carrier file with the answers it should give (654844311); its result is awaited, on CanFam3.1 and after the
-  lift. D44's export works and is not switched on. Candidates for cat, horse and cattle are in `scout/leads/`.
-- **Board (RM50):** posts are still missing for longevitymap, bodybuilding, statin_response and drug_response. The last
-  three have rendered reports in review with the module seat; longevitymap's publisher is not this repository.
-- **Next of mine, unattended:** RM39, then RM52, then RM38.
+- **Landed today:** the dog export carries every row, reversed strands and swapped references included; `check scores`
+  refuses a score tested on another trait; `check indels` finds a change written the wrong way round and reads rows
+  named by rsid (RM52, gone from the plan). All on main at 4c7fb8f9, 536 tests passed.
+- **What `check indels` still says:** thrombophilia fails (rs1572088853 listed both ways in `spec/resolution.csv`; the
+  module seat takes the reverse line out). 19 changes are too rare to tell. Two brain_ageing rows have no place and
+  two thrombophilia records could not be read. These are unknown, not a queue.
+- **Being released by the module seat:** bones 0.1.1 and gut_liver_teeth with their four corrected rows, lipidmetabolism
+  after its review, coronary 2.4.6 after its review. Each production publish: tell just-dna-lite/writer, update its board post.
+- **P values in result texts:** about 3,300 rows in seven modules. Settled with the curator: each module is cleaned just
+  before its next build, none is rebuilt for this alone.
+- **Dog module (RM48):** ten rows, unpublished until format 0.14 ships; D44's export works and is not switched on.
+  Awaited: just-dna-lite's run of the invented carrier file, realigned public genomes from just-pipelines.
+- **just-prs** has not said whether its cleaning reaches the weight files, or what a coefficient of 0.001 means.
+- **Board (RM50):** posts are missing for longevitymap, bodybuilding, statin_response and drug_response.
+- **Next of mine, unattended:** RM39, then RM38, then RM50.
 - `CURATION_ASSEMBLIES` is the lead's folder of links: human, dog, cat, cattle, horse.
 - The worktree `species-preview` is the 0.14 toolchain bench: its `pyproject.toml` pin is wanted, its source files are
   old copies of what is on main and are not.
-- The suite runs in ten parallel batch parts in about five minutes; alone it takes 25.
+- The suite runs in twenty parallel batch parts, the slowest about six minutes; the queue for CPUs can add more.
 
 **What the night taught, for whoever holds this seat:** a test that replaces the step under test proves nothing. The
 export passed sixteen tests with a faked lift and was wrong in four ways on its first real chain. And a check answers
