@@ -40,7 +40,7 @@ neutral_tiers: [C, D]
 groups:
   urate_lead:
     method: gwas-lead
-    category: "Urate in the blood: the waste product that causes gout when it stays high"
+    category: "Urate in the blood: a waste product that raises the chance of gout when it stays high"
     source: >-
       Cho 2024 (PMID 38658550), Supplementary Data 2, the 351 leads of its cross-ancestry meta-analysis; each
       effect allele's frequency from the summary statistics the authors deposited (GWAS Catalog GCST90319904)
