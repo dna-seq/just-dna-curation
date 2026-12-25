@@ -4,6 +4,12 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 
 ## State (2026-12-25, late afternoon)
 
+- **Statins, rs12975366 (LILRB5), leads with the confirmed muscle damage** (90b20d8bb, `statin_review/lilrb5.py`), on Anton's
+  word in general chat (655118672: "this is extremely important in statins report and can even be highlighted"); answered in
+  655122170. **Open with the module seat and the lead:** the result is neutral, because the vocabulary's `neutral_tiers` holds
+  tier E and the check refuses a risk mark; the module seat had told Anton it would be marked higher risk. **Lesson: a row
+  that corrects one misreading of a paper is read against the paper's abstract before it is written**, since my second rewrite
+  of this row told the trial's side alone. A headline for a genotype with no estimate of its own passes with "uncertain".
 - **Rows that count a version on 88 % or more are turned, in neutral modules too** (the module seat's default, taken from Brain
   ageing): sleep 23 rows (61578c122, `sleep_review/turn.py`), VO2max 16 (6bacfba56, `turn_vo2.py`), answered in 655118504 and
   under 655114083. Cognitive's rows have no effect entry, so they cannot be turned; their one-copy text says most people carry
