@@ -1,4 +1,4 @@
-# Coronary Artery Disease (coronary) — version 2.4.3
+# Coronary Artery Disease (coronary) — version 2.4.6
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
@@ -19,6 +19,15 @@ section holds rows of more than one trait, its row names each.
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
 | Coronary artery disease | 40 to 60 % (twins, fatal coronary disease) | 30 to 36 % (liability scale, across four ancestry groups in the Million Veteran Program) | Moderate |
+
+## What changed in 2.4.6
+
+- **One whole-genome score, not three.** GPS_Mult (PGS003725) and metaGRS_CAD (PGS000018) are on the excluded list of
+  our curated score catalogue, which leaves them out of every report. The module keeps
+  PGS005296 (Jorda 2025), which the catalogue rates as high quality. It is for research only and places a person within
+  a reference group; it is not a chance of getting the disease.
+- 2.4.3 never reached production, whose 2.4.3 and 2.4.4 are the registry's own recompiles of 2.4.2; 2.4.6 carries
+  2.4.3's change below.
 
 ## What changed in 2.4.3
 
