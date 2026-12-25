@@ -458,6 +458,24 @@ each against a paper we have: the module-creator plugin's `list_supplementary` a
 Nature and PLOS, so the question for those is whether to call it rather than to rebuild it. Wiley is recorded as
 shut: its library answers a Cloudflare check to a headless browser as well as to curl (the curator, 2026-12-22).
 
+**Which publisher to build next, counted rather than guessed (2026-12-25).** Thirteen notes in the corpus say their
+supplementary tables were not read. Eleven carry a DOI, and Crossref names their publishers: **seven Springer
+Nature**, three Elsevier (the route we have), one the American Medical Association. Two have no DOI in NCBI's
+converter. So Springer Nature is the next route, and it is worth one build rather than a guess.
+
+**What the measurement found before the route could be built, and it is unknown rather than closed.**
+
+- **One of the seven is not a Springer file at all.** PMID 26343387 (Nature Genetics) is an NIH author-manuscript
+  deposit: the plugin's `list_supplementary` names its three files, `NIHMS64693-supplement-Tables.xlsx` among them,
+  and says no host we can reach serves them to a script. PMC's own `bin/` path answers with a page rather than the
+  file, and Europe PMC's `supplementaryFiles` answers 500. A route for the author-manuscript case is a second thing
+  to build, separate from Springer's static host, and it is the one this article needs.
+- **Springer Nature answered 503 to everything, on all three rungs.** `curl`, the plugin, and a headless Chromium
+  each got `503` with "abnormal network traffic or problems with our systems" — not only from the static host but
+  from `nature.com` and `link.springer.com` too, which is their whole estate and so says nothing about the file
+  pattern. **Retry before concluding anything**; a route declared impossible from an outage is the worst finding
+  this item could produce.
+
 **The rules RM40 earned, and they carry over.** A path is built from the publisher's own identifier for the
 article, never invented from a DOI. A miss in the numbering is a gap and never the end of it. A file's name says
 which of the article's files it is, never which table it holds. One article's files, for a curator going after
