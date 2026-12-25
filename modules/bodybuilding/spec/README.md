@@ -1,20 +1,21 @@
-# Muscle and strength (bodybuilding, version 2.0.5)
+# Muscle and strength (bodybuilding, version 2.0.6)
 
 This module reads places in your DNA linked to lean mass in the arms and legs, to grip strength, and to being a power athlete.
 
 Read it out of curiosity. The main study found 1,059 spots for lean mass, and all of them together explain about 15 % of the
-differences between people. A single spot changes lean mass by a few hundredths of a standard deviation. Training, food, age
-and sex matter far more. Nothing here is a talent test, a training plan or a diagnosis.
+differences between people. For 231 of the 237 lean mass spots here, one copy moves it by less than a tenth of a standard
+deviation, the usual spread between people. The other six, most of them rare, move it by up to about four tenths.
+Training, food, age and sex matter far more. Nothing here is a talent test, a training plan or a diagnosis.
 
 ## What each section is
 
 The report lists one section per entry below.
 
-- **Lean mass:** the mass of the arms and legs that is not fat, mostly muscle, measured by electrical
-  impedance in 450,243 UK Biobank participants (Pei 2020). Each spot moves it by a few hundredths of a standard
-  deviation.
-- **Grip strength:** how hard a person can squeeze a hand dynamometer, in UK Biobank; two spots for grip relative to body
-  weight (Tikkanen 2018) and two for grip itself (Schoeler 2025).
+- **Lean mass:** this is the part of the arms and legs that is not fat, and it is mostly muscle. It was measured in 450,243
+  UK Biobank participants (Pei 2020) by passing a weak electric current through the body. Nearly every spot moves it only
+  a little.
+- **Grip strength:** this is how hard a person can squeeze a handle that measures force. Two spots are for grip compared
+  with body weight (Tikkanen 2018) and two are for grip itself (Schoeler 2025), all in UK Biobank.
 - **Power athletes (weak evidence):** ACTN3, PPARGC1A and ADRB2, genes once proposed for sprint and power sport. Their
   studies compare athletes with non-athletes in small groups and disagree; none is a test of talent.
 
@@ -30,9 +31,21 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Lean mass | not yet found | about 49 % (women; 0.476 in men) | Moderate |
-| Grip strength | grip strength: about 56 % (family studies, meta-analysis of studies of relatives, isometric grip subgroup, 95% CI 0.46-0.67; lower at older ages; the figure the grip GWAS cites) | grip strength relative to body weight: about 13 % | Low to moderate |
+| Lean mass | not yet found | about 49 % (women; about 48 % in men) | Moderate |
+| Grip strength | grip strength: about 56 % (many studies of relatives taken together; the true figure is likely between 46 % and 67 %, and it is lower at older ages) | grip strength relative to body weight: about 13 % | Low to moderate |
 | Power athletes (weak evidence) | about 66 % (British women twins; competed at county or national level in any sport, not power sports alone) | not yet found | High (genes overall; common spots not yet found) |
+
+## What changed in 2.0.6
+
+- **At eight spots, some results changed.** The two letters at these spots mirror each other on the two strands of DNA.
+  People with two of the same letter now read "cannot be matched", because nobody can tell which version their file
+  means; before, the headline gave them a direction or a count. People with one of each carry one copy either way.
+- **Grip headlines give the direction only.** Two spots printed a figure in "kg/kg/copy", which nobody can picture. The
+  text now says what it means for someone who weighs 80 kg.
+- **ACTN3's odds are said to be per copy.** One copy and two copies had read alike.
+- **P values left the results' text.** They stay in the study details.
+- **The heritability notes are in plain words.** No figure moved.
+- No spot was added or removed.
 
 ## What changed in 2.0.5
 

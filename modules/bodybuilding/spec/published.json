@@ -75,5 +75,29 @@
     "content_signature": "sha256:30a453fd282b917a17c98da973e4ff285b20b1a510f557a1f7ece8f2d93c151b",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-25T02:06:58+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/bodybuilding@2.0.6",
+    "namespace": "test-just-dna-curation",
+    "name": "bodybuilding",
+    "version": "2.0.6",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:2fa0a8c28602e09e3b0f71d732e552f52b67e38cb731af61fc451c058b7adba4",
+    "content_signature": "sha256:84759752c4573c0c391810f5ecd25544c3739c3e35c046d67e98161b35a21748",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-25T03:45:52+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/bodybuilding@2.0.6",
+    "namespace": "test-just-dna-curation",
+    "name": "bodybuilding",
+    "version": "2.0.6",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:2fa0a8c28602e09e3b0f71d732e552f52b67e38cb731af61fc451c058b7adba4",
+    "content_signature": "sha256:84759752c4573c0c391810f5ecd25544c3739c3e35c046d67e98161b35a21748",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-25T03:49:15+00:00"
   }
 ]

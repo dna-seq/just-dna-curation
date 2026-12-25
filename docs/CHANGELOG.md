@@ -1,5 +1,6 @@
 ## 2026-12-25
 
+- bodybuilding 2.0.6 on the polygon (digest 2fa0a8c28602), after review held 2.0.5: eight mirror-letter spots read "cannot be matched" for two of the same letter, grip headlines give the direction only, ACTN3's odds are per copy, P values are out of the texts, and the README no longer says that every lean mass effect is a few hundredths.
 - Study cells cut in mid-sentence are whole again: rs1801133 and rs1799963 (two cells) in thrombophilia, three tooth-number rows in
   gut_liver_teeth, whose P values stay in the curator's note. bodybuilding's two heritability notes are in plain words.
 - eyes_ears 0.3.3 on the polygon (digest fcab2b0701c1): one small polygenic score for glaucoma, PGS001322; at 24 mirror-letter spots two of the same letter read "cannot be matched"; P values are out of the texts.
