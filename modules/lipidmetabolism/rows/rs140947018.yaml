@@ -3,20 +3,23 @@ gene: BRD1
 group: tg_index
 trait: triglycerides
 verdict: kept
-verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1141): logTG 0.0307 SD per copy of G, genome-wide significant.
-  B.'
+verdict_reason: >-
+  Graham 2021 Supplementary Table 5 (pmid-34887591#q1141): logTG 0.0307 SD per copy of G, genome-wide significant.
+  B. Counted for A, the rarer version, which goes with the lower level: the raising version G is the usual one,
+  and most people carry two copies of it (review of 3.0.10, 2026-12-25).
 tier:
   value: B
   cites:
   - pmid-34887591#q1141
 effect:
-  effect_allele: G
-  effect_size: 0.0307
+  effect_allele: A
+  effect_size: -0.0307
   effect_measure: beta
   effect_unit: >-
     standard deviations of the adjusted lipid level, per copy of the effect allele
   effect_model: per_allele
-  direction: higher
+  oriented_from: G
+  direction: lower
   weight_scale: none
   cites:
   - pmid-34887591#q1141
@@ -24,36 +27,43 @@ effect:
   - pmid-34887591#q4
 genotypes:
 - genotype: A/A
-  state: neutral
-  phenotype: 'Blood fat: 0 G copies'
-  conclusion: At this spot near the BRD1 gene you carry two copies of the A version. In the largest study of blood fats (Graham
-    2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher triglycerides, a
-    blood fat (+0.0307 standard deviations per G copy). The G version was on about 97 % of chromosomes in that
-    study. One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine
-    blood test shows your actual level, and that number, not this result, is what a doctor acts on.
-- genotype: A/G
-  state: risk
-  phenotype: 'More blood fat: 1 G'
-  conclusion: At this spot near the BRD1 gene you carry one copy of the G version and one of the A version. In the largest
-    study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went
-    with higher triglycerides, a blood fat (+0.0307 standard deviations per G copy). The G version was on about
-    97 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
-    spots count together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
+  state: protective
+  phenotype: 'Less blood fat: 2 A'
+  conclusion: >-
+    At this spot near the BRD1 gene you carry two copies of the A version. In the largest study of blood fats
+    (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with lower
+    triglycerides, a blood fat (-0.0307 standard deviations per A copy). The A version was on about 3 % of
+    chromosomes in that study. Most people carry two copies of G; two copies of A are uncommon and go with a lower
+    level. One spot moves the level only a little; food, weight, medicines and the many other spots count
+    together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
     acts on.
+- genotype: A/G
+  state: protective
+  phenotype: 'Less blood fat: 1 A'
+  conclusion: >-
+    At this spot near the BRD1 gene you carry one copy of the G version and one of the A version. In the largest
+    study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the A
+    version went with lower triglycerides, a blood fat (-0.0307 standard deviations per A copy). The A version was
+    on about 3 % of chromosomes in that study. Most people carry two copies of G; one copy of A is less common and
+    goes with a lower level. One spot moves the level only a little; food, weight, medicines and the many other
+    spots count together. A routine blood test shows your actual level, and that number, not this result, is what
+    a doctor acts on.
 - genotype: G/G
-  state: risk
-  phenotype: 'More blood fat: 2 G'
-  conclusion: At this spot near the BRD1 gene you carry two copies of the G version. In the largest study of blood fats (Graham
-    2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher triglycerides, a
-    blood fat (+0.0307 standard deviations per G copy). The G version was on about 97 % of chromosomes in that
-    study. One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine
-    blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+  state: neutral
+  phenotype: 'Blood fat: 0 A copies'
+  conclusion: >-
+    At this spot near the BRD1 gene you carry two copies of the G version. In the largest study of blood fats
+    (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with lower
+    triglycerides, a blood fat (-0.0307 standard deviations per A copy). The A version was on about 3 % of
+    chromosomes in that study. Most people carry two copies of G, so yours is the usual result and not a warning.
+    One spot moves the level only a little; food, weight, medicines and the many other spots count together. A
+    routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 studies:
 - note: pmid-34887591
   quote: q1141
   role: anchor
   trait: triglycerides
-  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  population: 1,421,520 people of European, East Asian, African, Hispanic and South Asian ancestry
   ancestry:
   - EUR
   - EAS

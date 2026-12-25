@@ -10,7 +10,7 @@ module:
   icon: droplets
   color: '#fbbd08'
   icon_set: fomantic
-  version: 3.0.10
+  version: 3.0.11
 defaults:
   curator: just-dna-seq
   method: expert-curated
@@ -33,8 +33,8 @@ authorship:
   - agent
   at: '2026-12-16'
 weighting:
-  scale: 'none: no per-variant weights; every genotype''s weight is empty. Only the PCSK9, APOC3 and LPA rows of tier S
-    carry a risk or protective state, for coronary heart disease.'
+  scale: 'none: no per-variant weights; every genotype''s weight is empty. A risk or protective mark says which way a spot moves
+    a blood fat or the odds of heart disease, not how much.'
   method: 'Tier S: moves a lipid by at least 0.5 SD, or changes coronary risk at least 1.5-fold. B: genome-wide
     significant in one study. C: not genome-wide significant, or no traceable figure. No row is A: no replication
     independent of Graham 2021 was read, since that study holds the Million Veteran Program, deCODE and UK Biobank.'

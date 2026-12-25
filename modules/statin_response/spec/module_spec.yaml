@@ -10,7 +10,7 @@ module:
   icon: pills
   color: '#6435c9'
   icon_set: fomantic
-  version: 0.3.2
+  version: 0.3.3
 defaults:
   curator: just-dna-seq
   method: literature-review
@@ -33,5 +33,5 @@ weighting:
   scale: 'none: no per-variant weights; every genotype''s weight is empty. 0.1.3''s hand-set weights summed three different
     outcomes and are gone.'
   method: 'Tier G: a gene and statin the CPIC guideline (PMID 35152405) or a PharmGKB level 1A/1B annotation acts on. E: an
-    exploratory finding with no guideline behind it, shown in a group marked research findings. N: a well-tested null.'
+    exploratory finding with no guideline behind it, shown in a group marked research results. N: a well-tested null.'
   note: Do not sum anything here. Muscle symptoms, blood levels and LDL lowering are separate outcomes.

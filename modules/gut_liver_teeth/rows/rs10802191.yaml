@@ -19,7 +19,7 @@ effect:
   effect_size: 0.81
   effect_measure: OR
   effect_unit: >-
-    odds ratio of primary biliary cholangitis per copy of the effect allele; additive logistic regression
+    odds ratio of primary biliary cholangitis per copy of the effect allele
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Biliary cholangitis odds: 2 A (×0.81/copy)'
+  phenotype: 'Lower biliary-cholangitis odds: 2 A (×0.81/copy)'
   conclusion: >-
     At this spot near the CD58 gene you carry two copies of the A version. Primary biliary cholangitis (PBC)
     is a rare, slowly progressing liver disease in which the immune system damages the small bile ducts; most
@@ -42,7 +42,7 @@ genotypes:
     antibody test find it.
 - genotype: A/T
   state: neutral
-  phenotype: 'Biliary cholangitis odds: 1 A (×0.81/copy)'
+  phenotype: 'Lower biliary-cholangitis odds: 1 A (×0.81/copy)'
   conclusion: >-
     At this spot near the CD58 gene you carry one copy of the A version and one of the T version. Primary
     biliary cholangitis (PBC) is a rare, slowly progressing liver disease in which the immune system damages
@@ -82,11 +82,11 @@ studies:
   effect_size: 0.812
   effect_measure: OR
   effect_unit: >-
-    odds ratio of primary biliary cholangitis per copy of the effect allele; additive logistic regression
+    odds ratio of primary biliary cholangitis per copy of the effect allele
   study_design: gwas_meta_analysis
   analysis_note: "logistic regression per panel (genotype coded 0, 1, 2), fixed-effect meta-analysis; Supplementary Table 1"
   statistical_test: >-
-    Logistic regression per panel (genotype coded 0, 1, 2), fixed-effect meta-analysis
+    Each copy of the letter tested against having the disease in each of five groups, and the results pooled
   sample_size: 24510
   n_cases: 8021
   sample_unit: individuals

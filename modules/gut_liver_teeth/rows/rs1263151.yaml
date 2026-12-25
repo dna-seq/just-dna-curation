@@ -19,7 +19,8 @@ effect:
   effect_size: -0.54
   effect_measure: beta
   effect_unit: >-
-    Percentage points in the chance of being counted as having a fatty liver, per copy of the effect allele
+    Percentage points in the chance of being counted as having a fatty liver, for the effect allele; the dosage
+    model is not stated
   effect_model: unknown
   oriented_from: C
   direction: lower
@@ -30,7 +31,7 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Liver-fat estimate: 2 T (−0.54 pts)'
+  phenotype: 'Lower liver-fat estimate: 2 T'
   conclusion: >-
     At this spot near the BUD13 gene you carry two copies of the T version. This finding is lower confidence:
     in UK Biobank, 28,396 people were classed as having fatty liver from a score built from blood tests and
@@ -41,7 +42,7 @@ genotypes:
     liver fat; this result does not.
 - genotype: C/T
   state: neutral
-  phenotype: 'Liver-fat estimate: 1 T (−0.54 pts)'
+  phenotype: 'Lower liver-fat estimate: 1 T'
   conclusion: >-
     At this spot near the BUD13 gene you carry one copy of the T version and one of the C version. This
     finding is lower confidence: in UK Biobank, 28,396 people were classed as having fatty liver from a score
@@ -67,8 +68,8 @@ studies:
   role: anchor
   trait: fatty_liver
   population: >-
-    UK Biobank, European ancestry: 28,396 people classed as NAFLD cases and 108,652 as controls by a blood-test and
-    body-measure score
+    UK Biobank, European ancestry: 28,396 people classed as having a fatty liver and 108,652 as not, by a score
+    from blood tests and body measures
   ancestry:
   - EUR
   p_value: 3e-09
@@ -78,7 +79,8 @@ studies:
   effect_size: 0.54
   effect_measure: beta
   effect_unit: >-
-    Percentage points in the chance of being counted as having a fatty liver, per copy of the effect allele
+    Percentage points in the chance of being counted as having a fatty liver, for the effect allele; the dosage
+    model is not stated
   study_design: gwas
   analysis_note: "BOLT-LMM linear mixed model on imputed 0/1 NAFLD status; Table S3"
   statistical_test: >-

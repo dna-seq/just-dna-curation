@@ -19,7 +19,8 @@ effect:
   effect_size: -0.61
   effect_measure: beta
   effect_unit: >-
-    Percentage points in the chance of being counted as having a fatty liver, per copy of the effect allele
+    Percentage points in the chance of being counted as having a fatty liver, for the effect allele; the dosage
+    model is not stated
   effect_model: unknown
   oriented_from: G
   direction: lower
@@ -30,41 +31,43 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Liver-fat estimate: strand unresolved'
+  phenotype: 'Liver-fat estimate: cannot be matched'
   conclusion: >-
-    At this spot near the ZMIZ1 gene you carry two copies of the C version. This finding is lower confidence:
-    in UK Biobank, 28,396 people were classed as having fatty liver from a score built from blood tests and
-    body measures, not from scans, so the result mixes fatty liver with blood fats, liver enzymes and weight.
-    The C version went with a 0.61 percentage point lower chance of being classed that way; the study does not
-    state how two copies compare with one. The C version is the less common one in Europeans, on about 44 % of
-    chromosomes. Caution: C and G read the same on either DNA strand, so your file may name these two versions
-    the other way round from the study, and no direction is given for you. Weight, diet and alcohol matter far
-    more than one spot. A scan or a doctor's check shows liver fat; this result does not.
+    At this spot near the ZMIZ1 gene your genome file shows C/C. The two versions here are mirror letters on the
+    two strands of DNA, and both are common, so which of them the study counted cannot be matched to your file
+    with certainty. This result therefore says nothing about your own liver. What follows is the study's result,
+    for reference only. This finding is lower confidence: in UK Biobank, 28,396 people were classed as having
+    fatty liver from a score built from blood tests and body measures, not from scans, so the result mixes fatty
+    liver with blood fats, liver enzymes and weight. The C version went with a 0.61 percentage point lower chance
+    of being classed that way; the study does not state how two copies compare with one. The C version is the less
+    common one in Europeans, on about 44 % of chromosomes. Weight, diet and alcohol matter far more than one spot.
+    A scan or a doctor's check shows liver fat; this result does not.
 - genotype: C/G
   state: neutral
-  phenotype: 'Liver-fat estimate: strand unresolved'
+  phenotype: 'Lower liver-fat estimate: 1 C'
   conclusion: >-
-    At this spot near the ZMIZ1 gene you carry one copy of the C version and one of the G version. This
-    finding is lower confidence: in UK Biobank, 28,396 people were classed as having fatty liver from a score
-    built from blood tests and body measures, not from scans, so the result mixes fatty liver with blood fats,
-    liver enzymes and weight. The C version went with a 0.61 percentage point lower chance of being classed
-    that way; the study does not state how two copies compare with one. The C version is the less common one
-    in Europeans, on about 44 % of chromosomes. Caution: C and G read the same on either DNA strand, so your
-    file may name these two versions the other way round from the study, and no direction is given for you.
-    Weight, diet and alcohol matter far more than one spot. A scan or a doctor's check shows liver fat; this
-    result does not.
+    At this spot near the ZMIZ1 gene your genome file shows C/G. The two versions here are mirror letters on the
+    two strands of DNA, so files can show either letter for the same version. You have one of each, so you carry
+    one copy of the version the study counted, whichever way your file is written. This finding is lower
+    confidence: in UK Biobank, 28,396 people were classed as having fatty liver from a score built from blood
+    tests and body measures, not from scans, so the result mixes fatty liver with blood fats, liver enzymes and
+    weight. The C version went with a 0.61 percentage point lower chance of being classed that way; the study does
+    not state how two copies compare with one. The C version is the less common one in Europeans, on about 44 % of
+    chromosomes. Weight, diet and alcohol matter far more than one spot. A scan or a doctor's check shows liver
+    fat; this result does not.
 - genotype: G/G
   state: neutral
-  phenotype: 'Liver-fat estimate: strand unresolved'
+  phenotype: 'Liver-fat estimate: cannot be matched'
   conclusion: >-
-    At this spot near the ZMIZ1 gene you carry two copies of the G version. This finding is lower confidence:
-    in UK Biobank, 28,396 people were classed as having fatty liver from a score built from blood tests and
-    body measures, not from scans, so the result mixes fatty liver with blood fats, liver enzymes and weight.
-    The C version went with a 0.61 percentage point lower chance of being classed that way; the study does not
-    state how two copies compare with one. The C version is the less common one in Europeans, on about 44 % of
-    chromosomes. Caution: C and G read the same on either DNA strand, so your file may name these two versions
-    the other way round from the study, and no direction is given for you. Weight, diet and alcohol matter far
-    more than one spot. A scan or a doctor's check shows liver fat; this result does not.
+    At this spot near the ZMIZ1 gene your genome file shows G/G. The two versions here are mirror letters on the
+    two strands of DNA, and both are common, so which of them the study counted cannot be matched to your file
+    with certainty. This result therefore says nothing about your own liver. What follows is the study's result,
+    for reference only. This finding is lower confidence: in UK Biobank, 28,396 people were classed as having
+    fatty liver from a score built from blood tests and body measures, not from scans, so the result mixes fatty
+    liver with blood fats, liver enzymes and weight. The C version went with a 0.61 percentage point lower chance
+    of being classed that way; the study does not state how two copies compare with one. The C version is the less
+    common one in Europeans, on about 44 % of chromosomes. Weight, diet and alcohol matter far more than one spot.
+    A scan or a doctor's check shows liver fat; this result does not.
 flags:
 - token: strand_unconfirmed
 studies:
@@ -73,8 +76,8 @@ studies:
   role: anchor
   trait: fatty_liver
   population: >-
-    UK Biobank, European ancestry: 28,396 people classed as NAFLD cases and 108,652 as controls by a blood-test and
-    body-measure score
+    UK Biobank, European ancestry: 28,396 people classed as having a fatty liver and 108,652 as not, by a score
+    from blood tests and body measures
   ancestry:
   - EUR
   p_value: '2.6e-11'
@@ -84,7 +87,8 @@ studies:
   effect_size: 0.6128
   effect_measure: beta
   effect_unit: >-
-    Percentage points in the chance of being counted as having a fatty liver, per copy of the effect allele
+    Percentage points in the chance of being counted as having a fatty liver, for the effect allele; the dosage
+    model is not stated
   study_design: gwas
   analysis_note: "BOLT-LMM linear mixed model on imputed 0/1 NAFLD status; Table S3"
   statistical_test: >-

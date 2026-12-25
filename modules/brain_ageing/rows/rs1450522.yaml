@@ -1,0 +1,104 @@
+rsid: rs1450522
+gene: SPTSSB
+group: parkinsons_lead
+trait: parkinsons_disease
+verdict: added
+verdict_reason: >-
+  A new signal of Nalls 2019, Table 1 (pmid-31701892#q16): the table prints A as the effect allele against G,
+  frequency 0.674, odds ratio 0.94 with an interval of 0.92-0.96, fixed-effects probability 5.01e-10. Tier B: it
+  is genome-wide significant in that scan, which kept no separate group to confirm its signals (pmid-31701892#q4).
+  Checked against FinnGen R12 (the same direction, odds ratio 0.983 per A, P 0.389, db-finngen-r12#q65); the scan
+  includes Finnish patients and whether they are in FinnGen too is unknown, so an upgrade to tier A waits. The
+  study counts people with a first-degree relative who has the disease as cases beside people who have it
+  (pmid-31701892#q2), which the reader's text says. No weight. Gene: SPTSSB, the nearest gene as the paper names
+  it, never a claim about cause.
+tier:
+  value: B
+  cites:
+  - pmid-31701892#q16
+  - pmid-31701892#q4
+effect:
+  effect_allele: A
+  effect_size: 0.94
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of A, with a 95 per cent confidence interval of 0.92-0.96
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-31701892#q16
+flags:
+- token: 'proxy_cases'
+  cites:
+  - pmid-31701892#q2
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Parkinson''s: 2 A (0.94× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene SPTSSB, you carry two copies of A. Parkinson's disease slowly affects
+    movement: shaking, stiffness and slowness are its best-known signs. The study counted two kinds of person as a
+    case: 37,688 people with the disease, some of whom reported it themselves, and 18,618 people who do not have
+    it but have a parent, brother, sister or child who does. So a figure from it describes that mixed group rather
+    than diagnosed people alone. Set against about 1.4 million other people, each copy of A went with 0.94 times
+    the odds, about 6 % lower odds per copy. A is on about 67 % of chromosomes in the study. In Finland's FinnGen
+    study, which has 5,861 people with a Parkinson's diagnosis on record, the direction was the same, but too
+    weakly to confirm it. Everyone in the study was of European ancestry, so the figure may read differently
+    elsewhere. This is an average difference between large groups and does not say whether you will develop the
+    disease. Rare changes in genes such as LRRK2 and GBA have larger effects, and they are not in this section.
+    Shaking, stiffness or slowness that does not go away is for a doctor to look at.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Parkinson''s: 1 A (0.94× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene SPTSSB, you carry one copy of A and one of G. Parkinson's disease slowly
+    affects movement: shaking, stiffness and slowness are its best-known signs. The study counted two kinds of
+    person as a case: 37,688 people with the disease, some of whom reported it themselves, and 18,618 people who
+    do not have it but have a parent, brother, sister or child who does. So a figure from it describes that mixed
+    group rather than diagnosed people alone. Set against about 1.4 million other people, each copy of A went with
+    0.94 times the odds, about 6 % lower odds per copy. A is on about 67 % of chromosomes in the study. In
+    Finland's FinnGen study, which has 5,861 people with a Parkinson's diagnosis on record, the direction was the
+    same, but too weakly to confirm it. Everyone in the study was of European ancestry, so the figure may read
+    differently elsewhere. This is an average difference between large groups and does not say whether you will
+    develop the disease. Rare changes in genes such as LRRK2 and GBA have larger effects, and they are not in this
+    section. Shaking, stiffness or slowness that does not go away is for a doctor to look at.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Parkinson''s: 0 A copies'
+  conclusion: >-
+    At this spot, in or beside the gene SPTSSB, you carry two copies of G and none of the A version this study
+    measured. Parkinson's disease slowly affects movement: shaking, stiffness and slowness are its best-known
+    signs. The study counted two kinds of person as a case: 37,688 people with the disease, some of whom reported
+    it themselves, and 18,618 people who do not have it but have a parent, brother, sister or child who does. So a
+    figure from it describes that mixed group rather than diagnosed people alone. Set against about 1.4 million
+    other people, each copy of A went with 0.94 times the odds, about 6 % lower odds per copy. A is on about 67 %
+    of chromosomes in the study, and you carry none of it. In Finland's FinnGen study, which has 5,861 people with
+    a Parkinson's diagnosis on record, the direction was the same, but too weakly to confirm it. Everyone in the
+    study was of European ancestry, so the figure may read differently elsewhere. This is an average difference
+    between large groups and does not say whether you will develop the disease. Rare changes in genes such as
+    LRRK2 and GBA have larger effects, and they are not in this section. Shaking, stiffness or slowness that does
+    not go away is for a doctor to look at.
+studies:
+- note: pmid-31701892
+  quote: q16
+  role: anchor
+  trait: parkinsons_disease
+  population: >-
+    37,688 people with Parkinson's disease and 18,618 people with a parent, brother, sister or child who has it,
+    against 1,417,791 other people, all of European ancestry
+  ancestry:
+  - EUR
+  study_design: gwas
+  p_value: '5.01e-10'
+  p_value_num: 5.01e-10
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.94
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of A, 95 per cent confidence interval 0.92-0.96
+  analysis_note: "fixed-effects meta-analysis (METAL) of 17 datasets; Table 1, I2 24.6 %"
+  statistical_test: >-
+    Seventeen sets of results pooled, each weighted by how precise its own estimate was
+  curator: claude-opus-5-6

@@ -1,4 +1,4 @@
-# Gut, liver and teeth (version 0.3.6)
+# Gut, liver and teeth (version 0.3.7)
 
 This module reads places in your DNA linked to fifteen traits of the gut, the gullet, the liver and the teeth: common
 complaints such as haemorrhoids and gallstones, measures such as liver fat, and a few conditions a doctor treats.
@@ -148,6 +148,19 @@ Where a share from common DNA spots is known, it is low: most of the differences
 other than these spots. The family and twin figures are higher because they count all inherited influences. Bilirubin is
 the exception: much of its inherited part sits at the one gene this module reads.
 
+## What changed in 0.3.7
+
+- **At thirty spots your file cannot always settle the result, and the headline now says so.** The two letters at these spots mirror
+  each other on the two strands of DNA. For two of the same letter the headline reads "cannot be matched". Someone with one of
+  each letter carries one copy either way, and keeps their result. Three of the thirty are newly marked: rs11601860, rs12419634
+  and rs2912053.
+- **Liver fat estimated from blood tests:** the headlines give the direction and the number of copies, without a figure. The study
+  does not say how two copies compare with one, so the report no longer doubles its figure.
+- The headlines name eosinophilic oesophagitis and irritable bowel syndrome in full, and those for eosinophilic oesophagitis
+  and biliary cholangitis say "higher" or "lower".
+- The texts no longer print P values, and the study details name no software.
+- No spot was added or removed, and no study's figure changed.
+
 ## What changed in 0.3.6
 
 - **One spot could give the wrong result, and is corrected.** It is on chromosome 10 near the VSTM4 gene, for
@@ -159,8 +172,7 @@ the exception: much of its inherited part sits at the one gene this module reads
   269,704 people of European ancestry in UK Biobank and tested in 67,425 others from the same biobank, so it may do less well
   elsewhere and says less about anyone else. A higher score means gallstones are more common. It is for
   research only, and it does not say that you have them or will get them.
-- **How each study was done is said in plainer words.** Every other spot, what it shows and how strong the evidence is are
-  as in 0.3.3. The versions between were the registry's own recompiles and carried no change of ours.
+- **How each study was done is said in plainer words.** The versions between 0.3.3 and this one were the registry's own recompiles and carried no change of ours.
 
 ## What changed in 0.3.3
 
@@ -194,7 +206,7 @@ the exception: much of its inherited part sits at the one gene this module reads
 
 - The studies were done almost entirely in people of European ancestry.
 - For fatty liver, the size of each effect is the MRI liver fat in UK Biobank, not a diagnosis of fatty liver disease.
-- Twenty-seven spots have a letter pair that reads the same on both DNA strands, and are marked so.
+- Thirty spots have a letter pair that reads the same on both DNA strands, and are marked so.
 - Tooth development was measured in children only, on dental X-rays; it says nothing about adult teeth.
 
 Made with AI help; no human has reviewed the rows.

@@ -925,7 +925,7 @@ tonight.
 | coronary 2.4.6 | 10804a95d62b | page in `cohort_33102af/`; review next, production is 2.4.4 |
 | bodybuilding 2.0.5 | 836b854c7b0a | page in `cohort_33102af/`; review; production still shows eight Low scores |
 | Big Five 3.2.11 | 1ea0f1671b1a | page in `cohort_d2fc420/`; review; production still shows eight Low scores |
-| skin_looks 0.4.7 | 5bf955c06b79 | page in `cohort_d2fc420/`; review |
+| skin_looks 0.4.8 | bfc1679fb854 | built, page asked; the page of 0.4.7 in `cohort_bf60020/` differs in seven study cells only |
 
 - **The score titles** (HDL, LDL, EUR, Z-Score) held lipid. Every page with a score has the same template fault, so ask
   just-dna-lite where it stands before reviewing the scores of coronary, Big Five, skin and gut.
@@ -956,7 +956,7 @@ Pages come from just-dna-lite/lead, all on its main 7b4c64d or later, which hold
 | **bodybuilding 2.0.6** | 2fa0a8c28602 | page asked, ahead of the next two | review what changed since 2.0.5; the rest of that page passed (`review_bodybuilding/VERDICT.md`) |
 | lipidmetabolism 3.0.10 | bbaed0887ddc | page queued | review the scores, the three strand spots and the texts; most passed on d8e4582c2a88 |
 | heart_vessels 0.1.0 | 3c524bab9f1d | page queued | full review: its first page ever |
-| eyes_ears 0.3.3 | fcab2b0701c1 | page asked | review; it gains the glaucoma score PGS001322 |
+| eyes_ears 0.3.3 | fcab2b0701c1 held | (`cohort_bf60020/review_eyes/VERDICT.md`) my README, spec and score note are in; five points with the curator (654909121); the page rates the glaucoma score "High" on a test that also used age and sex, with just-dna-lite (654909122); then build 0.3.4 |
 | thrombophilia 3.0.5 | e3fc06d5efc7 | page asked | review |
 | Big Five 3.2.12 | not built | **held**, 1,248 headlines in "score/copy" (654888430) | re-export after the curator's change; its README needs a 3.2.12 entry |
 | skin_looks 0.4.7 | 5bf955c06b79 | its page (d2fc420) predates the title fix | ask for a new page, then review |
@@ -996,26 +996,39 @@ Pages of builder main 7b4c64d are in the audits folder, `cohort_7b4c64d/`, each 
 - `curate export MODULE --out DIR` still rewrites `modules/MODULE/heritability.csv` in the repository: restore it after a trial.
 - Four exports side by side, `nice -n 15`, took under two minutes together.
 
-## 2026-12-25, ~05:35 local — start here
+## 2026-12-25, ~06:20 local — start here
 
 **Production publishes are blocked by auto mode** (kit #1682). Anton is asked in human decisions, kept as `publish-bones`
-(654897358): the allow rule, or "publish bones 0.1.1". Do not route around it. Once he answers, edit that post with `keep`.
+(654897358), for bones_joints_pain 0.1.1 and bodybuilding 2.0.6 together. Do not route around it. The desk holds it too, with the step he takes:
+https://github.com/longevity-genie/desk/issues/251. Once he answers, edit that
+post with `keep`. The cleared bones 0.1.1 spec is kept whole in the audits folder, `cleared_specs/bones_joints_pain_0.1.1`,
+because `modules/bones_joints_pain/spec` has moved on to 0.1.2: publish 0.1.1 from there, or 0.1.2 once it is reviewed.
 
 | Module | Polygon digest | State |
 |---|---|---|
-| **bones_joints_pain 0.1.1** | 473da7ad7e6e | **cleared** (`cohort_7b4c64d/review_bones/VERDICT.md`), waits only on that go; then receipt, changelog, page in the topic, writer and just-dna-lite/lead told, board |
-| gut_liver_teeth 0.3.6 | 7048ec9e0143 | **held** on wording (`cohort_7b4c64d/review_gut/VERDICT.md`), rows with the curator (654900018); my README and spec fixes are in; then re-export, delete the rehearsal, publish 0.3.6 again, new page, review of the changed texts |
-| bodybuilding 2.0.6 | 2fa0a8c28602 | in review (`cohort_bf60020/review_bodybuilding/`) |
-| coronary 2.4.7 | ca17c401b13e | built, page asked first (654898598); full review of what changed since `review_coronary/VERDICT.md` |
+| **bones_joints_pain 0.1.1** | 473da7ad7e6e | **cleared**, waits only on that go |
+| **bodybuilding 2.0.6** | 2fa0a8c28602 | **cleared** (`cohort_bf60020/review_bodybuilding/VERDICT.md`), waits only on that go; README corrected since |
+| bones_joints_pain 0.1.2 | 49045c52b27e | built; page asked; review what changed since 0.1.1 |
+| coronary 2.4.8 | 10c74173ff1d | built; page asked first; full review of what changed since `review_coronary/VERDICT.md` |
+| thrombophilia 3.0.6 | 6367fef28d94 | built; page asked; the page of 3.0.5 in `cohort_bf60020/` differs in five study cells only |
 | vo2max 3.0.5 | 462deb4d8292 | built, page asked |
-| sleep_rhythm_quirks 1.0.12 | ff4f7526a869 | built, page asked |
-| Big Five 3.2.12 | not built | spec exported and enriched, uncommitted; needs a re-export once the garbled words are fixed, then close, compile, publish |
-| bones_joints_pain 0.1.2 | not built | waits on the garbled words and three row fixes (654897413) |
-| heart_vessels 0.1.0 | 3c524bab9f1d | in review (`cohort_7b4c64d/review_heart/`) |
-| lipidmetabolism 3.0.10 | bbaed0887ddc | page in `cohort_7b4c64d/`, review next |
+| Big Five 3.2.12 | 3b2462490299 | built, page asked |
+| sleep_rhythm_quirks 1.0.12 | ff4f7526a869 | built, page asked last |
+| lipidmetabolism 3.0.11 | 7204a19addbc | built, page asked; review what changed since 3.0.10 (`cohort_7b4c64d/review_lipid/VERDICT.md`), the 133 turned spots first |
+| eyes_ears 0.3.3 | fcab2b0701c1 held | (`cohort_bf60020/review_eyes/VERDICT.md`) my README, description and score note are in; five points with the curator (654909121); just-dna-lite fixed the score's rating (d60e36d); then 0.3.4 |
+| gut_liver_teeth 0.3.7 | 82f364470eb8 | built, page asked; review what changed since 0.3.6 |
+| heart_vessels 0.1.1 | 3ccbb32a50b3 | built, page asked; review what changed since 0.1.0 |
+| skin_looks 0.4.8 | bfc1679fb854 | built, page asked |
+| statin_response 0.3.3 | 5cf86eb0091c | built, page asked; 0.3.2 was cleared, so review the new section name and the study wording |
+| brain_ageing 0.1.0 | | first build. Description, README and score are in (963393616). Waits for the curator, who puts on main: nine tier C rows out and wording (654911839), and nine new Parkinson's rows from Kim 2024 (asked for in 654915397). Then the README: Parkinson's 38 spots become 47, the total 203 becomes 212, Kim 2024 (PMID 38155330: 49,049 people with the disease, 18,618 relatives, four ancestries; it contains Nalls 2019, so it confirms none of the 38). Then export again: the tables in the tree are old |
 
-- **Garbled study words** (87ts, nationalts, irriowel, cohortsI, unsngina, MTAGanel, Therints): last night's sweeps cut inside words.
-  With the curator (654897413). skin_looks and thrombophilia carry a few on the polygon. The scan compares each word with
-  the texts before 24 December: `mang.py`, beside the other scripts.
-- `scan.py EXPORT` there checks an export for headline against state, copy counts, mirror letters and curator wording.
-- For the curator, small: coronary's study cells still show "(q8)" and "HR" in about 40 cells.
+- **Enrich after the last export, then close.** Closing drops every recorded check when a table changed after enrichment
+  (`dropped_checks` in its answer must be empty).
+- The report's own faults from four reviews are with just-dna-lite (654905300): among them, Livia has no lower blood pressure score.
+- `pgs_perf.py`, beside the other scripts, prints each of our scores' published strength with and without age and sex.
+- The compiler's `conclusion_names_other_genotype` warning on gut_liver_teeth is false: it reads "CT" in "CT or MRI" as a genotype.
+  `scan.py` flags heart_vessels' "Lower number" headlines as contradictions for a like reason.
+- The page jobs (7025869 to 7025874, 7025948) wait on the group's CPU cap, perhaps for days. just-dna-lite/lead has a proposal for
+  starting them sooner (654912782); the jobs and the choice are theirs.
+- Pages rendered from just-dna-lite a553194 or later word the score ratings, the score direction and the "no copy" odds anew: check the
+  two score sentences on the first such page, since their builder has not seen them rendered.

@@ -6,5 +6,5 @@ module:
   description: Spots in the DNA tied to blood pressure, read as its two numbers and the gap between them,
     from the largest published study of blood pressure, about a million people. Every effect is tiny,
     under half a millimetre of mercury per copy, and a cuff tells a person far more than any spot here.
-  version: 0.1.0
+  version: 0.1.1
 genome_build: GRCh38

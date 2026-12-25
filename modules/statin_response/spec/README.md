@@ -1,4 +1,4 @@
-# Statin response genetics (version 0.3.2)
+# Statin response genetics (version 0.3.3)
 
 Statins are the commonest medicines for lowering cholesterol. They are taken daily, they work by slowing how much
 cholesterol the liver makes, and the genes here change how the body handles them rather than whether anyone needs one.
@@ -23,7 +23,7 @@ Each entry says what the section is, where its evidence comes from, and the main
   gene CYP2C9. This section reads the two versions of that gene you carry and says whether fluvastatin is cleared at the
   usual rate, more slowly or much more slowly, as the same guideline group (CPIC) classes them. Slower clearing leaves
   more of the drug in the blood. It speaks for fluvastatin only, and a second gene, SLCO1B1, also changes the level.
-- **LDL lowering on a statin, research findings:** This section is about how far LDL cholesterol fell on a statin in research studies, for APOE
+- **How far a statin lowers bad cholesterol: research results, not for choosing a dose:** This section is about how far bad cholesterol (LDL) fell on a statin in research studies, for APOE
   (two spots), LPA, PCSK9 and KIF6. No guideline uses any of them, and for KIF6 large trials found no clear difference in
   benefit.
 
@@ -42,9 +42,9 @@ section holds rows of more than one trait, its row names each.
 | Muscle symptoms on a statin | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for muscle symptoms on a statin |
 | Statin blood levels | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for statin blood levels |
 | Fluvastatin: how quickly your body clears it | not applicable | not applicable | This section reads the two gene versions you carry and says what they do. It does not compare people with each other, which is what a heritability figure measures |
-| LDL lowering on a statin, research findings | about 12 % (family studies, first-degree relatives who both took a statin; uncertain, standard error 0.086, not significant) | not yet found | Uncertain |
+| How far a statin lowers bad cholesterol: research results, not for choosing a dose | about 12 % (family studies, first-degree relatives who both took a statin; uncertain, standard error 0.086, not significant) | not yet found | Uncertain |
 
-For LDL lowering, most of the difference between people comes from other things: the statin and its dose, other
+For how far a statin lowers bad cholesterol, most of the difference between people comes from other things: the statin and its dose, other
 medicines, diet and taking it as prescribed. The guideline variants for muscle symptoms and blood levels are single
 spots with larger effects, but no study has measured how much of either trait as a whole is inherited.
 
@@ -77,6 +77,12 @@ defer to the full SLCO1B1 result where the genome file gives one.
 - **LPA:** carriers can look like poor responders partly because routine LDL tests count cholesterol inside Lp(a), which
   statins do not lower.
 - **KIF6** is carried to give a settled negative to anyone holding an old test report.
+
+## What changed in 0.3.3
+
+- **One section has a new name:** "How far a statin lowers bad cholesterol: research results, not for choosing a dose". It was "LDL lowering on a statin, research findings".
+- The study details say in plain words how each study was done.
+- No spot, result or figure changed.
 
 ## What changed in 0.3.2
 

@@ -17,8 +17,8 @@ effect:
   effect_size: 0.41
   effect_measure: beta
   effect_unit: >-
-    standard deviations of liver iron per copy of the effect allele, log-transformed and inverse-normal; linear
-    mixed model
+    A step in the usual spread between people, in how much iron a scan finds in the liver, per copy of the effect
+    allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -77,12 +77,12 @@ studies:
   effect_size: 0.41
   effect_measure: beta
   effect_unit: >-
-    standard deviations of liver iron per copy of the effect allele, log-transformed and inverse-normal; linear
-    mixed model
+    A step in the usual spread between people, in how much iron a scan finds in the liver, per copy of the effect
+    allele
   study_design: gwas
   analysis_note: "linear mixed model (GEMMA) on inverse-normal log liver iron; Table 2"
   statistical_test: >-
-    Linear mixed model (GEMMA) on inverse-normal log liver iron
+    A model that allows for people being related, run on how much iron a scan found in the liver
   sample_size: 8289
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -102,12 +102,12 @@ studies:
   effect_size: 0.35
   effect_measure: beta
   effect_unit: >-
-    standard deviations of liver iron per copy of the effect allele, log-transformed and inverse-normal; linear
-    mixed model
+    A step in the usual spread between people, in how much iron a scan finds in the liver, per copy of the effect
+    allele
   study_design: replication
   analysis_note: "linear regression on inverse-normal residuals; Table 2"
   statistical_test: >-
-    Linear regression on inverse-normal residuals
+    The letter tested against how much iron a scan found in the liver, in a separate group
   sample_size: 1513
   sample_unit: individuals
   curator: claude-opus-5-5

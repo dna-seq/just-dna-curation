@@ -4,18 +4,11 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-- **Parkinson's first, 38 rows from Nalls 2019** (PMID 31701892). The article is cached and its Table 1 prints the 38 new
-  signals in full, with the effect allele, odds ratio, interval and probability. No corpus note and no row exists yet.
-  - **Cases are mixed**: 37,688 cases, some of whom reported the diagnosis themselves, and 18,618 people with a parent, brother,
-    sister or child who has it. Rows carry `proxy_cases`, as the dementia rows do.
-  - **FinnGen R12 checks them in 5,861 people with a register diagnosis**, read from the full file `finngen_R12_G6_PARKINSON.gz`. Of
-    38 places it holds 36: 32 point the same way, 11 of them at P < 0.05, and 4 point the other way (rs2042477, rs55961674,
-    rs11950533, rs2904880), none of those 4 near significance. rs11578699 and rs3742785 have no record.
-  - **FinnGen's web service leaves out weak results.** `/api/variant` gave figures for those 11 alone, so agreement looked
-    complete. The full file is the source, never that page.
-  - **No tier A yet.** Nalls 2019 includes a Finnish Parkinson's study, and whether its patients are in FinnGen too is unknown.
-  - **The other 52 signals wait for Supplementary Table S2.** The publisher and PMC serve only the PDF, which describes the
-    table without holding it. The GWAS Catalog lists 107 variants for this paper where the paper keeps 90.
+- **Parkinson's, the other 52 signals of Nalls 2019**: they wait for Supplementary Table S2. The publisher and PMC serve only the PDF,
+  which describes the table without holding it. The GWAS Catalog lists 107 variants for this paper where the paper keeps 90, so it is no
+  stand-in.
+- **Parkinson's, an upgrade to tier A** for the 11 spots FinnGen agrees with at P < 0.05 waits on one fact: whether the Finnish patients
+  in Nalls 2019 are in FinnGen too.
 - **Brain structure: PMID 39433889** (Nature Genetics 2024), volumes of the whole head and nine deep structures in 74,898
   Europeans, 254 independent signals. The article is cached; the lead tables are in its workbook. On 2026-12-25 Springer's
   whole site answered 503, Europe PMC would not serve the file and PMC asked for a reCAPTCHA. Try
@@ -25,6 +18,12 @@ The curator's order of work for this module, and why that order.
   rather than quoting a number from a study this module does not cite.
 
 ## Done
+
+- **The Parkinson's section is written, 38 rows** (2026-12-25), from Nalls 2019's Table 1 (corpus/pmid-31701892.md), all tier B with
+  `proxy_cases`. rs6658353 (C/G at 0.50) carries `strand_unconfirmed`. FinnGen R12's full file was read at each spot
+  (corpus/db-finngen-r12.md): 32 of 36 point the same way, 11 of them at P < 0.05; rs2042477, rs55961674, rs11950533 and rs2904880 point the
+  other way, none of them near significance; rs11578699 and rs3742785 have no record. FinnGen's web service leaves weak results
+  out, so the full file is the source. The module's README does not have the section yet: that file is the module seat's.
 
 - **The epilepsy section is written, 24 rows**, four for epilepsy of any kind and twenty for generalised
   epilepsy. Thirteen are tier A and eleven tier B.

@@ -29,7 +29,7 @@ genotypes:
   phenotype: 'Bad cholesterol: 0 T copies'
   conclusion: At this spot near the VN1R1 gene you carry two copies of the C version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher LDL cholesterol,
-    the "bad" cholesterol (+0.0577 standard deviations per T copy). The T version was on about under 1 % of chromosomes
+    the "bad" cholesterol (+0.0577 standard deviations per T copy). The T version was on under 1 % of chromosomes
     in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.
     A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: C/T
@@ -38,7 +38,7 @@ genotypes:
   conclusion: At this spot near the VN1R1 gene you carry one copy of the T version and one of the C version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went
     with higher LDL cholesterol, the "bad" cholesterol (+0.0577 standard deviations per T copy). The T version
-    was on about under 1 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and
+    was on under 1 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and
     the many other spots count together. A routine blood test shows your actual level, and that number, not this result, is
     what a doctor acts on.
 - genotype: T/T
@@ -46,7 +46,7 @@ genotypes:
   phenotype: 'More bad cholesterol: 2 T'
   conclusion: At this spot near the VN1R1 gene you carry two copies of the T version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher LDL cholesterol,
-    the "bad" cholesterol (+0.0577 standard deviations per T copy). The T version was on about under 1 % of chromosomes
+    the "bad" cholesterol (+0.0577 standard deviations per T copy). The T version was on under 1 % of chromosomes
     in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.
     A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 studies:
@@ -54,7 +54,7 @@ studies:
   quote: q1067
   role: anchor
   trait: ldl
-  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  population: 1,378,850 people of European, East Asian, African, Hispanic and South Asian ancestry
   ancestry:
   - EUR
   - EAS

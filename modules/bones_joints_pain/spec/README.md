@@ -1,4 +1,4 @@
-# Bones, joints and pain, version 0.1.1
+# Bones, joints and pain, version 0.1.2
 
 A module about painful joints, long-lasting back pain, migraine, a squeezed nerve at the wrist, broken bones and
 fingers that curl into the palm. Each row says which version of a DNA spot went, on average, with higher or
@@ -113,6 +113,17 @@ The hip and knee figures come from one twin study of 992 women whose joints were
 estimates of everything inherited, not the share these spots explain, and the two kinds of figure are not
 comparable with each other.
 
+## What changed in 0.1.2
+
+- **Thirty-one results that your file cannot settle are no longer marked as raising or lowering anything.** The two letters at
+  these spots mirror each other on the two strands of DNA. For two of the same letter the headline already read "cannot be
+  matched", but the result beside it still carried a direction. Now neither does.
+- **The study details are whole again.** In 0.1.1 some words were cut short, such as "87ts" for "87 datasets".
+- The texts on pain in several places now say how large an effect is in plainer words: about a twentieth of a painful place per
+  copy for the largest one.
+- The study details for one hip fracture spot, rs4142680, now say that three biobanks could read it.
+- No spot was added or removed, and no study's figure changed.
+
 ## What changed in 0.1.1
 
 **Three spots gave some people the wrong result, and are corrected.** They are rs5800113 (forearm fracture), and rs9340850
@@ -124,8 +135,7 @@ Thirty-two headlines now say that their odds are per copy, as the others already
 Each heritability figure now comes with a few words instead of its whole source, so the report can show it as a bar.
 The sourcing is kept in full in the section for anyone checking the module's work.
 Each section's description now opens with a full sentence saying what the condition is.
-Most study details now say in plain words how the study was done. In some of them, mostly for osteoarthritis and carpal tunnel
-syndrome, a word is cut short ("87ts" stands for "87 datasets"). No result is affected, and the next version corrects them.
+Most study details now say in plain words how the study was done.
 The descriptions of the back pain, forearm and hip sections now give the right numbers of people studied.
 The result for one hip fracture spot, rs4142680, now says that its figure is odds.
 The other spots show the same results as in 0.1.0.

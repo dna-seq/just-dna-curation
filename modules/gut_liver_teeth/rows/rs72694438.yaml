@@ -108,12 +108,13 @@ studies:
   effect_size: 0.028
   effect_measure: beta
   effect_unit: >-
-    standard deviations of DMFS (decayed, missing and filled tooth surfaces, transformed residuals) per copy of the
-    effect allele; linear regression, additive model
+    A step in the usual spread between people, in how many tooth surfaces are decayed, missing or filled, per copy
+    of the effect allele
   study_design: gwas_meta_analysis
   analysis_note: "linear regression, additive model, meta-analysis of the GLIDE studies (DMFS alone); Supplementary Data 3"
   statistical_test: >-
-    Linear regression, additive model, meta-analysis of the GLIDE studies (DMFS alone)
+    Each copy of the letter tested against how many tooth surfaces were decayed, missing or filled, in each study,
+    and the results pooled
   sample_size: 26792
   sample_unit: individuals
   curator: claude-opus-5-5

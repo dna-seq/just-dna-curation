@@ -7,6 +7,22 @@
 - **`curate check rows` refuses a headline that contradicts its own result**: "Lower odds" on a result marked risk, or
   "Higher odds" on one marked protective. It also refuses a multiple in the headline of a row whose `effect_size` is empty.
   The review of coronary 2.4.6 found both; production had shown the first at rs964184 and rs1746048 since 2.4.2.
+- statin_response: the section "LDL lowering on a statin, research findings" is now "How far a statin lowers bad cholesterol: research
+  results, not for choosing a dose".
+- lactose_tolerance: P values left the reader's text at four spots; they stay in the study lines.
+- lipidmetabolism, after the review of 3.0.10: where the raising version is the common one, a row now counts the rarer, lowering version.
+  One copy was marked as a risk although it means a lower level than most people have. 133 rows, 20 of them named by the review. Two
+  lipoprotein(a) texts named the common letter as the rare one. Study cells give each spot's own number of people.
+- brain_ageing: a section on Parkinson's disease, 38 rows, the new signals of Nalls 2019's Table 1. All are tier B: the paper confirms none
+  in a separate group. Each reader's text says that the study counts people with a close relative who has the disease, and what
+  FinnGen shows at the spot: 32 the same way, 11 of them clearly, 4 too weak to point either way, 2 without a record.
+- heart_vessels, the first review of 0.1.0: the 31 spots for the gap between the two numbers say "Pressure gap" and "a gap … wider" or
+  "narrower", never a pulse or a reading. Nine spots name the second number the study links them to, and two say that the study's groups
+  differed on the size. Each study cell gives the number of people at its own spot, 566,609 to 1,026,530, where all said 1,028,980.
+- gut_liver_teeth, the review of 0.3.6: the 82 spots of liver fat estimated from blood tests no longer claim a figure per copy, since the
+  paper never says how two copies compare with one, and their headlines give direction and copies. "EoE" is "eosinophilic oesophagitis".
+  At 30 mirror-letter spots two of the same letter cannot be matched and one of each reads as one copy; three of them are new
+  (rs11601860, rs12419634, rs2912053: gnomAD puts them between 0.4 and 0.6). The study cells name no software and no statistics term.
 - **Words cut in half by the sweep of 2026-12-25 are whole again** in the study cells of bones_joints_pain (382 cells), gut_liver_teeth (15),
   big_five_personality_snps, coronary and thrombophilia: "87ts" is "87 datasets" once more. The sweep (e82043b3, d96a235e, 25de70a8) took
   "table" and "data" out of the middle of other words. Every cell it touched was compared with its earlier text.
@@ -52,6 +68,17 @@
 - eyes_ears and thrombophilia: P values are out of every result text, 1,929 texts in 643 rows and 465 in 161, and stay in the
   study details. The 23 values that stood nowhere else, 21 read from the GWAS Catalog and two tests of whether a study's groups
   agree, moved into the curator's analysis notes, which no report prints.
+- statin_response 0.3.3 on the polygon (digest 5cf86eb0091c): the cholesterol section has a name a reader can follow.
+- lipidmetabolism 3.0.11 on the polygon (digest 7204a19addbc): one copy of a rarer, lowering version is no longer marked as higher risk,
+  at 133 spots, and the section texts say what a mark and a standard deviation mean.
+- heart_vessels 0.1.1 on the polygon (digest 3ccbb32a50b3), with its first review taken.
+- gut_liver_teeth 0.3.7 on the polygon (digest 82f364470eb8), with the review of 0.3.6 taken.
+- lipidmetabolism, the review of 3.0.10: the bad cholesterol score names its Hispanic training group, and the three score notes are in plain
+  words and say how much each score explains. The module stays held for its rows.
+- skin_looks 0.4.8 on the polygon (digest bfc1679fb854): seven study details that had a word missing are whole again.
+- Four versions on the polygon with the cut words repaired: coronary 2.4.8 (digest 10c74173ff1d), thrombophilia 3.0.6 (6367fef28d94),
+  bones_joints_pain 0.1.2 (49045c52b27e), where 31 mirror-letter results also lose the direction they still carried, and
+  big_five_personality_snps 3.2.12 (3b2462490299): headlines in direction and copies, 67 mirror-letter spots cannot be matched.
 - vo2max 3.0.5 on the polygon (digest 462deb4d8292): headlines give direction and copies without a raw figure, one mirror-letter spot cannot be matched, no P value in a text.
 - coronary 2.4.7 on the polygon (digest ca17c401b13e): at rs964184, rs1746048, rs2943634 and rs599839 the headline and the result agree, where production has contradicted itself since 2.4.2; rs1333049 cannot be matched for two of the same letter; no P value in a text.
 - sleep_rhythm_quirks 1.0.12 on the polygon (digest ff4f7526a869): at 21 spots whose two versions are mirror letters, two of the same letter read "cannot be matched" in the headline too, where production 1.0.11 still counts copies there. Nothing else changes.

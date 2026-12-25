@@ -19,8 +19,8 @@ effect:
   effect_size: 0.1
   effect_measure: beta
   effect_unit: >-
-    standard deviations of radiographic dental development (Demirjian method; standardised residuals adjusted for
-    age, sex and 20 principal components) for the effect allele; the dosage model is not stated
+    A step in the usual spread between children, in how far the teeth have developed on an X-ray, for the effect
+    allele; the dosage model is not stated
   effect_model: unknown
   oriented_from: T
   direction: higher
@@ -81,8 +81,8 @@ studies:
   effect_size: -0.1
   effect_measure: beta
   effect_unit: >-
-    standard deviations of radiographic dental development (Demirjian method; standardised residuals adjusted for
-    age, sex and 20 principal components) for the effect allele; the dosage model is not stated
+    A step in the usual spread between children, in how far the teeth have developed on an X-ray, for the effect
+    allele; the dosage model is not stated
   study_design: gwas
   analysis_note: "linear regression on standardised residuals (mach2qtl); the Table"
   statistical_test: >-

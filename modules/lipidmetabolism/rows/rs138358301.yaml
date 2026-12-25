@@ -30,7 +30,7 @@ genotypes:
   phenotype: 'Blood fat: 0 G copies'
   conclusion: At this spot near the SLC25A30 gene you carry two copies of the A version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher triglycerides,
-    a blood fat (+0.0686 standard deviations per G copy). The G version was on about under 1 % of chromosomes
+    a blood fat (+0.0686 standard deviations per G copy). The G version was on under 1 % of chromosomes
     in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.
     A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: A/G
@@ -38,8 +38,7 @@ genotypes:
   phenotype: 'More blood fat: 1 G'
   conclusion: At this spot near the SLC25A30 gene you carry one copy of the G version and one of the A version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went
-    with higher triglycerides, a blood fat (+0.0686 standard deviations per G copy). The G version was on about
-    under 1 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
+    with higher triglycerides, a blood fat (+0.0686 standard deviations per G copy). The G version was on under 1 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
     spots count together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
     acts on.
 - genotype: G/G
@@ -47,7 +46,7 @@ genotypes:
   phenotype: 'More blood fat: 2 G'
   conclusion: At this spot near the SLC25A30 gene you carry two copies of the G version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher triglycerides,
-    a blood fat (+0.0686 standard deviations per G copy). The G version was on about under 1 % of chromosomes
+    a blood fat (+0.0686 standard deviations per G copy). The G version was on under 1 % of chromosomes
     in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.
     A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 studies:
@@ -55,7 +54,7 @@ studies:
   quote: q792
   role: anchor
   trait: triglycerides
-  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  population: 1,331,150 people of European, East Asian, African, Hispanic and South Asian ancestry
   ancestry:
   - EUR
   - EAS

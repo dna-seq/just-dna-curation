@@ -3,23 +3,24 @@ gene: VLDLR
 group: ldl_index
 trait: ldl
 verdict: re-tiered
-verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q567): LDL -0.0354 SD per copy of G, genome-wide significant.
-  No replication independent of Graham 2021 was read (its cohorts include the Million Veteran Program, deCODE and UK Biobank):
-  B.'
+verdict_reason: >-
+  Graham 2021 Supplementary Table 5 (pmid-34887591#q567): LDL -0.0354 SD per copy of G, genome-wide significant.
+  No replication independent of Graham 2021 was read (its cohorts include the Million Veteran Program, deCODE and
+  UK Biobank): B. Counted for G, the rarer version, which goes with the lower level: the raising version A is the
+  usual one, and most people carry two copies of it (review of 3.0.10, 2026-12-25).
 tier:
   value: B
   cites:
   - pmid-34887591#q567
   previous_tier: A
 effect:
-  effect_allele: A
-  effect_size: 0.0354
+  effect_allele: G
+  effect_size: -0.0354
   effect_measure: beta
   effect_unit: >-
     standard deviations of the adjusted lipid level, per copy of the effect allele
   effect_model: per_allele
-  oriented_from: G
-  direction: higher
+  direction: lower
   weight_scale: none
   cites:
   - pmid-34887591#q567
@@ -27,36 +28,44 @@ effect:
   - pmid-34887591#q4
 genotypes:
 - genotype: G/G
-  state: neutral
-  phenotype: 'Bad cholesterol: 0 A copies'
-  conclusion: At this spot near the VLDLR gene you carry two copies of the G version. In the largest study of blood fats (Graham
-    2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with higher LDL cholesterol,
-    the "bad" cholesterol (+0.0354 standard deviations per A copy). The A version was on about 91 % of chromosomes
-    in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.
-    A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+  state: protective
+  phenotype: 'Less bad cholesterol: 2 G'
+  conclusion: >-
+    At this spot near the VLDLR gene you carry two copies of the G version. In the largest study of blood fats
+    (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with lower
+    LDL cholesterol, the "bad" cholesterol (-0.0354 standard deviations per G copy). The G version was on about 9
+    % of chromosomes in that study. Most people carry two copies of A; two copies of G are uncommon and go with a
+    lower level. One spot moves the level only a little; food, weight, medicines and the many other spots count
+    together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
+    acts on.
 - genotype: A/G
-  state: risk
-  phenotype: 'More bad cholesterol: 1 A'
-  conclusion: At this spot near the VLDLR gene you carry one copy of the A version and one of the G version. In the largest
-    study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the A version went
-    with higher LDL cholesterol, the "bad" cholesterol (+0.0354 standard deviations per A copy). The A version
-    was on about 91 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the
-    many other spots count together. A routine blood test shows your actual level, and that number, not this result, is what
-    a doctor acts on.
+  state: protective
+  phenotype: 'Less bad cholesterol: 1 G'
+  conclusion: >-
+    At this spot near the VLDLR gene you carry one copy of the A version and one of the G version. In the largest
+    study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G
+    version went with lower LDL cholesterol, the "bad" cholesterol (-0.0354 standard deviations per G copy). The G
+    version was on about 9 % of chromosomes in that study. Most people carry two copies of A; one copy of G is
+    less common and goes with a lower level. One spot moves the level only a little; food, weight, medicines and
+    the many other spots count together. A routine blood test shows your actual level, and that number, not this
+    result, is what a doctor acts on.
 - genotype: A/A
-  state: risk
-  phenotype: 'More bad cholesterol: 2 A'
-  conclusion: At this spot near the VLDLR gene you carry two copies of the A version. In the largest study of blood fats (Graham
-    2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with higher LDL cholesterol,
-    the "bad" cholesterol (+0.0354 standard deviations per A copy). The A version was on about 91 % of chromosomes
-    in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.
-    A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+  state: neutral
+  phenotype: 'Bad cholesterol: 0 G copies'
+  conclusion: >-
+    At this spot near the VLDLR gene you carry two copies of the A version. In the largest study of blood fats
+    (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with lower
+    LDL cholesterol, the "bad" cholesterol (-0.0354 standard deviations per G copy). The G version was on about 9
+    % of chromosomes in that study. Most people carry two copies of A, so yours is the usual result and not a
+    warning. One spot moves the level only a little; food, weight, medicines and the many other spots count
+    together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
+    acts on.
 studies:
 - note: pmid-34887591
   quote: q567
   role: anchor
   trait: ldl
-  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  population: 1,480,040 people of European, East Asian, African, Hispanic and South Asian ancestry
   ancestry:
   - EUR
   - EAS

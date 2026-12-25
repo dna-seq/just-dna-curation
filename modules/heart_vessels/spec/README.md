@@ -1,4 +1,4 @@
-# Heart and vessels, version 0.1.0
+# Heart and vessels, version 0.1.1
 
 A module about blood pressure: the upper number of a reading, the lower number, and the gap between them. Each row
 says which version of a DNA spot went, on average, with a slightly higher or lower reading among the participants of
@@ -8,7 +8,7 @@ module tells a person what their blood pressure is or will be. Not a diagnosis. 
 where they stand in a minute, and weight, salt, alcohol and exercise move blood pressure far more than any spot
 listed here.
 
-This is the module's first release, and it reports blood pressure only. Its plan also covers heart rhythm, the heart
+This module reports blood pressure only for now. Its plan also covers heart rhythm, the heart
 muscle and its valves, and the blood vessels; those sections wait for their studies to be read, and will arrive in
 later versions.
 
@@ -22,7 +22,7 @@ per entry.
 
 - **Blood pressure: the upper number:** the higher of the two numbers in a reading, the pressure in the arteries
   while the heart squeezes. The rows come from a study of up to 1,028,980 people of European ancestry, which found
-  113 places in the DNA not reported before; 40 of them are listed here, where this number is the one they move most.
+  113 places in the DNA not reported before; 40 of them are listed here, where this number is the one they are most clearly linked to.
 - **Blood pressure: the lower number:** the lower of the two numbers, the pressure between beats while the heart
   rests. From the same study; 42 of its new places are listed here.
 - **Blood pressure: the gap between the two numbers:** the upper number minus the lower one. A wider gap usually
@@ -30,7 +30,7 @@ per entry.
 
 The study ran no separate replication of its own, so every row rests on that one study, and the module grades all
 of them as single-study findings. A spot that also moves one of the other two numbers is listed once, under the number
-it moves most, and its row says which other number it touches.
+it is most clearly linked to, and its row says which other number it touches.
 
 ## How heritable is it
 
@@ -49,6 +49,15 @@ that exact measure: it never means that no DNA spots were found.
 The two figures are twin estimates of everything inherited, not the share these spots explain. The 113 spots of this module
 each move a reading by so little that together they still explain only a small part of it.
 
+## What changed in 0.1.1
+
+- **The rows on the gap between the two numbers now say that it is a gap.** Their headlines read "Pressure gap", and the texts
+  say "wider" or "narrower". Before, they said "pulse pressure" and "a reading higher", which could be taken for something else.
+- Nine spots that the study also links to a second number now name it in their text.
+- At two spots, rs12134085 and rs56312513, the groups in the study agreed on the direction and not on the size. The text says so.
+- The study details give the number of people read at each spot, not only the largest number in the study.
+- No spot was added or removed, and no study's figure changed.
+
 ## What changed in 0.1.0
 
 The first release: 113 places in the DNA, in three sections, from one study, and two small polygenic scores, one for each
@@ -59,6 +68,10 @@ It is for research only: a cuff measures the pressure itself.
 |---|---|---:|---|
 | The upper number | PGS003075 (Ma 2022) | 16,283 | 23,072 people of European ancestry |
 | The lower number | PGS002895 (Ma 2022) | 15,687 | 23,074 people of European ancestry |
+
+**Both scores are weak.** Each explains about 2 % of the differences between people in its number (PGS Catalog), so most of
+what moves a reading lies outside it. Both were built in UK Biobank, then adjusted in a hospital group in Michigan and tested in
+the same number of people there. If those were the same people, the scores may do less well elsewhere.
 
 A score is shown only when at least half of its spots can be read. Both were built and tested in people of European
 ancestry only, so they say less about anyone else. The gap between the two numbers has no score here.

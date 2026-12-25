@@ -26,6 +26,9 @@ traits:
   # on 2026-12-24.
   epilepsy: MONDO_0005027
   generalised_epilepsy: MONDO_0100574
+  # Parkinson's disease, for its section. The study pools people who have it with people whose first-degree
+  # relative has it, and every row says so. Term checked current on 2026-12-25.
+  parkinsons_disease: MONDO_0005180
 
 tiers:
   - name: A
@@ -93,6 +96,11 @@ groups:
     source: >-
       the International League Against Epilepsy consortium's 2023 meta-analysis (PMID 37653029), Table 1, its
       generalised-epilepsy leads, with the odds ratio read from FinnGen's public results (db-finngen-r12)
+  parkinsons_lead:
+    method: gwas-lead
+    category: "Parkinson's disease: common spots"
+    source: >-
+      Nalls 2019 (PMID 31701892), Table 1, its 38 new signals; the other 52 wait for Supplementary Table S2
   # APOE is read by a separate module, antonkulaga/apoe_epsilon, because the type needs two spots rather than
   # one and a single-spot row would have to hedge both ways. The reader is told here that it exists, that it is
   # the strongest common inherited factor known for dementia, and where it is read, so that a section without it
@@ -107,7 +115,7 @@ weight_scales:
   none:
     compute: none
     groups: [dementia_lead, stroke_lead, stroke_large_artery_lead, stroke_cardioembolic_lead,
-             stroke_small_vessel_lead, epilepsy_lead, generalised_epilepsy_lead]
+             stroke_small_vessel_lead, epilepsy_lead, generalised_epilepsy_lead, parkinsons_lead]
 
 significance:
   significant: 5.0e-8
@@ -119,9 +127,16 @@ flags:
   - eur_only_evidence
   - single_study
   - strand_unconfirmed
-  - proxy_cases          # the study counted people whose parent had the condition as cases
+  - proxy_cases          # the study counted people whose parent or other close relative had the condition as cases
 
-heritability: []
+heritability:
+  - trait: "Parkinson's disease"
+    kind: snp
+    value: "0.22"
+    cites: ["pmid-31701892#q6"]
+    groups: [parkinsons_lead]
+    short: "Parkinson's, from common spots"
+    note: "between 18 % and 26 % of what makes people differ in their tendency to the disease, in patients examined by a clinician; what common spots explain together, not the 38 in this section"
 
 heritability_unknown:
   dementia_lead: >-

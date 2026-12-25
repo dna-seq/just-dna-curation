@@ -315,3 +315,19 @@ mood_mind_habits:
   it. New: HPS3 cocoa brown in French Bulldogs, with a two-copy dog in the NHGRI 722g set. **When a residue does not fit, place
   the paper's own GenBank sequence instead of counting codons on a newer gene model.**
   Grey: 39209879 (full text held) has the copied piece's ends in its supplement; the publisher answered 503 on 2026-12-25.
+- 2026-12-25, sheep table `scout/leads/rm48-sheep-candidates.tsv` (37, ARS-UI_Ramb_v3.0). Seen in public sheep: BMPR1B FecB, TBXT,
+  MC1R M73K and D121N, PRNP 154 and 171, HOXD1. Five BMP15 and GDF9 residues are from memory (FecXI, FecXH, FecXG, FecXB, FecGH):
+  codon and base match, no held text prints them. Next: chicken, then pig.
+- Two lookup faults that read as "not there", both caught by FecB, seen by hand first: a wrapper dropped the first record, and
+  threads shared one file handle. **Run a known positive through any new lookup before believing an absence.** The EBI server
+  answers slowly: fetch each block once, two connections.
+- 2026-12-25, grey horse: the copied piece is placed at 25:6625296-6629873 by the paper's own clue (TCTCAG at both ends); the
+  supplement still answers 503, so it stays derived.
+- 2026-12-25, chicken table `scout/leads/rm48-chicken-candidates.tsv` (24, GRCg7b). **The assembly is a white broiler and carries
+  the changed version** of PMEL dominant white, MC1R E92K and M71T, SLC45A2 L347M, CDKN2A R10C and TSHR G558R: those rows are written
+  from it outward. Hens have one Z. The 96 Bangladeshi birds' file holds single-letter changes on ordinary chromosomes only.
+- 2026-12-25, pig table `scout/leads/rm48-pig-candidates.tsv` (23, Sscrofa11.1). **The reference pig carries the changed version** of
+  RYR1 (malignant hyperthermia), IGF2, NR6A1, FUT1 and MC1R A243T: 225 of 234 pigs have two copies of the healthy RYR1 letter.
+- PRJEB83454 (2,764 pigs) lists common changes only, so its silence is unknown, never an absence. **Before reading an absence,
+  look at the rarest change a file lists.** EBI answers 403 to seven connections at once and serves one: keep to one.
+- Sheep, chicken and pig are done as first rounds. Next: goat and rabbit, unless Anton chooses otherwise.

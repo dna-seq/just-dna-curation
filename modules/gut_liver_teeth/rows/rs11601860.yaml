@@ -4,11 +4,13 @@ group: pbc_lead
 trait: pbc
 verdict: added
 verdict_reason: >-
-  The European lead of Cordell 2021 at 11q13.1 for primary biliary cholangitis, Supplementary Table 1 (pmid-34033851#q27):
-  A1 T against A, Beta -0.146003 (lnOR), P 1.45101708426409e-10, five European panels, 8,021 cases and 16,489 controls (pmid-34033851#q4);
-  OR exp(-0.146003) = 0.864 per copy (pmid-34033851#q1). Asian panels, same variant: not tested: tier B. Frequency: 1000 Genomes
-  Europeans, Ensembl's record. No weight. Gene: the paper's most plausible candidate gene, a label; first reported by Mells
-  et al (2011).
+  The European lead of Cordell 2021 at 11q13.1 for primary biliary cholangitis, Supplementary Table 1
+  (pmid-34033851#q27): A1 T against A, Beta -0.146003 (lnOR), P 1.45101708426409e-10, five European panels, 8,021
+  cases and 16,489 controls (pmid-34033851#q4); OR exp(-0.146003) = 0.864 per copy (pmid-34033851#q1). Asian
+  panels, same variant: not tested: tier B. Frequency: 1000 Genomes Europeans, Ensembl's record. No weight. Gene:
+  the paper's most plausible candidate gene, a label; first reported by Mells et al (2011). The two letters mirror
+  each other on the strands of DNA, at a frequency of 0.37 in 1000 Genomes and 0.48 in gnomAD (Europeans), so the
+  row carries strand_unconfirmed.
 tier:
   value: B
   cites:
@@ -18,7 +20,7 @@ effect:
   effect_size: 0.86
   effect_measure: OR
   effect_unit: >-
-    odds ratio of primary biliary cholangitis per copy of the effect allele; additive logistic regression
+    odds ratio of primary biliary cholangitis per copy of the effect allele
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -28,41 +30,50 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Biliary cholangitis odds: 2 T (×0.86/copy)'
+  phenotype: 'Biliary cholangitis: cannot be matched'
   conclusion: >-
-    At this spot near the CCDC88B gene you carry two copies of the T version. Primary biliary cholangitis
-    (PBC) is a rare, slowly progressing liver disease in which the immune system damages the small bile ducts;
-    most people with it are women over 40. In a study of 8,021 people with it and 16,489 without, of European
-    ancestry, each copy of the T version went with 0.86 times the odds of PBC; above 1 means higher odds,
-    below 1 lower. It has not been tested at this variant in a separate group of people, so it is less
-    certain. Earlier studies had already linked this spot to PBC. The T version is the less common one in
-    Europeans, on about 37 % of chromosomes. PBC is rare, so even higher odds leave most carriers without it.
-    This is not a diagnosis: a routine liver blood test (alkaline phosphatase) and an antibody test find it.
+    At this spot near the CCDC88B gene your genome file shows T/T. The two versions here are mirror letters on the
+    two strands of DNA, and both are common, so which of them the study counted cannot be matched to your file
+    with certainty. This result therefore says nothing about your own odds. What follows is the study's result,
+    for reference only. Primary biliary cholangitis (PBC) is a rare, slowly progressing liver disease in which the
+    immune system damages the small bile ducts; most people with it are women over 40. In a study of 8,021 people
+    with it and 16,489 without, of European ancestry, each copy of the T version went with 0.86 times the odds of
+    PBC; above 1 means higher odds, below 1 lower. It has not been tested at this variant in a separate group of
+    people, so it is less certain. Earlier studies had already linked this spot to PBC. The T version is the less
+    common one in Europeans, on about 37 % of chromosomes. PBC is rare, so even higher odds leave most carriers
+    without it. This is not a diagnosis: a routine liver blood test (alkaline phosphatase) and an antibody test
+    find it.
 - genotype: A/T
   state: neutral
-  phenotype: 'Biliary cholangitis odds: 1 T (×0.86/copy)'
+  phenotype: 'Lower biliary-cholangitis odds: 1 T (×0.86/copy)'
   conclusion: >-
-    At this spot near the CCDC88B gene you carry one copy of the T version and one of the A version. Primary
-    biliary cholangitis (PBC) is a rare, slowly progressing liver disease in which the immune system damages
-    the small bile ducts; most people with it are women over 40. In a study of 8,021 people with it and 16,489
-    without, of European ancestry, each copy of the T version went with 0.86 times the odds of PBC; above 1
-    means higher odds, below 1 lower. It has not been tested at this variant in a separate group of people, so
-    it is less certain. Earlier studies had already linked this spot to PBC. The T version is the less common
-    one in Europeans, on about 37 % of chromosomes. PBC is rare, so even higher odds leave most carriers
-    without it. This is not a diagnosis: a routine liver blood test (alkaline phosphatase) and an antibody
-    test find it.
-- genotype: A/A
-  state: neutral
-  phenotype: 'Biliary cholangitis odds: 0 T copies'
-  conclusion: >-
-    At this spot near the CCDC88B gene you carry two copies of the A version. Primary biliary cholangitis
+    At this spot near the CCDC88B gene your genome file shows A/T. The two versions here are mirror letters on the
+    two strands of DNA, so files can show either letter for the same version. You have one of each, so you carry
+    one copy of the version the study counted, whichever way your file is written. Primary biliary cholangitis
     (PBC) is a rare, slowly progressing liver disease in which the immune system damages the small bile ducts;
     most people with it are women over 40. In a study of 8,021 people with it and 16,489 without, of European
-    ancestry, each copy of the T version went with 0.86 times the odds of PBC; above 1 means higher odds,
-    below 1 lower. It has not been tested at this variant in a separate group of people, so it is less
-    certain. Earlier studies had already linked this spot to PBC. The T version is the less common one in
-    Europeans, on about 37 % of chromosomes. PBC is rare, so even higher odds leave most carriers without it.
-    This is not a diagnosis: a routine liver blood test (alkaline phosphatase) and an antibody test find it.
+    ancestry, each copy of the T version went with 0.86 times the odds of PBC; above 1 means higher odds, below 1
+    lower. It has not been tested at this variant in a separate group of people, so it is less certain. Earlier
+    studies had already linked this spot to PBC. The T version is the less common one in Europeans, on about 37 %
+    of chromosomes. PBC is rare, so even higher odds leave most carriers without it. This is not a diagnosis: a
+    routine liver blood test (alkaline phosphatase) and an antibody test find it.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Biliary cholangitis: cannot be matched'
+  conclusion: >-
+    At this spot near the CCDC88B gene your genome file shows A/A. The two versions here are mirror letters on the
+    two strands of DNA, and both are common, so which of them the study counted cannot be matched to your file
+    with certainty. This result therefore says nothing about your own odds. What follows is the study's result,
+    for reference only. Primary biliary cholangitis (PBC) is a rare, slowly progressing liver disease in which the
+    immune system damages the small bile ducts; most people with it are women over 40. In a study of 8,021 people
+    with it and 16,489 without, of European ancestry, each copy of the T version went with 0.86 times the odds of
+    PBC; above 1 means higher odds, below 1 lower. It has not been tested at this variant in a separate group of
+    people, so it is less certain. Earlier studies had already linked this spot to PBC. The T version is the less
+    common one in Europeans, on about 37 % of chromosomes. PBC is rare, so even higher odds leave most carriers
+    without it. This is not a diagnosis: a routine liver blood test (alkaline phosphatase) and an antibody test
+    find it.
+flags:
+- token: strand_unconfirmed
 studies:
 - note: pmid-34033851
   quote: q27
@@ -79,11 +90,11 @@ studies:
   effect_size: 0.864
   effect_measure: OR
   effect_unit: >-
-    odds ratio of primary biliary cholangitis per copy of the effect allele; additive logistic regression
+    odds ratio of primary biliary cholangitis per copy of the effect allele
   study_design: gwas_meta_analysis
   analysis_note: "logistic regression per panel (genotype coded 0, 1, 2), fixed-effect meta-analysis; Supplementary Table 1"
   statistical_test: >-
-    Logistic regression per panel (genotype coded 0, 1, 2), fixed-effect meta-analysis
+    Each copy of the letter tested against having the disease in each of five groups, and the results pooled
   sample_size: 24510
   n_cases: 8021
   sample_unit: individuals

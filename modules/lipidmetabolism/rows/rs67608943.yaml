@@ -61,7 +61,7 @@ studies:
   ci: 0.02 to 0.81
   study_design: cohort
   statistical_test: >-
-    carriers of either mutation against non-carriers (abstract)
+    Carriers of either change against people who carry neither
   sample_size: 3363
   sample_unit: individuals
   curator: claude-opus-5-5

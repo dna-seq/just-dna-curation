@@ -21,8 +21,7 @@ effect:
   effect_size: 0.148
   effect_measure: beta
   effect_unit: >-
-    mg/dL of total serum bilirubin per copy of the minor allele; additive model on genotype dosage (PLINK), adjusted
-    for sex and age
+    mg/dL of total serum bilirubin per copy of the minor allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -83,12 +82,11 @@ studies:
   effect_size: 0.148
   effect_measure: beta
   effect_unit: >-
-    mg/dL of total serum bilirubin per copy of the minor allele; additive model on genotype dosage (PLINK), adjusted
-    for sex and age
+    mg/dL of total serum bilirubin per copy of the minor allele
   study_design: gwas
   analysis_note: "linear regression, additive model, adjusted for sex and age (PLINK); Table 2"
   statistical_test: >-
-    Linear regression, additive model, adjusted for sex and age (PLINK)
+    Each copy of the letter tested against blood bilirubin, allowing for sex and age
   sample_size: 430
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -107,7 +105,7 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "linear regression on log bilirubin per cohort, meta-analysis; Table 1"
   statistical_test: >-
-    Linear regression on log bilirubin per cohort, meta-analysis
+    The letter tested against blood bilirubin in each study, and the results pooled
   sample_size: 9464
   sample_unit: individuals
   curator: claude-opus-5-5

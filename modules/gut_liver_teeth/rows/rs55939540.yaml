@@ -17,7 +17,7 @@ effect:
   effect_size: 1.12
   effect_measure: OR
   effect_unit: >-
-    odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
+    odds ratio of gallstone disease per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -72,7 +72,7 @@ studies:
   effect_size: 1.12
   effect_measure: OR
   effect_unit: >-
-    odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
+    odds ratio of gallstone disease per copy of the effect allele
   study_design: gwas_meta_analysis
   analysis_note: "inverse-variance fixed-effects meta-analysis; Table 1"
   statistical_test: >-

@@ -16,7 +16,7 @@ neutral_tiers: [G, E, N]   # no weights: the module's earlier weights summed thr
 groups:
   statin_muscle: {method: literature-review, category: "Muscle symptoms on a statin", source: "CPIC 2022 (PMID 35152405) for SLCO1B1; LILRB5 as research"}
   statin_exposure: {method: literature-review, category: "Statin blood levels", source: "CPIC 2022: ABCG2 for rosuvastatin"}
-  statin_ldl: {method: literature-review, category: "LDL lowering on a statin, research findings", source: "meta-analyses and GWAS of LDL response; no guideline"}
+  statin_ldl: {method: literature-review, category: "How far a statin lowers bad cholesterol: research results, not for choosing a dose", source: "meta-analyses and GWAS of LDL response; no guideline"}
   cyp2c9_fluvastatin: {method: clinical-guideline, category: "Fluvastatin: how quickly your body clears it", source: "the CPIC guideline for SLCO1B1, ABCG2 and CYP2C9 and statins, 2022 (pmid-35152405), Table 4"}
 
 directions: [higher, lower, unknown]

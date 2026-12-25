@@ -30,7 +30,7 @@ genotypes:
   conclusion: At this spot near the SMAD7 gene you carry two copies of the G version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher LDL cholesterol,
     the "bad" cholesterol (+0.0543 standard deviations per C copy). The same version went with higher HDL cholesterol
-    (+0.1529). The C version was on about under 1 % of chromosomes in that study. One spot moves the level only a little;
+    (+0.1529). The C version was on under 1 % of chromosomes in that study. One spot moves the level only a little;
     food, weight, medicines and the many other spots count together. A routine blood test shows your actual level, and that
     number, not this result, is what a doctor acts on.
 - genotype: C/G
@@ -39,7 +39,7 @@ genotypes:
   conclusion: At this spot near the SMAD7 gene you carry one copy of the C version and one of the G version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went
     with higher LDL cholesterol, the "bad" cholesterol (+0.0543 standard deviations per C copy). The same version
-    went with higher HDL cholesterol (+0.1529). The C version was on about under 1 % of chromosomes in that study. One spot
+    went with higher HDL cholesterol (+0.1529). The C version was on under 1 % of chromosomes in that study. One spot
     moves the level only a little; food, weight, medicines and the many other spots count together. A routine blood test shows
     your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: C/C
@@ -48,7 +48,7 @@ genotypes:
   conclusion: At this spot near the SMAD7 gene you carry two copies of the C version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher LDL cholesterol,
     the "bad" cholesterol (+0.0543 standard deviations per C copy). The same version went with higher HDL cholesterol
-    (+0.1529). The C version was on about under 1 % of chromosomes in that study. One spot moves the level only a little;
+    (+0.1529). The C version was on under 1 % of chromosomes in that study. One spot moves the level only a little;
     food, weight, medicines and the many other spots count together. A routine blood test shows your actual level, and that
     number, not this result, is what a doctor acts on.
 studies:
@@ -56,7 +56,7 @@ studies:
   quote: q989
   role: anchor
   trait: ldl
-  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  population: 1,361,110 people of European, East Asian, African, Hispanic and South Asian ancestry
   ancestry:
   - EUR
   - EAS
@@ -81,7 +81,7 @@ studies:
   quote: q988
   role: other
   trait: hdl
-  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  population: 1,381,960 people of European, East Asian, African, Hispanic and South Asian ancestry
   ancestry:
   - EUR
   - EAS
