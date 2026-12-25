@@ -1,5 +1,6 @@
 ## 2026-12-25
 
+- bodybuilding 2.0.5 on the polygon (digest 836b854c7b0a): its nine polygenic scores are out. just-prs grades eight Low; the ninth, PGS005315, was only ever tested on heart failure and on stopping a blood pressure drug, never on muscle, so RM53's "HR 1.06" for lean mass is not a lean mass figure. The curator's plain-language study cells ride along.
 - The dog and cat test files have public raw reads (E419: SRR34539791; FcatDNA1: ERR14064517), found while answering
   just-pipelines on which genomes to realign; RM48 carries the accessions.
 - lipidmetabolism 3.0.10 rebuilt on the polygon (digest d8e4582c2a88): three small polygenic scores from RM53's list, PGS002955 (good cholesterol), PGS000115 (bad cholesterol) and PGS003150 (blood fats). Its README entry is rewritten from a row-by-row diff against 3.0.7: it had said no result changed, where 1,658 results now say they raise a level and PCSK9 rs11591147 is told from its protective version.

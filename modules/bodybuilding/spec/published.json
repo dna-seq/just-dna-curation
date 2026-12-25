@@ -63,5 +63,17 @@
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-21T01:50:46+00:00",
     "source_commit": "ef25abdc"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/bodybuilding@2.0.5",
+    "namespace": "test-just-dna-curation",
+    "name": "bodybuilding",
+    "version": "2.0.5",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:836b854c7b0a02fbc480aa1a63f9b8c507edd5d03f91de515a945afe203cd0af",
+    "content_signature": "sha256:30a453fd282b917a17c98da973e4ff285b20b1a510f557a1f7ece8f2d93c151b",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-25T02:06:58+00:00"
   }
 ]
