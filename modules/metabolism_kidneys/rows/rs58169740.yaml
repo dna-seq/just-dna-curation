@@ -111,8 +111,7 @@ studies:
   effect_size: 1.07
   effect_measure: OR
   effect_unit: >-
-    odds ratio for the T version against G, with a 95 per cent confidence interval of 1.05–1.1; the dosage model
-    is not stated
+    odds ratio for the T version against G; the dosage model is not stated
   ci: 1.05–1.1
   analysis_note: "fixed-effect inverse-variance-weighted meta-analysis (METAL, genomic control) of UK Biobank (logistic regression, PLINK) and FinnGen freeze 8; Table 1; the sample size is the analysis's whole, not this variant's own"
   statistical_test: >-

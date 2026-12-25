@@ -111,8 +111,7 @@ studies:
   effect_size: 0.92
   effect_measure: OR
   effect_unit: >-
-    odds ratio for the A version against C, with a 95 per cent confidence interval of 0.89–0.94; the dosage model
-    is not stated
+    odds ratio for the A version against C; the dosage model is not stated
   ci: 0.89–0.94
   analysis_note: "fixed-effect inverse-variance-weighted meta-analysis (METAL, genomic control) of UK Biobank (logistic regression, PLINK) and FinnGen freeze 8; Table 1; the sample size is the analysis's whole, not this variant's own"
   statistical_test: >-
