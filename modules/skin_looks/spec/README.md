@@ -1,9 +1,8 @@
 # Skin and looks, version 0.4.8
 
 A module about how skin, hair and eyes look, and about some common skin conditions. Each row says whether a person's version of a DNA spot went, on
-average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **A
-few eye colour spots (HERC2/OCA2) have large effects; every other effect is small, and no result here predicts a
-person's own colouring.** Not a diagnosis.
+average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **Most
+associations are small. A few spots have stronger links to eye colour or red hair. No single result predicts your colouring.** Not a diagnosis.
 
 Curated in just-dna-curation from `modules/skin_looks/`: what the module reports and what counts as evidence are in
 its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`. Wrinkles come in a later version.
@@ -24,7 +23,8 @@ trait.
 - **Hair colour:** This section is about hair colour, from blonde to black, as reported by about 279,000 people of European ancestry in 23andMe and UK Biobank.
   Hair often darkens with age.
 - **Red hair:** This section is about red hair, as reported by about 300,000 UK Biobank participants of white British ancestry. Most red hair comes
-  from versions of the MC1R gene; the results here say which versions you carry, not whether your hair is red.
+  from versions of the MC1R gene; the results here say which versions you carry, not whether your hair is red. A few rare
+  versions have a strong link: the strongest goes with about 8 times the odds of red hair.
 - **Melanoma:** This section is about melanoma, the most serious kind of skin cancer, which starts in the cells that make skin pigment. The rows come from a
   meta-analysis of about 412,000 people, 36,760 of them with melanoma, mostly of European ancestry. Sunburn, many moles and
   family history matter more than any spot; a doctor checks a changing mole.
@@ -200,7 +200,7 @@ Two European sections join the East Asian skin lightness pilot of 0.1.0: eye col
 | eye colour | Simcoe 2021, PMID 33692100, Table 1 (about 157,000 Europeans, 23andMe) | 49 | 26 | 23 |
 | hair colour | Hysi 2018, PMID 29662168, Table S2 (Europeans) | 105 | 59 | 46 |
 | red hair | Morgan 2018, PMID 30531825 | 12 | | 12 |
-| tanning response | Visconti 2018, PMID 29739929, Table 1 (five European cohorts, 55,382 people) | 17 | | 17 |
+| tanning response | Visconti 2018, PMID 29739929, Table 1 (found in 121,296 UK Biobank participants, tested again in five other European cohorts, 55,382 people) | 17 | | 17 |
 | skin colour (European) | Liu 2015, PMID 25963972, Table 1 | 1 | | 1 |
 | skin lightness (East Asian) | Kim 2024, PMID 38849341, Table 1 (48,433 people) | 15 | | 15 |
 | atopic dermatitis (eczema) | Budu-Aggrey 2023, PMID 37794016 | 81 | 77 | 4 |
@@ -218,7 +218,7 @@ Two European sections join the East Asian skin lightness pilot of 0.1.0: eye col
   the paper reports a combined replication P but no per-variant direction in each cohort.
 - **Skin lightness** is the 0.1.0 pilot, unchanged: East Asian participants only, so it says little to a European
   reader.
-- Three variants sit in two traits (TYR rs1126809 and SLC45A2 rs16891982 shown as eye colour, IRF4 rs12203592 shown as
+- Among the leads of the eye colour and tanning studies, three sit in two traits (TYR rs1126809 and SLC45A2 rs16891982 shown as eye colour, IRF4 rs12203592 shown as
   tanning); each row carries the other trait's study and a `locus_overlap:` flag. The other trait never counts as
   replication.
 

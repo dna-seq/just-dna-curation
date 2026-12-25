@@ -1348,9 +1348,9 @@ the lead publishes on Anton's word. `registry_amend_version` (a logo) is accepte
 | 6 | thrombophilia 3.0.8 (fdc1f0e4c4b9) | on the polygon; 72 headlines and their figures differ from the reviewed 3.0.7, nothing else in the tables | page asked; read it with `short_check/`, then the production ask |
 | 7 | statin_response 0.3.4 (4828e842b64e) | **cleared by my own short check** (same file); spec in `cleared_specs/statin_response_0.3.4` | its production publish, same kept post. Its README still needs a `- **Tiers.**` item in list form |
 | 8 | brain_ageing 0.1.0 (5965c62156e0) | **HELD** by its second review (`cohort_pages_2100/review_brain/VERDICT.md`): rs60401382's letter A is wrong, 23 spots count a very common version, two epilepsy rows show "Direction: Unknown" (just-dna-lite). README corrected on main | rebuild when the curator's rows land; page; read those points |
-| 9 | metabolism_kidneys 0.1.0 (01523b1139dd) | the model-reviewer is reviewing its page (655103938) | its verdict |
+| 9 | metabolism_kidneys 0.1.0 | the model-reviewer asks for a new urate heading (655104804). Description and introduction are corrected on main; the heading waits for the category in the curator's vocab.yaml, then in two places of the README | rebuild, page |
 | 10 | lipid 3.0.12 | 3.0.11 is **HELD** (`cohort_pages_1630/review_lipid/VERDICT.md`): rs328 and rs6756629 still count the common version. My README and score notes are fixed on main | build when the curator's rows land; add "What changed in 3.0.12" |
-| 10b | skin 0.4.8, gut 0.3.7, heart_vessels 0.1.1 | the model-reviewer took skin (655104496); our substitute is on gut (`cohort_57eb744/review_gut/`) | heart_vessels is next |
+| 10b | skin 0.4.9 | README and description corrected on main after 655104824; the model-reviewer's page checks go on | when it finishes: version, "What changed", build. gut 0.3.7: our substitute is on it. heart_vessels 0.1.1 is next |
 | 11 | Big Five 3.2.13 | README and version written, export run from a61caf23b | copy the tables, enrich with `use=unstated`, close, polygon, page. eyes_ears 0.3.4 still waits for the curator |
 
 Ask every reviewer to compare each headline with its own text over the whole table, by script: that found rs7594645.

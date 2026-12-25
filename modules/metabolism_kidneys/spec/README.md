@@ -2,7 +2,7 @@
 
 A module about two things: the level of urate in the blood, and kidney stones. Urate is a waste product the body makes as it recycles old cells and digests some
 foods, and the kidneys clear most of it. When the level stays high for years, crystals can form in a joint, which is
-gout. Each row says which version of a DNA spot went, on average, with a slightly higher or lower urate level among the
+gout. Many people with a high level never get it. Each row says which version of a DNA spot went, on average, with a slightly higher or lower urate level among the
 participants of one very large study. **Most effects here are tiny.** About half of the spots move the level by roughly
 0.02 mg/dl or less, where a usual level is about 5 mg/dl; twelve move it by 0.1 mg/dl or more, and the largest by about 0.4 mg/dl.
 Nothing in this module tells a person what their urate level is, or whether they will have gout. Not a diagnosis. A
@@ -22,7 +22,8 @@ are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of wo
 ## What each trait is
 
 - **Urate in the blood: the waste product that causes gout when it stays high:** the amount of urate in a blood
-  sample, in milligrams per decilitre (mg/dl). The rows come from a study that pooled 1,029,323 people of several
+  sample, in milligrams per decilitre (mg/dl). A level that stays high raises the chance of gout, and many people with a
+  high level never get it. The rows come from a study that pooled 1,029,323 people of several
   ancestries, most of them European or East Asian, and found 351 places in the DNA; 348 are listed here. The study
   gives each figure for one version of a spot against the other, and does not say how two copies compare with one, so
   no figure here is "per copy". The study did not check its findings again in a separate group of people, so every
