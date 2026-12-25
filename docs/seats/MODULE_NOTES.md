@@ -868,7 +868,7 @@ sweeps (e82043b3, 41c38774) touched many modules' rows after their specs were ex
 re-exported still holds the reviewed text, which is what lets a reviewed build go out unchanged.
 
 **PRS rule (2026-12-25, D45, RM53):** a module carries a polygenic score only from Anton's curated parquets
-(`$HOME/../.cache/just-prs/metadata`, i.e. the just-prs cache: scores.parquet, pgs_quality_scores.parquet,
+(the just-prs metadata cache: scores.parquet, pgs_quality_scores.parquet,
 best_performance.parquet), graded High or Moderate, not excluded, and **under 100,000 variants** (Anton: "I actually
 trust PRS scores with hundred of thousands params little"). RM53's table of 13 is final. Each README prints how many
 variants its score reads. Next builds in order: lipid, skin (4 scores), gut (gallstones), eyes (glaucoma),
