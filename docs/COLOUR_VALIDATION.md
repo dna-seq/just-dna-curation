@@ -263,3 +263,6 @@ their inputs and the published model's places are in order, and stops there on a
 started. A run that stops after that mark is not repeated without a dated line here saying what stopped it and what
 had been seen. The commit named below is the last one that changed `scripts/colour_model` or the leads table of
 `skin_looks`; the fits record the table they were made on, and the read refuses another.
+
+**The commit of the one read** is `9e36cb20f`, named 2026-12-25 before any model was fitted on real people. A later change
+to the scripts or the leads table before the read replaces this line, with its date and reason.
