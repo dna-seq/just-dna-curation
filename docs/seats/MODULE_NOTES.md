@@ -1323,3 +1323,12 @@ texts of brain_ageing say "each copy"; rebuild brain_ageing when the curator com
   the four heritability notes, the introductions and the tier key on it; all else is reviewed. **Then ask for its production publish
   first of all:** 3.0.3 there tells most people they carry no copy of a version they carry twice. Reviews running: cognitive_intelligence
   3.0.2 (`cohort_pages_1820/review_cog/`) and coronary 2.4.9 (`cohort_pages_1630/review_coronary/`).
+- **21:00: cognitive_intelligence 3.0.2 is HELD** (`cohort_pages_1820/review_cog/VERDICT.md`). (1) **rs7594645's two headlines say "lower" where
+  its text and quote say better, and production 3.0.1 has it**; the curator is asked (655087808). (2) just-dna-lite's opening score block
+  reads as a ranking by intelligence (655087826). Mine is done and uncommitted in `modules/cognitive_intelligence/spec/`: both score
+  notes (they had claimed "no better one exists", which is false), the README's tier key and its line on the five spots near APOE.
+  When the curator's row lands: export, enrich with `use=unstated`, close, replace 3.0.2 on the polygon, commit, ask for the page,
+  then ask for its production publish.
+- `module_seat_scripts/headline_vs_text.py` compares headline and text direction in every module. It compares nothing in bones, gut,
+  heart_vessels, lactose, metabolism_kidneys, statin and thrombophilia, whose texts or headlines state no direction it can read: unknown there.
+- The bones 0.1.3 page review runs in `cohort_pages_1630/review_bones/`, coronary 2.4.9 in `review_coronary/`; sleep 1.0.13 is next.
