@@ -20,7 +20,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 12 | metabolism_kidneys | curator | 0.1.0 on the polygon (25 Dec), urate only, 348 variants, its page asked; never in production; the other traits follow |
 | 13 | cancer_risk | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 14 | lipidmetabolism | | 3.0.10 rebuilt on the polygon 24 Dec (bf27f26dc693), never in production, its page held on the template's heritability labels; 3.0.6 in production (just-dna-seq, 20 Dec, 74a67a56: plain section names, no OR), replacing 3.0.4; review passed on both genomes |
-| 15 | thrombophilia | | 3.0.2 in production (20 Dec, just-dna-seq, review passed on both genomes; the first version went out 16 Dec ahead of review on Anton's word); review fixes follow as patches |
+| 15 | thrombophilia | | 3.0.4 in production; 3.0.6 cleared (25 Dec); the production publish waits on Anton, https://github.com/longevity-genie/desk/issues/251 |
 | 16 | vo2max | | 3.0.3 in production with three deletions written backwards (rs770537744, rs765227758, rs769062995); 3.0.5 on the polygon held for them and for three training-gain headlines (25 Dec); 152 variants, weak evidence flagged |
 | 17 | risk_impulsivity_snps | | not assessed: antonkulaga/risk_impulsivity_snps 2.0.4 on the main registry (474 variants); pull, check against the shared standard, re-curate |
 | 18 | longevitymap | | 3.0.1 in production (just-dna-seq, 16 Dec), re-curated; reports on both genomes checked by the model-reviewer 14 Dec; open: the evidence-tier legend |

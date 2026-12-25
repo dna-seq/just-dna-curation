@@ -93,18 +93,25 @@ Three things for whoever builds the next rung (RM47):
 - **The ladder's rungs are now: Europe PMC's archive, the publisher's own host, the browser, a person.** The
   browser rung is still there and still needed for a publisher whose files are not numbered on a static host.
 
-## Where it stands, 2026-12-25, after the 10:30 handoff — start here
+## Where it stands, 2026-12-25, afternoon — start here
 
-- **Waiting on Anton:** the production publish step, https://github.com/longevity-genie/desk/issues/251. It now covers
-  three modules: bones_joints_pain (0.1.1 cleared, 0.1.2 in review), bodybuilding 2.0.6 (cleared) and drug_response 0.1.3
-  (on the polygon, page asked, not reviewed). This replaces "one publish" in the section below.
-- **Board:** posts #7, #8, #9, #21 and #25 and `modules/QUEUE.md` carry today's state (7b1cddb37, c868adc33). `keep` wants the
-  topic a post is kept under: `module status` for `board-p17` to `board-p26`, `module board` for the rest.
-- **brain_ageing:** the reversed row of rs35228710 is corrected (bd44c0d5d); the module seat builds 0.1.0 for the polygon.
-- **Asked of the module seat (654959117):** name drug_response in its human-decisions post, and tell the lead the verdict on
-  bones 0.1.2, which changes post #7.
+- **Waiting on Anton:** production publishes, https://github.com/longevity-genie/desk/issues/251. Cleared: bones_joints_pain
+  0.1.2, bodybuilding 2.0.6, coronary 2.4.8, thrombophilia 3.0.6. The other way is "approve rule 1" on the tooling seat's
+  draft auto-mode rule (chat 654982551); its text covers D32's substitute reviewer and D37's cohort page. Do not publish for
+  the module seat.
+- **Held:** drug_response 0.1.3 until just-dna-lite marks assumed results on the summary, then its page is read again;
+  brain_ageing 0.1.0 for eleven epilepsy rows (654982260: rs2585398 and rs2780103 point against the scan that found them);
+  vo2max 3.0.5 for three deletions written backwards (654985010) and three training-gain headlines. The curator has all of it.
+- **Asked of the curator for bones 0.1.3:** the 81 unflagged mirror-letter spots first.
+- **`check indels` needs `CURATION_ASSEMBLIES`**; the curator and the module seat have the path by message. It asks gnomAD where the
+  1000 Genomes holds neither way. Still undecided: eleven rare thrombophilia rows and two unread records.
+- **Libraries:** main is on 0.13.1, as both registries are. 0.14.0 is released and our suite passes on it (worktree and branch
+  `format-014`, pins only). Move when `/api/v1/version` says 0.14 on both; then dog_traits can state its species (RM48).
+- **Board:** `keep` wants `module status` for `board-p17` to `board-p26`, and `module board` for the rest.
 - **Next of mine, unattended:** RM39 (handedness, migraine and IBS first, per `scout/opensnp/CHECK_CANDIDATES.md`), then RM38,
-  then RM47, whose Springer Nature host answered 503 today.
+  then RM47, with PMC's open-data store as its first route.
+- **What today taught:** a figure taken from a second study can point against the study that found the spot, and no check of ours
+  reads for it; a page's failed checks led to it. And "unknown" with exit 0 let a reversed row into production.
 
 ## Where it stands, 2026-12-25 10:30 UTC
 
