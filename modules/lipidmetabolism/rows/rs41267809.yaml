@@ -28,8 +28,7 @@ genotypes:
   phenotype: 'lipoprotein(a): 0 A copies'
   conclusion: At this spot near the LPA gene you carry two copies of the G version. Lipoprotein(a) is a blood fat set
     almost entirely by the LPA gene; a high level raises the risk of heart disease. In UK Biobank, the A version went
-    with a higher lipoprotein(a) level than the G version (+0.4032 standard deviations, a P value too small for the
-    study's table to print). The less common version here, G, is on about 2 % of chromosomes. The spots in this gene
+    with a higher lipoprotein(a) level than the G version (+0.4032 standard deviations). The less common version here, G, is on about 2 % of chromosomes. The spots in this gene
     lie close together and overlap, so their effects must not be added up. Diet hardly changes lipoprotein(a), and one
     blood test in a lifetime shows your actual level; that number, not this result, is what a doctor acts on.
 - genotype: A/G
@@ -38,7 +37,7 @@ genotypes:
   conclusion: At this spot near the LPA gene you carry one copy of the A version and one of the G version.
     Lipoprotein(a) is a blood fat set almost entirely by the LPA gene; a high level raises the risk of heart disease.
     In UK Biobank, the A version went with a higher lipoprotein(a) level than the G version (+0.4032 standard
-    deviations, a P value too small for the study's table to print). The less common version here, G, is on about 2 %
+    deviations). The less common version here, G, is on about 2 %
     of chromosomes. The spots in this gene lie close together and overlap, so their effects must not be added up. Diet
     hardly changes lipoprotein(a), and one blood test in a lifetime shows your actual level; that number, not this
     result, is what a doctor acts on.
@@ -47,8 +46,7 @@ genotypes:
   phenotype: 'Higher lipoprotein(a): 2 A'
   conclusion: At this spot near the LPA gene you carry two copies of the A version. Lipoprotein(a) is a blood fat set
     almost entirely by the LPA gene; a high level raises the risk of heart disease. In UK Biobank, the A version went
-    with a higher lipoprotein(a) level than the G version (+0.4032 standard deviations, a P value too small for the
-    study's table to print). The less common version here, G, is on about 2 % of chromosomes. The spots in this gene
+    with a higher lipoprotein(a) level than the G version (+0.4032 standard deviations). The less common version here, G, is on about 2 % of chromosomes. The spots in this gene
     lie close together and overlap, so their effects must not be added up. Diet hardly changes lipoprotein(a), and one
     blood test in a lifetime shows your actual level; that number, not this result, is what a doctor acts on.
 flags:

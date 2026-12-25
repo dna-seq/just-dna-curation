@@ -6,6 +6,9 @@
   seat's script. Open findings: thrombophilia's rs1572088853 is listed both ways in `spec/resolution.csv`; 19 changes are
   too rare to tell; two brain_ageing rows have no place yet; two thrombophilia records could not be read. The genome is
   read once for all modules instead of once per chromosome and module: about 100 seconds, where it passed four minutes.
+- lipidmetabolism rows after the review of 3.0.10: at three spots whose letters mirror each other, one of each letter is one copy on
+  either strand, so that result no longer says that it means nothing. P values are out of 108 texts, "strict genome-wide
+  bar" is out of 51, and two headlines read "size of effect unknown" instead of "no figure traced".
 - gut_liver_teeth 0.3.6 on the polygon (digest 7048ec9e0143): 10:49109488 A>AT replaces rs5784791, which had listed both directions of the change (production 0.3.5 still does); one small score for gallstones, PGS001174.
 - bones_joints_pain 0.1.1 rebuilt on the polygon (digest 473da7ad7e6e, replacing 952667b380e9, which review held): rs5800113, rs9340850 and rs77651711 name the insertion or deletion people carry, where they had named its reverse, live in production 0.1.0. 32 headlines gain "per copy".
 - Four rows named the wrong letter as the reference, so a person with the usual version was told the opposite result: rs5800113,

@@ -37,8 +37,7 @@ genotypes:
   phenotype: 'More blood fat: 1 T'
   conclusion: At this spot near the ZNF283 gene you carry one copy of the T version and one of the A version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went
-    with higher triglycerides, a blood fat (+0.2996 standard deviations per T copy). The T version was on about
-    over 99 % of chromosomes in that study. This is a strong effect for a single spot; food, weight, medicines and many other
+    with higher triglycerides, a blood fat (+0.2996 standard deviations per T copy). The T version was on over 99 % of chromosomes in that study. This is a strong effect for a single spot; food, weight, medicines and many other
     spots count too. Most people carry this version, so having it is the usual result and not a warning. A routine blood test
     shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: T/T

@@ -36,9 +36,9 @@ genotypes:
 - genotype: A/T
   state: neutral
   phenotype: 'More bad cholesterol: 1 T'
-  conclusion: 'At this spot near the GALNT6 gene your genome file shows A/T. The two versions here are mirror letters on the
-    two strands of DNA and are about equally common, so which of them the study counted cannot be matched to your file with
-    certainty. This result therefore says nothing about your own level. For reference only: In the study of blood fats (Graham
+  conclusion: 'At this spot near the GALNT6 gene your genome file shows A/T. The two versions here are mirror letters on
+    the two strands of DNA, so files can show either letter for the same version. You have one of each, so you carry one T
+    copy whichever way your file is written. In the study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher LDL cholesterol,
     the "bad" cholesterol (+0.0127 standard deviations per T copy). The T version was on about 61 % of chromosomes
     in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.
