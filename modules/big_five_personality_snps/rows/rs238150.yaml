@@ -55,7 +55,7 @@ studies:
   role: anchor
   trait: wellbeing
   population: >-
-    Kim 2022 European meta-analysis of UK Biobank, 23andMe and Okbay et al. 2016, people of European ancestry
+    Kim 2022 European meta-analysis of UK Biobank, 23andMe and Okbay 2016, people of European ancestry
   ancestry:
   - EUR
   p_value: '4.858e-12'

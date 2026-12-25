@@ -65,7 +65,7 @@ studies:
   role: anchor
   trait: alcohol_cirrhosis
   population: >-
-    GenomALC, UK Biobank and Buch et al. 2015, heavy drinkers of European ancestry: 2,071 cases and 10,444 controls
+    GenomALC, UK Biobank and Buch 2015, heavy drinkers of European ancestry: 2,071 cases and 10,444 controls
   ancestry:
   - EUR
   p_value: '2.85e-9'

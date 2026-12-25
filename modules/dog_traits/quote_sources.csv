@@ -1,8 +1,14 @@
 rsid,pmid,note,quote,depth,result,file
+11-33317810-T-A,12140685,pmid-12140685,q4,abstract,located,pmid-12140685.txt
+11-33326685-C-T,12140685,pmid-12140685,q4,abstract,located,pmid-12140685.txt
+11-33326726-ACCT-A,12140685,pmid-12140685,q4,abstract,located,pmid-12140685.txt
 14-13726593-GCTAT-G,11692082,pmid-11692082,q3,abstract,located,pmid-11692082.txt
 14-13726593-GCTAT-G,18537875,pmid-18537875,q2,abstract,located,pmid-18537875.txt
 14-13726593-GCTAT-G,26822006,pmid-26822006,q2,full_text,located,pmid-26822006.txt
+16-58965448-TCCC-T,17947548,pmid-17947548,q1,abstract,located,pmid-17947548.txt
 3-69456869-G-T,18989453,pmid-18989453,q3,full_text,located,pmid-18989453.txt
 3-91747685-T-TACTTCAGG,11124530,pmid-11124530,q2,abstract,located,pmid-11124530.txt
 3-91747714-C-T,8387203,pmid-8387203,q2,abstract,located,pmid-8387203.txt
 3-91747723-CTGT-C,24045995,pmid-24045995,q2,abstract,located,pmid-24045995.txt
+5-63694334-G-A,10602988,pmid-10602988,q1,abstract,located,pmid-10602988.txt
+5-63694334-G-A,12140685,pmid-12140685,q5,abstract,located,pmid-12140685.txt

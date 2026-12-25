@@ -8,13 +8,14 @@ reasons are measured there rather than argued here. What follows is this module'
 
 ## What the module reports
 
-Five things a dog's owner can act on, from the dog's own DNA:
+Six things a dog's DNA can tell its owner:
 
 | What it says | Why an owner wants it |
 |---|---|
 | whether the dog carries a change that lets common medicines reach the brain | a single dose of some wormers and sedatives can be dangerous to a dog with two copies, and a vet who knows can choose another drug |
 | whether the coat is brown rather than black | a plain, visible thing the DNA explains almost completely, and the row a reader can check against the dog in front of them |
 | whether the dog carries the version that makes a coat solid black | the same, and it is the other half of how coat colour is decided |
+| whether the coat is red to yellow, because the dog cannot make black pigment in it | it hides the other two coat results, so an owner cannot read those without it |
 | whether the dog carries an inherited blindness that begins in the first weeks of life | it is recessive, so a carrier is healthy, and two carriers bred together are not |
 | whether the dog forms stones in the bladder from an inherited leak of uric acid | diet and water change what happens, and a stone is an emergency when it blocks |
 
@@ -32,7 +33,8 @@ say.
   support. A row gives a count in a named group of dogs, or says nothing about how common the version is.
 - **No score and no risk percentage.** These do not exist for the species, and a report should find those tables
   absent rather than empty.
-- **Nothing lifted over by us.** Positions are read from the paper's own table on the build the paper names. A
+- **Nothing lifted over by us in a row.** Positions are read from a paper's own table on the build the paper names,
+  or worked out from the codon it prints ("A position worked out from a codon", below). A
   variant whose paper states another build waits until someone lifts it deliberately and records it.
 - **No record from a species database.** An index points to the paper; the row cites the paper, read. Whether we
   may carry such a database's own records is a question open with the person
@@ -49,6 +51,7 @@ whatever its evidence.
 | ABCB1 (MDR1), medicines reaching the brain | 14 | yes |
 | TYRP1, brown coat | 11 | yes |
 | CBD103, solid black coat | 16 | yes |
+| MC1R, red to yellow coat | 5 | yes |
 | PDE6B, blindness from the first weeks | 3 | yes |
 | SLC2A9, uric acid and bladder stones | 3 | yes |
 | ASIP, the coat's pattern | 24 | no |
@@ -77,7 +80,7 @@ report exists.
 
 **There is no seed.** No dog module has been published by anyone, there is no spec to pull and no panel to
 freeze, so `seed/` stays as `curate new-module` left it and every row is written from its paper. The scout's
-candidate list for the five genes (the primary paper, the breed, how many animals were genotyped, whether a
+candidate list for the genes (the primary paper, the breed, how many animals were genotyped, whether a
 second independent set exists) is what the rows are written from, and each row names its paper.
 
 ## What counts as evidence
@@ -101,8 +104,8 @@ Rules that go with it:
 - **The number of dogs is on every row**, in the reader's own words. Twelve dogs is an ordinary study here, and a
   reader who is not told reads a breed's anecdote as a fact about dogs.
 - **The breed is on every row**, in the reader's words as well as the curator's. A result in one breed says so.
-- **Recessive is said as recessive.** Four of the five things this module reports do nothing with one copy, and
-  the row says which way it works rather than hedging both ways: one copy means a healthy carrier, two copies
+- **Recessive is said as recessive.** Most of what this module reports does nothing with one copy (solid black
+  needs only one, and the drug change depends on the drug), and the row says which way it works rather than hedging both ways: one copy means a healthy carrier, two copies
   mean the dog is affected, and the row says which the reader's dog has.
 - **A position is checked against the paper by hand**, because `curate check alleles` reads a human record and
   has nothing to read for a dog. Its answer for these rows is unknown, never a pass, and the row says the
@@ -121,11 +124,26 @@ decimal point on it, and the value of the check is in what it refuses. The modul
 where they meet a position, that it was recomputed and from what.
 
 **CanFam3.1, the build a row is written on, has no Y chromosome**: the
-assembly was made from a female dog, and the Y arrived only with the later build. All five genes this module
+assembly was made from a female dog, and the Y arrived only with the later build. All six genes this module
 reports are on ordinary chromosomes, so nothing is lost today, but a finding on the Y cannot be written on this
 build at all, and whoever reaches one should meet that sentence here rather than discover it. A position read from the newest assembly
 today does not match a position read from these papers, which is exactly why the two are kept apart and both are
 carried.
+
+### A position worked out from a codon (curator, 2026-12-25)
+
+The brown and red coat papers print a protein change and no position on any build. Such a row may still be written
+when the gene, translated from CanFam3.1, gives exactly the change the paper prints: the same residue, the same
+amino acids, and the paper's coding number where it prints one. A matching base alone is not enough. The row's
+verdict says that the position was worked out and carries the flag `position_from_codon`.
+
+### The coat results are read together
+
+- **Brown needs two changes, from any of three.** Each brown row says so on every genotype, because a dog with one
+  copy at two of the places is brown while each place alone reads "one copy".
+- **Two copies of the red change hide the others in the coat**, though not in the nose.
+- **Brindle cannot be told from solid black** at the place this module reads, and the row says so.
+- A coat colour is `state: neutral` on every genotype: it is neither good nor bad for the dog.
 
 ### An insertion or a deletion is written the way a caller writes it (curator and lead, 2026-12-24)
 

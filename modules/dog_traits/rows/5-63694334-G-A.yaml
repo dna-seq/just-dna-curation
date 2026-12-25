@@ -1,0 +1,76 @@
+gene: MC1R
+group: coat_colour_lead
+trait: coat_colour
+verdict: added
+verdict_reason: >-
+  The change that makes a coat red to yellow by stopping black pigment, found by Newton 2000 (pmid-10602988#q1).
+  Tier S: in 194 dogs of 19 breeds it agreed with a red or yellow coat in every breed but the red Chow, and it held
+  in a second set, 23 red to yellow dogs that all carried two copies (pmid-12140685#q5). The first paper gives no
+  count for each genotype. Not tier F: neither abstract reports a test of what the shortened protein does. It works
+  through two copies (pmid-31658272#q1). Two further changes in the same gene also give a pale coat
+  (pmid-29932470#q2, #q3), so no copies here does not rule a red or cream coat out. The papers print R306ter, and
+  c.916C>T in the gene's own numbering (pmid-29932470#q1). The gene lies on the reverse strand, so on CanFam3.1 the
+  change is chr5:63694334 G to A: codon 306 reads CGA and becomes TGA, a stop, at coding letter 916. That number
+  agrees with the one the paper prints. State is neutral, since a colour is neither good nor bad for the dog. On the
+  newest assembly, ROS_Cfam_1.0, the reference dog itself carries the red change: the matching place, 5:63922309,
+  reads A where this row reads G. So the reference and the changed version swap places there, and the row cannot be
+  carried over by position alone (measured 2026-12-25).
+tier:
+  value: S
+  cites:
+  - pmid-10602988#q1
+  - pmid-12140685#q5
+flags:
+- token: 'position_from_codon'
+  cites:
+  - pmid-29932470#q1
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Red or yellow coat: two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene MC1R, which stops the coat from making black or
+    brown pigment. The coat is then somewhere from red to yellow or cream, whatever the other coat genes say,
+    while the nose can still be black or brown. In a study of 194 dogs of 19 breeds, among them Golden
+    Retrievers, Yellow Labradors and Irish Setters, this change and a red or yellow coat went together in every
+    breed except the red Chow. In a second study all 23 red to yellow dogs carried two copies.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Red or yellow coat: one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version and one of the G version in the gene MC1R. One copy does not make
+    a coat red or yellow, because it takes two. Two dogs with one copy each can have red or yellow puppies. Two
+    less studied changes in the same gene, which this report does not test, can add to one copy and give a pale
+    coat, as seen in Australian Cattle Dogs. In a study of 194 dogs of 19 breeds, this change and a red or
+    yellow coat went together in every breed except the red Chow.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Red or yellow coat: no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene MC1R, so this change is not making its coat red or
+    yellow. A red, fawn or cream coat can still come from other causes: the red Chow is red without this change,
+    and two other changes in the same gene give pale coats in Australian Cattle Dogs and in Huskies. In a study
+    of 194 dogs of 19 breeds, this change and a red or yellow coat went together in every breed except that
+    Chow.
+studies:
+- note: pmid-10602988
+  quote: q1
+  role: anchor
+  trait: coat_colour
+  population: >-
+    194 dogs of 19 breeds, among them Golden Retrievers, Yellow Labradors and Irish Setters
+  study_design: segregation
+  statistical_test: >-
+    Comparing which dogs carried the change with which had a red or yellow coat
+  curator: claude-opus-5-6
+- note: pmid-12140685
+  quote: q5
+  role: replication
+  trait: coat_colour
+  population: >-
+    23 dogs with a red, yellow, gold, apricot or orange coat, the breeds not named in the abstract
+  independent_of_anchor: true
+  study_design: segregation
+  statistical_test: >-
+    Counting how many copies of the change each red to yellow dog carried
+  curator: claude-opus-5-6

@@ -1,0 +1,63 @@
+gene: TYRP1
+group: coat_colour_lead
+trait: coat_colour
+verdict: added
+verdict_reason: >-
+  One of three changes in the gene TYRP1 that turn a black coat brown, found by Schmutz 2002 (pmid-12140685#q1).
+  The paper prints it as Q331ter. On CanFam3.1 codon 331 of the gene reads CAG and the change makes it TAG, a
+  stop, at chr11:33326685 C to T. No paper read here prints the position; it was worked out from the codon,
+  first by the scout and again by the curator by translating the gene. Tier A: one study with counts, 43 brown
+  dogs with two or more of the three changes and 0 of 34 black dogs (pmid-12140685#q3, #q4), and no independent
+  set read. The counts are for the three together, never for this one alone, and the text says so. Not tier F:
+  the paper calls the changes likely to interfere with the gene and measures no function. A dog is brown with
+  any two of the changes, on the same spot or on different ones (pmid-32526956#q1), so one copy here does not
+  mean a black dog. State is neutral throughout, since a colour is neither good nor bad for the dog.
+tier:
+  value: A
+  cites:
+  - pmid-12140685#q3
+  - pmid-12140685#q4
+flags:
+- token: 'position_from_codon'
+  cites:
+  - pmid-12140685#q1
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'First brown change: two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene TYRP1, one of three changes that turn black pigment
+    brown. Two copies are enough: the parts of the coat that would be black are brown, and so is the nose. In
+    the study that found it, 43 brown dogs and 34 black dogs were tested, their breeds not named in the summary
+    we could read. All 43 brown dogs carried two or more of the three brown changes, and none of the black dogs
+    did. A dog with a red or yellow coat shows this in its nose rather than its coat.
+- genotype: C/T
+  state: neutral
+  phenotype: 'First brown change: one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version and one of the C version in the gene TYRP1. This is one of three
+    changes that turn black pigment brown, and a dog needs two in all. One copy alone leaves black pigment
+    black. One copy here with one copy of either of the other two also makes a dog brown, so read the three
+    brown results together. In the study that found it, 43 brown dogs and 34 black dogs were tested, their
+    breeds not named in the summary we could read. All 43 brown dogs carried two or more of the three brown
+    changes, and none of the black dogs did. Ten of the black dogs carried one.
+- genotype: C/C
+  state: neutral
+  phenotype: 'First brown change: no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene TYRP1, so this one of the three brown changes is
+    absent. Your dog can still be brown through the other two, so read the three brown results together. In the
+    study that found it, 43 brown dogs and 34 black dogs were tested, their breeds not named in the summary we
+    could read. All 43 brown dogs carried two or more of the three brown changes, and none of the black dogs
+    did. A brown coat can also come from changes this report does not test, as in some French Bulldogs.
+studies:
+- note: pmid-12140685
+  quote: q4
+  role: anchor
+  trait: coat_colour
+  population: >-
+    43 brown dogs and 34 black dogs, the breeds not named in the abstract this row rests on
+  study_design: segregation
+  statistical_test: >-
+    Counting how many of the three brown changes each brown dog and each black dog carried
+  curator: claude-opus-5-6

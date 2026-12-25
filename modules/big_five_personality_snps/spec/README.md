@@ -1,4 +1,4 @@
-# Big Five Personality SNPs, version 3.2.8
+# Big Five Personality SNPs, version 3.2.11
 
 Common DNA variants associated with the five broad personality traits (extraversion, agreeableness,
 conscientiousness, neuroticism, openness to experience). Each row says whether a person's version of a spot was
@@ -51,6 +51,25 @@ section holds rows of more than one trait, its row names each.
 | Conscientiousness | about 44 % (twins, NEO-PI-R twin study) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Openness | about 61 % (twins, NEO-PI-R twin study) | not yet found | High (genes overall; common spots not yet found) |
 | Agreeableness | about 41 % (twins, NEO-PI-R twin study) | not yet found | Moderate (genes overall; common spots not yet found) |
+
+## What changed in 3.2.11
+
+- **Three polygenic scores stay and eight are gone.** A polygenic score adds up many spots into one number and ranks a
+  person within a reference group. The eight that left, six for neuroticism and two for happiness, are graded Low by our
+  own score catalogue. The three that stay each read fewer than 10,000 spots:
+
+  | What it ranks | Score | Spots it reads | Tested in |
+  |---|---|---:|---|
+  | Loneliness | PGS001091 | 660 | 66,472 people of European ancestry |
+  | Feelings of worry or anxiety | PGS001021 | 9,747 | 65,798 people of European ancestry |
+  | Worrying too long after an embarrassment | PGS001022 | 7,714 | 64,908 people of European ancestry |
+
+  All three come from one study (Tanigawa 2022) and were built in people of European ancestry. Even with age and sex
+  added, they tell people who say yes to these questions from people who say no only a little better than a coin toss.
+- **The spot rs2146180 is now under Openness.** The entry for 3.2.8 said it had moved, but the results still showed it
+  without a trait. It rests on one study of 1,089 women, and the same group did not find it again in 2,090 others.
+- Five spots that another of our modules also reports now name it. The other 1,567 spots, what they show and how strong
+  the evidence is are as in 3.2.8. The versions between were the registry's own recompiles and carried no change of ours.
 
 ## What changed in 3.2.8
 
@@ -183,8 +202,8 @@ its text, and a commercial distribution has to answer for those lines.
 | Table | What it holds |
 |---|---|
 | `variants.csv` | 1,568 variants x 3 genotypes (4,704 lines) |
-| `studies.csv` | 2,293 study rows, each with its table, verbatim quote and ancestry |
-| `pgs.csv` | 11 published PGS Catalog scores (neuroticism, wellbeing, worry, loneliness), all from European-ancestry cohorts |
+| `studies.csv` | 2,297 study rows, each with its table, verbatim quote and ancestry |
+| `pgs.csv` | 3 published polygenic scores (loneliness, worry), built in people of European ancestry |
 | `resolution.csv`, `literature.csv` | enricher-shaped and committed: coordinates and the citation checks travel with the module |
 | `licensing.csv` | the sources and the terms each was used under |
 

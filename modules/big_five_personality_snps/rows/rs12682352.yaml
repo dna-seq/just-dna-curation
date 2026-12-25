@@ -90,7 +90,7 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "meta-analysis of UK Biobank, GS:SFHS and QIMR, Table 2A; beta 0.115 (SE 0.014) for A1 T, directions +++"
   statistical_test: >-
-    Meta-analysis of UK Biobank, GS:SFHS and QIMR () for A1 T
+    Results of UK Biobank, GS:SFHS and QIMR pooled, for the version T
   sample_size: 106716
   sample_unit: individuals
   curator: claude-opus-5-5

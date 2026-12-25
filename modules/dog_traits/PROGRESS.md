@@ -8,15 +8,24 @@ The curator's order of work for this module, and why that order.
   does the one Collie with an aligned file in the public set. Until a dog that truly carries one reads as
   carrying one, nothing has been shown to work. The raw reads for such dogs exist and need aligning, which is
   not this seat's work; the scout named them.
-- **The other two indel rows may have the same alignment fault as the drug row did**: the lead is writing the
-  check that finds mis-aligned rows across every module, and its findings for rows of mine come to me.
-- **TYRP1 and CBD103** when a position on a build exists for them. The scout has exhausted the routes; the
-  module ships as four genes.
+- **Read the coat rows on a real dog.** The scout found carriers of all five changes in public genomes, so unlike the
+  blindness rows these can be tested on dogs that truly carry them. That run is the module seat's and just-dna-lite's.
+- **The solid-black and red rows cannot be carried to ROS_Cfam_1.0 as they stand** (measured 2026-12-25). The dog that
+  assembly was made from carries both changes, so its reference letters are the changed ones. The export refuses both
+  rows, rightly. They need a way to swap reference and changed version on a named build, which is the lead's code.
+- **Two more brown changes in TYRP1**, Y185ter (pmid-30109695) and F342C (pmid-31468558), once their papers are read.
+  Only the titles have been seen. A third, in Siberian Huskies (pmid-33421162), has no position yet.
 - **The three genes above the chromosome limit** (ASIP, MLPH, SOD1) are the first rows added when the wider
   contig set lands upstream. Nothing is drafted for them meanwhile: a row that cannot be checked is not a draft,
   it is a guess.
 
 ## Done
+
+- **Five coat rows, 2026-12-25**, which makes ten rows across six genes. Brown is three changes in TYRP1 (tier A),
+  solid black is CBD103 (tier F) and red to yellow is MC1R (tier S). Each position was checked by translating the
+  gene on CanFam3.1, and each gives the change its paper prints. The indel rows are all in the spelling a caller
+  writes (`check indels`, exit 0). The three primary papers are held as abstracts only, so no breed is named for
+  the brown rows and no number of dogs for the solid-black row; the rows say so to the reader.
 
 - **The requirements are written, 2026-12-24**, against the ladder of `docs/NON_HUMAN_MODULES.md` rather than
   copied from a human module. They say what the module reports, that the breed and the number of dogs go in

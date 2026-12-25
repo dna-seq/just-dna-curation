@@ -119,7 +119,7 @@ studies:
   quote: q10
   role: replication
   population: >-
-    CARDIoGRAM 2011, European ancestry; 136,416 people for rs1746048, this row's proxy
+    CARDIoGRAM 2011, 136,416 people of European ancestry, measured at the neighbouring variant rs1746048
   ancestry:
   - EUR
   independent_of_anchor: unknown
@@ -134,8 +134,8 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Table 1, per risk allele, for rs1746048 (r2 0.99 with this row's variant in Europeans; its C pairs with this row's T); the reference study's OR 1.33 (1.20 to 1.48) in the last column"
   statistical_test: >-
-    Per risk allele, for rs1746048 (r2 0.99 with this row's variant in Europeans; its C pairs with this row's T);
-    the reference study's OR 1.33 (1.20 to 1.48) in the last column
+    Measured on a neighbouring variant, rs1746048, which is almost always inherited together with this one; its C
+    goes with the T here
   sample_size: 136416
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -157,8 +157,8 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "the anchor's lead rs494207 (A lower-risk), r2 0.71 with this row's variant in Europeans; its A pairs with this row's C"
   statistical_test: >-
-    The anchor's lead rs494207 (A lower-risk), r2 0.71 with this row's variant in Europeans; its A pairs with this
-    row's C
+    Measured on a neighbouring variant, rs494207, which is often inherited together with this one; its A goes with
+    the C here
   sample_size: 1145540
   sample_unit: individuals
   curator: claude-opus-5-5

@@ -137,8 +137,8 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "the anchor's nearest lead rs55997232 (T lower-risk), r2 0.20 with this row's variant in Europeans, a mostly separate signal; its T sits with this row's T"
   statistical_test: >-
-    The anchor's nearest lead rs55997232 (T lower-risk), r2 0.20 with this row's variant in Europeans, a mostly
-    separate signal; its T sits with this row's T
+    Measured on a neighbouring variant, rs55997232, which is only sometimes inherited together with this one, so it
+    is mostly a separate signal; its T goes with the T here
   sample_size: 1132580
   sample_unit: individuals
   curator: claude-opus-5-5

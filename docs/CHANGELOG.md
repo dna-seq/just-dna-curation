@@ -2,6 +2,16 @@
 
 - `curate check scores` also fails a score whose grade comes from a test on another trait. `index/prs_grades.csv` carries
   that trait as `tested_on`. The module seat found the first one by hand, PGS005315, and asked for the check.
+- coronary: 19 study cells say in words how closely a neighbouring variant is linked to the row's own, where they printed r2.
+  The figures stay in `analysis_note`. `curate check reader` now passes on the module.
+- Study cells that an earlier sweep of mine had cut mid-phrase are whole again, in big_five_personality_snps, thrombophilia,
+  gut_liver_teeth, skin_looks, coronary, statin_response and bones_joints_pain. rs2146180's headline now says that its result
+  was not confirmed, instead of naming a direction.
+- dog_traits: five coat rows, which makes ten rows across six genes. Brown is three changes in TYRP1, solid black is CBD103 and
+  red to yellow is MC1R; each position was checked by translating the gene on CanFam3.1. The solid-black and red rows cannot
+  be carried to ROS_Cfam_1.0 yet: the dog that assembly was made from carries both changes. The joint index is regenerated;
+  it had lacked 251 rows of brain_ageing and skin_looks.
+- Big Five 3.2.11 on the polygon (digest 364ca711820b): eight polygenic scores graded Low by just-prs are out, three stay (PGS001091 loneliness, PGS001021 and PGS001022 worry). rs2146180 now sits under Openness, which 3.2.8 had claimed and not done.
 - RM53: PGS005315 leaves the score list. It is built for lean mass and was tested only on heart failure and on stopping a
   drug, so its Moderate grade says nothing about muscle; bodybuilding carries no score.
 - bodybuilding 2.0.5 on the polygon (digest 836b854c7b0a): its nine polygenic scores are out. just-prs grades eight Low; the ninth, PGS005315, was only ever tested on heart failure and on stopping a blood pressure drug, never on muscle, so RM53's "HR 1.06" for lean mass is not a lean mass figure. The curator's plain-language study cells ride along.
