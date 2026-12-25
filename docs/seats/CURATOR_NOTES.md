@@ -27,9 +27,17 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   that settles the letter.
 - **A headline carries no per-copy figure in a unit nobody can picture** (the review of bodybuilding, applied to Big Five and vo2max):
   `headfig.py MODULE UNIT` there strips it. Where a headline prints an odds ratio, the row's `effect` holds the same number and letter.
-- **Parkinson's is written** (6a6728970): 38 rows, tier B. In hand now: its brain-structure section (PMID 39433889, waiting on Springer's
-  file host) and Kim 2024 (PMID 38155330). `modules/brain_ageing/PROGRESS.md`, "Next", has the findings; the generator is `rows.py`
-  in the account's curator-scripts folder, under `brain_parkinsons/`.
+- **brain_ageing is ready for its first build** (f2f41cb81): 212 spots, 47 of them Parkinson's (38 from Nalls 2019, nine from Kim 2024),
+  with the seven points of the review of 0.1.0 applied. Its brain-structure section (PMID 39433889) still waits on Springer's file host.
+  The generators are in the account's curator-scripts folder, under `brain_parkinsons/` (`rows.py`, `kim.py`, `review_0_1_0.py`).
+- **CYP2C19 `*38` is in drug_response** (f3e29bb2d, from https://github.com/dna-seq/just-dna-lite/issues/52), read from CPIC's own
+  database (`corpus/db-cpic-2026-12-25.md`; the script is `cpic/star38.py` there). The clopidogrel texts count no places (1f34d3e87).
+  CYP2C9 `*36` in statin_response has its either-letter lines (adc134130). SLCO1B1 `*45` needed nothing more.
+- **A panel change is tested with just-dna-lite's own caller before it is reported**: `common/panel_call.py` in the curator-scripts folder
+  takes the caller file, a folder holding `haplotypes.csv` and `diplotypes.csv`, a gene and genotypes, and prints the call. Take the
+  caller from their `origin/main` with `git archive` into the scratchpad and set `PYTHONPATH` to it; their checkout is often older.
+- **On this machine `check rows`, `index` and `export` take two to four minutes** when it is busy: run them in the background with a
+  timeout of 550 seconds, never 100.
 - **Before a genotype is marked `risk`, ask what most people carry** (fdc520d66). lipidmetabolism marked one copy of a raising version that
   92 % of chromosomes carry, so a level lower than usual read as a risk. Where the raising version is on at least 88 %, count the rarer one.
   The review named 20 spots by their wording; the rule found 133. A named list is a sample of the fault, never its extent.
