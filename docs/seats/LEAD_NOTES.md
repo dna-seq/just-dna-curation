@@ -100,8 +100,8 @@ Three things for whoever builds the next rung (RM47):
   draft auto-mode rule (chat 654982551); its text covers D32's substitute reviewer and D37's cohort page. Do not publish for
   the module seat.
 - **Held:** drug_response 0.1.3 until just-dna-lite marks assumed results on the summary, then its page is read again;
-  brain_ageing 0.1.0 for eleven epilepsy rows (654982260: rs2585398 and rs2780103 point against the scan that found them);
-  vo2max 3.0.5 for three deletions written backwards (654985010) and three training-gain headlines. The curator has all of it.
+  brain_ageing 0.1.0: eleven epilepsy rows are corrected (43cc0f54e), and the 13 tier A ones must lose their headline figure too,
+  since no study line can carry its unit (654987707); vo2max 3.0.5: rows corrected on main, a rebuild and review to come.
 - **Asked of the curator for bones 0.1.3:** the 81 unflagged mirror-letter spots first.
 - **`check indels` needs `CURATION_ASSEMBLIES`**; the curator and the module seat have the path by message. It asks gnomAD where the
   1000 Genomes holds neither way. Still undecided: eleven rare thrombophilia rows and two unread records.
