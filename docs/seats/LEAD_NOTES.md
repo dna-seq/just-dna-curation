@@ -93,6 +93,19 @@ Three things for whoever builds the next rung (RM47):
 - **The ladder's rungs are now: Europe PMC's archive, the publisher's own host, the browser, a person.** The
   browser rung is still there and still needed for a publisher whose files are not numbered on a static host.
 
+## Where it stands, 2026-12-25, after the 10:30 handoff — start here
+
+- **Waiting on Anton:** the production publish step, https://github.com/longevity-genie/desk/issues/251. It now covers
+  three modules: bones_joints_pain (0.1.1 cleared, 0.1.2 in review), bodybuilding 2.0.6 (cleared) and drug_response 0.1.3
+  (on the polygon, page asked, not reviewed). This replaces "one publish" in the section below.
+- **Board:** posts #7, #8, #9, #21 and #25 and `modules/QUEUE.md` carry today's state (7b1cddb37, c868adc33). `keep` wants the
+  topic a post is kept under: `module status` for `board-p17` to `board-p26`, `module board` for the rest.
+- **brain_ageing:** the reversed row of rs35228710 is corrected (bd44c0d5d); the module seat builds 0.1.0 for the polygon.
+- **Asked of the module seat (654959117):** name drug_response in its human-decisions post, and tell the lead the verdict on
+  bones 0.1.2, which changes post #7.
+- **Next of mine, unattended:** RM39 (handedness, migraine and IBS first, per `scout/opensnp/CHECK_CANDIDATES.md`), then RM38,
+  then RM47, whose Springer Nature host answered 503 today.
+
 ## Where it stands, 2026-12-25 10:30 UTC
 
 **Landed and pushed today:** `e25e05d63` (three checks), `cecd377c3`, `bef20d8e8` (RM47), `415ed58f8`/`f79832362`
