@@ -104,13 +104,11 @@ studies:
   effect_size: -0.070
   effect_measure: beta
   effect_unit: >-
-    health problems out of the 49 counted, per copy of the effect allele, before the index was
-    stretched into a normal distribution
+    health problems out of the 49 counted, per copy of the effect allele
   study_design: gwas
   analysis_note: "the same Table 2 row's untransformed column, which the table's key calls the effect on the frailty index in total points, in the UK Biobank only; give or take 0.013"
   statistical_test: >-
-    The paper's second figure for this spot, on the frailty index's own scale of total points, in the UK
-    Biobank only; it is uncertain by about 0.013 either way
+    The same result counted in health problems out of the 49, in the UK Biobank only; it is uncertain by about 0.013 either way
   sample_size: 164610
   sample_unit: individuals
   curator: claude-opus-5

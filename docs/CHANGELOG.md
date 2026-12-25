@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- bones_joints_pain: 14 frailty study cells no longer say "the paper's second figure" or "before the index was stretched into a
+  normal distribution"; they say the same result counted in health problems out of 49. For 0.1.4.
 - **A genotype no study measured may say so, and its line then carries no figure.** A headline ending "not studied"
   passes `curate check rows` without a multiple, as "not measured" already did, and the export leaves `effect_size`
   empty on that line instead of writing the row's one-copy figure. For the 72 rare-deficiency rows of thrombophilia,
