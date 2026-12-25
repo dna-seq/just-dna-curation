@@ -16,7 +16,7 @@ The report lists one section per entry below.
   a little.
 - **Grip strength:** this is how hard a person can squeeze a handle that measures force. Two spots are for grip compared
   with body weight (Tikkanen 2018) and two are for grip itself (Schoeler 2025), all in UK Biobank.
-- **Power athletes (weak evidence):** ACTN3, PPARGC1A and ADRB2, genes once proposed for sprint and power sport. Their
+- **Power athletes (weak evidence):** This section is about three genes, ACTN3, PPARGC1A and ADRB2, that were once proposed for sprint and power sport. Their
   studies compare athletes with non-athletes in small groups and disagree; none is a test of talent.
 
 ## How heritable is it
@@ -43,7 +43,7 @@ section holds rows of more than one trait, its row names each.
 - **Grip headlines give the direction only.** Two spots printed a figure in "kg/kg/copy", which nobody can picture. The
   text now says what it means for someone who weighs 80 kg.
 - **ACTN3's odds are said to be per copy.** One copy and two copies had read alike.
-- **P values left the results' text.** They stay in the study details.
+- **P values left the results' text.** They stay in the module's study table, which the report does not print.
 - **The heritability notes are in plain words.** No figure moved.
 - No spot was added or removed.
 
@@ -54,8 +54,9 @@ section holds rows of more than one trait, its row names each.
   ever tested on heart failure and on people stopping a blood pressure drug, so no published figure says how well it
   ranks anyone's muscle. A score comes back when one has been shown to work for the trait it names.
 - **Study details in plain words.** How each study was done is now said without the shorthand its authors use.
-- Seven spots that another of our modules also reports now name it. The 244 spots, what they show and how strong the
-  evidence is are as in 2.0.2. The versions between were the registry's own recompiles and carried no change of ours.
+- Seven spots that another of our modules also reports now name it. The 244 spots, their effects and how strong
+  the evidence is are as in the versions before. Most headlines and texts are reworded: versions 2.0.2 and 2.0.3 in the public
+  catalogue are the registry's own recompiles of 2.0.1, whose headlines still gave a raw figure.
 
 ## What changed in 2.0.2
 
