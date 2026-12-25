@@ -920,7 +920,7 @@ page predates the RM53 scores, so review it for the rows, then build with pgs.cs
   0.3.5 show them now. Asked in the bones topic, reply by ~04:20 local. If there is no answer, ask the lead.
 - **How it was found:** the D32 reviewer held bones 0.1.1 (its `VERDICT.md` is beside the page; everything else passed).
   `indel_events.py` in the audits folder compares every module's insertions and deletions with Ensembl frequencies: 66
-  checked, 48 right, 4 reversed, 14 without a usable frequency. Run it before any publish of a module with such rows.
+  spots, 48 changes right, 4 reversed, 19 unsettled (mostly rare ones with no frequency). Run it before any publish of a module with such rows.
 - **After the rebuild:** a new page from just-dna-lite, a reviewer on the changed rows, then production.
 - **My own README items for bones:** say that a "How to read this section" note is for checkers or put it in plain words; say
   why the hip introduction counts 11,516 people and rs4142680 counts 8,401 (two biobanks lacked that spot).
