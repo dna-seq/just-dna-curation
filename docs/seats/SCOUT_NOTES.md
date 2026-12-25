@@ -302,3 +302,8 @@ mood_mind_habits:
   PRJEB102975 (636, single changes only) and PRJEB98152 (289, small deletions too). `vcf_range.py` in my tools folder
   reads any of them by position (.tbi or .csi) and says FAILED when the server drops a read.
 - Next for species: structural changes, the three NOT READY rows with dog TYRP1 S41C, a second set where the table has none.
+- 2026-12-25, for the lead: no public called genome carries the Irish Setter, Sloughi or Staffordshire change (four sets,
+  the line in SEARCHES.md). All 15 dog positions taken from the 36848397 table were read on the CanFam3.1 gene: every one gives
+  the paper's change. SOD1 and DNM1 count from a later start there (22 and 7 residues less), F7 G96E is codon 136.
+- `vcf_range.py` said "not in the file" even when its read had stopped short. Since 2026-12-25 it says so only when it
+  read a record on both sides, else UNKNOWN. Every absence in the horse and cattle tables was read again and holds.
