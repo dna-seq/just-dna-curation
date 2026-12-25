@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- Roadmap: every open item carries a landing estimate from its owner, or what blocks it. Two items left it as done on
+  the curator's word: cognitive intelligence curated so the famous rows do not carry the module (RM35, 494c9e958), and the
+  LDL heritability line in plain words (RM42).
 - sleep_rhythm_quirks: the unit of the five reaction-time spots says "how much their reaction times vary", so a plus no longer
   reads as steadier; a leftover sentence leaves rs10984506. For 1.0.14.
 - cognitive_intelligence: six rows that did not say whom their studies were in now say it, each from its own papers: three

@@ -7,6 +7,7 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 ## RM53 — Every module carries its polygenic scores
 **State:** urgent
 **Owner:** curator (which score belongs to which section), module (`pgs.csv` and the builds), lead (the plan)
+**ETA:** the curator's part is done (all 13 scores stand in nine modules, 2026-12-25); the page reviews of the others about 2026-12-29 (module)
 
 Anton, 2026-12-25 (D45): "we trust what we made in our parquets so if things are bad quality and excluded we do not
 use", and "we have quality scores for all PRSes and we computed percentiles where we could". So a score is used when:
@@ -61,6 +62,7 @@ section with none says whether no score exists or none is labelled yet.
 ## RM48 — The first module of another species: dog now, cat when its contigs land
 **State:** urgent
 **Owner:** curator (the rows), lead (the plan, the upstream watch), scout (the candidate evidence)
+**ETA:** blocked for the curator on the next format version (the species field) and on a run against a real dog's file; the scout's first rounds are done for nine species, and the next species waits on Anton's pick
 
 Anton, 2026-12-24, twice: "I think 0.14 is availible so you can start multispecies modules in parallel", then "go
 all inn to prepare modules for other speciesin parallel". just-dna-lite asked curation for the same thing in
@@ -493,6 +495,7 @@ have to be rewritten for the evidence that exists before a single row is curated
 ## RM36 — The gene a variant acts on, instead of the gene it sits next to
 **State:** unattended
 **Owner:** curator
+**ETA:** 2026-12-30 (curator)
 
 Anton, 2026-12-23, asked whether eQTLGen phase 1 could become a module or improve the ones we have. Three seats
 answered him; this is the one plan they converge on, so he gets a decision rather than three opinions.
@@ -523,40 +526,6 @@ repository. And eQTLGen's own changelog records a release in which every directi
 file is taken and that changelog is read before any sign is trusted.
 
 **Order:** bones_joints_pain first, where 697 of the 810 are, after the current cognitive_intelligence pass.
-
-## RM35 — Cognitive intelligence, curated so the eight famous rows do not carry the module
-**State:** unattended
-**Owner:** curator
-
-Anton, 2026-12-23, asked whether we have an intelligence module in production. We do not, and nobody had read the
-one he published. Told that, and told why this is the trait where our evidence rules bite hardest, he answered:
-"build on top of cognitive intelligence". So `antonkulaga/cognitive_intelligence` 2.0.4 is pulled and frozen
-(`d367992f`), and this item is the curation.
-
-**What the pull holds.** 32 variants over 31 genes as 96 genotype rows, and 89 study lines citing 32 distinct
-PubMed ids: one paper per variant, so no row in the module carries independent replication. 81 of the 89 study
-lines are GWAS, several on very large European cohorts, and that half is good material.
-
-**The eight that are not.** COMT `rs4680`, BDNF `rs6265`, KIBRA `rs17070145`, ANKK1 `rs1800497`, SNAP25
-`rs363050`, FKBP5 `rs1360780`, OXTR `rs53576` and APOE `rs7412` come from candidate-gene studies, and not one of
-them states a p-value, an effect size or a study population anywhere in the module. These are the best-known
-variants in behavioural genetics and the ones a reader will recognise and want to believe. They are also the
-literature's standard example of findings that did not survive well-powered replication. A module that presents
-them beside a three-million-person GWAS, in the same type, with the same confidence, is telling a reader something
-false about what is known.
-
-So each of the eight is read against its paper and then either carries its statistics and a tier that says how
-weak it is, or it is dropped with the reason recorded. Deciding that per variant is the work; a blanket answer in
-either direction is not.
-
-**What else must change before anything ships.** The 60 hand-set per-variant weights go, as D9 removed them from
-the four older modules and for the same reason. `conclusion_lay` is empty on all 96 rows while `conclusion` is
-written for a specialist, so every reader-facing text is written from scratch. No corpus note exists for any of
-the 32 papers, so no quote is checkable yet and `curate check quotes` cannot pass.
-
-**And the thing this module must say out loud.** The evidence is almost entirely European-ancestry, and a score
-fitted in one population does not transfer. That belongs in the reader's own words beside the result, not in a
-methods appendix, because on this trait a reader will over-read a number more than anywhere else we curate.
 
 ## RM34 — A published model carried as model terms, not only as rows
 **State:** after RM38 — the writer had no model waiting for it while colour looked unreachable; RM38 now produces
@@ -621,6 +590,7 @@ read. A coefficient nobody could obtain stays unknown and the model is not shipp
 ## RM29 — statin_response says what it assumes about a position missing from a file
 **State:** after RM45
 **Owner:** module
+**ETA:** about 2026-12-27 on the test registry, as statin_response 0.3.5 (module)
 
 Anton, 2026-12-22, reading Livia's report: "it is full-genome sequencing and the stuf fis known", of a line saying
 SLCO1B1's function is unknown because her file lists none of the 35 positions the result reads.
@@ -639,6 +609,7 @@ of this. It must say, in the reader's own words, that such a result rests on tha
 ## RM32 — The rows that hold a number but not the right to scale it
 **State:** unattended
 **Owner:** curator
+**ETA:** 2027-01-02 (curator)
 
 Anton, 2026-12-23, of odds printed as text where he expected a bar: "I think the lead was fucking lazy for those
 moduels". He is right for several of them. A bar needs a measured effect per copy; a row that does not state the
@@ -671,6 +642,7 @@ gut_liver_teeth, skin_looks, sleep. Report the before and after count per module
 ## RM12 — Coronary curation resumes from the scout queue
 **State:** unattended
 **Owner:** curator
+**ETA:** 2026-12-29 (curator)
 
 The rows the scout queued for coronary (`scout/queue.md`; the rs5742904 cohort papers first), then the queue's order of
 work in `modules/coronary/PROGRESS.md`. The legacy rows' verdicts that say "weights kept" stay as history (08d9427).
@@ -678,12 +650,14 @@ work in `modules/coronary/PROGRESS.md`. The legacy rows' verdicts that say "weig
 ## RM14 — Scout sweeps every module
 **State:** unattended
 **Owner:** scout
+**ETA:** standing work, never lands: every module was swept on 2026-12-25, the next sweep is 2026-12-26, one each day the scout is up
 
 New papers for every module in `modules/QUEUE.md`, queued in `scout/queue.md` under each module they bear on.
 
 ## RM41 — statin_response 0.3.1: a diagnostic 0.13 raises that 0.12 never did
 **State:** unattended
 **Owner:** curator
+**ETA:** 2026-12-27 (curator, 2026-12-25)
 
 **How it surfaced.** The 0.13 rebuild of statin_response, published to production as 0.3.0 on 2026-12-23, carries
 a note for the module's authors that no 0.12 build ever raised: `study_effect_units_disagree`, under the SLCO1B1
@@ -700,25 +674,6 @@ somebody looked.
 **What done means.** Each firing site read against its source, the disagreement either corrected in the rows or
 written down as real with the reason, and 0.3.1 published. If it turns out to be a false positive on a shape our
 rows use legitimately, that goes to just-module-creator as a finding rather than being silenced here.
-
-## RM42 — The LDL heritability line speaks statistics at a reader
-**State:** unattended
-**Owner:** curator
-
-**The text, unchanged from the cleared pair and still live in production:** "uncertain, standard error 0.086, not
-significant", in statin_response's LDL heritability line.
-
-**Why it breaks a rule we already hold.** Anton's standing instruction is that no reader has to decode an
-acronym or a coefficient to understand their own result, and that a report section names its heritability span
-or says plainly that none is known. A standard error and a significance verdict are neither: they are the
-apparatus behind the figure, printed where the figure belongs. The model-reviewer passed the pair because the
-line is unchanged from what was already cleared, which is the right call on a toolchain rebuild and is also how
-a fault survives a review — nothing compares a line against the rules when the comparison is against the
-previous build.
-
-**What done means.** The line says what is actually known about how heritable LDL is, in words, with the
-uncertainty kept rather than dropped: "we could not tell" is an honest answer and "not significant" is not a
-reader's sentence. It ships with RM41 in 0.3.1.
 
 ## RM43 — A reader is shown a tier letter and given nothing to read it with
 **State:** unattended
@@ -754,6 +709,7 @@ rather than remove it.
 ## RM44 — How common is it: a baseline per report section, so an odds ratio means something
 **State:** unattended
 **Owner:** curator, scout finding the figures
+**ETA:** 2027-01-05 (curator); it waits on figures from the scout
 
 **Asked for by Anton on 2026-12-24**, reading the cohort report: an odds ratio beside nothing says little, because
 a reader cannot tell 1.3 times a rare thing from 1.3 times a common one. He asked for it per row where a paper
@@ -784,6 +740,7 @@ the weaker because drug response sections have no population rate the way a cond
 ## RM45 — The 31 ambiguous panel positions, written in the spelling that validates
 **State:** unattended
 **Owner:** curator
+**ETA:** 2026-12-28 (curator)
 
 **Why it is work and not a one-line fix.** CPIC marks some positions of a star allele with an IUPAC ambiguity
 code: either base is consistent with that allele. Our panel copies keep only the determinative positions, and the
@@ -816,6 +773,7 @@ previously read "a combination the module does not list".
 ## RM46 — Actinic keratosis as a section of skin_looks, written from its own figures
 **State:** unattended
 **Owner:** curator
+**ETA:** 2026-12-31 (curator)
 
 **Why it is worth a section.** Rough scaly patches that can turn into a skin cancer are something a reader can
 act on, by covering up and by having a patch looked at. That is a different thing to tell someone than "your skin
