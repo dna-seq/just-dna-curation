@@ -30,7 +30,7 @@ genotypes:
 - genotype: C/C
   state: neutral
   phenotype: 'Good cholesterol: 0 T copies'
-  conclusion: At this spot near the CETP gene you carry two copies of the C version. In the largest study of blood fats (Graham
+  conclusion: At this spot near the CETP gene you carry two copies of the C version. In a large study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher HDL cholesterol,
     often called the "good" cholesterol (+0.2307 standard deviations per T copy). The T version was on about
     31 % of chromosomes in that study. This is a strong effect for a single spot; food, weight, medicines and many other spots
@@ -38,7 +38,7 @@ genotypes:
 - genotype: C/T
   state: neutral
   phenotype: 'More good cholesterol: 1 T'
-  conclusion: At this spot near the CETP gene you carry one copy of the T version and one of the C version. In the largest
+  conclusion: At this spot near the CETP gene you carry one copy of the T version and one of the C version. In a large
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went
     with higher HDL cholesterol, often called the "good" cholesterol (+0.2307 standard deviations per T copy).
     The T version was on about 31 % of chromosomes in that study. This is a strong effect for a single spot; food, weight,
@@ -47,7 +47,7 @@ genotypes:
 - genotype: T/T
   state: neutral
   phenotype: 'More good cholesterol: 2 T'
-  conclusion: At this spot near the CETP gene you carry two copies of the T version. In the largest study of blood fats (Graham
+  conclusion: At this spot near the CETP gene you carry two copies of the T version. In a large study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher HDL cholesterol,
     often called the "good" cholesterol (+0.2307 standard deviations per T copy). The T version was on about
     31 % of chromosomes in that study. This is a strong effect for a single spot; food, weight, medicines and many other spots

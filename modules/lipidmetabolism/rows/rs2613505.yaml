@@ -27,7 +27,7 @@ genotypes:
 - genotype: C/C
   state: neutral
   phenotype: 'Blood fat: 0 T copies'
-  conclusion: At this spot near the RPL31P12 gene you carry two copies of the C version. In the largest study of blood fats
+  conclusion: At this spot near the RPL31P12 gene you carry two copies of the C version. In a large study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher triglycerides,
     a blood fat (+0.0127 standard deviations per T copy). The T version was on about 82 % of chromosomes in that
     study. One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine
@@ -35,7 +35,7 @@ genotypes:
 - genotype: C/T
   state: risk
   phenotype: 'More blood fat: 1 T'
-  conclusion: At this spot near the RPL31P12 gene you carry one copy of the T version and one of the C version. In the largest
+  conclusion: At this spot near the RPL31P12 gene you carry one copy of the T version and one of the C version. In a large
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went
     with higher triglycerides, a blood fat (+0.0127 standard deviations per T copy). The T version was on about
     82 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
@@ -44,7 +44,7 @@ genotypes:
 - genotype: T/T
   state: risk
   phenotype: 'More blood fat: 2 T'
-  conclusion: At this spot near the RPL31P12 gene you carry two copies of the T version. In the largest study of blood fats
+  conclusion: At this spot near the RPL31P12 gene you carry two copies of the T version. In a large study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher triglycerides,
     a blood fat (+0.0127 standard deviations per T copy). The T version was on about 82 % of chromosomes in that
     study. One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine

@@ -1,5 +1,16 @@
 ## 2026-12-25
 
+- big_five_personality_snps 3.2.13 on the polygon (digest 63aff84268c4, content signature a8868eb997b2): texts and headlines
+  count the same version, the scores' notes say how weak they are, four traits have a common-spot heritability, and each section
+  says that a spot makes only a tiny difference. No result changed. Not in production.
+- lipidmetabolism, the curator's points of the page review of 3.0.11: rs328 (LPL) and rs6756629 count their rarer, lowering
+  version, so one copy reads protective and two common copies neutral, where nine people in ten were marked at risk;
+  rs6756629's gene is ABCG5, as its study's table names it; rs11591147's two-T text no longer calls itself the usual
+  result; 2,748 texts say "a large study of blood fats"; 21 headlines start "Lipoprotein(a)".
+- heart_vessels vocab: the gap between the two blood-pressure numbers carries a twin heritability as a range, 50 to 64 %, the
+  two bounds the one sentence we hold of Snieder 2003 states; the table's own 54 % waits until its text is in the cache.
+- metabolism_kidneys vocab: the urate section is named "a waste product that raises the chance of gout when it stays
+  high"; it said "causes gout", and high urate can stay without symptoms.
 - eyes_ears, the curator's points of the page review of 0.3.3: 113 analysis cells are in plain words, the air-puff re-test
   reads as two other groups of people (415 cells), each of the 1,065 air-puff texts ties "cushioning" or "stiffness" to
   the measure's name and spells mmHg, and the Fuchs heritability note prints no standard error. No result changed.

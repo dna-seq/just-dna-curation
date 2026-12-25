@@ -28,7 +28,7 @@ genotypes:
 - genotype: G/G
   state: neutral
   phenotype: 'Good cholesterol: 0 A copies'
-  conclusion: At this spot near the EYA2 gene you carry two copies of the G version. In the largest study of blood fats (Graham
+  conclusion: At this spot near the EYA2 gene you carry two copies of the G version. In a large study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with higher HDL cholesterol,
     often called the "good" cholesterol (+0.0119 standard deviations per A copy). The A version was on about
     26 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
@@ -37,7 +37,7 @@ genotypes:
 - genotype: A/G
   state: neutral
   phenotype: 'More good cholesterol: 1 A'
-  conclusion: At this spot near the EYA2 gene you carry one copy of the A version and one of the G version. In the largest
+  conclusion: At this spot near the EYA2 gene you carry one copy of the A version and one of the G version. In a large
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the A version went
     with higher HDL cholesterol, often called the "good" cholesterol (+0.0119 standard deviations per A copy).
     The A version was on about 26 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines
@@ -46,7 +46,7 @@ genotypes:
 - genotype: A/A
   state: neutral
   phenotype: 'More good cholesterol: 2 A'
-  conclusion: At this spot near the EYA2 gene you carry two copies of the A version. In the largest study of blood fats (Graham
+  conclusion: At this spot near the EYA2 gene you carry two copies of the A version. In a large study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with higher HDL cholesterol,
     often called the "good" cholesterol (+0.0119 standard deviations per A copy). The A version was on about
     26 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other

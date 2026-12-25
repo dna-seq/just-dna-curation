@@ -29,7 +29,7 @@ genotypes:
   state: protective
   phenotype: 'Less bad cholesterol: 2 C'
   conclusion: >-
-    At this spot near the KRAS gene you carry two copies of the C version. In the largest study of blood fats
+    At this spot near the KRAS gene you carry two copies of the C version. In a large study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with lower
     LDL cholesterol, the "bad" cholesterol (-0.0285 standard deviations per C copy). The same version went with
     lower triglycerides (-0.0201). The C version was on about 7 % of chromosomes in that study. Most people carry
@@ -40,7 +40,7 @@ genotypes:
   state: protective
   phenotype: 'Less bad cholesterol: 1 C'
   conclusion: >-
-    At this spot near the KRAS gene you carry one copy of the T version and one of the C version. In the largest
+    At this spot near the KRAS gene you carry one copy of the T version and one of the C version. In a large
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C
     version went with lower LDL cholesterol, the "bad" cholesterol (-0.0285 standard deviations per C copy). The
     same version went with lower triglycerides (-0.0201). The C version was on about 7 % of chromosomes in that
@@ -51,7 +51,7 @@ genotypes:
   state: neutral
   phenotype: 'Bad cholesterol: 0 C copies'
   conclusion: >-
-    At this spot near the KRAS gene you carry two copies of the T version. In the largest study of blood fats
+    At this spot near the KRAS gene you carry two copies of the T version. In a large study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with lower
     LDL cholesterol, the "bad" cholesterol (-0.0285 standard deviations per C copy). The same version went with
     lower triglycerides (-0.0201). The C version was on about 7 % of chromosomes in that study. Most people carry

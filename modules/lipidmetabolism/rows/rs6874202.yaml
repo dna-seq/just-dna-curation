@@ -28,7 +28,7 @@ genotypes:
 - genotype: T/T
   state: neutral
   phenotype: 'Bad cholesterol: 0 C copies'
-  conclusion: At this spot near the HAVCR1 gene you carry two copies of the T version. In the largest study of blood fats
+  conclusion: At this spot near the HAVCR1 gene you carry two copies of the T version. In a large study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher LDL cholesterol,
     the "bad" cholesterol (+0.0361 standard deviations per C copy). The same version went with higher triglycerides
     (+0.0342). The C version was on about 62 % of chromosomes in that study. One spot moves the level only a little; food,
@@ -37,7 +37,7 @@ genotypes:
 - genotype: C/T
   state: risk
   phenotype: 'More bad cholesterol: 1 C'
-  conclusion: At this spot near the HAVCR1 gene you carry one copy of the C version and one of the T version. In the largest
+  conclusion: At this spot near the HAVCR1 gene you carry one copy of the C version and one of the T version. In a large
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went
     with higher LDL cholesterol, the "bad" cholesterol (+0.0361 standard deviations per C copy). The same version
     went with higher triglycerides (+0.0342). The C version was on about 62 % of chromosomes in that study. One spot moves
@@ -46,7 +46,7 @@ genotypes:
 - genotype: C/C
   state: risk
   phenotype: 'More bad cholesterol: 2 C'
-  conclusion: At this spot near the HAVCR1 gene you carry two copies of the C version. In the largest study of blood fats
+  conclusion: At this spot near the HAVCR1 gene you carry two copies of the C version. In a large study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher LDL cholesterol,
     the "bad" cholesterol (+0.0361 standard deviations per C copy). The same version went with higher triglycerides
     (+0.0342). The C version was on about 62 % of chromosomes in that study. One spot moves the level only a little; food,

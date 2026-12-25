@@ -1,48 +1,63 @@
 rsid: rs6756629
-gene: ABCG8
+gene: ABCG5
 group: legacy
 trait: ldl
 verdict: re-tiered
-verdict_reason: 'Aulchenko 2009 (pmid-19060911#q1): 0.157 SD per copy of G, P 2.6E-10. Genome-wide significant in this GWAS,
-  not a separate lead of Graham 2021: B. The seed''s hand-set weights are gone.'
+verdict_reason: >-
+  Aulchenko 2009 (pmid-19060911#q1): 0.157 SD per copy of G, P 2.6E-10, G on 0.92 of chromosomes, the gene named ABCG5
+  in the paper's table. Genome-wide significant in this GWAS, not a separate lead of Graham 2021: B. The seed's
+  hand-set weights are gone. The row counts A, the rarer version (8 %), at the same size with the sign turned, so one
+  or two copies of the lowering version are the result that differs from most people and two copies of G are the usual
+  result (page review of 3.0.11, 2026-12-25; until then the row counted G, marked nine people in ten as at risk, and
+  named the gene ABCG8).
 tier:
   value: B
   cites: &id001
   - pmid-19060911#q1
   previous_tier: A
 effect:
-  effect_allele: G
-  effect_size: 0.157
+  effect_allele: A
+  effect_size: -0.157
   effect_measure: beta
   effect_unit: >-
     standard deviations of the lipid level, per copy of the effect allele
   effect_model: per_allele
-  direction: higher
+  oriented_from: G
+  direction: lower
   weight_scale: none
   cites: *id001
 genotypes:
 - genotype: A/A
-  state: neutral
-  phenotype: 'Bad cholesterol: 0 G copies'
-  conclusion: At this spot near the ABCG8 gene you carry two copies of the A version. In a genetic study of blood fats in
-    up to 22,562 people, each copy of the G version went with higher LDL cholesterol (+0.157 standard deviations per G copy). The G version was on about 92 % of chromosomes in that study. One spot moves the level only a little; food,
-    weight, medicines and many other spots count together. A routine blood test shows your actual level, and that number,
-    not this result, is what a doctor acts on.
+  state: protective
+  phenotype: 'Less bad cholesterol: 2 A'
+  conclusion: >-
+    At this spot near the ABCG5 gene you carry two copies of the A version. In a genetic study of blood fats
+    in up to 22,562 people, each copy of the A version went with lower LDL cholesterol, the "bad" cholesterol
+    (-0.157 standard deviations per A copy). The A version was on about 8 % of chromosomes in that study. Most
+    people carry two copies of G; two copies of A are uncommon and go with a lower level. One spot moves the
+    level only a little; food, weight, medicines and many other spots count together. A routine blood test
+    shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: A/G
-  state: risk
-  phenotype: 'More bad cholesterol: 1 G'
-  conclusion: At this spot near the ABCG8 gene you carry one copy of the G version and one of the A version. In a genetic
-    study of blood fats in up to 22,562 people, each copy of the G version went with higher LDL cholesterol (+0.157 standard
-    deviations per G copy). The G version was on about 92 % of chromosomes in that study. One spot moves the
-    level only a little; food, weight, medicines and many other spots count together. A routine blood test shows your actual
-    level, and that number, not this result, is what a doctor acts on.
+  state: protective
+  phenotype: 'Less bad cholesterol: 1 A'
+  conclusion: >-
+    At this spot near the ABCG5 gene you carry one copy of the G version and one of the A version. In a
+    genetic study of blood fats in up to 22,562 people, each copy of the A version went with lower LDL
+    cholesterol, the "bad" cholesterol (-0.157 standard deviations per A copy). The A version was on about 8 %
+    of chromosomes in that study. Most people carry two copies of G; one copy of A is less common and goes
+    with a lower level. One spot moves the level only a little; food, weight, medicines and many other spots
+    count together. A routine blood test shows your actual level, and that number, not this result, is what a
+    doctor acts on.
 - genotype: G/G
-  state: risk
-  phenotype: 'More bad cholesterol: 2 G'
-  conclusion: At this spot near the ABCG8 gene you carry two copies of the G version. In a genetic study of blood fats in
-    up to 22,562 people, each copy of the G version went with higher LDL cholesterol (+0.157 standard deviations per G copy). The G version was on about 92 % of chromosomes in that study. One spot moves the level only a little; food,
-    weight, medicines and many other spots count together. A routine blood test shows your actual level, and that number,
-    not this result, is what a doctor acts on.
+  state: neutral
+  phenotype: 'Bad cholesterol: 0 A copies'
+  conclusion: >-
+    At this spot near the ABCG5 gene you carry two copies of the G version. In a genetic study of blood fats
+    in up to 22,562 people, each copy of the A version went with lower LDL cholesterol, the "bad" cholesterol
+    (-0.157 standard deviations per A copy). The A version was on about 8 % of chromosomes in that study. Most
+    people carry two copies of G, so yours is the usual result and not a warning. One spot moves the level
+    only a little; food, weight, medicines and many other spots count together. A routine blood test shows
+    your actual level, and that number, not this result, is what a doctor acts on.
 studies:
 - note: pmid-19060911
   quote: q1

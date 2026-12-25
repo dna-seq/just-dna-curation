@@ -4,6 +4,12 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **The page review of 3.0.11, the curator's points, done 2026-12-25** (`curator-scripts/lipid_review/review_3_0_11.py`).
+  rs328 and rs6756629 were the two rows the earlier sweep missed: each counted a version carried on nine chromosomes in
+  ten and marked it as a risk. They now count the rarer, lowering version, as 133 other rows do. **Why the sweep missed
+  them:** both are `legacy` rows on an older paper, and the sweep read the frequency column of Graham 2021 alone. A
+  sweep for "the counted version is the common one" reads each row's own study frequency, whichever paper it is from.
+
 1. First, before any Tier A row: the anchor's Author Correction (Graham 2023, PMID 37237109, queued by the
    scout, b9042f1). What it changes in Supplementary Table 5 decides whether the seed's 1,016 GLGC rows stand.
 

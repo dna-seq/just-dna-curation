@@ -13,7 +13,7 @@ genotypes:
 - genotype: G/G
   state: neutral
   phenotype: 'Bad cholesterol: differs by ancestry'
-  conclusion: At this spot near the LINC01830 gene you carry two copies of the G version. In the largest study of blood fats
+  conclusion: At this spot near the LINC01830 gene you carry two copies of the G version. In a large study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), this spot was linked with LDL cholesterol, the "bad"
     cholesterol, but the effect differed between ancestry groups and averaged out to about nothing.
     So we show no single effect. A routine blood test shows your actual level, and that number, not this result, is what a
@@ -21,14 +21,14 @@ genotypes:
 - genotype: G/T
   state: neutral
   phenotype: 'Bad cholesterol: differs by ancestry'
-  conclusion: At this spot near the LINC01830 gene you carry one copy of the T version and one of the G version. In the largest
+  conclusion: At this spot near the LINC01830 gene you carry one copy of the T version and one of the G version. In a large
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), this spot was linked with LDL cholesterol,
     the "bad" cholesterol, but the effect differed between ancestry groups and averaged out to about nothing. So we show no single effect. A routine blood test shows your actual level, and that number, not this result,
     is what a doctor acts on.
 - genotype: T/T
   state: neutral
   phenotype: 'Bad cholesterol: differs by ancestry'
-  conclusion: At this spot near the LINC01830 gene you carry two copies of the T version. In the largest study of blood fats
+  conclusion: At this spot near the LINC01830 gene you carry two copies of the T version. In a large study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), this spot was linked with LDL cholesterol, the "bad"
     cholesterol, but the effect differed between ancestry groups and averaged out to about nothing.
     So we show no single effect. A routine blood test shows your actual level, and that number, not this result, is what a
