@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- statin_response: the section "LDL lowering on a statin, research findings" is now "How far a statin lowers bad cholesterol: research
+  results, not for choosing a dose".
 - lactose_tolerance: P values left the reader's text at four spots; they stay in the study lines.
 - lipidmetabolism, after the review of 3.0.10: where the raising version is the common one, a row now counts the rarer, lowering version.
   One copy was marked as a risk although it means a lower level than most people have. 133 rows, 20 of them named by the review. Two
