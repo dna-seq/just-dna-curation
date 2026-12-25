@@ -29,6 +29,9 @@
   38658550, Supplementary Data 2), tier B, no weight, each figure in mg/dl for the effect allele against the other and never per
   copy, since the paper states no dosage model. Frequencies are read from the summary statistics the authors deposited
   (GCST90319904). Three leads are held: one whose rs number and position disagree, two whose strand differs between the builds.
+- brain_ageing 0.1.0 rebuilt on the polygon (digest 6c083d63777b, content signature 3d840e523063): the 24 epilepsy rows take
+  their direction from the scan that found them and print no figure in the headline. `curate check indels` now passes on its
+  two insertions or deletions, held against GRCh38. The first build, 331dcf4ee2d7, is gone.
 - brain_ageing 0.1.0 on the polygon (digest 331dcf4ee2d7, content signature 30f42f186922), the module's first build: 212 places
   in eight sections (dementia other than APOE, stroke and three kinds of clot-caused stroke, two kinds of epilepsy, Parkinson's
   disease) and one research-only score for Alzheimer's disease. All 212 placed with no reference mismatch. `curate check indels`
