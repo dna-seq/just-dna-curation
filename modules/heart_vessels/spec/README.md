@@ -51,7 +51,17 @@ each move a reading by so little that together they still explain only a small p
 
 ## What changed in 0.1.0
 
-The first release: 113 places in the DNA, in three sections, from one study.
+The first release: 113 places in the DNA, in three sections, from one study, and two small polygenic scores, one for each
+number of a reading. A polygenic score adds up many spots into one number and places a person within a reference group.
+It is for research only: a cuff measures the pressure itself.
+
+| What it adds up | Score | Spots it reads | Tested in |
+|---|---|---:|---|
+| The upper number | PGS003075 (Ma 2022) | 16,283 | 23,072 people of European ancestry |
+| The lower number | PGS002895 (Ma 2022) | 15,687 | 23,074 people of European ancestry |
+
+A score is shown only when at least half of its spots can be read. Both were built and tested in people of European
+ancestry only, so they say less about anyone else. The gap between the two numbers has no score here.
 
 ## How the rows were chosen, for anyone checking the module's work
 

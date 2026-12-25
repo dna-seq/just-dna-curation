@@ -1,4 +1,4 @@
 pgs_id,trait_efo_id,note,group,training_ancestry,training_cohort,match_rate_floor,research_tier
 PGS002955,EFO_0004612,Good cholesterol (HDL) score from ExPRSweb (Ma 2022); tested in 9320 Europeans; 16393 variants,hdl_cholesterol,EUR,"UK Biobank, tuned in the Michigan Genomics Initiative",0.5,research_only
-PGS000115,EFO_0004611,Bad cholesterol (LDL) score (Trinder 2020); built in European, African American and Hispanic people; tested in 439871 Europeans, 10640 East Asian and 4680 African people; 223 variants,ldl_cholesterol,EUR|AFR,,0.5,research_only
+PGS000115,EFO_0004611,"Bad cholesterol (LDL) score (Trinder 2020); built in European, African American and Hispanic people; tested in 439871 Europeans, 10640 East Asian and 4680 African people; 223 variants",ldl_cholesterol,EUR|AFR,,0.5,research_only
 PGS003150,EFO_0004530,Blood fats (triglycerides) score from ExPRSweb (Ma 2022); tested in 9592 Europeans; 5113 variants,triglycerides,EUR,"UK Biobank, tuned in the Michigan Genomics Initiative",0.5,research_only

@@ -49,15 +49,18 @@ section holds rows of more than one trait, its row names each.
   built and tested in people of European ancestry only, so they say less about anyone else. The score for bad
   cholesterol was built in people of European, African American and Hispanic ancestry. No score was found that we
   trust enough for lipoprotein(a).
-- **Results that raise bad cholesterol, blood fats or lipoprotein(a) now say so.** 1,658 results that earlier versions
+- **Results that raise bad cholesterol, blood fats or lipoprotein(a) now say so.** 1,661 results that earlier versions
   marked as neutral are marked as raising the level. Good cholesterol results stay neutral, because more of it is not
   clearly better.
 - **The PCSK9 spot rs11591147 is told from its rare version, T,** which goes with less bad cholesterol. People with one
   or two copies of T are marked as protected; before, the text spoke of the common version raising the level.
 - **Nine headlines no longer show a figure that belongs to other people.** Someone with no copy of a rare heart-disease
   version read the odds of those who carry it; now they read "no copies".
-- **Most P values left the sentences.** 3,057 results named one and no longer do; it stays in the study details. Another
-  108 results, for 36 spots, still name theirs.
+- **P values left the sentences.** No result names one any more; each stays in the study details.
+- **Three spots can now be read for people with one of each letter** (rs28601761, rs13194714 and rs10876169). Their two
+  letters mirror each other on the two strands of DNA, so for two of the same letter nobody can tell which version a file
+  means. One of each is one copy either way, and the text now says so.
+- **Two results say "size of effect unknown"** (CETP rs708272 and APOC3 rs5128), where they said "no figure traced".
 - No spot was added or removed. Versions 3.0.8 and 3.0.9 were the registry's own recompiles of 3.0.7 and carried no
   change of ours.
 
