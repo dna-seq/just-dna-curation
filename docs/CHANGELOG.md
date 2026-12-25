@@ -1,5 +1,6 @@
 ## 2026-12-25
 
+- brain_ageing 0.1.0 rebuilt on the polygon (digest 5965c62156e0, content signature 442203cb4645) from the curator's 9b7616bd7: the tier A epilepsy texts say the Finnish figure is for each copy. It carries its logo. No figure, direction or headline changed. Not in production.
 - statin_response: the curator's points from the page review of 0.3.3. No headline says "LDL", "e2 type" or "e4 type"; the two
   hard headlines read "Muscle pain: likelier on a statin" and "Statin heart protection: no difference found"; each text that
   names LDL cholesterol says what it is; the heritability note is in plain words. No tier or figure changed. For 0.3.4.
