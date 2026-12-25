@@ -19,30 +19,34 @@ genotypes:
 - genotype: G/G
   state: neutral
   phenotype: 'Blood clots: 0 A copies'
-  conclusion: 'At this spot near the CLMB gene you carry two copies of the G version. In a large genetic study of blood clots
-    in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the A version
-    went with higher odds of a clot than the G version (odds ratio 1.146, as the study reports it; the paper does not say
-    how it depends on the number of copies). Its P value is 3.91E-08. The A version is on about 2 % of chromosomes in that
-    study. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and
-    this result says nothing useful about you on its own.'
+  conclusion: >-
+    At this spot near the CLMB gene you carry two copies of the G version. In a large genetic study of blood
+    clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
+    studies), the A version went with higher odds of a clot than the G version (odds ratio 1.146, as the study
+    reports it; the paper does not say how it depends on the number of copies). The A version is on about 2 %
+    of chromosomes in that study. The effect is small: age, weight, surgery, long immobility, cancer,
+    pregnancy and hormones matter far more, and this result says nothing useful about you on its own.
 - genotype: A/G
   state: neutral
   phenotype: 'Blood clots: 1 A, 1.146× odds'
-  conclusion: 'At this spot near the CLMB gene you carry one copy of the A version and one of the G version. In a large genetic
-    study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies),
-    the A version went with higher odds of a clot than the G version (odds ratio 1.146, as the study reports it; the paper
-    does not say how it depends on the number of copies). Its P value is 3.91E-08. The A version is on about 2 % of chromosomes
-    in that study. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more,
-    and this result says nothing useful about you on its own.'
+  conclusion: >-
+    At this spot near the CLMB gene you carry one copy of the A version and one of the G version. In a large
+    genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several
+    ancestries, from 30 studies), the A version went with higher odds of a clot than the G version (odds ratio
+    1.146, as the study reports it; the paper does not say how it depends on the number of copies). The A
+    version is on about 2 % of chromosomes in that study. The effect is small: age, weight, surgery, long
+    immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful about you
+    on its own.
 - genotype: A/A
   state: neutral
   phenotype: 'Blood clots: 2 A, 1.146× odds'
-  conclusion: 'At this spot near the CLMB gene you carry two copies of the A version. In a large genetic study of blood clots
-    in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the A version
-    went with higher odds of a clot than the G version (odds ratio 1.146, as the study reports it; the paper does not say
-    how it depends on the number of copies). Its P value is 3.91E-08. The A version is on about 2 % of chromosomes in that
-    study. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and
-    this result says nothing useful about you on its own.'
+  conclusion: >-
+    At this spot near the CLMB gene you carry two copies of the A version. In a large genetic study of blood
+    clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
+    studies), the A version went with higher odds of a clot than the G version (odds ratio 1.146, as the study
+    reports it; the paper does not say how it depends on the number of copies). The A version is on about 2 %
+    of chromosomes in that study. The effect is small: age, weight, surgery, long immobility, cancer,
+    pregnancy and hormones matter far more, and this result says nothing useful about you on its own.
 studies:
 - note: pmid-36154123
   quote: q13

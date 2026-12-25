@@ -19,33 +19,39 @@ genotypes:
 - genotype: G/G
   state: neutral
   phenotype: 'Blood clots: 0 C copies'
-  conclusion: 'At this spot near the NEK4 gene you carry two copies of the G version. In a large genetic study of blood clots
-    in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the C version
-    went with higher odds of a clot (odds ratio 1.040, as the GWAS Catalog records it; the paper''s own table does not print
-    this variant, and the paper does not say how the effect depends on the number of copies). Its P value is 2e-8. C and G
-    look alike when DNA is read from the other strand, and both are common here, so we could not confirm which of the two
-    the study meant: take the direction with caution. The effect is small: age, weight, surgery, long immobility, cancer,
-    pregnancy and hormones matter far more, and this result says nothing useful about you on its own.'
+  conclusion: >-
+    At this spot near the NEK4 gene you carry two copies of the G version. In a large genetic study of blood
+    clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
+    studies), the C version went with higher odds of a clot (odds ratio 1.040, as the GWAS Catalog records it;
+    the paper's own table does not print this variant, and the paper does not say how the effect depends on
+    the number of copies). C and G look alike when DNA is read from the other strand, and both are common
+    here, so we could not confirm which of the two the study meant: take the direction with caution. The
+    effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more,
+    and this result says nothing useful about you on its own.
 - genotype: C/G
   state: neutral
   phenotype: 'Blood clots: 1 C, 1.040× odds'
-  conclusion: 'At this spot near the NEK4 gene you carry one copy of the C version and one of the G version. In a large genetic
-    study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies),
-    the C version went with higher odds of a clot (odds ratio 1.040, as the GWAS Catalog records it; the paper''s own table
-    does not print this variant, and the paper does not say how the effect depends on the number of copies). Its P value is
-    2e-8. C and G look alike when DNA is read from the other strand, and both are common here, so we could not confirm which
-    of the two the study meant: take the direction with caution. The effect is small: age, weight, surgery, long immobility,
-    cancer, pregnancy and hormones matter far more, and this result says nothing useful about you on its own.'
+  conclusion: >-
+    At this spot near the NEK4 gene you carry one copy of the C version and one of the G version. In a large
+    genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several
+    ancestries, from 30 studies), the C version went with higher odds of a clot (odds ratio 1.040, as the GWAS
+    Catalog records it; the paper's own table does not print this variant, and the paper does not say how the
+    effect depends on the number of copies). C and G look alike when DNA is read from the other strand, and
+    both are common here, so we could not confirm which of the two the study meant: take the direction with
+    caution. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter
+    far more, and this result says nothing useful about you on its own.
 - genotype: C/C
   state: neutral
   phenotype: 'Blood clots: 2 C, 1.040× odds'
-  conclusion: 'At this spot near the NEK4 gene you carry two copies of the C version. In a large genetic study of blood clots
-    in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the C version
-    went with higher odds of a clot (odds ratio 1.040, as the GWAS Catalog records it; the paper''s own table does not print
-    this variant, and the paper does not say how the effect depends on the number of copies). Its P value is 2e-8. C and G
-    look alike when DNA is read from the other strand, and both are common here, so we could not confirm which of the two
-    the study meant: take the direction with caution. The effect is small: age, weight, surgery, long immobility, cancer,
-    pregnancy and hormones matter far more, and this result says nothing useful about you on its own.'
+  conclusion: >-
+    At this spot near the NEK4 gene you carry two copies of the C version. In a large genetic study of blood
+    clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
+    studies), the C version went with higher odds of a clot (odds ratio 1.040, as the GWAS Catalog records it;
+    the paper's own table does not print this variant, and the paper does not say how the effect depends on
+    the number of copies). C and G look alike when DNA is read from the other strand, and both are common
+    here, so we could not confirm which of the two the study meant: take the direction with caution. The
+    effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more,
+    and this result says nothing useful about you on its own.
 verdict_reason: 'The effect is the GWAS Catalog''s record (db-gwas-catalog-2026-12-08#q47). The seed listed C/T, but Ensembl
   gives C and G as the two common versions in Europeans (0.52 and 0.43; T 0.05), so most carriers of G got no result: the
   genotypes are corrected to C/G in 3.0.1. A C/G pair near 0.5 cannot be told apart by strand or frequency: strand_unconfirmed.'
@@ -60,7 +66,7 @@ studies:
     1,426,717 controls; combined discovery+replication cross-ancestry meta-analysis
   stat_significance: unknown
   study_design: gwas_meta_analysis
-  analysis_note: "not in the paper's Tables 1 and 2 as read; the value is the GWAS Catalog's record GCST90797305 (db-gwas-catalog-2026-12-08#q47)"
+  analysis_note: "not in the paper's Tables 1 and 2 as read; the value is the GWAS Catalog's record GCST90797305 (db-gwas-catalog-2026-12-08#q47); P 2e-8 in that record"
   statistical_test: >-
     Not in the paper's 1 and 2 as read; the value is the GWAS Catalog's record GCST90797305
     (db-gwas-catalog-2026-12-08#q47)

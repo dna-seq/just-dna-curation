@@ -30,32 +30,35 @@ genotypes:
   state: neutral
   phenotype: 'Higher Fuchs odds: 2 A (×1.61)'
   conclusion: >-
-    At this spot near the SSBP3 gene you carry two copies of the A version. Fuchs dystrophy slowly clouds the cornea, the
-    clear front of the eye, mostly after middle age. In a study of 3,655 people with it and 254,909 without, the A version
-    went with 1.61 times the odds of the disease against the G version (P = 6.9e-15); above 1 means higher odds, below 1 lower.
-    An independent study of 1,404 people with the disease found the same direction. The A version is the less common one,
-    on about 4 % of chromosomes. The study gives no separate figure for two copies. This is not a diagnosis: an eye specialist
-    finds the disease by examining the cornea.
+    At this spot near the SSBP3 gene you carry two copies of the A version. Fuchs dystrophy slowly clouds the
+    cornea, the clear front of the eye, mostly after middle age. In a study of 3,655 people with it and
+    254,909 without, the A version went with 1.61 times the odds of the disease against the G version; above 1
+    means higher odds, below 1 lower. An independent study of 1,404 people with the disease found the same
+    direction. The A version is the less common one, on about 4 % of chromosomes. The study gives no separate
+    figure for two copies. This is not a diagnosis: an eye specialist finds the disease by examining the
+    cornea.
 - genotype: A/G
   state: neutral
   phenotype: 'Higher Fuchs odds: 1 A (×1.61)'
   conclusion: >-
-    At this spot near the SSBP3 gene you carry one copy of the A version and one of the G version. Fuchs dystrophy slowly
-    clouds the cornea, the clear front of the eye, mostly after middle age. In a study of 3,655 people with it and 254,909
-    without, the A version went with 1.61 times the odds of the disease against the G version (P = 6.9e-15); above 1 means
-    higher odds, below 1 lower. An independent study of 1,404 people with the disease found the same direction. The A version
-    is the less common one, on about 4 % of chromosomes. The study gives no separate figure for two copies. This is not a
-    diagnosis: an eye specialist finds the disease by examining the cornea.
+    At this spot near the SSBP3 gene you carry one copy of the A version and one of the G version. Fuchs
+    dystrophy slowly clouds the cornea, the clear front of the eye, mostly after middle age. In a study of
+    3,655 people with it and 254,909 without, the A version went with 1.61 times the odds of the disease
+    against the G version; above 1 means higher odds, below 1 lower. An independent study of 1,404 people with
+    the disease found the same direction. The A version is the less common one, on about 4 % of chromosomes.
+    The study gives no separate figure for two copies. This is not a diagnosis: an eye specialist finds the
+    disease by examining the cornea.
 - genotype: G/G
   state: neutral
   phenotype: 'Fuchs dystrophy odds: 0 A copies'
   conclusion: >-
-    At this spot near the SSBP3 gene you carry two copies of the G version. Fuchs dystrophy slowly clouds the cornea, the
-    clear front of the eye, mostly after middle age. In a study of 3,655 people with it and 254,909 without, the A version
-    went with 1.61 times the odds of the disease against the G version (P = 6.9e-15); above 1 means higher odds, below 1 lower.
-    An independent study of 1,404 people with the disease found the same direction. The A version is the less common one,
-    on about 4 % of chromosomes. The study gives no separate figure for two copies. This is not a diagnosis: an eye specialist
-    finds the disease by examining the cornea.
+    At this spot near the SSBP3 gene you carry two copies of the G version. Fuchs dystrophy slowly clouds the
+    cornea, the clear front of the eye, mostly after middle age. In a study of 3,655 people with it and
+    254,909 without, the A version went with 1.61 times the odds of the disease against the G version; above 1
+    means higher odds, below 1 lower. An independent study of 1,404 people with the disease found the same
+    direction. The A version is the less common one, on about 4 % of chromosomes. The study gives no separate
+    figure for two copies. This is not a diagnosis: an eye specialist finds the disease by examining the
+    cornea.
 studies:
 - note: pmid-38582945
   quote: q13

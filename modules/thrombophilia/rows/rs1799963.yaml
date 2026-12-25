@@ -30,13 +30,15 @@ genotypes:
 - genotype: A/G
   state: risk
   phenotype: 'Blood clots: 1 A, 2.79× odds'
-  conclusion: 'At this spot in the F2 (prothrombin) gene you carry one copy of prothrombin G20210A (the A version). In a pooled
-    analysis of 31 studies (11,239 adults after a first clot in the veins and 21,521 without), people with one copy had nearly
-    three times the odds of a first clot of people with none (odds ratio 2.79). The effect was stronger in women using oral
-    contraceptives. In the largest genetic study of these clots (Ghouse 2023, 81,190 cases) the A version was among the strongest
-    signals (P = 2.58e-97). Most people who carry it never have a clot: it adds to the risk from age, surgery, long immobility,
-    pregnancy, oestrogen-containing pills and cancer. A clotting blood test, not a DNA file, confirms it; if you carry it,
-    it is worth telling a doctor before surgery, pregnancy or starting oestrogen-containing medicine. Not a diagnosis.'
+  conclusion: >-
+    At this spot in the F2 (prothrombin) gene you carry one copy of prothrombin G20210A (the A version). In a
+    pooled analysis of 31 studies (11,239 adults after a first clot in the veins and 21,521 without), people
+    with one copy had nearly three times the odds of a first clot of people with none (odds ratio 2.79). The
+    effect was stronger in women using oral contraceptives. In the largest genetic study of these clots
+    (Ghouse 2023, 81,190 cases) the A version was among the strongest signals. Most people who carry it never
+    have a clot: it adds to the risk from age, surgery, long immobility, pregnancy, oestrogen-containing pills
+    and cancer. A clotting blood test, not a DNA file, confirms it; if you carry it, it is worth telling a
+    doctor before surgery, pregnancy or starting oestrogen-containing medicine. Not a diagnosis.
 - genotype: A/A
   state: risk
   phenotype: 'Blood clots: 2 A, 6.74× odds'

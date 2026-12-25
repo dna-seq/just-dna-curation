@@ -20,33 +20,36 @@ genotypes:
 - genotype: G/G
   state: neutral
   phenotype: 'Blood clots: 0 A copies'
-  conclusion: 'At this spot near the APOC1P1 gene you carry two copies of the G version. In the largest genetic study of blood
-    clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six cohorts in Denmark,
-    Iceland, the United States, Finland and the United Kingdom), the A version went with higher odds of a clot than the G
-    version (odds ratio 1.092, as the study reports it; the paper does not say how it depends on the number of copies). Its
-    P value is 2.33e-13. The A version is on about 5 % of chromosomes in the study''s participants. The effect is small: age,
-    weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful
-    about you on its own.'
+  conclusion: >-
+    At this spot near the APOC1P1 gene you carry two copies of the G version. In the largest genetic study of
+    blood clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six
+    cohorts in Denmark, Iceland, the United States, Finland and the United Kingdom), the A version went with
+    higher odds of a clot than the G version (odds ratio 1.092, as the study reports it; the paper does not
+    say how it depends on the number of copies). The A version is on about 5 % of chromosomes in the study's
+    participants. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones
+    matter far more, and this result says nothing useful about you on its own.
 - genotype: A/G
   state: neutral
   phenotype: 'Blood clots: 1 A, 1.092× odds'
-  conclusion: 'At this spot near the APOC1P1 gene you carry one copy of the A version and one of the G version. In the largest
-    genetic study of blood clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six
-    cohorts in Denmark, Iceland, the United States, Finland and the United Kingdom), the A version went with higher odds of
-    a clot than the G version (odds ratio 1.092, as the study reports it; the paper does not say how it depends on the number
-    of copies). Its P value is 2.33e-13. The A version is on about 5 % of chromosomes in the study''s participants. The effect
-    is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says
-    nothing useful about you on its own.'
+  conclusion: >-
+    At this spot near the APOC1P1 gene you carry one copy of the A version and one of the G version. In the
+    largest genetic study of blood clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671
+    who had not, from six cohorts in Denmark, Iceland, the United States, Finland and the United Kingdom), the
+    A version went with higher odds of a clot than the G version (odds ratio 1.092, as the study reports it;
+    the paper does not say how it depends on the number of copies). The A version is on about 5 % of
+    chromosomes in the study's participants. The effect is small: age, weight, surgery, long immobility,
+    cancer, pregnancy and hormones matter far more, and this result says nothing useful about you on its own.
 - genotype: A/A
   state: neutral
   phenotype: 'Blood clots: 2 A, 1.092× odds'
-  conclusion: 'At this spot near the APOC1P1 gene you carry two copies of the A version. In the largest genetic study of blood
-    clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six cohorts in Denmark,
-    Iceland, the United States, Finland and the United Kingdom), the A version went with higher odds of a clot than the G
-    version (odds ratio 1.092, as the study reports it; the paper does not say how it depends on the number of copies). Its
-    P value is 2.33e-13. The A version is on about 5 % of chromosomes in the study''s participants. The effect is small: age,
-    weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful
-    about you on its own.'
+  conclusion: >-
+    At this spot near the APOC1P1 gene you carry two copies of the A version. In the largest genetic study of
+    blood clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six
+    cohorts in Denmark, Iceland, the United States, Finland and the United Kingdom), the A version went with
+    higher odds of a clot than the G version (odds ratio 1.092, as the study reports it; the paper does not
+    say how it depends on the number of copies). The A version is on about 5 % of chromosomes in the study's
+    participants. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones
+    matter far more, and this result says nothing useful about you on its own.
 studies:
 - note: pmid-36658437
   quote: q89

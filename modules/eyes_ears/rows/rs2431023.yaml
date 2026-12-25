@@ -30,37 +30,40 @@ genotypes:
   state: neutral
   phenotype: 'Glaucoma: strand unresolved'
   conclusion: >-
-    At this spot near the TCF12 gene you carry two copies of the A version. Open-angle glaucoma slowly damages the nerve of
-    the eye, often without early signs. In a study of 34,179 people with it and 349,321 without, of European, Asian and African
-    ancestry, each copy of the A version went with 1.07 times the odds of glaucoma (P = 1.1e-11); above 1 means higher odds,
-    below 1 lower. A separate group of 43,254 people with glaucoma showed the same direction. The A version is the less common
-    one in Europeans, on about 42 % of chromosomes. Caution: A and T read the same on either DNA strand, so your file may
-    name these two versions the other way round from the study, and no direction is given for you. This is not a diagnosis:
-    age, family history and eye pressure count more than most single spots, and an eye pressure and optic nerve check finds
+    At this spot near the TCF12 gene you carry two copies of the A version. Open-angle glaucoma slowly damages
+    the nerve of the eye, often without early signs. In a study of 34,179 people with it and 349,321 without,
+    of European, Asian and African ancestry, each copy of the A version went with 1.07 times the odds of
+    glaucoma; above 1 means higher odds, below 1 lower. A separate group of 43,254 people with glaucoma showed
+    the same direction. The A version is the less common one in Europeans, on about 42 % of chromosomes.
+    Caution: A and T read the same on either DNA strand, so your file may name these two versions the other
+    way round from the study, and no direction is given for you. This is not a diagnosis: age, family history
+    and eye pressure count more than most single spots, and an eye pressure and optic nerve check finds
     glaucoma early whatever your result.
 - genotype: A/T
   state: neutral
   phenotype: 'Glaucoma: strand unresolved'
   conclusion: >-
-    At this spot near the TCF12 gene you carry one copy of the A version and one of the T version. Open-angle glaucoma slowly
-    damages the nerve of the eye, often without early signs. In a study of 34,179 people with it and 349,321 without, of European,
-    Asian and African ancestry, each copy of the A version went with 1.07 times the odds of glaucoma (P = 1.1e-11); above
-    1 means higher odds, below 1 lower. A separate group of 43,254 people with glaucoma showed the same direction. The A version
-    is the less common one in Europeans, on about 42 % of chromosomes. Caution: A and T read the same on either DNA strand,
-    so your file may name these two versions the other way round from the study, and no direction is given for you. This is
-    not a diagnosis: age, family history and eye pressure count more than most single spots, and an eye pressure and optic
+    At this spot near the TCF12 gene you carry one copy of the A version and one of the T version. Open-angle
+    glaucoma slowly damages the nerve of the eye, often without early signs. In a study of 34,179 people with
+    it and 349,321 without, of European, Asian and African ancestry, each copy of the A version went with 1.07
+    times the odds of glaucoma; above 1 means higher odds, below 1 lower. A separate group of 43,254 people
+    with glaucoma showed the same direction. The A version is the less common one in Europeans, on about 42 %
+    of chromosomes. Caution: A and T read the same on either DNA strand, so your file may name these two
+    versions the other way round from the study, and no direction is given for you. This is not a diagnosis:
+    age, family history and eye pressure count more than most single spots, and an eye pressure and optic
     nerve check finds glaucoma early whatever your result.
 - genotype: T/T
   state: neutral
   phenotype: 'Glaucoma: strand unresolved'
   conclusion: >-
-    At this spot near the TCF12 gene you carry two copies of the T version. Open-angle glaucoma slowly damages the nerve of
-    the eye, often without early signs. In a study of 34,179 people with it and 349,321 without, of European, Asian and African
-    ancestry, each copy of the A version went with 1.07 times the odds of glaucoma (P = 1.1e-11); above 1 means higher odds,
-    below 1 lower. A separate group of 43,254 people with glaucoma showed the same direction. The A version is the less common
-    one in Europeans, on about 42 % of chromosomes. Caution: A and T read the same on either DNA strand, so your file may
-    name these two versions the other way round from the study, and no direction is given for you. This is not a diagnosis:
-    age, family history and eye pressure count more than most single spots, and an eye pressure and optic nerve check finds
+    At this spot near the TCF12 gene you carry two copies of the T version. Open-angle glaucoma slowly damages
+    the nerve of the eye, often without early signs. In a study of 34,179 people with it and 349,321 without,
+    of European, Asian and African ancestry, each copy of the A version went with 1.07 times the odds of
+    glaucoma; above 1 means higher odds, below 1 lower. A separate group of 43,254 people with glaucoma showed
+    the same direction. The A version is the less common one in Europeans, on about 42 % of chromosomes.
+    Caution: A and T read the same on either DNA strand, so your file may name these two versions the other
+    way round from the study, and no direction is given for you. This is not a diagnosis: age, family history
+    and eye pressure count more than most single spots, and an eye pressure and optic nerve check finds
     glaucoma early whatever your result.
 flags:
 - token: strand_unconfirmed

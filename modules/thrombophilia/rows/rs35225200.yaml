@@ -20,30 +20,34 @@ genotypes:
 - genotype: A/A
   state: neutral
   phenotype: 'Blood clots: 0 C copies'
-  conclusion: 'At this spot near the BANK1 gene you carry two copies of the A version. In a large genetic study of blood clots
-    in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the C version
-    went with higher odds of a clot than the A version (odds ratio 1.066, as the study reports it; the paper does not say
-    how it depends on the number of copies). Its P value is 1.89E-08. The C version is on about 8 % of chromosomes in that
-    study. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and
-    this result says nothing useful about you on its own.'
+  conclusion: >-
+    At this spot near the BANK1 gene you carry two copies of the A version. In a large genetic study of blood
+    clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
+    studies), the C version went with higher odds of a clot than the A version (odds ratio 1.066, as the study
+    reports it; the paper does not say how it depends on the number of copies). The C version is on about 8 %
+    of chromosomes in that study. The effect is small: age, weight, surgery, long immobility, cancer,
+    pregnancy and hormones matter far more, and this result says nothing useful about you on its own.
 - genotype: A/C
   state: neutral
   phenotype: 'Blood clots: 1 C, 1.066× odds'
-  conclusion: 'At this spot near the BANK1 gene you carry one copy of the C version and one of the A version. In a large genetic
-    study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies),
-    the C version went with higher odds of a clot than the A version (odds ratio 1.066, as the study reports it; the paper
-    does not say how it depends on the number of copies). Its P value is 1.89E-08. The C version is on about 8 % of chromosomes
-    in that study. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more,
-    and this result says nothing useful about you on its own.'
+  conclusion: >-
+    At this spot near the BANK1 gene you carry one copy of the C version and one of the A version. In a large
+    genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several
+    ancestries, from 30 studies), the C version went with higher odds of a clot than the A version (odds ratio
+    1.066, as the study reports it; the paper does not say how it depends on the number of copies). The C
+    version is on about 8 % of chromosomes in that study. The effect is small: age, weight, surgery, long
+    immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful about you
+    on its own.
 - genotype: C/C
   state: neutral
   phenotype: 'Blood clots: 2 C, 1.066× odds'
-  conclusion: 'At this spot near the BANK1 gene you carry two copies of the C version. In a large genetic study of blood clots
-    in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the C version
-    went with higher odds of a clot than the A version (odds ratio 1.066, as the study reports it; the paper does not say
-    how it depends on the number of copies). Its P value is 1.89E-08. The C version is on about 8 % of chromosomes in that
-    study. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and
-    this result says nothing useful about you on its own.'
+  conclusion: >-
+    At this spot near the BANK1 gene you carry two copies of the C version. In a large genetic study of blood
+    clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
+    studies), the C version went with higher odds of a clot than the A version (odds ratio 1.066, as the study
+    reports it; the paper does not say how it depends on the number of copies). The C version is on about 8 %
+    of chromosomes in that study. The effect is small: age, weight, surgery, long immobility, cancer,
+    pregnancy and hormones matter far more, and this result says nothing useful about you on its own.
 studies:
 - note: pmid-36154123
   quote: q21
