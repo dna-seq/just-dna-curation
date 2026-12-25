@@ -20,7 +20,7 @@ genotypes:
     You carry two copies of the C version (written -13907*G on the gene's own strand), a variant that keeps the lactase enzyme
     working into adulthood and is found mainly in people with East African ancestry. One copy is enough. In 356 Ethiopians
     given a lactose tolerance test, 44 copies of this version were in people who digested lactose and 2 in people who did
-    not (P = 1.91e-16). Whether milk upsets you also depends on how much lactose you take, your gut bacteria and other gut
+    not. Whether milk upsets you also depends on how much lactose you take, your gut bacteria and other gut
     conditions; a doctor, not a DNA file, diagnoses lactose intolerance.
 - genotype: C/G
   state: protective
@@ -29,7 +29,7 @@ genotypes:
     You carry one copy of the C version (written -13907*G on the gene's own strand), a variant that keeps the lactase enzyme
     working into adulthood and is found mainly in people with East African ancestry. One copy is enough. In 356 Ethiopians
     given a lactose tolerance test, 44 copies of this version were in people who digested lactose and 2 in people who did
-    not (P = 1.91e-16). Whether milk upsets you also depends on how much lactose you take, your gut bacteria and other gut
+    not. Whether milk upsets you also depends on how much lactose you take, your gut bacteria and other gut
     conditions; a doctor, not a DNA file, diagnoses lactose intolerance.
 - genotype: G/G
   state: neutral
