@@ -20,6 +20,10 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   leave and any value no study line holds, `--write` writes. `checks.sh MODULE...` there runs every check and a trial export.
 - **Open with others:** thrombophilia's reverse line for rs1572088853 in `spec/resolution.csv` (module seat, changing it as this is
   written); the REQUIREMENTS line of Big Five that keeps the strand flag on four-letter spots (lead, asked in 654887205).
+- **In hand: brain_ageing's Parkinson's section**, 38 rows, then its brain-structure section. `modules/brain_ageing/PROGRESS.md`, "Next", has
+  the findings; the lookups are in the account's curator-scripts folder, under `brain_parkinsons/`.
+- **FinnGen's `/api/variant` hides weak results.** Read the full summary file by position instead; `pdtbx.py` there does 38 places in
+  under a minute.
 - **The strand flag on a spot with four recorded letters is settled by frequency:** where 1000 Genomes Europeans carry only the study's own two
   letters, the study cannot have meant the other strand, and the flag goes. A/T and C/G pairs stay unsettled.
 - **A headline, its sentence and its state change together.** A sentence corrected alone left three results saying "more"
