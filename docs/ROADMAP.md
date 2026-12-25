@@ -227,6 +227,15 @@ thing that is wrong today only because the released library cannot do it yet, an
    keyed on, the base checked there before the lift is used, and the species' own Ensembl asked for a record
    carrying the row's pair. Nothing of this item is owed.
 
+8. **The module's `spec/resolution.csv` is left out of the first placing run after the species is stated**, then
+   written again from what the server answers (just-dna-lite, 2026-12-25, from the registry's draft note for the
+   0.44 preview, https://github.com/dna-seq/just-dna-registry/blob/a813517/docs/INTEGRATION_0_44.md). A file made
+   before the module stated its species holds human placings, and the server takes a placed row as settled and
+   never asks again — so the old answers survive the change that was meant to replace them. The same note says a
+   module on an animal build that states no species is still looked up in human sources, with a `missing_species`
+   warning and a line in `enrichment.notes`: the species goes in first, and that warning is read rather than
+   skimmed past.
+
 **Done when** the dog module's rows stand with their evidence at the ladder's tiers, every position read from a
 named paper's own table on CanFam3.1, each row carrying its breed and the number of animals behind it, and
 **the module has been run against a real dog's genotype file with its HTML report attached in the module's topic**
