@@ -1,4 +1,4 @@
-# Big Five Personality SNPs, version 3.2.11
+# Big Five Personality SNPs, version 3.2.12
 
 Common DNA variants associated with the five broad personality traits (extraversion, agreeableness,
 conscientiousness, neuroticism, openness to experience). Each row says whether a person's version of a spot was
@@ -51,6 +51,17 @@ section holds rows of more than one trait, its row names each.
 | Conscientiousness | about 44 % (twins, NEO-PI-R twin study) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Openness | about 61 % (twins, NEO-PI-R twin study) | not yet found | High (genes overall; common spots not yet found) |
 | Agreeableness | about 41 % (twins, NEO-PI-R twin study) | not yet found | Moderate (genes overall; common spots not yet found) |
+
+## What changed in 3.2.12
+
+- **Headlines give the direction and the number of copies.** They read "Lower neuroticism: 1 G" and no longer add a figure per
+  copy, because the figure is on a study's own score scale and says little to a reader. It stays in the study details.
+- **Sixty-seven spots no longer give a result that your file cannot settle.** Their two versions are letters that mirror each other
+  on the two strands of DNA (A and T, or C and G), so two of the same letter cannot be matched to the version the study counted.
+  The headline now says so. Someone with one of each letter keeps their result.
+- At eleven other spots of that kind the warning is gone, because Europeans carry only the study's own two letters there.
+- The texts no longer print P values.
+- No spot was added or removed, and no effect or direction changed.
 
 ## What changed in 3.2.11
 
@@ -177,7 +188,8 @@ module carries a weight.
 - Effect sizes are betas per allele on each trait's scale as the source study reports it; `effect_allele` names the
   allele the beta is for.
 - A strand-ambiguous pair (A/T, C/G) whose orientation no reference record can confirm carries
-  `strand_unconfirmed`; its text warns that a genotype file may name the two versions the other way round.
+  `strand_unconfirmed`; a genotype file may name the two versions the other way round, so two of the same letter
+  read "cannot be matched".
 - "Replicated" in the anchor means reported before, partly in the same cohorts, not independently confirmed.
 - The gene named is a label for the spot (Ensembl VEP 116), never a causal claim.
 - Ancestry: the anchor's lead variants come from its EUR-like, transancestry and (few) AFR-like analyses, the row
@@ -207,4 +219,4 @@ its text, and a commercial distribution has to answer for those lines.
 | `resolution.csv`, `literature.csv` | enricher-shaped and committed: coordinates and the citation checks travel with the module |
 | `licensing.csv` | the sources and the terms each was used under |
 
-Built with just-dna-compiler and just-dna-enricher 0.9, strict.
+Version 3.2.12 was enriched with just-dna-enricher 0.13.0, strict, as its own attestation records.

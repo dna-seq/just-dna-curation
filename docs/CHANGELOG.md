@@ -49,6 +49,9 @@
 - eyes_ears and thrombophilia: P values are out of every result text, 1,929 texts in 643 rows and 465 in 161, and stay in the
   study details. The 23 values that stood nowhere else, 21 read from the GWAS Catalog and two tests of whether a study's groups
   agree, moved into the curator's analysis notes, which no report prints.
+- Four versions on the polygon with the cut words repaired: coronary 2.4.8 (digest 10c74173ff1d), thrombophilia 3.0.6 (6367fef28d94),
+  bones_joints_pain 0.1.2 (49045c52b27e), where 31 mirror-letter results also lose the direction they still carried, and
+  big_five_personality_snps 3.2.12 (3b2462490299): headlines in direction and copies, 67 mirror-letter spots cannot be matched.
 - vo2max 3.0.5 on the polygon (digest 462deb4d8292): headlines give direction and copies without a raw figure, one mirror-letter spot cannot be matched, no P value in a text.
 - coronary 2.4.7 on the polygon (digest ca17c401b13e): at rs964184, rs1746048, rs2943634 and rs599839 the headline and the result agree, where production has contradicted itself since 2.4.2; rs1333049 cannot be matched for two of the same letter; no P value in a text.
 - sleep_rhythm_quirks 1.0.12 on the polygon (digest ff4f7526a869): at 21 spots whose two versions are mirror letters, two of the same letter read "cannot be matched" in the headline too, where production 1.0.11 still counts copies there. Nothing else changes.
