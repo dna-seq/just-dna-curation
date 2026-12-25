@@ -106,3 +106,16 @@ hundreds of thousands. A score that small is a handful of spots wearing a score'
 reports those spots as rows.
 
 Osteoarthritis and migraine, the module's two largest sections, have no trait file in the catalogue at all.
+
+## The percentile behind a rank has its own quality, per ancestry (curator, 2026-12-25)
+
+Anton, the same day: "we have quality scores for all prs-ses and we computed percentiles where we could". Those
+percentile files carry a check of their own, `1000g_distribution_quality_issues.parquet`: 4,311 flagged entries,
+of which 4,215 are a collapsed percentile, where the rank cannot separate people at all. **The flags are per
+ancestry**, so one score can be sound for one group and useless for another, and each flag names the action it
+recommends.
+
+**None of the seven scores of the first round is flagged in any ancestry.** The rule it leaves behind is for the
+rounds after it: a rank reaches a reader only where the distribution behind it is unflagged for that reader's
+ancestry. A module cannot know that by itself, because it does not know whose genome it is read against, so the
+check belongs at render time, against the same file.
