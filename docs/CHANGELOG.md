@@ -1,5 +1,9 @@
 ## 2026-12-25
 
+- metabolism_kidneys 0.1.1 (293ce938f5c3), heart_vessels 0.1.2 (3ccbb32a50b3) and brain_ageing 0.1.1 (f9be791ac3b1) on the polygon: a
+  truer urate heading, a twin range for the pressure gap, and 23 spots that count the less common version. Not in production.
+- gut_liver_teeth README: Barrett's introduction no longer counts 5,582 people with gullet cancer as having Barrett's; the bilirubin
+  study's people all had metabolic syndrome; heritability notes in plain words; the score note says where it was tested.
 - lipidmetabolism 3.0.12 on the polygon (digest 15e59038656d, content signature 923835cb300e): rs328 and rs6756629 count their
   rarer, lowering version, which is what held 3.0.11. Not in production.
 - brain_ageing, the curator's points of the second page review of 0.1.0: 24 rows count the less common version where they
@@ -10,7 +14,6 @@
   opening no longer calls every effect outside eye colour small, and the tanning table names both groups of people.
 - eyes_ears 0.3.4 on the polygon (digest e95f55039399, content signature 2c274aaca512): the curator's plainer texts, and the
   evidence letters explained. No result changed. Neither is in production.
-- metabolism_kidneys 0.1.1: README and version written, tables not built yet.
 - big_five_personality_snps 3.2.13 on the polygon (digest 63aff84268c4, content signature a8868eb997b2): texts and headlines
   count the same version, the scores' notes say how weak they are, four traits have a common-spot heritability, and each section
   says that a spot makes only a tiny difference. No result changed. Not in production.

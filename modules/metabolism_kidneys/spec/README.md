@@ -55,7 +55,8 @@ module, tells about one person.
 
 - **The urate section has a truer name.** It said that urate causes gout when it stays high. A level that stays high raises
   the chance of gout, and many people with a high level never get it.
-- No spot was added or removed, and no result changed.
+- Four results whose text says "effect unknown" no longer carry a figure in the data file.
+- No spot was added or removed, and no result changed its direction.
 
 ## What changed in 0.1.0
 

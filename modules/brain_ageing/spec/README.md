@@ -1,4 +1,4 @@
-# Brain ageing, version 0.1.0
+# Brain ageing, version 0.1.1
 
 A module about four conditions of the brain: dementia, stroke, epilepsy and Parkinson's disease. Each row says which
 version of a DNA spot was, on average, a little more or a little less common among people with the condition. **None of
@@ -88,6 +88,15 @@ found" means that no published figure has been read yet: it never means that gen
 | Generalised epilepsy: seizures that take in the whole brain from the start | not yet found | not yet found | Unknown: the study behind these spots measured no inherited share, and no figure from another study has been read yet. This does not mean that genes play no part |
 | Parkinson's disease: common spots | not yet found | about 22 % (18 to 26 %, in patients examined by a clinician) | Low to moderate; the 47 spots here explain only a part of it |
 
+## What changed in 0.1.1
+
+- **At 23 spots the result now counts the less common version.** Before, it counted the version that most people carry twice, so
+  a headline and its text could seem to point different ways. The studies' figures are the same, told from the other version.
+- **rs60401382, a stroke spot near HTRA1, has evidence letter B, where it had A.** Its study shows no
+  separate group of people in which the link was found again.
+- The dementia texts say that part of the people counted had a parent, a brother or a sister with dementia, not only a parent.
+- No spot was added or removed.
+
 ## What changed in 0.1.0
 
 The first release: 212 places in the DNA, in eight sections, and one polygenic score.
@@ -98,7 +107,8 @@ The first release: 212 places in the DNA, in eight sections, and one polygenic s
   Table 2. All 89 rows are tier B: earlier studies that found these places share samples with it.
 - **Stroke.** The GIGASTROKE consortium's 2022 cross-ancestry meta-analysis (PMID 36180795), Supplementary Table 4. The tier is the
   paper's own confidence class in Supplementary Table 14: high is A, intermediate is B. Low-confidence places did not repeat
-  and are not in the report.
+  and are not in the report. One place is an exception: rs60401382, near HTRA1, is B. The paper calls it high because rare changes
+  in that gene cause a stroke disease of their own, not because the link was found again in another group of people.
 - **Epilepsy.** The International League Against Epilepsy's 2023 meta-analysis (PMID 37653029), Table 1, for the places; FinnGen
   release 12 for the odds ratios. Tier A means that FinnGen points the same way at a P value under 0.05.
 - **Parkinson's disease.** Nalls 2019 (PMID 31701892), Table 1, 38 rows; and Kim 2024 (PMID 38155330), Table 2, nine of its
