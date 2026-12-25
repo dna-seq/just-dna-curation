@@ -20,6 +20,10 @@ The curator's order of work for this module, and why that order.
 
 ## Done
 
+- **The nine tier C rows are `dropped`** (2026-12-25): rs113916171, rs114798023, rs1487504, rs1973765, rs4298492, rs73852583, rs2405068,
+  rs2738158 and rs141749679. The exporter leaves out only a dropped row, so a verdict reason that said "kept out of the report" kept
+  nothing out. 212 spots remain. A tier C row added later is `dropped` from the start.
+
 - **Nine more Parkinson's rows, from Kim 2024's Table 2** (2026-12-25, corpus/pmid-38155330.md), all tier B with `proxy_cases`. Its other three
   new loci (IRS2, MYLK2, USP25) differ between ancestries and have no single figure to give a reader, so they make no row. The odds
   ratios are worked out from the log odds the table prints.

@@ -1,15 +1,15 @@
 rsid: rs1973765
-gene: LSP1¶
+gene: LSP1
 group: stroke_lead
 trait: ischaemic_stroke
-verdict: added
+verdict: dropped
 verdict_reason: >-
   A lead of the GIGASTROKE consortium's 2022 cross-ancestry meta-analysis, Supplementary Table 4A
   (pmid-36180795#q92): the table prints C as the effect allele against T, frequency 0.4821, odds ratio 1.04 with an
   interval of 1.02-1.05, probability 1.998e-08, in 80376 events out of 1437440. The measured outcome is ischaemic
   stroke, the kind caused by a clot rather than a bleed. Tier C: Supplementary Table 14 gives this place a
   confidence of low (pmid-36180795#q93), which means it did not repeat; the row is kept out of the report rather
-  than shown as a finding. The paper marks the locus as new. No weight. Gene: LSP1¶, the nearest label the paper
+  than shown as a finding. The paper marks the locus as new. No weight. Gene: LSP1, the nearest label the paper
   gives, never a claim about cause.
 tier:
   value: C
@@ -30,49 +30,49 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Ischaemic stroke: 2 C (1.04× odds/copy)'
+  phenotype: 'Higher clot-stroke odds: 2 C (1.04×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene LSP1¶, you carry two copies of C. The study measured ischaemic stroke, the
-    kind caused by a clot rather than a bleed. It compared 80376 events against the rest of 1437440 people, in
-    people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each copy of C
-    went with 1.04 times the odds, about 4.0% higher odds per copy. C is carried on about 48.2% of chromosomes in
-    the study. This is an average difference between large groups and does not say whether you will have a stroke.
-    The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise,
-    and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or speech that
-    will not come is an emergency: call an ambulance at once.
+    At this spot, in or beside the gene LSP1, you carry two copies of C. The study measured ischaemic stroke, the
+    kind caused by a clot rather than a bleed. It compared 80,376 people who had it with the rest of 1,437,440
+    people, in people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each
+    copy of C went with 1.04 times the odds, about 4% higher odds per copy. C is carried on about 48.2% of
+    chromosomes in the study. This is an average difference between large groups and does not say whether you will
+    have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes,
+    weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping
+    face or speech that will not come is an emergency: call an ambulance at once.
 - genotype: C/T
   state: neutral
-  phenotype: 'Ischaemic stroke: 1 C (1.04× odds/copy)'
+  phenotype: 'Higher clot-stroke odds: 1 C (1.04×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene LSP1¶, you carry one copy of C and one of T. The study measured ischaemic
-    stroke, the kind caused by a clot rather than a bleed. It compared 80376 events against the rest of 1437440
-    people, in people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each
-    copy of C went with 1.04 times the odds, about 4.0% higher odds per copy. C is carried on about 48.2% of
-    chromosomes in the study. This is an average difference between large groups and does not say whether you will
-    have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight
-    and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
-    speech that will not come is an emergency: call an ambulance at once.
+    At this spot, in or beside the gene LSP1, you carry one copy of C and one of T. The study measured ischaemic
+    stroke, the kind caused by a clot rather than a bleed. It compared 80,376 people who had it with the rest of
+    1,437,440 people, in people of European, East Asian, African American, South Asian and Hispanic ancestry
+    together. Each copy of C went with 1.04 times the odds, about 4% higher odds per copy. C is carried on about
+    48.2% of chromosomes in the study. This is an average difference between large groups and does not say whether
+    you will have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat,
+    diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a
+    drooping face or speech that will not come is an emergency: call an ambulance at once.
 - genotype: T/T
   state: neutral
-  phenotype: 'Ischaemic stroke: no copies of C'
+  phenotype: 'Clot-caused stroke: 0 C copies'
   conclusion: >-
-    At this spot, in or beside the gene LSP1¶, you carry two copies of T and none of the C version this study
-    measured. The study measured ischaemic stroke, the kind caused by a clot rather than a bleed. It compared 80376
-    events against the rest of 1437440 people, in people of European, East Asian, African American, South Asian and
-    Hispanic ancestry together. Each copy of C went with 1.04 times the odds, about 4.0% higher odds per copy. C is
-    carried on about 48.2% of chromosomes in the study, and you carry none of it. This is an average difference
-    between large groups and does not say whether you will have a stroke. The things that matter most are blood
-    pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed
-    or treated. Sudden weakness on one side, a drooping face or speech that will not come is an emergency: call an
-    ambulance at once.
+    At this spot, in or beside the gene LSP1, you carry two copies of T and none of the C version this study
+    measured. The study measured ischaemic stroke, the kind caused by a clot rather than a bleed. It compared
+    80,376 people who had it with the rest of 1,437,440 people, in people of European, East Asian, African
+    American, South Asian and Hispanic ancestry together. Each copy of C went with 1.04 times the odds, about 4%
+    higher odds per copy. C is carried on about 48.2% of chromosomes in the study, and you carry none of it. This
+    is an average difference between large groups and does not say whether you will have a stroke. The things that
+    matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one
+    of them can be changed or treated. Sudden weakness on one side, a drooping face or speech that will not come
+    is an emergency: call an ambulance at once.
 studies:
 - note: pmid-36180795
   quote: q92
   role: anchor
   trait: ischaemic_stroke
   population: >-
-    80376 people who had a stroke of the kind this row reports, against the rest of 1437440, in people of European,
-    East Asian, African American, South Asian and Hispanic ancestry together
+    80,376 people who had a stroke of the kind this row reports, against the rest of 1,437,440, in people of
+    European, East Asian, African American, South Asian and Hispanic ancestry together
   ancestry:
   - EUR
   - EAS

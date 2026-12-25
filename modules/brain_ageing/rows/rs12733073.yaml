@@ -33,50 +33,51 @@ flags:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Dementia: 2 A (1.25× odds/copy)'
+  phenotype: 'Higher dementia odds: 2 A (1.25×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene PTPRC, you carry two copies of A. Dementia here is Alzheimer's disease or a
-    dementia related to it, and the study counted two kinds of person as a case: someone with the diagnosis, and
+    At this spot, in or beside the gene PTPRC, you carry two copies of A. Dementia here is Alzheimer's disease or
+    a dementia related to it, and the study counted two kinds of person as a case: someone with the diagnosis, and
     someone who reported a parent with dementia. So a figure from it describes that mixed group rather than
-    diagnosed people alone. In 128,681 cases or proxy cases and 849,833 controls, each copy of A went with 1.25
-    times the odds, about 25.0% higher odds per copy. Two copies of A is very rare: it is carried on about 11.1 in
-    1,000 chromosomes, so almost nobody has two, and the study's figure is in practice what one copy does. Everyone
-    studied was of European ancestry, so the figure may read differently elsewhere. This is an average difference
-    between large groups and does not say whether you will develop dementia. Age is by far the largest factor, and
-    the ones a person can move are blood pressure, hearing, physical activity, smoking and education. The strongest
-    inherited factor known for dementia, the APOE type, is not in this section: reading it needs two spots rather
-    than one, and a separate module does that. Worries about memory go to a doctor, who can test things a DNA file
-    cannot.
+    diagnosed people alone. Among 128,681 people with dementia or with a parent who had it, compared with 849,833
+    other people, each copy of A went with 1.25 times the odds, about 25% higher odds per copy. Two copies of A is
+    very rare: it is carried on about 11.1 in 1,000 chromosomes, so almost nobody has two, and the study's figure
+    is in practice what one copy does. Everyone studied was of European ancestry, so the figure may read
+    differently elsewhere. This is an average difference between large groups and does not say whether you will
+    develop dementia. Age is by far the largest factor, and the ones a person can move are blood pressure,
+    hearing, physical activity, smoking and education. The strongest inherited factor known for dementia, the APOE
+    type, is not in this section: reading it needs two spots rather than one, and a separate module does that.
+    Worries about memory go to a doctor, who can test things a DNA file cannot.
 - genotype: A/G
   state: neutral
-  phenotype: 'Dementia: 1 A (1.25× odds/copy)'
+  phenotype: 'Higher dementia odds: 1 A (1.25×/copy)'
   conclusion: >-
     At this spot, in or beside the gene PTPRC, you carry one copy of A and one of G. Dementia here is Alzheimer's
     disease or a dementia related to it, and the study counted two kinds of person as a case: someone with the
     diagnosis, and someone who reported a parent with dementia. So a figure from it describes that mixed group
-    rather than diagnosed people alone. In 128,681 cases or proxy cases and 849,833 controls, each copy of A went
-    with 1.25 times the odds, about 25.0% higher odds per copy. A is carried on about 1.1% of chromosomes in the
-    study. Everyone studied was of European ancestry, so the figure may read differently elsewhere. This is an
-    average difference between large groups and does not say whether you will develop dementia. Age is by far the
-    largest factor, and the ones a person can move are blood pressure, hearing, physical activity, smoking and
-    education. The strongest inherited factor known for dementia, the APOE type, is not in this section: reading it
-    needs two spots rather than one, and a separate module does that. Worries about memory go to a doctor, who can
-    test things a DNA file cannot.
+    rather than diagnosed people alone. Among 128,681 people with dementia or with a parent who had it, compared
+    with 849,833 other people, each copy of A went with 1.25 times the odds, about 25% higher odds per copy. A is
+    carried on about 1.1% of chromosomes in the study. Everyone studied was of European ancestry, so the figure
+    may read differently elsewhere. This is an average difference between large groups and does not say whether
+    you will develop dementia. Age is by far the largest factor, and the ones a person can move are blood
+    pressure, hearing, physical activity, smoking and education. The strongest inherited factor known for
+    dementia, the APOE type, is not in this section: reading it needs two spots rather than one, and a separate
+    module does that. Worries about memory go to a doctor, who can test things a DNA file cannot.
 - genotype: G/G
   state: neutral
   phenotype: 'Dementia: 0 A copies'
   conclusion: >-
     At this spot, in or beside the gene PTPRC, you carry two copies of G and none of the A version this study
     measured. Dementia here is Alzheimer's disease or a dementia related to it, and the study counted two kinds of
-    person as a case: someone with the diagnosis, and someone who reported a parent with dementia. So a figure from
-    it describes that mixed group rather than diagnosed people alone. In 128,681 cases or proxy cases and 849,833
-    controls, each copy of A went with 1.25 times the odds, about 25.0% higher odds per copy. A is carried on about
-    1.1% of chromosomes in the study, and you carry none of it. Everyone studied was of European ancestry, so the
-    figure may read differently elsewhere. This is an average difference between large groups and does not say
-    whether you will develop dementia. Age is by far the largest factor, and the ones a person can move are blood
-    pressure, hearing, physical activity, smoking and education. The strongest inherited factor known for dementia,
-    the APOE type, is not in this section: reading it needs two spots rather than one, and a separate module does
-    that. Worries about memory go to a doctor, who can test things a DNA file cannot.
+    person as a case: someone with the diagnosis, and someone who reported a parent with dementia. So a figure
+    from it describes that mixed group rather than diagnosed people alone. Among 128,681 people with dementia or
+    with a parent who had it, compared with 849,833 other people, each copy of A went with 1.25 times the odds,
+    about 25% higher odds per copy. A is carried on about 1.1% of chromosomes in the study, and you carry none of
+    it. Everyone studied was of European ancestry, so the figure may read differently elsewhere. This is an
+    average difference between large groups and does not say whether you will develop dementia. Age is by far the
+    largest factor, and the ones a person can move are blood pressure, hearing, physical activity, smoking and
+    education. The strongest inherited factor known for dementia, the APOE type, is not in this section: reading
+    it needs two spots rather than one, and a separate module does that. Worries about memory go to a doctor, who
+    can test things a DNA file cannot.
 studies:
 - note: pmid-42237039
   quote: q19

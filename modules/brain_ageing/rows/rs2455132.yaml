@@ -30,49 +30,52 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Small-vessel stroke: 2 C (1.10× odds/copy)'
+  phenotype: 'Higher small-vessel-stroke odds: 2 C (1.10×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene PRDM16, you carry two copies of C. The study measured a stroke in one of the
-    brain's smallest vessels, which leaves a small deep scar. It compared 12370 events against the rest of 622810
-    people, in people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each
-    copy of C went with 1.10 times the odds, about 10.0% higher odds per copy. C is carried on about 73.0% of
-    chromosomes in the study. This is an average difference between large groups and does not say whether you will
-    have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight
-    and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
-    speech that will not come is an emergency: call an ambulance at once.
+    At this spot, in or beside the gene PRDM16, you carry two copies of C. The study measured a stroke in one of
+    the brain's smallest vessels, which leaves a small deep scar. It compared 12,370 people who had it with the
+    rest of 622,810 people, in people of European, East Asian, African American, South Asian and Hispanic ancestry
+    together. Each copy of C went with 1.10 times the odds, about 10% higher odds per copy. C is carried on about
+    73% of chromosomes in the study. Most people carry two copies of C, as you do. This is an average difference
+    between large groups and does not say whether you will have a stroke. The things that matter most are blood
+    pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed
+    or treated. Sudden weakness on one side, a drooping face or speech that will not come is an emergency: call an
+    ambulance at once.
 - genotype: C/T
   state: neutral
-  phenotype: 'Small-vessel stroke: 1 C (1.10× odds/copy)'
+  phenotype: 'Higher small-vessel-stroke odds: 1 C (1.10×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene PRDM16, you carry one copy of C and one of T. The study measured a stroke in
-    one of the brain's smallest vessels, which leaves a small deep scar. It compared 12370 events against the rest
-    of 622810 people, in people of European, East Asian, African American, South Asian and Hispanic ancestry
-    together. Each copy of C went with 1.10 times the odds, about 10.0% higher odds per copy. C is carried on about
-    73.0% of chromosomes in the study. This is an average difference between large groups and does not say whether
-    you will have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat,
-    diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a
-    drooping face or speech that will not come is an emergency: call an ambulance at once.
+    At this spot, in or beside the gene PRDM16, you carry one copy of C and one of T. The study measured a stroke
+    in one of the brain's smallest vessels, which leaves a small deep scar. It compared 12,370 people who had it
+    with the rest of 622,810 people, in people of European, East Asian, African American, South Asian and Hispanic
+    ancestry together. Each copy of C went with 1.10 times the odds, about 10% higher odds per copy. C is carried
+    on about 73% of chromosomes in the study. Most people carry two copies of C, so one copy is fewer than usual
+    and goes with lower odds than most people have here. This is an average difference between large groups and
+    does not say whether you will have a stroke. The things that matter most are blood pressure, smoking, an
+    irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed or treated. Sudden
+    weakness on one side, a drooping face or speech that will not come is an emergency: call an ambulance at once.
 - genotype: T/T
   state: neutral
-  phenotype: 'Small-vessel stroke: no copies of C'
+  phenotype: 'Small-vessel stroke: 0 C copies'
   conclusion: >-
     At this spot, in or beside the gene PRDM16, you carry two copies of T and none of the C version this study
-    measured. The study measured a stroke in one of the brain's smallest vessels, which leaves a small deep scar. It
-    compared 12370 events against the rest of 622810 people, in people of European, East Asian, African American,
-    South Asian and Hispanic ancestry together. Each copy of C went with 1.10 times the odds, about 10.0% higher
-    odds per copy. C is carried on about 73.0% of chromosomes in the study, and you carry none of it. This is an
-    average difference between large groups and does not say whether you will have a stroke. The things that matter
-    most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them
-    can be changed or treated. Sudden weakness on one side, a drooping face or speech that will not come is an
-    emergency: call an ambulance at once.
+    measured. The study measured a stroke in one of the brain's smallest vessels, which leaves a small deep scar.
+    It compared 12,370 people who had it with the rest of 622,810 people, in people of European, East Asian,
+    African American, South Asian and Hispanic ancestry together. Each copy of C went with 1.10 times the odds,
+    about 10% higher odds per copy. C is carried on about 73% of chromosomes in the study, and you carry none of
+    it. Most people carry two copies of C, so having none is uncommon and goes with lower odds than most people
+    have here. This is an average difference between large groups and does not say whether you will have a stroke.
+    The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and
+    exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
+    speech that will not come is an emergency: call an ambulance at once.
 studies:
 - note: pmid-36180795
   quote: q122
   role: anchor
   trait: small_vessel_stroke
   population: >-
-    12370 people who had a stroke in one of the brain's smallest vessels, which leaves a small deep scar, against
-    the rest of 622810, in people of European, East Asian, African American, South Asian and Hispanic ancestry
+    12,370 people who had a stroke in one of the brain's smallest vessels, which leaves a small deep scar, against
+    the rest of 622,810, in people of European, East Asian, African American, South Asian and Hispanic ancestry
     together
   ancestry:
   - EUR

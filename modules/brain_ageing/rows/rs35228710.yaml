@@ -35,52 +35,53 @@ flags:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Dementia: 2 shortened copies (0.95×/copy)'
+  phenotype: 'Lower dementia odds: 2 shortened (0.95×/copy)'
   conclusion: >-
     At this spot, in or beside the gene UBFD1, both of your copies are the shortened one. Some people's DNA is
     missing two letters here, AG, and that is the version the study measured. Dementia here is Alzheimer's disease
     or a dementia related to it, and the study counted two kinds of person as a case: someone with the diagnosis,
     and someone who reported a parent with dementia. So a figure from it describes that mixed group rather than
-    diagnosed people alone. In 128,681 cases or proxy cases and 849,833 controls, each shortened copy went with 0.95
-    times the odds, about 5.0% lower odds per copy. The shortened version is carried on about 15.5% of chromosomes
-    in the study. Everyone studied was of European ancestry, so the figure may read differently elsewhere. This is
-    an average difference between large groups and does not say whether you will develop dementia. Age is by far the
-    largest factor, and the ones a person can move are blood pressure, hearing, physical activity, smoking and
-    education. The strongest inherited factor known for dementia, the APOE type, is not in this section: reading it
-    needs two spots rather than one, and a separate module does that. Worries about memory go to a doctor, who can
-    test things a DNA file cannot.
+    diagnosed people alone. Among 128,681 people with dementia or with a parent who had it, compared with 849,833
+    other people, each shortened copy went with 0.95 times the odds, about 5% lower odds per copy. The shortened
+    version is carried on about 15.5% of chromosomes in the study. Everyone studied was of European ancestry, so
+    the figure may read differently elsewhere. This is an average difference between large groups and does not say
+    whether you will develop dementia. Age is by far the largest factor, and the ones a person can move are blood
+    pressure, hearing, physical activity, smoking and education. The strongest inherited factor known for
+    dementia, the APOE type, is not in this section: reading it needs two spots rather than one, and a separate
+    module does that. Worries about memory go to a doctor, who can test things a DNA file cannot.
 - genotype: C/CAG
   state: neutral
-  phenotype: 'Dementia: 1 shortened copy (0.95×/copy)'
+  phenotype: 'Lower dementia odds: 1 shortened (0.95×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene UBFD1, one of your copies is shortened and one is full length. Some people's
-    DNA is missing two letters here, AG, and that is the version the study measured. Dementia here is Alzheimer's
-    disease or a dementia related to it, and the study counted two kinds of person as a case: someone with the
-    diagnosis, and someone who reported a parent with dementia. So a figure from it describes that mixed group
-    rather than diagnosed people alone. In 128,681 cases or proxy cases and 849,833 controls, each shortened copy
-    went with 0.95 times the odds, about 5.0% lower odds per copy. The shortened version is carried on about 15.5%
-    of chromosomes in the study. Everyone studied was of European ancestry, so the figure may read differently
-    elsewhere. This is an average difference between large groups and does not say whether you will develop
-    dementia. Age is by far the largest factor, and the ones a person can move are blood pressure, hearing, physical
-    activity, smoking and education. The strongest inherited factor known for dementia, the APOE type, is not in
-    this section: reading it needs two spots rather than one, and a separate module does that. Worries about memory
-    go to a doctor, who can test things a DNA file cannot.
+    At this spot, in or beside the gene UBFD1, one of your copies is shortened and one is full length. Some
+    people's DNA is missing two letters here, AG, and that is the version the study measured. Dementia here is
+    Alzheimer's disease or a dementia related to it, and the study counted two kinds of person as a case: someone
+    with the diagnosis, and someone who reported a parent with dementia. So a figure from it describes that mixed
+    group rather than diagnosed people alone. Among 128,681 people with dementia or with a parent who had it,
+    compared with 849,833 other people, each shortened copy went with 0.95 times the odds, about 5% lower odds per
+    copy. The shortened version is carried on about 15.5% of chromosomes in the study. Everyone studied was of
+    European ancestry, so the figure may read differently elsewhere. This is an average difference between large
+    groups and does not say whether you will develop dementia. Age is by far the largest factor, and the ones a
+    person can move are blood pressure, hearing, physical activity, smoking and education. The strongest inherited
+    factor known for dementia, the APOE type, is not in this section: reading it needs two spots rather than one,
+    and a separate module does that. Worries about memory go to a doctor, who can test things a DNA file cannot.
 - genotype: CAG/CAG
   state: neutral
   phenotype: 'Dementia: no shortened copies'
   conclusion: >-
-    At this spot, in or beside the gene UBFD1, both of your copies are full length. Some people's DNA is missing two
-    letters here, AG, and that is the version the study measured. Dementia here is Alzheimer's disease or a dementia
-    related to it, and the study counted two kinds of person as a case: someone with the diagnosis, and someone who
-    reported a parent with dementia. So a figure from it describes that mixed group rather than diagnosed people
-    alone. In 128,681 cases or proxy cases and 849,833 controls, each shortened copy went with 0.95 times the odds,
-    about 5.0% lower odds per copy. The shortened version is carried on about 15.5% of chromosomes in the study, and
-    you carry none of it. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
-    This is an average difference between large groups and does not say whether you will develop dementia. Age is by
-    far the largest factor, and the ones a person can move are blood pressure, hearing, physical activity, smoking
-    and education. The strongest inherited factor known for dementia, the APOE type, is not in this section: reading
-    it needs two spots rather than one, and a separate module does that. Worries about memory go to a doctor, who
-    can test things a DNA file cannot.
+    At this spot, in or beside the gene UBFD1, both of your copies are full length. Some people's DNA is missing
+    two letters here, AG, and that is the version the study measured. Dementia here is Alzheimer's disease or a
+    dementia related to it, and the study counted two kinds of person as a case: someone with the diagnosis, and
+    someone who reported a parent with dementia. So a figure from it describes that mixed group rather than
+    diagnosed people alone. Among 128,681 people with dementia or with a parent who had it, compared with 849,833
+    other people, each shortened copy went with 0.95 times the odds, about 5% lower odds per copy. The shortened
+    version is carried on about 15.5% of chromosomes in the study, and you carry none of it. Everyone studied was
+    of European ancestry, so the figure may read differently elsewhere. This is an average difference between
+    large groups and does not say whether you will develop dementia. Age is by far the largest factor, and the
+    ones a person can move are blood pressure, hearing, physical activity, smoking and education. The strongest
+    inherited factor known for dementia, the APOE type, is not in this section: reading it needs two spots rather
+    than one, and a separate module does that. Worries about memory go to a doctor, who can test things a DNA file
+    cannot.
 studies:
 - note: pmid-42237039
   quote: q94
