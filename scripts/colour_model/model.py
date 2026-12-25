@@ -21,6 +21,28 @@ TREES = [(d, n) for d in (2, 3) for n in (50, 100, 200, 400)]
 FLIP = str.maketrans("ACGT", "TGCA")
 
 
+VERSIONS = {"numpy": "2.5.5", "sklearn": "1.10.0", "scipy": "1.18.1"}  # docs/COLOUR_VALIDATION.md fixes them
+
+
+def versions():
+    """The three libraries as installed; a fit or a read on any other version stops."""
+    import scipy
+    import sklearn
+    have = {"numpy": np.__version__, "sklearn": sklearn.__version__, "scipy": scipy.__version__}
+    if have != VERSIONS:
+        raise SystemExit(f"the protocol fixes {VERSIONS}; installed are {have}")
+    return have
+
+
+def digest(path):
+    import hashlib
+    h = hashlib.sha256()
+    with open(path, "rb") as fh:
+        for block in iter(lambda: fh.read(1 << 20), b""):
+            h.update(block)
+    return h.hexdigest()
+
+
 def copies_of(allele, ref, alt, x):
     """The copies of `allele`, given copies of alt; None where the place does not have that letter on either strand."""
     for a in (allele, allele.translate(FLIP)):
@@ -88,9 +110,14 @@ def published_probabilities(d, trait, rows, means):
             c = copies_of(allele, d.ref[j], d.alt[j], x)
             if c is None:
                 raise ValueError(f"{rs}: {allele} is neither {d.ref[j]} nor {d.alt[j]}")
-            eta[:, k] += beta * c
+            # a place no training person holds has no mean: a person lacking it counts as no copies, as for a place the
+            # table does not hold, and the caller lists it
+            eta[:, k] += beta * np.nan_to_num(c, nan=0.0)
     p = np.exp(eta - eta.max(1, keepdims=True))
-    return p / p.sum(1, keepdims=True)
+    p = p / p.sum(1, keepdims=True)
+    if not np.isfinite(p).all():
+        raise ValueError(f"the published {trait} model gives a probability that is not a number")
+    return p
 
 
 def section_leads(repo, sections):
@@ -114,7 +141,8 @@ def scores(d, repo, trait, means):
             if rs in d.col and d.good[d.col[rs]]:
                 j = d.col[rs]
                 c = copies_of(allele, d.ref[j], d.alt[j], X[:, j])
-                if c is not None:
+                # at a mirror-letter place the strand of the lead's letter cannot be told from the letters: left out
+                if c is not None and d.ref[j] != d.alt[j].translate(FLIP):
                     s += beta * c
                     used += 1
         return [f"eye leads weighted ({used} places)"], s[:, None]
@@ -179,8 +207,8 @@ def make(candidate, setting):
     """`setting` is the penalty's inverse, as the protocol gives it; scikit-learn 1.10 takes the penalty itself, `alpha`."""
     if candidate == 5:
         depth, rounds = setting
-        return make_pipeline(MeanFill(), HistGradientBoostingClassifier(max_depth=depth, max_iter=rounds,
-                                                                        learning_rate=0.05, random_state=38))
+        return make_pipeline(MeanFill(), HistGradientBoostingClassifier(
+            max_depth=depth, max_iter=rounds, learning_rate=0.05, early_stopping=False, random_state=38))
     if candidate == 4:
         clf = LogisticRegression(alpha=1 / setting, l1_ratio=0.5, solver="saga", max_iter=300, tol=1e-3,
                                  random_state=38)

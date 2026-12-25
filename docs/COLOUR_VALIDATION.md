@@ -231,3 +231,35 @@ large and mostly shared ancestry; the claim computed without them is what the ch
 
 **A published score's line with no position** is counted and unused. **The software** is fixed for the fits and the
 read: NumPy 2.5.5, scikit-learn 1.10.0, SciPy 1.18.1.
+
+## Amended 2026-12-25 after a critic's read of the evaluation script, still before anything was fitted
+
+A fresh reader was given `scripts/colour_model/evaluate.py` and this file and asked to break the script. It found the
+statistics right and nine faults around them, three by running the code on made-up tables. All are taken. Where this
+section and an earlier one disagree, this one holds.
+
+**Leakage, replaced.** Removing the related people also removes people, and on made-up numbers a true gain lost its
+"better" in 7 of 60 trials when an unrelated third was removed. So the model fails this check only where the verdict
+reverses, from better to worse or the other way. A verdict that widens to "could not tell" without them is said beside
+the claim and is no failure.
+
+**A check that could not run is unknown, never a pass.** A calibration slope that cannot be fitted, a leakage check with
+no kinship file or with a class of under five people, or a missing ancestry file makes the trait's result "unknown".
+
+**A published place no training person holds** has no training mean. A person who lacks it counts as having no copies of
+its counted version, as for a place the table does not hold at all, and the place is listed so.
+
+**People with no ancestry group** are counted and get no figure. The result's sentence names the groups it was measured
+in and the groups left untested, with their counts.
+
+**The floor a report would use** needs at least 30 calls at or above it.
+
+**Trees** are grown for the number of rounds the grid names, with no early stopping.
+
+**The eye score of weighted leads** leaves out a lead at a mirror-letter place, as the hair scores already do.
+
+**One read, enforced.** Before any held-out outcome is read the script checks, for both traits, that the fitted models,
+their inputs and the published model's places are in order, and stops there on any fault. Then it marks the read as
+started. A run that stops after that mark is not repeated without a dated line here saying what stopped it and what
+had been seen. The commit named below is the last one that changed `scripts/colour_model` or the leads table of
+`skin_looks`; the fits record the table they were made on, and the read refuses another.

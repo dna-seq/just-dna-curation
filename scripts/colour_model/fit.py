@@ -77,15 +77,18 @@ def choose():
             setting, fitted = M.tuned(c, X[rows], y, groups, n)
             kept[c] = {"names": names, "setting": str(setting), "model": fitted}
         sure, right = np.array(fits[chosen]["sure"]), np.array(fits[chosen]["right"])
-        floor = next((float(t) for t in np.arange(0.34, 0.995, 0.01) if right[sure >= t].size and right[sure >= t].mean() >= 0.8), None)
+        grid = [round(0.34 + 0.01 * k, 2) for k in range(66)]  # 0.34 to 0.99
+        floor = next((t for t in grid if right[sure >= t].size >= 30 and right[sure >= t].mean() >= 0.8), None)
         print(f"  the lowest floor at which 0.8 of the calls are right outside the folds: {floor if floor is None else round(floor, 2)}"
               + ("" if floor is None else f", calling {np.mean(sure >= floor):.3f} of the people"))
         with (RUN / "fits" / f"{trait}-chosen.pkl").open("wb") as fh:
-            pickle.dump({"chosen": chosen, "models": kept, "report_floor": floor}, fh)
+            pickle.dump({"chosen": chosen, "models": kept, "report_floor": floor, "design": M.digest(RUN / "design.npz"),
+                         "versions": M.versions()}, fh)
         print(f"  chosen: candidate {chosen}, setting {kept[chosen]['setting']}, {len(kept[chosen]['names'])} inputs")
 
 
 if __name__ == "__main__":
+    M.versions()
     if sys.argv[3] == "choose":
         choose()
     else:

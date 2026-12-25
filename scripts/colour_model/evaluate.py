@@ -3,11 +3,15 @@
     python scripts/colour_model/evaluate.py RUN_FOLDER REPO COMMIT
     python scripts/colour_model/evaluate.py RUN_FOLDER REPO invented      a made-up table only; every output says so
 
-Follows docs/COLOUR_VALIDATION.md, its amended section where the two disagree. It refuses to run twice in one run
-folder, at a commit other than COMMIT, or with the scripts changed since that commit. It reads steps 4, 4b and 5 and
-writes RUN/evaluation.json (every figure), RUN/evaluation.md (the same, to read) and RUN/coverage-<trait>.csv."""
+Follows docs/COLOUR_VALIDATION.md, its amended section where the two disagree. COMMIT is the last commit that changed
+scripts/colour_model or the leads table of skin_looks; the protocol names it before the run. The script refuses to start
+twice in one run folder (it writes RUN/evaluation.started before any outcome is read, and a run that stopped after that
+is not repeated without a dated line in the protocol), at another commit, with those files changed, on other library
+versions, or on a table other than the one the models were fitted on. It reads steps 4, 4b and 5 and writes
+RUN/evaluation.json (every figure), RUN/evaluation.md (to read) and RUN/coverage-<trait>.csv, and prints only at the end."""
 
 import csv
+import datetime
 import json
 import pickle
 import subprocess
@@ -165,7 +169,7 @@ def coverage(P, y, trait):
             "published_accuracy_among_called": float(pright[psure >= FLOOR].mean())}
 
 
-def places_report(d, trait, held):
+def places_report(d, trait, held, means):
     out, absent = {}, []
     for rs in sorted({rs for k in M.published(trait).values() for rs in k[1]}):
         if rs not in d.col:
@@ -175,24 +179,45 @@ def places_report(d, trait, held):
         read = d.read[held, j]
         filled = ~read & bool(d.good[j])
         out[rs] = {"read": int(read.sum()), "filled_in": int(filled.sum()), "given_the_mean": int((~read & ~filled).sum())}
+        if np.isnan(means[j]):  # no training person holds it, so there is no mean to give
+            out[rs]["counted_as_no_copies"] = out[rs].pop("given_the_mean")
     return out, absent
 
 
-def one_trait(d, trait, kin, ancestry):
+def ready(d, trait, design):
+    """Everything a trait's read needs that reads no outcome of a held-out person: the fitted models, their inputs rebuilt
+    and compared, the published model's places. Any fault stops the script here, before the read is marked as started."""
+    train, held = d.rows(trait, False), d.rows(trait, True)
+    with (RUN / "fits" / f"{trait}-chosen.pkl").open("rb") as fh:
+        kept = pickle.load(fh)
+    if kept.get("design") != design:
+        sys.exit(f"{trait}: the models were fitted on another design.npz than the one in {RUN}")
+    if kept.get("versions") != M.VERSIONS:
+        sys.exit(f"{trait}: the models were fitted on {kept.get('versions')}, not {M.VERSIONS}")
+    for rs in M.published_columns(d, trait):
+        if sum(rs in ids.split(";") for ids in d.rs.tolist()) != 1:
+            sys.exit(f"{trait}: the table holds {rs} more than once")
+    n = len(M.CLASSES[trait])
+    with np.errstate(all="ignore"):
+        means = np.nanmean(d.X[train], 0)
+    P = {"published": M.published_probabilities(d, trait, held, means)}
+    for name, c in (("chosen", kept["chosen"]), ("refitted", 1)):
+        names, X = M.inputs(d, REPO, trait, c, train)
+        if names != kept["models"][c]["names"]:
+            sys.exit(f"{trait}: candidate {c}'s inputs are not those it was fitted on")
+        P[name] = M.proba(kept["models"][c]["model"], X[held], n)
+        if not np.isfinite(P[name]).all():
+            sys.exit(f"{trait}: candidate {c} gives a probability that is not a number")
+    return kept, P, means
+
+
+def one_trait(d, trait, kin, ancestry, kept, P, means):
     global COMMONEST
     classes = M.CLASSES[trait]
     n = len(classes)
     train, held = d.rows(trait, False), d.rows(trait, True)
     ytr, y, family = d.y(trait, train), d.y(trait, held), d.family[held]
     COMMONEST = (int(np.bincount(ytr, minlength=n).argmax()),)
-    with (RUN / "fits" / f"{trait}-chosen.pkl").open("rb") as fh:
-        kept = pickle.load(fh)
-    P = {"published": M.published_probabilities(d, trait, held, np.nanmean(d.X[train], 0))}
-    for name, c in (("chosen", kept["chosen"]), ("refitted", 1)):
-        names, X = M.inputs(d, REPO, trait, c, train)
-        if names != kept["models"][c]["names"]:
-            sys.exit(f"{trait}: candidate {c}'s inputs are not those it was fitted on")
-        P[name] = M.proba(kept["models"][c]["model"], X[held], n)
     out = {"chosen_candidate": kept["chosen"], "setting": kept["models"][kept["chosen"]]["setting"],
            "inputs": len(kept["models"][kept["chosen"]]["names"]),
            "training_people": dict(zip(classes, np.bincount(ytr, minlength=n).tolist(), strict=True)),
@@ -200,7 +225,7 @@ def one_trait(d, trait, kin, ancestry):
            "floor_a_report_would_use": kept.get("report_floor")}
     out["everyone"] = compare(P, y, family, classes, whole=True)
     out["equal_coverage"] = coverage(P, y, trait)
-    out["published_places"], out["published_places_not_in_the_table"] = places_report(d, trait, held)
+    out["published_places"], out["published_places_not_in_the_table"] = places_report(d, trait, held, means)
 
     # the people whose own files hold the published model's places
     cols = M.published_columns(d, trait)
@@ -231,7 +256,9 @@ def one_trait(d, trait, kin, ancestry):
         for g, count in sorted(Counter(groups.tolist()).items()):
             e = {"people": count}
             rows = groups == g
-            if count < 30:
+            if not g:
+                e["untested"] = "no group: their files hold too few of the places"
+            elif count < 30:
                 e["untested"] = "under 30 held-out people"
             else:
                 for m in ("chosen", "published"):
@@ -243,7 +270,7 @@ def one_trait(d, trait, kin, ancestry):
             out["ancestry"][g or "unplaced"] = e
 
     # pass or fail, for the chosen model
-    ours, fails, notes = out["everyone"]["models"]["chosen"] if "models" in out["everyone"] else None, [], []
+    ours, fails, notes, unknown = out["everyone"]["models"]["chosen"] if "models" in out["everyone"] else None, [], [], []
     if ours is None:
         out["result"] = {"unknown": out["everyone"]["unknown"]}
         return out
@@ -257,27 +284,39 @@ def one_trait(d, trait, kin, ancestry):
         cal = ours["calibration"][c]
         lo, hi = cal["slope_interval"]
         if np.isnan(cal["slope"]) or lo is None:
-            notes.append(f"{c}: the calibration slope is unknown")
+            unknown.append(f"{c}: the calibration slope could not be fitted")
         elif (cal["slope"] < 0.5 or cal["slope"] > 2) and not lo <= 1 <= hi:
             fails.append(f"{c}: stated probabilities mislead, slope {cal['slope']:.2f}")
     claim = out["everyone"]["differences_in_mean_auc"]["chosen minus published"]["verdict"]
     if "differences_in_mean_auc" in out["leakage"]:
         without = out["leakage"]["differences_in_mean_auc"]["chosen minus published"]["verdict"]
-        if without != claim:
+        if {claim, without} == {"better", "worse"}:
             fails.append(f"leakage: the verdict is '{claim}' with related people and '{without}' without them")
+        elif without != claim:
+            notes.append(f"without the related people the verdict is '{without}', on fewer people; with them it is '{claim}'")
     else:
-        notes.append("leakage could not be checked: " + out["leakage"].get("unknown", ""))
+        unknown.append("leakage could not be checked: " + out["leakage"].get("unknown", ""))
     beyond = out["everyone"]["differences_in_mean_auc"]["chosen minus refitted"]["verdict"]
     if kept["chosen"] == 1:
         words = {"better": "better on labels classed our way, by refitting; no place was added",
-                 "worse": "worse than the published model", "could not tell": "we could not tell which is better"}[claim]
+                 "worse": "worse than the published model", "could not tell": "we could not tell which is better",
+                 "unknown": "unknown"}[claim]
     elif claim == "better" and beyond != "better":
         words = "better on labels classed our way, by refitting; the added places were not shown to help"
     else:
         words = {"better": "better than the published model, and the added places helped beyond refitting",
                  "worse": "worse than the published model", "could not tell": "we could not tell which is better",
                  "unknown": "unknown"}[claim]
-    out["result"] = {"shipped": not fails, "fails": fails, "notes": notes, "claim": claim, "in_words": words}
+    if isinstance(out["ancestry"], dict) and "unknown" not in out["ancestry"]:
+        tested = [g for g, e in out["ancestry"].items() if "untested" not in e]
+        untested = [f"{g} ({e['people']} people)" for g, e in out["ancestry"].items() if "untested" in e and g != "unplaced"]
+        absent = sorted({"AFR", "AMR", "EAS", "EUR", "SAS"} - set(out["ancestry"]))
+        words += (f"; measured among {', '.join(tested) or 'no group large enough'}, and untested among "
+                  f"{', '.join(untested + [g + ' (0 people)' for g in absent]) or 'none'}")
+    else:
+        unknown.append("ancestry groups are unknown: no ancestry file")
+    verdict_ = "fails" if fails else "unknown" if unknown else "passes"
+    out["result"] = {"shipped": verdict_, "fails": fails, "unknown": unknown, "notes": notes, "claim": claim, "in_words": words}
     return out
 
 
@@ -293,10 +332,12 @@ def markdown(res, invented):
         L.append(f"Chosen: candidate {r['chosen_candidate']}, {r['inputs']} inputs, setting {r['setting']}. "
                  f"Held-out people: {r['everyone']['people']} ({r['everyone']['per_class']}).\n")
         if "result" in r and "in_words" in r["result"]:
-            L.append(f"**{'Passes' if r['result']['shipped'] else 'Fails'}; against the published model: "
+            L.append(f"**{r['result']['shipped'].capitalize()}; against the published model: "
                      f"{r['result']['in_words']}.**\n")
             for f in r["result"]["fails"]:
                 L.append(f"- fails: {f}")
+            for f in r["result"]["unknown"]:
+                L.append(f"- unknown: {f}")
             for f in r["result"]["notes"]:
                 L.append(f"- note: {f}")
             L.append("")
@@ -342,6 +383,24 @@ def markdown(res, invented):
                 L.append(f"| {m} | {a['accuracy']:.3f} | {a['share_of_the_training_peoples_commonest_class']:.3f} | "
                          f"{fl['called_share']:.3f} | {acc} |")
             L.append("\nThe published model's classes were drawn differently, so its accuracy is given and is not the claim.\n")
+            classes = list(e["per_class"])
+            for m in MODELS:
+                a = e["models"][m]
+                lo, hi = a["accuracy_above_that_share"]["interval"]
+                L.append(f"**{m}**: accuracy above the commonest class's share {a['accuracy_above_that_share']['value']:+.3f} "
+                         f"({lo:+.3f} to {hi:+.3f}). Rows are what people said, columns what the model called:\n")
+                L.append("| Said | " + " | ".join(f"called {c}" for c in classes) + " |")
+                L.append("|---|" + "---|" * len(classes))
+                for c, row in zip(classes, a["confusion_rows_said_columns_called"], strict=True):
+                    L.append(f"| {c} | " + " | ".join(str(x) for x in row) + " |")
+                L.append("")
+                L.append("| Class | Intercept | Stated and seen, in five equal bins from least to most sure |")
+                L.append("|---|---|---|")
+                for c in classes:
+                    cal = a["calibration"][c]
+                    bins = "; ".join(f"{b['stated']:.2f} stated, {b['seen']:.2f} seen" for b in cal["five_equal_bins"])
+                    L.append(f"| {c} | {cal['intercept']:.2f} | {bins} |")
+                L.append("")
         L.append(f"Equal coverage: {json.dumps(r['equal_coverage'])}\n")
         L.append(f"The floor a report would use for ours: {r['floor_a_report_would_use']}.\n")
         L.append(f"Ancestry: {json.dumps(r['ancestry'])}\n")
@@ -352,8 +411,10 @@ def markdown(res, invented):
 
 def main():
     invented = COMMIT == "invented"
-    if (RUN / "evaluation.json").exists():
-        sys.exit(f"{RUN / 'evaluation.json'} exists: the held-out people are read once")
+    for name in ("evaluation.started", "evaluation.json"):
+        if (RUN / name).exists():
+            sys.exit(f"{RUN / name} exists: the held-out people are read once")
+    M.versions()
     if invented:
         if not (RUN / "INVENTED").exists():
             sys.exit("`invented` is for a made-up table: the run folder holds no file named INVENTED")
@@ -361,12 +422,15 @@ def main():
     else:
         if (RUN / "INVENTED").exists():
             sys.exit("this run folder is a made-up table: run it as `invented`")
-        git = ["git", "-C", str(Path(__file__).parent)]
-        commit = subprocess.run([*git, "rev-parse", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
+        if REPO.resolve() != Path(__file__).resolve().parents[2]:
+            sys.exit(f"REPO must be the checkout this script is in, {Path(__file__).resolve().parents[2]}")
+        git, paths = ["git", "-C", str(REPO)], ["scripts/colour_model", "modules/skin_looks/spec/variants.csv"]
+        commit = subprocess.run([*git, "log", "-1", "--format=%H", "--", *paths], capture_output=True, text=True,
+                                check=True).stdout.strip()
         if len(COMMIT) < 7 or not commit.startswith(COMMIT):
-            sys.exit(f"the scripts are at {commit}, not at {COMMIT}")
-        if subprocess.run([*git, "status", "--porcelain", "--", "."], capture_output=True, text=True, check=True).stdout.strip():
-            sys.exit("scripts/colour_model differs from its commit")
+            sys.exit(f"the scripts and the leads table were last changed at {commit}, not at {COMMIT}")
+        if subprocess.run([*git, "status", "--porcelain", "--", *paths], capture_output=True, text=True, check=True).stdout.strip():
+            sys.exit("scripts/colour_model or the leads table differs from its commit")
         if f"`{COMMIT}`" not in (REPO / "docs/COLOUR_VALIDATION.md").read_text(encoding="utf-8"):
             sys.exit(f"docs/COLOUR_VALIDATION.md does not name `{COMMIT}`")
     d = M.Design(RUN)
@@ -384,16 +448,20 @@ def main():
     if (RUN / "ancestry.csv").exists():
         with (RUN / "ancestry.csv").open() as fh:
             ancestry = {r["user"]: r["group"] for r in csv.DictReader(fh)}
-    res = {"commit": commit, "invented": invented, "draws": DRAWS}
+    res = {"commit": commit, "invented": invented, "draws": DRAWS, "versions": M.VERSIONS}
     if invented:
         res["warning"] = "NOT REAL DATA: INVENTED"
+    design = M.digest(RUN / "design.npz")
+    got = {trait: ready(d, trait, design) for trait in ("eye", "hair")}  # no outcome of a held-out person is read yet
+    (RUN / "evaluation.started").write_text(f"{commit} {datetime.datetime.now(datetime.UTC).isoformat()}\n")
     for trait in ("eye", "hair"):
-        res[trait] = one_trait(d, trait, kin, ancestry)
+        res[trait] = one_trait(d, trait, kin, ancestry, *got[trait])
+    (RUN / "evaluation.json").write_text(json.dumps(res, indent=1))
+    (RUN / "evaluation.md").write_text(markdown(res, invented), encoding="utf-8")
+    for trait in ("eye", "hair"):
         r = res[trait].get("result", {})
         print(f"{'INVENTED ' if invented else ''}{trait}: candidate {res[trait]['chosen_candidate']}; "
-              f"{'passes' if r.get('shipped') else 'fails or unknown'}; {r.get('in_words', r.get('unknown'))}")
-    (RUN / "evaluation.md").write_text(markdown(res, invented), encoding="utf-8")
-    (RUN / "evaluation.json").write_text(json.dumps(res, indent=1))
+              f"{r.get('shipped', 'unknown')}; {r.get('in_words', r.get('unknown'))}")
 
 
 if __name__ == "__main__":
