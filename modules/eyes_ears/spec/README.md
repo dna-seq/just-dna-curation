@@ -61,20 +61,27 @@ Each entry says what the trait is, what the study measured, and the main limit. 
   three groups are where the finding was made, so nothing confirms it in a separate sample yet. Two spots were led by
   Finnish data in particular, and their rows say so.
 - **Vertigo: the spinning feeling that comes from the balance organs:** the sense that you or the room is spinning,
-  coming from the balance organs of the inner ear rather than from the eyes. The study pooled people from Iceland and the
-  United Kingdom. Two of the six spots disagree between the datasets they came from, and their rows say so in those
-  words. Two further spots that would pass a flat significance line are left out, because the study's own threshold
+  coming from the balance organs of the inner ear rather than from the eyes. The study pooled people from Iceland, the
+  United Kingdom, the United States and Finland. At two of the six spots the four groups differ on how
+  large the effect is, and at a third the Finnish group alone went the other way; their rows say so. Two further spots that would pass a flat significance line are left out, because the study's own threshold
   weighs a spot by its predicted effect on a gene and does not count them: this module does not overrule a study with a
   number it deliberately did not use.
 - **Fuchs corneal dystrophy:** the inner cell layer of the cornea slowly fails, so the cornea swells and sight clouds, mostly
   after middle age. The study compared 3,970 people with it with 333,794 without, mostly in the Million Veteran Program.
   The TCF4 spot here marks, but does not measure, the DNA repeat thought to cause most cases.
 
-## The two large effects
+## The large effects
 
 - **MYOC rs74315329, glaucoma:** 5.47 times the odds with the rare version.
 - **TCF4 rs11659764, Fuchs dystrophy:** 7.15 times the odds with the less common version. This spot is a marker. It does not show the length of the
   DNA repeat thought to cause the disease.
+
+Three more spots at least double the odds, and each rests on one study, so they are less certain:
+
+- **MEPE rs181831514, otosclerosis:** 12.3 times the odds per copy, the largest figure in this module. The version is very
+  rare outside Finland.
+- **rs190157577, glaucoma:** 2.56 times the odds per copy of a version on about 0.1 % of European chromosomes.
+- **rs142493024, keratoconus:** 2.14 times the odds per copy of a version on about 2 % of European chromosomes.
 
 All other effects are small. The spots listed here are not added up. The glaucoma score is a separate, published one.
 
@@ -104,7 +111,9 @@ section holds rows of more than one trait, its row names each.
 
 - **A small polygenic score for glaucoma,** PGS001322 (Tanigawa 2022). A polygenic score adds up many spots into one number
   and places a person within a reference group. It reads 655 spots and was tested in 67,425 people of European ancestry. It
-  was built and tested in people of European ancestry only, so it says less about anyone else. It is shown only when at
+  was built in people of European ancestry. On its own it tells people with glaucoma from people without only a little better
+  than chance (0.60 on a scale where 0.50 is chance and 1.00 is perfect). In tests on people of African and of East Asian
+  ancestry it did no better than chance. It is shown only when at
   least half of its spots can be read. It is for research only: an eye pressure and optic nerve check finds glaucoma.
 - **At 24 spots, some results changed.** The two letters at these spots mirror each other on the two strands of DNA. People
   with two of the same letter now read "cannot be matched", because nobody can tell which version their file means; some
@@ -152,6 +161,6 @@ in a single group with nothing confirming it, which is too little to tell a read
 
 - Four glaucoma spots on the X chromosome are left out until the report can show a man's single copy.
 - For Fuchs dystrophy and for MYOC the studies do not say how two copies differ from one, so no figure is given per copy.
-- Eleven spots have a letter pair that reads the same on both DNA strands, and are marked so.
+- Twenty-four spots have a letter pair that reads the same on both DNA strands, and are marked so.
 
 Made with AI help; no human has reviewed the rows.

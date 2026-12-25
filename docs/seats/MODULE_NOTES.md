@@ -956,7 +956,7 @@ Pages come from just-dna-lite/lead, all on its main 7b4c64d or later, which hold
 | **bodybuilding 2.0.6** | 2fa0a8c28602 | page asked, ahead of the next two | review what changed since 2.0.5; the rest of that page passed (`review_bodybuilding/VERDICT.md`) |
 | lipidmetabolism 3.0.10 | bbaed0887ddc | page queued | review the scores, the three strand spots and the texts; most passed on d8e4582c2a88 |
 | heart_vessels 0.1.0 | 3c524bab9f1d | page queued | full review: its first page ever |
-| eyes_ears 0.3.3 | fcab2b0701c1 | page asked | review; it gains the glaucoma score PGS001322 |
+| eyes_ears 0.3.3 | fcab2b0701c1 held | (`cohort_bf60020/review_eyes/VERDICT.md`) my README, spec and score note are in; five points with the curator (654909121); the page rates the glaucoma score "High" on a test that also used age and sex, with just-dna-lite (654909122); then build 0.3.4 |
 | thrombophilia 3.0.5 | e3fc06d5efc7 | page asked | review |
 | Big Five 3.2.12 | not built | **held**, 1,248 headlines in "score/copy" (654888430) | re-export after the curator's change; its README needs a 3.2.12 entry |
 | skin_looks 0.4.7 | 5bf955c06b79 | its page (d2fc420) predates the title fix | ask for a new page, then review |
@@ -1023,3 +1023,4 @@ because `modules/bones_joints_pain/spec` has moved on to 0.1.2: publish 0.1.1 fr
 - **Enrich after the last export, then close.** Closing drops every recorded check when a table changed after enrichment
   (`dropped_checks` in its answer must be empty).
 - The report's own faults from four reviews are with just-dna-lite (654905300): among them, Livia has no lower blood pressure score.
+- `pgs_perf.py`, beside the other scripts, prints each of our scores' published strength with and without age and sex.
