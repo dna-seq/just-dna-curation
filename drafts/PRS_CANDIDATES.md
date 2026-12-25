@@ -62,60 +62,29 @@ That is a scouting ask for just-prs rather than a gap in our modules.
 3. **No child is ranked on a cognitive trait**, whatever the grade, which is why `intelligence` is on no line
    above even though the catalog holds seven scores for it.
 
-## The lipid and bones lists (curator, 2026-12-25, D45 and RM53)
+## Lipid metabolism, the final list (curator, 2026-12-25, RM53)
 
-**I was wrong in my first version of this and corrected it an hour later.** I said the catalogue holds no High or
-Moderate label; it does, in the column beside the one I read. These lists are rebuilt on the three tables the
-roadmap names: a score is in scope in its trait file, labelled High or Moderate in the quality table, and not on
-the excluded list, which holds 847 scores that put test genomes at impossible percentiles.
+One score per section, chosen from `drafts/PRS_READY.csv`, which grades the whole catalogue. Where I did not
+take the top-ranked score, the reason is below it.
 
-### Lipid metabolism
-
-| Section | Score | Label | What its source publishes | Variants |
+| Section | Score | What its source publishes | Variants | Reads as |
 |---|---|---|---|---|
-| Heart disease | PGS001780 | High | an area under the curve of 0.811 | 1,090,048 |
-| Heart disease | PGS005296 | High | an area under the curve of 0.772 | 1,042,395 |
-| Heart disease | PGS005293 | High | an area under the curve of 0.772 | 1,003,984 |
-| Good cholesterol | PGS004156 | Moderate | a coefficient of 0.341 | 1,138,452 |
-| Good cholesterol | PGS004100 | Moderate | a coefficient of 0.317 | 1,103,534 |
-| Good cholesterol | PGS004086 | Moderate | a coefficient of 0.315 | 1,103,534 |
-| Total cholesterol | PGS002764 | Moderate | an odds ratio of 1.72 | 1,091,280 |
-| Bad cholesterol | PGS003474 | Moderate | a coefficient of 0.001 | 842,513 |
-| Blood fats | PGS003482 | Moderate | a coefficient of 0.001 | 842,513 |
+| Good cholesterol | PGS002958 | a coefficient of 4.68 | 1,113,830 | a higher score means more good cholesterol |
+| Bad cholesterol | PGS003037 | a coefficient of 7.9 | 8,918,470 | a higher score means more bad cholesterol |
+| Blood fats | PGS003147 | a coefficient of 20.8 | 8,924,773 | a higher score means more blood fat |
 
-Eleven good-cholesterol scores pass the three tests and three are listed, the three with the most variants.
-**Lipoprotein(a) still gets none**: fourteen are in scope and not one is labelled.
+**Why not the top-ranked bad-cholesterol score.** The first two, PGS000115 and PGS000340, are graded High and read
+223 and 28 variants. A score built from a couple of dozen spots is a handful of findings wearing a score's name,
+and this module already reports those spots as rows; a reader would meet the same evidence twice, once as rows
+they can open and once as a rank they cannot. PGS003037 is the first with a genome's worth of variants behind it.
 
-**The two coefficients of 0.001 are a problem rather than a pick.** A score whose own source reports an effect of
-a thousandth is not telling a reader anything, whatever its label, and bad cholesterol and blood fats have no
-better candidate. I would ship those two sections without a score rather than with that one, and say in the
-module that no score of theirs passed. That is a judgement, so it is the lead's to overturn.
+**Why not the top-ranked blood-fats score.** PGS003144 is still `in_review` in the catalogue. PGS003147 is
+resolved, has twelve times the variants, and publishes a slightly larger coefficient.
 
-### Bones, joints and pain
+**Three sections get no score, each for its own reason.** Lipoprotein(a) has none graded in the ready list at
+all. The rare-changes section reports single strong variants, which a genome-wide rank does not describe. The
+further-spots section is not a trait, it is the module's own grouping of leftover spots, so no score names it.
 
-| Section | Score | Label | What its source publishes | Variants |
-|---|---|---|---|---|
-| Urate and gout | PGS004047 | Moderate | an area under the curve of 0.638 | 865,644 |
-| Urate and gout | PGS004076 | Moderate | an area under the curve of 0.634 | 677,631 |
-| Rheumatoid arthritis | PGS004163 | Moderate | an area under the curve of 0.653 | 778,275 |
-| Rheumatoid arthritis | PGS004049 | Moderate | an area under the curve of 0.635 | 373,627 |
-| Bone density | PGS002768 | Moderate | an odds ratio of 1.31 | 1,091,549 |
-
-**One High-labelled gout score is left out on purpose**: PGS000199 reads 29 variants, against its neighbours'
-hundreds of thousands. A score that small is a handful of spots wearing a score's name, and the module already
-reports those spots as rows.
-
-Osteoarthritis and migraine, the module's two largest sections, have no trait file in the catalogue at all.
-
-## The percentile behind a rank has its own quality, per ancestry (curator, 2026-12-25)
-
-Anton, the same day: "we have quality scores for all prs-ses and we computed percentiles where we could". Those
-percentile files carry a check of their own, `1000g_distribution_quality_issues.parquet`: 4,311 flagged entries,
-of which 4,215 are a collapsed percentile, where the rank cannot separate people at all. **The flags are per
-ancestry**, so one score can be sound for one group and useless for another, and each flag names the action it
-recommends.
-
-**None of the seven scores of the first round is flagged in any ancestry.** The rule it leaves behind is for the
-rounds after it: a rank reaches a reader only where the distribution behind it is unflagged for that reader's
-ancestry. A module cannot know that by itself, because it does not know whose genome it is read against, so the
-check belongs at render time, against the same file.
+**What the module must print beside each rank**: the sentence in the table's last column. A coefficient of 4.68
+means nothing to a reader; "a higher score means more good cholesterol" is the same fact in words, and it is in
+the catalogue's own file rather than invented here.
