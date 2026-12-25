@@ -93,24 +93,25 @@ Three things for whoever builds the next rung (RM47):
 - **The ladder's rungs are now: Europe PMC's archive, the publisher's own host, the browser, a person.** The
   browser rung is still there and still needed for a publisher whose files are not numbered on a static host.
 
-## Where it stands, 2026-12-25 03:45 UTC
+## Where it stands, 2026-12-25 05:40 UTC
 
-- **Landed today:** the dog export carries every row, reversed strands and swapped references included; `check scores`
-  refuses a score tested on another trait; `check indels` finds a change written the wrong way round and reads rows
-  named by rsid (RM52, gone from the plan). All on main at 4c7fb8f9, 536 tests passed.
-- **What `check indels` still says:** thrombophilia fails (rs1572088853 listed both ways in `spec/resolution.csv`; the
-  module seat takes the reverse line out). 19 changes are too rare to tell. Two brain_ageing rows have no place and
-  two thrombophilia records could not be read. These are unknown, not a queue.
-- **Being released by the module seat:** bones 0.1.1 and gut_liver_teeth with their four corrected rows, lipidmetabolism
-  after its review, coronary 2.4.6 after its review. Each production publish: tell just-dna-lite/writer, update its board post.
-- **P values in result texts:** about 3,300 rows in seven modules. Settled with the curator: each module is cleaned just
-  before its next build, none is rebuilt for this alone.
+- **On main today:** the dog export; `check scores` (own trait, and each line's field count); `check indels` (direction, and rows
+  named by rsid); the mirror-letter rule in `check rows` (816c2cf4); no P value in a seed line's text (7c4d962f).
+- **Waiting to land:** the branch `lead/headline-direction`, worktree of the same name. `check rows` refuses "Lower odds" on a
+  result marked risk (and the reverse), and a multiple in the headline of a row with no `effect.effect_size`. It waits for
+  vo2max's rs8192678 on main, which is the curator's, and for suite job 7025359. Merge main into it, then fast-forward.
+- **`curate export` refuses a module that fails `check rows`**, so a stricter rule lands only after the rows it would refuse are
+  fixed, or it stops the builds under way.
+- **The module seat builds, in this order:** bones 0.1.1, gut_liver_teeth 0.3.6, lipidmetabolism 3.0.10, heart_vessels 0.1.0 (pages
+  in review); then coronary, bodybuilding 2.0.6, thrombophilia 3.0.5, eyes_ears 0.3.3, sleep 1.0.12, Big Five, vo2max. Each
+  production publish: tell just-dna-lite/writer, update its board post.
+- **P values in result texts** go out of each module just before its next build (the curator's); gut_liver_teeth is left.
+- **What `check indels` still says:** 19 changes too rare to tell, two brain_ageing rows without a place, two thrombophilia
+  records unread. Unknown, not a queue. Coronary's seven pass. The curator's shell has no `CURATION_ASSEMBLIES`.
 - **Dog module (RM48):** ten rows, unpublished until format 0.14 ships; D44's export works and is not switched on.
   Awaited: just-dna-lite's run of the invented carrier file, realigned public genomes from just-pipelines.
 - **just-prs** has not said whether its cleaning reaches the weight files, or what a coefficient of 0.001 means.
-- **Mirror-letter check:** on the branch `lead/mirror-letters` (9dc4fe74), suite job 7025116. It lands once the bones and
-  bodybuilding rows are fixed, because `curate export` refuses a module that fails it.
-- **Board:** every queued module has a post. None of the four newest links a cohort report: none is ready to share.
+- **Board:** every queued module has a post. The four newest (#18, #21, #24, #25) link no cohort report: none is ready.
 - **Next of mine, unattended:** RM39, then RM38, then RM47.
 - `CURATION_ASSEMBLIES` is the lead's folder of links: human, dog, cat, cattle, horse.
 - The worktree `species-preview` is the 0.14 toolchain bench: its `pyproject.toml` pin is wanted, its source files are
@@ -120,4 +121,5 @@ Three things for whoever builds the next rung (RM47):
 **What the night taught, for whoever holds this seat:** a test that replaces the step under test proves nothing. The
 export passed sixteen tests with a faked lift and was wrong in four ways on its first real chain. And a check answers
 only its own question: "the reference reads C" is not "this is the change the paper means". And before a field is rewritten, find
-out what reads it: a sweep for readers took 903 studies' only direction with it.
+out what reads it: a sweep for readers took 903 studies' only direction with it. And a scan under `timeout` that prints
+only its findings reads as clean when it was cut off: end every scan with a line that says how many files it read.
