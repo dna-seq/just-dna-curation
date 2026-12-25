@@ -832,6 +832,11 @@ go in `panel_additions/haplotypes.csv`, which exists for definitions a pulled pa
 names each one it appended. The frozen seed stays the panel's own words, as D29 requires, and each added line is
 declared in that module's `panel_additions/SOURCES.md` with CPIC as its source.
 
+**Format 0.14 adds a file for this, `haplotype_open_positions.csv`, and we do not use it yet** (just-dna-lite, 2026-12-25).
+Until just-dna-lite says that its caller reads the file, a position moved there is taken as the reference base and real
+carriers are missed, for example CYP2C19 `*2` with G/G at rs3758581. A position stated in both files is refused by the
+compiler, so the rows stay in `haplotypes.csv` alone.
+
 **What done means.** All 31 positions written this way across both modules, each cited; statin_response and
 drug_response rebuilt and published; and the two modules' reports checked for people who now match where they
 previously read "a combination the module does not list".
