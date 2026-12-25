@@ -5,8 +5,12 @@
   one's result, in production too. The 1000 Genomes has none of the three, so the check ended "unknown" and exited 0. gnomAD
   v4 holds only the deletions, at 12.2 %, 42.3 % and 78.7 % of non-Finnish European copies, which fit the paper's figures
   once reversed. An answer is kept under `$CURATION_CACHE/gnomad-curate/`; gnomAD unread is unknown and is asked again.
+- brain_ageing: the 11 tier B epilepsy rows take their direction from the 2023 scan and print no figure. Two of them (rs2585398, rs2780103) told the reader "Higher" from a Finnish figure whose interval crosses one, where the scan has the letter lowering the odds. Each conclusion now says the Finnish data could not confirm the scan. The 13 tier A rows keep their figure; all 24 lose "in FinnGen's Finnish" from the effect unit.
 - bones_joints_pain: each of the 81 unflagged mirror-letter spots now says in its row what settles its strand (the study's frequency against two European reference sets). No flag and no reader's result changed. The multisite-pain study's deposited results are a note of their own, `corpus/db-gla-researchdata-822.md`: the paper's MAF column is not the effect allele's frequency, whatever its footnote says.
 - metabolism_kidneys: the kidney stones pilot, 23 rows from Hao 2023 (PMID 37980427), the new regions its Japanese lookup also supported. Two leads that held in the paper's Michigan lookup are tier A, the other 21 tier B; odds ratios are for the effect allele against the other, never per copy, because the paper states no dosage model. `suggestive` is now P < 0.05 in this module, for a lead's lookup in a separate group.
+- metabolism_kidneys 0.1.0 rebuilt on the polygon (digest 58cf724254a9, content signature 800f37c610cf) with a second section:
+  23 places tied to kidney stones, from Hao 2023, beside the 348 for urate. All 371 placed with no reference mismatch. The first
+  build, e0214ac2304e, is gone.
 - metabolism_kidneys 0.1.0 on the polygon (digest e0214ac2304e, content signature 10ace8dea4d9), the module's first build: 348
   places tied to the urate level in the blood, one section, from Cho 2024. All 348 placed with no reference mismatch. The
   model-reviewer's reading of the section's plan is still out, so the wording may move. Not in production.

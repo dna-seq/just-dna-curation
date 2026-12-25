@@ -20,6 +20,7 @@ The curator's order of work for this module, and why that order.
 
 ## Done
 
+- 2026-12-25: the 11 tier B epilepsy rows corrected on the lead's reading (654982260). Direction from the scan's Z score, no effect entry and no figure in the headline, the Finnish result said in words. Two had told the reader the opposite of the scan. A database record cannot be a study line, so the Finnish numbers stay in each row's verdict.
 - **The nine tier C rows are `dropped`** (2026-12-25): rs113916171, rs114798023, rs1487504, rs1973765, rs4298492, rs73852583, rs2405068,
   rs2738158 and rs141749679. The exporter leaves out only a dropped row, so a verdict reason that said "kept out of the report" kept
   nothing out. 212 spots remain. A tier C row added later is `dropped` from the start.
