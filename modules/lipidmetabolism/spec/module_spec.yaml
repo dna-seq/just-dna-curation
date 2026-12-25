@@ -6,7 +6,7 @@ module:
     effects up. DNA spots linked to bad cholesterol (LDL), good cholesterol (HDL), blood fats (triglycerides) and
     lipoprotein(a), grouped by trait, with rare strong changes whose figures are for the study''s carriers. Most spots move
     a level only a little. A blood test shows your actual level. Nothing here is a diagnosis.'
-  report_title: Your genes and your cholesterol and blood fats
+  report_title: Cholesterol and blood fats
   icon: droplets
   color: '#fbbd08'
   icon_set: fomantic

@@ -1,4 +1,4 @@
-# Your genes and medicines (version 0.1.3)
+# Medicines (version 0.1.3)
 
 How inherited differences in the genes that switch a medicine on, or clear it away, change what that medicine does.
 This first release answers one question: **what this test can say about clopidogrel**, the anti-clotting medicine, and

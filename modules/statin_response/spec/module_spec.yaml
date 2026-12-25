@@ -6,7 +6,7 @@ module:
     quickly the body clears fluvastatin, and how far LDL cholesterol falls. The SLCO1B1, ABCG2
     and CYP2C9 results follow the prescribing guideline of the international group that writes them (CPIC);
     the LDL-lowering findings are research only. Nothing here decides whether to take or change a statin.'
-  report_title: Your genes and statins
+  report_title: 'Statins: muscle side effects and cholesterol response'
   icon: pills
   color: '#6435c9'
   icon_set: fomantic
