@@ -7,17 +7,22 @@ The curator's order of work for this module, and why that order.
 - **Parkinson's, the other 52 signals of Nalls 2019**: they wait for Supplementary Table S2. The publisher and PMC serve only the PDF,
   which describes the table without holding it. The GWAS Catalog lists 107 variants for this paper where the paper keeps 90, so it is no
   stand-in.
-- **Parkinson's, an upgrade to tier A** for the 11 spots FinnGen agrees with at P < 0.05 waits on one fact: whether the Finnish patients
-  in Nalls 2019 are in FinnGen too.
+- **Parkinson's, an upgrade to tier A** for the 11 spots FinnGen release 12 agrees with at P < 0.05 still waits. Kim 2024 tested for people
+  shared between Nalls 2019 and FinnGen and found none, but for release 4 only (1,587 cases, against 5,861 in release 12). Read at the
+  same 38 spots, release 4 is too small to confirm any: 26 point the same way, 11 the other, one has no record.
 - **Brain structure: PMID 39433889** (Nature Genetics 2024), volumes of the whole head and nine deep structures in 74,898
   Europeans, 254 independent signals. The article is cached; the lead tables are in its workbook. On 2026-12-25 Springer's
   whole site answered 503, Europe PMC would not serve the file and PMC asked for a reCAPTCHA. Try
   `41588_2024_1951_MOESM3_ESM.xlsx` on static-content.springer.com again; the file's number is a guess.
-- **Kim 2024** (PMID 38155330, Parkinson's, several ancestries): the fetch timed out during the same outage. Try again.
+- **Kim 2024's 66 known loci** (PMID 38155330) are in its Supplementary Tables 2 to 5, which nothing serves yet.
 - **A heritability figure for the dementia section.** The source scan measures none, so the vocabulary says so
   rather than quoting a number from a study this module does not cite.
 
 ## Done
+
+- **Nine more Parkinson's rows, from Kim 2024's Table 2** (2026-12-25, corpus/pmid-38155330.md), all tier B with `proxy_cases`. Its other three
+  new loci (IRS2, MYLK2, USP25) differ between ancestries and have no single figure to give a reader, so they make no row. The odds
+  ratios are worked out from the log odds the table prints.
 
 - **The Parkinson's section is written, 38 rows** (2026-12-25), from Nalls 2019's Table 1 (corpus/pmid-31701892.md), all tier B with
   `proxy_cases`. rs6658353 (C/G at 0.50) carries `strand_unconfirmed`. FinnGen R12's full file was read at each spot

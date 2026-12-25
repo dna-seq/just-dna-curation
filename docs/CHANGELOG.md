@@ -1,5 +1,6 @@
 ## 2026-12-25
 
+- brain_ageing: nine more spots for Parkinson's disease, the new loci of Kim 2024 that act alike in four ancestries, all tier B.
 - statin_response: the section "LDL lowering on a statin, research findings" is now "How far a statin lowers bad cholesterol: research
   results, not for choosing a dose".
 - lactose_tolerance: P values left the reader's text at four spots; they stay in the study lines.

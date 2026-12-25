@@ -1,0 +1,107 @@
+rsid: rs11164870
+gene: MTF2
+group: parkinsons_lead
+trait: parkinsons_disease
+verdict: added
+verdict_reason: >-
+  A new locus of Kim 2024, Table 2 (pmid-38155330#q12): the table prints C as the effect allele against G, a
+  random-effects log odds ratio of 0.054 with a standard error of 0.009, probability 1.15e-10. The odds ratio is
+  exp(0.054) = 1.06, and its interval of 1.04-1.07 is worked out from that standard error. Tier B: it passes the
+  study's own bar of 5e-9 (pmid-38155330#q4), and no separate group confirms it. FinnGen is one of the seven sets
+  of data pooled, so it cannot serve as a check. The study counts first-degree relatives of people with the
+  disease as cases beside people who have it (pmid-38155330#q1), which the reader's text says. No weight. Gene:
+  MTF2, the nearest coding gene as the paper names it, never a claim about cause.
+tier:
+  value: B
+  cites:
+  - pmid-38155330#q12
+  - pmid-38155330#q4
+effect:
+  effect_allele: C
+  effect_size: 1.06
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of C, with a 95 per cent confidence interval of 1.04-1.07
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-38155330#q12
+  - pmid-38155330#q8
+flags:
+- token: 'proxy_cases'
+  cites:
+  - pmid-38155330#q1
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Parkinson''s: 2 C (1.06× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene MTF2, you carry two copies of C. Parkinson's disease slowly affects
+    movement: shaking, stiffness and slowness are its best-known signs. A study pooled seven sets of data from
+    people of European, East Asian, Latin American and African ancestry. It counted two kinds of person as a case:
+    49,049 people with the disease and 18,618 people who do not have it but have a close relative who does. So a
+    figure from it describes that mixed group rather than diagnosed people alone. Set against about 2.5 million
+    other people, each copy of C went with 1.06 times the odds, about 6 % higher odds per copy. Among Europeans, C
+    is on about 39 % of chromosomes. The authors found this place for the first time, and no separate group has
+    confirmed it yet. Most people with the disease in the study were of European ancestry, so the figure is less
+    sure for others. This is an average difference between large groups and does not say whether you will develop
+    the disease. Rare changes in genes such as LRRK2 and GBA have larger effects, and they are not in this
+    section. Shaking, stiffness or slowness that does not go away is for a doctor to look at.
+- genotype: C/G
+  state: neutral
+  phenotype: 'Parkinson''s: 1 C (1.06× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene MTF2, you carry one copy of C and one of G. Parkinson's disease slowly
+    affects movement: shaking, stiffness and slowness are its best-known signs. A study pooled seven sets of data
+    from people of European, East Asian, Latin American and African ancestry. It counted two kinds of person as a
+    case: 49,049 people with the disease and 18,618 people who do not have it but have a close relative who does.
+    So a figure from it describes that mixed group rather than diagnosed people alone. Set against about 2.5
+    million other people, each copy of C went with 1.06 times the odds, about 6 % higher odds per copy. Among
+    Europeans, C is on about 39 % of chromosomes. The authors found this place for the first time, and no separate
+    group has confirmed it yet. Most people with the disease in the study were of European ancestry, so the figure
+    is less sure for others. This is an average difference between large groups and does not say whether you will
+    develop the disease. Rare changes in genes such as LRRK2 and GBA have larger effects, and they are not in this
+    section. Shaking, stiffness or slowness that does not go away is for a doctor to look at.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Parkinson''s: 0 C copies'
+  conclusion: >-
+    At this spot, in or beside the gene MTF2, you carry two copies of G and none of the C version this study
+    measured. Parkinson's disease slowly affects movement: shaking, stiffness and slowness are its best-known
+    signs. A study pooled seven sets of data from people of European, East Asian, Latin American and African
+    ancestry. It counted two kinds of person as a case: 49,049 people with the disease and 18,618 people who do
+    not have it but have a close relative who does. So a figure from it describes that mixed group rather than
+    diagnosed people alone. Set against about 2.5 million other people, each copy of C went with 1.06 times the
+    odds, about 6 % higher odds per copy. Among Europeans, C is on about 39 % of chromosomes. The authors found
+    this place for the first time, and no separate group has confirmed it yet. Most people with the disease in the
+    study were of European ancestry, so the figure is less sure for others. This is an average difference between
+    large groups and does not say whether you will develop the disease. Rare changes in genes such as LRRK2 and
+    GBA have larger effects, and they are not in this section. Shaking, stiffness or slowness that does not go
+    away is for a doctor to look at.
+studies:
+- note: pmid-38155330
+  quote: q12
+  role: anchor
+  trait: parkinsons_disease
+  population: >-
+    49,049 people with the disease and 18,618 people with a close relative who has it, against 2,458,063 other
+    people, of European, East Asian, Latin American and African ancestry
+  ancestry:
+  - EUR
+  - EAS
+  - AMR
+  - AFR
+  study_design: gwas_meta_analysis
+  p_value: '1.15e-10'
+  p_value_num: 1.15e-10
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 1.06
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of C, 95 per cent confidence interval 1.04-1.07
+  analysis_note: "random-effects meta-analysis of seven datasets, Table 2; printed as a log odds ratio of 0.054, standard error 0.009"
+  statistical_test: >-
+    Seven sets of results pooled in a way that lets the effect differ between them
+  curator: claude-opus-5-6
