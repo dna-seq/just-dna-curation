@@ -14,11 +14,21 @@ same day over just-prs's curated traits and its quality table, High and Moderate
 | Module | Scores ready to add |
 |---|---|
 | bones_joints_pain | gout 15, rheumatoid arthritis 15, bone density 2 |
-| lipidmetabolism | HDL 11, total cholesterol 3, LDL 2, triglycerides 1 |
+| lipidmetabolism | HDL 11, total cholesterol 3, LDL 1, triglycerides 1 |
 | gut_liver_teeth | liver 10 |
 | eyes_ears | eye 3 |
 | skin_looks | melanoma 2 |
 | sleep_rhythm_quirks | sleep duration 1 |
+
+**Scores are chosen from just-prs's filtered tables, never from the PGS Catalog directly** (Anton, 2026-12-25: "I hope
+that you use my parquets for PRSes and not native PGS Catalog that is not filtered and has many ... mistakes"). A
+score is in scope in its trait file, labelled High or Moderate in `pgs_quality_scores.parquet`, and not marked
+`exclude_from_catalog` in `catalog_scoring_flags.parquet`, which lists 847.
+
+**Two of coronary's three published scores are on that excluded list**, PGS000018 and PGS003725: each put all seven
+test genomes at the 100th percentile. They come out in the next version. Six of the draft's anchors are on it too
+(PGS000018, PGS000657, PGS000810, PGS003859, PGS004602, PGS004621), so an anchor is not a safe pick by itself.
+`curate check` gets a rule that refuses an excluded score in any `pgs.csv`, so this is not found by hand again.
 
 **The limit is the labels.** The quality table covers 604 scores, and most in-scope scores have none, lipoprotein(a),
 insomnia, chronotype, hair colour and tanning among them. Labelling those is just-prs's work, asked of its lead.
