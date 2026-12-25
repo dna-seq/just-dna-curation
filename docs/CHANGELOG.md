@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- eyes_ears (24 spots) and thrombophilia (2): where a spot's two versions are mirror letters, two of the same letter now reads
+  "cannot be matched" and claims no direction; one of each is one copy and keeps its figure. rs7586187 gained the
+  `strand_unconfirmed` flag it lacked, so `curate check alleles` has no failure left in eyes_ears.
 - eyes_ears and thrombophilia: P values are out of every result text, 1,929 texts in 643 rows and 465 in 161, and stay in the
   study details. The 23 values that stood nowhere else, 21 read from the GWAS Catalog and two tests of whether a study's groups
   agree, moved into the curator's analysis notes, which no report prints.

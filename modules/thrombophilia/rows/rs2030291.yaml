@@ -19,40 +19,43 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Blood clots: 0 T copies'
+  phenotype: 'Blood clots: cannot be matched'
   conclusion: >-
-    At this spot near the SOX6 gene you carry two copies of the A version. In a large genetic study of blood
-    clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
-    studies), the T version went with higher odds of a clot than the A version (odds ratio 1.033, as the study
-    reports it; the paper does not say how it depends on the number of copies). The T version is on about 39 %
-    of chromosomes in that study. A and T look alike when DNA is read from the other strand, so which of the
-    two the study meant could not be fully confirmed. The effect is small: age, weight, surgery, long
-    immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful about you
-    on its own.
+    At this spot near the SOX6 gene your genome file shows A/A. The two versions here are mirror letters on
+    the two strands of DNA and are about equally common, so which of them the study counted cannot be matched
+    to your file with certainty. This result therefore says nothing about your own odds. For reference only:
+    in a large genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of
+    several ancestries, from 30 studies), the T version went with higher odds of a clot than the A version
+    (odds ratio 1.033, as the study reports it; the paper does not say how it depends on the number of
+    copies). The T version is on about 39 % of chromosomes in that study. The effect is small: age, weight,
+    surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing
+    useful about you on its own.
 - genotype: A/T
   state: neutral
   phenotype: 'Blood clots: 1 T, 1.033× odds'
   conclusion: >-
-    At this spot near the SOX6 gene you carry one copy of the T version and one of the A version. In a large
-    genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several
+    At this spot near the SOX6 gene your genome file shows A/T. The two versions here are mirror letters on
+    the two strands of DNA, so files can show either letter for the same version. You have one of each, so you
+    carry one copy of the version the study counted, whichever way your file is written. In a large genetic
+    study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several
     ancestries, from 30 studies), the T version went with higher odds of a clot than the A version (odds ratio
     1.033, as the study reports it; the paper does not say how it depends on the number of copies). The T
-    version is on about 39 % of chromosomes in that study. A and T look alike when DNA is read from the other
-    strand, so which of the two the study meant could not be fully confirmed. The effect is small: age,
-    weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says
-    nothing useful about you on its own.
-- genotype: T/T
-  state: neutral
-  phenotype: 'Blood clots: 2 T, 1.033× odds'
-  conclusion: >-
-    At this spot near the SOX6 gene you carry two copies of the T version. In a large genetic study of blood
-    clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
-    studies), the T version went with higher odds of a clot than the A version (odds ratio 1.033, as the study
-    reports it; the paper does not say how it depends on the number of copies). The T version is on about 39 %
-    of chromosomes in that study. A and T look alike when DNA is read from the other strand, so which of the
-    two the study meant could not be fully confirmed. The effect is small: age, weight, surgery, long
+    version is on about 39 % of chromosomes in that study. The effect is small: age, weight, surgery, long
     immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful about you
     on its own.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Blood clots: cannot be matched'
+  conclusion: >-
+    At this spot near the SOX6 gene your genome file shows T/T. The two versions here are mirror letters on
+    the two strands of DNA and are about equally common, so which of them the study counted cannot be matched
+    to your file with certainty. This result therefore says nothing about your own odds. For reference only:
+    in a large genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of
+    several ancestries, from 30 studies), the T version went with higher odds of a clot than the A version
+    (odds ratio 1.033, as the study reports it; the paper does not say how it depends on the number of
+    copies). The T version is on about 39 % of chromosomes in that study. The effect is small: age, weight,
+    surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing
+    useful about you on its own.
 flags:
 - token: strand_unconfirmed
 studies:
