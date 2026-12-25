@@ -1,3 +1,10 @@
+## 2026-12-26
+
+- **coronary 2.4.11 (ad34faa4041a) and sleep_rhythm_quirks 1.0.15 (f5affe66e98d) are in production** (just-dna-seq), each cleared by
+  an independent substitute review of that build.
+- Both registries moved to just-dna-format 0.14.0 minutes later and refuse our 0.13 tools (HTTP 409): metabolism_kidneys 0.1.1 and
+  eyes_ears 0.3.4 are cleared and not published.
+
 ## 2026-12-25
 
 - skin_looks, the three holds of the review of 0.4.9: 16 texts no longer contradict their headline; every sun-patch text says
