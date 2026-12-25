@@ -28,31 +28,33 @@ genotypes:
   state: neutral
   phenotype: 'Keeping time: cannot be matched'
   conclusion: >-
-    At this spot near the ANP32B gene your file reads the same letter twice. The two letters here, T and A, read the
-    same whichever strand of the DNA was read, and both are common, so nobody can tell whether your pair is the
-    version the study measured or the other one. A person carrying one of each is told the figure, because one copy
-    is one copy whichever strand was read. A single spot like this says very little about anyone's sense of rhythm
-    in any case.
+    At this spot near the ANP32B gene your file reads the same letter twice. The two letters here, T and A,
+    read the same whichever strand of the DNA was read, and both are common, so nobody can tell whether your
+    pair is the version the study measured or the other one. A person carrying one of each is told the figure,
+    because one copy is one copy whichever strand was read. A single spot like this says very little about
+    anyone's sense of rhythm in any case.
 - genotype: A/T
   state: neutral
-  phenotype: "Keeping time: 1 T (1.05× odds/copy)"
-  conclusion: 'At this spot near the ANP32B gene you carry one copy of the T version and one of the A version. In a study
-    of about 607,000 people, each copy of the T version went with higher odds of answering yes to "Can
-    you clap in time with a musical beat?" than the A version: about 5 % per copy. The less common of the two is
-    on about 37 % of chromosomes in the study''s participants (the table does not say which). A single DNA spot
-    like this says very little about any one person''s sense of rhythm, and this result says nothing useful
-    about you on its own. Caution: T and A read the same on either DNA strand, so your file may name the two
-    versions the other way round from the study. This result is the one that is unaffected: with one of each
-    version it reads the same either way, so it needs no "possibly".'
+  phenotype: 'Keeping time: 1 T (1.05× odds/copy)'
+  conclusion: >-
+    At this spot near the ANP32B gene your genome file shows A/T. The two versions here are mirror letters on
+    the two strands of DNA, so files can show either letter for the same version. You have one of each, so you
+    carry one copy of the version the study counted, whichever way your file is written. In a study of about
+    607,000 people, each copy of the T version went with higher odds of answering yes to "Can you clap in time
+    with a musical beat?" than the A version: about 5 % per copy. The less common of the two is on about 37 %
+    of chromosomes in the study's participants (the table does not say which). A single DNA spot like this
+    says very little about any one person's sense of rhythm, and this result says nothing useful about you on
+    its own. This result is the one that is unaffected: with one of each version it reads the same either way,
+    so it needs no "possibly".
 - genotype: T/T
   state: neutral
   phenotype: 'Keeping time: cannot be matched'
   conclusion: >-
-    At this spot near the ANP32B gene your file reads the same letter twice. The two letters here, T and A, read the
-    same whichever strand of the DNA was read, and both are common, so nobody can tell whether your pair is the
-    version the study measured or the other one. A person carrying one of each is told the figure, because one copy
-    is one copy whichever strand was read. A single spot like this says very little about anyone's sense of rhythm
-    in any case.
+    At this spot near the ANP32B gene your file reads the same letter twice. The two letters here, T and A,
+    read the same whichever strand of the DNA was read, and both are common, so nobody can tell whether your
+    pair is the version the study measured or the other one. A person carrying one of each is told the figure,
+    because one copy is one copy whichever strand was read. A single spot like this says very little about
+    anyone's sense of rhythm in any case.
 flags:
 - token: strand_unconfirmed
   cites:

@@ -1,5 +1,6 @@
 ## 2026-12-25
 
+- sleep_rhythm_quirks (22 spots) and vo2max (1): two of the same mirror letter reads "cannot be matched", one of each is one copy.
 - bodybuilding, after the review that held 2.0.5: P values are out of 726 result texts; 8 mirror-letter spots read "cannot be matched"
   for two of the same letter; the grip headlines that printed "kg/kg/copy" give the direction, and the text says what it comes to for
   someone of 80 kg; ACTN3 says its odds are per copy; six study cells are in plain words, their originals kept in the analysis notes.
