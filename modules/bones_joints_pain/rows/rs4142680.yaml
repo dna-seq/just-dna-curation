@@ -6,7 +6,7 @@ verdict: added
 verdict_reason: >-
   A genome-wide significant signal of Nethander 2022 for breaking a hip, supplementary Table S5
   (pmid-36260985#q12): the table prints T as the effect allele at frequency 0.41, the other letter as C, odds
-  ratio 1.12 (1.08 - 1.16), P 2.2e-9, in 509569 people of five European biobanks of whom 8401 had broken a hip
+  ratio 1.12 (1.08 - 1.16), P 2.2e-9, in 509569 people of three European biobanks of whom 8401 had broken a hip
   (pmid-36260985#q2). Tier B: the five biobanks are pooled with no sample held back, and the authors say the
   findings still need to be replicated in cohorts they did not use (pmid-36260985#q4); the analysis that drops the
   Finnish cohort is the same people minus one group, not a replication (pmid-36260985#q5). No weight. This one
@@ -36,7 +36,7 @@ genotypes:
   conclusion: >-
     At this spot in or beside the HOXC8 gene you carry two copies of T. Breaking a hip is the fracture that matters
     most in old age: it usually needs an operation, and recovery is slow. Most hip fractures happen when an older
-    person with thinner bone falls. In five European biobanks pooled together, 8401 people who had broken a hip
+    person with thinner bone falls. In three European biobanks pooled together, 8401 people who had broken a hip
     against 501168 who had not, each copy of T went with 1.12 times the odds of breaking a hip. That is about 12 %
     higher odds per copy. T is on about 41 % of chromosomes in the study. Everyone studied was of White European
     ancestry, which the authors name as a major limitation of their work, so the figure may read differently
@@ -48,7 +48,7 @@ genotypes:
   conclusion: >-
     At this spot in or beside the HOXC8 gene you carry one copy of T and one of C. Breaking a hip is the fracture
     that matters most in old age: it usually needs an operation, and recovery is slow. Most hip fractures happen
-    when an older person with thinner bone falls. In five European biobanks pooled together, 8401 people who had
+    when an older person with thinner bone falls. In three European biobanks pooled together, 8401 people who had
     broken a hip against 501168 who had not, each copy of T went with 1.12 times the odds of breaking a hip. That is
     about 12 % higher odds per copy. T is on about 41 % of chromosomes in the study. Everyone studied was of White
     European ancestry, which the authors name as a major limitation of their work, so the figure may read
@@ -61,8 +61,7 @@ genotypes:
   conclusion: >-
     At this spot in or beside the HOXC8 gene you carry two copies of C, and none of the T version this study
     measured. Breaking a hip is the fracture that matters most in old age: it usually needs an operation, and
-    recovery is slow. Most hip fractures happen when an older person with thinner bone falls. In five European
-    biobanks pooled together, 8401 people who had broken a hip against 501168 who had not, each copy of T went with
+    recovery is slow. Most hip fractures happen when an older person with thinner bone falls. In three European biobanks pooled together, 8401 people who had broken a hip against 501168 who had not, each copy of T went with
     1.12 times the odds of breaking a hip. That is about 12 % higher odds per copy. T is on about 41 % of
     chromosomes in the study. You carry none of that version, so nothing is added or taken away here. Everyone
     studied was of White European ancestry, which the authors name as a major limitation of their work, so the
@@ -75,7 +74,7 @@ studies:
   role: anchor
   trait: hip_fracture
   population: >-
-    509569 people from five European biobanks, of whom 8401 had broken a hip
+    509569 people from three European biobanks, the other two of the five having no result for this spot, of whom 8401 had broken a hip
   ancestry:
   - EUR
   p_value: '2.2e-9'
@@ -88,9 +87,9 @@ studies:
     odds ratio per copy of the effect allele
   ci: '1.08 to 1.16'
   study_design: gwas
-  analysis_note: "inverse-variance weighted meta-analysis of five biobanks; supplementary Table S5"
+  analysis_note: "inverse-variance weighted meta-analysis of the three biobanks with a result; supplementary Table S5"
   statistical_test: >-
-    Five biobanks pooled, each weighted by how precise its own estimate was
+    Three biobanks pooled, each weighted by how precise its own estimate was
   sample_size: 509569
   sample_unit: individuals
   n_cases: 8401

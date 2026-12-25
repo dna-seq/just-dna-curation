@@ -77,7 +77,7 @@ studies:
   trait: neuroticism
   population: >-
     UK Biobank, 23andMe and an earlier personality consortium pooled, all of European ancestry, at this SNP only UK
-    Biobank contributed (directions ??+, N 329,821)
+    Biobank contributed (329,821 people)
   ancestry:
   - EUR
   independent_of_anchor: false

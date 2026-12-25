@@ -44,14 +44,13 @@ genotypes:
     are C and G, which swap places when a laboratory reads the other strand of the DNA, and both are common, so
     there is no way to tell whether the study's C is the C in your file or the G. The study found one of the two
     versions going with 0.0143 fewer painful sites, and which of them you carry cannot be said, so no result is
-    shown for you at this spot. That is a very small difference, and it is typical of this study: no spot it found
-    moves the count by more than a fortieth of a site. The study found no second group in which to confirm it. The
+    shown for you at this spot. That is a very small difference, and it is typical of this study: no spot it found moves the count by more than a twentieth of a site. The study found no second group in which to confirm it. The
     study is of people in the United Kingdom, most of them of European ancestry, so the figure may read differently
     elsewhere. Injury, illness, work, sleep and mood bear far more on long-lasting pain than any single spot does,
     and a doctor, not a DNA file, works out why something hurts.
 - genotype: C/G
   state: protective
-  phenotype: 'Multisite pain: 1 copy (-0.0143 sites)'
+  phenotype: 'Multisite pain: 1 copy (-0.0143 sites/copy)'
   conclusion: >-
     At this spot in or beside the FAF1 gene your file reads one copy of C and one of G. This study counted how many
     of seven body sites had hurt in the past month: the head, the face, the neck or shoulder, the back, the stomach,
@@ -60,7 +59,7 @@ genotypes:
     one copy of the version the study measured, whichever letter it wrote for it. In 387,649 people in the UK
     Biobank, a general-population cohort recruited across the United Kingdom, each copy of C went with 0.0143 fewer
     painful sites, which is about one site in 70 copies. That is a very small difference, and it is typical of this
-    study: no spot it found moves the count by more than a fortieth of a site. The study found no second group in
+    study: no spot it found moves the count by more than a twentieth of a site. The study found no second group in
     which to confirm it. The study is of people in the United Kingdom, most of them of European ancestry, so the
     figure may read differently elsewhere. Injury, illness, work, sleep and mood bear far more on long-lasting pain
     than any single spot does, and a doctor, not a DNA file, works out why something hurts.
@@ -74,8 +73,7 @@ genotypes:
     are C and G, which swap places when a laboratory reads the other strand of the DNA, and both are common, so
     there is no way to tell whether the study's C is the C in your file or the G. The study found one of the two
     versions going with 0.0143 fewer painful sites, and which of them you carry cannot be said, so no result is
-    shown for you at this spot. That is a very small difference, and it is typical of this study: no spot it found
-    moves the count by more than a fortieth of a site. The study found no second group in which to confirm it. The
+    shown for you at this spot. That is a very small difference, and it is typical of this study: no spot it found moves the count by more than a twentieth of a site. The study found no second group in which to confirm it. The
     study is of people in the United Kingdom, most of them of European ancestry, so the figure may read differently
     elsewhere. Injury, illness, work, sleep and mood bear far more on long-lasting pain than any single spot does,
     and a doctor, not a DNA file, works out why something hurts.

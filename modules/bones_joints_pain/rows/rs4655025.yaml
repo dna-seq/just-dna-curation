@@ -70,7 +70,7 @@ studies:
   role: anchor
   trait: carpal_tunnel_syndrome
   population: >-
-    48,843 people with carpal tunnel syndrome and 1,190,837 without it, from four nationalts: Iceland, the United
+    48,843 people with carpal tunnel syndrome and 1,190,837 without it, from four national datasets: Iceland, the United
     Kingdom, Denmark and Finland
   ancestry:
   - EUR

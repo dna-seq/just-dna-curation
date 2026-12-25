@@ -38,7 +38,7 @@ studies:
   quote: q2
   role: other
   population: >-
-    Weiss 1996: 71 patients with myocardial infarction or unsngina, 68 controls (a coronary outcome)
+    Weiss 1996: 71 patients with myocardial infarction or unstable angina, 68 controls (a coronary outcome)
   stat_significance: significant
   effect_size: 2.8
   effect_measure: OR

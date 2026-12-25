@@ -69,7 +69,7 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Supplementary Table 5, fixed effects, per risk allele as the table names it"
   statistical_test: >-
-    Fixed effects, per risk allele as theames it
+    Fixed effects, per risk allele as the table names it
   sample_size: 84091
   sample_unit: individuals
   curator: claude-opus-5-5

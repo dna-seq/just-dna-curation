@@ -68,7 +68,7 @@ studies:
   study_design: meta_analysis
   analysis_note: "random-effects pooled analysis of individual data (pmid-23900608#q1)"
   statistical_test: >-
-    Random-effects pooled analysis of individual
+    Random-effects pooled analysis of individual data
   sample_size: 32760
   sample_unit: individuals
   n_cases: 11239
@@ -87,7 +87,7 @@ studies:
   study_design: meta_analysis
   analysis_note: "random-effects pooled analysis of individual data (pmid-23900608#q1)"
   statistical_test: >-
-    Random-effects pooled analysis of individual
+    Random-effects pooled analysis of individual data
   sample_size: 32760
   sample_unit: individuals
   n_cases: 11239
