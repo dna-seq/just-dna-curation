@@ -32,7 +32,10 @@ are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of wo
   come from a study of 17,969 people with a stone and 702,230 without, all of European ancestry, from the United
   Kingdom and Finland. It found 28 regions of the DNA not reported before, and all 28 are listed here. Japanese data
   also supported 23 of them, and the texts of the other five say that it did not. That support is for the region,
-  never for the exact spot. The study's own leading spot in 14 regions known before it is listed too. Each figure compares one version of a
+  never for the exact spot. The study's own leading spot in 14 regions known before it is listed too. Thirteen more
+  spots come from a later study that pooled the same British and Finnish people with Japanese and Chinese ones,
+  31,715 with a stone and 943,655 without. Eight of those thirteen held up in a separate group, American veterans.
+  Each figure compares one version of a
   spot with the other, and the study does not say how two copies compare with one.
 
 ## How heritable is it
@@ -49,8 +52,8 @@ module, tells about one person.
 
 ## What changed in 0.1.0
 
-The first release: 390 places in the DNA, in two sections, each from one study: 348 for the urate level and 42 for
-kidney stones. No polygenic score yet.
+The first release: 403 places in the DNA, in two sections: 348 for the urate level, from one study, and 55 for
+kidney stones, from two. No polygenic score yet.
 
 ## How the rows were chosen, for anyone checking the module's work
 
@@ -62,14 +65,15 @@ kidney stones. No polygenic score yet.
   with its lookup in the Michigan Genomics Initiative where that holds one. Supplementary Data 1, 2 and 3: its own lead
   in each of 14 regions known before it, the odds ratio worked out from the table's log-odds figure, which is our
   arithmetic. Two more known regions' leads, rs9895661 and rs17216707, also lead the urate scan and sit in urate rows.
+  Cao 2025 (PMID 40216741), Table 1 and Supplementary Data 2: the leads of its 13 new regions, each with its lookup
+  in the Million Veteran Program; it pools Hao 2023's own UK Biobank and FinnGen data, so it confirms none of Hao's leads.
   The Japanese lookup confirms a region and never the lead itself, and its results were
-  derived from a meta-analysis that holds UK Biobank, so it raises no row to tier A. Two rows are tier A because the
+  derived from a meta-analysis that holds UK Biobank, so it raises no row to tier A. Two of Hao's rows are tier A because the
   lead itself held up in the Michigan Genomics Initiative, in people outside both pooled collections, at the threshold
-  the paper states for its Japanese lookup; applying that threshold to Michigan is the curator's reading. The other 40
-  are tier B.
+  the paper states for its Japanese lookup; applying that threshold to Michigan is the curator's reading. Eight of Cao's rows are tier A because the lead held up in the Million Veteran Program. The other 45 are tier B.
 - **Three urate leads are left out.** rs62257806, whose rs number and position disagree, and rs587601104 and rs10910845,
   where the strand differs between GRCh37 and GRCh38.
-- **Tiers.** The letter says how well a spot's link to the trait is supported, never how large its effect is. B: found in one large study. A: found in one large study, and the same spot held up in a separate group of people. Two kidney stone spots are A; every other spot is B.
+- **Tiers.** The letter says how well a spot's link to the trait is supported, never how large its effect is. B: found in one large study. A: found in one large study, and the same spot held up in a separate group of people. Ten kidney stone spots are A; every other spot is B.
 - **Why the urate rows are all B.** Each is a lead of the source study, genome-wide significant there only. The 22,607
   further Koreans in the paper served a score, not a replication. The study contains UK Biobank and CKDGen, so a later
   study that reuses either cannot confirm a lead.

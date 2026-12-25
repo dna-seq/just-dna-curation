@@ -1,5 +1,6 @@
 ## 2026-12-25
 
+- metabolism_kidneys 0.1.0 rebuilt on the polygon again (digest 01523b1139dd, content signature 6c45df88560e) from the curator's f73dd71c0: 403 places, 55 of them kidney stones, with Cao 2025's 13 new regions; ten kidney stone spots are tier A. Enriched from clean. Not in production.
 - brain_ageing 0.1.0 rebuilt on the polygon (digest 87d291aeafe9, content signature caa88a41dee8) after its first page review held it for missing text: the README's list has one entry per report section under the section's exact name, so each section now gets its introduction; each missing heritability figure says the study measured none and that this does not mean genes play no part; a reader's key explains the evidence letters; the score's note gives its real strength and says it shares spots with the dementia section. No row changed. Not in production.
 - **sleep_rhythm_quirks: a text now names the version its headline names**, the curator's two points from the review of
   1.0.12. In 309 texts of 103 rows the headline counted one version ("1 G, 0.95× odds") while the text spoke of the other
