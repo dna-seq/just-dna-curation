@@ -14,7 +14,7 @@ import pytest
 
 from just_dna_curation.alleles import check_alleles
 from just_dna_curation.check import Kind
-from just_dna_curation.export import Export, recompute_positions
+from just_dna_curation.export import Export, _names_allele, recompute_positions
 from test_assembly import SEQ3, _module, _write_build
 
 SHIFT = 7                                  # the new assembly carries this many letters before the old one's first
@@ -31,7 +31,7 @@ def _world(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, new: str = NEW, stra
     _write_build(root / "new", NEW_BUILD, {"3": (ACC, new)})
     (root / "chains").mkdir()
     n, m = len(SEQ3), len(new)
-    q = SHIFT if strand == "+" else m - SHIFT - n
+    q = SHIFT      # a chain counts along the strand it names, so a turned sequence starts at the same letter
     with gzip.open(root / "chains" / "canFam3ToGCF_014441545.1.over.chain.gz", "wt") as fh:
         fh.write(f"chain 1000 chr3 {n} + 0 {n} {ACC} {m} {strand} {q} {q + n} 1\n{n}\n\n")
     monkeypatch.setenv("CURATION_ASSEMBLIES", str(root))
@@ -56,15 +56,6 @@ def test_a_line_carries_a_chromosome_and_never_the_accession(tmp_path: Path, mon
     v, s = [_v(137, ref, _other(ref))], [["", "3", "137", ref, "1"]]
     assert _run(v, s)[0] == []
     assert v[0][1:4] == s[0][1:4] == ["3", str(137 + SHIFT), ref]
-
-
-def test_a_sequence_running_the_other_way_is_refused(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
-    flipped = NEW.translate(str.maketrans("ACGT", "TGCA"))[::-1]
-    _world(tmp_path, monkeypatch, new=flipped, strand="-")
-    ref = SEQ3[136]
-    v = [_v(137, ref, ref.translate(str.maketrans("ACGT", "TGCA")))]   # the pair a dropped strand reads as a swap
-    refusals, _ = _run(v, [])
-    assert len(refusals) == 1 and "other way" in refusals[0] and v[0][2] == "137"
 
 
 def test_a_swap_moves_the_two_letters_and_not_the_finding(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
@@ -150,3 +141,107 @@ def test_the_same_letters_one_base_along_are_said_rather_than_missed() -> None:
     assert [r["id"] for r in neighbours(records, 92747207, "C", "T")] == ["rs1152388409"]
     assert matching(records, 92747217, "CTGT", "C")["id"] == "rs3508198172"
     assert neighbours(records, 92747217, "CTGT", "C") == []
+
+
+# -- the target runs the other way, or carries a deletion itself ------------------------------------------------
+
+BLACK = "CTCTGCAGGGTATTTATAATTCCCCCATTTCCTGCAAAGAAAAAA"   # CanFam3.1 16:58965428, as the assembly reads
+HERE = "ACGTTCTGTTTTTTTCTTTGCAGGAAATGGAATTATAAATACCCTGCAGAGGTATTATTG"   # ROS_Cfam_1.0 16:57082918
+VT = [*V, "conclusion"]
+
+
+def _turn(text: str) -> str:
+    return text.translate(str.maketrans("ACGT", "TGCA"))[::-1]
+
+
+def _run_text(v: list, s: list, s_header: list | None = None) -> tuple[list[str], Export]:
+    out = Export("m")
+    return recompute_positions(VT, v, s_header or S, s, OLD_BUILD, NEW_BUILD, out), out
+
+
+def _black(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """The real letters of both dog assemblies at the solid-black change, and a chain with the gap a real one has."""
+    root = tmp_path / "assemblies"
+    _write_build(root / "old", OLD_BUILD, {"3": ("NC_006585.3", BLACK)})
+    _write_build(root / "new", NEW_BUILD, {"3": (ACC, HERE)})
+    (root / "chains").mkdir()
+    n, m = len(BLACK), len(HERE)
+    left = 21                                     # up to the T before the run of C
+    right = 13                                    # CCATTTCCTGCAA..., after the three letters the new dog lacks
+    begin = m - (HERE.index(_turn(BLACK[:left])) + left)
+    with gzip.open(root / "chains" / "canFam3ToGCF_014441545.1.over.chain.gz", "wt") as fh:
+        fh.write(f"chain 1000 chr3 {n} + 0 {left + 3 + right} {ACC} {m} - {begin} {begin + left + right} 1\n"
+                 f"{left} 3 0\n{right}\n\n")
+    monkeypatch.setenv("CURATION_ASSEMBLIES", str(root))
+
+
+def test_a_deletion_the_new_dog_carries_on_the_reversed_sequence(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    _black(tmp_path, monkeypatch)
+    v = [["", "3", "21", "TCCC", "T", g, "T", "neutral", "a shortened version"] for g in ("T/T", "T/TCCC", "TCCC/TCCC")]
+    s = [["", "3", "21", "TCCC", "1", "T"]]
+    refusals, out = _run_text(v, s, [*S, "effect_allele"])
+    assert refusals == []
+    at = HERE.index("TGGAATTA") + 1               # the T before the two G this dog has where others have five
+    assert {tuple(x[1:5]) for x in v} == {("3", str(at), "T", "TGGG")}
+    assert [x[5] for x in v] == ["T/T", "T/TGGG", "TGGG/TGGG"] and {x[6] for x in v} == {"T"}
+    assert s[0][1:] == ["3", str(at), "T", "1", "T"]
+    whole = {g: HERE[:at - 1] + g + HERE[at:] for g in ("T", "TGGG")}     # what each version spells there
+    assert _turn(whole["T"]) == _turn(HERE) and BLACK[10:32] in _turn(whole["TGGG"])
+    assert out.counts[f"of those, re-expressed because {NEW_BUILD} carries the other allele"] == 1
+
+
+@pytest.mark.parametrize("carried", [False, True])
+def test_one_letter_on_a_reversed_sequence_is_turned_over(tmp_path: Path, monkeypatch: pytest.MonkeyPatch,
+                                                          carried: bool) -> None:
+    ref, alt = SEQ3[136], _other(SEQ3[136])
+    new = NEW[:136 + SHIFT] + alt + NEW[137 + SHIFT:] if carried else NEW
+    _world(tmp_path, monkeypatch, new=_turn(new), strand="-")
+    v = [[*_v(137, ref, alt), "one copy"]]
+    assert _run_text(v, [])[0] == []
+    r, a = _turn(ref), _turn(alt)
+    assert v[0][2:5] == [str(len(new) - (136 + SHIFT)), *((a, r) if carried else (r, a))]
+    assert v[0][5:8] == ["/".join(sorted((r, a))), a, "risk"]      # the finding stays with the version that carries it
+
+
+def test_a_sentence_naming_the_old_letters_is_refused(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    _black(tmp_path, monkeypatch)
+    v = [["", "3", "21", "TCCC", "T", "T/T", "T", "neutral", "no copy of the TCCC version"]]
+    refusals, _ = _run_text(v, [])
+    assert len(refusals) == 1 and "names TCCC" in refusals[0] and v[0][2] == "21"
+
+
+def test_a_lone_a_is_a_word_unless_the_sentence_uses_it_as_a_letter() -> None:
+    assert not _names_allele("A dog with one copy", "A")
+    assert _names_allele("carries the A version", "A") and _names_allele("a G/A pair", "A")
+    assert _names_allele("one C version", "C") and not _names_allele("Curly coat", "C")
+
+
+def test_letters_the_change_does_not_have_are_refused(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    _black(tmp_path, monkeypatch)
+    v = [["", "3", "21", "TCCC", "T", "G/T", "T", "neutral", "x"]]
+    refusals, _ = _run_text(v, [])
+    assert len(refusals) == 1 and "neither letter" in refusals[0]
+
+
+def test_surroundings_that_differ_are_refused(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    spot = 136 + SHIFT + 4                                          # four letters past the change, inside its window
+    new = NEW[:spot] + _other(NEW[spot]) + NEW[spot + 1:]
+    _world(tmp_path, monkeypatch, new=_turn(new), strand="-")
+    v = [_v(137, SEQ3[136], _other(SEQ3[136]))]
+    refusals, _ = _run(v, [])
+    assert len(refusals) == 1 and "other way" in refusals[0] and v[0][2] == "137"
+
+
+def test_a_repeat_longer_than_what_is_read_is_refused(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """Turned over, a caller writes the change at the run's other end, 100 letters away, which is not read."""
+    old = SEQ3[:50] + "C" * 100 + SEQ3[50:150]
+    root = tmp_path / "assemblies"
+    _write_build(root / "old", OLD_BUILD, {"3": ("NC_006585.3", old)})
+    _write_build(root / "new", NEW_BUILD, {"3": (ACC, _turn(old))})
+    (root / "chains").mkdir()
+    with gzip.open(root / "chains" / "canFam3ToGCF_014441545.1.over.chain.gz", "wt") as fh:
+        fh.write(f"chain 1000 chr3 {len(old)} + 0 {len(old)} {ACC} {len(old)} - 0 {len(old)} 1\n{len(old)}\n\n")
+    monkeypatch.setenv("CURATION_ASSEMBLIES", str(root))
+    v = [_v(50, old[49] + "CCC", old[49])]
+    refusals, _ = _run(v, [])
+    assert len(refusals) == 1 and v[0][2] == "50"

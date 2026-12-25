@@ -1,5 +1,11 @@
 ## 2026-12-25
 
+- **All ten dog rows carry over to ROS_Cfam_1.0**, run on the real assemblies in a throwaway copy. The export now handles a
+  sequence that runs the other way and a deletion the newest dog carries itself: the solid-black change, `16:58965448
+  TCCC>T` on CanFam3.1, is `16:57082945 T>TGGG` there. It refuses where the letters around the change differ, or where a
+  reader's sentence names a letter that is no longer right. The red coat's swap already worked. The test fixture's
+  reversed chain was laid in the wrong coordinates, unseen because its one test expected a refusal. The module is still on
+  CanFam3.1.
 - skin_looks 0.4.7 on the polygon (digest 5bf955c06b79): four small polygenic scores from RM53's list, PGS003382 (melanoma), PGS001098 (red hair), PGS001092 (black hair) and PGS001247 (skin that never tans). Its README says why European skin colour has no single heritability figure.
 - `curate check scores` also fails a score whose grade comes from a test on another trait. `index/prs_grades.csv` carries
   that trait as `tested_on`. The module seat found the first one by hand, PGS005315, and asked for the check.

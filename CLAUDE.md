@@ -173,6 +173,9 @@ verdicts only.
   written on, as `rows_genome_build`, where the two differ. The export then carries every exported position
   across and **checks the reference base where it lands**: a position whose base does not read as the row's is
   refused, and so is one that cannot be checked at all (no assemblies folder, no chain, a site that maps twice).
+  Where the newest assembly itself carries the change, or runs the other way there, the change and ten letters either
+  side are compared whole and the letters rewritten in every cell that names one; a reader's sentence naming a letter
+  that is different there refuses the export.
   The rows do not move — they keep the position their paper states, which is what a reviewer follows back to a
   table — so a reader can always see which number a person read and which an arithmetic produced. The check is
   the point rather than the carrying: a lift returns a clean single mapping with no warning into the wrong
