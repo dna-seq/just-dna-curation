@@ -1,0 +1,1 @@
+2026-12-25T03:36:15Z table resolution.csv rows='1 row dropped (rs1572088853 at 1:173909933, T>TC); every other row kept, among them the same variant as TC>T' (source ensembl; The table listed both directions of one change. The module reports the deletion TC>T and T>TC is its reverse, so only the deletion is kept.) by=just-dna-curation module seat human_reviewed=false

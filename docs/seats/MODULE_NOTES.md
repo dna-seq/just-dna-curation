@@ -912,7 +912,7 @@ page predates the RM53 scores, so review it for the rows, then build with pgs.cs
 - **Next builds:** gut (PGS001174 gallstones), eyes (PGS001322 glaucoma), heart_vessels (PGS003075, PGS002895), brain_ageing
   (PGS004008; it counts APOE, which that module leaves out: say so). All are built in Europeans: `training_ancestry` EUR.
 
-## 2026-12-25, ~04:05 local — state for the next holder (start here)
+## 2026-12-25, ~04:05 local — state then (superseded below)
 
 Anton's standing word: review with a D32 substitute subagent, and publish what passes (D19). No production publish was made
 tonight.
@@ -943,51 +943,34 @@ tonight.
   drug) still lack a verdict; bodybuilding's is now superseded by 2.0.5.
 - Untracked and not mine: `ids.txt`. `modules/coronary/spec/logs/` is the build trace of 2.4.6; commit it with coronary.
 
-## 2026-12-25, ~04:40 local — resumed (start here; the table above holds except as said)
+## 2026-12-25, ~05:00 local — state for the next holder (start here)
 
-- **bones 0.1.1 and gut 0.3.6:** both pages are submitted as cluster jobs by just-dna-lite/lead (654879813, main c1809b6),
-  bones first. When bones arrives: review the changed rows, then production.
-- **bodybuilding 2.0.5:** a substitute reviewer is on the page now; its verdict goes to `cohort_33102af/review_bodybuilding/VERDICT.md`.
-  Reviewed before coronary because it has no score, so the open score-title fault cannot hold it.
-- **Score titles:** just-dna-lite agreed that the fault is the template's and is fixing it; it names the commit, then renders lipid
-  on the new digest. Coronary, Big Five, skin and gut carry scores too: review their scores on a page made after that commit.
-- **lipidmetabolism 3.0.10:** the curator fixed the strand spots and P values (4cec6c80), then made the three one-of-each
-  results `risk` (969a4f5d), as asked in 654881116. Re-exporting; then enrich, compile, publish to the polygon, send the new digest.
-- **heart_vessels 0.1.0**, first build: PGS003075 and PGS002895 added, README written, positions being looked up. No P values in its texts.
-- **P values in reader texts** (the curator cleans each module before its next build): eyes_ears, gut_liver_teeth,
-  bodybuilding, Big Five and thrombophilia have many; coronary one row. heart_vessels, brain_ageing, statin, bones, skin have none.
-- `curate check indels` read no file for lipid and heart_vessels (exit 4): unknown, not a pass. The lead's branch reads rows named by rs number.
+No production publish yet tonight. Anton's standing word: review with a D32 substitute subagent, publish what passes (D19).
+Pages come from just-dna-lite/lead, all on its main 7b4c64d or later, which holds the score-title fix.
 
-**~05:00 local, 2026-12-25.**
+| Module | Polygon digest | State | Next |
+|---|---|---|---|
+| **bones_joints_pain 0.1.1** | 473da7ad7e6e | page rendering (its first job was restarted) | review the three corrected rows, the "per copy" headlines and the hip text; production; then 0.1.2 with the curator's be6609f2 (31 spots marked risk or protective under "cannot be matched", the same in production) |
+| **gut_liver_teeth 0.3.6** | 7048ec9e0143 | page rendering | full review, production; the P values and three repaired cells (8bc45166) go into the next version |
+| **coronary 2.4.6** | 10804a95d62b | **held**, rows with the curator (654888161) | build 2.4.7 as soon as they land: production has shown the contradicting headlines since 2.4.2 |
+| **bodybuilding 2.0.6** | 2fa0a8c28602 | page asked, ahead of the next two | review what changed since 2.0.5; the rest of that page passed (`review_bodybuilding/VERDICT.md`) |
+| lipidmetabolism 3.0.10 | bbaed0887ddc | page queued | review the scores, the three strand spots and the texts; most passed on d8e4582c2a88 |
+| heart_vessels 0.1.0 | 3c524bab9f1d | page queued | full review: its first page ever |
+| eyes_ears 0.3.3 | fcab2b0701c1 | page asked | review; it gains the glaucoma score PGS001322 |
+| thrombophilia 3.0.5 | e3fc06d5efc7 | page asked | review |
+| Big Five 3.2.12 | not built | **held**, 1,248 headlines in "score/copy" (654888430) | re-export after the curator's change; its README needs a 3.2.12 entry |
+| skin_looks 0.4.7 | 5bf955c06b79 | its page (d2fc420) predates the title fix | ask for a new page, then review |
+| sleep, vo2max | - | rows fixed (4933ea80); vo2max still has P values and "ml/min/kg/copy" | after coronary |
+| brain_ageing | - | no spec table yet; PGS004008 counts APOE | first export |
 
-- **On the polygon:** lipidmetabolism 3.0.10 (bbaed0887ddc) and heart_vessels 0.1.0 (3c524bab9f1d, first build). Pages asked of just-dna-lite/lead.
-- **bodybuilding 2.0.5 is HELD** (`cohort_33102af/review_bodybuilding/VERDICT.md`): the strand fault below, and "kg/kg/copy" in four headlines.
-  Mine at the rebuild: the README's "a few hundredths of a standard deviation" (false for 6 of 237 spots), whole-sentence
-  introductions, "hand dynamometer", the licence line for the PGS Catalog. Production keeps its eight Low scores until then.
-- **The strand fault, all modules** (counted in `spec/variants.csv`, same-letter results of `strand_unconfirmed` spots):
-
-  | Module | Spots whose headline claims a direction or a count | Spots marked risk or protective under "cannot be matched" |
-  |---|---:|---:|
-  | Big Five | 79 | 0 |
-  | sleep_rhythm_quirks | 21 | 0 |
-  | eyes_ears | 10 | 0 |
-  | bodybuilding | 8 | 0 |
-  | thrombophilia | 2 | 0 |
-  | vo2max | 1 | 0 |
-  | bones_joints_pain | 0 | 31 |
-
-  heart_vessels and lipidmetabolism are right. Big Five 3.2.11 has it, so do not spend a review on that page: it needs a rebuild.
-  Bones 0.1.1 has it exactly as production 0.1.0 does, so it does not hold 0.1.1; it goes into 0.1.2.
-- An unquoted comma in lipid's `pgs.csv` passed `curate check scores`; the enricher refused it. Told the lead.
-
-**~05:15 local, 2026-12-25.**
-
-- **coronary 2.4.6 is HELD** (`cohort_33102af/review_coronary/VERDICT.md`): three headlines contradict their own direction (rs964184,
-  rs1746048, rs2943634), **in production since 2.4.2**; figures with an empty `effect_size` (23 spots). With the curator (topic
-  coronary). Build it next, as 2.4.7. Mine: the README should say that PGS004309 was built in 269,710 White British people
-  of UK Biobank, the same biobank as its test.
-- **eyes_ears 0.3.3** on the polygon (fcab2b0701c1), page asked.
-- **bodybuilding 2.0.6 and Big Five 3.2.12:** the curator's rows are on main; exporting. The bodybuilding README is ready, the Big Five one is not.
-- **thrombophilia 3.0.5:** the reversed line is out; it waits for one cut study cell, rs1801133 (654887240).
-- **bones 0.1.2** follows 0.1.1, with the curator's be6609f2 (31 spots). Leave `modules/bones_joints_pain/spec` alone until 0.1.1 is in production.
-- A reviewer that reads a whole page costs 200,000 to 330,000 tokens, so scan the tables for known faults before starting one.
+- **Scan the tables before starting a reviewer** (a review costs 200,000 to 330,000 tokens). The scripts are in
+  `module_seat_scripts/` in the audits folder: `strand2.py` (mirror letters), `con.py` (headline against state, figures with an
+  empty effect_size), `un.py` (units in headlines), `cut.py` (cut study cells), `dd.py` (a trial export against the spec).
+- **Coronary's README at 2.4.7:** say that PGS004309 was built in 269,710 White British people of UK Biobank, the same
+  biobank as its test.
+- **The lead** has checks for mirror letters and for malformed `pgs.csv` lines on a branch, waiting for the rows; it was also
+  asked for a headline-against-state check (654888219). `curate export` refuses a module that fails the row check.
+- `curate check indels` holds no GRCh38 on this machine: unknown (exit 4), never a pass.
+- `Path.write_text` and `open(p,'w')` turn CRLF files (licensing.csv) into LF: filter those with grep instead.
+- **Then:** statin_response's re-export, and the statin and drug production pages, which still lack a verdict.
+- Untracked and not mine: `ids.txt`. `modules/coronary/spec/logs/` goes in with the next coronary build.

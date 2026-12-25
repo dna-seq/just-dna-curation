@@ -1,5 +1,6 @@
 ## 2026-12-25
 
+- thrombophilia 3.0.5 on the polygon (digest e3fc06d5efc7): two mirror-letter spots read "cannot be matched" for two of the same letter, P values are out of the texts, and rs1572088853 is placed in one direction only.
 - bodybuilding 2.0.6 on the polygon (digest 2fa0a8c28602), after review held 2.0.5: eight mirror-letter spots read "cannot be matched" for two of the same letter, grip headlines give the direction only, ACTN3's odds are per copy, P values are out of the texts, and the README no longer says that every lean mass effect is a few hundredths.
 - Study cells cut in mid-sentence are whole again: rs1801133 and rs1799963 (two cells) in thrombophilia, three tooth-number rows in
   gut_liver_teeth, whose P values stay in the curator's note. bodybuilding's two heritability notes are in plain words.
