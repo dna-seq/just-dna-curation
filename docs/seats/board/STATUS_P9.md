@@ -1,5 +1,6 @@
-⚪ **#9 Brain ageing — planned, no version yet**
-📊 **Coverage:** no rows yet, and 13 traits are planned. They include Alzheimer's beyond APOE, Parkinson's disease, Lewy body dementia and small vessel disease.
-📝 We drafted the requirements on 2026-12-13, and you can [read them](https://github.com/dna-seq/just-dna-curation/blob/main/modules/brain_ageing/REQUIREMENTS.md). The defaults hold until you correct them.
-🔬 **Sources are read already** for Parkinson's disease. Nalls 2019 and Kim 2024 both count relatives of patients as cases, so each finding is checked again without them before it becomes a clinical claim.
-➡️ **Next:** the curator starts once heart and vessels has its first traits written. Then the model-reviewer reads the rows, the module seat builds 0.1.0, both genomes are run, and your go follows.
+🟡 **#9 Brain ageing — written, first test version being built**
+📊 **Coverage:** 212 variants, on dementia, stroke and three of its kinds, epilepsy, and Parkinson's disease. APOE is left out on purpose, because a module of its own reads it.
+📉 **Most of these spots move the odds by less than a tenth per copy.** The module says that none of them tells whether a person will have the condition.
+⚠️ **One row is being corrected before the build.** A Parkinson's spot, rs35228710, was written as an insertion where the change is a deletion. Our own check caught it.
+📄 **Assess, you and Livia:** there is no report yet.
+➡️ **Next:** the module seat puts 0.1.0 on the test registry, then its cohort page is made and reviewed. The [requirements](https://github.com/dna-seq/just-dna-curation/blob/main/modules/brain_ageing/REQUIREMENTS.md) hold until you correct them.

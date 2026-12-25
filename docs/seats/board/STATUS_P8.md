@@ -1,7 +1,7 @@
-🟡 **#8 Heart and vessels — being curated, no version yet**
-📊 **Coverage:** blood pressure is written, with 113 rows, and 13 traits are planned. They are blood pressure, atrial fibrillation, heart rate, the QT interval, heart failure, aortic stenosis and the vessels. Coronary disease and lipids stay in their own modules.
-📝 We drafted the requirements on 2026-12-13, and you can [read them](https://github.com/dna-seq/just-dna-curation/blob/main/modules/heart_vessels/REQUIREMENTS.md). The defaults hold until you correct them.
-✍️ **Blood pressure, written 22 Dec.** The source covers 1,028,980 people of European ancestry and reports 113 new spots. They fall into three sections: the upper number of a reading, the lower number, and the gap between them. Headlines give millimetres of mercury per copy, which is the unit on the cuff, and every effect is a fraction of one millimetre. Each conclusion says that a cuff measures the thing itself in a minute.
-⚖️ **No blood pressure row is in our top tier.** The study ran in one stage and kept no replication sample, so every finding there rests on a single study. The 35 spots that clear the authors' stricter line carry a flag, so a release can take the stricter set without reading the paper again.
-🔬 **Still to write:** the QT interval has its sources read. Young 2022 covers it in the general population, and Hoffmann 2022 may replicate that once we check how far their people overlap.
-➡️ **Next:** the curator writes the remaining traits, the model-reviewer reads the rows, the module seat builds 0.1.0, both genomes are run, and your go follows.
+🟡 **#8 Heart and vessels — 0.1.1 on the test registry, waiting for its review**
+🧪 [The module on the test registry](https://module-polygon.just-dna.life/ui/#/m/test-just-dna-curation/heart_vessels). It is not in production.
+📊 **Coverage:** 113 variants, on blood pressure only: the upper number of a reading, the lower number, and the gap between them. Heart rhythm, the heart muscle and its valves, and the blood vessels are planned for later versions. Coronary disease and lipids stay in their own modules.
+📉 **Every effect is tiny.** The largest moves a reading by about a third of a millimetre of mercury per copy. The module says that a cuff measures the thing itself in a minute.
+⚖️ **All rows rest on one study.** It covers up to 1,028,980 people of European ancestry and has no replication of its own, so no row is in our top tier.
+📄 **Assess, you and Livia:** there is no report to share yet. The cohort page is being rendered.
+➡️ **Next:** the page is reviewed, then the module goes to production. The [requirements](https://github.com/dna-seq/just-dna-curation/blob/main/modules/heart_vessels/REQUIREMENTS.md) hold until you correct them.
