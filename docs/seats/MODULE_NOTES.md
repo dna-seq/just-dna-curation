@@ -1341,12 +1341,12 @@ the lead publishes on Anton's word. `registry_amend_version` (a logo) is accepte
 | Order | Module | State | Next |
 |---|---|---|---|
 | 1 | vo2max 3.0.5 (be6f2b0f8032) | **cleared**: the redrawn page (`cohort_pages_2100/vo2max305.html`) shows every corrected text; spec kept in `cleared_specs/vo2max_3.0.5` | its production publish is asked in human decisions, kept post `publish-vo2max`; then receipt, changelog, just-dna-lite's lead and writer told |
-| 2 | cognitive_intelligence 3.0.2 (d4b0efbc729c) | rebuilt on the polygon with rs7594645 the right way round; production 3.0.1 has it wrong | the page waits on just-dna-lite's change to the opening score block (655089334); read that block and rs7594645, then ask for the production publish |
+| 2 | cognitive_intelligence 3.0.2 (d4b0efbc729c) | **cleared by my own check of the two holds**: the score block says it is no ranking and both scores are weak (`cohort_pages_2100/cog-d4b0e.html`), rs7594645 says better in the table; spec kept in `cleared_specs/cognitive_intelligence_3.0.2` | production publish asked in human decisions, kept post `publish-cognitive` (655094942) |
 | 3 | coronary 2.4.10 (19b7bf4a8ef1) | on the polygon; 24 texts and 4 study cells differ from the reviewed 2.4.9, nothing else | page asked; read those texts on it, then the production ask |
 | 4 | bones 0.1.3 | reviewed (`cohort_pages_1630/review_bones/`): results right, two false README sentences, corrected on main and on the polygon with `registry_amend_readme` | the same call on production was refused by auto mode, 21:15; production keeps the old README until it is allowed or 0.1.4 goes out |
 | 5 | sleep 1.0.13 | in production; its page review runs since 21:16 (`cohort_pages_1820/review_sleep/`) | act on VERDICT.md; if there is none, start it again |
 | 6 | thrombophilia 3.0.8 | 3.0.7 cleared | 72 two-copy headlines become "not studied" with no figure: the lead's check (64f1da26a) lands first, then the curator's rows |
-| 7 | statin_response 0.3.4 (4828e842b64e) | on the polygon, page asked after just-dna-lite's two-pair fix | short review of the two holds of 0.3.3 |
+| 7 | statin_response 0.3.4 (4828e842b64e) | page `cohort_pages_2100/statin-0.3.4.html`. The two-pair cell is fixed on it. The new headlines are right in the table; not yet seen rendered (the page loads its rows late, a plain text search finds none) | short review: open each table and read the headlines, then the production ask. Its README needs a `- **Tiers.**` item in list form |
 | 8 | brain_ageing 0.1.0 (5965c62156e0) | on the polygon, page asked | second review: introductions, heritability reasons, epilepsy texts |
 | 9 | metabolism_kidneys 0.1.0 (01523b1139dd) | page `cohort_pages_1820/metab-01523.html` | first full review |
 | 10 | lipid 3.0.11, skin 0.4.8, gut 0.3.7, heart_vessels 0.1.1 | pages `cohort_pages_1630/lipid10.html`, `skin13.html`; `cohort_57eb744/` for the other two | full review each |
