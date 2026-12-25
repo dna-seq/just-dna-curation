@@ -26,27 +26,31 @@ genotypes:
   state: neutral
   phenotype: 'Memory: 2 copies, lower'
   conclusion: >-
-    At this spot in the gene BCAM you carry two copies of the A version. In 24,200 older people, each copy of A went
-    with a lower memory score. This spot sits beside APOE and mostly carries the same information: the module's APOE
-    row is the one to read, and this row should not be counted as a separate finding on top of it. The study does not say what one unit of its memory scale means, so what is
-    solid here is the direction and not the size.
+    At this spot in the gene BCAM you carry two copies of the A version. In 24,200 older people, each copy of
+    A went with a lower memory score. This spot sits beside APOE and mostly carries the same information: the
+    module's APOE row is the one to read, and this row should not be counted as a separate finding on top of
+    it. The study does not say what one unit of its memory scale means, so what is solid here is the direction
+    and not the size. Everyone in the study that found this was of European ancestry, so the result may not
+    hold for other ancestries.
 - genotype: A/G
   state: neutral
   phenotype: 'Memory: 1 copy, lower'
   conclusion: >-
-    At this spot in the gene BCAM you carry one copy of the A version and one of G. In 24,200 older people, each
-    copy of A went with a lower memory score. This spot sits beside APOE and mostly carries the same information:
-    the module's APOE row is the one to read, and this row should not be counted as a separate finding on top of it.
-    The study
-    does not say what one unit of its memory scale means, so what is solid here is the direction and not the size.
+    At this spot in the gene BCAM you carry one copy of the A version and one of G. In 24,200 older people,
+    each copy of A went with a lower memory score. This spot sits beside APOE and mostly carries the same
+    information: the module's APOE row is the one to read, and this row should not be counted as a separate
+    finding on top of it. The study does not say what one unit of its memory scale means, so what is solid
+    here is the direction and not the size. Everyone in the study that found this was of European ancestry, so
+    the result may not hold for other ancestries.
 - genotype: G/G
   state: neutral
   phenotype: 'Memory: no copies of A'
   conclusion: >-
-    At this spot in the gene BCAM you carry two copies of G and none of the A version this study measured. Each copy
-    of A went with a lower memory score, and you carry none of it. This spot sits beside APOE and mostly carries the
-    same information, so the module's APOE row is the one to read. The study does not say what one unit of its
-    memory scale means, so what is solid here is the direction and not the size.
+    At this spot in the gene BCAM you carry two copies of G and none of the A version this study measured.
+    Each copy of A went with a lower memory score, and you carry none of it. This spot sits beside APOE and
+    mostly carries the same information, so the module's APOE row is the one to read. The study does not say
+    what one unit of its memory scale means, so what is solid here is the direction and not the size. Everyone
+    in the study that found this was of European ancestry, so the result may not hold for other ancestries.
 studies:
 - note: pmid-37985223
   quote: q6

@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- cognitive_intelligence: six rows that did not say whom their studies were in now say it, each from its own papers: three
+  say everyone was of European ancestry, one says so of the study that found the spot, and two say most. This was the last
+  open condition of RM35 on the curator's side.
 - sleep_rhythm_quirks 1.0.13: its page review, after the publish, found every result right and three untrue sentences of the module seat's, corrected here for 1.0.14: the letter C spots passed the strict standard in an earlier study, 129,270 people reported insomnia and not 238,000, and the studies are large ones and not the largest (larger ones exist for restless legs and insomnia). Production 1.0.13 still has them.
 - **thrombophilia: two copies of a rare antithrombin, protein C or protein S fault read "not studied"** in 72 rows, where the
   headline printed the one-copy figure that the row's own text disowns; the export writes no figure on those lines (the
