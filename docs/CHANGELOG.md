@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- The status board has a post for every module in the queue (RM50, done): longevity, muscle and strength, statin response, and
+  genes and medicines were the last four. Their production versions were read from the catalog, where 2.0.2 and 2.0.3 of
+  bodybuilding, 3.0.2 and 3.0.3 of longevitymap, and 0.1.1 and 0.1.2 of drug_response hold the same content as the version before.
 - bones_joints_pain: at 31 mirror-letter spots, two of the same letter is neutral, as its headline "cannot be matched" says; it
   was marked risk or protective at one of the two.
 - eyes_ears (24 spots) and thrombophilia (2): where a spot's two versions are mirror letters, two of the same letter now reads
