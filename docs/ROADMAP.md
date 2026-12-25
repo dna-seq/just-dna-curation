@@ -30,6 +30,15 @@ test genomes at the 100th percentile. They come out in the next version. Six of 
 (PGS000018, PGS000657, PGS000810, PGS003859, PGS004602, PGS004621), so an anchor is not a safe pick by itself.
 `curate check` gets a rule that refuses an excluded score in any `pgs.csv`, so this is not found by hand again.
 
+**The pick list is `drafts/PRS_READY.csv`**, generated from those three tables, best first within a trait. First
+round, one score a trait: coronary PGS001780 (High) in place of the two excluded; lipids PGS004043 (HDL) and
+PGS002764 (high cholesterol); bones PGS004076 (gout), PGS004103 (rheumatoid arthritis), PGS002768 (osteoporosis);
+eyes PGS002761 (glaucoma). Fifteen gout scores are one trait measured fifteen times, not fifteen results.
+
+**Held although labelled Moderate:** LDL PGS003474, total cholesterol PGS003481, triglycerides PGS003482 and sleep
+duration PGS003480 publish an effect of 0.001 to 0.002, and the liver and melanoma scores publish none. Whether
+those figures are effects at all is asked of just-prs.
+
 **The limit is the labels.** The quality table covers 604 scores, and most in-scope scores have none, lipoprotein(a),
 insomnia, chronotype, hair colour and tanning among them. Labelling those is just-prs's work, asked of its lead.
 Several matching scores for one trait are not several findings: the catalogue's anchor goes first where it is labelled.
