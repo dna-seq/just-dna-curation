@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- coronary 2.4.11 on the polygon (digest ad34faa4041a): the wrong comparison group that held 2.4.10 is gone from seven texts, and
+  rs12413409 counts its less common version. Not in production.
 - sleep_rhythm_quirks 1.0.15 on the polygon (content signature 0439e2ade4c4; tables and digest f5affe66e98d are 1.0.14's): about
   453,000 people were asked about insomnia, not 238,000, which is what held 1.0.14. Not in production.
 - coronary, the curator's points of the review of 2.4.10: seven texts drop a false sentence about who a neighbouring spot is

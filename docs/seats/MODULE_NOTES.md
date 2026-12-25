@@ -1342,7 +1342,7 @@ the lead publishes on Anton's word. `registry_amend_version` (a logo) is accepte
 |---|---|---|---|
 | 1 | vo2max 3.0.5 (be6f2b0f8032) | **in production** 22:52 | 3.0.6: rows in; also 16 spots counting a version on 88 % or more of chromosomes (listed in `review_final2/VERDICT_vo2max.md`), asked of the curator |
 | 2 | cognitive_intelligence 3.0.2 (d4b0efbc729c) | **in production** 22:52 | 3.0.3: rows in; rs8056683 asked of the curator |
-| 3 | coronary 2.4.11 | the curator's rows and my README are in, enriching at 23:12 | close, polygon, page, then the substitute of `review_final/` reads the changed spots |
+| 3 | coronary 2.4.11 (ad34faa4041a) | on the polygon, page asked | the substitute of `review_final/` reads the changed spots; publish when it writes CLEARED |
 | 4 | bones 0.1.4 (2e5292f52b53) | on the polygon; differs from the reviewed 0.1.3 in 14 study cells, README, description and icon | page asked; read those on it, then the production ask |
 | 5 | sleep 1.0.15 (f5affe66e98d, the digest of 1.0.14) | 1.0.14 was HELD for one README sentence (`review_three/VERDICT_sleep.md`); corrected, on the polygon, page asked | the substitute of `review_three/` reads the new insomnia sentence on the page; publish when it writes CLEARED. 1.0.16: 23 very common spots, asked of the curator |
 | 6 | thrombophilia 3.0.8 (fdc1f0e4c4b9) | **in production** 22:39 | reviewed after: any fix is 3.0.9 |
