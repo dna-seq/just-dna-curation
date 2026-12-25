@@ -4,6 +4,9 @@
   passes `curate check rows` without a multiple, as "not measured" already did, and the export leaves `effect_size`
   empty on that line instead of writing the row's one-copy figure. For the 72 rare-deficiency rows of thrombophilia,
   where two copies were never studied. The line's weight is unchanged.
+  It also reaches 15 lines in four modules whose headline already said "effect unknown" or "direction unknown"
+  (coronary, lipidmetabolism, metabolism_kidneys, cognitive_intelligence): their next build drops a figure that was
+  another genotype's.
 - RM38: the build stopped on its first real run after writing the list of held-out accounts and before any table: it
   looked for the filled-in people as `u<number>` where the filling step writes the bare number. Fixed; the first list was
   moved aside and the rerun's list is compared with it, since the split is a hash. No class beyond the counts was seen.

@@ -248,7 +248,10 @@ def test_variant_cells_come_from_the_row_vocab_and_the_seed_conventions(tree: Pa
         assert r["trait_efo_id"] == vocab["trait_efo_id"] and r["curator"] == CURATOR
         assert r["stat_significance"] == anchor["stat_significance"]
         assert r["effect_allele"] == row["effect"]["effect_allele"]
-        assert float(r["effect_size"]) == row["effect"]["effect_size"]
+        if "effect unknown" in g["phenotype"]:  # no study measured this genotype: its line carries no figure
+            assert r["effect_size"] == ""
+        else:
+            assert float(r["effect_size"]) == row["effect"]["effect_size"]
         # lipidmetabolism's seed holds the rsid, so the flag says so
         assert r["flags"].split("|") == [f"tier:{row['tier']['value']}", "also_in:lipidmetabolism"]
 
