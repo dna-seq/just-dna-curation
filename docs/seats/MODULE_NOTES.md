@@ -1014,11 +1014,12 @@ because `modules/bones_joints_pain/spec` has moved on to 0.1.2: publish 0.1.1 fr
 | Big Five 3.2.12 | 3b2462490299 | built, page asked |
 | sleep_rhythm_quirks 1.0.12 | ff4f7526a869 | built, page asked last |
 | lipidmetabolism 3.0.10 | bbaed0887ddc held | (`cohort_7b4c64d/review_lipid/VERDICT.md`) at 20 spots people with one copy of a rarer lowering version are marked "Higher risk", and two lipoprotein(a) spots call the common version rare: with the curator (654910334). My score notes, README line and scale are in; then 3.0.11 |
-| eyes_ears 0.3.3 | fcab2b0701c1 | in review (`cohort_bf60020/review_eyes/`) |
+| eyes_ears 0.3.3 | fcab2b0701c1 held | (`cohort_bf60020/review_eyes/VERDICT.md`) my README, description and score note are in; five points with the curator (654909121); just-dna-lite fixed the score's rating (d60e36d); then 0.3.4 |
 | gut_liver_teeth 0.3.7 | 82f364470eb8 | built, page asked; review what changed since 0.3.6 |
 | heart_vessels 0.1.1 | 3ccbb32a50b3 | built, page asked; review what changed since 0.1.0 |
-| skin_looks 0.4.7 | 5bf955c06b79 | page in `cohort_bf60020/`; seven study cells may read "the's": check, rebuild if so, then review |
-| statin_response | | re-export pending (study wording only) |
+| skin_looks 0.4.8 | bfc1679fb854 | built, page asked |
+| statin_response 0.3.3 | | the re-export is in the tree, uncommitted: 20 study cells, wording only. Waits for the curator's new name for the "LDL lowering" section (asked in the module's topic), then README, export, build |
+| brain_ageing 0.1.0 | | first build. Description, README and score are in (963393616), written for 203 spots. Waits for the curator: nine tier C rows would be shown, and wording (654911839). Its exported tables in the tree still hold those nine: export again before building |
 
 - **Enrich after the last export, then close.** Closing drops every recorded check when a table changed after enrichment
   (`dropped_checks` in its answer must be empty).
