@@ -4,6 +4,22 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **The second page review of 0.1.0 (cohort_pages_2100/review_brain), the curator's points, done 2026-12-25**
+  (`curator-scripts/brain_review2/turn.py` and `rest.py`).
+  **24 rows turned to the less common version** (14 Parkinson's, 10 stroke): every row whose text said "most people
+  carry two copies" of the counted version. The module seat's default was the lipids line, 88 % and over, which would
+  have turned 4 and left 20 headlines pointing against their own text; the line used is the one our own sentence
+  draws, and those rows' counted version was on 72 to 97 % of chromosomes. Each carries `oriented_from`, the size is
+  the table's turned over (1/0.80 = 1.25) with its interval, and the study line keeps the table's own letter and
+  figure. The lead may still rule another line; the script turns rows one way only, so say before rerunning it.
+  **rs60401382 (HTRA1) is tier B.** Its "HIGH" in Supplementary Table 14 carries the mark for inherited single-gene
+  stroke; external replication is FALSE. **A "confidence" column is read with its footnote before a tier rests on
+  it**: the other 36 stroke rows at tier A have external replication TRUE (the reviewer's count, not rechecked here).
+  **Dementia's proxy cases** reported a parent or a sibling, as the Methods say (a new quote in the paper's note);
+  270 texts, 90 study cells and 90 reasons said a parent alone.
+  Also: two mirror-letter rows' same-letter texts, "lists no result for this spot" in six texts, and tier B's meaning
+  in `vocab.yaml`, which said "no repeat" while 12 of the 15 stroke rows at B had a weak one.
+
 - Done 2026-12-25: the 13 tier A epilepsy rows say "each copy" for the Finnish figure, after the lead's check change (def5f9467).
 - Done 2026-12-25 (curator-scripts/brain_review/review_0_1_0b.py), from the first page review (module seat 655030707): four
   unflagged mirror-letter spots say in the row what settles the letter; no text speaks about the row; FinnGen is introduced.

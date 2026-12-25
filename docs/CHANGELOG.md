@@ -1,5 +1,9 @@
 ## 2026-12-25
 
+- brain_ageing, the curator's points of the second page review of 0.1.0: 24 rows count the less common version where they
+  counted the one most people carry twice, so a headline and its text point the same way; rs60401382 (HTRA1) is tier B,
+  its study having printed no outside repeat; 270 dementia texts say "a parent, brother or sister"; two mirror-letter
+  texts, a broken sentence in six texts and the meaning of tier B are corrected.
 - skin_looks 0.4.9 on the polygon (content signature 4331dd7884d9; its tables, and so its digest bfc1679fb854, are 0.4.8's): the
   opening no longer calls every effect outside eye colour small, and the tanning table names both groups of people.
 - eyes_ears 0.3.4 on the polygon (digest e95f55039399, content signature 2c274aaca512): the curator's plainer texts, and the

@@ -9,8 +9,8 @@ verdict_reason: >-
   interval of 0.94-0.97, probability 8.943e-11. Tier B: it is genome-wide significant in that scan and the earlier
   studies that found this locus share samples with it, so the requirements' rule holds and an upgrade waits while
   independence is unknown. The paper marks the locus as already known. The study pools people with a diagnosis and
-  people reporting a parent with dementia (pmid-42237039#q1), which the reader's text says. No weight. Gene: JAZF1,
-  the nearest label the paper gives, never a claim about cause.
+  people reporting a parent or sibling with dementia (pmid-42237039#q1), which the reader's text says. No weight.
+  Gene: JAZF1, the nearest label the paper gives, never a claim about cause.
 tier:
   value: B
   cites:
@@ -35,56 +35,56 @@ genotypes:
   state: neutral
   phenotype: 'Lower dementia odds: 2 C (0.95×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene JAZF1, you carry two copies of C. Dementia here is Alzheimer's disease or
-    a dementia related to it, and the study counted two kinds of person as a case: someone with the diagnosis, and
-    someone who reported a parent with dementia. So a figure from it describes that mixed group rather than
-    diagnosed people alone. Among 128,681 people with dementia or with a parent who had it, compared with 849,833
-    other people, each copy of C went with 0.95 times the odds, about 5% lower odds per copy. C is carried on
-    about 20.4% of chromosomes in the study. Everyone studied was of European ancestry, so the figure may read
-    differently elsewhere. This is an average difference between large groups and does not say whether you will
-    develop dementia. Age is by far the largest factor, and the ones a person can move are blood pressure,
-    hearing, physical activity, smoking and education. The strongest inherited factor known for dementia, the APOE
-    type, is not in this section: reading it needs two spots rather than one, and a separate module does that.
-    Worries about memory go to a doctor, who can test things a DNA file cannot.
+    At this spot, in or beside the gene JAZF1, you carry two copies of C. Dementia here is Alzheimer's disease or a
+    dementia related to it, and the study counted two kinds of person as a case: someone with the diagnosis, and
+    someone who reported a parent, brother or sister with dementia. So a figure from it describes that mixed group
+    rather than diagnosed people alone. Among 128,681 people with dementia or with a parent, brother or sister who
+    had it, compared with 849,833 other people, each copy of C went with 0.95 times the odds, about 5% lower odds
+    per copy. C is carried on about 20.4% of chromosomes in the study. Everyone studied was of European ancestry, so
+    the figure may read differently elsewhere. This is an average difference between large groups and does not say
+    whether you will develop dementia. Age is by far the largest factor, and the ones a person can move are blood
+    pressure, hearing, physical activity, smoking and education. The strongest inherited factor known for dementia,
+    the APOE type, is not in this section: reading it needs two spots rather than one, and a separate module does
+    that. Worries about memory go to a doctor, who can test things a DNA file cannot.
 - genotype: C/T
   state: neutral
   phenotype: 'Lower dementia odds: 1 C (0.95×/copy)'
   conclusion: >-
     At this spot, in or beside the gene JAZF1, you carry one copy of C and one of T. Dementia here is Alzheimer's
     disease or a dementia related to it, and the study counted two kinds of person as a case: someone with the
-    diagnosis, and someone who reported a parent with dementia. So a figure from it describes that mixed group
-    rather than diagnosed people alone. Among 128,681 people with dementia or with a parent who had it, compared
-    with 849,833 other people, each copy of C went with 0.95 times the odds, about 5% lower odds per copy. C is
-    carried on about 20.4% of chromosomes in the study. Everyone studied was of European ancestry, so the figure
-    may read differently elsewhere. This is an average difference between large groups and does not say whether
-    you will develop dementia. Age is by far the largest factor, and the ones a person can move are blood
-    pressure, hearing, physical activity, smoking and education. The strongest inherited factor known for
-    dementia, the APOE type, is not in this section: reading it needs two spots rather than one, and a separate
-    module does that. Worries about memory go to a doctor, who can test things a DNA file cannot.
+    diagnosis, and someone who reported a parent, brother or sister with dementia. So a figure from it describes
+    that mixed group rather than diagnosed people alone. Among 128,681 people with dementia or with a parent,
+    brother or sister who had it, compared with 849,833 other people, each copy of C went with 0.95 times the odds,
+    about 5% lower odds per copy. C is carried on about 20.4% of chromosomes in the study. Everyone studied was of
+    European ancestry, so the figure may read differently elsewhere. This is an average difference between large
+    groups and does not say whether you will develop dementia. Age is by far the largest factor, and the ones a
+    person can move are blood pressure, hearing, physical activity, smoking and education. The strongest inherited
+    factor known for dementia, the APOE type, is not in this section: reading it needs two spots rather than one,
+    and a separate module does that. Worries about memory go to a doctor, who can test things a DNA file cannot.
 - genotype: T/T
   state: neutral
   phenotype: 'Dementia: 0 C copies'
   conclusion: >-
     At this spot, in or beside the gene JAZF1, you carry two copies of T and none of the C version this study
     measured. Dementia here is Alzheimer's disease or a dementia related to it, and the study counted two kinds of
-    person as a case: someone with the diagnosis, and someone who reported a parent with dementia. So a figure
-    from it describes that mixed group rather than diagnosed people alone. Among 128,681 people with dementia or
-    with a parent who had it, compared with 849,833 other people, each copy of C went with 0.95 times the odds,
-    about 5% lower odds per copy. C is carried on about 20.4% of chromosomes in the study, and you carry none of
-    it. Everyone studied was of European ancestry, so the figure may read differently elsewhere. This is an
-    average difference between large groups and does not say whether you will develop dementia. Age is by far the
-    largest factor, and the ones a person can move are blood pressure, hearing, physical activity, smoking and
-    education. The strongest inherited factor known for dementia, the APOE type, is not in this section: reading
-    it needs two spots rather than one, and a separate module does that. Worries about memory go to a doctor, who
-    can test things a DNA file cannot.
+    person as a case: someone with the diagnosis, and someone who reported a parent, brother or sister with
+    dementia. So a figure from it describes that mixed group rather than diagnosed people alone. Among 128,681
+    people with dementia or with a parent, brother or sister who had it, compared with 849,833 other people, each
+    copy of C went with 0.95 times the odds, about 5% lower odds per copy. C is carried on about 20.4% of
+    chromosomes in the study, and you carry none of it. Everyone studied was of European ancestry, so the figure may
+    read differently elsewhere. This is an average difference between large groups and does not say whether you will
+    develop dementia. Age is by far the largest factor, and the ones a person can move are blood pressure, hearing,
+    physical activity, smoking and education. The strongest inherited factor known for dementia, the APOE type, is
+    not in this section: reading it needs two spots rather than one, and a separate module does that. Worries about
+    memory go to a doctor, who can test things a DNA file cannot.
 studies:
 - note: pmid-42237039
   quote: q59
   role: anchor
   trait: alzheimers_disease
   population: >-
-    128,681 people who had Alzheimer's disease or a related dementia, or who reported a parent with one, against
-    849,833 controls, themselves partly reported rather than examined
+    128,681 people who had Alzheimer's disease or a related dementia, or who reported a parent, brother or sister
+    with one, against 849,833 controls, themselves partly reported rather than examined
   ancestry:
   - EUR
   study_design: gwas

@@ -10,20 +10,24 @@ verdict_reason: >-
   stroke, the kind caused by a clot rather than a bleed. Tier A: Supplementary Table 14 gives this place a
   confidence of high (pmid-36180795#q61), which means it was seen again in the separate set of 89,084 people the
   authors gathered, in the same direction. The paper marks the locus as already known. No weight. Gene: LDLR, the
-  nearest label the paper gives, never a claim about cause.
+  nearest label the paper gives, never a claim about cause. The row counts C, the less common version, where the
+  table counts T: most people carry two copies of T, so a headline counting T told a reader with one copy the
+  opposite of what the text said about them (second page review, 2026-12-25). The size is the table's turned over,
+  1/1.07 = 0.93, interval 0.92-0.96.
 tier:
   value: A
   cites:
   - pmid-36180795#q61
   - pmid-36180795#q60
 effect:
-  effect_allele: T
-  effect_size: 1.07
+  effect_allele: C
+  effect_size: 0.93
   effect_measure: OR
   effect_unit: >-
-    odds ratio per copy of T, with a 95 per cent confidence interval of 1.04-1.09
+    odds ratio per copy of C, with a 95 per cent confidence interval of 0.92-0.96
   effect_model: per_allele
-  direction: higher
+  oriented_from: T
+  direction: lower
   weight_scale: none
   cites:
   - pmid-36180795#q60
@@ -34,42 +38,41 @@ flags:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Higher clot-stroke odds: 2 T (1.07×/copy)'
+  phenotype: 'Clot-caused stroke: 0 C copies'
   conclusion: >-
-    At this spot, in or beside the gene LDLR, you carry two copies of T. The study measured ischaemic stroke, the
-    kind caused by a clot rather than a bleed. It compared 62,139 people who had it with the rest of 1,241,880
-    people, in people of European ancestry. Each copy of T went with 1.07 times the odds, about 7% higher odds per
-    copy. T is carried on about 88.9% of chromosomes in the study. Most people carry two copies of T, as you do.
-    This is an average difference between large groups and does not say whether you will have a stroke. The things
-    that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every
-    one of them can be changed or treated. Sudden weakness on one side, a drooping face or speech that will not
-    come is an emergency: call an ambulance at once.
+    At this spot, in or beside the gene LDLR, you carry two copies of T and none of the C version this study
+    measured. The study measured ischaemic stroke, the kind caused by a clot rather than a bleed. It compared 62,139
+    people who had it with the rest of 1,241,880 people, in people of European ancestry. Each copy of C went with
+    0.93 times the odds, about 7% lower odds per copy. C is carried on about 11.1% of chromosomes in the study, and
+    you carry none of it. Most people carry two copies of T, as you do. This is an average difference between large
+    groups and does not say whether you will have a stroke. The things that matter most are blood pressure, smoking,
+    an irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed or treated. Sudden
+    weakness on one side, a drooping face or speech that will not come is an emergency: call an ambulance at once.
 - genotype: C/T
   state: neutral
-  phenotype: 'Higher clot-stroke odds: 1 T (1.07×/copy)'
+  phenotype: 'Lower clot-stroke odds: 1 C (0.93×/copy)'
   conclusion: >-
     At this spot, in or beside the gene LDLR, you carry one copy of T and one of C. The study measured ischaemic
     stroke, the kind caused by a clot rather than a bleed. It compared 62,139 people who had it with the rest of
-    1,241,880 people, in people of European ancestry. Each copy of T went with 1.07 times the odds, about 7%
-    higher odds per copy. T is carried on about 88.9% of chromosomes in the study. Most people carry two copies of
-    T, so one copy is fewer than usual and goes with lower odds than most people have here. This is an average
-    difference between large groups and does not say whether you will have a stroke. The things that matter most
-    are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them can
-    be changed or treated. Sudden weakness on one side, a drooping face or speech that will not come is an
-    emergency: call an ambulance at once.
+    1,241,880 people, in people of European ancestry. Each copy of C went with 0.93 times the odds, about 7% lower
+    odds per copy. C is carried on about 11.1% of chromosomes in the study. Most people carry two copies of T, so
+    one copy of C is less common and goes with lower odds than most people have here. This is an average difference
+    between large groups and does not say whether you will have a stroke. The things that matter most are blood
+    pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed
+    or treated. Sudden weakness on one side, a drooping face or speech that will not come is an emergency: call an
+    ambulance at once.
 - genotype: C/C
   state: neutral
-  phenotype: 'Clot-caused stroke: 0 T copies'
+  phenotype: 'Lower clot-stroke odds: 2 C (0.93×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene LDLR, you carry two copies of C and none of the T version this study
-    measured. The study measured ischaemic stroke, the kind caused by a clot rather than a bleed. It compared
-    62,139 people who had it with the rest of 1,241,880 people, in people of European ancestry. Each copy of T
-    went with 1.07 times the odds, about 7% higher odds per copy. T is carried on about 88.9% of chromosomes in
-    the study, and you carry none of it. Most people carry two copies of T, so having none is uncommon and goes
-    with lower odds than most people have here. This is an average difference between large groups and does not
-    say whether you will have a stroke. The things that matter most are blood pressure, smoking, an irregular
-    heartbeat, diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on
-    one side, a drooping face or speech that will not come is an emergency: call an ambulance at once.
+    At this spot, in or beside the gene LDLR, you carry two copies of C. The study measured ischaemic stroke, the
+    kind caused by a clot rather than a bleed. It compared 62,139 people who had it with the rest of 1,241,880
+    people, in people of European ancestry. Each copy of C went with 0.93 times the odds, about 7% lower odds per
+    copy. C is carried on about 11.1% of chromosomes in the study. Most people carry two copies of T, so two copies
+    of C are uncommon and go with lower odds than most people have here. This is an average difference between large
+    groups and does not say whether you will have a stroke. The things that matter most are blood pressure, smoking,
+    an irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed or treated. Sudden
+    weakness on one side, a drooping face or speech that will not come is an emergency: call an ambulance at once.
 studies:
 - note: pmid-36180795
   quote: q60

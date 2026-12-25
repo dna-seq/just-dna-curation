@@ -60,14 +60,13 @@ genotypes:
   state: neutral
   phenotype: 'Generalised seizures: cannot be matched'
   conclusion: >-
-    At this spot, in or beside the gene SPOCK1, you carry two copies of G and none of the C version. A scan of
-    nearly thirty thousand people with epilepsy found this place, and it published no figure for how much the spot
-    moves the odds. This spot cannot be matched for you: its two letters read the same whichever strand of the DNA
-    was read, and both are common, so a file saying you carry this pair cannot be lined up with the version that
-    was measured. A person carrying one of each is told the direction, because one copy is one copy whichever
-    strand was read. This is an average difference between large groups and says nothing about whether you have
-    epilepsy or will get it, which is a diagnosis a doctor makes after seizures. Nothing here is a reason to
-    start, stop or change any treatment.
+    At this spot, in or beside the gene SPOCK1, you carry two copies of G. A scan of nearly thirty thousand people
+    with epilepsy found this place, and it published no figure for how much the spot moves the odds. This spot
+    cannot be matched for you: its two letters read the same whichever strand of the DNA was read, and both are
+    common, so a file saying you carry this pair cannot be lined up with the version that was measured. A person
+    carrying one of each is told the direction, because one copy is one copy whichever strand was read. This is an
+    average difference between large groups and says nothing about whether you have epilepsy or will get it, which
+    is a diagnosis a doctor makes after seizures. Nothing here is a reason to start, stop or change any treatment.
 studies:
 - note: pmid-37653029
   quote: q13
