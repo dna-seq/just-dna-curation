@@ -33,8 +33,17 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   until the README's table states it, and the README is the module seat's, so tell them in the same minute; (2) the README
   prints a heritability entry's `note` after the kind ("twins, <note>"), so a note is written to read well there; (3)
   `curate export --out DIR` still rewrites `modules/<m>/heritability.csv` in place: restore it after a scratch export.
-- **Open in Big Five:** rs4484649 reads "source table unverified" at tier U though its study line was since read from the
-  paper's own table; re-tier it as rs2146180 was, and remove its doubled `stat_significance` key.
+- **Done 2026-12-25, night, after the two builds' corrections:** lipids' two rows that counted the common version (b6d4ea1ba);
+  heart_vessels' pressure-gap heritability as the range 0.50-0.64 and the urate section's name (a2866d941); brain_ageing's
+  second review, 24 rows turned to the less common version and HTRA1 to tier B (06264a744); nine Big Five rows out of tier U
+  (ad1051a1e). Each module's PROGRESS has the detail. Lessons: (1) a headline counts the row's effect allele or the check
+  fails, so "count the rarer version" means turning the effect entry with `oriented_from`, and a row with no effect entry
+  counts its study's letter; (2) a paper's "confidence" column is read with its footnote before a tier rests on it;
+  (3) a variant can stand in two panels of one table: quote the panel the row's trait is in; (4) when `docs/CHANGELOG.md`
+  holds another seat's uncommitted lines, leave it out of the commit and say so.
+- **Open:** heart_vessels' 0.54 for the pressure gap waits for Snieder 2003's text in the cache (asked of the
+  model-reviewer, 655106572). The lead may rule another line than "most people carry two copies" for brain_ageing's turned
+  rows (655108053); the module seat agreed with it (655109110). Then the roadmap items by their estimates below.
 - **In any channel Anton reads, name an item in words, never by its roadmap code alone** (Anton, 2026-12-25, 655097616; written
   into the person's corrections file).
 - **Roadmap estimates given to the lead 2026-12-25 (655097651), estimates and no commitments:** RM35 done on my side (the ancestry sentence went into its last six rows); RM41 27 Dec (RM53: my part is done, all 13 scores of the final list stand in a pgs.csv); RM45 28 Dec; RM12 29 Dec; RM36 30 Dec;
