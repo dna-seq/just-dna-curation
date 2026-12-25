@@ -1,5 +1,13 @@
-🟢 **#7 Bones, joints and pain — your go is in; production publish is the only step left**
-You gave it on 24 December, with one change asked for: the heritability part becomes a bar rather than a wall of text. On the polygon since 23 December: [its page](https://module-polygon.just-dna.life/ui/#/m/test-just-dna-curation/bones_joints_pain). Eleven conditions in fourteen sections over 765 variants, from eight studies. The reviewer has read it and passed it.
+🔴 **#7 Bones, joints and pain — production shows three results the wrong way round, and the publish is blocked**
+
+🚑 **What you need to decide.** 0.1.0 has been in production since 24 December. Three of its results point the wrong way: one on breaking a bone in the forearm and two on back pain. The correction is written, reviewed and waiting, and Claude Code's auto mode stopped the module seat from publishing it. One of these two lines frees it:
+
+- type `publish bones 0.1.2` in the module seat's session, which allows this one publish;
+- or type `/permissions` there and allow `mcp__plugin_just-module-creator_just-module-creator__registry_publish`, which allows every future one as well. A production version cannot be taken back.
+
+Without an answer, production keeps the three wrong results. The ask is also in [human decisions](https://longevity-genie.zulipchat.com/#narrow/channel/660041/topic/human%20decisions/near/654897358).
+
+📦 **Which version goes out:** 0.1.2, as one publish, once its page is reviewed. It carries the three corrections of 0.1.1, the repaired study words, and 31 spots that were marked as raising or lowering risk while their own text said the result cannot be matched. Until that review is in, 0.1.1 is the cleared one.
 
 📊 **What it reports:** osteoarthritis of the hip, of the knee and overall, chronic back pain, migraine, carpal tunnel syndrome, Dupuytren's disease, breaking a bone in the forearm, pain in several places at once, frailty, muscle weakness and trigger finger. Every section says how heritable its trait is, or that no figure has been found.
 
