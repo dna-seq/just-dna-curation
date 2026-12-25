@@ -49,11 +49,10 @@ genotypes:
   state: neutral
   phenotype: 'Memory: no copies of C'
   conclusion: >-
-    At this spot in the gene APOE you carry two copies of T and none of the C version these studies measured. Each
-    copy of C went with a lower memory score, and you carry none of it. The C version is the one that defines the
-    APOE ε4 type, the best known inherited risk factor for Alzheimer's disease, and you do not carry it here. That
-    is one risk factor absent rather than a clean bill of health: most people who develop dementia do not carry it
-    either.
+    At this spot in the gene APOE you carry two copies of T and none of the C version these studies measured.
+    Each copy of C went with a lower memory score, and you carry none of it. The C version is the one that
+    defines the APOE ε4 type, the best known inherited risk factor for Alzheimer's disease, and you do not
+    carry it here. That is one risk factor absent, and it is not a clean bill of health.
 studies:
 - note: pmid-37349795
   quote: q6

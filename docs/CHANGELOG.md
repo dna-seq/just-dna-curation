@@ -1,5 +1,9 @@
 ## 2026-12-25
 
+- **cognitive_intelligence: rs7594645's headlines said "lower" where the study and the row's own text say better memory**; both
+  now say "better". The fault is in production 3.0.1 and came in with 286dccb8e. Also from the page review of 3.0.2: nine rows print
+  a per-copy figure to three decimals, so one copy no longer reads -0.02 beside -0.05 for two; an unsourced sentence about
+  dementia leaves rs429358; rs17070145 says which line its "not significant" mark means.
 - vo2max 3.0.5 republished on the polygon with its README corrected after the second page review held it: the heritability notes are the reader's wording that `vocab.yaml` already had, "high" is said of fitness itself and never of a section of weak evidence, the introductions stand alone, and a reader's key explains the evidence letters. The digest is unchanged (be6f2b0f8032), so the review of its rows stands. Production 3.0.3 still reads three places the wrong way round. Not in production.
 - statin_response 0.3.4 on the polygon (digest 4828e842b64e, content signature 730fb14b5a17): the curator's points from the review of 0.3.3 (47d7ac942), CYP2C9 *36 taking either letter at rs28371686 (adc134130), a description and README without "LDL" for a reader, and a logo. just-dna-lite's caller on made-up genotypes gives the same pairs as 0.3.3 for the usual, *5 and *36 cases, and a result where *36 twice with the open letter once had none. Not in production.
 - thrombophilia 3.0.7: its page review, after the publish, cleared it with fixes to follow; 48 headlines for two copies of a rare fault still print the one-copy figure (the curator's, for 3.0.8).
