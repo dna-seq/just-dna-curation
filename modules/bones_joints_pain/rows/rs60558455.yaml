@@ -31,7 +31,7 @@ effect:
   - pmid-40205036#q62
 genotypes:
 - genotype: C/C
-  state: risk
+  state: neutral
   phenotype: 'Knee osteoarthritis: cannot be matched'
   conclusion: >-
     At this spot in or beside the LTBP1 gene your file reads two copies of C. Osteoarthritis is joint disease: the

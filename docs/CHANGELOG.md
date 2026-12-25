@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- bones_joints_pain: at 31 mirror-letter spots, two of the same letter is neutral, as its headline "cannot be matched" says; it
+  was marked risk or protective at one of the two.
 - eyes_ears (24 spots) and thrombophilia (2): where a spot's two versions are mirror letters, two of the same letter now reads
   "cannot be matched" and claims no direction; one of each is one copy and keeps its figure. rs7586187 gained the
   `strand_unconfirmed` flag it lacked, so `curate check alleles` has no failure left in eyes_ears.

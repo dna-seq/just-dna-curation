@@ -33,7 +33,7 @@ effect:
   - pmid-39934103#q58
 genotypes:
 - genotype: A/A
-  state: protective
+  state: neutral
   phenotype: 'Back pain: cannot be matched'
   conclusion: >-
     At this spot in or beside the NPM1 gene your file reads two copies of A. Chronic back pain here means back pain

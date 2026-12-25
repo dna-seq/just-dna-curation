@@ -35,7 +35,7 @@ flags:
   - pmid-33510174#q22
 genotypes:
 - genotype: A/A
-  state: risk
+  state: neutral
   phenotype: 'Weak grip: cannot be matched'
   conclusion: >-
     At this spot in or beside the FTO gene your file reads two copies of A. A weak grip in later life means the hand

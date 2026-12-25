@@ -32,7 +32,7 @@ effect:
   - pmid-30598549#q27
 genotypes:
 - genotype: G/G
-  state: risk
+  state: neutral
   phenotype: 'Fracture: cannot be matched'
   conclusion: >-
     At this spot, whose nearest gene is the SOST gene, 32,244 bases away your file reads two copies of G. A fracture

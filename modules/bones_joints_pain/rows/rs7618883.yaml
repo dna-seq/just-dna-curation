@@ -30,7 +30,7 @@ effect:
   - pmid-35115687#q43
 genotypes:
 - genotype: T/T
-  state: risk
+  state: neutral
   phenotype: 'Migraine: cannot be matched'
   conclusion: >-
     At this spot in or beside the ATRIP gene your file reads two copies of T. Migraine is a headache disorder, not a

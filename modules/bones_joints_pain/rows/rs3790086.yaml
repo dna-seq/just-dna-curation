@@ -35,7 +35,7 @@ flags:
   - pmid-36043126#q18
 genotypes:
 - genotype: C/C
-  state: protective
+  state: neutral
   phenotype: 'Trigger finger: cannot be matched'
   conclusion: >-
     At this spot in or beside the WWP2 gene your file reads two copies of C. Trigger finger is a finger or thumb

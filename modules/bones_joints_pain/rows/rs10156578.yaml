@@ -32,7 +32,7 @@ effect:
   - pmid-35115687#q75
 genotypes:
 - genotype: C/C
-  state: risk
+  state: neutral
   phenotype: 'Migraine: cannot be matched'
   conclusion: >-
     At this spot in or beside the RP11-373A6.1 gene your file reads two copies of C. Migraine is a headache

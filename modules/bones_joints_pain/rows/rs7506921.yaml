@@ -30,7 +30,7 @@ effect:
   - pmid-35115687#q125
 genotypes:
 - genotype: A/A
-  state: risk
+  state: neutral
   phenotype: 'Migraine: cannot be matched'
   conclusion: >-
     At this spot in or beside the RBBP8 gene your file reads two copies of A. Migraine is a headache disorder, not a

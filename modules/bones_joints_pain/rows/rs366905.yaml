@@ -32,7 +32,7 @@ effect:
   - pmid-38172110#q38
 genotypes:
 - genotype: A/A
-  state: risk
+  state: neutral
   phenotype: 'Dupuytren: cannot be matched'
   conclusion: >-
     At this spot in or beside the TAB2 gene your file reads two copies of A. Dupuytren's disease thickens the tissue
