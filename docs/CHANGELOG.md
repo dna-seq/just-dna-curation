@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- **thrombophilia 3.0.8 is in production** (just-dna-seq, digest fdc1f0e4c4b9, the polygon's): 72 two-copy results that no study
+  measured say "not studied" and carry no figure. The first publish under the installed production rule.
 - metabolism_kidneys 0.1.1 (293ce938f5c3), heart_vessels 0.1.2 (3ccbb32a50b3) and brain_ageing 0.1.1 (f9be791ac3b1) on the polygon: a
   truer urate heading, a twin range for the pressure gap, and 23 spots that count the less common version. Not in production.
 - gut_liver_teeth README: Barrett's introduction no longer counts 5,582 people with gullet cancer as having Barrett's; the bilirubin
