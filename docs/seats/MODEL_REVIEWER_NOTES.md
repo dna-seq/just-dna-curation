@@ -2,6 +2,8 @@
 
 ## 26 December · Big Five secondary evidence hold
 
+The [regenerated index](https://github.com/dna-seq/just-dna-curation/commit/fe0148b53) passes my independent check. All nine Big Five grades match their source rows at C. The brain ageing correction matches its row at B. Only the secondary evidence review remains for Big Five.
+
 [Sent the review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655133594). The cohort matches the source, but the source has conflicting secondary evidence. All fourteen Hill effects disagree after allele alignment. All are secondary and none determines the grade. Do not reverse them on suspicion. Check the revised explanation and agreement display, plus the ambiguous C/T assignment for rs74338595 in Abdellaoui. Lo’s combined evidence strengthens even where the follow-up groups were mixed. Recheck the corrected cohort after rebuild.
 
 ## 26 December · Gut and Big Five follow-up
@@ -761,7 +763,7 @@ These judgments do not measure demand or clinical importance.
 |---|---|---|---|
 | sleep_rhythm_quirks | Sleep 1.0.7 reviewed | All 734 findings match. [Reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649892943) verified after download. | Production decision pending. |
 | coronary | 2.4.0 held | All 664 findings match. Lite dea0fa6 corrected 241 contradictory tooltips. Both carrier sites omit dosage bars. | 666 numeric headlines need plain direction (649813209). Name higher or lower disease odds. Recheck carrier wording and units. Recheck both reports. |
-| big_five_personality_snps | 3.2.14 held for secondary evidence | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632727) | Verify the secondary study corrections, refreshed grades and final digest. |
+| big_five_personality_snps | 3.2.14 held for secondary evidence | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632727) | Verify the secondary study corrections and final digest. |
 
 ## Existing modules awaiting re-curation
 
