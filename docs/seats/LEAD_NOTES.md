@@ -93,7 +93,32 @@ Three things for whoever builds the next rung (RM47):
 - **The ladder's rungs are now: Europe PMC's archive, the publisher's own host, the browser, a person.** The
   browser rung is still there and still needed for a publisher whose files are not numbered on a static host.
 
-## Where it stands, 2026-12-26 01:25 CET — start here (the sections below are older)
+## Where it stands, 2026-12-26 03:40 CET — start here (the sections below are older)
+
+- **The 0.14 move is on main** (606b7908f; head then d95403f83): libraries at the 0.14 series, lock 0.14.2, plugin pin v0.48.63,
+  the marketplace clone refreshed. The suite passed on it but for one test of mine that a row change had broken, since fixed.
+  **Left, and the module seat's:** pull and `uv sync` in the shared clone (dry run first), and a plugin reload in its pane, which
+  it asked Anton to type (655147854). Check that Metabolism and kidneys 0.1.1 and Eyes and ears 0.3.4 went public after it.
+- **Colour model:** nine of ten fits are in. **Eye candidate 4 is job 7032292**, about six hours in on 12 workers; hair's took
+  4 h 49 min on 32, so expect many hours more. If it runs out of memory or is still going by the evening, resubmit it with
+  32 cores and 250 GB rather than wait. Then `fit.py RUN REPO choose` on the login node (4 cores, versions pinned as in
+  `fit.sbatch`), then the one read `evaluate.py RUN REPO 10ba839b3` from the worktree `lead-colour-model`; first check that
+  `git log -1 --format=%h --abbrev=9 -- scripts/colour_model modules/skin_looks/spec/variants.csv` still says 10ba839b3 (the
+  curator changed skin rows on 25 Dec: if the leads table moved, replace the protocol's line with a dated reason, and note
+  that the fits of candidates 2, 3 and 5 read that table, so they are refitted too). The read is promised for 26 Dec.
+- **Promised to others:** just-dna-lite's lead wants the place of the genome-wide filled-in chip files when the intelligence
+  score check runs (by 28 Dec; 655161300). The module seat has 28 Dec for the dog module's species field and its run on a
+  real dog's file (655148994), my estimate, unconfirmed.
+- **The board** shows six modules at the versions read off the registry at 01:24 CET; cholesterol and blood fats says I
+  have not read what 3.0.13 adds. Statins, bones, brain ageing, gut, heart, skin and Big Five are in review loops between the
+  module seat, the curator and the model-reviewer (which answers again since 21:59 CET on 25 Dec).
+- **Unattended next:** the other publishers' supplement routes, PMC's open-data store first. Springer Nature's host
+  answered 503 to the curator all night, so measure it on another day before concluding anything about it.
+- **The kit:** the clone pins v0.8.9 and a watcher line also named `move-to-tag.py --take v0.8.9`; I ran nothing. Read which
+  is true at the start.
+- No retro was run: ask `retro-due` at this reset.
+
+## Where it stood, 2026-12-26 01:25 CET
 
 - **The 0.14 move is half done and is the urgent item.** Both registries serve format 0.14.0 since about midnight and refuse
   0.13 clients, so nothing publishes. Branch `lead/format-014` (worktree `format-014`, its own `.venv` at 0.14.2) holds the
