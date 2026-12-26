@@ -1,3 +1,10 @@
+## 2026-12-27
+
+- **coronary 2.4.14 is in production** (just-dna-seq, 517f4391c76a, the reviewed digest), cleared by a substitute reviewer (D32): rs527052, whose result misled people, is left out, ten spots
+  are new, and the APOB and lipoprotein(a) results name a guideline step. The registry's listing line no longer says "27 curated loci".
+- thrombophilia 3.0.11 is held by its substitute reviewer: the contraception guidance lines carry ancestry codes that the guidance does not state. Public 3.0.10 stays.
+- gut_liver_teeth 0.3.13 goes no further: six hernia results on the X chromosome do not say that a man has one copy.
+
 ## 2026-12-26
 
 - **Five builds on the test registry, none public yet**: thrombophilia 3.0.11 (74525f90fa8d), coronary 2.4.14 (517f4391c76a), gut_liver_teeth 0.3.13 (bce3baf0bdb3), eyes_ears

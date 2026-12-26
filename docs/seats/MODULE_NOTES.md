@@ -1645,3 +1645,6 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   evidence includes everyone's ancestry. Checked and right. The curator is asked to remove them, to turn rs3002416's replication figure to the C version (about 1.08) and to word the injection as usually not
   recommended. Then build 3.0.12. The same fault changes the label at gut rs6742078, lipids rs10455872, statins rs2231142 and rs59502379; in Coronary and Eyes it changes nothing a reader sees.
   **Before each build: compare each spot's ancestry with and without its guideline lines.** A check for this is the lead's code.
+- 00:14: **coronary 2.4.14 is in production** (517f4391c76a, content 6704043f693d, read back live). For its next version, the curator's: rs55730499 C/T and T/T end in an empty comparison and round
+  1.37 to "about 35 %"; position-named spots could say "shorter version" instead of "no copy of G"; rs5742904 "it is common" beside "1 in 1,000"; rs12468870 and 9-120964471 say
+  `independent_of_anchor: true` against their own reason. Mine, README: the history still says "now covers 342" and "rs2457480 → rs527052"; rs10857147 pointed the same way in the second study.
