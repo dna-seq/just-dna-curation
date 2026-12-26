@@ -147,3 +147,21 @@ First sweep, 2026-12-13, PubMed entry date from 2026-01-01 (the anchor Schwaba 2
 | 2026-12-25 | RM14 sweep, sixteen module groups (every module in production or being curated) | one query per group, the module's traits in [tiab] AND ("genome-wide association" OR GWAS OR "risk loci" OR "exome-wide" OR "genetic risk variant*")[tiab], Mendelian randomisation titles excluded, entered 2026/12/20 to 2026/12/25 | PubMed E-utilities | 24 | 2 | queued: Luo 2026 (common colds in the first three years, immune_inflammation) and a 2026 systematic review of canine hip dysplasia markers (dog_traits, as a reason not to write rows). Already queued: Eecen 2026. Read and passed over: Xin 2026 (colorectal cancer by site, 3,089 Chinese cases, no replication in the abstract), cross-trait and multi-omics analyses, eQTL and methylation maps, reviews, a horse drug study. Nothing for thrombophilia, sleep_rhythm_quirks, vo2max and bodybuilding |
 | 2026-12-25 | RM48 dog, the Siberian Husky brown variant (33421162) | the paper by `curate fetch --supplement`, Europe PMC, Unpaywall; OMIA's dog variant list for TYRP1 | PubMed (no abstract), OMIA record 1282, CanFam3.1 gene, 219 genomes of PRJEB24066 | 1 | 1 | the paper is closed on every route and has no abstract; OMIA gives c.125G>A, p.Cys42Tyr at chr11:33317814, which reads as codon 42 TGC to TAC on the gene; not listed in the 219 genomes, where bc and bs were read in the same run; the row waits for someone to read the paper |
 | 2026-12-26 | RM14 sweep, sixteen module groups | the same sixteen queries as 2026-12-25, entered 2026/12/25 to 2026/12/26 | PubMed E-utilities | 0 | 0 | nothing new, and the zero is real: PubMed entered almost nothing over Christmas (28 papers with "cancer" in title or abstract in the two days, against 617 on 2026-12-24; no paper at all naming a genome-wide association). The next sweep starts again from 2026-12-25, in case entries of that day arrive late |
+
+### Twin and family figures: the seven sections the module seat's search left empty (2026-12-26)
+
+Asked in 655208521; the other sections are in `docs/seats/MODULE_NOTES.md`. PubMed, title and abstract: the trait's names AND (twin* OR heritab* OR familial
+aggregation, with family study, siblings and relative risk for the three rarer ones), then narrower queries per trait; the first 12 to 25 by relevance
+were read as titles, the likely ones as abstracts. **Abstracts only.** "None" means not found by this search, never that no figure exists.
+
+| Section | What was found | Who | PMID | Fit |
+|---|---|---|---|---|
+| Vertigo | 27 % (1 to 45) for self-reported impaired balance | 22,998 Swedish twins aged 55 to 99 | 18802660 | near: balance, not vertigo |
+| Sun patches (actinic keratosis) | 43 % (26 to 59) for non-melanoma skin cancer | 203,691 Nordic twins | 26746459 | near: the cancer, not the patch |
+| Otosclerosis | no share; 40 % of patients had a family history | 657 British patients | 30540696 | family history, no share |
+| Otosclerosis | a study of 40 identical pairs, no abstract | 40 pairs, 1966 | 5907023 | read the paper; identical pairs alone give no share |
+| Stool frequency | no clustering in families, for chronic constipation | relatives of 309 cases and 336 controls | 25532498 | near: constipation, no share |
+| Stool frequency | a twin study of constipation, no abstract | 1971 | 4100315 | read the paper |
+| A finger that catches | none in adults; case reports of identical twins, in children | nine pairs | 31316851 | no share; childhood form |
+| Muscle symptoms on a statin | none | | | |
+| Statin blood levels | none | | | |
