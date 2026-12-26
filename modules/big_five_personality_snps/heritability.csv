@@ -8,7 +8,7 @@ Extraversion,twin_or_family,0.53,0.53,,found,"Extraversion, twin study",extraver
 Loneliness,common_variants,0.14,0.27,,found,"Loneliness, from common spots",loneliness_affective_legacy,27629369,adults aged 50 and over
 Loneliness,twin_or_family,0.37,0.55,,found,"Loneliness, twin and family studies",loneliness_affective_legacy,27629369,"twin and family studies, as cited by Gao 2017"
 Mood instability,common_variants,0.09,0.09,,found,"Mood instability, from common spots",mood_instability_affective_legacy,31168069,UK Biobank
-Neuroticism,common_variants,0.09,0.15,,found,"Neuroticism, from common spots",neuroticism_anchor_lead|neuroticism_legacy,29500382,as cited by Nagel 2018
+Neuroticism,common_variants,0.083,0.083,,found,"Neuroticism, from common spots",neuroticism_anchor_lead|neuroticism_legacy,42686911,"from the largest study, of about 1.1 million people, as for the other four traits; older, smaller studies gave 9 to 15 %"
 Neuroticism,twin_or_family,0.41,0.41,,found,"Neuroticism, twin study",neuroticism_anchor_lead|neuroticism_legacy,8776880,one study using a standard personality questionnaire
 Openness,common_variants,0.074,0.074,,found,"Openness, from common spots",openness_anchor_lead|openness_legacy,42686911,in the largest study
 Openness,twin_or_family,0.61,0.61,,found,"Openness, twin study",openness_anchor_lead|openness_legacy,8776880,one study using a standard personality questionnaire
