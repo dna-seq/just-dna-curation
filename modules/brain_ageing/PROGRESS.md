@@ -4,6 +4,27 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **The second page review of 0.1.0 (cohort_pages_2100/review_brain), the curator's points, done 2026-12-25**
+  (`curator-scripts/brain_review2/turn.py` and `rest.py`).
+  **24 rows turned to the less common version** (14 Parkinson's, 10 stroke): every row whose text said "most people
+  carry two copies" of the counted version. The module seat's default was the lipids line, 88 % and over, which would
+  have turned 4 and left 20 headlines pointing against their own text; the line used is the one our own sentence
+  draws, and those rows' counted version was on 72 to 97 % of chromosomes. Each carries `oriented_from`, the size is
+  the table's turned over (1/0.80 = 1.25) with its interval, and the study line keeps the table's own letter and
+  figure. The lead may still rule another line; the script turns rows one way only, so say before rerunning it.
+  **rs60401382 (HTRA1) is tier B.** Its "HIGH" in Supplementary Table 14 carries the mark for inherited single-gene
+  stroke; external replication is FALSE. **A "confidence" column is read with its footnote before a tier rests on
+  it**: the other 36 stroke rows at tier A have external replication TRUE (the reviewer's count, not rechecked here).
+  **Dementia's proxy cases** reported a parent or a sibling, as the Methods say (a new quote in the paper's note);
+  270 texts, 90 study cells and 90 reasons said a parent alone.
+  Also: two mirror-letter rows' same-letter texts, "lists no result for this spot" in six texts, and tier B's meaning
+  in `vocab.yaml`, which said "no repeat" while 12 of the 15 stroke rows at B had a weak one.
+
+- Done 2026-12-25: the 13 tier A epilepsy rows say "each copy" for the Finnish figure, after the lead's check change (def5f9467).
+- Done 2026-12-25 (curator-scripts/brain_review/review_0_1_0b.py), from the first page review (module seat 655030707): four
+  unflagged mirror-letter spots say in the row what settles the letter; no text speaks about the row; FinnGen is introduced.
+  rs5011439 is flagged on a stated 0.396 although the European reference reads 0.41 for the same letter: the flag could be
+  lifted on the same evidence, left for the model-reviewer.
 - **Parkinson's, the other 52 signals of Nalls 2019**: they wait for Supplementary Table S2. The publisher and PMC serve only the PDF,
   which describes the table without holding it. The GWAS Catalog lists 107 variants for this paper where the paper keeps 90, so it is no
   stand-in.
@@ -20,6 +41,7 @@ The curator's order of work for this module, and why that order.
 
 ## Done
 
+- 2026-12-25: the 11 tier B epilepsy rows corrected on the lead's reading (654982260). Direction from the scan's Z score, no effect entry and no figure in the headline, the Finnish result said in words. Two had told the reader the opposite of the scan. A database record cannot be a study line, so the Finnish numbers stay in each row's verdict.
 - **The nine tier C rows are `dropped`** (2026-12-25): rs113916171, rs114798023, rs1487504, rs1973765, rs4298492, rs73852583, rs2405068,
   rs2738158 and rs141749679. The exporter leaves out only a dropped row, so a verdict reason that said "kept out of the report" kept
   nothing out. 212 spots remain. A tier C row added later is `dropped` from the start.

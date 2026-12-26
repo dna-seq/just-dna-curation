@@ -419,7 +419,7 @@ def indels_cmd(
 ) -> None:
     """Each indel row against its own build's reference in canonical spelling: a row not written leftmost matches
     no file a variant caller ever produced, and fails by finding nothing. A human one is also held against how common
-    it and its reverse are in Europeans (Ensembl, kept under $CURATION_CACHE): a row naming the ordinary version as the
+    it and its reverse are in Europeans (Ensembl, then gnomAD, kept under $CURATION_CACHE): a row naming the ordinary version as the
     changed one fails. Without $CURATION_CACHE that half is unknown (exit 4)."""
     from just_dna_curation.alleles import indel_findings
     cache = Path(os.environ["CURATION_CACHE"]) if os.environ.get("CURATION_CACHE") else None
@@ -438,6 +438,35 @@ def scores_cmd(
     reading 100,000 variants or more, or tested on another trait than its own fails."""
     from just_dna_curation.scores import score_findings
     _report(_run(score_findings, root, modules or None), verbose, root)
+
+
+@check_app.command("phenotypes")
+def phenotypes_cmd(
+    module: str = typer.Argument(..., help="The module to check; it needs a phenotypes.yaml."),
+    root: Path = typer.Option(Path("."), help="The repository root."),
+    jobs: int = typer.Option(None, help="Files read at once; every core this process may use when not given."),
+) -> None:
+    """A module's rows against what people who published their genome say about themselves (openSNP's dump, in the
+    folder $CURATION_OPENSNP names). A finding, never a score. Exit 0 nothing contradicts the rows, 1 something does,
+    2 an input is missing, 4 too few people to tell."""
+    from just_dna_curation import phenotypes as ph
+    folder = os.environ.get(ph.FOLDER, "")
+    if not folder or not Path(folder).is_dir():
+        typer.echo(f"{ph.FOLDER} names no directory: {folder!r}", err=True)
+        raise typer.Exit(2)
+    try:
+        results = ph.check_module(root, module, Path(folder), jobs)
+    except (FileNotFoundError, ph.BadRules) as e:
+        typer.echo(str(e), err=True)
+        raise typer.Exit(2) from e
+    for r in results:
+        typer.echo(f"== {module}, {r.trait}")
+        for line in r.lines:
+            typer.echo(f"  {line}")
+        if r.against_rows:
+            typer.echo(f"  rows these people contradict one by one: {', '.join(r.against_rows)}")
+        typer.echo(f"  {ph.SAYS[r.verdict]}")
+    raise typer.Exit(ph.exit_code(results))
 
 
 @check_app.command("seed")
@@ -558,7 +587,9 @@ def fetch_cmd(
             typer.echo(f"             Europe PMC holds supplementary files for {r.key} and would not serve them"
                        if supplement else
                        f"             Europe PMC holds supplementary files for {r.key}: fetch --supplement brings them")
-    if any(r.outcome is Outcome.UNREACHABLE for r in results):
+        if r.supplement is Supplement.UNREACHABLE:
+            typer.echo(f"             Europe PMC's supplementary archive for {r.key} did not arrive whole: run it again")
+    if any(r.outcome is Outcome.UNREACHABLE or r.supplement is Supplement.UNREACHABLE for r in results):
         raise typer.Exit(3)
     if not all(results):
         raise typer.Exit(1)

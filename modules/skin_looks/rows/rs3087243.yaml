@@ -35,9 +35,11 @@ genotypes:
     rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which can turn into a
     skin cancer. It compared 166,553 people who had the diagnosis against 1,179,021 who did not, all of European
     ancestry. Each copy of A went with 1.05 times the odds, about 5.0% higher odds per copy. A is carried on about
-    43.4% of chromosomes in the study. Rough scaly patches from years of sun are common after middle age and most
-    never turn into anything, but a few become a skin cancer, so a patch that grows, bleeds or will not heal is
-    worth showing to a doctor. Covering up, shade and sunscreen are what change this risk, whatever your DNA says.
+    43.4% of chromosomes in the study. The same spot was tested again in a separate group of people, and the link
+    did not show up there, so this finding is less certain. Rough scaly patches from years of sun are common after
+    middle age and most never turn into anything, but a few become a skin cancer, so a patch that grows, bleeds or
+    will not heal is worth showing to a doctor. Covering up, shade and sunscreen are what change this risk, whatever
+    your DNA says.
 - genotype: A/G
   state: neutral
   phenotype: 'More patches: 1 A (1.05× odds/copy)'
@@ -46,10 +48,11 @@ genotypes:
     keratosis, the rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which
     can turn into a skin cancer. It compared 166,553 people who had the diagnosis against 1,179,021 who did not, all
     of European ancestry. Each copy of A went with 1.05 times the odds, about 5.0% higher odds per copy. A is
-    carried on about 43.4% of chromosomes in the study. Rough scaly patches from years of sun are common after
-    middle age and most never turn into anything, but a few become a skin cancer, so a patch that grows, bleeds or
-    will not heal is worth showing to a doctor. Covering up, shade and sunscreen are what change this risk, whatever
-    your DNA says.
+    carried on about 43.4% of chromosomes in the study. The same spot was tested again in a separate group of
+    people, and the link did not show up there, so this finding is less certain. Rough scaly patches from years of
+    sun are common after middle age and most never turn into anything, but a few become a skin cancer, so a patch
+    that grows, bleeds or will not heal is worth showing to a doctor. Covering up, shade and sunscreen are what
+    change this risk, whatever your DNA says.
 - genotype: G/G
   state: neutral
   phenotype: 'Sun patches: no copies of A'
@@ -59,9 +62,10 @@ genotypes:
     scalp, ears, forearms and hands, which can turn into a skin cancer. It compared 166,553 people who had the
     diagnosis against 1,179,021 who did not, all of European ancestry. Each copy of A went with 1.05 times the odds,
     about 5.0% higher odds per copy. A is carried on about 43.4% of chromosomes in the study, and you carry none of
-    it. Rough scaly patches from years of sun are common after middle age and most never turn into anything, but a
-    few become a skin cancer, so a patch that grows, bleeds or will not heal is worth showing to a doctor. Covering
-    up, shade and sunscreen are what change this risk, whatever your DNA says.
+    it. The same spot was tested again in a separate group of people, and the link did not show up there, so this
+    finding is less certain. Rough scaly patches from years of sun are common after middle age and most never turn
+    into anything, but a few become a skin cancer, so a patch that grows, bleeds or will not heal is worth showing
+    to a doctor. Covering up, shade and sunscreen are what change this risk, whatever your DNA says.
 studies:
 - note: pmid-43218619
   quote: q39

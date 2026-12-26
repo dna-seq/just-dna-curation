@@ -11,7 +11,10 @@ verdict_reason: >-
   did not contribute to this meta-analysis, the same variant reaches P = 2.79e-08 (pmid-41420111#q14), and that
   study's own table of lead variants prints C as the allele carrying higher odds there (pmid-41420111#q134) — the
   same allele and the same direction as here. No weight. Gene: SLC24A3, the gene the paper names the locus after,
-  a label and not a claim about cause.
+  a label and not a claim about cause. C and G mirror each other on the two strands of DNA. The study gives C a
+  frequency of 0.2544; Ensembl gives the same letter 0.258 in 1000 Genomes Europeans and 0.260 in gnomAD's
+  non-Finnish Europeans. All are on the same side of one half and outside 0.4 to 0.6, so the study's letter is the
+  genome's and the row carries no strand_unconfirmed (checked 2026-12-25).
 tier:
   value: A
   cites:

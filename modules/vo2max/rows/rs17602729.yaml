@@ -14,7 +14,7 @@ tier:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Training gain: 24.8% on average'
+  phenotype: 'Training gain: 0 A copies'
   conclusion: >-
     At this spot near the AMPD1 gene you carry two copies of the G version. In a study of 915 heart patients
     who trained for three months, people with at least one A copy raised their peak oxygen uptake by 22.4 % on
@@ -24,7 +24,7 @@ genotypes:
     reason to train more or less, and it says nothing useful about you on its own.
 - genotype: A/G
   state: neutral
-  phenotype: 'Training gain: 22.4% on average'
+  phenotype: 'Training gain: unclear with 1 A'
   conclusion: >-
     At this spot near the AMPD1 gene you carry one copy of the A version and one of the G version. In a study
     of 915 heart patients who trained for three months, people with at least one A copy raised their peak
@@ -34,7 +34,7 @@ genotypes:
     result is no reason to train more or less, and it says nothing useful about you on its own.
 - genotype: A/A
   state: neutral
-  phenotype: 'Training gain: 22.4% on average'
+  phenotype: 'Training gain: unclear with 2 A'
   conclusion: >-
     At this spot near the AMPD1 gene you carry two copies of the A version. In a study of 915 heart patients
     who trained for three months, people with at least one A copy raised their peak oxygen uptake by 22.4 % on
@@ -50,7 +50,8 @@ studies:
   role: anchor
   trait: training_response
   population: >-
-    CAREGENE: 915 patients with coronary artery disease, three months of training
+    CAREGENE, a training study of heart patients: 915 patients with coronary artery disease, three months of
+    training
   p_value: '0.04'
   p_value_num: 0.04
   stat_significance: suggestive
@@ -67,7 +68,7 @@ studies:
   independent_of_anchor: true
   trait: training_response
   population: >-
-    HERITAGE Whites: 400 CC, 97 CT, 6 TT; 20 weeks of training
+    HERITAGE, a family training study: White adults, 400 CC, 97 CT, 6 TT; 20 weeks of training
   ancestry:
   - EUR
   p_value: < 0.01

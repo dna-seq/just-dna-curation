@@ -33,33 +33,36 @@ genotypes:
   phenotype: "Neuroticism: 0 T copies"
   conclusion: >-
     At this spot you carry two copies of the C version, the slightly more common one in people of European
-    ancestry. The less common T version (on about 49 % of chromosomes in people of European ancestry) went
-    with a neuroticism score -0.00847 per copy (on the study's score scale, whose unit the paper does not
-    state) in a study of about 1.1 million people; you have no T copy. The study counts this spot as new: no
-    earlier personality study had reported it. Personality is shaped far more by upbringing, life experience
-    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
-    diagnosis or a psychological assessment.
+    ancestry. In a study of about 1.1 million people, each copy of the less common T version (on about 49 % of
+    chromosomes in people of European ancestry) went with a lower neuroticism score than the C version, on
+    average; you have no T copy. The study gives the size of that difference on a score scale of its own and
+    does not say what one point of that scale means, so this text gives the direction only. The study counts
+    this spot as new: no earlier personality study had reported it. Personality is shaped far more by
+    upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful
+    about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: C/T
   state: neutral
   phenotype: "Lower neuroticism: 1 T"
   conclusion: >-
     At this spot you carry one copy of the slightly less common T version (on about 49 % of chromosomes in
     people of European ancestry) and one of the common C version. In a study of about 1.1 million people, each
-    copy of the T version went with a neuroticism score -0.00847 per copy compared with the C version (on the
-    study's score scale, whose unit the paper does not state). The study counts this spot as new: no earlier
-    personality study had reported it. Personality is shaped far more by upbringing, life experience and
-    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
-    diagnosis or a psychological assessment.
+    copy of the T version went with a lower neuroticism score than the C version, on average. The study gives
+    the size of that difference on a score scale of its own and does not say what one point of that scale
+    means, so this text gives the direction only. The study counts this spot as new: no earlier personality
+    study had reported it. Personality is shaped far more by upbringing, life experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 - genotype: T/T
   state: neutral
   phenotype: "Lower neuroticism: 2 T"
   conclusion: >-
     At this spot you carry two copies of the slightly less common T version (on about 49 % of chromosomes in
     people of European ancestry). In a study of about 1.1 million people, each copy of the T version went with
-    a neuroticism score -0.00847 per copy compared with the C version (on the study's score scale, whose unit
-    the paper does not state). The study counts this spot as new: no earlier personality study had reported
-    it. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot,
-    and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    a lower neuroticism score than the C version, on average. The study gives the size of that difference on a
+    score scale of its own and does not say what one point of that scale means, so this text gives the
+    direction only. The study counts this spot as new: no earlier personality study had reported it.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and
+    this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 flags:
 - token: analysis:EUR-like
   cites:

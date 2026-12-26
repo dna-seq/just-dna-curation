@@ -193,5 +193,29 @@
     "content_signature": "sha256:d163511747f1d50b0091a68e4476d7e85faf1263b076d1bef1360551a5b4ea7d",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-25T05:05:43+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/big_five_personality_snps@3.2.13",
+    "namespace": "test-just-dna-curation",
+    "name": "big_five_personality_snps",
+    "version": "3.2.13",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:63aff84268c472d1a8221cd2bea2aa09202d129c8d7264e1d351c4fcf3ac9ff6",
+    "content_signature": "sha256:a8868eb997b2324c796df8c39eafb8e6ae3a3c7615f50f530d5505cc78fcae83",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-25T21:13:38+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/big_five_personality_snps@3.2.14",
+    "namespace": "test-just-dna-curation",
+    "name": "big_five_personality_snps",
+    "version": "3.2.14",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:8a874322e379abcf9b977977f6feccb4cef694bfaf5d7f6dd2da562e1e7a70b4",
+    "content_signature": "sha256:9be7cc0722137fb5a07c5c7396675f0022b06ae2bfa0e7e303ee0cf35b8330e0",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-25T21:48:56+00:00"
   }
 ]

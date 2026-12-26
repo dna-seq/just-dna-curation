@@ -1,9 +1,8 @@
-# Skin and looks, version 0.4.8
+# Skin and looks, version 0.4.9
 
 A module about how skin, hair and eyes look, and about some common skin conditions. Each row says whether a person's version of a DNA spot went, on
-average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **A
-few eye colour spots (HERC2/OCA2) have large effects; every other effect is small, and no result here predicts a
-person's own colouring.** Not a diagnosis.
+average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **Most
+associations are small. A few spots have stronger links to eye colour, red hair or melanoma. No single result predicts your colouring.** Not a diagnosis.
 
 Curated in just-dna-curation from `modules/skin_looks/`: what the module reports and what counts as evidence are in
 its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`. Wrinkles come in a later version.
@@ -24,7 +23,9 @@ trait.
 - **Hair colour:** This section is about hair colour, from blonde to black, as reported by about 279,000 people of European ancestry in 23andMe and UK Biobank.
   Hair often darkens with age.
 - **Red hair:** This section is about red hair, as reported by about 300,000 UK Biobank participants of white British ancestry. Most red hair comes
-  from versions of the MC1R gene; the results here say which versions you carry, not whether your hair is red.
+  from versions of the MC1R gene; the results here say which versions you carry, not whether your hair is red. A few rare
+  versions have a strong link: the strongest shown in this section goes with about 8 times the odds of red hair. The best known red hair
+  version, R151C (MC1R rs1805007), has a stronger link still, about 11 times the odds, and is shown under Hair colour.
 - **Melanoma:** This section is about melanoma, the most serious kind of skin cancer, which starts in the cells that make skin pigment. The rows come from a
   meta-analysis of about 412,000 people, 36,760 of them with melanoma, mostly of European ancestry. Sunburn, many moles and
   family history matter more than any spot; a doctor checks a changing mole.
@@ -35,7 +36,7 @@ trait.
   and goes. The rows come from about 865,000 people of European ancestry in 40 cohorts. It often runs with asthma and hay fever.
 - **Hand eczema:** This section is about red, itchy, cracked skin on the hands, often from water, soap or chemicals at
   work. The row comes from 19,128 Dutch Lifelines participants, 2,879 with it. The researchers report finding the link
-  again in a separate group, but the size of the effect there is not published, so this result counts as found in one
+  again in a separate group, but we could read only the summary of their paper, which does not give the size of the effect there, so this result counts as found in one
   study only.
 - **Acne:** This section is about spots on the face, chest or back from blocked and inflamed skin pores, common in the
   teens. The rows come from about 399,000
@@ -73,7 +74,15 @@ section holds rows of more than one trait, its row names each.
 | Skin colour (East Asian) | not yet found | 23 to 24 % (East Asian study) | Low to moderate |
 | Skin colour (European) | not yet found | not yet found | Unknown, because it depends on the patch of skin: in one study of 134 twin pairs, genes mattered most on the upper arm, less on the forearm and not at all on the forehead, where sun made the difference |
 | Hand eczema | about 41 % (Danish twins, after allowing for atopic dermatitis) | not yet found | Moderate (genes overall; common spots not yet found) |
-| Rough scaly patches from years of sun, which can turn into a skin cancer | not yet found | not yet found | Unknown: the study these rows come from measures no inherited share of its own, and its risk runs largely through skin colour and skin cancer, which this module reports beside it |
+| Rough scaly patches from years of sun, which can turn into a skin cancer | not yet found | not yet found | Unknown: the study these rows come from measures no inherited share of its own, and its risk runs largely through skin colour and skin cancer. Of the skin cancers, this module reports only melanoma |
+
+## What changed in 0.4.9
+
+- **The opening no longer says that every effect outside eye colour is small.** Six red hair spots have a stronger link,
+  from two to about eight times the odds. The results themselves always showed this.
+- The tanning table names the people the spots were found in and the people they were tested in again.
+- The module says that each trait comes from a large study, and no longer from the largest one.
+- No spot was added or removed, and no result changed.
 
 ## What changed in 0.4.8
 
@@ -200,7 +209,7 @@ Two European sections join the East Asian skin lightness pilot of 0.1.0: eye col
 | eye colour | Simcoe 2021, PMID 33692100, Table 1 (about 157,000 Europeans, 23andMe) | 49 | 26 | 23 |
 | hair colour | Hysi 2018, PMID 29662168, Table S2 (Europeans) | 105 | 59 | 46 |
 | red hair | Morgan 2018, PMID 30531825 | 12 | | 12 |
-| tanning response | Visconti 2018, PMID 29739929, Table 1 (five European cohorts, 55,382 people) | 17 | | 17 |
+| tanning response | Visconti 2018, PMID 29739929, Table 1 (found in 121,296 UK Biobank participants, tested again in five other European cohorts, 55,382 people) | 17 | | 17 |
 | skin colour (European) | Liu 2015, PMID 25963972, Table 1 | 1 | | 1 |
 | skin lightness (East Asian) | Kim 2024, PMID 38849341, Table 1 (48,433 people) | 15 | | 15 |
 | atopic dermatitis (eczema) | Budu-Aggrey 2023, PMID 37794016 | 81 | 77 | 4 |
@@ -218,7 +227,7 @@ Two European sections join the East Asian skin lightness pilot of 0.1.0: eye col
   the paper reports a combined replication P but no per-variant direction in each cohort.
 - **Skin lightness** is the 0.1.0 pilot, unchanged: East Asian participants only, so it says little to a European
   reader.
-- Three variants sit in two traits (TYR rs1126809 and SLC45A2 rs16891982 shown as eye colour, IRF4 rs12203592 shown as
+- Among the leads of the eye colour and tanning studies, three sit in two traits (TYR rs1126809 and SLC45A2 rs16891982 shown as eye colour, IRF4 rs12203592 shown as
   tanning); each row carries the other trait's study and a `locus_overlap:` flag. The other trait never counts as
   replication.
 
@@ -229,9 +238,9 @@ small effects into a number would read as a prediction it is not.
 
 ## Reading the rows
 
-- A strand-ambiguous pair (A/T, C/G) whose orientation no reference record confirms carries `strand_unconfirmed` (8
-  variants): a genotype file may name the two versions the other way round, so their texts make no directional personal
-  claim.
+- A strand-ambiguous pair (A/T, C/G) whose orientation no reference record confirms carries `strand_unconfirmed` (23
+  variants): a genotype file may name the two versions the other way round, so two of the same letter get no direction. One of each is
+  one copy either way, and keeps its direction.
 - The gene named is the paper's label for the spot, never a causal claim.
 - Ancestry: eye colour and tanning come from European participants, skin lightness from East Asian ones; transfer to
   other populations is not established.
@@ -257,4 +266,4 @@ terms apply to that text.
 | `studies.csv` | the study rows, each with its table, verbatim quote and ancestry |
 | `resolution.csv`, `literature.csv` | enricher-shaped and committed: coordinates and the citation checks travel with the module |
 
-Version 0.4.6 was enriched with just-dna-enricher 0.13.0, strict, as its own attestation records.
+`verification.json` names the enricher and its version, and what it checked for this version.

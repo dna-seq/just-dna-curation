@@ -1,4 +1,4 @@
-# Sleep, rhythm and quirks, version 1.0.12
+# Sleep, rhythm and quirks, version 1.0.15
 
 A curiosity module: common DNA variants associated with everyday traits of sleep, timing and small oddities. Each
 row says whether a person's version of a spot went, on average, with a little more or a little less of a trait in a
@@ -22,9 +22,39 @@ study line carries its effect unit; same variants, values and tiers. 1.0.7 says 
 ambidexterity. Where the paper states no dosage model (insomnia, handedness, restless legs; 121 variants) the row says so
 and makes no per-copy claim; same variants and values.
 
+## How to read the evidence letter
+
+- **Tiers.** The letter says how well a spot's link to the trait is supported, never how large its effect is.
+  **A**: found in a large study and found again in a separate group of people. **B**: found in one large study.
+  **C**: weak in this module's main study, although an earlier study had found it clearly.
+
+## What changed in 1.0.15
+
+- **The number of people asked about insomnia is right now.** Version 1.0.14 said about 238,000 people. About 453,000 were asked, and the
+  238,000 are those who answered either "usually" or "never or rarely".
+- No spot was added or removed, and no result changed.
+
+## What changed in 1.0.14
+
+- **Three sentences about the studies were wrong and are corrected.** The insomnia comparison covers about 238,000 people,
+  129,270 of them with frequent insomnia; the module gave the first number as people who have it. The evidence letter C no longer
+  says that such a spot may be chance, because an earlier study had found each of them clearly. The module no longer
+  calls its sources the largest studies, because larger ones now exist for restless legs and for insomnia.
+- The unit of five reaction-time spots says "how much their reaction times vary", so that a plus does not read as steadier.
+- One leftover sentence is gone from the text of rs10984506.
+- No figure, direction or headline changed.
+
+## What changed in 1.0.13
+
+- **A text now speaks of the same version as its headline.** In 103 spots the headline counted one version and the
+  text described the other, so a reader had to turn one round. Both were true; now they agree.
+- The units of napping, walking pace and reaction time read as words after a figure, for example "steps on a
+  three-step scale of daytime napping (never or rarely to usually)".
+- No figure, direction or headline changed.
+
 ## What changed in 1.0.12
 
-**Twenty-one spots no longer give a result that your file cannot settle.** At these spots the two versions are letters that
+**Twenty-two spots no longer give a result that your file cannot settle.** At these spots the two versions are letters that
 mirror each other on the two strands of DNA (A and T, or C and G), and both versions are common. A file can name either one,
 so two copies of the same letter cannot be matched to the version the study counted. 1.0.11 still counted copies in the
 headline there, and mentioned the doubt only in the text. The headline now says "cannot be matched", and the text says that
@@ -54,8 +84,8 @@ Versions 1.0.9 and 1.0.10 in production are the registry's own recompiles of 1.0
 
 ## What it holds
 
-Each trait's rows are the genome-wide significant independent lead variants (P < 5e-8) of the largest study of that
-trait, read from the study's own tables:
+Each trait's rows are the genome-wide significant independent lead variants (P < 5e-8) of one large study of that
+trait, read from the study's own tables. Some leads are left out; for napping, 9 of the 123:
 
 | Trait | Source study | Variants | A | B | C |
 |---|---|---:|---:|---:|---:|
@@ -85,8 +115,10 @@ The report lists one section per entry below. Every effect is small; none of the
   during the day, answered on a three-step scale (never or rarely, sometimes, usually) by about 453,000 participants of
   the UK Biobank study (Dashti 2021). A step on that scale is not a number of naps or days per week.
 - **Insomnia: trouble sleeping, as people described it themselves:** This section is about frequent trouble falling
-  asleep or waking in the night, as about 238,000 UK Biobank participants reported it (Lane 2019). Insomnia itself is a
-  health complaint that a doctor assesses.
+  asleep or waking in the night. About 453,000 UK Biobank participants were asked. The study compared the 129,270
+  who usually have it with the 108,357 who never or rarely do, and left out those who answered "sometimes" (Lane 2019).
+  Twelve of the spots are for any trouble sleeping, usual or only sometimes, in all 453,000 people; their texts say so.
+  Insomnia itself is a health complaint that a doctor assesses.
 - **Restless legs: an urge to move the legs, from a diagnosis or a questionnaire:** This section is about an urge to
   move the legs, mostly in the evening or at night, studied in about 481,000 people, 10,257 of them with restless legs
   syndrome (Didriksen 2020). A doctor diagnoses the syndrome.
@@ -147,14 +179,14 @@ number would read as a score it is not.
 
 ## Quotes, and what checked them
 
-The 641 study rows quote 616 distinct lines (a few rows share one), every one a line of a table, the row of a lead
-variant as its study prints it: 591 in a supplementary table, 25 in a main-text table (Didriksen 2020's Table 1). `curate check quotes` located each in the
-cached article or named supplement (`../quote_sources.csv`). The enricher's literature pass (strict, full text) found
-none of them: it reads the article's text, not its supplements, and a table row it retrieves is laid out otherwise.
-Its `verification.json` records that as a finding on each of the 641 study rows; it is the reach of the pass, not
-641 wrong quotes.
+The 642 study rows quote 617 distinct lines (a few rows share one). All but one are a line of a table, the row of a lead
+variant as its study prints it: 591 in a supplementary table, 25 in a main-text table (Didriksen 2020's Table 1). The
+last is a sentence of Zimmerman 2026. `curate check quotes` located each in the
+cached article or named supplement (`../quote_sources.csv`). The enricher's
+literature pass, run on an early version, found none of the table lines: it reads an article's text and not its
+supplements. That says how far the pass reaches, and not that the quotes are wrong. It was not run for this version.
 
-Licences: five sources are CC BY. Two record none: Lane 2019 (an author manuscript in PMC, 171 quoted rows) and
+Licences: six sources are CC BY. Two record none: Lane 2019 (an author manuscript in PMC, 171 quoted rows) and
 Cuellar-Partida 2021 (not open access, 56 quoted supplement rows). The module declares CC-BY-4.0, and the module owner keeps it
 with these quotes (2026-12-13, https://github.com/longevity-genie/desk/issues/114, option 1); the two papers' own
 terms still apply to their text.
@@ -164,7 +196,7 @@ terms still apply to their text.
 | Table | What it holds |
 |---|---|
 | `variants.csv` | 385 variants x 3 genotypes (1,155 lines) |
-| `studies.csv` | 641 study rows, each with its table, verbatim quote and ancestry |
+| `studies.csv` | 642 study rows, each with its table, verbatim quote and ancestry |
 | `resolution.csv`, `literature.csv` | enricher-shaped and committed: coordinates and the citation checks travel with the module |
 
-Version 1.0.12 was enriched with just-dna-enricher 0.13.0, strict, as its own attestation records.
+`verification.json` names the enricher and its version, and what it checked for this version.

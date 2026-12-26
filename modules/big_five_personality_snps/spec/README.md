@@ -1,4 +1,4 @@
-# Big Five Personality SNPs, version 3.2.12
+# Big Five Personality SNPs, version 3.2.14
 
 Common DNA variants associated with the five broad personality traits (extraversion, agreeableness,
 conscientiousness, neuroticism, openness to experience). Each row says whether a person's version of a spot was
@@ -15,20 +15,32 @@ evidence are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the or
 The report lists one section per entry below. Every effect is tiny; none of these says anything useful about one person.
 
 - **Neuroticism:** the tendency to feel worry, sadness, irritability or tension, measured by a personality questionnaire.
-  Most spots come from Schwaba 2026 (up to 1.14 million people); some from earlier studies of the same trait.
+  Most spots come from Schwaba 2026 (up to 1.14 million people); some from earlier studies of the same trait. Each spot makes only a tiny difference.
 - **Extraversion:** how outgoing, talkative and energetic a person is, by questionnaire. From Schwaba 2026 and earlier
-  studies.
+  studies. Each spot makes only a tiny difference.
 - **Conscientiousness:** how organised, careful and dependable a person is, by questionnaire. From Schwaba 2026.
+  Each spot makes only a tiny difference.
 - **Openness:** curiosity and openness to new ideas, art and experience, by questionnaire. From Schwaba 2026.
+  Each spot makes only a tiny difference.
 - **Agreeableness:** how trusting, kind and cooperative a person is, by questionnaire. From Schwaba 2026, which found the
-  fewest spots for this trait.
+  fewest spots for this trait. Each spot makes only a tiny difference.
 - **Worry:** a single questionnaire item, not a full personality score. Each study asked one of two questions, whether
-  people generally worry or whether they worry too long after an embarrassing experience.
+  people generally worry or whether they worry too long after an embarrassing experience. Each spot makes only a
+  tiny difference.
 - **Mood instability:** answering yes to a single questionnaire item on whether one's mood often goes up and down, in
-  UK Biobank.
+  UK Biobank. Each spot makes only a tiny difference.
 - **Wellbeing:** how people describe their own wellbeing: satisfaction with life, positive feelings, happiness or a sense
-  of meaning in life, depending on the study.
-- **Loneliness:** how often people say they feel lonely, from earlier studies of self-reported loneliness.
+  of meaning in life, depending on the study. Each spot makes only a tiny difference.
+- **Loneliness:** how often people say they feel lonely, from earlier studies of self-reported loneliness. Each spot makes only a
+  tiny difference.
+
+## How to read the evidence letter
+
+- **Tiers.** The letter says how well a spot's link to the trait is supported, never how large its effect is.
+  **A**: found by the 2026 study of 600,000 to 1.1 million people, and reported before by an earlier study that
+  shared some of its participants. **B**: found for the first time by the 2026 study. **C**: found by an earlier,
+  smaller study of the trait or of a related mood trait, and not among the 2026 study's own leading spots.
+  **U**: listed in a public catalogue for a study whose own table could not be read, so no direction is given.
 
 ## How heritable is it
 
@@ -42,15 +54,34 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Neuroticism | about 41 % (twins, NEO-PI-R twin study) | 9 to 15 % (as cited by Nagel 2018) | Low to moderate |
+| Neuroticism | about 41 % (twins, one study using a standard personality questionnaire) | 9 to 15 % (as cited by Nagel 2018) | Low to moderate |
 | Worry | not yet found | not yet found | Unknown: no figure for worry alone; common variants explain 8-12% across all neuroticism items, worry among them |
 | Mood instability | not yet found | about 9 % (UK Biobank) | Low |
-| Wellbeing | about 36 % (twins, meta-analysis of twin and family studies, 95% CI 0.34-0.38) | 5 to 10 % (from genotyped unrelated people, as cited by Bartels 2015) | Low to moderate |
-| Extraversion | about 53 % (twins, NEO-PI-R twin study) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Wellbeing | about 36 % (twins and families, several studies pooled; most likely between 34 and 38 %) | 5 to 10 % (from genotyped unrelated people, as cited by Bartels 2015) | Low to moderate |
+| Extraversion | about 53 % (twins, one study using a standard personality questionnaire) | about 9.3 % (the 2026 study) | Moderate |
 | Loneliness | 37 to 55 % (twins, twin and family studies, as cited by Gao 2017) | 14 to 27 % (adults aged 50 and over) | Moderate |
-| Conscientiousness | about 44 % (twins, NEO-PI-R twin study) | not yet found | Moderate (genes overall; common spots not yet found) |
-| Openness | about 61 % (twins, NEO-PI-R twin study) | not yet found | High (genes overall; common spots not yet found) |
-| Agreeableness | about 41 % (twins, NEO-PI-R twin study) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Conscientiousness | about 44 % (twins, one study using a standard personality questionnaire) | about 7.1 % (the 2026 study) | Low to moderate |
+| Openness | about 61 % (twins, one study using a standard personality questionnaire) | about 7.4 % (the 2026 study) | Moderate |
+| Agreeableness | about 41 % (twins, one study using a standard personality questionnaire) | about 4.8 % (the 2026 study) | Low to moderate |
+
+## What changed in 3.2.14
+
+- **Nine spots now give a direction.** They had evidence letter U, because the table of their study had not been read. It has been
+  read since, so they have letter C and say which version went with higher or lower scores.
+- **Four of these nine quoted the neuroticism part of a table for a result about wellbeing.** They now quote the wellbeing part.
+- One spot, rs7554469, still has letter U.
+- No spot was added or removed.
+
+## What changed in 3.2.13
+
+- **A text now speaks of the same version as its headline.** In 151 rows the headline counted one version and the text the
+  other. Both were true, and now they agree.
+- **The three scores say how weak they are**: each ranks a pair of people only a little better than a coin toss.
+- **Four traits have a figure for common DNA spots**: extraversion, openness, conscientiousness and agreeableness, from
+  about 4.8 to 9.3 %.
+- Texts and study details are in plain words. They print no figure without a unit, and each section says that a single
+  spot makes only a tiny difference.
+- No spot was added or removed, and no result or direction changed.
 
 ## What changed in 3.2.12
 
@@ -75,8 +106,10 @@ section holds rows of more than one trait, its row names each.
   | Feelings of worry or anxiety | PGS001021 | 9,747 | 65,798 people of European ancestry |
   | Worrying too long after an embarrassment | PGS001022 | 7,714 | 64,908 people of European ancestry |
 
-  All three come from one study (Tanigawa 2022) and were built in people of European ancestry. Even with age and sex
-  added, they tell people who say yes to these questions from people who say no only a little better than a coin toss.
+  All three come from one study (Tanigawa 2022) and were built in people of European ancestry. On its own, each tells
+  people who say yes to these questions from people who say no barely better than a coin toss: of 100 pairs of one who says
+  yes and one who says no, the loneliness score ranks about 52 the right way and the two worry scores about 56 and 55, where
+  chance gives 50 (PGS Catalog, Europeans). With age and sex added the figures are 58, 62 and 60.
 - **The spot rs2146180 is now under Openness.** The entry for 3.2.8 said it had moved, but the results still showed it
   without a trait. It rests on one study of 1,089 women, and the same group did not find it again in 2,090 others.
 - Five spots that another of our modules also reports now name it. The other 1,567 spots, what they show and how strong
@@ -219,4 +252,4 @@ its text, and a commercial distribution has to answer for those lines.
 | `resolution.csv`, `literature.csv` | enricher-shaped and committed: coordinates and the citation checks travel with the module |
 | `licensing.csv` | the sources and the terms each was used under |
 
-Version 3.2.12 was enriched with just-dna-enricher 0.13.0, strict, as its own attestation records.
+`verification.json` names the enricher and its version, and what it checked for this version.

@@ -10,59 +10,66 @@ verdict_reason: >-
   (pmid-43218619#q1). Tier B: the All of Us cohort could not test this spot, so whether it holds outside the study
   that found it is unknown (Supplementary Data 3, pmid-43218619#q156; what the authors required of a replication is
   pmid-43218619#q3 and pmid-43218619#q4). No weight. Gene: CHEK2, the nearest label the paper gives, never a claim
-  about cause.
+  about cause. The row counts G, the less common version, where the table counts A: A is on about 97.9 % of
+  chromosomes in the study, so a row counting A gave nearly everyone its headline (review of 0.4.9, 2026-12-25). The
+  size is the table's turned over, 1/1.36 = 0.74, interval 0.68 to 0.79.
 tier:
   value: B
   cites:
   - pmid-43218619#q156
   - pmid-43218619#q155
 effect:
-  effect_allele: A
-  effect_size: 1.36
+  effect_allele: G
+  effect_size: 0.74
   effect_measure: OR
   effect_unit: >-
-    Odds ratio per copy of A, with a 95 per cent confidence interval of 1.27 to 1.46
+    Odds ratio per copy of G, with a 95 per cent confidence interval of 0.68 to 0.79
   effect_model: per_allele
-  direction: higher
+  direction: lower
+  oriented_from: A
   weight_scale: none
   cites:
   - pmid-43218619#q155
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'More patches: 2 A (1.36× odds/copy)'
+  phenotype: 'Sun patches: no copies of G'
   conclusion: >-
-    At this spot, in or beside the gene CHEK2, you carry two copies of A. The study measured actinic keratosis, the
-    rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which can turn into a
-    skin cancer. It compared 166,553 people who had the diagnosis against 1,179,021 who did not, all of European
-    ancestry. Each copy of A went with 1.36 times the odds, about 36.0% higher odds per copy. A is carried on about
-    97.9% of chromosomes in the study. Rough scaly patches from years of sun are common after middle age and most
-    never turn into anything, but a few become a skin cancer, so a patch that grows, bleeds or will not heal is
-    worth showing to a doctor. Covering up, shade and sunscreen are what change this risk, whatever your DNA says.
+    At this spot, in or beside the gene CHEK2, you carry two copies of A and none of the G version this result
+    counts. The study measured actinic keratosis, the rough scaly patches that years of sun leave on the face,
+    scalp, ears, forearms and hands, which can turn into a skin cancer. It compared 166,553 people who had the
+    diagnosis against 1,179,021 who did not, all of European ancestry. Each copy of G went with 0.74 times the odds,
+    about 26% lower odds per copy. G is carried on about 2.1% of chromosomes in the study, so most people carry two
+    copies of A, as you do. The separate group of people used for a repeat test could not test this spot, so it has
+    not been confirmed. Rough scaly patches from years of sun are common after middle age and most never turn into
+    anything, but a few become a skin cancer, so a patch that grows, bleeds or will not heal is worth showing to a
+    doctor. Covering up, shade and sunscreen are what change this risk, whatever your DNA says.
 - genotype: A/G
   state: neutral
-  phenotype: 'More patches: 1 A (1.36× odds/copy)'
+  phenotype: 'Fewer patches: 1 G (0.74× odds/copy)'
   conclusion: >-
     At this spot, in or beside the gene CHEK2, you carry one copy of A and one of G. The study measured actinic
     keratosis, the rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which
     can turn into a skin cancer. It compared 166,553 people who had the diagnosis against 1,179,021 who did not, all
-    of European ancestry. Each copy of A went with 1.36 times the odds, about 36.0% higher odds per copy. A is
-    carried on about 97.9% of chromosomes in the study. Rough scaly patches from years of sun are common after
-    middle age and most never turn into anything, but a few become a skin cancer, so a patch that grows, bleeds or
-    will not heal is worth showing to a doctor. Covering up, shade and sunscreen are what change this risk, whatever
-    your DNA says.
+    of European ancestry. Each copy of G went with 0.74 times the odds, about 26% lower odds per copy. G is carried
+    on about 2.1% of chromosomes in the study, so most people carry two copies of A, and one copy of G is uncommon.
+    The separate group of people used for a repeat test could not test this spot, so it has not been confirmed.
+    Rough scaly patches from years of sun are common after middle age and most never turn into anything, but a few
+    become a skin cancer, so a patch that grows, bleeds or will not heal is worth showing to a doctor. Covering up,
+    shade and sunscreen are what change this risk, whatever your DNA says.
 - genotype: G/G
   state: neutral
-  phenotype: 'Sun patches: no copies of A'
+  phenotype: 'Fewer patches: 2 G (0.74× odds/copy)'
   conclusion: >-
-    At this spot, in or beside the gene CHEK2, you carry two copies of G and none of the A version this study
-    measured. The study measured actinic keratosis, the rough scaly patches that years of sun leave on the face,
-    scalp, ears, forearms and hands, which can turn into a skin cancer. It compared 166,553 people who had the
-    diagnosis against 1,179,021 who did not, all of European ancestry. Each copy of A went with 1.36 times the odds,
-    about 36.0% higher odds per copy. A is carried on about 97.9% of chromosomes in the study, and you carry none of
-    it. Rough scaly patches from years of sun are common after middle age and most never turn into anything, but a
-    few become a skin cancer, so a patch that grows, bleeds or will not heal is worth showing to a doctor. Covering
-    up, shade and sunscreen are what change this risk, whatever your DNA says.
+    At this spot, in or beside the gene CHEK2, you carry two copies of G. The study measured actinic keratosis, the
+    rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which can turn into a
+    skin cancer. It compared 166,553 people who had the diagnosis against 1,179,021 who did not, all of European
+    ancestry. Each copy of G went with 0.74 times the odds, about 26% lower odds per copy. G is carried on about
+    2.1% of chromosomes in the study, so most people carry two copies of A, and two copies of G are rare. The
+    separate group of people used for a repeat test could not test this spot, so it has not been confirmed. Rough
+    scaly patches from years of sun are common after middle age and most never turn into anything, but a few become
+    a skin cancer, so a patch that grows, bleeds or will not heal is worth showing to a doctor. Covering up, shade
+    and sunscreen are what change this risk, whatever your DNA says.
 studies:
 - note: pmid-43218619
   quote: q155

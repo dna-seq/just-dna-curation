@@ -30,9 +30,9 @@ genotypes:
     an earlier study of about 453,000 people, the A version went with higher neuroticism scores than the T
     version, on average. The study reports the direction and how strong the statistical evidence is, not how
     large the difference is on a personality scale. The newest and largest study (about 1.1 million people)
-    does not list it among its lead variants. Personality is shaped far more by upbringing, life experience
-    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
-    diagnosis or a psychological assessment.
+    does not count this spot among its main findings. Personality is shaped far more by upbringing, life
+    experience and chance than by any single DNA spot, and this result says nothing useful about you on its
+    own. Not a diagnosis or a psychological assessment.
 - genotype: A/T
   state: neutral
   phenotype: "Higher neuroticism: 1 A"
@@ -42,10 +42,10 @@ genotypes:
     carry one copy of the version the study counted, whichever way your file is written. In an earlier study
     of about 453,000 people, each A copy went with higher neuroticism scores than a T copy, on average. The
     study reports the direction and how strong the statistical evidence is, not how large the difference is on
-    a personality scale. The newest and largest study (about 1.1 million people) does not list it among its
-    lead variants. Personality is shaped far more by upbringing, life experience and chance than by any single
-    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    a personality scale. The newest and largest study (about 1.1 million people) does not count this spot
+    among its main findings. Personality is shaped far more by upbringing, life experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 - genotype: T/T
   state: neutral
   phenotype: 'Neuroticism: cannot be matched'
@@ -56,9 +56,9 @@ genotypes:
     an earlier study of about 453,000 people, the T version went with lower neuroticism scores than the A
     version, on average. The study reports the direction and how strong the statistical evidence is, not how
     large the difference is on a personality scale. The newest and largest study (about 1.1 million people)
-    does not list it among its lead variants. Personality is shaped far more by upbringing, life experience
-    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
-    diagnosis or a psychological assessment.
+    does not count this spot among its main findings. Personality is shaped far more by upbringing, life
+    experience and chance than by any single DNA spot, and this result says nothing useful about you on its
+    own. Not a diagnosis or a psychological assessment.
 flags:
 - token: strand_unconfirmed
   cites:
@@ -88,7 +88,7 @@ studies:
   role: other
   trait: mood_instability
   population: >-
-    Ward 2017 GWAS of mood instability in UK Biobank, people of European ancestry
+    Ward 2017 genome-wide scan of mood instability in UK Biobank, people of European ancestry
   ancestry:
   - EUR
   p_value: 1.8 × 10−9

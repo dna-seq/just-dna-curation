@@ -27,7 +27,7 @@ genotypes:
 - genotype: A/A
   state: neutral
   phenotype: 'Good cholesterol: 0 C copies'
-  conclusion: At this spot near the CADPS gene you carry two copies of the A version. In the largest study of blood fats (Graham
+  conclusion: At this spot near the CADPS gene you carry two copies of the A version. In a large study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher HDL cholesterol,
     often called the "good" cholesterol (+0.0145 standard deviations per C copy). The C version was on about
     10 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
@@ -36,7 +36,7 @@ genotypes:
 - genotype: A/C
   state: neutral
   phenotype: 'More good cholesterol: 1 C'
-  conclusion: At this spot near the CADPS gene you carry one copy of the C version and one of the A version. In the largest
+  conclusion: At this spot near the CADPS gene you carry one copy of the C version and one of the A version. In a large
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went
     with higher HDL cholesterol, often called the "good" cholesterol (+0.0145 standard deviations per C copy).
     The C version was on about 10 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines
@@ -45,7 +45,7 @@ genotypes:
 - genotype: C/C
   state: neutral
   phenotype: 'More good cholesterol: 2 C'
-  conclusion: At this spot near the CADPS gene you carry two copies of the C version. In the largest study of blood fats (Graham
+  conclusion: At this spot near the CADPS gene you carry two copies of the C version. In a large study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher HDL cholesterol,
     often called the "good" cholesterol (+0.0145 standard deviations per C copy). The C version was on about
     10 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other

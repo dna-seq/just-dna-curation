@@ -4,6 +4,15 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **For 0.1.3, from the review of 0.1.2 (654980098):** study cells that still carry a statistician's words ("Fixed-effects
+  meta-analysis of 22 cohorts" in 15 grip rows, "(GCTA) … the p-value" in one, "give or take 0.013" and "untransformed column"
+  in 14). And the multisite-pain rows can now say how common each effect allele is, from the authors' deposited results
+  (`corpus/db-gla-researchdata-822.md`).
+- **Done 2026-12-25: the 81 unflagged mirror-letter spots are settled, each row saying what decided it.** At every one
+  the study's frequency for its letter and two European reference sets sit on the same side of one half, outside 0.4 to
+  0.6. The two multisite-pain spots had no usable frequency in the paper, whose MAF column is not the effect allele's
+  as its footnote claims; the authors' deposited file settled them. One migraine spot, rs111404218, has no European
+  reference and rests on TOPMed alone, which its row says. No flag changed, so no result a reader sees changed.
 - **The reader-text faults the substitute review found, 2026-12-23 (654293167).** A reviewer of the module seat's
   read both reports in a browser under D32 and found five faults that block and a list that should be fixed. Three
   of the five and the whole list are reader's words, so they are the curator's. Done in this pass: the p-value

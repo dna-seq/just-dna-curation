@@ -19,8 +19,8 @@ effect:
   effect_size: 0.1
   effect_measure: beta
   effect_unit: >-
-    A step in the usual spread between children, in how far the teeth have developed on an X-ray, for the effect
-    allele; the dosage model is not stated
+    steps in the usual spread between children, in how far the teeth have developed on an X-ray, for the
+    effect allele; the study does not say whether this is per copy
   effect_model: unknown
   oriented_from: T
   direction: higher
@@ -81,8 +81,8 @@ studies:
   effect_size: -0.1
   effect_measure: beta
   effect_unit: >-
-    A step in the usual spread between children, in how far the teeth have developed on an X-ray, for the effect
-    allele; the dosage model is not stated
+    steps in the usual spread between children, in how far the teeth have developed on an X-ray, for the
+    effect allele; the study does not say whether this is per copy
   study_design: gwas
   analysis_note: "linear regression on standardised residuals (mach2qtl); the Table"
   statistical_test: >-
@@ -105,12 +105,11 @@ studies:
   effect_size: -0.11
   effect_measure: beta
   effect_unit: >-
-    number of teeth in infants (ALSPAC at 15 months, NFBC1966 at 12 months), as published by Fatemifar 2013, for the
-    effect allele
+    number of teeth in infants (ALSPAC at 15 months, NFBC1966 at 12 months), for the effect allele
   study_design: gwas_meta_analysis
   analysis_note: "published number-of-teeth meta-analysis (Fatemifar 2013) as read in the Table; joint Fisher test with Generation R, Z -5.6, P 1.9 × 10−8"
   statistical_test: >-
-    Two studies combined: an earlier pooled study of the number of teeth (Fatemifar 2013) and the Generation R study
+    Two studies combined: an earlier pooled study of the number of teeth and the Generation R study
   sample_size: 12012
   sample_unit: individuals
   curator: claude-opus-5-5

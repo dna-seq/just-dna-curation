@@ -27,7 +27,7 @@ genotypes:
 - genotype: G/G
   state: neutral
   phenotype: 'Blood fat: 0 A copies'
-  conclusion: At this spot near the LPA gene you carry two copies of the G version. In the largest study of blood fats (Graham
+  conclusion: At this spot near the LPA gene you carry two copies of the G version. In a large study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with higher triglycerides, a
     blood fat (+0.0378 standard deviations per A copy). The same version went with lower HDL cholesterol (-0.0570).
     The A version was on about 10 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines
@@ -36,7 +36,7 @@ genotypes:
 - genotype: A/G
   state: risk
   phenotype: 'More blood fat: 1 A'
-  conclusion: At this spot near the LPA gene you carry one copy of the A version and one of the G version. In the largest
+  conclusion: At this spot near the LPA gene you carry one copy of the A version and one of the G version. In a large
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the A version went
     with higher triglycerides, a blood fat (+0.0378 standard deviations per A copy). The same version went with
     lower HDL cholesterol (-0.0570). The A version was on about 10 % of chromosomes in that study. One spot moves the level
@@ -45,7 +45,7 @@ genotypes:
 - genotype: A/A
   state: risk
   phenotype: 'More blood fat: 2 A'
-  conclusion: At this spot near the LPA gene you carry two copies of the A version. In the largest study of blood fats (Graham
+  conclusion: At this spot near the LPA gene you carry two copies of the A version. In a large study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with higher triglycerides, a
     blood fat (+0.0378 standard deviations per A copy). The same version went with lower HDL cholesterol (-0.0570).
     The A version was on about 10 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines

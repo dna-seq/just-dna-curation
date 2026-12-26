@@ -14,28 +14,40 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Endurance athletes: 2 C copies'
-  conclusion: 'At this spot near the PPARGC1A gene you carry two copies of the C version. This is PPARGC1A Gly482Ser; C gives
-    Gly. In a meta-analysis of 21 studies (5,795 athletes and 9,048 other people), people with two C copies were somewhat
-    commoner among White endurance athletes than among other people (1.19× the odds), and no different among Asian ones (0.92× the odds).
-    This is weak evidence: it compares athletes with other people, did not measure fitness, and does not hold across populations.
-    A 2026 review of 204 studies says such evidence is not enough to pick talent or plan training.'
+  phenotype: 'Endurance athletes: 2 C, weak evidence'
+  conclusion: >-
+    At this spot near the PPARGC1A gene you carry two copies of the C version. Papers call this spot PPARGC1A
+    Gly482Ser: the C version puts the building block glycine at place 482 of the protein, and the T version
+    puts serine there. A meta-analysis of 21 studies (5,795 athletes and 9,048 other people) compared people
+    with two C copies against everyone else, and you are in the first group. People with two C copies were
+    commoner among White endurance athletes than among other people (1.19× the odds), and no different among
+    Asian ones (0.92× the odds). This is weak evidence: it compares athletes with other people, did not
+    measure fitness, and does not hold across populations. A 2026 review of 204 studies says such evidence is
+    not enough to pick talent or plan training.
 - genotype: C/T
   state: neutral
-  phenotype: 'Endurance athletes: 1 C'
-  conclusion: 'At this spot near the PPARGC1A gene you carry one copy of the C version and one of the T version. This is PPARGC1A
-    Gly482Ser; C gives Gly. In a meta-analysis of 21 studies (5,795 athletes and 9,048 other people), people with two C copies
-    were somewhat commoner among White endurance athletes than among other people (1.19× the odds), and no different among Asian
-    ones (0.92× the odds). This is weak evidence: it compares athletes with other people, did not measure fitness, and does not hold
-    across populations. A 2026 review of 204 studies says such evidence is not enough to pick talent or plan training.'
+  phenotype: 'Endurance athletes: 1 C, weak evidence'
+  conclusion: >-
+    At this spot near the PPARGC1A gene you carry one copy of the C version and one of the T version. Papers
+    call this spot PPARGC1A Gly482Ser: the C version puts the building block glycine at place 482 of the
+    protein, and the T version puts serine there. A meta-analysis of 21 studies (5,795 athletes and 9,048
+    other people) compared people with two C copies against everyone else; with one C copy you are among
+    everyone else. People with two C copies were commoner among White endurance athletes than among other
+    people (1.19× the odds), and no different among Asian ones (0.92× the odds). This is weak evidence: it
+    compares athletes with other people, did not measure fitness, and does not hold across populations. A 2026
+    review of 204 studies says such evidence is not enough to pick talent or plan training.
 - genotype: T/T
   state: neutral
-  phenotype: 'Endurance athletes: 0 C copies'
-  conclusion: 'At this spot near the PPARGC1A gene you carry two copies of the T version. This is PPARGC1A Gly482Ser; C gives
-    Gly. In a meta-analysis of 21 studies (5,795 athletes and 9,048 other people), people with two C copies were somewhat
-    commoner among White endurance athletes than among other people (1.19× the odds), and no different among Asian ones (0.92× the odds).
-    This is weak evidence: it compares athletes with other people, did not measure fitness, and does not hold across populations.
-    A 2026 review of 204 studies says such evidence is not enough to pick talent or plan training.'
+  phenotype: 'Endurance athletes: 0 C, weak evidence'
+  conclusion: >-
+    At this spot near the PPARGC1A gene you carry two copies of the T version. Papers call this spot PPARGC1A
+    Gly482Ser: the C version puts the building block glycine at place 482 of the protein, and the T version
+    puts serine there. A meta-analysis of 21 studies (5,795 athletes and 9,048 other people) compared people
+    with two C copies against everyone else; with no C copy you are among everyone else. People with two C
+    copies were commoner among White endurance athletes than among other people (1.19× the odds), and no
+    different among Asian ones (0.92× the odds). This is weak evidence: it compares athletes with other
+    people, did not measure fitness, and does not hold across populations. A 2026 review of 204 studies says
+    such evidence is not enough to pick talent or plan training.
 flags:
 - token: weak_evidence
 studies:
@@ -51,10 +63,10 @@ studies:
   effect_allele: C
   effect_size: 1.19
   effect_measure: OR
-  effect_unit: odds ratio per person with two C copies (Gly/Gly), against everyone else
+  effect_unit: odds ratio per person with two C copies, against everyone else
   ci: 1.08–1.31
   study_design: meta_analysis
-  statistical_test: Gly/Gly frequency, endurance athletes against controls
+  statistical_test: How common two C copies are, in endurance athletes against other people
   curator: claude-opus-5-5
 - note: pmid-41574190
   quote: q3
@@ -69,10 +81,10 @@ studies:
   effect_allele: C
   effect_size: 0.92
   effect_measure: OR
-  effect_unit: odds ratio per person with two C copies (Gly/Gly), against everyone else
+  effect_unit: odds ratio per person with two C copies, against everyone else
   ci: 0.71–1.19
   study_design: meta_analysis
-  statistical_test: Gly/Gly frequency, endurance athletes against controls
+  statistical_test: How common two C copies are, in endurance athletes against other people
   curator: claude-opus-5-5
 - note: pmid-31938000
   quote: q1

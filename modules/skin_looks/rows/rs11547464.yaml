@@ -101,7 +101,7 @@ studies:
     chromosome 16 signals; log-additive model
   study_design: gwas
   statistical_test: >-
-    Serial conditioning on chromosome 16 (the selection evidence; chr16:89986091, GRCh37; 2.25E-308 is the paper's floor)
+    Tested with the stronger neighbouring spots on chromosome 16 held fixed, so that this spot stands on its own
   sample_size: 299651
   sample_unit: individuals
   curator: claude-opus-5-5

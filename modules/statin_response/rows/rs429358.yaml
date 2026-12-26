@@ -14,29 +14,30 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Smaller LDL fall: e4 type'
+  phenotype: 'Smaller cholesterol fall: carries C'
   conclusion: >-
-    You carry two copies of the C version at rs429358, in APOE, a gene for carrying cholesterol in the blood. Two copies
-    of C here means you are of the e4/e4 type, in all but one very rare combination that would show as a T at the other APOE
-    site, rs7412, which this report reads for you on its own row. In a meta-analysis of 52 studies, people of the e4 type
-    had a smaller fall in LDL cholesterol on a statin than people of the common e3 type. This is a research finding: no
-    guideline uses it, and the difference is small next to the dose and the statin chosen.
+    You carry two copies of the C version at rs429358, in APOE, a gene for carrying cholesterol in the blood.
+    Two copies of C here means you are of the e4/e4 type, in all but one very rare combination that would show
+    as a T at the other APOE site, rs7412, which this report reads for you on its own row. In a meta-analysis
+    of 52 studies, people of the e4 type had a smaller fall in LDL cholesterol (the "bad" cholesterol that
+    statins lower) on a statin than people of the common e3 type. This is a research finding: no guideline
+    uses it.
 - genotype: C/T
   state: neutral
-  phenotype: 'Smaller LDL fall: e4 type'
+  phenotype: 'Smaller cholesterol fall: carries C'
   conclusion: >-
-    You carry one copy of the C version at rs429358, in APOE, a gene for carrying cholesterol in the blood. One copy of C
-    here means you carry one e4, in all but one very rare combination that would show as a T at the other APOE site, rs7412,
-    which this report reads for you on its own row. In a meta-analysis of 52 studies, people of the e4 type had a smaller
-    fall in LDL cholesterol on a statin than people of the common e3 type. This is a research finding: no guideline uses it,
-    and the difference is small next to the dose and the statin chosen.
+    You carry one copy of the C version at rs429358, in APOE, a gene for carrying cholesterol in the blood.
+    One copy of C here means you carry one e4, in all but one very rare combination that would show as a T at
+    the other APOE site, rs7412, which this report reads for you on its own row. In a meta-analysis of 52
+    studies, people of the e4 type had a smaller fall in LDL cholesterol (the "bad" cholesterol that statins
+    lower) on a statin than people of the common e3 type. This is a research finding: no guideline uses it.
 - genotype: T/T
   state: neutral
-  phenotype: 'LDL fall: usual at this spot'
+  phenotype: 'Cholesterol fall: usual at this spot'
   conclusion: >-
-    Your result at rs429358 is T/T: no C at this site, so you carry no e4. Your APOE type is e3 or e2, which the other
-    APOE row in this report, for rs7412, tells apart. Neither of those goes with a smaller fall in LDL cholesterol on a
-    statin.
+    Your result at rs429358 is T/T: no C at this site, so you carry no e4. Your APOE type is e3 or e2, which
+    the other APOE row in this report, for rs7412, tells apart. Neither of those goes with a smaller fall in
+    LDL cholesterol (the "bad" cholesterol that statins lower) on a statin.
 studies:
 - note: pmid-41702864
   quote: q1

@@ -57,27 +57,28 @@ genotypes:
     diagnosis.
 - genotype: C/T
   state: risk
-  phenotype: 'Higher odds: 1 T, 1.08×/copy'
+  phenotype: 'Higher odds: 1 T (1.08× odds/copy)'
   conclusion: >-
     Well established, small effect (research grade): You carry one copy of the common T version and one of the
     less common C version at this spot near the CXCL12 gene. An estimated 25 in 100 people of European
     ancestry carry this combination. Each copy of T was linked to higher odds of coronary artery disease,
     about 8 % per copy in large studies, most of European ancestry. This module also reports the same signal
     through rs1746048, so the two are one finding, and a nearby signal, rs494207, that may partly overlap.
-    Here you are compared with people who carry C/C; that row is compared with its most common combination, so
-    the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking and
-    diabetes matter far more. This is not a diagnosis.
+    Here you are compared with people who carry C/C, while the result for that other spot is compared with the
+    most common combination there, so the two results can point different ways for the same person. Blood
+    pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 - genotype: T/T
   state: risk
-  phenotype: 'Higher odds: 2 T, 1.08×/copy'
+  phenotype: 'Higher odds: 2 T (1.08× odds/copy)'
   conclusion: >-
     Well established, small effect (research grade): You carry two copies of the common T version at this spot
     near the CXCL12 gene. An estimated 73 in 100 people of European ancestry carry this combination. Each copy
     of T was linked to higher odds of coronary artery disease, about 8 % per copy in large studies, most of
     European ancestry. This module also reports the same signal through rs1746048, so the two are one finding,
-    and a nearby signal, rs494207, that may partly overlap. Here you are compared with people who carry C/C;
-    that row is compared with its most common combination, so the two lines can point different ways for the
-    same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    and a nearby signal, rs494207, that may partly overlap. Here you are compared with people who carry C/C,
+    while the result for that other spot is compared with the most common combination there, so the two
+    results can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes
+    matter far more. This is not a diagnosis.
 flags:
 - token: locus_overlap:rs494207
   cites:
@@ -106,7 +107,7 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Supplementary Table 2, additive, per effect allele, for the published SNP"
   statistical_test: >-
-    Additive, per effect allele, for the published SNP
+    Each copy of the effect allele counted alike, at the spot as published
   curator: claude-opus-5-5
 - note: pmid-23202125
   quote: q12
@@ -124,8 +125,9 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Table 1, combined P by Fisher's method (q10), so no OR is paired with it; printed combined OR 1.07, stage 2 OR 1.06, P 7.13e-5; the paper's A, printed on the other strand, is the forward T"
   statistical_test: >-
-    Combined P by Fisher's method (q10), so no OR is paired with it; printed combined OR 1.07, stage 2 OR 1.06, P
-    7.13e-5; the paper's A, printed on the other strand, is the forward T
+    The two stages were combined on their strength of evidence, not their sizes, so no combined odds ratio
+    goes with the result. The paper prints a combined odds ratio of 1.07, and 1.06 for stage 2; the paper's A,
+    printed on the other strand, is T as genome files write it
   curator: claude-opus-5-5
 - note: pmid-21378990
   quote: q10
@@ -191,7 +193,8 @@ studies:
   study_design: case_control
   analysis_note: "Table 2, pooled, CAD, per risk allele T (alleles T/C, C the minor); MI OR 1.15 (1.07 to 1.24)"
   statistical_test: >-
-    Pooled, CAD, per risk allele T (alleles T/C, C the minor); MI OR 1.15 (1.07 to 1.24)
+    Pooled, coronary artery disease, per copy of the paper's risk version T (versions T and C, C the rarer);
+    for heart attack the odds ratio is 1.15 (range 1.07 to 1.24)
   sample_size: 22755
   sample_unit: individuals
   n_cases: 11550
@@ -210,7 +213,8 @@ studies:
   effect_measure: HR
   study_design: cohort
   statistical_test: >-
-    Cox, additive, adjusted for age and sex; the abstract names no allele
+    People followed over time, each copy counted alike, adjusted for age and sex; the paper's summary names no
+    version
   n_cases: 1362
   curator: claude-opus-5-5
 - note: pmid-17634449
@@ -249,7 +253,8 @@ studies:
   study_design: cohort
   analysis_note: "Table 3, Cox, coded allele A, printed on the other strand: the forward T (coded-allele frequency 0.86)"
   statistical_test: >-
-    Cox, coded allele A, printed on the other strand: the forward T (coded-allele frequency 0.86)
+    People followed over time; the version counted is A, printed on the other strand: T as genome files write
+    it (its frequency 0.86)
   sample_size: 15591
   sample_unit: individuals
   n_cases: 5117

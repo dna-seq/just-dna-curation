@@ -47,7 +47,7 @@ studies:
     quote: q3
     role: other
     population: >-
-      KoGES_HEXA City Cohort, Korean adults with hypertension (CAD analysis)
+      KoGES_HEXA City Cohort, Korean adults with high blood pressure (the coronary artery disease analysis)
     ancestry: [EAS]
     p_value: "9.612e-06"
     p_value_num: 9.612e-6

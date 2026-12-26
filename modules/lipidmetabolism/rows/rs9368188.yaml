@@ -26,7 +26,7 @@ genotypes:
 - genotype: A/A
   state: neutral
   phenotype: 'Bad cholesterol: 0 G copies'
-  conclusion: At this spot near the E2F3 gene you carry two copies of the A version. In the largest study of blood fats (Graham
+  conclusion: At this spot near the E2F3 gene you carry two copies of the A version. In a large study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher LDL cholesterol,
     the "bad" cholesterol (+0.0093 standard deviations per G copy). The G version was on about 67 % of chromosomes
     in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.
@@ -34,7 +34,7 @@ genotypes:
 - genotype: A/G
   state: risk
   phenotype: 'More bad cholesterol: 1 G'
-  conclusion: At this spot near the E2F3 gene you carry one copy of the G version and one of the A version. In the largest
+  conclusion: At this spot near the E2F3 gene you carry one copy of the G version and one of the A version. In a large
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went
     with higher LDL cholesterol, the "bad" cholesterol (+0.0093 standard deviations per G copy). The G version
     was on about 67 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the
@@ -43,7 +43,7 @@ genotypes:
 - genotype: G/G
   state: risk
   phenotype: 'More bad cholesterol: 2 G'
-  conclusion: At this spot near the E2F3 gene you carry two copies of the G version. In the largest study of blood fats (Graham
+  conclusion: At this spot near the E2F3 gene you carry two copies of the G version. In a large study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher LDL cholesterol,
     the "bad" cholesterol (+0.0093 standard deviations per G copy). The G version was on about 67 % of chromosomes
     in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.

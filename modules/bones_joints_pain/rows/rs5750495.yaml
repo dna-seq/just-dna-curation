@@ -10,7 +10,10 @@ verdict_reason: >-
   with the lowest P across the three outcomes this module reports. Tier B: this meta-analysis has no replication
   sample, and the earlier osteoarthritis scans that reported many of these loci are inside it, so nothing here is
   replicated independently (pmid-40205036#q12). No weight. Gene: the nearest one Ensembl names, about 7 kb away, a
-  label and not a claim about cause.
+  label and not a claim about cause. A and T mirror each other on the two strands of DNA. The study gives A a
+  frequency of 0.6703; Ensembl gives the same letter 0.656 in 1000 Genomes Europeans and 0.678 in gnomAD's
+  non-Finnish Europeans. All are on the same side of one half and outside 0.4 to 0.6, so the study's letter is the
+  genome's and the row carries no strand_unconfirmed (checked 2026-12-25).
 tier:
   value: B
   cites:

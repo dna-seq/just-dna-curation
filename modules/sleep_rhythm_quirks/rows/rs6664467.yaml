@@ -4,61 +4,69 @@ group: insomnia_lead
 trait: insomnia
 verdict: added
 verdict_reason: >-
-  Not in any earlier version: a genome-wide significant lead of Lane 2019 for insomnia symptoms (Supplementary Table 2,
-  pmid-30804566#q163; its smallest P 4.50x10-8 in the frequent insomnia symptoms UK Biobank GWAS), added by the module's
-  build (REQUIREMENTS, seed list). Not replicated at P < 0.05 in the paper's own independent cohorts: HUNT (pmid-30804566#q164:
-  OR 1.0, P 0.989, no direction at the printed precision); Partners Biobank (pmid-30804566#q165: OR 0.95, P 0.251, the opposite
-  direction). Tier B, no weight (scale none).
+  Not in any earlier version: a genome-wide significant lead of Lane 2019 for insomnia symptoms (Supplementary Table
+  2, pmid-30804566#q163; its smallest P 4.50x10-8 in the frequent insomnia symptoms UK Biobank GWAS), added by the
+  module's build (REQUIREMENTS, seed list). Not replicated at P < 0.05 in the paper's own independent cohorts: HUNT
+  (pmid-30804566#q164: OR 1.0, P 0.989, no direction at the printed precision); Partners Biobank
+  (pmid-30804566#q165: OR 0.95, P 0.251, the opposite direction). Tier B, no weight (scale none). The row counts A,
+  the less common version, where the study counts G: G is on about 88 % of European chromosomes in the 1000 Genomes
+  (Ensembl), so a row counting G gave nearly everyone its headline (review of 1.0.14, 2026-12-25). The size is the
+  study's turned over, 1/1.05 = 0.95.
 tier:
   value: B
   cites:
   - pmid-30804566#q163
 effect:
-  effect_allele: G
-  effect_size: 1.05
+  effect_allele: A
+  effect_size: 0.95
   effect_measure: OR
   effect_model: unknown
-  direction: higher
+  direction: lower
+  oriented_from: G
   weight_scale: none
   cites:
   - pmid-30804566#q163
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Insomnia: 0 G copies"
+  phenotype: "Insomnia: 2 A (0.95× odds)"
   conclusion: >-
-    At this spot near the OAZ3 gene you carry two copies of the A version. In a study of about 238,000 people, the G
-    version went with higher odds of frequent insomnia symptoms than the A version (1.05 times the odds; the paper
-    does not say how it depends on the number of copies, and we could not verify that). The strength of the result
-    was measured in the study's main analysis, and the multiple of the odds comes from a separate one that used
-    unrelated participants only. The A version is the less common one (on about 14 % of chromosomes in the UK
-    Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings than by any single
-    DNA spot, and this result says nothing useful about your sleep on its own. Not a diagnosis: persistent trouble
-    sleeping is for a doctor to assess.
+    At this spot near the OAZ3 gene you carry two copies of the A version. In a study of about 238,000 people,
+    the A version went with lower odds of frequent insomnia symptoms than the G version (0.95 times the odds,
+    the study's figure for G turned over; the paper does not say how it depends on the number of copies, and
+    we could not verify that). The strength of the result was measured in the study's main analysis, and the
+    multiple of the odds comes from a separate one that used unrelated participants only. The A version is the
+    less common one (on about 14 % of chromosomes in the UK Biobank participants). Most people carry two
+    copies of G, so two copies of A are uncommon. Sleep is shaped far more by habits, stress, health and
+    surroundings than by any single DNA spot, and this result says nothing useful about your sleep on its own.
+    Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: A/G
   state: neutral
-  phenotype: "Insomnia: 1 G (1.05× odds)"
+  phenotype: "Insomnia: 1 A (0.95× odds)"
   conclusion: >-
-    At this spot near the OAZ3 gene you carry one copy of the G version and one of the A version. In a study of
-    about 238,000 people, the G version went with higher odds of frequent insomnia symptoms than the A version (1.05
-    times the odds; the paper does not say how it depends on the number of copies, and we could not verify that).
-    The strength of the result was measured in the study's main analysis, and the multiple of the odds comes from a
-    separate one that used unrelated participants only. The A version is the less common one (on about 14 % of
-    chromosomes in the UK Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings
-    than by any single DNA spot, and this result says nothing useful about your sleep on its own. Not a diagnosis:
-    persistent trouble sleeping is for a doctor to assess.
+    At this spot near the OAZ3 gene you carry one copy of the G version and one of the A version. In a study
+    of about 238,000 people, the A version went with lower odds of frequent insomnia symptoms than the G
+    version (0.95 times the odds, the study's figure for G turned over; the paper does not say how it depends
+    on the number of copies, and we could not verify that). The strength of the result was measured in the
+    study's main analysis, and the multiple of the odds comes from a separate one that used unrelated
+    participants only. The A version is the less common one (on about 14 % of chromosomes in the UK Biobank
+    participants). Most people carry two copies of G, so one copy of A is less common. Sleep is shaped far
+    more by habits, stress, health and surroundings than by any single DNA spot, and this result says nothing
+    useful about your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to
+    assess.
 - genotype: G/G
   state: neutral
-  phenotype: "Insomnia: 2 G (1.05× odds)"
+  phenotype: "Insomnia: 0 A copies"
   conclusion: >-
-    At this spot near the OAZ3 gene you carry two copies of the G version. In a study of about 238,000 people, the G
-    version went with higher odds of frequent insomnia symptoms than the A version (1.05 times the odds; the paper
-    does not say how it depends on the number of copies, and we could not verify that). The strength of the result
-    was measured in the study's main analysis, and the multiple of the odds comes from a separate one that used
-    unrelated participants only. The A version is the less common one (on about 14 % of chromosomes in the UK
-    Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings than by any single
-    DNA spot, and this result says nothing useful about your sleep on its own. Not a diagnosis: persistent trouble
-    sleeping is for a doctor to assess.
+    At this spot near the OAZ3 gene you carry two copies of the G version. In a study of about 238,000 people,
+    the A version went with lower odds of frequent insomnia symptoms than the G version (0.95 times the odds,
+    the study's figure for G turned over; the paper does not say how it depends on the number of copies, and
+    we could not verify that). The strength of the result was measured in the study's main analysis, and the
+    multiple of the odds comes from a separate one that used unrelated participants only. The A version is the
+    less common one (on about 14 % of chromosomes in the UK Biobank participants). Most people carry two
+    copies of G, as you do. Sleep is shaped far more by habits, stress, health and surroundings than by any
+    single DNA spot, and this result says nothing useful about your sleep on its own. Not a diagnosis:
+    persistent trouble sleeping is for a doctor to assess.
 studies:
 - note: pmid-30804566
   quote: q163

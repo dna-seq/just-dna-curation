@@ -4,10 +4,11 @@ group: hernia_lead
 trait: inguinal_hernia
 verdict: added
 verdict_reason: >-
-  A lead of Fadista 2022 for inguinal hernia, Supplementary Data 3, meta ING all (pmid-35680855#q38): Allele1 A against G,
-  frequency 0.894, Effect 0.0784 (log odds), P 1.252e-10 (UK Biobank with four follow-up groups); OR exp(0.0784) = 1.082;
-  written here for the less common G, 0.92. UK Biobank alone: p 1.73e-07; follow-up groups combined: P 0.0001614: tier B.
-  No weight. Gene: the nearest protein-coding gene in Ensembl GRCh37, a label.
+  A lead of Fadista 2022 for inguinal hernia, Supplementary Data 3, meta ING all (pmid-35680855#q38): Allele1 A
+  against G, frequency 0.894, Effect 0.0784 (log odds), P 1.252e-10 (UK Biobank with four follow-up groups, one of
+  them without a result here); OR exp(0.0784) = 1.082; written here for the less common G, 0.92. UK Biobank alone: p
+  1.73e-07; follow-up groups combined: P 0.0001614: tier B. No weight. Gene: the nearest protein-coding gene in
+  Ensembl GRCh37, a label.
 tier:
   value: B
   cites:
@@ -17,7 +18,7 @@ effect:
   effect_size: 0.92
   effect_measure: OR
   effect_unit: >-
-    odds ratio of inguinal hernia for the effect allele; the dosage model is not stated
+    odds ratio of inguinal hernia for the effect allele; the study does not say whether this is per copy
   effect_model: unknown
   oriented_from: A
   direction: lower
@@ -35,9 +36,9 @@ genotypes:
     Denmark with almost 24,000 more people with inguinal hernia, all of European ancestry, the G version went
     with 0.92 times the odds of inguinal hernia against the A version; above 1 means higher odds, below 1
     lower. The study does not state how two copies compare with one. It has not been confirmed in a separate
-    group of people, so it is less certain. The G version is the less common one, on about 11 % of chromosomes
-    in these groups. Age, sex, heavy lifting and other factors matter far more than one spot. This is not a
-    diagnosis.
+    group of people, so it is less certain. One of the four other groups had no result for this spot. The G
+    version is the less common one, on about 11 % of chromosomes in these groups. Age, sex, heavy lifting and
+    other factors matter far more than one spot. This is not a diagnosis.
 - genotype: A/G
   state: neutral
   phenotype: 'Lower hernia odds: 1 G (×0.92)'
@@ -48,9 +49,9 @@ genotypes:
     Finland, Estonia and Denmark with almost 24,000 more people with inguinal hernia, all of European
     ancestry, the G version went with 0.92 times the odds of inguinal hernia against the A version; above 1
     means higher odds, below 1 lower. The study does not state how two copies compare with one. It has not
-    been confirmed in a separate group of people, so it is less certain. The G version is the less common one,
-    on about 11 % of chromosomes in these groups. Age, sex, heavy lifting and other factors matter far more
-    than one spot. This is not a diagnosis.
+    been confirmed in a separate group of people, so it is less certain. One of the four other groups had no
+    result for this spot. The G version is the less common one, on about 11 % of chromosomes in these groups.
+    Age, sex, heavy lifting and other factors matter far more than one spot. This is not a diagnosis.
 - genotype: A/A
   state: neutral
   phenotype: 'Hernia odds: 0 G copies'
@@ -61,9 +62,9 @@ genotypes:
     Denmark with almost 24,000 more people with inguinal hernia, all of European ancestry, the G version went
     with 0.92 times the odds of inguinal hernia against the A version; above 1 means higher odds, below 1
     lower. The study does not state how two copies compare with one. It has not been confirmed in a separate
-    group of people, so it is less certain. The G version is the less common one, on about 11 % of chromosomes
-    in these groups. Age, sex, heavy lifting and other factors matter far more than one spot. This is not a
-    diagnosis.
+    group of people, so it is less certain. One of the four other groups had no result for this spot. The G
+    version is the less common one, on about 11 % of chromosomes in these groups. Age, sex, heavy lifting and
+    other factors matter far more than one spot. This is not a diagnosis.
 studies:
 - note: pmid-35680855
   quote: q38
@@ -80,7 +81,7 @@ studies:
   effect_size: 1.082
   effect_measure: OR
   effect_unit: >-
-    odds ratio of inguinal hernia for the effect allele; the dosage model is not stated
+    odds ratio of inguinal hernia for the effect allele; the study does not say whether this is per copy
   study_design: gwas_meta_analysis
   analysis_note: "SAIGE in each group and a METAL meta-analysis across the five of them; Supplementary Data 3, sheet 'meta ING all', the meta-analysis columns, which are where this row's effect and p-value both come from"
   statistical_test: >-

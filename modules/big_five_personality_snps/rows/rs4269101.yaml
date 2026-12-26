@@ -4,58 +4,61 @@ group: wellbeing_affective_legacy
 trait: wellbeing
 verdict: re-tiered
 verdict_reason: >-
-  The seed (2.1.2) carried this variant from the GWAS Catalog (GCST90128421, Kim 2022) with no tier; the Catalog record (db-gwas-catalog-2026-12-08#q9)
-  is cited for that provenance. The study's own table could not be reached (Kim 2022 cross-ancestry loci table: the main text
-  is cached as the abstract only (no PMC copy); its Supplementary Tables 1-18 list the European loci, not these), so its result,
-  allele and direction are unverified: tier U (REQUIREMENTS; model-reviewer 649641312), no effect, no direction, the same
-  text for every genotype. Not D: an unreachable table is
-  unknown, not a lack of support. The pair is G/T, corrected 2026-12-16 from the seed's A/T (the module seat, 47f03588): 1000
-  Genomes Europeans carry G (0.69) and T (0.31) and no A, and the Catalog's effect allele T has frequency 0.325
-  (db-gwas-catalog-2026-12-08#q9), so the A/T row gave most readers no result. No strand question is left for G/T.
-previous_tier: none
+  The seed (2.1.2) carried this variant from the GWAS Catalog (GCST90128421, Kim 2022) with no tier; the Catalog
+  record (db-gwas-catalog-2026-12-08#q9) is kept for that provenance. Kim 2022's Table 2, the loci of the
+  meta-analysis pooling its Korean and European samples, prints it (pmid-35589828#q8): A1 T, A2 G, frequency 0.325,
+  beta 0.014 on the well-being score, P 7.98e-10, N 468561. It is not a lead variant of Schwaba 2026 nor listed among
+  a lead's independent significant SNPs (Supplementary Tables 6 to 10). Tier C (REQUIREMENTS: genome-wide significant
+  in its own earlier GWAS for a related affective trait), no weight; it was tier U while the table could not be
+  reached, and stayed there by oversight after the table was read on 2026-12-23. The pair is G/T, corrected 2026-12-16
+  from the seed's A/T (the module seat, 47f03588): 1000 Genomes Europeans carry G (0.69) and T (0.31) and no A, and
+  the Catalog's effect allele T has frequency 0.325 (db-gwas-catalog-2026-12-08#q9), so the A/T row gave most readers
+  no result. No strand question is left for G/T.
+previous_tier: U
 tier:
-  value: U
+  value: C
   cites:
-  - db-gwas-catalog-2026-12-08#q9
+  - pmid-35589828#q8
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: "Wellbeing: source table unverified"
+  phenotype: "Wellbeing: 0 T copies"
   conclusion: >-
-    At this spot near the SATB1-AS1 gene you carry two copies of the G version. Source table unverified: the GWAS
-    Catalog records an earlier study of wellbeing (Kim 2022, about 674,000 people of Korean and European ancestry) as
-    reporting this spot, but we could not reach the study's own table to check its result, so no direction is given
-    here. The newest and largest personality study (about 1.1 million people) does not list it among its lead variants.
-    Mood and wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA spot, and
-    this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the SATB1-AS1 gene you carry two copies of the G version. In an earlier study of about
+    469,000 people of Korean and European ancestry, the G version went with lower subjective wellbeing scores
+    than the T version, on average. In that study the T version made up about 33 % of the versions at this
+    spot and the G version the rest. The newest and largest personality study (about 1.1 million people) does
+    not count this spot among its main findings. Mood and wellbeing are shaped far more by life circumstances,
+    experience and chance than by any single DNA spot, and this result says nothing useful about you on its
+    own. Not a diagnosis or a psychological assessment.
 - genotype: G/T
   state: neutral
-  phenotype: "Wellbeing: source table unverified"
+  phenotype: "Higher wellbeing: 1 T"
   conclusion: >-
-    At this spot near the SATB1-AS1 gene you carry one copy of the G version and one of the T version. Source table
-    unverified: the GWAS Catalog records an earlier study of wellbeing (Kim 2022, about 674,000 people of Korean and
-    European ancestry) as reporting this spot, but we could not reach the study's own table to check its result, so no
-    direction is given here. The newest and largest personality study (about 1.1 million people) does not list it among
-    its lead variants. Mood and wellbeing are shaped far more by life circumstances, experience and chance than by any
-    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    At this spot near the SATB1-AS1 gene you carry one copy of the T version and one of the G version. In an
+    earlier study of about 469,000 people of Korean and European ancestry, each T copy went with higher
+    subjective wellbeing scores than a G copy, on average. In that study the T version made up about 33 % of
+    the versions at this spot and the G version the rest. The newest and largest personality study (about 1.1
+    million people) does not count this spot among its main findings. Mood and wellbeing are shaped far more
+    by life circumstances, experience and chance than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: "Wellbeing: source table unverified"
+  phenotype: "Higher wellbeing: 2 T"
   conclusion: >-
-    At this spot near the SATB1-AS1 gene you carry two copies of the T version. Source table unverified: the GWAS
-    Catalog records an earlier study of wellbeing (Kim 2022, about 674,000 people of Korean and European ancestry) as
-    reporting this spot, but we could not reach the study's own table to check its result, so no direction is given
-    here. The newest and largest personality study (about 1.1 million people) does not list it among its lead variants.
-    Mood and wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA spot, and
-    this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the SATB1-AS1 gene you carry two copies of the T version. In an earlier study of about
+    469,000 people of Korean and European ancestry, the T version went with higher subjective wellbeing scores
+    than the G version, on average. In that study the T version made up about 33 % of the versions at this
+    spot and the G version the rest. The newest and largest personality study (about 1.1 million people) does
+    not count this spot among its main findings. Mood and wellbeing are shaped far more by life circumstances,
+    experience and chance than by any single DNA spot, and this result says nothing useful about you on its
+    own. Not a diagnosis or a psychological assessment.
 flags:
 - token: legacy_affective
-- token: source_table_missing:kim2022_crossancestry_table
 studies:
 - note: pmid-35589828
   quote: q8
-  role: other
+  role: anchor
   trait: wellbeing
   population: >-
     Kim 2022 meta-analysis combining the Korean and European samples
@@ -67,9 +70,10 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  analysis_note: "inverse-variance meta-analysis, Table 2, row All; beta 0.014 for T on the well-being score"
+  analysis_note: "inverse-variance meta-analysis, Table 2, row All; beta 0.014 for T (A1/A2 T/G), A1 frequency 0.325"
   statistical_test: >-
-    Every group pooled for the wellbeing score, each weighted by how precise its estimate was
+    Every group pooled for the wellbeing score, each weighted by how precise its estimate was; the figure is
+    for the T version (the other is G), which is on about 32.5 % of chromosomes there
   sample_size: 468561
   sample_unit: individuals
   curator: claude-opus-5

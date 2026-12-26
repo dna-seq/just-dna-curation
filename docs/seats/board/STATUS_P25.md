@@ -1,11 +1,9 @@
-🔴 **#25 Genes and medicines — production gives most carriers of the common clopidogrel gene version no result**
+✅ **#25 Medicines — 0.1.3 in production since 25 Dec**
 
-🚑 **What is wrong.** CYP2C19 `*2` is the common version that stops clopidogrel working properly. Production 0.1.2 cannot name it in the spelling almost everyone carries. The report tells those readers that the module does not list their combination, and shows no clopidogrel advice. It never states a wrong result; it withholds one. The fault is described in [issue 52](https://github.com/dna-seq/just-dna-lite/issues/52).
-
-📦 **0.1.3 repairs it** and is [on the test registry](https://module-polygon.just-dna.life/ui/#/m/test-just-dna-curation/drug_response). It also adds the `*38` version. The module seat ran it through just-dna-lite's own caller on 18 made-up cases, and each gave the result of the prescribing guideline. It has not been reviewed on a report page yet.
+🚀 [The module in the catalog](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/drug_response). People with the common CYP2C19 `*2` version, which stops clopidogrel working properly, now get a result; 0.1.2 told most of them that it did not list their combination. It also adds the `*38` version.
 
 📊 **Coverage:** one medicine and one gene, clopidogrel and CYP2C19, in 21 pairs of gene versions over three treatment settings.
 
-📄 **Assess, you and Livia:** [both reports for 0.1.0, 20 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653190766). The cohort page of 0.1.3 is asked for.
+📄 **Assess, you and Livia:** [both reports for 0.1.0, 20 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653190766). The cohort page of 0.1.3 passed its second review today: each result that rests partly on assumed places now says so.
 
-➡️ **Next:** the page is made and reviewed. Then it needs the same step from you as bones, joints and pain (#7), on [your desk](https://github.com/longevity-genie/desk/issues/251).
+➡️ **Next:** more medicines and genes, as the curator's panel work lands.

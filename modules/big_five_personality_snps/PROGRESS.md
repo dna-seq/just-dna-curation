@@ -4,6 +4,25 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **The page review of 3.2.12 (cohort page 57eb744), the curator's points, done 2026-12-25** by
+  `curator-scripts/big_five_review/review_3_2_12.py`. No result, tier, letter or figure changed; 1,566 rows changed in
+  their words. In 151 rows the one-copy text now counts the version its headline counts. The texts no longer print a
+  coefficient: they give the direction and say that the study's scale has no stated unit, and the figure stays in the
+  effect entry and the study line. "Slightly" is gone as a grade of an effect, and "lead variants" reads "main
+  findings". 793 population cells and 57 analysis cells are in a reader's words, with no P value, tool or cohort code.
+  Four heritability figures from common spots are in `vocab.yaml`, one per trait from the anchor's Table 1.
+  **Left as they are, with the reason:** rs2146180 stays tier C, because REQUIREMENTS defines C as significant in the
+  row's own earlier study, which it was, and the failed repeat is said in its headline and text; a lower tier would
+  need the tier's definition changed, which is the person's file. The section intros do not say how small the effects
+  are; they are the README's.
+  **Found on the way and done the same evening** (`big_five_review/tieru_write.py`): nine rows still read "source table
+  unverified" at tier U though their tables were read on 2026-12-23. They are tier C now, each with a direction:
+  six on Turley 2018, two on Kim 2022, one on Wendt 2023 (men). **Four of the Turley rows had quoted the wrong panel**
+  of its Table 14, the neuroticism lines of rows that are about well-being; they quote the well-being lines now
+  (new quotes in the article's note). rs149866169's mirror-letter flag is lifted on frequency. Three rows gained the
+  anchor lead whose signal they sit in. Only rs7554469 (Okbay 2016, table never reached) stays tier U.
+  **Not in the changelog:** that file held another seat's uncommitted lines when this was committed.
+
 - **The seed's unchecked catalogue records, 2026-12-23: 48 of 54 are now checked, 6 are left.** Each of these
   entries came from the 2.1.2 seed as a GWAS Catalog record and was marked `quote_absent: unchecked`, because the
   per-variant results sit in supplementary tables that no route served when the rows were written. Every one

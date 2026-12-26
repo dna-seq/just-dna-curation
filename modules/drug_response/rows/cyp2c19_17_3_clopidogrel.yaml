@@ -48,7 +48,7 @@ contexts:
     own — the 2022 CPIC guideline advises the prescriber against the ordinary 75 mg dose where that is possible,
     and names prasugrel and ticagrelor at their usual doses as alternatives where they are clinically suitable and
     nothing rules them out — prasugrel is not an option for someone who has had a stroke or mini-stroke. It calls
-    this advice strong, raised from moderate in this version on the weight of outcome evidence. This result alone
+    this advice strong, raised from moderate in the guideline's 2022 update on the weight of outcome evidence. This result alone
     does not justify a higher dose. Discuss any change with your prescriber. This is worth raising with whoever
     prescribes it, before a procedure rather than after. This test reads only a few places in the gene and can
     tell apart six versions of CYP2C19; others exist that it cannot see. Any change to what you take is your
@@ -121,7 +121,7 @@ studies:
   study_design: clinical_guideline
   analysis_note: "CPIC's statement that the data are insufficient to recommend for this phenotype in this indication, 2022 update"
   statistical_test: >-
-    The prescribing guideline's statement that there insufficient to recommend for this phenotype in this
+    The prescribing guideline's statement that the data are insufficient to recommend for this phenotype in this
     indication, 2022 update
   curator: claude-opus-5
 - note: pmid-35034351

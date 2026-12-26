@@ -102,3 +102,9 @@ The curator's order of work for this module, and why that order.
 - 2026-12-25, the review of 0.3.6 (the curator's gut/review_0_3_6.py): Miao 2022 names BOLT-LMM and no dosage model, so its unit says so and
   claims nothing per copy. rs11601860, rs12419634 and rs2912053 carry strand_unconfirmed: gnomAD's European frequency is 0.48, 0.41 and 0.40
   where 1000 Genomes has 0.37, 0.38 and 0.38, and the 0.4 to 0.6 rule is read on either.
+- 2026-12-25, the review of 0.3.7 (the curator's gut_review/review_0_3_7.py): the 83 study lines on liver fat estimated from blood
+  tests say what the model was run on, a score's class and no diagnosis. The 37 diverticular study lines with 651,548 people name UK
+  Biobank and FinnGen alone, 70,712 with the disease and 580,836 without (Table S6 prints two directions there; the counts are
+  pmid-37492107#q3's, and they sum to the table's figure). rs2186797 no longer counts agreeing groups: its line's signs contradict its
+  own odds ratio. The 19 hernia rows where a follow-up group printed no result say so. Gallstone headlines say "/copy". Units say
+  "the study does not say whether this is per copy" and "steps in the usual spread". Vocabulary notes in plain words.

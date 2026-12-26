@@ -13,7 +13,10 @@ verdict_reason: >-
   cases and 909,847 controls (pmid-39934103#q8), where C carries odds ratio 1.03 at P = 1.2e-07
   (pmid-39934103#q160) — the same allele and the same direction as here, and at the stricter threshold of 0.000556
   that allows for all 85 variants tested (pmid-39934103#q6). No weight. Gene: SOX5, the gene the variant sits in
-  or beside, as Ensembl names it, a label and not a claim about cause.
+  or beside, as Ensembl names it, a label and not a claim about cause. C and G mirror each other on the two
+  strands of DNA. The study gives C a frequency of 0.265; Ensembl gives the same letter 0.240 in 1000 Genomes
+  Europeans and 0.238 in gnomAD's non-Finnish Europeans. All are on the same side of one half and outside 0.4 to
+  0.6, so the study's letter is the genome's and the row carries no strand_unconfirmed (checked 2026-12-25).
 tier:
   value: A
   cites:

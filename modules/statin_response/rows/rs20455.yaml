@@ -15,21 +15,21 @@ tier:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'KIF6: trials found no clear difference'
+  phenotype: 'Statin heart protection: no difference found'
   conclusion: >-
     You carry two copies of the G version at rs20455, in the gene KIF6. This version was once thought to change how much a statin
     protects the heart. Trials found no clear difference in benefit: large trials of simvastatin and rosuvastatin protected
     carriers and non-carriers alike, so this site does not bear on whether a statin works for you.
 - genotype: A/G
   state: neutral
-  phenotype: 'KIF6: trials found no clear difference'
+  phenotype: 'Statin heart protection: no difference found'
   conclusion: >-
     You carry one copy of the G version at rs20455, in the gene KIF6. This version was once thought to change how much a statin
     protects the heart. Trials found no clear difference in benefit: large trials of simvastatin and rosuvastatin protected
     carriers and non-carriers alike, so this site does not bear on whether a statin works for you.
 - genotype: A/A
   state: neutral
-  phenotype: 'KIF6: trials found no clear difference'
+  phenotype: 'Statin heart protection: no difference found'
   conclusion: >-
     You carry no copy of the G version at rs20455, in the gene KIF6. That version was once thought to change how much a statin
     protects the heart. Trials found no clear difference in benefit: large trials of simvastatin and rosuvastatin protected

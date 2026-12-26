@@ -42,7 +42,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: risk
-  phenotype: 'Higher odds: 2 A, 1.11×/copy'
+  phenotype: 'Higher odds: 2 A (1.11× odds/copy)'
   conclusion: >-
     Well established, small effect (research grade): You carry two copies of the common A version at this spot near the PSRC1
     and SORT1 genes. An estimated 61 in 100 people of European ancestry carry this combination. Each copy of A was linked
@@ -53,7 +53,7 @@ genotypes:
     is not a diagnosis.
 - genotype: A/G
   state: risk
-  phenotype: 'Higher odds: 1 A, 1.11×/copy'
+  phenotype: 'Higher odds: 1 A (1.11× odds/copy)'
   conclusion: >-
     Well established, small effect (research grade): You carry one copy of the common A version and one of the less common
     G version at this spot near the PSRC1 and SORT1 genes. An estimated 35 in 100 people of European ancestry carry this combination.
@@ -100,7 +100,8 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Table 1, per risk allele; the reference study's OR 1.29 (1.18 to 1.40) in the last column"
   statistical_test: >-
-    Per risk allele; the reference study's OR 1.29 (1.18 to 1.40) in the last column
+    Per copy of the risk version; the table's last column gives the earlier study's odds ratio, 1.29 (range
+    1.18 to 1.40)
   sample_size: 83873
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -119,8 +120,8 @@ studies:
   study_design: meta_analysis
   analysis_note: "pooled meta-analysis, a 13 % decrease of CAD risk per G (90 % CI 10 to 17 %), the measure not named in the abstract; its own four samples 9 % (90 % CI 4 to 14 %), P not in the abstract"
   statistical_test: >-
-    Pooled meta-analysis, a 13 % decrease of CAD risk per G (90 % CI 10 to 17 %), the measure not named in the
-    abstract; its own four samples 9 % (90 % CI 4 to 14 %), P not in the abstract
+    Studies pooled: a 13 % decrease in the risk of coronary artery disease per G (90 % range 10 to 17 %), the
+    measure not named in the paper's summary; in its own four samples 9 % (90 % range 4 to 14 %)
   curator: claude-opus-5-5
 - note: pmid-36474045
   quote: q17
@@ -185,8 +186,8 @@ studies:
   study_design: case_control
   analysis_note: "carriers of the rare allele (G by its 1000 Genomes European frequency, db-ensembl-116#q236) against common homozygotes; not significant after adjusting for LDL cholesterol (q2)"
   statistical_test: >-
-    Carriers of the rare allele (G by its 1000 Genomes European frequency, db-ensembl-116#q236) against common
-    homozygotes; not significant after adjusting for LDL cholesterol (q2)
+    Carriers of the rarer version (G, by its frequency in Europeans of the 1000 Genomes) against people with
+    two copies of the common one; no longer significant after adjusting for LDL cholesterol
   sample_size: 1610
   sample_unit: individuals
   curator: claude-opus-5-5

@@ -42,6 +42,7 @@ genotypes:
     a diagnosis.
 - genotype: T/T
   state: risk
+  effect_size: 11.45
   phenotype: 'Blood clots: 2 T, 11.45× odds'
   conclusion: >-
     At this spot in the F5 gene you carry two copies of factor V Leiden (the T version here; in the gene's own

@@ -41,7 +41,7 @@ genotypes:
     family history. This is not a diagnosis.
 - genotype: A/AC
   state: risk
-  phenotype: 'Higher odds: 1 AC, 1.035×/copy'
+  phenotype: 'Higher odds: 1 AC (1.035× odds/copy)'
   conclusion: >-
     Genome-wide in one large study, small effect (research grade): You carry one copy of a less common version
     at a spot near the FNDC3B gene that is linked to a higher chance of coronary artery disease (narrowing of
@@ -54,7 +54,7 @@ genotypes:
     diagnosis, and not destiny.
 - genotype: AC/AC
   state: risk
-  phenotype: 'Higher odds: 2 AC, 1.035×/copy'
+  phenotype: 'Higher odds: 2 AC (1.035× odds/copy)'
   conclusion: >-
     Genome-wide in one large study, small effect (research grade): You carry two copies of a less common
     version at a spot near the FNDC3B gene that is linked to a higher chance of coronary artery disease

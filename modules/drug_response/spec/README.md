@@ -1,4 +1,4 @@
-# Your genes and medicines (version 0.1.3)
+# Medicines (version 0.1.3)
 
 How inherited differences in the genes that switch a medicine on, or clear it away, change what that medicine does.
 This first release answers one question: **what this test can say about clopidogrel**, the anti-clotting medicine, and
@@ -63,10 +63,18 @@ versions exist, including rare ones that stop the gene working, and this test ca
 So a result of *1/*1 means **none of the tested changes was found**, not that the gene is known to work normally.
 Every such result says that in those words.
 
-Where one of those five places was not read in a genome file, the result is **unknown**, never the ordinary version: the
-tables here carry that instruction with them, and the software that reads a genome is required to honour it. One of
-those five places, rs3758581, is a spot where most people differ from the reference genome, so treating "not read" as
-"ordinary" there would be wrong about nine chromosomes in ten.
+A genome file usually lists only the places where a person differs from the reference genome. So when one of those five
+places is missing from a file, it may hold the reference letter, or it may not have been read at all. The tables here mark
+all five as places that must be shown to have been read, and the report software handles a missing one as follows:
+
+- In a whole-genome file, where other DNA close by was read and the place is not in a stretch that is hard to read, the
+  place is taken to hold the reference letter. The report marks it **assumed**, says so beside the result, and says that
+  a lab test can confirm it. An assumed place can be wrong: if a copy of *2 was missed there, the true result would be a
+  less active one, and for a heart attack or a stent the guideline's advice would be different.
+- Otherwise the result is **unknown**, and no pair of versions and no advice is given.
+
+One of the five places, rs3758581, is a spot where most people differ from the reference genome, which is why "missing"
+is never simply read as "ordinary".
 
 ## Where the evidence comes from
 

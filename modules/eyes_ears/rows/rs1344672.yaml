@@ -43,13 +43,13 @@ genotypes:
     the two strands of DNA and are about equally common, so which of them the study counted cannot be matched
     to your file with certainty. This result therefore says nothing about your own cornea. The cornea is the
     clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal
-    hysteresis is how much of that energy it soaks up. For reference only: in UK Biobank each copy of the G
-    version went with +0.0622 millimetres of mercury of corneal hysteresis — the same unit as an eye pressure;
-    in this study these readings averaged about 11. It was re-tested in two other groups of people,
-    EPIC-Norfolk and TwinsUK, and held up there, though not strongly enough to survive the study's own
-    stricter test. The G version is the less common one here, on about 45 % of chromosomes in the study. This
-    is an average difference between groups: it cannot tell you your own measurement and it is not a
-    diagnosis, and an eye clinic measures this directly in seconds. The same spot also moves corneal
+    hysteresis, called cushioning above, is how much of that energy it soaks up. For reference only: in UK
+    Biobank each copy of the G version went with +0.0622 millimetres of mercury (mmHg) of corneal hysteresis —
+    the same unit as an eye pressure; in this study these readings averaged about 11. It was re-tested in two
+    other groups of people, EPIC-Norfolk and TwinsUK, and held up there, though not strongly enough to survive
+    the study's own stricter test. The G version is the less common one here, on about 45 % of chromosomes in
+    the study. This is an average difference between groups: it cannot tell you your own measurement and it is
+    not a diagnosis, and an eye clinic measures this directly in seconds. The same spot also moves corneal
     resistance factor, by +0.0583 millimetres of mercury per copy of the same version. That second result did
     not hold up in the two other groups of people.
 - genotype: C/G
@@ -60,15 +60,15 @@ genotypes:
     the two strands of DNA, so files can show either letter for the same version. You have one of each, so you
     carry one copy of the version the study counted, whichever way your file is written. The cornea is the
     clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal
-    hysteresis is how much of that energy it soaks up. In UK Biobank each copy of the G version went with
-    +0.0622 millimetres of mercury of corneal hysteresis — the same unit as an eye pressure; in this study
-    these readings averaged about 11. It was re-tested in two other groups of people, EPIC-Norfolk and
-    TwinsUK, and held up there, though not strongly enough to survive the study's own stricter test. The G
-    version is the less common one here, on about 45 % of chromosomes in the study. This is an average
-    difference between groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye
-    clinic measures this directly in seconds. The same spot also moves corneal resistance factor, by +0.0583
-    millimetres of mercury per copy of the same version. That second result did not hold up in the two other
-    groups of people.
+    hysteresis, called cushioning above, is how much of that energy it soaks up. In UK Biobank each copy of
+    the G version went with +0.0622 millimetres of mercury (mmHg) of corneal hysteresis — the same unit as an
+    eye pressure; in this study these readings averaged about 11. It was re-tested in two other groups of
+    people, EPIC-Norfolk and TwinsUK, and held up there, though not strongly enough to survive the study's own
+    stricter test. The G version is the less common one here, on about 45 % of chromosomes in the study. This
+    is an average difference between groups: it cannot tell you your own measurement and it is not a
+    diagnosis, and an eye clinic measures this directly in seconds. The same spot also moves corneal
+    resistance factor, by +0.0583 millimetres of mercury per copy of the same version. That second result did
+    not hold up in the two other groups of people.
 - genotype: C/C
   state: neutral
   phenotype: 'Corneal cushioning: cannot be matched'
@@ -77,13 +77,13 @@ genotypes:
     the two strands of DNA and are about equally common, so which of them the study counted cannot be matched
     to your file with certainty. This result therefore says nothing about your own cornea. The cornea is the
     clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal
-    hysteresis is how much of that energy it soaks up. For reference only: in UK Biobank each copy of the G
-    version went with +0.0622 millimetres of mercury of corneal hysteresis — the same unit as an eye pressure;
-    in this study these readings averaged about 11. It was re-tested in two other groups of people,
-    EPIC-Norfolk and TwinsUK, and held up there, though not strongly enough to survive the study's own
-    stricter test. The G version is the less common one here, on about 45 % of chromosomes in the study. This
-    is an average difference between groups: it cannot tell you your own measurement and it is not a
-    diagnosis, and an eye clinic measures this directly in seconds. The same spot also moves corneal
+    hysteresis, called cushioning above, is how much of that energy it soaks up. For reference only: in UK
+    Biobank each copy of the G version went with +0.0622 millimetres of mercury (mmHg) of corneal hysteresis —
+    the same unit as an eye pressure; in this study these readings averaged about 11. It was re-tested in two
+    other groups of people, EPIC-Norfolk and TwinsUK, and held up there, though not strongly enough to survive
+    the study's own stricter test. The G version is the less common one here, on about 45 % of chromosomes in
+    the study. This is an average difference between groups: it cannot tell you your own measurement and it is
+    not a diagnosis, and an eye clinic measures this directly in seconds. The same spot also moves corneal
     resistance factor, by +0.0583 millimetres of mercury per copy of the same version. That second result did
     not hold up in the two other groups of people.
 studies:
@@ -127,7 +127,7 @@ studies:
   study_design: gwas
   analysis_note: "linear regression on additive dosage; corneal hysteresis, replication of the independent spots; Supplementary Table 7"
   statistical_test: >-
-    A test of each copy of the letter against corneal hysteresis, in the sample the study kept back for a repeat
+    A test of each copy of the letter against corneal hysteresis, repeated in two other groups of people
   curator: claude-opus-5
 - note: pmid-32716492
   quote: q266
@@ -169,6 +169,6 @@ studies:
   study_design: gwas
   analysis_note: "linear regression on additive dosage; corneal resistance factor, replication of the independent spots; Supplementary Table 8"
   statistical_test: >-
-    A test of each copy of the letter against corneal resistance factor, in the sample the study kept back for a
-    repeat
+    A test of each copy of the letter against corneal resistance factor, repeated in two other groups of
+    people
   curator: claude-opus-5

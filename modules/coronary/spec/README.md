@@ -1,10 +1,20 @@
-# Coronary Artery Disease (coronary) — version 2.4.8
+# Coronary Artery Disease (coronary) — version 2.4.11
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
-linked to a slightly higher, slightly lower or typical chance, compared with people who carry the most
-common version. Almost every spot has a small effect on its own. Blood pressure, cholesterol, smoking,
+linked to a slightly higher, slightly lower or typical chance, compared with people who carry two copies of
+the other version. At many spots, but not all, that other version is the more common one. Almost every spot has a small effect on its own. Blood pressure, cholesterol, smoking,
 diabetes and family history matter far more than any single spot, and nothing here is a diagnosis.
+
+## How to read the evidence letter
+
+- **Tiers.** The letter says how well a spot's link to coronary artery disease is supported, never how large its
+  effect is. **S**: an effect large enough to matter by itself, odds at least one and a half times higher or a
+  third lower, and well supported. **A**: found in a very large study, and reported again by at least one
+  further study with the same version and the same direction. The second report was looked up in a public catalogue of
+  such studies, so a result may list only the first paper. **B**: found in one large study only.
+  **C**: reported, but weaker than the strict standard that large studies use, so it may be chance. **D**: contradicted,
+  or looked for in a large study and not found.
 
 ## How heritable is it
 
@@ -18,7 +28,38 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Coronary artery disease | 40 to 60 % (twins, fatal coronary disease) | 30 to 36 % (liability scale, across four ancestry groups in the Million Veteran Program) | Moderate |
+| Coronary artery disease | 40 to 60 % (twins, fatal coronary disease) | 30 to 36 % (across four ancestry groups in the Million Veteran Program) | Moderate |
+
+## What changed in 2.4.11
+
+- **A sentence that named the wrong comparison group is gone** from seven texts at four spots: rs4977574, rs3184504, rs17514846
+  and rs1333049. It said that the result of a neighbouring spot is compared with the most common combination there, and it is not.
+- **rs12413409 now counts its less common version, A.** About nine copies in ten are the other version, so nearly everyone was marked
+  at higher odds. The study's figure is the same, told from the other version.
+- rs1333049's text gives the same figure as its headline. Two spots with weak evidence, rs6922269 and rs8055236, say so in the headline.
+- For two copies at rs5742904 and at rs76353203, the data file no longer gives a figure.
+- This page says more exactly who a result is compared with.
+- No spot was added or removed.
+
+## What changed in 2.4.10
+
+- **One sentence was false and is corrected.** At rs2943634, 2.4.9 said that no size was measured at the spot itself. Smaller
+  studies did measure one; the figure given comes from a nearby spot, rs952227, in over a million people.
+- Four more study details and 21 texts are in plain words.
+- The key to the letter A says where the second report was looked up.
+- No spot was added or removed, and no figure, direction or evidence letter changed.
+
+## What changed in 2.4.9
+
+- **The study details of 61 spots are said in words.** They no longer print a P value, an abbreviation or a note
+  about the row itself. Every odds figure and range they gave is still there.
+- **All headlines have one form**, for example "Higher odds: 1 G (1.19× odds/copy)". Sixty-five had another.
+- One spot, rs2943634, no longer reads as if a size had been measured there: the 4 % in its text belongs to a
+  nearby spot, and the text says so.
+- The evidence letters S to D are explained for a reader under "How to read the evidence letter" above.
+- The note on the polygenic score says that it was built and tested in people of European ancestry from one
+  biobank, and that no figure is published for the score without age and sex.
+- No spot was added or removed, and no figure, direction or evidence letter changed.
 
 ## What changed in 2.4.8
 

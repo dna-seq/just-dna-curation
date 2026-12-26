@@ -116,6 +116,9 @@ One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`).
   `state` (`risk`, `protective`, `neutral`), `phenotype` (the reader's headline, at most six words),
   `conclusion` (plain words, every claim about the effect resting on a cite of the row), and `weight` only on a
   `legacy` row: the seed's hand-set weight, as the requirements keep it.
+  `effect_size` is written on a genotype only where a study gives that genotype a figure of its own, as two copies of
+  factor V Leiden have (11.45, where one copy has 4.22). The export then writes it on that line in place of the row's. A
+  study of the row must state the same figure, allele and measure with its `effect_unit`, and the row's scale must weigh nothing.
   The headline and the conclusion give the study's real value where it reports one: the effect per copy of the named
   allele (a beta with its unit, or an OR), its comparator allele, the p-value and the number of people studied. Where
   the source gives a direction only, the text says so once, plainly. A Z statistic or a p-value is never presented as
@@ -443,6 +446,32 @@ sidecar, else `europepmc`); one neither serves (NCBI's copy has no body where th
 the abstract. A busy or failing service does not, so a cached full text is never replaced by an abstract. Exit 0 all
 fetched; 1 one has no record (`not_found`), no text (`no_text`), was refused (`refused`, a 4xx) or answered
 something that is not Europe PMC's (`malformed`); 3 the service did not answer (`unreachable`): retry.
+
+## People's own answers: `modules/<name>/phenotypes.yaml`
+
+Read by `curate check phenotypes MODULE`, which holds the module's exported rows against openSNP's final dump. **It is
+written and committed before any genotype of those people is read**, so that no class can be chosen for the answer it
+gives; a change after a count is a dated line in `docs/SELF_REPORT_CHECKS.md` with its reason.
+
+- `written`: the date.
+- `traits.<name>`: one check. `category` is a report section of `spec/variants.csv`, exactly as written there.
+  - `test: call` where the module tells each person yes or no: any genotype given the `state` named is its yes, and
+    `says` holds the two words (`"yes"` and `"no"`, quoted). `test: lean` where many rows each move the odds a little.
+  - `has` and `lacks`: the class that reports the trait and the one that does not. Any other class is shown and counted
+    on neither side.
+  - `questions`: each a `column` of the dump, its `classes` (class to a list of answers) and `dropped` (answers that do
+    not answer the question). Answers are written in lower case, with hyphens as spaces. One listed twice is refused; one
+    listed nowhere is left out and printed; one that cites genetics is always dropped.
+
+What the command prints for `lean`: the rows together on a scale where +1 is what right rows give, 0 is rows that say
+nothing and -1 is rows that are all backwards, with the 95 % range. A range wholly below 0 contradicts the module (exit 1),
+as does a single row whose people go the other way beyond chance after counting how many rows were tried. A range that
+holds both 0 and -1 is "cannot tell" (exit 4). A/T and C/G variants are left out, because a file's strand cannot be read
+off them.
+
+A polygenic score that just-prs grades Low is refused by `curate check scores`, unless `modules/<name>/low_scores.csv`
+(`pgs_id,reason`) declares it on the person's own word and `spec/pgs.csv` marks it `research_only` (D46). The declaration
+covers the grade and nothing else: an excluded score, one of 100,000 variants or more and one tested on another trait fail.
 
 ## The export: `curate export MODULE [--out DIR]`
 

@@ -3,12 +3,12 @@ module:
   name: thrombophilia
   title: Thrombophilia
   description: 'DNA changes that alter the odds of a blood clot in a vein: factor V Leiden, prothrombin G20210A, rare antithrombin,
-    protein C and protein S deficiencies, and the common risk spots of the largest clot studies. Not a diagnosis.'
+    protein C and protein S deficiencies, and the common risk spots of large clot studies. Not a diagnosis.'
   report_title: Thrombophilia Risk
   icon: droplets
   color: '#9f3a38'
   icon_set: fomantic
-  version: 3.0.6
+  version: 3.0.8
 defaults:
   curator: just-dna-seq
   method: expert-curated

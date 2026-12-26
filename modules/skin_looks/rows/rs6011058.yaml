@@ -77,7 +77,7 @@ studies:
     Odds of hand eczema for a carrier of the effect allele
   study_design: gwas
   statistical_test: >-
-    Logistic mixed model, age and sex adjusted.2.0301
+    Logistic mixed model, age and sex adjusted
   sample_size: 19128
   sample_unit: individuals
   n_cases: 2879

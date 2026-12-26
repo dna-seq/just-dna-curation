@@ -1,0 +1,127 @@
+rsid: rs9895661
+gene: BCAS3
+group: urate_lead
+trait: serum_urate
+verdict: added
+verdict_reason: >-
+  A lead of the cross-ancestry analysis of Cho 2024, Supplementary Data 2 (pmid-38658550#q340): the table prints T
+  as the effect allele against C, effect 0.0462 with a standard error of 0.0028, probability 3.463e-63, at
+  17:59456589 on GRCh37 (pmid-38658550#q7), which is where Ensembl's GRCh37 record puts this rs number. The table
+  prints no frequency. The summary statistics the authors deposited (pmid-38658550#q13) give T a frequency of
+  0.7223 (db-gwas-catalog-gcst90319904#q318), on a line whose alleles, effect, standard error and probability
+  equal the table's. Unit: mg/dl, which the paper states for its own UK Biobank and Korean analyses
+  (pmid-38658550#q5, pmid-38658550#q6); it does not state the unit of the consortium results it pools with them.
+  It states no dosage model, so the texts attach the figure to the version and never to a count of copies. Tier B:
+  genome-wide significant in a pooled analysis (pmid-38658550#q2) that tested no lead in a separate group; the
+  22,607 further Koreans served a score only (pmid-38658550#q8). The study contains UK Biobank and the kidney
+  consortium's earlier results, so a later study reusing either cannot confirm it. No weight. Gene: BCAS3, from
+  the table's Associated Gene column (BCAS3, intronic), a label and never a claim about cause. The same variant is
+  the pooled kidney stones scan's lead in a region known before Hao 2023: Supplementary Data 1 (pmid-37980427#q98)
+  prints the effect allele T, b 0.1123 with a standard error of 0.015 and probability 7.06e-14, and Supplementary
+  Data 2 (pmid-37980427#q115) the earlier report; 1.12 is exp(b), the curator's arithmetic, which returns Table
+  1's odds ratio for each of that paper's 28 new leads. One spot has one row and this one was written under urate
+  first, so the kidney stones finding is a flag and a sentence in the reader's text, and the kidney stones section
+  holds no row for it; no tier passes between the two traits, and the kidney stones figure is tier B on its own
+  ground, the earlier report sharing UK Biobank with the scan.
+tier:
+  value: B
+  cites:
+  - pmid-38658550#q340
+  - pmid-38658550#q2
+  - pmid-38658550#q8
+effect:
+  effect_allele: T
+  effect_size: 0.0462
+  effect_measure: beta
+  effect_unit: >-
+    mg/dl of urate in the blood for the T version against C; the dosage model is not stated
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-38658550#q340
+  - pmid-38658550#q5
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Higher urate: carries T (+0.046 mg/dl)'
+  conclusion: >-
+    At this spot, in or beside the gene BCAS3, you carry two copies of T. Urate is a waste product the body makes
+    as it recycles old cells and digests some foods, and the kidneys clear most of it. When the level in the blood
+    stays high for years, crystals can form in a joint, which is gout. In a pooled study of about one million
+    people of several ancestries, the T version went with a urate level 0.0462 mg/dl higher than the C version.
+    People in the study's groups averaged between 4.7 and 5.4 mg/dl, so this is roughly 0.9 % of a usual level.
+    The study does not state how two copies compare with one. T is on about 72 % of chromosomes in the study. The
+    study did not check its findings again in a separate group of people, which would have made them more certain.
+    This spot is also linked to kidney stones: in a pooled study of about 720,000 British and Finnish people, the
+    T version went with 1.12 times the odds of a stone compared with the C version. No separate group of people
+    has confirmed that figure for this spot. This is an average difference between large groups: it does not tell
+    you your own level, which a blood test measures. Kidney function, body weight, alcohol and some medicines move
+    the level too. This is not a diagnosis.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Higher urate: carries T (+0.046 mg/dl)'
+  conclusion: >-
+    At this spot, in or beside the gene BCAS3, you carry one copy of T and one of C. Urate is a waste product the
+    body makes as it recycles old cells and digests some foods, and the kidneys clear most of it. When the level
+    in the blood stays high for years, crystals can form in a joint, which is gout. In a pooled study of about one
+    million people of several ancestries, the T version went with a urate level 0.0462 mg/dl higher than the C
+    version. People in the study's groups averaged between 4.7 and 5.4 mg/dl, so this is roughly 0.9 % of a usual
+    level. The study does not state how two copies compare with one. T is on about 72 % of chromosomes in the
+    study. The study did not check its findings again in a separate group of people, which would have made them
+    more certain. This spot is also linked to kidney stones: in a pooled study of about 720,000 British and
+    Finnish people, the T version went with 1.12 times the odds of a stone compared with the C version. No
+    separate group of people has confirmed that figure for this spot. This is an average difference between large
+    groups: it does not tell you your own level, which a blood test measures. Kidney function, body weight,
+    alcohol and some medicines move the level too. This is not a diagnosis.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Urate: 0 T copies'
+  conclusion: >-
+    At this spot, in or beside the gene BCAS3, you carry two copies of C and none of the T version this study
+    measured. Urate is a waste product the body makes as it recycles old cells and digests some foods, and the
+    kidneys clear most of it. When the level in the blood stays high for years, crystals can form in a joint,
+    which is gout. In a pooled study of about one million people of several ancestries, the T version went with a
+    urate level 0.0462 mg/dl higher than the C version. People in the study's groups averaged between 4.7 and 5.4
+    mg/dl, so this is roughly 0.9 % of a usual level. The study does not state how two copies compare with one. T
+    is on about 72 % of chromosomes in the study, and you carry none of it. The study did not check its findings
+    again in a separate group of people, which would have made them more certain. This spot is also linked to
+    kidney stones: in a pooled study of about 720,000 British and Finnish people, the T version went with 1.12
+    times the odds of a stone compared with the C version. No separate group of people has confirmed that figure
+    for this spot. This is an average difference between large groups: it does not tell you your own level, which
+    a blood test measures. Kidney function, body weight, alcohol and some medicines move the level too. This is
+    not a diagnosis.
+flags:
+- token: 'locus_overlap: kidney_stones'
+  cites:
+  - pmid-37980427#q98
+  - pmid-37980427#q115
+studies:
+- note: pmid-38658550
+  quote: q340
+  role: anchor
+  trait: serum_urate
+  population: >-
+    1,029,323 people pooled from UK Biobank, the CKDGen consortium and the Korean Genome and Epidemiology Study:
+    mostly of European and East Asian ancestry, with African American, South Asian and Hispanic participants
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - SAS
+  - AMR
+  study_design: gwas_meta_analysis
+  p_value: '3.463e-63'
+  p_value_num: 3.463e-63
+  stat_significance: significant
+  sample_size: 1029323
+  sample_unit: individuals
+  effect_allele: T
+  effect_size: 0.0462
+  effect_measure: beta
+  effect_unit: >-
+    mg/dl of urate in the blood for the T version against C; the dosage model is not stated
+  analysis_note: "fixed-effect inverse-variance-weighted meta-analysis (METAL) of UK Biobank European and non-European, CKDGen cross-ancestry and KoGES; Supplementary Data 2; standard error 0.0028; the sample size is the analysis's whole, not this variant's own"
+  statistical_test: >-
+    Results from several large collections of people pooled, each weighted by how precise its own estimate was
+  curator: claude-fable-5-2

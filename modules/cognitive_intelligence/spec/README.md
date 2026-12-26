@@ -1,4 +1,4 @@
-# Thinking, memory and schooling, version 3.0.1
+# Cognitive intelligence, version 3.0.2
 
 **A research preview.** This module reports spots in the DNA tied to scores on tests of thinking and reasoning, to
 remembering events, and to how long people stayed in education. Each row says which version of a spot went, on
@@ -25,7 +25,8 @@ Each entry says what the section measures and the main limit. The report lists o
   one standard step is the usual spread of test scores between people. A test score is one measure on one day, and the studies compare large
   groups, not one person against another.
 - **Remembering events:** This section is about how well people recall things that happened, such as a list of words
-  or a short story, from genome-wide studies of memory. It holds seven spots.
+  or a short story, from genome-wide studies of memory. It holds seven spots. Five of them lie close together near the APOE
+  gene and are largely one finding, so the same result at all five counts once and not five times.
 - **How long people stayed in education:** This section is about how many years people spent in school and study,
   from studies of over a million people. It holds six spots. Each effect is given in standard steps, where one standard
   step is the usual spread in years of schooling between people.
@@ -36,6 +37,13 @@ Each entry says what the section measures and the main limit. The report lists o
 - **Memory: one more spot, which explains half a percent of the differences between people:** This section is about one spot in the gene KIBRA (also called WWC1), studied on its own
   rather than found by a genome-wide search, pooled over seventeen samples. Its own authors report that it accounts for about half of
   one percent of the differences between people.
+
+## How to read the evidence letter
+
+- **Tiers.** The letter says how well a spot's link to the trait is supported, never how large its effect is. **A**: found
+  in a large study and found again in a separate group of people. **B**: found in one large study, with no separate
+  group to confirm it yet. **E**: a gene chosen beforehand rather than found by searching the whole genome, with several
+  small studies pooled; its own authors say how little it explains.
 
 ## How heritable is it
 
@@ -51,6 +59,27 @@ exact measure: it never means that no DNA spots were found.
 | Remembering events | not yet found | not yet found | Not yet found: no study behind this section publishes how much of memory is inherited |
 | How quickly people answer a simple test | not yet found | not yet found | Not yet found: this section has no rows in this version |
 | Memory: one more spot, which explains half a percent of the differences between people | not yet found | not yet found | Not yet found: nobody has published how much of memory is inherited, and one spot measured on its own answers a different question |
+
+## The two reasoning scores
+
+The report also shows two published scores that each add up thousands of spots into one number for the reasoning
+test that the UK Biobank gave its volunteers. Both are weak. Among people of European ancestry each accounts for
+about 3 to 5 of every 100 parts of the differences between people's results, and less in other ancestries. Our
+catalogue of scores grades both Low, its lowest grade. They are here because a score for this trait was asked for
+and every published one of a size we accept is graded Low. A score places a person within a reference group. It is
+not a measure of that person's intelligence, and the two can place the same person differently.
+
+## What changed in 3.0.2
+
+- Two published scores for a reasoning test are added, PGS001232 (Tanigawa 2022) and PGS001919 (Privé 2022), each
+  with a note saying how weak it is. Three larger scores for the same test are left out, because each adds up more
+  than 100,000 spots, which this repository does not accept.
+- The module is named "Cognitive intelligence". That it is a research preview is said in its description, not in its name.
+- **One memory result read the wrong way round, and it is now right.** At rs7594645, 3.0.1 said "lower" for people who carry
+  G. The study found better recall with G, and the headline now says so.
+- Nine spots print their small figures with three decimals, so that two copies read as twice one copy: -0.025 and -0.050.
+- The APOE text no longer says that most people who develop dementia lack its C version, because no source here shows it.
+- No other result changed. Two spots are marked as also carried by the kidney module.
 
 ## What changed in 3.0.1
 
@@ -75,10 +104,9 @@ exact measure: it never means that no DNA spots were found.
 
 ## How the rows were chosen, for anyone checking the module's work
 
-- **Tiers.** A: genome-wide significant and repeated in an independent sample (2 rows). B: genome-wide significant
-  in one scan, with no independent repeat yet (22 rows). E: a candidate-gene finding pooled over several samples
-  whose authors report how little it explains (1 row). N and U, tested and found nothing or never measured, are
-  not released.
+- **Which rows hold which letter.** A: genome-wide significant and repeated in an independent sample (2 rows). B: genome-wide
+  significant in one scan, with no independent repeat yet (22 rows). E: a candidate-gene finding pooled over several samples
+  whose authors report how little it explains (1 row). N and U, tested and found nothing or never measured, are not released.
 - **Effect alleles are not re-oriented.** The effect allele is exactly the one the paper prints. Re-orienting by an
   Ensembl frequency would fill a value from the same source that `curate check alleles` checks it against.
 - **The dropped rows** are kept in `rows/` with `verdict: dropped` and the reason, so the old version's claims can

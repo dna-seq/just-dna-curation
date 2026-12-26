@@ -4,59 +4,64 @@ group: napping_lead
 trait: napping
 verdict: added
 verdict_reason: >-
-  Not in any earlier version: a genome-wide significant lead of Dashti 2021 for daytime napping in UK Biobank (Supplementary
-  Data 1, pmid-33568662#q157; beta 0.011194 for A, P 3.5e-08), added by the module's build (REQUIREMENTS, seed list). Replication
-  in 23andMe, independent of UK Biobank: 23andMe (pmid-33568662#q158: beta 0.007455, P 0.000264, same direction, P < 0.05,
-  also past the paper's own Bonferroni threshold). Tier A (P < 0.05, same direction, REQUIREMENTS; the paper's own threshold
-  was stricter, pmid-33568662#q12), no weight (scale none). The GRCh38 record lists more alleles (A/C/G/T); the row reads
-  the two the study tested.
+  Not in any earlier version: a genome-wide significant lead of Dashti 2021 for daytime napping in UK Biobank
+  (Supplementary Data 1, pmid-33568662#q157; beta 0.011194 for A, P 3.5e-08), added by the module's build
+  (REQUIREMENTS, seed list). Replication in 23andMe, independent of UK Biobank: 23andMe (pmid-33568662#q158: beta
+  0.007455, P 0.000264, same direction, P < 0.05, also past the paper's own Bonferroni threshold). Tier A (P < 0.05,
+  same direction, REQUIREMENTS; the paper's own threshold was stricter, pmid-33568662#q12), no weight (scale none).
+  The GRCh38 record lists more alleles (A/C/G/T); the row reads the two the study tested. The row counts G, the less
+  common version, where the study counts A: A is on about 93 % of European chromosomes in the 1000 Genomes
+  (Ensembl), so a row counting A gave nearly everyone its headline (review of 1.0.14, 2026-12-25). The size is the
+  study's turned over, its sign changed.
 tier:
   value: A
   cites:
   - pmid-33568662#q157
   - pmid-33568662#q158
 effect:
-  effect_allele: A
-  effect_size: 0.011194
+  effect_allele: G
+  effect_size: -0.011194
   effect_measure: beta
   effect_unit: >-
-    a step on the three answers never or rarely sometimes or usually, per copy of the effect allele
+    steps on a three-step scale of daytime napping (never or rarely to usually), per copy of the effect allele
   effect_model: per_allele
-  direction: higher
+  direction: lower
+  oriented_from: A
   weight_scale: none
   cites:
   - pmid-33568662#q157
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "More napping: 2 A copies"
+  phenotype: "Napping: 0 G copies"
   conclusion: >-
-    At this spot in the region near the NEUROD6, ADCYAP1R1 genes you carry two copies of the A version. In a study
-    of about 453,000 people, each copy of the A version went with more frequent daytime napping than
-    the G version: about 0.011 of a step between the answers never/rarely, sometimes and usually. The G version is
-    the less common one (on about 10 % of chromosomes in the UK Biobank participants). Napping is shaped far more by
-    age, work, sleep at night and health than by any single DNA spot, and this result says nothing useful about you
-    on its own.
+    At this spot in the region near the NEUROD6, ADCYAP1R1 genes you carry two copies of the A version. In a
+    study of about 453,000 people, each copy of the G version went with less frequent daytime napping than the
+    A version: about 0.011 of a step between the answers never/rarely, sometimes and usually. The G version is
+    the less common one (on about 10 % of chromosomes in the UK Biobank participants). Most people carry two
+    copies of A, as you do. Napping is shaped far more by age, work, sleep at night and health than by any
+    single DNA spot, and this result says nothing useful about you on its own.
 - genotype: A/G
   state: neutral
-  phenotype: "More napping: 1 A copy"
+  phenotype: "Less napping: 1 G copy"
   conclusion: >-
-    At this spot in the region near the NEUROD6, ADCYAP1R1 genes you carry one copy of the A version and one of the
-    G version. In a study of about 453,000 people, each copy of the A version went with more frequent
-    daytime napping than the G version: about 0.011 of a step between the answers never/rarely, sometimes and
-    usually. The G version is the less common one (on about 10 % of chromosomes in the UK Biobank participants).
-    Napping is shaped far more by age, work, sleep at night and health than by any single DNA spot, and this result
-    says nothing useful about you on its own.
+    At this spot in the region near the NEUROD6, ADCYAP1R1 genes you carry one copy of the A version and one
+    of the G version. In a study of about 453,000 people, each copy of the G version went with less frequent
+    daytime napping than the A version: about 0.011 of a step between the answers never/rarely, sometimes and
+    usually. The G version is the less common one (on about 10 % of chromosomes in the UK Biobank
+    participants). Most people carry two copies of A, so one copy of G is less common. Napping is shaped far
+    more by age, work, sleep at night and health than by any single DNA spot, and this result says nothing
+    useful about you on its own.
 - genotype: G/G
   state: neutral
-  phenotype: "Napping: 0 A copies"
+  phenotype: "Less napping: 2 G copies"
   conclusion: >-
-    At this spot in the region near the NEUROD6, ADCYAP1R1 genes you carry two copies of the G version. In a study
-    of about 453,000 people, each copy of the A version went with more frequent daytime napping than
-    the G version: about 0.011 of a step between the answers never/rarely, sometimes and usually. The G version is
-    the less common one (on about 10 % of chromosomes in the UK Biobank participants). Napping is shaped far more by
-    age, work, sleep at night and health than by any single DNA spot, and this result says nothing useful about you
-    on its own.
+    At this spot in the region near the NEUROD6, ADCYAP1R1 genes you carry two copies of the G version. In a
+    study of about 453,000 people, each copy of the G version went with less frequent daytime napping than the
+    A version: about 0.011 of a step between the answers never/rarely, sometimes and usually. The G version is
+    the less common one (on about 10 % of chromosomes in the UK Biobank participants). Most people carry two
+    copies of A, so two copies of G are uncommon. Napping is shaped far more by age, work, sleep at night and
+    health than by any single DNA spot, and this result says nothing useful about you on its own.
 studies:
 - note: pmid-33568662
   quote: q157
@@ -72,7 +77,7 @@ studies:
   effect_size: 0.011194
   effect_measure: beta
   effect_unit: >-
-    a step on the three answers never or rarely sometimes or usually, per copy of the effect allele
+    steps on a three-step scale of daytime napping (never or rarely to usually), per copy of the effect allele
   study_design: gwas
   statistical_test: >-
     A mixed model that counts each copy of the letter alike and allows for people being related
@@ -94,7 +99,7 @@ studies:
   effect_size: 0.0074553072
   effect_measure: beta
   effect_unit: >-
-    a step on the three answers never or rarely sometimes or usually, per copy of the effect allele
+    steps on a three-step scale of daytime napping (never or rarely to usually), per copy of the effect allele
   study_design: gwas
   statistical_test: >-
     A test of each copy of the letter against the score

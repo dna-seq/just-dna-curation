@@ -42,9 +42,9 @@ genotypes:
     of G was linked to higher odds of coronary artery disease, about 6 to 13 % per copy in large studies of
     mostly European ancestry (the nearby lead variant's odds ratio 1.066). The same signal is reported in this
     module by a neighbouring spot, rs3796587, so the two are one finding, not two. Here you are compared with
-    people who carry A/A; that row is compared with its most common combination, so the two lines can point
-    different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more.
-    This is not a diagnosis.
+    people who carry A/A, while the result for that other spot is compared with the most common combination
+    there, so the two results can point different ways for the same person. Blood pressure, cholesterol,
+    smoking and diabetes matter far more. This is not a diagnosis.
 - genotype: G/G
   state: risk
   phenotype: 'Higher odds: 2 G'
@@ -54,9 +54,9 @@ genotypes:
     of G was linked to higher odds of coronary artery disease, about 6 to 13 % per copy in large studies of
     mostly European ancestry (the nearby lead variant's odds ratio 1.066). The same signal is reported in this
     module by a neighbouring spot, rs3796587, so the two are one finding, not two. Here you are compared with
-    people who carry A/A; that row is compared with its most common combination, so the two lines can point
-    different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more.
-    This is not a diagnosis.
+    people who carry A/A, while the result for that other spot is compared with the most common combination
+    there, so the two results can point different ways for the same person. Blood pressure, cholesterol,
+    smoking and diabetes matter far more. This is not a diagnosis.
 flags:
 - token: locus_overlap:rs3796587
   cites:
@@ -92,8 +92,8 @@ studies:
   quote: q3
   role: replication
   population: >-
-    CARDIoGRAMplusC4D 2013, stages 1 and 2: 58,379 cases and 104,639 controls by the table's header (q8), not counting the
-    CHARGE cohorts (q9); European and South Asian ancestry
+    CARDIoGRAMplusC4D 2013, stages 1 and 2: 58,379 cases and 104,639 controls by the table's header, not
+    counting the CHARGE cohorts; European and South Asian ancestry
   ancestry:
   - EUR
   - SAS
@@ -105,6 +105,7 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Table 2, combined stages 1 and 2 by Fisher's method on the two stages' P values (q10; no combined OR printed; OR 1.08 in stage 1, 1.06 in stage 2); stage 3 (5,055 cases, 5,617 controls) OR 1.13, P 5.47e-4; all stages P 2.65e-11"
   statistical_test: >-
-    Combined stages 1 and 2 by Fisher's method on the two stages' P values (q10; no combined OR printed; OR 1.08 in
-    stage 1, 1.06 in stage 2); stage 3 (5,055 cases, 5,617 controls) OR 1.13, P 5.47e-4; all stages P 2.65e-11
+    Stages 1 and 2: the two stages were combined on their strength of evidence, not their sizes, so no
+    combined odds ratio goes with the result (odds ratio 1.08 in stage 1, 1.06 in stage 2). Stage 3 alone
+    (5,055 cases, 5,617 controls): odds ratio 1.13
   curator: claude-opus-5-5

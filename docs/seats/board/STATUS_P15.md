@@ -1,6 +1,6 @@
-✅ **#15 Thrombophilia — 3.0.2 in production**
-just-dna-seq published it on 20 Dec, replacing 3.0.1. The model-reviewer read both reports and passed them.
+✅ **#15 Thrombophilia — 3.0.7 in production since 25 Dec**
+🚀 [The module in the catalog](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/thrombophilia). Two copies of factor V Leiden and of prothrombin G20210A now carry their own published figures. A substitute reviewer cleared 3.0.6's report page; 3.0.7 adds its six wording points and those two figures, and its own page is not reviewed yet.
 📊 **Coverage:** 222 variants were curated again. The traits are factor V Leiden, prothrombin, antithrombin, protein C, protein S, and the spots that raise the risk of a clot in a vein.
 📄 **Assess, you and Livia:** [both reports for 3.0.2, 20 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653041175). Section names are plain, the four panel markers have their own table, and the higher-risk rows come first. Earlier pair: [3.0.1 with heritability](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653022247).
-➡️ Nothing is pending.
 🧬 **Heritability:** every table says how much of the clotting risk is inherited, or says that no figure was found.
+➡️ **Next:** the cohort report of this version on you, Livia and the O family, and its review. A fault the review finds ships as a patch version.

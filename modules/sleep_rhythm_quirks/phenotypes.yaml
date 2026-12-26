@@ -1,0 +1,61 @@
+# How openSNP contributors' answers are classed for `curate check phenotypes` (RM39). Written before any genotype was
+# read; a rule changed after a count is a new dated line in docs/SELF_REPORT_CHECKS.md, never a silent edit here.
+# Answers are lower case, hyphens and runs of spaces as one space (scout/opensnp/CLASS_RULES.md, rules 1 to 7).
+written: 2026-12-25
+traits:
+  left_handedness:
+    category: "Left-handedness: which hand people said they write with"
+    test: lean
+    has: left
+    lacks: right
+    questions: &hand
+      - column: Handedness
+        classes:
+          left:
+            - left handed
+            - left handed for small motor movement, writing. right handed for large motor movement, throwing
+            - left handed dominant, right handed/ambidextrous for sport.
+            - left handed, do everything else right handed/footed.
+          right:
+            - right handed
+            - right
+            - primarily right handed but for active, more detailed activities (e.g. writing, drawing, using scissors, etc.); less precise, slow, and less focused movements are done with my left hand (e.g. driving/steering, pulling/pushing to open doors, etc.)
+            - right handed, but slightly ambidextrous.
+            - right hand dominant but ambidextrous and "goofy footed" in sports/larger motor movement
+            - right handed. left footed.
+            - right hand dominant; play multiple musical instruments,guitar, banjo, mandolin;baseball,switch hitter; ;fine motor skills ambidextrous
+            - right handed dominant, left handed for eating, riding and sport when younger.
+            - left handed in hockey and dominant left handed clapping; everything else right handed
+            - right handed, but ambidexterous in sports, music, filing, cutting, etc.
+            - right handed but play cards, pay at cash registers left handed
+            - right handed but eat with left hand
+            - right handed but throw ball overarm with my left
+            - right handed dominant with left for computer mouse
+            - right handed. hit left handed in baseball & golf
+            - right handed but prefer dribbling basketball with left
+            - right handed dominant, left handed for eating
+          both:
+            - ambidexterous
+            - ambidexterous, write with right hand
+            - ambidexterous, write with left hand
+            - mixed handed
+            - mixed handed (right for writing / left for other)
+            - "ambidexterous: more strength in left (torque: opening jars, toothbrush, pulling rope). minutiae/details with right (writing, threading needle)."
+            - cross dominant, favouring right side somewhat more
+        dropped:  # born one way and trained the other: the question the study asked has no one answer for them
+          - was born left handed but forced to be right
+          - left handed trained right handed as child
+          - left handed, but write with right hand
+          - left handed at birth, trained right handed as child, ambidextrous adult
+          - 70%
+      - column: Left-handed
+        classes:
+          left: [i am left handed]
+          right: [i am right handed]
+        dropped: [parents right handed]
+  both_hands:
+    category: "Using both hands equally well, as people described it"
+    test: lean
+    has: both
+    lacks: right
+    questions: *hand

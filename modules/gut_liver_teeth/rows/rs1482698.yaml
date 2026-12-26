@@ -19,8 +19,8 @@ effect:
   effect_size: 0.02
   effect_measure: beta
   effect_unit: >-
-    A step in the usual spread between people, in a score combining decayed, missing and filled tooth surfaces with
-    what people said about their own teeth, per copy of the effect allele
+    steps in the usual spread between people, in a score combining decayed, missing and filled tooth surfaces
+    with what people said about their own teeth, per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -89,8 +89,8 @@ studies:
   effect_size: 0.02
   effect_measure: beta
   effect_unit: >-
-    A step in the usual spread between people, in a score combining decayed, missing and filled tooth surfaces with
-    what people said about their own teeth, per copy of the effect allele
+    steps in the usual spread between people, in a score combining decayed, missing and filled tooth surfaces
+    with what people said about their own teeth, per copy of the effect allele
   study_design: gwas_meta_analysis
   analysis_note: "z-score meta-analysis weighted by effective sample size of DMFS (GLIDE) and dentures (UK Biobank); Supplementary Data 3"
   statistical_test: >-
@@ -116,8 +116,8 @@ studies:
   effect_size: 0.023
   effect_measure: beta
   effect_unit: >-
-    A step in the usual spread between people, in how many tooth surfaces are decayed, missing or filled, per copy
-    of the effect allele
+    steps in the usual spread between people, in how many tooth surfaces are decayed, missing or filled, per
+    copy of the effect allele
   study_design: gwas_meta_analysis
   analysis_note: "linear regression, additive model, meta-analysis of the GLIDE studies (DMFS alone); Supplementary Data 3"
   statistical_test: >-

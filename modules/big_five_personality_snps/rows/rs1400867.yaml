@@ -27,10 +27,10 @@ genotypes:
     389,000 people of European ancestry (Turley 2018), the A version went with higher subjective wellbeing
     scores than the G version, on average. That analysis also drew on studies of neuroticism and depressive
     symptoms. In that study the A version made up about 13 % of the versions at this spot and the G version
-    the rest. The newest and largest personality study (about 1.1 million people) does not list it among its
-    lead variants. Mood and wellbeing are shaped far more by life circumstances, experience and chance than by
-    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
-    psychological assessment.
+    the rest. The newest and largest personality study (about 1.1 million people) does not count this spot
+    among its main findings. Mood and wellbeing are shaped far more by life circumstances, experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
+    diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
   phenotype: "Higher wellbeing: 1 A"
@@ -39,10 +39,10 @@ genotypes:
     earlier study of about 389,000 people of European ancestry (Turley 2018), each A copy went with higher
     subjective wellbeing scores than a G copy, on average. That analysis also drew on studies of neuroticism
     and depressive symptoms. In that study the A version made up about 13 % of the versions at this spot and
-    the G version the rest. The newest and largest personality study (about 1.1 million people) does not list
-    it among its lead variants. Mood and wellbeing are shaped far more by life circumstances, experience and
-    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
-    diagnosis or a psychological assessment.
+    the G version the rest. The newest and largest personality study (about 1.1 million people) does not count
+    this spot among its main findings. Mood and wellbeing are shaped far more by life circumstances,
+    experience and chance than by any single DNA spot, and this result says nothing useful about you on its
+    own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
   phenotype: "Wellbeing: 0 A copies"
@@ -51,10 +51,10 @@ genotypes:
     389,000 people of European ancestry (Turley 2018), the G version went with lower subjective wellbeing
     scores than the A version, on average. That analysis also drew on studies of neuroticism and depressive
     symptoms. In that study the A version made up about 13 % of the versions at this spot and the G version
-    the rest. The newest and largest personality study (about 1.1 million people) does not list it among its
-    lead variants. Mood and wellbeing are shaped far more by life circumstances, experience and chance than by
-    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
-    psychological assessment.
+    the rest. The newest and largest personality study (about 1.1 million people) does not count this spot
+    among its main findings. Mood and wellbeing are shaped far more by life circumstances, experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
+    diagnosis or a psychological assessment.
 flags:
 - token: legacy_affective
 studies:
@@ -63,7 +63,8 @@ studies:
   role: anchor
   trait: wellbeing
   population: >-
-    Turley 2018 MTAG of subjective well-being with neuroticism and depressive symptoms, people of European ancestry
+    Turley 2018 joint analysis of subjective well-being with neuroticism and depressive symptoms, people of
+    European ancestry
   ancestry:
   - EUR
   p_value: '1.25769883397e-09'
@@ -73,7 +74,8 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "MTAG, Supplementary Table 14 Panel C (subjective well-being): beta 0.0168324221705 for A (effect/other A/G), effect-allele frequency 0.1267"
   statistical_test: >-
-    MTAG, panel C (subjective well-being): for A (effect/other A/G), effect-allele frequency 0.1267
+    Subjective well-being analysed together with related traits; the figure is for the A version (the other is
+    G), which is on about 12.7 % of chromosomes there
   sample_size: 388538
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -82,7 +84,8 @@ studies:
   role: other
   trait: neuroticism
   population: >-
-    Turley 2018 MTAG of neuroticism with subjective well-being and depressive symptoms, people of European ancestry
+    Turley 2018 joint analysis of neuroticism with subjective well-being and depressive symptoms, people of
+    European ancestry
   ancestry:
   - EUR
   p_value: '4.59236648709e-09'
@@ -92,7 +95,7 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "MTAG, Supplementary Table 14 Panel B (neuroticism): beta -0.0249642799297 for A (effect/other A/G)"
   statistical_test: >-
-    MTAG, panel B (neuroticism): for A (effect/other A/G)
+    Neuroticism analysed together with related traits; the figure is for the A version (the other is G)
   sample_size: 165002
   sample_unit: individuals
   curator: claude-opus-5-5

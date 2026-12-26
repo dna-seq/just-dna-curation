@@ -27,7 +27,7 @@ genotypes:
 - genotype: G/G
   state: neutral
   phenotype: 'Blood fat: 0 A copies'
-  conclusion: At this spot near the BCKDK gene you carry two copies of the G version. In the largest study of blood fats (Graham
+  conclusion: At this spot near the BCKDK gene you carry two copies of the G version. In a large study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with higher triglycerides, a
     blood fat (+0.0139 standard deviations per A copy). The A version was on about 61 % of chromosomes in that
     study. One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine
@@ -35,7 +35,7 @@ genotypes:
 - genotype: A/G
   state: risk
   phenotype: 'More blood fat: 1 A'
-  conclusion: At this spot near the BCKDK gene you carry one copy of the A version and one of the G version. In the largest
+  conclusion: At this spot near the BCKDK gene you carry one copy of the A version and one of the G version. In a large
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the A version went
     with higher triglycerides, a blood fat (+0.0139 standard deviations per A copy). The A version was on about
     61 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
@@ -44,7 +44,7 @@ genotypes:
 - genotype: A/A
   state: risk
   phenotype: 'More blood fat: 2 A'
-  conclusion: At this spot near the BCKDK gene you carry two copies of the A version. In the largest study of blood fats (Graham
+  conclusion: At this spot near the BCKDK gene you carry two copies of the A version. In a large study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with higher triglycerides, a
     blood fat (+0.0139 standard deviations per A copy). The A version was on about 61 % of chromosomes in that
     study. One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine

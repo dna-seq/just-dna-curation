@@ -19,32 +19,35 @@ genotypes:
   state: neutral
   phenotype: "Wellbeing: source table unverified"
   conclusion: >-
-    At this spot near the GATAD2B gene you carry two copies of the A version. Source table unverified: the GWAS Catalog
-    records an earlier study of wellbeing (Okbay 2016, about 166,000 people of European ancestry) as reporting this
-    spot, but we could not reach the study's own table to check its result, so no direction is given here. The newest
-    and largest personality study (about 1.1 million people) does not list it among its lead variants. Mood and
-    wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA spot, and this
-    result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the GATAD2B gene you carry two copies of the A version. Source table unverified: the
+    GWAS Catalog records an earlier study of wellbeing (Okbay 2016, about 166,000 people of European ancestry)
+    as reporting this spot, but we could not reach the study's own table to check its result, so no direction
+    is given here. The newest and largest personality study (about 1.1 million people) does not count this
+    spot among its main findings. Mood and wellbeing are shaped far more by life circumstances, experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
+    diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
   phenotype: "Wellbeing: source table unverified"
   conclusion: >-
-    At this spot near the GATAD2B gene you carry one copy of the A version and one of the G version. Source table
-    unverified: the GWAS Catalog records an earlier study of wellbeing (Okbay 2016, about 166,000 people of European
-    ancestry) as reporting this spot, but we could not reach the study's own table to check its result, so no direction
-    is given here. The newest and largest personality study (about 1.1 million people) does not list it among its lead
-    variants. Mood and wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA
-    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the GATAD2B gene you carry one copy of the A version and one of the G version. Source
+    table unverified: the GWAS Catalog records an earlier study of wellbeing (Okbay 2016, about 166,000 people
+    of European ancestry) as reporting this spot, but we could not reach the study's own table to check its
+    result, so no direction is given here. The newest and largest personality study (about 1.1 million people)
+    does not count this spot among its main findings. Mood and wellbeing are shaped far more by life
+    circumstances, experience and chance than by any single DNA spot, and this result says nothing useful
+    about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
   phenotype: "Wellbeing: source table unverified"
   conclusion: >-
-    At this spot near the GATAD2B gene you carry two copies of the G version. Source table unverified: the GWAS Catalog
-    records an earlier study of wellbeing (Okbay 2016, about 166,000 people of European ancestry) as reporting this
-    spot, but we could not reach the study's own table to check its result, so no direction is given here. The newest
-    and largest personality study (about 1.1 million people) does not list it among its lead variants. Mood and
-    wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA spot, and this
-    result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the GATAD2B gene you carry two copies of the G version. Source table unverified: the
+    GWAS Catalog records an earlier study of wellbeing (Okbay 2016, about 166,000 people of European ancestry)
+    as reporting this spot, but we could not reach the study's own table to check its result, so no direction
+    is given here. The newest and largest personality study (about 1.1 million people) does not count this
+    spot among its main findings. Mood and wellbeing are shaped far more by life circumstances, experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
+    diagnosis or a psychological assessment.
 flags:
 - token: legacy_affective
 - token: source_table_missing:okbay2016_supplement
@@ -54,12 +57,14 @@ studies:
   role: other
   trait: wellbeing
   population: >-
-    Okbay 2016, about 166,000 people of European ancestry (as the GWAS Catalog records it)
+    Okbay 2016, about 166,000 people of European ancestry (as the GWAS Catalog, a public list of such studies,
+    records it)
   ancestry:
   - EUR
   stat_significance: unknown
   study_design: gwas
   analysis_note: "not read: Okbay 2016 Supplementary Tables: Europe PMC lists them with no URL a script can fetch; the main text does not name it"
   statistical_test: >-
-    Not read: Okbay 2016: Europe PMC lists them with no URL a script can fetch; the main text does not name it
+    We could not obtain the paper's table for this spot, and its main text does not name the spot; the entry
+    is taken from the GWAS Catalog, a public list of such studies
   curator: claude-opus-5-5

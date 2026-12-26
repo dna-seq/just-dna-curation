@@ -1,4 +1,4 @@
-# Brain ageing, version 0.1.0
+# Brain ageing, version 0.1.1
 
 A module about four conditions of the brain: dementia, stroke, epilepsy and Parkinson's disease. Each row says which
 version of a DNA spot was, on average, a little more or a little less common among people with the condition. **None of
@@ -15,23 +15,44 @@ education. Sudden weakness on one side, a drooping face or speech that will not 
 
 ## What each section is
 
-- **Dementia: common spots, not counting the APOE gene.** Alzheimer's disease and the dementias related to it. 89 spots, from
-  a study of European ancestry with 128,681 cases. Many of those cases do not have dementia themselves: they told the study
-  that a parent had it. So the figures describe that mixed group.
-- **Stroke: a blood clot or a bleed that cuts the brain's blood supply.** 39 spots, from a study of five ancestry groups. Each
-  row says whether its figure is for any stroke or only for the kind caused by a clot.
-- **Stroke from a furred-up large artery**, 3 spots; **stroke from a clot that travelled from the heart**, 5 spots; and **stroke
-  in one of the brain's smallest vessels**, 5 spots. The same study looked at these three kinds of clot apart, because they
-  have different causes.
-- **Epilepsy of any kind**, 4 spots, and **generalised epilepsy**, 20 spots. In generalised epilepsy a seizure takes in the
-  whole brain from the start. One large study found the places and published no figure for the size of the effect. The
-  figures come from a second study, in Finland, and may differ elsewhere.
-- **Parkinson's disease: common spots.** A disease that slowly affects movement. 47 spots. 38 come from a study of European ancestry
-  with 37,688 people who have the disease and 18,618 who have a close relative with it. They are only the spots that were
-  new in that study; 52 others that it reports are not here yet. Nine come from a later study of four ancestry groups
-  (European, East Asian, Latin American and African), with 49,049 people who have the disease. That study includes the
-  first one, so its people are not extra to the first study's, and it cannot confirm the first 38. Rare changes in genes such as LRRK2 and GBA have larger
-  effects and are not in this module.
+The report lists one section per entry below.
+
+- **Dementia: common spots, not counting the APOE gene:** Alzheimer's disease and the dementias related to it, in which
+  memory and thinking slowly fail. 89 spots, from a study of European ancestry with 128,681 cases. Many of those cases do
+  not have dementia themselves: they told the study that a parent, a brother or a
+  sister had it. So the figures describe that mixed group.
+- **Stroke: a blood clot or a bleed that cuts the brain's blood supply:** a stroke happens when part of the brain loses
+  its blood supply, most often because a clot blocks a vessel. 39 spots, from the large 2022 stroke study (GIGASTROKE) of
+  five ancestry groups. Each row
+  says whether its figure is for any stroke or only for the kind caused by a clot.
+- **Stroke from a furred-up large artery: a clot on a narrowed vessel in the neck or head:** the kind of stroke in which
+  a clot forms where fatty deposits have narrowed a large artery. 3 spots. The large 2022 stroke study (GIGASTROKE) looked at three kinds of
+  clot apart, because they have different causes, and this is one of them.
+- **Stroke from a clot that travelled from the heart, which an irregular heartbeat can throw:** the kind of stroke in
+  which a clot forms in the heart and is carried up to the brain. 5 spots, from the large 2022 stroke study (GIGASTROKE) that
+  all the stroke sections use.
+- **Stroke in one of the brain's smallest vessels, which leaves a small deep scar:** the kind of stroke in which one of
+  the fine vessels deep in the brain is blocked. 5 spots, from the large 2022 stroke study (GIGASTROKE).
+- **Epilepsy of any kind: repeated seizures a doctor diagnoses:** epilepsy is a tendency to have seizures, which are
+  bursts of abnormal electrical activity in the brain. 4 spots. One large study found the places and published no
+  figure for the size of the effect, so a headline here gives a direction and no size. Where a text quotes a
+  figure, it comes from a second study, in Finland, and may differ elsewhere.
+- **Generalised epilepsy: seizures that take in the whole brain from the start:** the form of epilepsy in which a seizure
+  begins on both sides of the brain at once. 20 spots, from the same large study as the section on epilepsy of any
+  kind. It published no figure for the size of the effect, so a headline here gives a direction and no size.
+- **Parkinson's disease: common spots:** a disease that slowly affects movement, with shaking, stiffness and slowness.
+  47 spots. 38 come from a study of European ancestry with 37,688 people who have the disease and 18,618 who have a
+  close relative with it. They are only the spots that were new in that study; 52 others that it reports are not here
+  yet. Nine come from a later study of four ancestry groups (European, East Asian, Latin American and African), with
+  49,049 people who have the disease and 18,618 who have a close relative with it. That study includes the first one, so its people are not extra to the first
+  study's, and it cannot confirm the first 38. Rare changes in genes such as LRRK2 and GBA have larger effects and are
+  not in this module.
+
+## How to read the evidence letter
+
+- **Tiers.** The letter says how well a spot's link to the condition is supported, never how large its effect is.
+  **A**: found in a large study and seen again, pointing the same way, in a separate group of people. **B**: found in
+  one large study, and not firmly seen again. For some stroke spots a follow-up group pointed the same way, but weakly.
 
 ## The score for Alzheimer's disease
 
@@ -46,7 +67,7 @@ A polygenic score adds up many spots into one number and places a person within 
 
 **The score is weak, even with APOE in it.** Pick one person with the disease and one without: the first has the higher score
 in 60 to 66 of 100 such pairs, where chance gives 50. The spots around APOE carry most of its weight. It was built and
-tested in people of European ancestry only, so it says less about anyone else. It is shown only when at least half of its
+tested in people of European ancestry only, so it says less about anyone else. Some of the spots it adds up are also listed one by one in the dementia section, so the score and that section are not two separate pieces of evidence. It is shown only when at least half of its
 spots can be read. The other sections have no score yet.
 
 ## How heritable is it
@@ -58,14 +79,23 @@ found" means that no published figure has been read yet: it never means that gen
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Dementia: common spots, not counting the APOE gene | not yet found | not yet found | Unknown here |
-| Stroke: a blood clot or a bleed that cuts the brain's blood supply | not yet found | not yet found | Unknown here |
-| Stroke from a furred-up large artery: a clot on a narrowed vessel in the neck or head | not yet found | not yet found | Unknown here |
-| Stroke from a clot that travelled from the heart, which an irregular heartbeat can throw | not yet found | not yet found | Unknown here |
-| Stroke in one of the brain's smallest vessels, which leaves a small deep scar | not yet found | not yet found | Unknown here |
-| Epilepsy of any kind: repeated seizures a doctor diagnoses | not yet found | not yet found | Unknown here |
-| Generalised epilepsy: seizures that take in the whole brain from the start | not yet found | not yet found | Unknown here |
+| Dementia: common spots, not counting the APOE gene | not yet found | not yet found | Unknown: the study behind these spots measured no inherited share, and no figure from another study has been read yet. This does not mean that genes play no part |
+| Stroke: a blood clot or a bleed that cuts the brain's blood supply | not yet found | not yet found | Unknown: the study behind these spots measured no inherited share, and no figure from another study has been read yet. This does not mean that genes play no part |
+| Stroke from a furred-up large artery: a clot on a narrowed vessel in the neck or head | not yet found | not yet found | Unknown: the study behind these spots measured no inherited share, and no figure from another study has been read yet. This does not mean that genes play no part |
+| Stroke from a clot that travelled from the heart, which an irregular heartbeat can throw | not yet found | not yet found | Unknown: the study behind these spots measured no inherited share, and no figure from another study has been read yet. This does not mean that genes play no part |
+| Stroke in one of the brain's smallest vessels, which leaves a small deep scar | not yet found | not yet found | Unknown: the study behind these spots measured no inherited share, and no figure from another study has been read yet. This does not mean that genes play no part |
+| Epilepsy of any kind: repeated seizures a doctor diagnoses | not yet found | not yet found | Unknown: the study behind these spots measured no inherited share, and no figure from another study has been read yet. This does not mean that genes play no part |
+| Generalised epilepsy: seizures that take in the whole brain from the start | not yet found | not yet found | Unknown: the study behind these spots measured no inherited share, and no figure from another study has been read yet. This does not mean that genes play no part |
 | Parkinson's disease: common spots | not yet found | about 22 % (18 to 26 %, in patients examined by a clinician) | Low to moderate; the 47 spots here explain only a part of it |
+
+## What changed in 0.1.1
+
+- **At 23 spots the result now counts the less common version.** Before, it counted the version that most people carry twice, so
+  a headline and its text could seem to point different ways. The studies' figures are the same, told from the other version.
+- **rs60401382, a stroke spot near HTRA1, has evidence letter B, where it had A.** Its study shows no
+  separate group of people in which the link was found again.
+- The dementia texts say that part of the people counted had a parent, a brother or a sister with dementia, not only a parent.
+- No spot was added or removed.
 
 ## What changed in 0.1.0
 
@@ -77,7 +107,8 @@ The first release: 212 places in the DNA, in eight sections, and one polygenic s
   Table 2. All 89 rows are tier B: earlier studies that found these places share samples with it.
 - **Stroke.** The GIGASTROKE consortium's 2022 cross-ancestry meta-analysis (PMID 36180795), Supplementary Table 4. The tier is the
   paper's own confidence class in Supplementary Table 14: high is A, intermediate is B. Low-confidence places did not repeat
-  and are not in the report.
+  and are not in the report. One place is an exception: rs60401382, near HTRA1, is B. The paper calls it high because rare changes
+  in that gene cause a stroke disease of their own, not because the link was found again in another group of people.
 - **Epilepsy.** The International League Against Epilepsy's 2023 meta-analysis (PMID 37653029), Table 1, for the places; FinnGen
   release 12 for the odds ratios. Tier A means that FinnGen points the same way at a P value under 0.05.
 - **Parkinson's disease.** Nalls 2019 (PMID 31701892), Table 1, 38 rows; and Kim 2024 (PMID 38155330), Table 2, nine of its

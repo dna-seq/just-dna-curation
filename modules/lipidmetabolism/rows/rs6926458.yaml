@@ -25,7 +25,7 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'lipoprotein(a): 0 A copies'
+  phenotype: 'Lipoprotein(a): 0 A copies'
   conclusion: At this spot near the LPA gene you carry two copies of the G version. Lipoprotein(a) is a blood fat set
     almost entirely by the LPA gene; a high level raises the risk of heart disease. In UK Biobank, the A version went
     with a higher lipoprotein(a) level than the G version (+0.2198 standard deviations). The less common version here, G, is on about 23 % of chromosomes. The spots in this gene

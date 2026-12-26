@@ -32,8 +32,8 @@ genotypes:
   phenotype: "Lower mood instability: 1 A"
   conclusion: >-
     At this spot near the NUP160 gene you carry one copy of the C version and one of the A version. In an
-    earlier study of about 368,000 people, each C copy went with a higher chance of answering yes to the
-    questionnaire item on mood swings than an A copy, on average. The study reports the direction and how
+    earlier study of about 368,000 people, each A copy went with a lower chance of answering yes to the
+    questionnaire item on mood swings than a C copy, on average. The study reports the direction and how
     strong the statistical evidence is, not how large the difference is on a personality scale. The newest and
     largest study (about 1.1 million people) places this spot within a signal it links to personality, led by
     a nearby variant (rs7944584), whose own result is reported separately. Personality is shaped far more by
@@ -62,7 +62,8 @@ studies:
   role: anchor
   trait: mood_instability
   population: >-
-    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+    UK Biobank, two samples pooled, people of European ancestry; a study of the single questions of a
+    neuroticism questionnaire
   ancestry:
   - EUR
   p_value: '2.822e-08'

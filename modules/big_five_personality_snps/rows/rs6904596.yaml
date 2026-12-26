@@ -20,21 +20,21 @@ genotypes:
   phenotype: "Higher wellbeing: 2 A"
   conclusion: >-
     At this spot near the HNRNPA1P1 gene you carry two copies of the A version. In an earlier study of about
-    543,000 people of European ancestry, the A version went with slightly higher subjective wellbeing scores
-    than the G version, on average. In that study the A version made up about 10 % of the versions at this
-    spot and the G version the rest. The newest and largest personality study (about 1.1 million people) does
-    not list it among its lead variants. Mood and wellbeing are shaped far more by life circumstances,
-    experience and chance than by any single DNA spot, and this result says nothing useful about you on its
-    own. Not a diagnosis or a psychological assessment.
+    543,000 people of European ancestry, the A version went with higher subjective wellbeing scores than the G
+    version, on average. In that study the A version made up about 10 % of the versions at this spot and the G
+    version the rest. The newest and largest personality study (about 1.1 million people) does not count this
+    spot among its main findings. Mood and wellbeing are shaped far more by life circumstances, experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
+    diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
   phenotype: "Higher wellbeing: 1 A"
   conclusion: >-
     At this spot near the HNRNPA1P1 gene you carry one copy of the A version and one of the G version. In an
-    earlier study of about 543,000 people of European ancestry, each A copy went with slightly higher
-    subjective wellbeing scores than a G copy, on average. In that study the A version made up about 10 % of
-    the versions at this spot and the G version the rest. The newest and largest personality study (about 1.1
-    million people) does not list it among its lead variants. Mood and wellbeing are shaped far more by life
+    earlier study of about 543,000 people of European ancestry, each A copy went with higher subjective
+    wellbeing scores than a G copy, on average. In that study the A version made up about 10 % of the versions
+    at this spot and the G version the rest. The newest and largest personality study (about 1.1 million
+    people) does not count this spot among its main findings. Mood and wellbeing are shaped far more by life
     circumstances, experience and chance than by any single DNA spot, and this result says nothing useful
     about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
@@ -42,12 +42,12 @@ genotypes:
   phenotype: "Wellbeing: 0 A copies"
   conclusion: >-
     At this spot near the HNRNPA1P1 gene you carry two copies of the G version. In an earlier study of about
-    543,000 people of European ancestry, the G version went with slightly lower subjective wellbeing scores
-    than the A version, on average. In that study the A version made up about 10 % of the versions at this
-    spot and the G version the rest. The newest and largest personality study (about 1.1 million people) does
-    not list it among its lead variants. Mood and wellbeing are shaped far more by life circumstances,
-    experience and chance than by any single DNA spot, and this result says nothing useful about you on its
-    own. Not a diagnosis or a psychological assessment.
+    543,000 people of European ancestry, the G version went with lower subjective wellbeing scores than the A
+    version, on average. In that study the A version made up about 10 % of the versions at this spot and the G
+    version the rest. The newest and largest personality study (about 1.1 million people) does not count this
+    spot among its main findings. Mood and wellbeing are shaped far more by life circumstances, experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
+    diagnosis or a psychological assessment.
 flags:
 - token: legacy_affective
 studies:
@@ -66,7 +66,8 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Supplementary Table 3, European meta-analysis, all cohorts: beta 0.019 for A (A1/A2 A/G), A1 frequency 0.104"
   statistical_test: >-
-    European meta-analysis, all cohorts: for A (A1/A2 A/G), A1 frequency 0.104
+    All the European groups pooled; the figure is for the A version (the other is G), which is on about 10.4 %
+    of chromosomes there
   sample_size: 543301
   sample_unit: individuals
   curator: claude-opus-5-5

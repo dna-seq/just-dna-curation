@@ -40,11 +40,12 @@ genotypes:
   conclusion: >-
     Genome-wide in one large study, small effect (research grade): You carry two copies of the less common A
     version at this spot near the IRS1 gene. An estimated 12 in 100 people of European ancestry carry this
-    combination. The A version was linked to lower odds of coronary artery disease, about 4 % lower for one
-    copy. That figure was measured at rs952227, a spot nearby that is inherited together with this one, in
-    over a million people of mostly European ancestry. This module also reports the same signal through
-    rs952227, so the two are one finding, not two. Blood pressure, cholesterol, smoking and diabetes matter
-    far more. This is not a diagnosis.
+    combination. The A version was linked to lower odds of coronary artery disease. Smaller studies measured a
+    size at this spot itself. The figure given here comes from rs952227, a spot nearby that is inherited
+    together with this one: there the odds were about 4 % lower for one copy, in over a million people of
+    mostly European ancestry. This module also reports the same signal through rs952227, so the two are one
+    finding, not two. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a
+    diagnosis.
 - genotype: A/C
   state: protective
   phenotype: 'Lower odds: 1 A'
@@ -52,20 +53,22 @@ genotypes:
     Genome-wide in one large study, small effect (research grade): You carry one copy of the less common A
     version and one of the C version at this spot near the IRS1 gene. An estimated 44 in 100 people of
     European ancestry carry this combination. The A version was linked to lower odds of coronary artery
-    disease, about 4 % lower for one copy. That figure was measured at rs952227, a spot nearby that is
-    inherited together with this one, in over a million people of mostly European ancestry. This module also
-    reports the same signal through rs952227, so the two are one finding, not two. Blood pressure,
-    cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    disease. Smaller studies measured a size at this spot itself. The figure given here comes from rs952227, a
+    spot nearby that is inherited together with this one: there the odds were about 4 % lower for one copy, in
+    over a million people of mostly European ancestry. This module also reports the same signal through
+    rs952227, so the two are one finding, not two. Blood pressure, cholesterol, smoking and diabetes matter
+    far more. This is not a diagnosis.
 - genotype: C/C
   state: neutral
   phenotype: 'Coronary disease: 0 A copies'
   conclusion: >-
     Genome-wide in one large study, small effect (research grade): You carry two copies of the common C
     version at this spot near the IRS1 gene. An estimated 43 in 100 people of European ancestry carry this
-    combination. You have no copy of the A version, which was linked to lower odds of coronary artery disease,
-    about 4 % lower for one copy. This module also reports the same signal through rs952227, so the two are
-    one finding, not two. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a
-    diagnosis.
+    combination. You have no copy of the A version, which was linked to lower odds of coronary artery disease.
+    Smaller studies measured a size at this spot itself. The figure given here comes from the nearby spot
+    rs952227, inherited together with it, where the odds were about 4 % lower for one copy. This module also
+    reports the same signal through rs952227, so the two are one finding, not two. Blood pressure,
+    cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 flags:
 - token: locus_overlap:rs952227
   cites:
@@ -114,7 +117,7 @@ studies:
   study_design: cohort
   analysis_note: "Table 3, Cox, coded allele C"
   statistical_test: >-
-    Cox, coded allele C
+    People followed over time; the version counted is C
   sample_size: 12316
   sample_unit: individuals
   n_cases: 3963
@@ -123,7 +126,7 @@ studies:
   quote: q6
   role: other
   population: >-
-    WTCCC, UK; replicated in the German MI Family Study (q7)
+    WTCCC, UK; replicated in the German MI Family Study
   ancestry:
   - EUR
   p_value: 1.19×10−5
@@ -136,7 +139,8 @@ studies:
   study_design: gwas
   analysis_note: "Table 2, WTCCC, per risk allele C (minor allele A); German OR 1.20 (1.06 to 1.35), P 0.004"
   statistical_test: >-
-    WTCCC, per risk allele C (minor allele A); German OR 1.20 (1.06 to 1.35), P 0.004
+    WTCCC, per copy of the risk version C (A the rarer); in the German study the odds ratio is 1.20 (range
+    1.06 to 1.35)
   curator: claude-opus-5-5
 - note: pmid-19164808
   quote: q7
@@ -155,7 +159,8 @@ studies:
   study_design: case_control
   analysis_note: "Table 2, pooled, CAD, per risk allele C; corrected P 0.419"
   statistical_test: >-
-    Pooled, CAD, per risk allele C; corrected P 0.419
+    Pooled, coronary artery disease, per copy of the paper's risk version C; not significant after correction
+    for the number of tests
   sample_size: 22755
   sample_unit: individuals
   n_cases: 11550
@@ -193,7 +198,7 @@ studies:
   study_design: cohort
   analysis_note: "Table 1; heterozygote HR 1.08 (0.84 to 1.39), homozygote 1.16 (0.71 to 1.92) for the table's risk allele C, whose labelling is unclear"
   statistical_test: >-
-    Heterozygote HR 1.08 (0.84 to 1.39), homozygote 1.16 (0.71 to 1.92) for the paper's risk allele C, whose labelling is
-    unclear
+    Hazard ratio 1.08 (range 0.84 to 1.39) for one copy and 1.16 (range 0.71 to 1.92) for two copies of the
+    paper's risk version C, whose labelling is unclear
   n_cases: 137
   curator: claude-opus-5-5

@@ -54,7 +54,8 @@ studies:
   quote: q18
   role: anchor
   population: >-
-    Thibord 2022, VTE discovery meta-analysis: up to 81,669 cases from 30 studies, several ancestries
+    Thibord 2022, discovery meta-analysis of blood clots in the veins: up to 81,669 cases from 30 studies,
+    several ancestries
   p_value: '2.89E-15'
   p_value_num: 2.89e-15
   stat_significance: significant
@@ -64,7 +65,7 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "cross-ancestry GWAS meta-analysis, Table 1 (pmid-36154123#q2)"
   statistical_test: >-
-    Cross-ancestry GWAS meta-analysis
+    Genome-wide studies of several ancestries pooled
   n_cases: 81669
   curator: claude-opus-5-5
 - note: pmid-36154123

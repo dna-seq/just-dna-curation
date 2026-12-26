@@ -1,4 +1,4 @@
-# Cholesterol and blood fats (version 3.0.11)
+# Cholesterol and blood fats (version 3.0.12)
 
 **Read first: the 21 lipoprotein(a) spots lie close together in one gene and share one signal. Never add their effects up.**
 
@@ -24,6 +24,17 @@ section holds rows of more than one trait, its row names each.
 | Good cholesterol, the HDL on a blood test | about 27 % (Chinese adult twins) | not yet found | Low to moderate (genes overall; common spots not yet found) |
 | Lipoprotein(a), a fat particle you inherit | about 94 % (a study of women twins) | not yet found | High (genes overall; common spots not yet found) |
 | Rare strong changes to cholesterol and heart risk | bad cholesterol: about 66 % (Chinese adult twins); heart disease: 40 to 60 % (twins, deaths from heart disease) | heart disease: 30 to 36 % (a share of the underlying risk, in the Million Veteran Program) | Moderate |
+
+## What changed in 3.0.12
+
+- **At two more spots, people with the common version are no longer marked "Higher risk".** At rs328, near the LPL gene, and
+  at rs6756629, near ABCG5, about nine copies in ten are the version that raises the level. Both spots now count the rarer
+  version, which goes with a lower level. One or two copies of it are marked as helpful, and two common copies are neutral.
+- **The gene named at rs6756629 is ABCG5,** as in the table of its study.
+- **At rs11591147, near PCSK9, the text for two copies of T no longer calls that the usual result.** It is the uncommon one.
+- The texts say "a large study of blood fats" where they said "the largest". The section texts name that study and its size.
+- "More spots for cholesterol and blood fats" now explains its sizes and its marks.
+- No spot was added or removed.
 
 ## What changed in 3.0.11
 
@@ -159,19 +170,20 @@ genome-wide significant in one study. C: weaker evidence.
 The report lists one section per entry below.
 
 - **Bad cholesterol, the LDL on a blood test:** This section is about the cholesterol carried in LDL particles, often
-  called "bad" cholesterol. A high level builds up in artery walls and raises the risk of heart disease. Graham 2021
-  measured it in up to 1.65 million people of five ancestry groups.
+  called "bad" cholesterol. A high level builds up in artery walls and raises the risk of heart disease. One large study
+  (Graham 2021) measured it at each spot, in up to about 1.5 million people of five ancestry groups.
   Sizes are given in standard deviations, a measure of how much people differ: about two people in three are within one
   standard deviation of the average. A mark says which way a version pushes the level, not whether your level is high. If most
   people carry the raising version, a result marked as raising can still go with a level below the average.
 - **Blood fats, the triglycerides on a blood test:** This section is about triglycerides, the main kind of fat carried
-  in the blood. A high level goes with heart disease, and a very high one with inflammation of the pancreas. The same
-  study measured it.
+  in the blood. A high level goes with heart disease, and a very high one with inflammation of the pancreas. One
+  large study (Graham 2021) measured it at each spot, in up to about 1.5 million people of five ancestry groups.
   Sizes are given in standard deviations, a measure of how much people differ: about two people in three are within one
   standard deviation of the average. A mark says which way a version pushes the level, not whether your level is high. If most
   people carry the raising version, a result marked as raising can still go with a level below the average.
 - **Good cholesterol, the HDL on a blood test:** This section is about the cholesterol carried in HDL particles, which
-  take it back to the liver. A low level goes with heart disease. The same study measured it.
+  take it back to the liver. A low level goes with heart disease. One large study (Graham 2021) measured it at each
+  spot, in up to about 1.5 million people of five ancestry groups.
   Sizes are given in standard deviations, a measure of how much people differ: about two people in three are within one
   standard deviation of the average. No result here carries a mark, because more of it is not clearly better.
 - **Lipoprotein(a), a fat particle you inherit:** This section is about lipoprotein(a), a particle like the one that
@@ -183,15 +195,19 @@ The report lists one section per entry below.
   people carry the raising version, a result marked as raising can still go with a level below the average.
 - **Rare strong changes to cholesterol and heart risk:** This section is about single DNA changes in the PCSK9, APOC3,
   LPA and CETP genes that have a large effect. Nine report the odds of heart disease and one reports bad cholesterol.
-  The PCSK9, APOC3 and CETP figures are for carriers of any change of that kind in the gene, not for this one change
-  alone.
+  Most of the PCSK9, APOC3 and CETP figures are for carriers of any change of that kind in the gene, not for the one
+  change alone. The PCSK9 spot rs11591147 is an exception: its figure was measured for that very change.
 - **More spots for cholesterol and blood fats:** This section holds 15 further spots: 6 for bad cholesterol, 4 for good
   cholesterol and 5 for blood fats. Their evidence ranges from strong, for one APOE spot, to weak, and each row says
   how strong its own evidence is.
+  Most sizes are given in standard deviations, a measure of how much people differ: about two people in three are within one
+  standard deviation of the average. A mark says which way a version pushes the level, not whether your level is high. If most
+  people carry the raising version, a result marked as raising can still go with a level below the average.
 
 ## Limits
 
-- The PCSK9, APOC3 and CETP figures for heart disease are for carriers of any change of that kind, not for the single variant.
+- Most of the PCSK9, APOC3 and CETP figures for heart disease are for carriers of any change of that kind, not for the
+  single variant. That of rs11591147 is for the variant itself.
 - 17 blood-fat leads passed the study's ancestry-aware test but not its averaged one, and say so. Two more differ so much
   between ancestry groups that no single effect is shown.
 - One APOE spot alone does not show the APOE type; it takes two.

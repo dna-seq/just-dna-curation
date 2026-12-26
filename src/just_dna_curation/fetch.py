@@ -75,6 +75,7 @@ class Supplement(StrEnum):
     HELD = "held"  # Europe PMC holds supplementary files for this article; `fetch --supplement` brings them
     NOT_IN_EUROPEPMC = "not_in_europepmc"  # Europe PMC holds none; the publisher may still serve one
     UNKNOWN = "unknown"  # nothing was asked, or the answer did not say
+    UNREACHABLE = "unreachable"  # asked for, and the archive did not arrive whole: retry, it says nothing else
 
 
 class Outcome(StrEnum):
@@ -179,6 +180,11 @@ def _supplement(hit: dict, key: str, cache: Path, timeout: float, base: str, wan
                 Supplement.NOT_IN_EUROPEPMC if held == "N" else Supplement.UNKNOWN), ()
     # asked for, so the store is asked rather than its index: the two can disagree, and one request settles it
     reply = _request(SUPPLEMENTARY.format(base=base.rstrip("/"), pmcid=pmcid), timeout)
+    if reply.outcome is Outcome.UNREACHABLE:
+        # a timeout or a download that broke off is not "would not serve": PMID 40216741's archive was refused in
+        # words here and came down by a plain request a minute later (the curator, 2026-12-25)
+        log.info("%s: the supplementary archive for %s did not arrive (%s)", key, pmcid, reply.detail)
+        return Supplement.UNREACHABLE, ()
     if reply.outcome is not None or not reply.body.startswith(b"PK"):
         # two different 200s that are not an archive: an error bean where the article is not open access, which
         # says it is held and not ours to take; and an empty bean where there is nothing to serve (measured on
@@ -193,9 +199,9 @@ def _supplement(hit: dict, key: str, cache: Path, timeout: float, base: str, wan
     try:  # the names only: an archive from outside is listed, never extracted here
         with zipfile.ZipFile(path) as z:
             names = tuple(sorted(z.namelist()))
-    except zipfile.BadZipFile:
+    except zipfile.BadZipFile:  # it began as an archive and is not one: cut short on the way
         path.unlink(missing_ok=True)
-        return Supplement.HELD, ()
+        return Supplement.UNREACHABLE, ()
     return Supplement.IN_HAND, names
 
 

@@ -72,7 +72,8 @@ studies:
   study_design: case_control
   analysis_note: "Table 2, pooled, CAD, per risk allele C (the bracketed corrected P 1.000); MI OR 1.02 (0.97 to 1.07), P 0.521"
   statistical_test: >-
-    Pooled, CAD, per risk allele C (the bracketed corrected P 1.000); MI OR 1.02 (0.97 to 1.07), P 0.521
+    Pooled, coronary artery disease, per copy of the paper's risk version C; not significant after correction
+    for the number of tests. For heart attack the odds ratio is 1.02 (range 0.97 to 1.07), not significant
   sample_size: 22755
   sample_unit: individuals
   n_cases: 11550
@@ -93,7 +94,7 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "main text; no allele or OR given for rs17228212"
   statistical_test: >-
-    Main text; no allele or OR given for rs17228212
+    From the main text; no version and no odds ratio is given for rs17228212
   curator: claude-opus-5-5
 - note: pmid-17634449
   quote: q14
@@ -127,7 +128,8 @@ studies:
   study_design: cohort
   analysis_note: "Table 1; heterozygote HR 1.04 (0.80 to 1.35), homozygote 1.08 (0.64 to 1.81) for the table's risk allele C"
   statistical_test: >-
-    Heterozygote HR 1.04 (0.80 to 1.35), homozygote 1.08 (0.64 to 1.81) for the paper's risk allele C
+    Hazard ratio 1.04 (range 0.80 to 1.35) for one copy and 1.08 (range 0.64 to 1.81) for two copies of the
+    paper's risk version C
   n_cases: 137
   curator: claude-opus-5-5
 - note: pmid-35768776
@@ -139,7 +141,7 @@ studies:
   study_design: candidate_gene_case_control
   analysis_note: "no significant association; figures in split table cells, not quoted"
   statistical_test: >-
-    No significant association; figures in split table cells, not quoted
+    No significant association was found
   curator: claude-opus-5-5
 - note: pmid-21804106
   quote: q1
@@ -155,7 +157,8 @@ studies:
   study_design: meta_analysis
   analysis_note: "fixed-effects meta-analysis of CHD events; which allele the OR counts is not settled in the text read"
   statistical_test: >-
-    Fixed-effects meta-analysis of CHD events; which allele the OR counts is not settled in the text read
+    Studies of coronary heart disease events pooled; which version the odds ratio counts is not settled in the
+    text read
   curator: claude-opus-5-5
 - note: pmid-22042884
   quote: q6
@@ -174,7 +177,7 @@ studies:
   study_design: cohort
   analysis_note: "Table 3, Cox, coded allele T"
   statistical_test: >-
-    Cox, coded allele T
+    People followed over time; the version counted is T
   sample_size: 12404
   sample_unit: individuals
   n_cases: 4003

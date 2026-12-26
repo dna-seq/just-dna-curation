@@ -63,7 +63,8 @@ studies:
   quote: q4
   role: anchor
   population: >-
-    He 2024, UK Biobank exomes: 14,723 VTE cases and 334,315 controls, unrelated White British
+    He 2024, UK Biobank exomes: 14,723 people with a blood clot in the veins and 334,315 controls, unrelated
+    White British
   ancestry:
   - EUR
   p_value: 6.94 × 10−106
@@ -78,7 +79,7 @@ studies:
   study_design: exome_association
   analysis_note: "logistic regression, additive model, PLINK2 (pmid-38561338#q1); Table 2"
   statistical_test: >-
-    Logistic regression, additive model, PLINK2
+    Logistic regression that counts each copy of the letter alike
   sample_size: 349038
   sample_unit: individuals
   n_cases: 14723
@@ -88,7 +89,7 @@ studies:
   role: replication
   independent_of_anchor: true
   population: >-
-    FinnGen, VTE (the paper's FinnGen columns)
+    FinnGen, blood clots in the veins (the paper's FinnGen columns)
   ancestry:
   - EUR
   p_value: 1.57 × 10−98
@@ -100,5 +101,5 @@ studies:
   study_design: gwas
   analysis_note: "FinnGen VTE estimate as Table 2 prints it"
   statistical_test: >-
-    FinnGen VTE estimate as prints it
+    FinnGen's figure for blood clots in the veins, as the paper's Table 2 prints it
   curator: claude-opus-5-5

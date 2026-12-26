@@ -64,7 +64,8 @@ studies:
   role: anchor
   trait: loneliness
   population: >-
-    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+    UK Biobank, two samples pooled, people of European ancestry; a study of the single questions of a
+    neuroticism questionnaire
   ancestry:
   - EUR
   p_value: '6.602e-11'
@@ -83,7 +84,7 @@ studies:
   role: other
   trait: loneliness
   population: >-
-    Abdellaoui 2019 loneliness GWAS meta-analysis, UK Biobank among its samples
+    Abdellaoui 2019, several genome-wide scans of loneliness pooled, UK Biobank among its samples
   ancestry:
   - EUR
   p_value: 5.88E–14

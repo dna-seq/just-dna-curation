@@ -7,12 +7,15 @@ verdict_reason: >-
   A lead of the GIGASTROKE consortium's 2022 cross-ancestry meta-analysis, Supplementary Table 4A
   (pmid-36180795#q112): the table prints C as the effect allele against T, frequency 0.64, odds ratio 1.08 with an
   interval of 1.05-1.12, probability 3.682e-08, in 13126 events out of 649734. The measured outcome is a stroke in
-  one of the brain's smallest vessels, which leaves a small deep scar. Tier A: Supplementary Table 14 gives this
-  place a confidence of high (pmid-36180795#q113), which means it was seen again in the separate set of 89,084
-  people the authors gathered, in the same direction. The paper marks the locus as new. No weight. Gene: HTRA1, the
-  nearest label the paper gives, never a claim about cause.
+  one of the brain's smallest vessels, which leaves a small deep scar. Tier B: Supplementary Table 14
+  (pmid-36180795#q113) prints external replication FALSE for this place, so it was not seen again in the separate
+  set of 89,084 people the authors gathered; that set did not allow the stroke subtypes to be analysed. What
+  repeated is a nominal check between ancestries inside the discovery data. The table's confidence of HIGH carries
+  the mark for evidence of involvement in inherited single-gene stroke, which is a statement about the gene and not
+  a repeat of this result. Until 2026-12-25 the row read that HIGH as a repeat and stood at tier A. The paper marks
+  the locus as new. No weight. Gene: HTRA1, the nearest label the paper gives, never a claim about cause.
 tier:
-  value: A
+  value: B
   cites:
   - pmid-36180795#q113
   - pmid-36180795#q112

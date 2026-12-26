@@ -39,7 +39,8 @@ tiers:
   - name: B
     priority: medium
     holds: >-
-      a lead of the source scan, genome-wide significant there, with no repeat in an independent sample yet
+      a lead of the source scan, genome-wide significant there, whose repeat in an independent sample is missing or
+      weak: none was run, or it pointed the same way without reaching the line the study set for a repeat
   - name: C
     priority: low
     holds: >-

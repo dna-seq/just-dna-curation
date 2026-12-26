@@ -4,56 +4,58 @@ group: wellbeing_affective_legacy
 trait: wellbeing
 verdict: re-tiered
 verdict_reason: >-
-  The seed (2.1.2) carried this variant from the GWAS Catalog (GCST90128421, Kim 2022) with no tier; the Catalog record (db-gwas-catalog-2026-12-08#q8)
-  is cited for that provenance. The study's own table could not be reached (Kim 2022 cross-ancestry loci table: the main text
-  is cached as the abstract only (no PMC copy); its Supplementary Tables 1-18 list the European loci, not these), so its result,
-  allele and direction are unverified: tier U (REQUIREMENTS; model-reviewer 649641312), no effect, no direction, the same
-  text for every genotype. The seed pair A/G is in the GRCh38 record (Ensembl 116). Not D: an unreachable table is unknown,
-  not a lack of support.
-previous_tier: none
+  The seed (2.1.2) carried this variant from the GWAS Catalog (GCST90128421, Kim 2022) with no tier; the Catalog
+  record (db-gwas-catalog-2026-12-08#q8) is kept for that provenance. Kim 2022's Table 2, the loci of the
+  meta-analysis pooling its Korean and European samples, prints it (pmid-35589828#q9): A1 A, A2 G, frequency 0.132,
+  beta -0.020 on the well-being score, P 1.03e-10, N 469008. It is not a lead variant of Schwaba 2026 nor listed among
+  a lead's independent significant SNPs (Supplementary Tables 6 to 10). Tier C (REQUIREMENTS: genome-wide significant
+  in its own earlier GWAS for a related affective trait), no weight; it was tier U while the table could not be
+  reached, and stayed there by oversight after the table was read on 2026-12-23.
+previous_tier: U
 tier:
-  value: U
+  value: C
   cites:
-  - db-gwas-catalog-2026-12-08#q8
+  - pmid-35589828#q9
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Wellbeing: source table unverified"
+  phenotype: "Lower wellbeing: 2 A"
   conclusion: >-
-    At this spot near the SIK3 gene you carry two copies of the A version. Source table unverified: the GWAS Catalog
-    records an earlier study of wellbeing (Kim 2022, about 674,000 people of Korean and European ancestry) as reporting
-    this spot, but we could not reach the study's own table to check its result, so no direction is given here. The
-    newest and largest personality study (about 1.1 million people) does not list it among its lead variants. Mood and
-    wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA spot, and this
-    result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the SIK3 gene you carry two copies of the A version. In an earlier study of about
+    469,000 people of Korean and European ancestry, the A version went with lower subjective wellbeing scores
+    than the G version, on average. In that study the A version made up about 13 % of the versions at this
+    spot and the G version the rest. The newest and largest personality study (about 1.1 million people) does
+    not count this spot among its main findings. Mood and wellbeing are shaped far more by life circumstances,
+    experience and chance than by any single DNA spot, and this result says nothing useful about you on its
+    own. Not a diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
-  phenotype: "Wellbeing: source table unverified"
+  phenotype: "Lower wellbeing: 1 A"
   conclusion: >-
-    At this spot near the SIK3 gene you carry one copy of the A version and one of the G version. Source table
-    unverified: the GWAS Catalog records an earlier study of wellbeing (Kim 2022, about 674,000 people of Korean and
-    European ancestry) as reporting this spot, but we could not reach the study's own table to check its result, so no
-    direction is given here. The newest and largest personality study (about 1.1 million people) does not list it among
-    its lead variants. Mood and wellbeing are shaped far more by life circumstances, experience and chance than by any
-    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    At this spot near the SIK3 gene you carry one copy of the A version and one of the G version. In an
+    earlier study of about 469,000 people of Korean and European ancestry, each A copy went with lower
+    subjective wellbeing scores than a G copy, on average. In that study the A version made up about 13 % of
+    the versions at this spot and the G version the rest. The newest and largest personality study (about 1.1
+    million people) does not count this spot among its main findings. Mood and wellbeing are shaped far more
+    by life circumstances, experience and chance than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Wellbeing: source table unverified"
+  phenotype: "Wellbeing: 0 A copies"
   conclusion: >-
-    At this spot near the SIK3 gene you carry two copies of the G version. Source table unverified: the GWAS Catalog
-    records an earlier study of wellbeing (Kim 2022, about 674,000 people of Korean and European ancestry) as reporting
-    this spot, but we could not reach the study's own table to check its result, so no direction is given here. The
-    newest and largest personality study (about 1.1 million people) does not list it among its lead variants. Mood and
-    wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA spot, and this
-    result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the SIK3 gene you carry two copies of the G version. In an earlier study of about
+    469,000 people of Korean and European ancestry, the G version went with higher subjective wellbeing scores
+    than the A version, on average. In that study the A version made up about 13 % of the versions at this
+    spot and the G version the rest. The newest and largest personality study (about 1.1 million people) does
+    not count this spot among its main findings. Mood and wellbeing are shaped far more by life circumstances,
+    experience and chance than by any single DNA spot, and this result says nothing useful about you on its
+    own. Not a diagnosis or a psychological assessment.
 flags:
 - token: legacy_affective
-- token: source_table_missing:kim2022_crossancestry_table
 studies:
 - note: pmid-35589828
   quote: q9
-  role: other
+  role: anchor
   trait: wellbeing
   population: >-
     Kim 2022 meta-analysis combining the Korean and European samples
@@ -65,9 +67,10 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  analysis_note: "inverse-variance meta-analysis, Table 2, row All; beta -0.020 for A on the well-being score"
+  analysis_note: "inverse-variance meta-analysis, Table 2, row All; beta -0.020 for A (A1/A2 A/G), A1 frequency 0.132"
   statistical_test: >-
-    Every group pooled for the wellbeing score, each weighted by how precise its estimate was
+    Every group pooled for the wellbeing score, each weighted by how precise its estimate was; the figure is
+    for the A version (the other is G), which is on about 13.2 % of chromosomes there
   sample_size: 469008
   sample_unit: individuals
   curator: claude-opus-5

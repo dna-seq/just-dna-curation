@@ -4,64 +4,70 @@ group: insomnia_lead
 trait: insomnia
 verdict: added
 verdict_reason: >-
-  Not in any earlier version: a genome-wide significant lead of Lane 2019 for insomnia symptoms (Supplementary Table 2,
-  pmid-30804566#q181; its smallest P 2.10x10-8 in the frequent insomnia symptoms UK Biobank GWAS), added by the module's
-  build (REQUIREMENTS, seed list). Replicated in the paper's own independent cohort: HUNT (pmid-30804566#q182: OR 1.09,
-  P 0.0108, same direction, P < 0.05); Partners Biobank (pmid-30804566#q183: OR 1.07, P 0.468, same direction, P ≥ 0.05).
-  Tier A, no weight (scale none).
-  Gene label: the source's "BZW1L1/LOC285194" is not a protein-coding gene a reader can use; the nearest protein-coding gene
-  in Ensembl 116 labels the spot (0 bp, db-ensembl-116#q226), a label only.
+  Not in any earlier version: a genome-wide significant lead of Lane 2019 for insomnia symptoms (Supplementary Table
+  2, pmid-30804566#q181; its smallest P 2.10x10-8 in the frequent insomnia symptoms UK Biobank GWAS), added by the
+  module's build (REQUIREMENTS, seed list). Replicated in the paper's own independent cohort: HUNT
+  (pmid-30804566#q182: OR 1.09, P 0.0108, same direction, P < 0.05); Partners Biobank (pmid-30804566#q183: OR 1.07,
+  P 0.468, same direction, P ≥ 0.05). Tier A, no weight (scale none). Gene label: the source's "BZW1L1/LOC285194" is
+  not a protein-coding gene a reader can use; the nearest protein-coding gene in Ensembl 116 labels the spot (0 bp,
+  db-ensembl-116#q226), a label only. The row counts A, the less common version, where the study counts C: C is on
+  about 97 % of European chromosomes in the 1000 Genomes (Ensembl), so a row counting C gave nearly everyone its
+  headline (review of 1.0.14, 2026-12-25). The size is the study's turned over, 1/1.1 = 0.91.
 tier:
   value: A
   cites:
   - pmid-30804566#q181
   - pmid-30804566#q182
 effect:
-  effect_allele: C
-  effect_size: 1.1
+  effect_allele: A
+  effect_size: 0.91
   effect_measure: OR
   effect_model: unknown
-  direction: higher
+  direction: lower
+  oriented_from: C
   weight_scale: none
   cites:
   - pmid-30804566#q181
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Insomnia: 0 C copies"
+  phenotype: "Insomnia: 2 A (0.91× odds)"
   conclusion: >-
-    At this spot in the LSAMP gene you carry two copies of the A version. In a study of about 238,000 people, the C
-    version went with higher odds of frequent insomnia symptoms than the A version (1.1 times the odds; the paper
-    does not say how it depends on the number of copies, and we could not verify that). The strength of the result
-    was measured in the study's main analysis, and the multiple of the odds comes from a separate one that used
-    unrelated participants only. The A version is the less common one (on about 4 % of chromosomes in the UK Biobank
-    participants). Sleep is shaped far more by habits, stress, health and surroundings than by any single DNA spot,
-    and this result says nothing useful about your sleep on its own. Not a diagnosis: persistent trouble sleeping is
-    for a doctor to assess.
+    At this spot in the LSAMP gene you carry two copies of the A version. In a study of about 238,000 people,
+    the A version went with lower odds of frequent insomnia symptoms than the C version (0.91 times the odds,
+    the study's figure for C turned over; the paper does not say how it depends on the number of copies, and
+    we could not verify that). The strength of the result was measured in the study's main analysis, and the
+    multiple of the odds comes from a separate one that used unrelated participants only. The A version is the
+    less common one (on about 4 % of chromosomes in the UK Biobank participants). Most people carry two copies
+    of C, so two copies of A are uncommon. Sleep is shaped far more by habits, stress, health and surroundings
+    than by any single DNA spot, and this result says nothing useful about your sleep on its own. Not a
+    diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: A/C
   state: neutral
-  phenotype: "Insomnia: 1 C (1.10× odds)"
+  phenotype: "Insomnia: 1 A (0.91× odds)"
   conclusion: >-
-    At this spot in the LSAMP gene you carry one copy of the C version and one of the A version. In a study of about
-    238,000 people, the C version went with higher odds of frequent insomnia symptoms than the A version (1.1 times
-    the odds; the paper does not say how it depends on the number of copies, and we could not verify that). The
-    strength of the result was measured in the study's main analysis, and the multiple of the odds comes from a
-    separate one that used unrelated participants only. The A version is the less common one (on about 4 % of
-    chromosomes in the UK Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings
-    than by any single DNA spot, and this result says nothing useful about your sleep on its own. Not a diagnosis:
-    persistent trouble sleeping is for a doctor to assess.
+    At this spot in the LSAMP gene you carry one copy of the C version and one of the A version. In a study of
+    about 238,000 people, the A version went with lower odds of frequent insomnia symptoms than the C version
+    (0.91 times the odds, the study's figure for C turned over; the paper does not say how it depends on the
+    number of copies, and we could not verify that). The strength of the result was measured in the study's
+    main analysis, and the multiple of the odds comes from a separate one that used unrelated participants
+    only. The A version is the less common one (on about 4 % of chromosomes in the UK Biobank participants).
+    Most people carry two copies of C, so one copy of A is less common. Sleep is shaped far more by habits,
+    stress, health and surroundings than by any single DNA spot, and this result says nothing useful about
+    your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: C/C
   state: neutral
-  phenotype: "Insomnia: 2 C (1.10× odds)"
+  phenotype: "Insomnia: 0 A copies"
   conclusion: >-
-    At this spot in the LSAMP gene you carry two copies of the C version. In a study of about 238,000 people, the C
-    version went with higher odds of frequent insomnia symptoms than the A version (1.1 times the odds; the paper
-    does not say how it depends on the number of copies, and we could not verify that). The strength of the result
-    was measured in the study's main analysis, and the multiple of the odds comes from a separate one that used
-    unrelated participants only. The A version is the less common one (on about 4 % of chromosomes in the UK Biobank
-    participants). Sleep is shaped far more by habits, stress, health and surroundings than by any single DNA spot,
-    and this result says nothing useful about your sleep on its own. Not a diagnosis: persistent trouble sleeping is
-    for a doctor to assess.
+    At this spot in the LSAMP gene you carry two copies of the C version. In a study of about 238,000 people,
+    the A version went with lower odds of frequent insomnia symptoms than the C version (0.91 times the odds,
+    the study's figure for C turned over; the paper does not say how it depends on the number of copies, and
+    we could not verify that). The strength of the result was measured in the study's main analysis, and the
+    multiple of the odds comes from a separate one that used unrelated participants only. The A version is the
+    less common one (on about 4 % of chromosomes in the UK Biobank participants). Most people carry two copies
+    of C, as you do. Sleep is shaped far more by habits, stress, health and surroundings than by any single
+    DNA spot, and this result says nothing useful about your sleep on its own. Not a diagnosis: persistent
+    trouble sleeping is for a doctor to assess.
 studies:
 - note: pmid-30804566
   quote: q181

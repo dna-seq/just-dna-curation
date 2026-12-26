@@ -1,16 +1,16 @@
 schema_version: '1.0'
 module:
   name: cognitive_intelligence
-  title: Thinking, memory and schooling
+  title: Cognitive intelligence
   description: Spots in the DNA tied to scores on tests of thinking and reasoning, to remembering
     events, and to how long people stayed in education, each read from a large published study of
     that measure. Every effect is small, and none of them tells a person how well they think.
     A research preview.
-  report_title: Your genes and thinking, memory and schooling (a research preview)
+  report_title: Cognitive intelligence
   icon: brain
   color: '#a333c8'
   icon_set: fomantic
-  version: 3.0.1
+  version: 3.0.2
 defaults:
   curator: just-dna-seq
   method: literature-review

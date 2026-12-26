@@ -10,64 +10,66 @@ verdict_reason: >-
   one of the brain's smallest vessels, which leaves a small deep scar. Tier B: Supplementary Table 14 gives this
   place a confidence of intermediate (pmid-36180795#q123), which means the repeat held in one of the two follow-ups
   and not in both. The paper marks the locus as new. No weight. Gene: PRDM16, the nearest label the paper gives,
-  never a claim about cause.
+  never a claim about cause. The row counts T, the less common version, where the table counts C: most people carry
+  two copies of C, so a headline counting C told a reader with one copy the opposite of what the text said about
+  them (second page review, 2026-12-25). The size is the table's turned over, 1/1.10 = 0.91, interval 0.88-0.94.
 tier:
   value: B
   cites:
   - pmid-36180795#q123
   - pmid-36180795#q122
 effect:
-  effect_allele: C
-  effect_size: 1.10
+  effect_allele: T
+  effect_size: 0.91
   effect_measure: OR
   effect_unit: >-
-    odds ratio per copy of C, with a 95 per cent confidence interval of 1.06-1.13
+    odds ratio per copy of T, with a 95 per cent confidence interval of 0.88-0.94
   effect_model: per_allele
-  direction: higher
+  oriented_from: C
+  direction: lower
   weight_scale: none
   cites:
   - pmid-36180795#q122
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Higher small-vessel-stroke odds: 2 C (1.10×/copy)'
+  phenotype: 'Small-vessel stroke: 0 T copies'
   conclusion: >-
-    At this spot, in or beside the gene PRDM16, you carry two copies of C. The study measured a stroke in one of
-    the brain's smallest vessels, which leaves a small deep scar. It compared 12,370 people who had it with the
-    rest of 622,810 people, in people of European, East Asian, African American, South Asian and Hispanic ancestry
-    together. Each copy of C went with 1.10 times the odds, about 10% higher odds per copy. C is carried on about
-    73% of chromosomes in the study. Most people carry two copies of C, as you do. This is an average difference
-    between large groups and does not say whether you will have a stroke. The things that matter most are blood
-    pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed
-    or treated. Sudden weakness on one side, a drooping face or speech that will not come is an emergency: call an
-    ambulance at once.
+    At this spot, in or beside the gene PRDM16, you carry two copies of C and none of the T version this study
+    measured. The study measured a stroke in one of the brain's smallest vessels, which leaves a small deep scar. It
+    compared 12,370 people who had it with the rest of 622,810 people, in people of European, East Asian, African
+    American, South Asian and Hispanic ancestry together. Each copy of T went with 0.91 times the odds, about 9%
+    lower odds per copy. T is carried on about 27% of chromosomes in the study, and you carry none of it. Most
+    people carry two copies of C, as you do. This is an average difference between large groups and does not say
+    whether you will have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat,
+    diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a
+    drooping face or speech that will not come is an emergency: call an ambulance at once.
 - genotype: C/T
   state: neutral
-  phenotype: 'Higher small-vessel-stroke odds: 1 C (1.10×/copy)'
+  phenotype: 'Lower small-vessel-stroke odds: 1 T (0.91×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene PRDM16, you carry one copy of C and one of T. The study measured a stroke
-    in one of the brain's smallest vessels, which leaves a small deep scar. It compared 12,370 people who had it
-    with the rest of 622,810 people, in people of European, East Asian, African American, South Asian and Hispanic
-    ancestry together. Each copy of C went with 1.10 times the odds, about 10% higher odds per copy. C is carried
-    on about 73% of chromosomes in the study. Most people carry two copies of C, so one copy is fewer than usual
-    and goes with lower odds than most people have here. This is an average difference between large groups and
-    does not say whether you will have a stroke. The things that matter most are blood pressure, smoking, an
-    irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed or treated. Sudden
-    weakness on one side, a drooping face or speech that will not come is an emergency: call an ambulance at once.
+    At this spot, in or beside the gene PRDM16, you carry one copy of C and one of T. The study measured a stroke in
+    one of the brain's smallest vessels, which leaves a small deep scar. It compared 12,370 people who had it with
+    the rest of 622,810 people, in people of European, East Asian, African American, South Asian and Hispanic
+    ancestry together. Each copy of T went with 0.91 times the odds, about 9% lower odds per copy. T is carried on
+    about 27% of chromosomes in the study. Most people carry two copies of C, so one copy of T is less common and
+    goes with lower odds than most people have here. This is an average difference between large groups and does not
+    say whether you will have a stroke. The things that matter most are blood pressure, smoking, an irregular
+    heartbeat, diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on
+    one side, a drooping face or speech that will not come is an emergency: call an ambulance at once.
 - genotype: T/T
   state: neutral
-  phenotype: 'Small-vessel stroke: 0 C copies'
+  phenotype: 'Lower small-vessel-stroke odds: 2 T (0.91×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene PRDM16, you carry two copies of T and none of the C version this study
-    measured. The study measured a stroke in one of the brain's smallest vessels, which leaves a small deep scar.
-    It compared 12,370 people who had it with the rest of 622,810 people, in people of European, East Asian,
-    African American, South Asian and Hispanic ancestry together. Each copy of C went with 1.10 times the odds,
-    about 10% higher odds per copy. C is carried on about 73% of chromosomes in the study, and you carry none of
-    it. Most people carry two copies of C, so having none is uncommon and goes with lower odds than most people
-    have here. This is an average difference between large groups and does not say whether you will have a stroke.
-    The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and
-    exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
-    speech that will not come is an emergency: call an ambulance at once.
+    At this spot, in or beside the gene PRDM16, you carry two copies of T. The study measured a stroke in one of the
+    brain's smallest vessels, which leaves a small deep scar. It compared 12,370 people who had it with the rest of
+    622,810 people, in people of European, East Asian, African American, South Asian and Hispanic ancestry together.
+    Each copy of T went with 0.91 times the odds, about 9% lower odds per copy. T is carried on about 27% of
+    chromosomes in the study. Most people carry two copies of C, so two copies of T are uncommon and go with lower
+    odds than most people have here. This is an average difference between large groups and does not say whether you
+    will have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes,
+    weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping
+    face or speech that will not come is an emergency: call an ambulance at once.
 studies:
 - note: pmid-36180795
   quote: q122

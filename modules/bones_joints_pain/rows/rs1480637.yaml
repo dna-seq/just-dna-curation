@@ -11,7 +11,10 @@ verdict_reason: >-
   replication sample, and the earlier osteoarthritis scans that reported many of these loci are inside it, so
   nothing here is replicated independently (pmid-40205036#q12). No weight. Gene: the nearest protein-coding gene
   Ensembl names, about 224 kb away, a label and not a claim about cause; at that distance the row's text says the
-  distance rather than calling the spot the gene's.
+  distance rather than calling the spot the gene's. C and G mirror each other on the two strands of DNA. The study
+  gives C a frequency of 0.7181; Ensembl gives the same letter 0.671 in 1000 Genomes Europeans and 0.724 in
+  gnomAD's non-Finnish Europeans. All are on the same side of one half and outside 0.4 to 0.6, so the study's
+  letter is the genome's and the row carries no strand_unconfirmed (checked 2026-12-25).
 tier:
   value: B
   cites:

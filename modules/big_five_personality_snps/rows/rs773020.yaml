@@ -23,21 +23,21 @@ genotypes:
   phenotype: "Loneliness: 0 G copies"
   conclusion: >-
     At this spot near the OSTF1 gene you carry two copies of the A version. In an earlier study of about
-    452,000 UK Biobank participants, the A version went with slightly higher reported loneliness than the G
-    version, on average. In that study the G version made up about 10 % of the versions at this spot and the A
-    version the rest. The newest and largest personality study (about 1.1 million people) does not list it
-    among its lead variants. Mood and wellbeing are shaped far more by life circumstances, experience and
-    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
-    diagnosis or a psychological assessment.
+    452,000 UK Biobank participants, the A version went with higher reported loneliness than the G version, on
+    average. In that study the G version made up about 10 % of the versions at this spot and the A version the
+    rest. The newest and largest personality study (about 1.1 million people) does not count this spot among
+    its main findings. Mood and wellbeing are shaped far more by life circumstances, experience and chance
+    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
+    a psychological assessment.
 - genotype: A/G
   state: neutral
   phenotype: "Lower loneliness: 1 G"
   conclusion: >-
     At this spot near the OSTF1 gene you carry one copy of the G version and one of the A version. In an
-    earlier study of about 452,000 UK Biobank participants, each G copy went with slightly lower reported
-    loneliness than an A copy, on average. In that study the G version made up about 10 % of the versions at
-    this spot and the A version the rest. The newest and largest personality study (about 1.1 million people)
-    does not list it among its lead variants. Mood and wellbeing are shaped far more by life circumstances,
+    earlier study of about 452,000 UK Biobank participants, each G copy went with lower reported loneliness
+    than an A copy, on average. In that study the G version made up about 10 % of the versions at this spot
+    and the A version the rest. The newest and largest personality study (about 1.1 million people) does not
+    count this spot among its main findings. Mood and wellbeing are shaped far more by life circumstances,
     experience and chance than by any single DNA spot, and this result says nothing useful about you on its
     own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
@@ -45,12 +45,12 @@ genotypes:
   phenotype: "Lower loneliness: 2 G"
   conclusion: >-
     At this spot near the OSTF1 gene you carry two copies of the G version. In an earlier study of about
-    452,000 UK Biobank participants, the G version went with slightly lower reported loneliness than the A
-    version, on average. In that study the G version made up about 10 % of the versions at this spot and the A
-    version the rest. The newest and largest personality study (about 1.1 million people) does not list it
-    among its lead variants. Mood and wellbeing are shaped far more by life circumstances, experience and
-    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
-    diagnosis or a psychological assessment.
+    452,000 UK Biobank participants, the G version went with lower reported loneliness than the A version, on
+    average. In that study the G version made up about 10 % of the versions at this spot and the A version the
+    rest. The newest and largest personality study (about 1.1 million people) does not count this spot among
+    its main findings. Mood and wellbeing are shaped far more by life circumstances, experience and chance
+    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
+    a psychological assessment.
 flags:
 - token: legacy_affective
 studies:
@@ -78,7 +78,7 @@ studies:
   role: replication
   trait: loneliness
   population: >-
-    Abdellaoui 2019 loneliness GWAS meta-analysis, UK Biobank among its samples
+    Abdellaoui 2019, several genome-wide scans of loneliness pooled, UK Biobank among its samples
   ancestry:
   - EUR
   independent_of_anchor: false

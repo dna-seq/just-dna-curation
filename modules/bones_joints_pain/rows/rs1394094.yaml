@@ -14,7 +14,10 @@ verdict_reason: >-
   finding of Skuladottir 2022 for carpal tunnel syndrome (pmid-35332129#q36), where A is the effect allele at
   frequency 31.1 % with odds ratio 0.9498 and P 6.62e-12, in 48,843 people with the condition and 1,190,837
   without it. The module keeps one row per variant, so that finding is recorded here rather than in a carpal
-  tunnel row of its own.
+  tunnel row of its own. A and T mirror each other on the two strands of DNA. The study gives A a frequency of
+  0.3359; Ensembl gives the same letter 0.368 in 1000 Genomes Europeans and 0.344 in gnomAD's non-Finnish
+  Europeans. All are on the same side of one half and outside 0.4 to 0.6, so the study's letter is the genome's
+  and the row carries no strand_unconfirmed (checked 2026-12-25).
 tier:
   value: B
   cites:

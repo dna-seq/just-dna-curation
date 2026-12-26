@@ -9,9 +9,12 @@ verdict_reason: >-
   8.16x10-9, in a meta-analysis of six studies with 11,320 cases and 47,023 controls. Supplementary Data 5 prints
   its position on the current genome build, chromosome 21 at 27266812, its other allele G, the effect allele on
   38.7 % of chromosomes, and the gene nearest it (pmid-38172110#q179). Tier B: the variant was not present in
-  FinnGen, the paper's replication cohort, so nothing was learned there either way (pmid-38172110#q179). The
-  paper marks this locus in bold as one of its 11 new loci. No weight. Gene: ADAMTS5, the gene the paper names as
-  nearest, a label and not a claim about cause.
+  FinnGen, the paper's replication cohort, so nothing was learned there either way (pmid-38172110#q179). The paper
+  marks this locus in bold as one of its 11 new loci. No weight. Gene: ADAMTS5, the gene the paper names as
+  nearest, a label and not a claim about cause. C and G mirror each other on the two strands of DNA. The study
+  gives C a frequency of 0.387; Ensembl gives the same letter 0.363 in 1000 Genomes Europeans and 0.386 in
+  gnomAD's non-Finnish Europeans. All are on the same side of one half and outside 0.4 to 0.6, so the study's
+  letter is the genome's and the row carries no strand_unconfirmed (checked 2026-12-25).
 tier:
   value: B
   cites:

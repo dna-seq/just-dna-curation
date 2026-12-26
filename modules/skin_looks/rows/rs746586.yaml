@@ -36,9 +36,8 @@ genotypes:
     European ancestry in the UK Biobank, each copy of the T version went with 1.06 times the odds of tanning poorly
     (never tanning and only burning, or tanning only mildly or occasionally, rather than tanning moderately or
     well); above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the
-    link, though which way each of them pointed is in a table not read here. The less common version at this spot is
-    on about 45 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this spot
-    does; sun protection matters whatever your result.
+    link. The less common version at this spot is on about 45 % of chromosomes in that study. How your own skin
+    reacts to the sun tells you more than this spot does; sun protection matters whatever your result.
 - genotype: C/T
   state: neutral
   phenotype: 'Tans worse: 1 T, 1.06× odds/copy'
@@ -47,9 +46,8 @@ genotypes:
     121,296 people of European ancestry in the UK Biobank, each copy of the T version went with 1.06 times the odds
     of tanning poorly (never tanning and only burning, or tanning only mildly or occasionally, rather than tanning
     moderately or well); above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people
-    confirmed the link, though which way each of them pointed is in a table not read here. The less common version
-    at this spot is on about 45 % of chromosomes in that study. How your own skin reacts to the sun tells you more
-    than this spot does; sun protection matters whatever your result.
+    confirmed the link. The less common version at this spot is on about 45 % of chromosomes in that study. How your
+    own skin reacts to the sun tells you more than this spot does; sun protection matters whatever your result.
 - genotype: C/C
   state: neutral
   phenotype: 'Tanning response: 0 T copies'
@@ -58,9 +56,8 @@ genotypes:
     European ancestry in the UK Biobank, each copy of the T version went with 1.06 times the odds of tanning poorly
     (never tanning and only burning, or tanning only mildly or occasionally, rather than tanning moderately or
     well); above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the
-    link, though which way each of them pointed is in a table not read here. The less common version at this spot is
-    on about 45 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this spot
-    does; sun protection matters whatever your result.
+    link. The less common version at this spot is on about 45 % of chromosomes in that study. How your own skin
+    reacts to the sun tells you more than this spot does; sun protection matters whatever your result.
 studies:
 - note: pmid-29739929
   quote: q21

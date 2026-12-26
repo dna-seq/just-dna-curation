@@ -31,7 +31,7 @@ effect:
 genotypes:
 - genotype: G/G
   state: risk
-  phenotype: 'Higher odds: 2 G, 1.039×/copy'
+  phenotype: 'Higher odds, weak: 2 G (1.039×/copy)'
   conclusion: >-
     Weak evidence (research grade): You carry two copies of the common G version at this spot in the CDH13 gene. An estimated
     67 in 100 people of European ancestry carry this combination. G was linked to higher odds of coronary artery disease in
@@ -40,7 +40,7 @@ genotypes:
     This is not a diagnosis.
 - genotype: G/T
   state: risk
-  phenotype: 'Higher odds: 1 G, 1.039×/copy'
+  phenotype: 'Higher odds, weak: 1 G (1.039×/copy)'
   conclusion: >-
     Weak evidence (research grade): You carry one copy of the common G version and one of the less common T version at this
     spot in the CDH13 gene. An estimated 30 in 100 people of European ancestry carry this combination. G was linked to higher
@@ -74,8 +74,7 @@ studies:
   study_design: gwas
   analysis_note: "Table 4, two copies of risk allele G against none (genotype OR; one copy 1.91, 1.33 to 2.74), with the genotypic test's P; trend P 9.73e-6"
   statistical_test: >-
-    Two copies of risk allele G against none (genotype OR; one copy 1.91, 1.33 to 2.74), with the genotypic test's
-    P; trend P 9.73e-6
+    Two copies of the risk version G against none; for one copy the odds ratio is 1.91 (range 1.33 to 2.74)
   curator: claude-opus-5-5
 - note: pmid-20017983
   quote: q6
@@ -90,8 +89,8 @@ studies:
   study_design: cohort
   analysis_note: "Table 1; heterozygote HR 1.26 (0.95 to 1.67), homozygote 1.59 (0.91 to 2.78) for the table's risk allele T, whose labelling is unclear"
   statistical_test: >-
-    Heterozygote HR 1.26 (0.95 to 1.67), homozygote 1.59 (0.91 to 2.78) for the paper's risk allele T, whose labelling is
-    unclear
+    Hazard ratio 1.26 (range 0.95 to 1.67) for one copy and 1.59 (range 0.91 to 2.78) for two copies of the
+    paper's risk version T, whose labelling is unclear
   n_cases: 137
   curator: claude-opus-5-5
 - note: pmid-21378990

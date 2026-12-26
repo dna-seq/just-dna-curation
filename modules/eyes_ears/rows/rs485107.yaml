@@ -104,7 +104,8 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "generalized mixed model with saddlepoint approximation per cohort, fixed-effect meta-analysis of the three; Table 2"
   statistical_test: >-
-    Generalized mixed model with saddlepoint approximation per cohort, fixed-effect meta-analysis of the three
+    Each of the three groups tested on its own, with a method that copes with rare outcomes, and the results
+    pooled
   sample_size: 864702
   sample_unit: individuals
   curator: claude-opus-5

@@ -48,10 +48,8 @@ genotypes:
     lightness score +0.046 standard deviations (a measure of how much lightness varied in the study group) per copy
     compared with the C version. Lightness was measured from photographs of sun-exposed skin; in the study
     population a higher score means lighter skin. The G version is on about 46 % of chromosomes in that study. In
-    the study's replication group (4,992 people) the result was inconclusive (+0.0051 per copy). Caution: G and C
-    read the same on either DNA strand, so your file may name these two versions the other way round from the study,
-    so no direction is given for you. These results come from people of East Asian ancestry and cannot predict your
-    own skin tone.
+    the study's replication group (4,992 people) the result was inconclusive (+0.0051 per copy). These results come
+    from people of East Asian ancestry and cannot predict your own skin tone.
 - genotype: C/C
   state: neutral
   phenotype: 'Skin lightness: cannot be matched'

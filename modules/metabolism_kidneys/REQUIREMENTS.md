@@ -17,7 +17,8 @@ stay in `lipidmetabolism`. Sections:
 | sugar | type 2 diabetes | Vujkovic 2020; Walters 2023 |
 | sugar | youth-onset type 2 diabetes | Srinivasan 2021 |
 | body | waist-to-hip ratio | Lotta 2018 |
-| kidneys | kidney stones | Hao 2023 |
+| kidneys | kidney stones | Hao 2023; Cao 2025 (PMID 40216741), its 13 new regions (added 2026-12-25) |
+| urate | urate level in the blood | Cho 2024 (PMID 38658550), its 351 cross-ancestry leads (added 2026-12-25) |
 | thyroid | thyroid-stimulating hormone (TSH) level | Zhou 2020; Williams 2023 |
 | metabolites | eicosanoids | Rhee 2023 (Decision 3) |
 | metabolites | blood metabolome | Feofanova 2020 (Decision 3) |
@@ -43,8 +44,9 @@ its tables or supplement, never from memory or the GWAS Catalog alone. Every row
 - **A variant in two traits** is one row per release question: the displayed trait is the one its section asks about,
   never chosen by the smaller P across traits; no tier passes between traits; the other trait is a `locus_overlap:`
   flag; a variant in another just-dna module (a diabetes or lipid module) is flagged `also_in:<module>`.
-- **Not here:** fatty liver and urate or gout, named in the overlap note without a source in the plan, wait for the
-  scout.
+- **Not here:** fatty liver, named in the overlap note without a source in the plan, waits for the scout. Gout as a
+  diagnosis waits for Major 2024 (PMID 39406924), whose paper is closed: the urate section reports a level and never
+  gout (amended 2026-12-25, when the scout's urate source was read).
 
 ## What counts as evidence
 
@@ -59,7 +61,8 @@ its tables or supplement, never from memory or the GWAS Catalog alone. Every row
   when its sample is not the source's, and an upgrade to A waits while independence is unknown.
 - **Effect numbers** come from the paper's own table, the table and row named, in the paper's unit (an odds ratio per
   allele for a condition, a beta on the paper's scale for a level), confirmed from its Methods.
-- **Significance labels**: `significant` at P < 5e-8, `suggestive` at P < 1e-5, else `not_significant`. Metabolite
+- **Significance labels**: `significant` at P < 5e-8, `suggestive` at P < 0.05 (1e-5 until the kidney stones pilot,
+  2026-12-25, whose lookups of a lead in a separate group need a label for a nominal result), else `not_significant`. Metabolite
   studies that test many traits use the paper's own multiplicity-corrected threshold where it is stricter.
 - **Ancestry is said** on every row (Vujkovic 2020 and Srinivasan 2021 are multi-ancestry). Strand-ambiguous (A/T,
   C/G) pairs carry no directional claim until resolved.
@@ -89,6 +92,21 @@ its tables or supplement, never from memory or the GWAS Catalog alone. Every row
 3. Later increments: type 2 diabetes (its diagnosed-case leads; youth-onset and adult kept apart; the existing
    diabetes module's coverage checked before expanding), waist-to-hip ratio, TSH level, then
    the metabolites and mitochondrial traits; replication (A against B) trait by trait.
+
+**Amended 2026-12-25: urate went first.** The scout queued Cho 2024 on 13 December and its text and tables were in the
+cache, so the urate section was written before the kidney stones pilot, which stays next. The plan went to the
+model-reviewer the same day (654972948). The urate rows give a figure in mg/dl for the effect allele against the other and
+never per copy, because the paper states no dosage model; they are tier B throughout, because the paper pools UK Biobank
+and the kidney consortium's earlier results and tests none of its leads in a separate group.
+
+**Amended 2026-12-25: what the kidney stones pilot found in the paper.** Hao 2023's Japanese replication validates a
+region and never a lead: in every line of its Table 1 the Japanese variant is another one, and those Japanese figures
+were derived from a meta-analysis that holds UK Biobank. By the rule above (the same variant, not a proxy) it gives no
+row tier A. The paper's second lookup, in the Michigan Genomics Initiative, is of each lead itself in people outside
+both pooled collections, and the paper sets no threshold for it. The pilot applies the paper's own 0.05/28 there: two
+leads pass and are tier A (rs729761, rs34819316), the other 21 are tier B. The rows give an odds ratio for the effect
+allele against the other and never per copy, because the paper states no dosage model. UK Biobank's cases include
+self-reported ones, which every row's text says. The plan went to the model-reviewer the same day.
 
 ## Decisions left to the module's author
 

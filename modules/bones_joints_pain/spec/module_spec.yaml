@@ -7,6 +7,9 @@ module:
     a squeezed nerve at the wrist, broken bones at any site and at the forearm and hip, pain in
     several places at once, a weak grip in later life, how many health problems add up with age, a
     finger that catches or locks, and fingers that slowly curl into the palm. Each one is read from
-    the largest published study of that condition, and almost every effect is small.
-  version: 0.1.2
+    a large published study of that condition, and almost every effect is small.
+  version: 0.1.4
+  icon: bone
+  icon_set: fomantic
+  color: '#a5673f'
 genome_build: GRCh38

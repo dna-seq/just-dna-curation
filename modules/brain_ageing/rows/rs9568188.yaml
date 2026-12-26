@@ -5,27 +5,30 @@ trait: parkinsons_disease
 verdict: added
 verdict_reason: >-
   A new signal of Nalls 2019, Table 1 (pmid-31701892#q32): the table prints T as the effect allele against C,
-  frequency 0.740, odds ratio 1.06 with an interval of 1.04-1.09, fixed-effects probability 1.15e-08. Tier B: it
-  is genome-wide significant in that scan, which kept no separate group to confirm its signals (pmid-31701892#q4).
+  frequency 0.740, odds ratio 1.06 with an interval of 1.04-1.09, fixed-effects probability 1.15e-08. Tier B: it is
+  genome-wide significant in that scan, which kept no separate group to confirm its signals (pmid-31701892#q4).
   Checked against FinnGen R12 (the same direction, odds ratio 1.033 per T, P 0.108, db-finngen-r12#q81); the scan
-  includes Finnish patients and whether they are in FinnGen too is unknown, so an upgrade to tier A waits. The
-  study counts people with a first-degree relative who has the disease as cases beside people who have it
+  includes Finnish patients and whether they are in FinnGen too is unknown, so an upgrade to tier A waits. The study
+  counts people with a first-degree relative who has the disease as cases beside people who have it
   (pmid-31701892#q2), which the reader's text says. The probability lies between 5e-9 and 5e-8, where the authors
-  ask for greater caution (pmid-31701892#q4). No weight. Gene: CAB39L, the nearest gene as the paper names it,
-  never a claim about cause.
+  ask for greater caution (pmid-31701892#q4). No weight. Gene: CAB39L, the nearest gene as the paper names it, never
+  a claim about cause. The row counts C, the less common version, where the table counts T: most people carry two
+  copies of T, so a headline counting T told a reader with one copy the opposite of what the text said about them
+  (second page review, 2026-12-25). The size is the table's turned over, 1/1.06 = 0.94, interval 0.92-0.96.
 tier:
   value: B
   cites:
   - pmid-31701892#q32
   - pmid-31701892#q4
 effect:
-  effect_allele: T
-  effect_size: 1.06
+  effect_allele: C
+  effect_size: 0.94
   effect_measure: OR
   effect_unit: >-
-    odds ratio per copy of T, with a 95 per cent confidence interval of 1.04-1.09
+    odds ratio per copy of C, with a 95 per cent confidence interval of 0.92-0.96
   effect_model: per_allele
-  direction: higher
+  oriented_from: T
+  direction: lower
   weight_scale: none
   cites:
   - pmid-31701892#q32
@@ -36,52 +39,54 @@ flags:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Higher Parkinson''s odds: 2 T (1.06×/copy)'
+  phenotype: 'Parkinson''s: 0 C copies'
   conclusion: >-
-    At this spot, in or beside the gene CAB39L, you carry two copies of T. Parkinson's disease slowly affects
-    movement: shaking, stiffness and slowness are its best-known signs. The study counted two kinds of person as a
-    case: 37,688 people with the disease, some of whom reported it themselves, and 18,618 people who do not have
-    it but have a parent, brother, sister or child who does. So a figure from it describes that mixed group rather
-    than diagnosed people alone. Set against about 1.4 million other people, each copy of T went with 1.06 times
-    the odds, about 6 % higher odds per copy. T is on about 74 % of chromosomes in the study. Most people carry
-    two copies of T, as you do. In Finland's FinnGen study, which has 5,861 people with a Parkinson's diagnosis on
-    record, the direction was the same, but too weakly to confirm it. The result only just passed the strict bar
-    for a genetic finding, and the authors ask for more caution with such results. Everyone in the study was of
-    European ancestry, so the figure may read differently elsewhere. This is an average difference between large
-    groups and does not say whether you will develop the disease. Rare changes in genes such as LRRK2 and GBA have
-    larger effects, and they are not in this section. Shaking, stiffness or slowness that does not go away is for
-    a doctor to look at.
+    At this spot, in or beside the gene CAB39L, you carry two copies of T and none of the C version this study
+    measured. Parkinson's disease slowly affects movement: shaking, stiffness and slowness are its best-known signs.
+    The study counted two kinds of person as a case: 37,688 people with the disease, some of whom reported it
+    themselves, and 18,618 people who do not have it but have a parent, brother, sister or child who does. So a
+    figure from it describes that mixed group rather than diagnosed people alone. Set against about 1.4 million
+    other people, each copy of C went with 0.94 times the odds, about 6 % lower odds per copy. C is on about 26 % of
+    chromosomes in the study, and you carry none of it. Most people carry two copies of T, as you do. In FinnGen, a
+    Finnish research project that links the DNA of about half a million volunteers to their health records and has
+    5,861 people with a Parkinson's diagnosis on record, the direction was the same, but too weakly to confirm it.
+    The result only just passed the strict bar for a genetic finding, and the authors ask for more caution with such
+    results. Everyone in the study was of European ancestry, so the figure may read differently elsewhere. This is
+    an average difference between large groups and does not say whether you will develop the disease. Rare changes
+    in genes such as LRRK2 and GBA have larger effects, and they are not in this section. Shaking, stiffness or
+    slowness that does not go away is for a doctor to look at.
 - genotype: C/T
   state: neutral
-  phenotype: 'Higher Parkinson''s odds: 1 T (1.06×/copy)'
+  phenotype: 'Lower Parkinson''s odds: 1 C (0.94×/copy)'
   conclusion: >-
     At this spot, in or beside the gene CAB39L, you carry one copy of T and one of C. Parkinson's disease slowly
     affects movement: shaking, stiffness and slowness are its best-known signs. The study counted two kinds of
-    person as a case: 37,688 people with the disease, some of whom reported it themselves, and 18,618 people who
-    do not have it but have a parent, brother, sister or child who does. So a figure from it describes that mixed
-    group rather than diagnosed people alone. Set against about 1.4 million other people, each copy of T went with
-    1.06 times the odds, about 6 % higher odds per copy. T is on about 74 % of chromosomes in the study. Most
-    people carry two copies of T, so one copy is fewer than usual and goes with lower odds than most people have
-    here. In Finland's FinnGen study, which has 5,861 people with a Parkinson's diagnosis on record, the direction
-    was the same, but too weakly to confirm it. The result only just passed the strict bar for a genetic finding,
-    and the authors ask for more caution with such results. Everyone in the study was of European ancestry, so the
-    figure may read differently elsewhere. This is an average difference between large groups and does not say
-    whether you will develop the disease. Rare changes in genes such as LRRK2 and GBA have larger effects, and
-    they are not in this section. Shaking, stiffness or slowness that does not go away is for a doctor to look at.
+    person as a case: 37,688 people with the disease, some of whom reported it themselves, and 18,618 people who do
+    not have it but have a parent, brother, sister or child who does. So a figure from it describes that mixed group
+    rather than diagnosed people alone. Set against about 1.4 million other people, each copy of C went with 0.94
+    times the odds, about 6 % lower odds per copy. C is on about 26 % of chromosomes in the study. Most people carry
+    two copies of T, so one copy of C is less common and goes with lower odds than most people have here. In
+    FinnGen, a Finnish research project that links the DNA of about half a million volunteers to their health
+    records and has 5,861 people with a Parkinson's diagnosis on record, the direction was the same, but too weakly
+    to confirm it. The result only just passed the strict bar for a genetic finding, and the authors ask for more
+    caution with such results. Everyone in the study was of European ancestry, so the figure may read differently
+    elsewhere. This is an average difference between large groups and does not say whether you will develop the
+    disease. Rare changes in genes such as LRRK2 and GBA have larger effects, and they are not in this section.
+    Shaking, stiffness or slowness that does not go away is for a doctor to look at.
 - genotype: C/C
   state: neutral
-  phenotype: 'Parkinson''s: 0 T copies'
+  phenotype: 'Lower Parkinson''s odds: 2 C (0.94×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene CAB39L, you carry two copies of C and none of the T version this study
-    measured. Parkinson's disease slowly affects movement: shaking, stiffness and slowness are its best-known
-    signs. The study counted two kinds of person as a case: 37,688 people with the disease, some of whom reported
-    it themselves, and 18,618 people who do not have it but have a parent, brother, sister or child who does. So a
-    figure from it describes that mixed group rather than diagnosed people alone. Set against about 1.4 million
-    other people, each copy of T went with 1.06 times the odds, about 6 % higher odds per copy. T is on about 74 %
-    of chromosomes in the study, and you carry none of it. Most people carry two copies of T, so having none is
-    uncommon and goes with lower odds than most people have here. In Finland's FinnGen study, which has 5,861
-    people with a Parkinson's diagnosis on record, the direction was the same, but too weakly to confirm it. The
-    result only just passed the strict bar for a genetic finding, and the authors ask for more caution with such
+    At this spot, in or beside the gene CAB39L, you carry two copies of C. Parkinson's disease slowly affects
+    movement: shaking, stiffness and slowness are its best-known signs. The study counted two kinds of person as a
+    case: 37,688 people with the disease, some of whom reported it themselves, and 18,618 people who do not have it
+    but have a parent, brother, sister or child who does. So a figure from it describes that mixed group rather than
+    diagnosed people alone. Set against about 1.4 million other people, each copy of C went with 0.94 times the
+    odds, about 6 % lower odds per copy. C is on about 26 % of chromosomes in the study. Most people carry two
+    copies of T, so two copies of C are uncommon and go with lower odds than most people have here. In FinnGen, a
+    Finnish research project that links the DNA of about half a million volunteers to their health records and has
+    5,861 people with a Parkinson's diagnosis on record, the direction was the same, but too weakly to confirm it.
+    The result only just passed the strict bar for a genetic finding, and the authors ask for more caution with such
     results. Everyone in the study was of European ancestry, so the figure may read differently elsewhere. This is
     an average difference between large groups and does not say whether you will develop the disease. Rare changes
     in genes such as LRRK2 and GBA have larger effects, and they are not in this section. Shaking, stiffness or

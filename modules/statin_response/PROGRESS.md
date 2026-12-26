@@ -4,6 +4,10 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- Done 2026-12-25 (curator-scripts/statin/review_0_3_3.py), the page review of 0.3.3 (module seat 655046602): no "LDL", "e2
+  type" or "e4 type" in a headline, the muscle-pain and KIF6 headlines in plain words, LDL cholesterol explained in each text,
+  the heritability note without its standard error. The muscle-pain headline prints no figure: the row has no effect entry,
+  and the check refuses a figure there. The README's heritability line still carries the old note, the module seat's.
 - **The undefined alleles, measured and half of them answered (2026-12-20).** Four alleles appear in the module's
   diplotype tables with no haplotype definition: SLCO1B1 `*48` and `*49` (75 distinct pairs, 450 lines, in
   production in 0.2.1) and CYP2C9 `*6` and `*25` (149 pairs, not yet shipped). Found with the lead's RM29 in mind;
@@ -124,3 +128,9 @@ The curator's order of work for this module, and why that order.
   ("no clear difference in the trials", HPS and JUPITER). rs4149056 T/T and rs59502379 G/G speak only for their site and defer to the
   full SLCO1B1 result; ABCG2's dose comparison removed; no text tells anyone to change a statin. Still open: the CYP2C9/fluvastatin
   mapping, drug coverage, the acceptance cases.
+- 2026-12-25, the hold of 0.3.4 and the maintainer's word the same day (the curator's statin_review/lilrb5.py): rs12975366's
+  two-copy result leads with the expert-confirmed muscle damage (1.48, PREDICTION-ADR, 229 cases; pmid-29020356#q11, q10) and
+  the pooled 1.34 (q12), then gives the trial's comparison against placebo as the finding that pulls the other way. It stays
+  neutral: the vocabulary's neutral_tiers keeps every tier E result neutral, and `check rows` refuses a risk mark there. The
+  one-copy and no-copy texts give both sides too. "Two copies is the common result" was wrong for Europeans (T 0.566). The
+  two APOE rows drop an unsourced clause; rs2231142 T/T's headline gives the figure.

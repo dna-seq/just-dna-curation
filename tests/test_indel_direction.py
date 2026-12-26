@@ -103,3 +103,41 @@ def test_in_a_run_of_one_letter_only_the_length_tells_the_way() -> None:
     assert _carried("A", "AT", [RUN]) == (0.44, 0.001)
     assert _carried("AT", "A", [RUN]) == (0.001, 0.44)
     assert _carried("A", "AC", [RUN]) == (0.0, 0.0)      # another letter is another change
+
+
+def _gnomad(shares: dict[str, float | None]):
+    """gnomAD's answers in its own shape: a share, an absence (a name not listed here), or an error (None)."""
+    def post(url: str, body: bytes) -> bytes:
+        if "gnomad" not in url:
+            raise OSError(url)
+        name = json.loads(body)["query"].split('variantId:"')[1].split('"')[0]
+        if name not in shares:
+            return json.dumps({"errors": [{"message": "Variant not found"}], "data": {"variant": None}}).encode()
+        if shares[name] is None:
+            return json.dumps({"errors": [{"message": "Rate limit exceeded"}], "data": None}).encode()
+        return json.dumps({"data": {"variant": {"exome": None, "genome": {"populations": [
+            {"id": "afr", "ac": 0, "an": 1000}, {"id": "nfe", "ac": round(shares[name] * 1000), "an": 1000}]}}}}).encode()
+    return post
+
+
+@pytest.mark.parametrize(("lost", "gained", "kind"), [
+    (0.122, 0.0, None), ("absent", 0.122, Kind.RULE), ("absent", "absent", Kind.UNVERIFIED),
+    (None, 0.122, Kind.UNVERIFIED), (0.001, 0.0, Kind.UNVERIFIED)])
+def test_gnomad_is_asked_where_the_1000_genomes_holds_neither(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, lost,
+                                                             gained, kind) -> None:
+    root = _module(tmp_path, monkeypatch, "rs7", (REF, REF[0]), [(REF, REF[0])])
+    cache = _cache(tmp_path, {"alleles": [REF[1], "-"], "eur": {}})
+    names = {f"3-{POS}-{REF}-{REF[0]}": lost, f"3-{POS}-{REF[0]}-{REF}": gained}
+    post = _gnomad({k: v for k, v in names.items() if v != "absent"})
+    found = [(f.kind, f.detail) for f in indel_findings(root, ["m"], cache, _no_network, post) if f.kind is not Kind.ROW]
+    assert [k for k, _ in found] == ([] if kind is None else [kind])
+    if kind is Kind.RULE:
+        assert "gnomAD" in found[0][1] and "12.2%" in found[0][1]
+    if lost is None:   # an error is unread: said, and asked again next time
+        assert "could not be read" in found[0][1]
+        assert not (cache / "gnomad-curate" / f"3-{POS}-{REF}-{REF[0]}.json").exists()
+    else:              # what was read is kept, so the next run needs no network
+        def refuse(url: str, body: bytes) -> bytes:
+            raise OSError(url)
+        again = [(f.kind, f.detail) for f in indel_findings(root, ["m"], cache, _no_network, refuse) if f.kind is not Kind.ROW]
+        assert again == found

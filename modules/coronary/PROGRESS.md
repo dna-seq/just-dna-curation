@@ -152,3 +152,8 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
   so the other Tier A leads read from the same file.
 - rs3798220 (LPA I4399M, legacy): kept at S on three studies; the seed's aspirin sentence removed.
 - rs515135 (APOB, legacy at D): direction was reversed; re-scored on the anchor (T protective, OR 0.944), tier B.
+- 2026-12-25, the review of 2.4.10 (the curator's coronary_review/review_2_4_10.py): seven texts at rs4977574, rs3184504, rs17514846
+  and rs1333049 no longer say that the neighbouring spot is compared with the most common combination; it is compared with the
+  pair without the raising version. rs12413409 counts the less common A (0.89 per copy, oriented_from G), because G is on about
+  91 % of chromosomes. rs1333049's texts give the headline's pooled 1.24 and name the seven new studies' 1.29 beside it.
+  rs6922269 and rs8055236 say "weak" in the headline; six words is the limit, so "weak evidence" with the figure does not fit.

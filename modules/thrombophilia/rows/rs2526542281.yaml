@@ -23,32 +23,43 @@ genotypes:
 - genotype: C/C
   state: neutral
   phenotype: 'Blood clots: 0 G copies'
-  conclusion: At this spot in the SERPINC1 gene (antithrombin, one of the body's natural brakes on clotting) you do not carry
-    the change NM_000488.4(SERPINC1):c.1366G>C (p.Gly456Arg), which ClinVar classes as disease-causing. You carry two copies
-    of the usual C version.
+  conclusion: >-
+    At this spot in the SERPINC1 gene, which makes antithrombin (one of the body's natural brakes on
+    clotting), you do not carry a change that ClinVar, a public database where clinical laboratories record
+    what DNA changes do, classes as disease-causing. You carry two copies of the usual C version. For a doctor
+    or a laboratory: the change looked for is NM_000488.4(SERPINC1):c.1366G>C (p.Gly456Arg).
 - genotype: C/G
   state: risk
-  phenotype: 'Blood clots: 1 G, 14.0× odds'
-  conclusion: 'At this spot in the SERPINC1 gene (antithrombin) you carry one copy of NM_000488.4(SERPINC1):c.1366G>C (p.Gly456Arg)
-    (ClinVar VCV002202883, classed pathogenic, criteria provided, multiple submitters, no conflicts; condition: Antithrombin
-    III deficiency). In a review of 19 studies, people with antithrombin deficiency had about 14 times the odds of a first
-    clot in the veins of people without it (odds ratio 14.0, with a wide range, 5.5 to 29.0); the review says the different
-    kinds of deficiency could not be told apart, and a single change may carry less risk than that. Most carriers never have
-    a clot; the risk adds to age, surgery, long immobility, pregnancy, oestrogen-containing pills and cancer. A clotting blood
-    test confirms a deficiency; if you carry this, it is worth telling a doctor, especially before surgery, pregnancy or oestrogen-containing
-    medicine. Not a diagnosis.'
+  phenotype: 'Blood clots: 1 G, 14× odds'
+  conclusion: >-
+    At this spot in the SERPINC1 gene, which makes antithrombin (one of the body's natural brakes on
+    clotting), you carry one copy of a change. ClinVar, a public database where clinical laboratories record
+    what DNA changes do, classes this change as disease-causing, and the laboratories that reported it agree.
+    In a review of 19 studies, people with antithrombin deficiency had about 14 times the odds of a first clot
+    in the veins of people without it (odds ratio 14.0, with a wide range, 5.5 to 29.0); the review says the
+    different kinds of deficiency could not be told apart, and a single change may carry less risk than that.
+    Most carriers never have a clot; the risk adds to age, surgery, long immobility, pregnancy,
+    oestrogen-containing pills and cancer. A clotting blood test confirms a deficiency; if you carry this, it
+    is worth telling a doctor, especially before surgery, pregnancy or oestrogen-containing medicine. Not a
+    diagnosis. For a doctor or a laboratory: the change is NM_000488.4(SERPINC1):c.1366G>C (p.Gly456Arg)
+    (ClinVar record VCV002202883; condition as recorded: Antithrombin III deficiency).
 - genotype: G/G
   state: risk
-  phenotype: 'Blood clots: 2 G, 14.0× odds'
-  conclusion: 'At this spot in the SERPINC1 gene (antithrombin) you carry two copies of NM_000488.4(SERPINC1):c.1366G>C (p.Gly456Arg)
-    (ClinVar VCV002202883, classed pathogenic, criteria provided, multiple submitters, no conflicts; condition: Antithrombin
-    III deficiency). The odds ratio below was measured in people carrying one copy; two copies were not studied there and
-    can mean a severe deficiency, so this needs a doctor and a clotting blood test. In a review of 19 studies, people with
-    antithrombin deficiency had about 14 times the odds of a first clot in the veins of people without it (odds ratio 14.0,
-    with a wide range, 5.5 to 29.0); the review says the different kinds of deficiency could not be told apart, and a single
-    change may carry less risk than that. Most carriers never have a clot; the risk adds to age, surgery, long immobility,
-    pregnancy, oestrogen-containing pills and cancer. A clotting blood test confirms a deficiency; if you carry this, it is
-    worth telling a doctor, especially before surgery, pregnancy or oestrogen-containing medicine. Not a diagnosis.'
+  phenotype: 'Blood clots: 2 G, not studied'
+  conclusion: >-
+    At this spot in the SERPINC1 gene, which makes antithrombin (one of the body's natural brakes on
+    clotting), you carry two copies of a change. ClinVar, a public database where clinical laboratories record
+    what DNA changes do, classes this change as disease-causing, and the laboratories that reported it agree.
+    The odds ratio below was measured in people carrying one copy; two copies were not studied there and can
+    mean a severe deficiency, so this needs a doctor and a clotting blood test. In a review of 19 studies,
+    people with antithrombin deficiency had about 14 times the odds of a first clot in the veins of people
+    without it (odds ratio 14.0, with a wide range, 5.5 to 29.0); the review says the different kinds of
+    deficiency could not be told apart, and a single change may carry less risk than that. Most carriers never
+    have a clot; the risk adds to age, surgery, long immobility, pregnancy, oestrogen-containing pills and
+    cancer. A clotting blood test confirms a deficiency; if you carry this, it is worth telling a doctor,
+    especially before surgery, pregnancy or oestrogen-containing medicine. Not a diagnosis. For a doctor or a
+    laboratory: the change is NM_000488.4(SERPINC1):c.1366G>C (p.Gly456Arg) (ClinVar record VCV002202883;
+    condition as recorded: Antithrombin III deficiency).
 clinvar:
   accession: VCV002202883
   classification: Pathogenic
@@ -61,7 +72,7 @@ studies:
   quote: q1
   role: anchor
   population: >-
-    Bayesian meta-analysis of 19 studies of antithrombin deficiency and a first VTE
+    Pooled analysis of 19 studies of antithrombin deficiency and a first blood clot in the veins
   effect_allele: G
   effect_size: 14.0
   effect_measure: OR
@@ -71,5 +82,6 @@ studies:
   study_design: meta_analysis
   analysis_note: "gene-level carrier estimate (abstract), not this variant's own"
   statistical_test: >-
-    Gene-level carrier estimate (abstract), not this variant's own
+    An estimate for carriers of any damaging change in the gene, read from the paper's summary; not this
+    change's own
   curator: claude-opus-5-5

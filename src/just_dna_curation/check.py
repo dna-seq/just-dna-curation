@@ -721,7 +721,7 @@ STUDY_FIELDS = frozenset({"note", "quote", "quote_absent", "role", "trait", "pop
                           "proxy_rsid", "sample_size", "sample_unit", "n_cases", "curator"})
 EFFECT_FIELDS = frozenset({"effect_allele", "effect_size", "effect_measure", "effect_unit", "effect_model",
                            "oriented_from", "direction", "weight_scale", "cites"})
-GENOTYPE_FIELDS = frozenset({"genotype", "state", "phenotype", "conclusion", "weight"})
+GENOTYPE_FIELDS = frozenset({"genotype", "state", "phenotype", "conclusion", "weight", "effect_size"})
 # a diplotype row (docs/FORMATS.md): keyed on gene, allele pair and drug, one entry per clinical context
 DIPLOTYPE_ROW_FIELDS = (ROW_FIELDS - {"rsid", "effect", "genotypes", "clinvar"}) | {"diplotype", "drug", "phenotype_call", "contexts"}
 CONTEXT_FIELDS = frozenset({"clinical_context", "recommendation_strength", "state", "phenotype", "conclusion", "response"})
@@ -847,6 +847,9 @@ class _RowCheck:
         self.module, self.path, self.vocab = module, path, vocab
         self.findings: list[Finding] = []
         self.cites: list[tuple[str, str]] = []  # (where, cite)
+        # (where, the database records the tier cites): a text saying "each copy" on a row with no effect entry, which
+        # stands only where one of those records states a per-copy figure; settled once the corpus is read
+        self.per_copy_pending: list[tuple[str, list[str]]] = []
 
     def add(self, kind: Kind, where: str, detail: str) -> None:
         self.findings.append(Finding(kind, self.module, self.path, where, detail))
@@ -1003,6 +1006,29 @@ NO_MODEL = re.compile(r"\b(not stated|unknown|unclear|not given|not reported|ass
 PER_COPY_CLAIM = re.compile(r"/copy\b|\beach copy\b|\bper copy\b|\b\d+(?:\.\d+)? each\)", re.I)
 
 
+PER_COPY_DETAIL = ("says per copy, but the row's effect states no per-copy model "
+                   "(effect_unit naming per copy or per allele, or effect_model per_allele with a unit)")
+PER_COPY_RECORD = re.compile(r"per (copy|allele|alt allele|additional)|per-allele|additive", re.I)
+
+
+def _database_cites(row: dict) -> list[str]:
+    """The database records a row's tier cites (`db-<name>#qN`). A row whose scan prints no size keeps no effect entry,
+    since a database record cannot be a study line; its reader's text may still give the record's figure."""
+    tier = row.get("tier") if isinstance(row.get("tier"), dict) else {}
+    return [c for c in tier.get("cites") or [] if isinstance(c, str) and c.startswith("db-")]
+
+
+def record_states_per_copy(notes: dict, cites: list[str]) -> bool:
+    """Whether a cited database record's own line gives its figure per copy ("beta 0.0978 per alt allele"), in a
+    part of the line that does not also say the model is unknown. A record the corpus does not hold states nothing."""
+    for cite in cites:
+        m = CITE.match(cite)
+        quote = notes[m["note"]].quotes.get(m["quote"]) if m and m["note"] in notes else None
+        if quote and any(PER_COPY_RECORD.search(part) and not NO_MODEL.search(part) for part in re.split(r"[;,|]", quote.text)):
+            return True
+    return False
+
+
 def _states_per_copy(row: dict, text: str = "") -> bool:
     """Whether the row's effect, or its anchor study, states an additive model in its unit: what a text saying "per copy"
     or "each copy" rests on (model-reviewer, 2026-12-14: per-copy labels beside papers that state no model)."""
@@ -1036,7 +1062,7 @@ def _states_per_copy(row: dict, text: str = "") -> bool:
 # for odds or a hazard as a multiple, or a beta in an everyday unit, and never asks a standard deviation back.
 HEADLINE_VALUE_KIND = Kind.RULE
 # the study could not estimate this genotype (no homozygote observed): the headline says so, and no number exists to ask for
-NO_ESTIMATE = re.compile(r"\b(unknown|not known|no estimate|not estimated|not measured|uncertain)\b", re.I)
+NO_ESTIMATE = re.compile(r"\b(unknown|not known|no estimate|not estimated|not measured|not studied|uncertain)\b", re.I)
 # A row that already says, in a field, that its number cannot be attached to a count of copies: `strand_unconfirmed`
 # leaves which allele carries the effect unsettled, and `dosage_model_poor` means one copy does not do a copy's share.
 # Both headline their genotypes without a value on purpose, and the rule reads the flag rather than the prose: the two
@@ -1055,6 +1081,28 @@ def headline_entry(row: dict, vocab: Vocab) -> dict | None:
     if trait in spec:
         return spec[trait]
     return next(iter(spec.values())) if len(spec) == 1 else None
+
+
+def own_figure_problems(g: dict, row: dict, unweighted: bool) -> list[str]:
+    """A genotype's own `effect_size` (two copies of factor V Leiden: 11.45, where the row's 4.22 is for one copy).
+
+    It rests on a study of the row that states the same figure for the same allele in the same measure, with a unit
+    saying which carriers it is for. A weighted row has none: its weight is counted per copy from the row's figure."""
+    effect = row.get("effect") if isinstance(row.get("effect"), dict) else {}
+    size, allele, measure = _number(g.get("effect_size")), effect.get("effect_allele"), effect.get("effect_measure")
+    if size is None:
+        return [f"{g.get('effect_size')!r} is not a number"]
+    if not allele or not measure:
+        return ["the row has no effect for this genotype's figure to belong to"]
+    out = []
+    if not unweighted:
+        out.append("only on a row whose scale weighs nothing: a weight is counted from the row's one figure")
+    if allele not in str(g.get("genotype")).split("/"):
+        out.append(f"{g.get('genotype')} carries no {allele}, so it has no effect of its own")
+    if not any(isinstance(s, dict) and _number(s.get("effect_size")) == size and s.get("effect_allele") == allele
+               and s.get("effect_measure") == measure and _present(s.get("effect_unit")) for s in row.get("studies") or []):
+        out.append(f"no study of the row states {measure} {g['effect_size']} for {allele} with its effect_unit")
+    return out
 
 
 def headline_prints_a_value(headline: str) -> bool:
@@ -1770,8 +1818,14 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
                         for detail in text_number_problems(text, row):
                             c.add(Kind.RULE, f"{where}{field}", detail)
                         if PER_COPY_CLAIM.search(text) and not _states_per_copy(row, text):
-                            c.add(PER_COPY_KIND, f"{where}{field}", "says per copy, but the row's effect states no per-copy model "
-                                  "(effect_unit naming per copy or per allele, or effect_model per_allele with a unit)")
+                            records = _database_cites(row) if field == "conclusion" and not row.get("effect") else []
+                            if records:
+                                c.per_copy_pending.append((f"{where}{field}", records))
+                            else:
+                                c.add(PER_COPY_KIND, f"{where}{field}", PER_COPY_DETAIL)
+                if "effect_size" in g:
+                    for detail in own_figure_problems(g, row, unweighted):
+                        c.add(Kind.RULE, f"{where}effect_size", detail)
                 if "weight" in g:
                     if unweighted:
                         c.add(Kind.RULE, f"{where}weight", f"scale {scale} weighs nothing (compute: none): no weight is written")
@@ -2030,6 +2084,10 @@ def check_rows(root: Path, modules: list[str] | None = None) -> list[Finding]:
                     findings.append(Finding(Kind.NO_QUOTE, module, path, where, cite))
                 else:
                     findings.append(Finding(Kind.OK, module, path, where, cite))
+            for where, records in c.per_copy_pending:
+                if not record_states_per_copy(notes, records):
+                    findings.append(Finding(PER_COPY_KIND, module, path, where, PER_COPY_DETAIL + ", and no database record "
+                                            "its tier cites gives a per-copy figure"))
             findings.append(Finding(Kind.COMPUTED, module, path, "eur_only_evidence", eur_only_evidence(row)))
             others = sorted(holders[_row_id(path, row)] - {module})
             findings.append(Finding(Kind.COMPUTED, module, path, "also_in", ", ".join(others) or "none"))

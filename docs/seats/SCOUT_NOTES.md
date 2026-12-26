@@ -336,12 +336,14 @@ mood_mind_habits:
   read them first for a new species, then check every place on the gene. The 1,372-goat file leaves out changes seen once, so
   "not listed" there means one copy at most. The CSN2 promoter change is no stand-in for its stop: 15 goats have it, none the stop.
 - 2026-12-25, rabbit table `scout/leads/rm48-rabbit-candidates.tsv` (13, ASM5122573v1). No called rabbit genomes are public, so
-  versions are counted as exact 27-base strings in raw reads (PRJNA862254, 18 rabbits). **Half run:** one Angora is read; SLURM job
-  7028205 (downloads each file to disk with resume, checks size and gzip, counts, deletes; a streamed download was cut
-  mid-file every time) reads the other 17, after which the table's cohort column is rebuilt and committed. **EBI serves one download at a
+  versions are counted as exact 27-base strings in raw reads (PRJNA862254, 18 rabbits). **Done:** all 18 are read (job 7028205:
+  each file to disk with resume, size and gzip checked, counted, deleted; a streamed download was cut mid-file every time)
+  and the table's cohort column is rebuilt. One New Zealand read carries the FGF5 change; two Rex reads lack the LIPH loss. **EBI serves one download at a
   time**: a second stream gets a 199-byte error with curl exit 0, which once produced empty counts that looked like "no reads";
   the job now accepts a file only at its full size. FGF5: the Angora change is the codon's second base, not OMIA's carried-over place.
 - RM14 swept 2026-12-25 for entries 2026-12-20 to 2026-12-25 (two queued); next from 2026-12-25. Grey horse (39209879): its supplementary figure 6 confirms
   the STX17 position the scout had derived. **A fourth rung for an open-access paper's supplement**: PMC's public store lists every
   file of the article, `https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC<id>`, and served this one while all of
   Springer Nature answered 503 and Europe PMC would not serve its archive.
+- 2026-12-25, Husky brown (33421162): closed on every route and no abstract. OMIA's record gives chr11:33317814G>A, Cys42Tyr, which reads
+  right on the gene; absent from the 219 public dogs. The row waits for a reading of the paper; the table says so.

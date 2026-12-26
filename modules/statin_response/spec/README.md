@@ -1,21 +1,29 @@
-# Statin response genetics (version 0.3.3)
+# Statins (version 0.3.5)
 
 Statins are the commonest medicines for lowering cholesterol. They are taken daily, they work by slowing how much
 cholesterol the liver makes, and the genes here change how the body handles them rather than whether anyone needs one.
 
 How inherited differences change what a statin does: how much of the drug reaches the blood, how likely muscle symptoms
-are, and how far LDL cholesterol falls.
+are, and how far the "bad" cholesterol in the blood falls.
 
 **Not medical advice.** Nothing here decides whether somebody should take a statin. Dose, the choice of statin and other
 medicines outweigh every variant in this module, and no statin should be started, stopped or changed on a genotype alone.
 A doctor or pharmacist can order a guideline gene test where it matters.
+
+**Worth reading first: muscle damage on a statin.** People with two T copies at one spot, rs12975366 in the gene LILRB5, had about
+1.5 times the odds of muscle damage from a statin, in cases that experts confirmed. A large trial of one statin points the
+other way: there the drug itself brought no clear extra muscle pain to people with two T copies. No prescribing guideline
+uses this spot yet. Muscle pain on a statin is worth telling a doctor about whatever this result says, and no statin should be
+stopped or changed because of it alone.
 
 ## What each trait is
 
 Each entry says what the section is, where its evidence comes from, and the main limit.
 
 - **Muscle symptoms on a statin:** This section is about aches, weakness or, rarely, muscle damage while taking a statin. SLCO1B1 (two spots) is
-  in the prescribing guideline of the international group that writes them (CPIC); LILRB5 is a research finding. The large early SLCO1B1 effects came from a high
+  in the prescribing guideline of the international group that writes them (CPIC); LILRB5 is a research
+  finding: two T copies went with more confirmed muscle damage and more trouble tolerating a statin, though in one trial the drug
+  itself brought them no clear extra pain. The large early SLCO1B1 effects came from a high
   simvastatin dose, and later studies on today's doses find much smaller ones.
 - **Statin blood levels:** This section is about how much rosuvastatin reaches the blood, read from one spot in the
   gene ABCG2, which the CPIC guideline uses for rosuvastatin only. A higher level raises the chance of side effects.
@@ -42,7 +50,7 @@ section holds rows of more than one trait, its row names each.
 | Muscle symptoms on a statin | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for muscle symptoms on a statin |
 | Statin blood levels | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for statin blood levels |
 | Fluvastatin: how quickly your body clears it | not applicable | not applicable | This section reads the two gene versions you carry and says what they do. It does not compare people with each other, which is what a heritability figure measures |
-| How far a statin lowers bad cholesterol: research results, not for choosing a dose | about 12 % (family studies, first-degree relatives who both took a statin; uncertain, standard error 0.086, not significant) | not yet found | Uncertain |
+| How far a statin lowers bad cholesterol: research results, not for choosing a dose | about 12 % (family studies, first-degree relatives who both took a statin; the estimate is uncertain, and the study could not rule out that the true share is zero) | not yet found | Uncertain |
 
 For how far a statin lowers bad cholesterol, most of the difference between people comes from other things: the statin and its dose, other
 medicines, diet and taking it as prescribed. The guideline variants for muscle symptoms and blood levels are single
@@ -61,11 +69,12 @@ spots with larger effects, but no study has measured how much of either trait as
 | rs11591147 | PCSK9 | LDL lowering | E |
 | rs20455 | KIF6 | LDL lowering | N |
 
-The tier says what kind of evidence stands behind a row. **G** is the clinical guideline's own recommendation (CPIC,
-PMID 35152405). **E** is a research finding that no guideline uses. **N** is a well-tested result that found no clear
-difference.
+- **Tiers.** The letter says what kind of evidence stands behind a result. **G**: the clinical guideline's own
+  recommendation (CPIC, PMID 35152405). **E**: a research finding that no guideline uses. **N**: a well-tested result that
+  found no clear difference.
+- **No single-spot result here is marked as risk or protection**, whatever its letter. Read the headline and the text.
 
-Beside the variant rows, the module carries CPIC's SLCO1B1 star-allele tables as published: 118 haplotype definitions, 47
+Beside the variant rows, the module carries CPIC's SLCO1B1 star-allele tables as published: 122 lines that define its versions, 47
 allele functions and 4,446 diplotypes with CPIC's function phenotype and, for simvastatin, atorvastatin, pravastatin,
 pitavastatin and lovastatin, what each result means for that statin. It also carries CPIC's CYP2C9 tables: 93 gene
 versions, their function, 2,850 pairs with CPIC's function label, and for 666 of those pairs what the result means for
@@ -77,6 +86,26 @@ defer to the full SLCO1B1 result where the genome file gives one.
 - **LPA:** carriers can look like poor responders partly because routine LDL tests count cholesterol inside Lp(a), which
   statins do not lower.
 - **KIF6** is carried to give a settled negative to anyone holding an old test report.
+
+## What changed in 0.3.5
+
+- **One muscle result told only one side of its paper, and now tells both.** For two T copies at rs12975366 (LILRB5), earlier versions said that
+  the result does not go with more muscle pain caused by the drug. That is what one trial found. The same paper found more
+  confirmed muscle damage, and more trouble tolerating a statin, in these people. The result now leads with the confirmed damage.
+- The texts for one T copy and for none give both sides too.
+- The two APOE results no longer compare their effect with that of the dose, because no source was given for it.
+- The rosuvastatin result for two copies at rs2231142 gives its figure, 144 % higher, instead of "much higher".
+- No spot was added or removed, and no guideline text changed.
+
+## What changed in 0.3.4
+
+- **Headlines say "cholesterol" in full.** They no longer print LDL or the names e2 type and e4 type.
+- Two hard headlines are plain now: "Muscle pain: likelier on a statin" and "Statin heart protection: no difference
+  found". The first lost its figure, which stays in the text.
+- **CYP2C9 *36 now takes either letter at one position, rs28371686**, because the source that defines the version leaves that
+  position open.
+- The note on how heritable the cholesterol drop is says in words how uncertain that figure is.
+- The module has a logo. No figure, guideline text or evidence letter changed.
 
 ## What changed in 0.3.3
 
@@ -147,7 +176,7 @@ Checking rather than trusting changed two things:
 1. **LILRB5 rs12975366 — the effect allele was the wrong way round.** The bundle recorded the `C`
    allele as the effect allele. The paper (PMID 29020356) says *"Those homozygous for Asp247 had
    increased odds of developing both definitions of intolerance"*, and Asp247 is the **reference**
-   `T` allele. The risk genotype is `T/T`, which is also the common genotype. Authoring the bundle's
+   `T` allele. The risk genotype is `T/T`, which about a third of Europeans carry. Authoring the bundle's
    direction would have inverted the claim on every row of this locus.
 2. **Two provenance quotes were not verbatim in the retrieved text.** The APOE figures use a
    U+2212 minus where PubMed's plain text has a hyphen, and one quote contains `SLCO 1B1` with a

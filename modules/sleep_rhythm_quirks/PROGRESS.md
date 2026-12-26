@@ -4,6 +4,11 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- Done 2026-12-25 (curator-scripts/sleep_review/review_1_0_12.py), the curator's two points from the review of 1.0.12
+  (module seat 655028909): in 309 texts of 103 rows the text named the version that raises the trait while the headline
+  counted the study's effect version; the text now speaks of the effect version ("lower odds", "a slower pace", "less
+  variable"), with the multiple the headline prints. The three beta units read after a figure and keep the shape
+  "words, per copy of the effect allele", since the report prints the part before the first comma beside the figure.
 - Done 2026-12-13 (curator-scripts/sleep/realvalues.py): **real values in the text** (Anton, lead 649713231, FORMATS 3a5b5a1): all 385 labels and conclusions drop "in between" for the per-copy effect (OR or beta with unit and comparator), P and N, generated from the row's own fields. Model-reviewer's preflight (649713726): all 385 anchors match; for the 40 handedness rows keep the 23andMe OR apart from the meta-analysis P and effective N; for Lane keep the OR model apart from the P analysis. Model-reviewer audits every revised text before the rebuild.
 0. Done 2026-12-13 (wording only, no tier moved, so Akçimen's cohort and endpoint check was not needed): a wording check (model-reviewer 649646785, after 1.0.2): Zimmerman 2026 (PMID 42186847, cached) on
    rs113851554 and rs61192259. rs113851554: qualify the separate insomnia sentence (symptom overlap with restless legs may
@@ -70,3 +75,10 @@ The curator's order of work for this module, and why that order.
   the 385 heterozygote headlines name their trait ("A/G: napping in between"; six words at most), and each trait has
   its own group in the vocabulary, so `category` exports the trait's name and a report can group rows by it. Walking
   pace and beat synchronization still have no EFO term (OLS searched again 2026-12-01: none).
+- 2026-12-25, the review of 1.0.14 (the curator's sleep_review/turn.py): 23 rows counted a version on 88 % or more of European
+  chromosomes, so nearly everyone read their headline. They count the other version now (oriented_from, sign changed or odds
+  turned over), and each text says that most people carry two copies of the common one. Which version is the less common one
+  comes from the 1000 Genomes' European frequencies (Ensembl) where the study's table gave only the smaller frequency. The
+  insomnia note quotes that people answering "sometimes" were left out of the frequent-symptoms scan (pmid-30804566#q186).
+  Not done: the walking-pace rows that were not turned still say "the study does not say which".
+

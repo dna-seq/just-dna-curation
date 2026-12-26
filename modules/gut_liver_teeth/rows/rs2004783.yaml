@@ -17,7 +17,8 @@ effect:
   effect_size: 0.94
   effect_measure: OR
   effect_unit: >-
-    odds ratio of diverticular disease for the risk allele; the dosage model is not stated
+    odds ratio of diverticular disease for the version counted here; the study does not say whether this is
+    per copy
   effect_model: unknown
   oriented_from: T
   direction: lower
@@ -75,7 +76,7 @@ studies:
   effect_size: 1.06
   effect_measure: OR
   effect_unit: >-
-    odds ratio of diverticular disease for the risk allele; the dosage model is not stated
+    odds ratio of diverticular disease for the risk allele; the study does not say whether this is per copy
   study_design: gwas_meta_analysis
   analysis_note: "GWAS per biobank, inverse-variance meta-analysis (METAL); marginal b and P; Table S6"
   statistical_test: >-

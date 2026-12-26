@@ -1,11 +1,239 @@
+## 2026-12-26
+
+- **coronary 2.4.11 (ad34faa4041a) and sleep_rhythm_quirks 1.0.15 (f5affe66e98d) are in production** (just-dna-seq), each cleared by
+  an independent substitute review of that build.
+- Both registries moved to just-dna-format 0.14.0 minutes later and refuse our 0.13 tools (HTTP 409): metabolism_kidneys 0.1.1 and
+  eyes_ears 0.3.4 are cleared and not published.
+
 ## 2026-12-25
 
+- skin_looks, the three holds of the review of 0.4.9: 16 texts no longer contradict their headline; every sun-patch text says
+  whether its repeat test held, failed or could not be run; three spots count their less common version. Not built yet.
+- statin_response 0.3.5 on the polygon (digest bdaecae3ca0e): rs12975366 (LILRB5) tells both sides of its paper and leads with statin
+  muscle damage confirmed by doctors, as Anton asked; the README opens with it. Not in production.
+- statin_response, rs12975366 (LILRB5): the two-copy result leads with statin muscle damage confirmed by doctors, 1.48 times
+  the odds, where it said "Muscle pain: no likelier on statin"; all three texts give both sides of the paper. Not built yet.
+- vo2max and cognitive_intelligence, the curator's points of the reviews of 3.0.5 and 3.0.2: 16 fitness rows count their less
+  common version; 42 cognitive headlines name their letter, and three one-copy texts say that most people carry two copies.
+  Not built yet.
+- **lipidmetabolism 3.0.12 (15e59038656d) is in production** (just-dna-seq), cleared by an independent substitute review of that
+  build. Nine raising versions common in Europeans but not in the pooled study still carry a risk mark; asked for 3.0.13.
+- sleep_rhythm_quirks, the curator's points of the review of 1.0.14: 23 rows count their less common version, so "Slower walking:
+  2 A copies" no longer reaches nearly everyone; each says which version is the less common one. Not built yet.
+- coronary 2.4.11 on the polygon (digest ad34faa4041a): the wrong comparison group that held 2.4.10 is gone from seven texts, and
+  rs12413409 counts its less common version. Not in production.
+- sleep_rhythm_quirks 1.0.15 on the polygon (content signature 0439e2ade4c4; tables and digest f5affe66e98d are 1.0.14's): about
+  453,000 people were asked about insomnia, not 238,000, which is what held 1.0.14. Not in production.
+- coronary, the curator's points of the review of 2.4.10: seven texts drop a false sentence about who a neighbouring spot is
+  compared with; rs12413409 counts its less common, lowering version, so nearly everyone is no longer marked at higher odds;
+  rs1333049's text and headline give one figure; two weak-evidence spots say so in the headline. Not built yet.
+- **vo2max 3.0.5 (be6f2b0f8032) and cognitive_intelligence 3.0.2 (d4b0efbc729c) are in production** (just-dna-seq), each cleared by
+  an independent substitute review of that build: three fitness places and one memory result (rs7594645) are the right way round.
+- gut_liver_teeth 0.3.8 on the polygon (digest 940e4a82d8f5): the four false study statements that held 0.3.7 are corrected, and
+  gallstone headlines say "/copy". Not in production.
+- big_five_personality_snps 3.2.14 on the polygon (digest 8a874322e379): nine spots leave letter U for C with a direction, their
+  study tables having been read. Not in production.
+- gut_liver_teeth, the curator's points of the review of 0.3.7: liver fat estimated from blood tests no longer says its test ran on
+  a diagnosis (83 study lines); 37 diverticular spots name the two biobanks that tested them and count 70,712 people with the
+  disease; rs2186797 drops a sentence its own table contradicts; 19 hernia rows say a follow-up group had no result; gallstone
+  headlines say "/copy" in 111 cells; unit cells and heritability notes in plain words. No result changed. Not built yet.
+- **thrombophilia 3.0.8 is in production** (just-dna-seq, digest fdc1f0e4c4b9, the polygon's): 72 two-copy results that no study
+  measured say "not studied" and carry no figure. The first publish under the installed production rule.
+- metabolism_kidneys 0.1.1 (293ce938f5c3), heart_vessels 0.1.2 (3ccbb32a50b3) and brain_ageing 0.1.1 (f9be791ac3b1) on the polygon: a
+  truer urate heading, a twin range for the pressure gap, and 23 spots that count the less common version. Not in production.
+- gut_liver_teeth README: Barrett's introduction no longer counts 5,582 people with gullet cancer as having Barrett's; the bilirubin
+  study's people all had metabolic syndrome; heritability notes in plain words; the score note says where it was tested.
+- lipidmetabolism 3.0.12 on the polygon (digest 15e59038656d, content signature 923835cb300e): rs328 and rs6756629 count their
+  rarer, lowering version, which is what held 3.0.11. Not in production.
+- brain_ageing, the curator's points of the second page review of 0.1.0: 24 rows count the less common version where they
+  counted the one most people carry twice, so a headline and its text point the same way; rs60401382 (HTRA1) is tier B,
+  its study having printed no outside repeat; 270 dementia texts say "a parent, brother or sister"; two mirror-letter
+  texts, a broken sentence in six texts and the meaning of tier B are corrected.
+- skin_looks 0.4.9 on the polygon (content signature 4331dd7884d9; its tables, and so its digest bfc1679fb854, are 0.4.8's): the
+  opening no longer calls every effect outside eye colour small, and the tanning table names both groups of people.
+- eyes_ears 0.3.4 on the polygon (digest e95f55039399, content signature 2c274aaca512): the curator's plainer texts, and the
+  evidence letters explained. No result changed. Neither is in production.
+- big_five_personality_snps 3.2.13 on the polygon (digest 63aff84268c4, content signature a8868eb997b2): texts and headlines
+  count the same version, the scores' notes say how weak they are, four traits have a common-spot heritability, and each section
+  says that a spot makes only a tiny difference. No result changed. Not in production.
+- lipidmetabolism, the curator's points of the page review of 3.0.11: rs328 (LPL) and rs6756629 count their rarer, lowering
+  version, so one copy reads protective and two common copies neutral, where nine people in ten were marked at risk;
+  rs6756629's gene is ABCG5, as its study's table names it; rs11591147's two-T text no longer calls itself the usual
+  result; 2,748 texts say "a large study of blood fats"; 21 headlines start "Lipoprotein(a)".
+- heart_vessels vocab: the gap between the two blood-pressure numbers carries a twin heritability as a range, 50 to 64 %, the
+  two bounds the one sentence we hold of Snieder 2003 states; the table's own 54 % waits until its text is in the cache.
+- metabolism_kidneys vocab: the urate section is named "a waste product that raises the chance of gout when it stays
+  high"; it said "causes gout", and high urate can stay without symptoms.
+- eyes_ears, the curator's points of the page review of 0.3.3: 113 analysis cells are in plain words, the air-puff re-test
+  reads as two other groups of people (415 cells), each of the 1,065 air-puff texts ties "cushioning" or "stiffness" to
+  the measure's name and spells mmHg, and the Fuchs heritability note prints no standard error. No result changed.
+- big_five_personality_snps, the curator's points of the page review of 3.2.12: in 151 rows the one-copy text counts the
+  version its headline counts; no text prints a coefficient with no unit, each gives the direction and says the scale is
+  not explained; 793 population cells and 57 analysis cells are in a reader's words. No result, tier or figure changed.
+- sleep_rhythm_quirks 1.0.14 on the polygon (digest f5affe66e98d, content signature 0439e2ade4c4): the three wrong sentences
+  about its studies that production 1.0.13 still has are corrected, the unit of five reaction-time spots is clearer, and the
+  README's own counts are right (642 study rows, 617 distinct quotes). No result changed. Not in production.
+- bones_joints_pain 0.1.4 on the polygon (digest 2e5292f52b53, content signature 4f478bd43075): the two wrong README sentences
+  that production 0.1.3 still has are corrected, 14 frailty study cells are in plain words, the description says "a large study"
+  and no longer the largest, and the module has an icon. No result changed. Not in production.
+- thrombophilia 3.0.8 on the polygon (digest fdc1f0e4c4b9, content signature 462adcddbc11): two copies of a rare antithrombin,
+  protein C or protein S fault read "not studied" in 72 results and carry no figure; the description says "large" studies
+  where it claimed "the largest", which nobody had checked. Not in production, which holds 3.0.7.
+- Roadmap: every open item carries a landing estimate from its owner, or what blocks it. Two items left it as done on
+  the curator's word: cognitive intelligence curated so the famous rows do not carry the module (RM35, 494c9e958), and the
+  LDL heritability line in plain words (RM42).
+- sleep_rhythm_quirks: the unit of the five reaction-time spots says "how much their reaction times vary", so a plus no longer
+  reads as steadier; a leftover sentence leaves rs10984506. For 1.0.14.
+- cognitive_intelligence: six rows that did not say whom their studies were in now say it, each from its own papers: three
+  say everyone was of European ancestry, one says so of the study that found the spot, and two say most. This was the last
+  open condition of RM35 on the curator's side.
+- sleep_rhythm_quirks 1.0.13: its page review, after the publish, found every result right and three untrue sentences of the module seat's, corrected here for 1.0.14: the letter C spots passed the strict standard in an earlier study, 129,270 people reported insomnia and not 238,000, and the studies are large ones and not the largest (larger ones exist for restless legs and insomnia). Production 1.0.13 still has them.
+- **thrombophilia: two copies of a rare antithrombin, protein C or protein S fault read "not studied"** in 72 rows, where the
+  headline printed the one-copy figure that the row's own text disowns; the export writes no figure on those lines (the
+  lead's 64f1da26a). For 3.0.8.
+- bones_joints_pain: 14 frailty study cells no longer say "the paper's second figure" or "before the index was stretched into a
+  normal distribution"; they say the same result counted in health problems out of 49. For 0.1.4.
+- **A genotype no study measured may say so, and its line then carries no figure.** A headline ending "not studied"
+  passes `curate check rows` without a multiple, as "not measured" already did, and the export leaves `effect_size`
+  empty on that line instead of writing the row's one-copy figure. For the 72 rare-deficiency rows of thrombophilia,
+  where two copies were never studied. The line's weight is unchanged.
+  It also reaches 15 lines in four modules whose headline already said "effect unknown" or "direction unknown"
+  (coronary, lipidmetabolism, metabolism_kidneys, cognitive_intelligence): their next build drops a figure that was
+  another genotype's.
+- coronary 2.4.10 on the polygon (digest 19b7bf4a8ef1, content signature c0ff0e406c25): the curator's 414798947, so rs2943634 no longer says that no size was measured at the spot; 24 texts and 4 study cells differ from 2.4.9 and no other column. Production holds 2.4.9. Not in production.
+- bones_joints_pain 0.1.3: its page review, after the publish, found every person's result right and two false sentences in the README, both corrected here and on the polygon: the osteoarthritis study had up to 489,975 people with the condition and not "roughly 100,000", and the migraine rows do not say which subtype a spot acts in. The evidence letters are explained for a reader. **Production's README still has the two sentences.**
+- vo2max 3.0.5: the redrawn page shows every corrected README text, so the version is cleared for production.
+- **coronary: rs2943634 no longer says that no size was measured at the spot**; smaller studies measured one, and the figure given
+  is from the nearby rs952227. Also from the page review of 2.4.9: four study cells in plain words, and 21 texts say "the result
+  for that other spot" where they said "that row". No tier or figure changed. For 2.4.10.
+- cognitive_intelligence 3.0.2 rebuilt on the polygon (digest d4b0efbc729c, content signature acb02c965c04) after its page review held it: rs7594645's headlines say better, as its study does (64b6b1561; production 3.0.1 still says lower), nine spots print three decimals, an unsourced sentence on dementia is out, both score notes no longer claim that no better score exists, and the README explains the evidence letters and that five memory spots near APOE are largely one finding. Not in production.
+- coronary 2.4.9: its page review, after the publish, found no wrong direction, count or figure and one false sentence (rs2943634), for 2.4.10.
+- vo2max: three points from the second page review of 3.0.5. Six study cells lose "(abstract)", "(the women's P)", "Gly/Gly" and
+  "stand-in variant"; the training-gain headlines of rs11715829 and rs17602729 give a direction or say it is unclear; rs11715829
+  tells each reader which side of the study's comparison they are on. No tier or figure changed.
+- **cognitive_intelligence: rs7594645's headlines said "lower" where the study and the row's own text say better memory**; both
+  now say "better". The fault is in production 3.0.1 and came in with 286dccb8e. Also from the page review of 3.0.2: nine rows print
+  a per-copy figure to three decimals, so one copy no longer reads -0.02 beside -0.05 for two; an unsourced sentence about
+  dementia leaves rs429358; rs17070145 says which line its "not significant" mark means.
+- vo2max 3.0.5 republished on the polygon with its README corrected after the second page review held it: the heritability notes are the reader's wording that `vocab.yaml` already had, "high" is said of fitness itself and never of a section of weak evidence, the introductions stand alone, and a reader's key explains the evidence letters. The digest is unchanged (be6f2b0f8032), so the review of its rows stands. Production 3.0.3 still reads three places the wrong way round. Not in production.
+- statin_response 0.3.4 on the polygon (digest 4828e842b64e, content signature 730fb14b5a17): the curator's points from the review of 0.3.3 (47d7ac942), CYP2C9 *36 taking either letter at rs28371686 (adc134130), a description and README without "LDL" for a reader, and a logo. just-dna-lite's caller on made-up genotypes gives the same pairs as 0.3.3 for the usual, *5 and *36 cases, and a result where *36 twice with the open letter once had none. Not in production.
+- thrombophilia 3.0.7: its page review, after the publish, cleared it with fixes to follow; 48 headlines for two copies of a rare fault still print the one-copy figure (the curator's, for 3.0.8).
+- brain_ageing 0.1.0 rebuilt on the polygon (digest 5965c62156e0, content signature 442203cb4645) from the curator's 9b7616bd7: the tier A epilepsy texts say the Finnish figure is for each copy. It carries its logo. No figure, direction or headline changed. Not in production.
+- statin_response: the curator's points from the page review of 0.3.3. No headline says "LDL", "e2 type" or "e4 type"; the two
+  hard headlines read "Muscle pain: likelier on a statin" and "Statin heart protection: no difference found"; each text that
+  names LDL cholesterol says what it is; the heritability note is in plain words. No tier or figure changed. For 0.3.4.
+- Twelve modules had no logo and have one now (the person, 2026-12-25: "I think some modules lack icons, work on it"): bones_joints_pain, brain_ageing, cancer_risk, cognitive_intelligence, dog_traits, drug_response, heart_vessels, immune_inflammation, lactose_tolerance, metabolism_kidneys, mood_mind_habits and statin_response, drawn in the style of the earlier ten. A logo moves no digest.
+- RM38: the build stopped on its first real run after writing the list of held-out accounts and before any table: it
+  looked for the filled-in people as `u<number>` where the filling step writes the bare number. Fixed; the first list was
+  moved aside and the rerun's list is compared with it, since the split is a hash. No class beyond the counts was seen.
+- brain_ageing: the 13 tier A epilepsy rows say that the Finnish figure is for each copy (37 texts), now that the row check
+  accepts it where the tier cites the FinnGen record (def5f9467). This closes the first page review's points for the curator.
+- RM38: `scripts/colour_model/ancestry.py` (each person's nearest reference group, no class read) and
+  `scripts/colour_model/evaluate.py` (the one read of the held-out people) are written and were tried on made-up
+  tables only; the choices they met are fixed in `docs/COLOUR_VALIDATION.md`. The trial found two faults before any
+  real fit: a published score's line with no position stopped the hair candidates, and scikit-learn 1.10 has
+  renamed the penalty's parameter. The fits now also record the floor a report would use. Still nothing fitted on
+  real people, and no held-out person read.
+- **`curate check rows` lets a reader's text say "each copy" where the figure is a database record's.** A row whose scan
+  prints no size keeps no effect entry, and its text gives the figure of the record its tier cites (brain_ageing's 13
+  epilepsy rows, FinnGen). The sentence now passes where that record's own line gives its figure per allele, and fails
+  where the row cites no such record or the record does not say so. A headline still needs an effect entry for a figure.
+- **`curate fetch --supplement` says "did not arrive, run it again" (exit 3) where Europe PMC's archive timed out or broke
+  off.** It said "would not serve them", which is another answer; PMID 40216741's 19 files come down after the fix.
+- **`curate check phenotypes` reads a gzip upload under a `.txt` name and a space-separated one.** Run again: migraine moves
+  from "cannot tell" to "not backwards", the others keep their answers (`docs/SELF_REPORT_CHECKS.md`).
+- RM38: the colour model's judging rules are complete and were read by a critic before any fit
+  (`docs/COLOUR_VALIDATION.md`); the scripts that read, join, fill in, split and fit are in `scripts/colour_model/`.
+  No model is fitted yet and no held-out person has been read.
+
+- brain_ageing 0.1.0 rebuilt on the polygon once more (digest 05145eaf8e38, content signature e25e2697c605) from the curator's f12c3e132: texts no longer speak about the row, the Parkinson's texts say what FinnGen is, and the module has an icon. Not in production.
+- **Six modules published to production under just-dna-seq on Anton's word at the terminal**, each at its newest version, by the lead: bones_joints_pain 0.1.3 (digest 5f8bd073b57a), coronary 2.4.9 (49fa157d953a), thrombophilia 3.0.7 (8ebefaa024a6), bodybuilding 2.0.6 (2fa0a8c28602), drug_response 0.1.3 (16b67d4cf12a) and sleep_rhythm_quirks 1.0.13 (8b8952c395a3). Every digest equals its polygon rehearsal's, and the registry names each as its latest version (read 15:51 UTC). Four of them are one patch past the version a reviewer cleared (bones 0.1.2, coronary 2.4.8, thrombophilia 3.0.6, sleep 1.0.12): he asked for the newer ones, and their pages are reviewed after, fixes as a patch version.
+- sleep_rhythm_quirks 1.0.13 on the polygon (digest 8b8952c395a3, content signature 61ded1951124): the curator's two points from the review of 1.0.12 (0c32580c7), a reader's key to the evidence letters in the README, and its count of mirror-letter spots corrected to 22. No figure, direction or headline changed. Production holds 1.0.11; the cleared 1.0.12 still waits on the publish step.
+- cognitive_intelligence 3.0.2 republished on the polygon under the name "Cognitive intelligence" (the person, 2026-12-25: short names, and no "research preview" in a module's name; the description still says it). The digest is the one it had, 1bfdc3a948d5: the name is outside the built content.
+- **brain_ageing: three of the curator's four points from the first page review.** Four mirror-letter spots without a flag now say
+  in the row which frequencies settle the letter (rs4257937, rs415895, rs7973143, rs2251636). 51 texts lose a sentence about how
+  the row was named, and 114 Parkinson's texts say what FinnGen is. Not done: "per copy" in the tier A epilepsy texts, which
+  the row check refuses on a row with no effect entry. No figure, tier, direction or headline changed.
+- metabolism_kidneys 0.1.0 rebuilt on the polygon again (digest 01523b1139dd, content signature 6c45df88560e) from the curator's f73dd71c0: 403 places, 55 of them kidney stones, with Cao 2025's 13 new regions; ten kidney stone spots are tier A. Enriched from clean. Not in production.
+- brain_ageing 0.1.0 rebuilt on the polygon (digest 87d291aeafe9, content signature caa88a41dee8) after its first page review held it for missing text: the README's list has one entry per report section under the section's exact name, so each section now gets its introduction; each missing heritability figure says the study measured none and that this does not mean genes play no part; a reader's key explains the evidence letters; the score's note gives its real strength and says it shares spots with the dementia section. No row changed. Not in production.
+- **sleep_rhythm_quirks: a text now names the version its headline names**, the curator's two points from the review of
+  1.0.12. In 309 texts of 103 rows the headline counted one version ("1 G, 0.95× odds") while the text spoke of the other
+  ("each C copy went with higher odds"); the text now says the same thing about the headline's version. The units of napping,
+  walking pace and reaction time read as words after a figure ("steps on a three-step scale of daytime napping"). No figure,
+  tier, direction or headline changed.
+- thrombophilia 3.0.7 on the polygon (digest 8ebefaa024a6, content signature a2140dfec9d9): the curator's six points from the review of 3.0.6 (4169c6c94) and the two-copy figures of rs6025 and rs1799963 on their own lines (faf904b4e, 11.45 and 6.74). The README's section table counts rs4524 where it now stands, the introduction of "smaller or less certain effects" says why each of its two spots is less certain, and a reader's key explains the evidence letters. Enriched over the kept resolution table, whose hand-corrected line for rs1572088853 stays. Not in production; the cleared 3.0.6 still waits on the publish step.
+- Big Five: the README gains a reader's key to the evidence letters A, B, C and U, which the report prints under "How to read this section" in place of a curator's paragraph. It reaches a page with 3.2.13.
+- **metabolism_kidneys: 13 more kidney stone rows, from Cao 2025** (PMID 40216741), a scan pooling European and East Asian
+  collections. Eight of its new leads held up in a separate study of United States veterans and are tier A; five are tier B.
+- metabolism_kidneys 0.1.0 rebuilt on the polygon (digest f8199dacfeac, content signature 166bef0fcebf) from the curator's 0d044e169: 390 places, 348 for urate and 42 for kidney stones, with the headlines that no longer count copies. The README says which kidney stone regions the Japanese data did not support and gives a reader's key to the evidence letters. Not in production.
+- coronary 2.4.9 on the polygon (digest 49fa157d953a, content signature f17b320a5648): the curator's points from the review of 2.4.8 (b72496f8f), a reader's key to the evidence letters in the README (the report prints it under "How to read this section"), and a score note that names the groups the score was built and tested in and says no figure is published for it without age and sex. No spot, figure, direction or evidence letter changed. Not in production; the cleared 2.4.8 still waits on the publish step.
+- cognitive_intelligence 3.0.2 on the polygon (digest 1bfdc3a948d5, content signature d2da48e00455): two scores for a reasoning test, PGS001232 and PGS001919, on the person's word (D46), both graded Low by just-prs and declared in `low_scores.csv`; each note says how weak the score is, from the PGS Catalog's own test record. The new title. No row changed but two `also_in` flags. Not in production.
+- bones_joints_pain 0.1.3 on the polygon (digest 5f8bd073b57a, content signature 52fb2764a343): the curator's 30 study cells in plain words (79bea16fe), two spots flagged as also in metabolism_kidneys, and the README names the one single-letter row keyed on its position. No spot, figure, direction or headline changed. Production holds 0.1.0; the cleared 0.1.2 still waits on the publish step.
+- **thrombophilia: two copies of factor V Leiden and of prothrombin G20210A carry their own figure** (11.45 and 6.74 times the
+  odds, Simone 2013), so the export no longer gives those lines the one-copy figure. For thrombophilia 3.0.7.
+- **A genotype may carry its own `effect_size`**, written on its line in place of the row's: two copies of factor V Leiden are
+  11.45 times the odds, and our export gave that line the 4.22 of one copy. A study of the row must state the figure. The
+  published format already allowed it. The two thrombophilia rows that need it are the curator's to fill.
+- **cognitive_intelligence may carry two intelligence scores although they are graded Low** (D46), on Anton's word:
+  `curate check scores` reads `modules/<name>/low_scores.csv`, which waives the grade and nothing else.
+- **`curate check phenotypes MODULE`** holds a module's rows against what people who published their genome say about
+  themselves (RM39). The answer classes were committed before any genotype was read (77af2d464). One rule changed after the
+  first run: a person needed half of a section's places read, and consumer files hold about one in six of them.
+  **RM39 is done.** Lactose: nothing contradicts the module. Handedness, migraine and irritable bowel: too few people and too
+  few places on their files to tell (`docs/SELF_REPORT_CHECKS.md`).
+- The index test no longer expects a tier on a dropped row; three such rows of vo2max had broken it on main since this morning.
+- metabolism_kidneys: the rest of the kidney stones leads of Hao 2023, 19 new rows, all tier B; the section holds 42. Five are the new regions the paper's Japanese lookup did not support, and their texts say so. Fourteen are the scan's own lead in a region known before it; the table prints a log-odds figure for those, and the rows carry the odds ratio worked out from it, said as our arithmetic (it returns the printed odds ratio of all 28 new leads). Two leads, rs9895661 and rs17216707, already had a row as urate leads: one spot has one row, so those two rows gain a `locus_overlap: kidney_stones` flag and one sentence, and the kidney stones section shows no row for them. Two leads are an extra letter and are named on their GRCh38 position (3-48823625-A-AT, 3-122223866-G-GA). `check rows` passes; `check indels` passes on both; `check alleles` reads no record for those two rows, which is unknown and not a pass.
+- statin_response 0.3.3, lipidmetabolism 3.0.11 and skin_looks 0.4.8 rebuilt on the polygon for their new report titles ("Statins", "Cholesterol and blood fats", "Skin, hair and eye colour"), each enriched afresh. The content signature of each is the one it had (5fac8824cc66, 2cb5aec47b4a, 4331dd7884d9): no row, value or score changed. The registry's digests are 0e3814ba5715, 7c8fab772c82 and bfc1679fb854. Not in production.
+- vo2max 3.0.5 rebuilt on the polygon (digest be6f2b0f8032, content signature a82d5317b82e) after the review that held it: the
+  three insertions or deletions are named on the change people carry, `curate check indels` passes on all six such rows against
+  GRCh38, three training-gain headlines no longer print a group's average, and the section introductions explain the measure.
+  Production 3.0.3 still reads those three places the wrong way round. Not in production.
+- metabolism_kidneys: after a substitute plan review of the urate section and the kidney stones pilot (the model-reviewer had not answered). The carriers' headlines no longer count copies beside a figure the papers give for the version and not per copy: "Kidney stones: carries T (1.08× odds)", "Higher urate: carries A (+0.31 mg/dl)", the urate figure at two significant digits in the headline and whole in the text. Four spots whose version is on under 1 % of chromosomes say "effect unknown" for two copies. Catalogue labels (LOC, LINC) are said as what they are. The Michigan lookup is called American, which the paper shows, and no longer "in neither collection", which it does not say. The tier A line of the vocabulary names the curator's threshold. Tiers stand: two stone leads A, all else B.
+- bones_joints_pain: the 30 study cells the review of 0.1.2 named say their method in words: the grip rows' pooling of 22 groups, the frailty rows' second figure and how uncertain it is, and the joint test near FGFRL1, with no program's name and no "p-value". No figure changed.
+- coronary: the points for 2.4.9 from the review of 2.4.8. The 61 study cells that printed a P value, an acronym (OR, HR, CI, MAF, CAD, MI), a quote key or a word about the row itself now say the same thing in words, with every odds ratio and range kept. The 65 hand-written headlines take the form the other 596 have, "1 G (1.19× odds/copy)". rs2943634's text no longer reads as giving this spot a size: it says none was measured here and that the 4 % is the nearby spot's. The heritability note says what the figure is rather than "liability scale". No figure in a field, tier or direction changed.
+- thrombophilia: the points for 3.0.7 from the review of 3.0.6. The 72 rows on faults in antithrombin, protein C and protein S open in plain words (which protein the gene makes, that the reader carries a change, how ClinVar classes it) and end with the technical name and the ClinVar record for a doctor or a laboratory. Study cells say "blood clots in the veins" for VTE, say methods in words, and carry no catalogue record numbers; the 23 cells an earlier sweep had cut are whole. Headline figures have at most two decimals and no trailing zero. Eight deletions read "change not carried", "1 copy" and "2 copies". rs4524, a tier C hint, moves from the well-known clotting changes to the section of smaller or less certain effects. The vocabulary's tier S line no longer names the ABO tag, which its row grades A. No figure in a field, tier or direction changed.
+- vo2max: the texts read by someone who does not know the field, after the review of 3.0.5. The fitness texts say who was studied (ordinary adults the UK Biobank recruited at ages 40 to 69) and what fat-free mass is, and no longer say "slightly"; "VO2max" is explained wherever it stands; each training study is introduced as one where it is named, in the texts and in the study cells; "Gly482Ser" and "R577X" are said in words. The PPARGC1A row tells each reader which side of its comparison (two C copies against everyone else) they are on, and its headlines say weak evidence. The two heritability notes are written for a reader. rs71620317 stays without the strand flag, and its row now says why: three sources put its letter above 0.6. No figure, tier or direction changed.
+- brain_ageing: the 13 tier A epilepsy rows are treated like the 11 tier B ones, on the lead's call: no effect entry and no figure in the headline, because the scan prints no size and a database record cannot be a study line. The Finnish figure stays in the reader's text, which names Finland as its source and no longer says per copy.
+- **`curate check indels` asks gnomAD which way a change goes where the 1000 Genomes holds neither way.** Three insertions of
+  vo2max (rs770537744, rs765227758, rs769062995) are deletions written backwards, so the ordinary version was given the changed
+  one's result, in production too. The 1000 Genomes has none of the three, so the check ended "unknown" and exited 0. gnomAD
+  v4 holds only the deletions, at 12.2 %, 42.3 % and 78.7 % of non-Finnish European copies, which fit the paper's figures
+  once reversed. An answer is kept under `$CURATION_CACHE/gnomad-curate/`; gnomAD unread is unknown and is asked again.
+- vo2max: three rows keyed on rs numbers of insertions (rs770537744, rs765227758, rs769062995) are replaced by rows named on their position, as the loss of the longer version, which is what a file shows on GRCh38: people who carry the common longer version were being read as having none of it. Settled by the paper's frequency against gnomAD's. Three training-gain headlines no longer print a group's average as if it were the reader's own.
+- brain_ageing: the 11 tier B epilepsy rows take their direction from the 2023 scan and print no figure. Two of them (rs2585398, rs2780103) told the reader "Higher" from a Finnish figure whose interval crosses one, where the scan has the letter lowering the odds. Each conclusion now says the Finnish data could not confirm the scan. The 13 tier A rows keep their figure; all 24 lose "in FinnGen's Finnish" from the effect unit.
+- bones_joints_pain: each of the 81 unflagged mirror-letter spots now says in its row what settles its strand (the study's frequency against two European reference sets). No flag and no reader's result changed. The multisite-pain study's deposited results are a note of their own, `corpus/db-gla-researchdata-822.md`: the paper's MAF column is not the effect allele's frequency, whatever its footnote says.
+- metabolism_kidneys: the kidney stones pilot, 23 rows from Hao 2023 (PMID 37980427), the new regions its Japanese lookup also supported. Two leads that held in the paper's Michigan lookup are tier A, the other 21 tier B; odds ratios are for the effect allele against the other, never per copy, because the paper states no dosage model. `suggestive` is now P < 0.05 in this module, for a lead's lookup in a separate group.
+- metabolism_kidneys 0.1.0 rebuilt on the polygon (digest 58cf724254a9, content signature 800f37c610cf) with a second section:
+  23 places tied to kidney stones, from Hao 2023, beside the 348 for urate. All 371 placed with no reference mismatch. The first
+  build, e0214ac2304e, is gone.
+- metabolism_kidneys 0.1.0 on the polygon (digest e0214ac2304e, content signature 10ace8dea4d9), the module's first build: 348
+  places tied to the urate level in the blood, one section, from Cho 2024. All 348 placed with no reference mismatch. The
+  model-reviewer's reading of the section's plan is still out, so the wording may move. Not in production.
+- coronary 2.4.8 cleared for production by a substitute reviewer (D32): the three faults that held 2.4.6 are gone. Not yet
+  published: the publish step waits on the person.
+- drug_response: four wordings from the review of 0.1.3's page, for the next version. The rapid and ultrarapid texts say that the
+  result is no reason to change or stop a medicine on your own, as the others do; "raised from moderate" names the guideline's 2022
+  update, not "this version"; the headline reads "Clopidogrel switched on: usual or more"; and a study line that had lost two
+  words reads "the data are insufficient" again.
+- The three just-dna libraries move from 0.13.0 to 0.13.1, which both registries serve (read 2026-12-25). The whole suite passes
+  on 0.13.1: 548 tests in 20 parts. 0.14.0 is on the package index since 10:14Z and is not taken: the registries refuse a client
+  on another minor (D36), so that move waits for them.
+- metabolism_kidneys: its vocabulary and its first section, urate in the blood. 348 rows from the 351 leads of Cho 2024 (PMID
+  38658550, Supplementary Data 2), tier B, no weight, each figure in mg/dl for the effect allele against the other and never per
+  copy, since the paper states no dosage model. Frequencies are read from the summary statistics the authors deposited
+  (GCST90319904). Three leads are held: one whose rs number and position disagree, two whose strand differs between the builds.
+- brain_ageing 0.1.0 rebuilt on the polygon (digest 6c083d63777b, content signature 3d840e523063): the 24 epilepsy rows take
+  their direction from the scan that found them and print no figure in the headline. `curate check indels` now passes on its
+  two insertions or deletions, held against GRCh38. The first build, 331dcf4ee2d7, is gone.
 - brain_ageing 0.1.0 on the polygon (digest 331dcf4ee2d7, content signature 30f42f186922), the module's first build: 212 places
   in eight sections (dementia other than APOE, stroke and three kinds of clot-caused stroke, two kinds of epilepsy, Parkinson's
   disease) and one research-only score for Alzheimer's disease. All 212 placed with no reference mismatch. `curate check indels`
   ends unknown, not passed: GRCh38 is not held on this machine for its two insertions or deletions. Not in production.
 - brain_ageing: the UBFD1 dementia row is named on its position, 16:23562384 CAG to C. Its rs number covers the loss of two letters
   and their gain alike, so the ordinary version could be read as two copies of the change.
+- drug_response 0.1.3 rebuilt on the polygon (digest 16b67d4cf12a, content signature 5786a734037a) after the review of its page:
+  the curator's four wordings (978f77810) are in, and the README says what the report does with a required place a file does not
+  list. The gene version tables are unchanged, and the 18 made-up cases come out as before. The first build, 0c69f7bbb1df, is gone.
 - drug_response 0.1.3 on the polygon (digest 0c69f7bbb1df, content signature 979503aaf828): CYP2C19 `*2` and `*4` carry both
   letters at the places CPIC leaves open, and `*38` is new, so the module has 21 pairs and 63 clopidogrel answers. On the built
   module, just-dna-lite's caller from its main (b35e985) gives CPIC's result in 18 made-up cases, among them `*1/*2` and `*2/*2`

@@ -5,12 +5,15 @@ trait: ischaemic_stroke
 verdict: added
 verdict_reason: >-
   A lead of the GIGASTROKE consortium's 2022 cross-ancestry meta-analysis, Supplementary Table 4A
-  (pmid-36180795#q22): the table prints G as the effect allele against C, frequency 0.5757, odds ratio 1.04 with an
-  interval of 1.02-1.05, probability 6.972e-09, in 75124 events out of 1416400. The measured outcome is ischaemic
-  stroke, the kind caused by a clot rather than a bleed. Tier A: Supplementary Table 14 gives this place a
-  confidence of high (pmid-36180795#q23), which means it was seen again in the separate set of 89,084 people the
+  (pmid-36180795#q22): the table prints G as the effect allele against C, frequency 0.5757, odds ratio 1.04 with
+  an interval of 1.02-1.05, probability 6.972e-09, in 75124 events out of 1416400. The measured outcome is
+  ischaemic stroke, the kind caused by a clot rather than a bleed. Tier A: Supplementary Table 14 gives this place
+  a confidence of high (pmid-36180795#q23), which means it was seen again in the separate set of 89,084 people the
   authors gathered, in the same direction. The paper marks the locus as new. No weight. Gene: SWAP70, the nearest
-  label the paper gives, never a claim about cause.
+  label the paper gives, never a claim about cause. The two letters are mirror letters, and the row carries no
+  strand_unconfirmed because the frequency settles which is meant: the study prints G at 0.576 in a sample that is
+  mostly European with a large East Asian part, where the 1000 Genomes carry G on 0.66 and 0.39 of chromosomes;
+  swapped letters would read 0.34 and 0.61, which such a sample would pool to under one half.
 tier:
   value: A
   cites:

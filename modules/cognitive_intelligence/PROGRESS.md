@@ -4,6 +4,11 @@ The curator's order of work for this module, and why that order.
 
 ## Done
 
+- **The ancestry sentence in six rows, 2026-12-25 (RM35's last condition).** rs2075650, rs4420638 and rs6857 rest on studies of
+  European ancestry only (Lahti 2022 says so; the Archer 2024 lines are its non-Hispanic white ones). rs28399637's finding
+  study is the same white subset. rs429358 has one cross-ancestry line, labelled EUR and AFR, and says "most". The KIBRA pooling
+  calls its samples "primarily Caucasian", so that row says "most" too.
+
 - **The eight candidate-gene spots, decided 2026-12-23 (RM35).** Each carried one paper and no statistics at
   all: no probability, no effect size, no population anywhere in the module. Each paper is now read, noted with
   verified quotes, and answered. Anton's word on the day was "Just fix it, do whatever you can do without asking
@@ -106,3 +111,6 @@ The curator's order of work for this module, and why that order.
   than it goes.
 - **No spot in the module is cited by more than one paper.** Nothing here carries independent replication, and
   the module's own text should say so rather than leave a reader to assume otherwise.
+- 2026-12-25, the review of 3.0.2 (the curator's sleep_review/cognitive.py): 42 headlines name the letter they count ("Thinking:
+  1 C, -0.016 standard steps"); the one-copy texts of rs8056683, rs12150530 and rs56116382 say that most people carry two
+  copies. rs8056683 is not turned: these rows carry no effect entry, and a headline may only count the study's own letter.

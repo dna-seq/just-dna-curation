@@ -1,4 +1,4 @@
-# Heart and vessels, version 0.1.1
+# Heart and vessels, version 0.1.2
 
 A module about blood pressure: the upper number of a reading, the lower number, and the gap between them. Each row
 says which version of a DNA spot went, on average, with a slightly higher or lower reading among the participants of
@@ -44,10 +44,17 @@ that exact measure: it never means that no DNA spots were found.
 |---|---|---|---|
 | Blood pressure: the upper number | 44 to 57 % (daytime readings worn on the arm, in 535 twins and 257 of their siblings) | not yet found | Moderate: about half of the differences between people in this number come from genes |
 | Blood pressure: the lower number | 46 to 63 % (the same twins and siblings) | not yet found | Moderate to high |
-| Blood pressure: the gap between the two numbers | not yet found (a twin study of young people reports a figure for it, but only its summary has been read here, and the summary gives no number) | not yet found | Unknown here, until that study's table is read |
+| Blood pressure: the gap between the two numbers | 50 to 64 % (534 pairs of twins about fifteen years old; the study's summary says only that the figure lies between these two) | not yet found | Moderate to high, in young people |
 
-The two figures are twin estimates of everything inherited, not the share these spots explain. The 113 spots of this module
+These figures are twin estimates of everything inherited, not the share these spots explain. The 113 spots of this module
 each move a reading by so little that together they still explain only a small part of it.
+
+## What changed in 0.1.2
+
+- **The gap between the two numbers now has a heritability figure,** 50 to 64 %, from a study of young twins. It is a range because
+  only the summary of that study has been read here, and the summary gives the range and not the exact figure.
+- The module says that its spots come from a very large study, and no longer from the largest one.
+- No spot was added or removed, and no result changed.
 
 ## What changed in 0.1.1
 
@@ -81,9 +88,10 @@ ancestry only, so they say less about anyone else. The gap between the two numbe
 - **Source.** Keaton 2024 (PMID 38689001), the main-text Tables 1 to 3: the 113 loci the paper reports as new,
   each under the trait it calls primary. The 1,723 signals it reports as known (Supplementary Table 4) wait for a
   later version.
-- **Tiers.** All 113 rows are tier B: a lead of the source study, significant there only, because the study has no
-  replication stage. The flag `stricter_threshold` marks the spots that also clear the paper's own stricter line for
-  a single-stage study.
+- **Tiers.** The letter says how well a spot's link to blood pressure is supported, never how large its effect is. **B**: found in
+  one very large study, which did not test its spots again in a separate group of people. Every result in this module has the letter B.
+- **Stricter line.** The flag `stricter_threshold` marks the spots that also clear the paper's own stricter line for a
+  single-stage study.
 - **Effect alleles are not re-oriented.** The effect allele is exactly the one the paper prints. Re-orienting by an
   Ensembl frequency would fill a value from the same source that `curate check alleles` checks it against.
 - **Strand.** Five A/T or C/G spots at a frequency near one half carry `strand_unconfirmed`: for them, a reader with

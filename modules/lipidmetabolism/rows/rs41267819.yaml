@@ -49,7 +49,7 @@ genotypes:
     your actual level; that number, not this result, is what a doctor acts on.
 - genotype: G/G
   state: neutral
-  phenotype: 'lipoprotein(a): 0 A copies'
+  phenotype: 'Lipoprotein(a): 0 A copies'
   conclusion: >-
     At this spot near the LPA gene you carry two copies of the G version. Lipoprotein(a) is a blood fat set almost
     entirely by the LPA gene; a high level raises the risk of heart disease. In UK Biobank, the A version went

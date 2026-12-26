@@ -13,7 +13,10 @@ verdict_reason: >-
   odds ratio 0.9835 at P = 0.0012 (pmid-39934103#q119) — the same allele and the same direction as here, at the
   nominal threshold of 0.05; it does not reach the stricter 0.000556 (pmid-39934103#q6). No weight. Gene: COL11A1,
   the nearest protein-coding gene Ensembl records, 51,941 bases away; at that distance it is a landmark, not a
-  claim about cause.
+  claim about cause. C and G mirror each other on the two strands of DNA. The study gives C a frequency of 0.7252;
+  Ensembl gives the same letter 0.678 in 1000 Genomes Europeans and 0.696 in gnomAD's non-Finnish Europeans. All
+  are on the same side of one half and outside 0.4 to 0.6, so the study's letter is the genome's and the row
+  carries no strand_unconfirmed (checked 2026-12-25).
 tier:
   value: A
   cites:

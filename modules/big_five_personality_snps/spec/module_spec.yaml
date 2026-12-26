@@ -2,17 +2,15 @@ schema_version: '1.0'
 module:
   name: big_five_personality_snps
   title: Big Five Personality SNPs
-  description: Common DNA variants associated with the five broad personality traits
-    (extraversion, agreeableness, conscientiousness, neuroticism, openness), from the lead
-    variants of Schwaba et al. 2026 (Nature, PMID 42686911), with the earlier module's
-    neuroticism-related variants (worry, loneliness, wellbeing, mood instability) re-read
-    against their own GWAS. Each row shows direction and evidence tier only; no per-variant
-    weights. Every effect is tiny and says nothing useful about one person.
+  description: Spots in the DNA linked to the five broad personality traits (extraversion, agreeableness,
+    conscientiousness, neuroticism, openness) and to worry, loneliness, wellbeing and mood swings, from a
+    2026 study of 600,000 to 1.1 million people per trait and from earlier studies. Each result gives a direction
+    only. Every effect is tiny and says nothing useful about one person. Not a diagnosis.
   report_title: Big Five Personality Traits — Genetic Associations
   icon: brain
   color: '#a333c8'
   icon_set: fomantic
-  version: 3.2.12
+  version: 3.2.14
 defaults:
   curator: just-dna-curation curator seat
   method: lead variants of Schwaba 2026 (PMID 42686911), legacy variants re-read against their own GWAS

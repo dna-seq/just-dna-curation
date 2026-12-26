@@ -64,20 +64,15 @@ flags:
 heritability:
   - {trait: "systolic blood pressure", kind: "twin", value: "0.44-0.57", cites: ["pmid-15557390#q1"], groups: [blood_pressure_systolic], short: "Top blood pressure number, twins", note: "44 % to 57 % of the differences between people in daytime readings, in 535 twins and 257 of their siblings (Kupper 2005), with everyone included. A twin estimate of everything inherited, not the share these spots explain"}
   - {trait: "diastolic blood pressure", kind: "twin", value: "0.46-0.63", cites: ["pmid-15557390#q1"], groups: [blood_pressure_diastolic], short: "Bottom blood pressure number, twins", note: "46 % to 63 % in the same twins and siblings (Kupper 2005), with everyone included. A twin estimate of everything inherited, not the share these spots explain"}
+  - {trait: "pulse pressure", kind: "twin", value: "0.50-0.64", cites: ["pmid-12719445#q2"], groups: [blood_pressure_pulse], short: "Gap between the two numbers, young twins", note: "between 50 % and 64 % in 534 pairs of twins about fifteen years old (Snieder 2003): the study's summary places it between its figures for two other heart measures. A twin estimate of everything inherited, not the share these spots explain"}
 
-# What is known about the inherited share of the gap between the two blood-pressure numbers, and how well.
+# The inherited share of the gap between the two blood-pressure numbers, as a range, and why a range.
 # Our copy of Snieder 2003 is its abstract alone: `curate fetch` returns the abstract, the paper is open at no
-# source, and the publisher's own PDF is behind a block. The abstract reports 0.50 for cardiac index and 0.64 for
-# heart rate and places systolic pressure, pulse pressure and stroke volume between them, printing no figure for
-# any of the three. The model-reviewer reports that Table 3 of the full paper gives 54 per cent for pulse pressure,
-# with an interval from 47 to 61. Nobody in this repository has read that table, so the figure is not written here:
-# a number the curation has not read is exactly what a vocabulary must not carry, whoever reports it. The entry
-# below says what is known and what is not, and it goes in the moment the table is read.
-heritability_unknown:
-  blood_pressure_pulse: >-
-    not read here yet. The nearest work this module cites, Snieder 2003, followed 308 European-American and 226
-    African-American twin pairs of about fifteen years old. The part of it we have been able to read reports 50 %
-    for cardiac index and 64 % for heart rate, and places the gap between the two blood-pressure numbers somewhere
-    between those two without printing a figure for it. The full paper is reported to give that figure in a table
-    we have not been able to open, so the share may well be known; it is not known here, and a figure will be
-    quoted as soon as the table has been read
+# source, and the publisher's own PDF answers 403 to every route this seat has (curl, the literature tools, a
+# headless browser, the web fetch tool; last tried 2026-12-25). The abstract reports 0.50 for cardiac index and
+# 0.64 for heart rate and places systolic pressure, pulse pressure and stroke volume between them. That sentence
+# is a quote we hold (q2), so the entry above states those two bounds and nothing narrower.
+# The model-reviewer, who can open the publisher's PDF, reads Table 3 as h2 0.54 (0.47 to 0.61) in both ancestry
+# groups, with 0.46 the unique-environment share (655103579). That figure lies inside the range and is not written
+# here: a number the curation has not read is what a vocabulary must not carry, whoever reports it. It replaces
+# the range the moment the paper's text is in the cache and the row can be quoted.

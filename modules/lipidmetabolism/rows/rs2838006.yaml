@@ -28,7 +28,7 @@ genotypes:
 - genotype: C/C
   state: neutral
   phenotype: 'Good cholesterol: 0 T copies'
-  conclusion: At this spot near the BACE2 gene you carry two copies of the C version. In the largest study of blood fats (Graham
+  conclusion: At this spot near the BACE2 gene you carry two copies of the C version. In a large study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher HDL cholesterol,
     often called the "good" cholesterol (+0.0093 standard deviations per T copy). The T version was on about
     35 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
@@ -37,7 +37,7 @@ genotypes:
 - genotype: C/T
   state: neutral
   phenotype: 'More good cholesterol: 1 T'
-  conclusion: At this spot near the BACE2 gene you carry one copy of the T version and one of the C version. In the largest
+  conclusion: At this spot near the BACE2 gene you carry one copy of the T version and one of the C version. In a large
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went
     with higher HDL cholesterol, often called the "good" cholesterol (+0.0093 standard deviations per T copy).
     The T version was on about 35 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines
@@ -46,7 +46,7 @@ genotypes:
 - genotype: T/T
   state: neutral
   phenotype: 'More good cholesterol: 2 T'
-  conclusion: At this spot near the BACE2 gene you carry two copies of the T version. In the largest study of blood fats (Graham
+  conclusion: At this spot near the BACE2 gene you carry two copies of the T version. In a large study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher HDL cholesterol,
     often called the "good" cholesterol (+0.0093 standard deviations per T copy). The T version was on about
     35 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other

@@ -41,7 +41,7 @@ genotypes:
     diagnosis.
 - genotype: A/G
   state: protective
-  phenotype: 'Lower odds: 1 A, 0.968×/copy'
+  phenotype: 'Lower odds: 1 A (0.968× odds/copy)'
   conclusion: >-
     Genome-wide in one large study, small effect (research grade): You carry one copy of a less common version
     at a spot near the GPSM1 gene that is linked to a lower chance of coronary artery disease (narrowing of
@@ -54,7 +54,7 @@ genotypes:
     diabetes and family history matter far more. This is not a diagnosis, and not destiny.
 - genotype: A/A
   state: protective
-  phenotype: 'Lower odds: 2 A, 0.968×/copy'
+  phenotype: 'Lower odds: 2 A (0.968× odds/copy)'
   conclusion: >-
     Genome-wide in one large study, small effect (research grade): You carry two copies of a less common
     version at a spot near the GPSM1 gene that is linked to a lower chance of coronary artery disease

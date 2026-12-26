@@ -27,20 +27,20 @@ genotypes:
     neuroticism scores than the T version, on average. In that study's samples C is the more common version
     and T the less common one (on about 4 % of chromosomes). The study reports the direction and how strong
     the statistical evidence is, not how large the difference is on a personality scale. The newest and
-    largest study (about 1.1 million people) does not list it among its lead variants. Personality is shaped
-    far more by upbringing, life experience and chance than by any single DNA spot, and this result says
-    nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    largest study (about 1.1 million people) does not count this spot among its main findings. Personality is
+    shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: C/T
   state: neutral
   phenotype: "Lower neuroticism: 1 T"
   conclusion: >-
     At this spot near the DRD2 gene you carry one copy of the C version and one of the T version. In an
-    earlier study of the well-being spectrum (2.4 million observations from overlapping samples), each C copy
-    went with higher neuroticism scores than a T copy, on average. In that study's samples C is the more
-    common version and T the less common one (on about 4 % of chromosomes). The study reports the direction
-    and how strong the statistical evidence is, not how large the difference is on a personality scale. The
-    newest and largest study (about 1.1 million people) does not list it among its lead variants. Personality
-    is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    earlier study of the well-being spectrum (2.4 million observations from overlapping samples), each T copy
+    went with lower neuroticism scores than a C copy, on average. In that study's samples C is the more common
+    version and T the less common one (on about 4 % of chromosomes). The study reports the direction and how
+    strong the statistical evidence is, not how large the difference is on a personality scale. The newest and
+    largest study (about 1.1 million people) does not count this spot among its main findings. Personality is
+    shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
     says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
@@ -51,9 +51,9 @@ genotypes:
     neuroticism scores than the C version, on average. In that study's samples C is the more common version
     and T the less common one (on about 4 % of chromosomes). The study reports the direction and how strong
     the statistical evidence is, not how large the difference is on a personality scale. The newest and
-    largest study (about 1.1 million people) does not list it among its lead variants. Personality is shaped
-    far more by upbringing, life experience and chance than by any single DNA spot, and this result says
-    nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    largest study (about 1.1 million people) does not count this spot among its main findings. Personality is
+    shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 studies:
 - note: pmid-30643256
   quote: q63

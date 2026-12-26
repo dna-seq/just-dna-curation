@@ -1,0 +1,121 @@
+rsid: rs2252862
+gene: TFCP2L1
+group: urate_lead
+trait: serum_urate
+verdict: added
+verdict_reason: >-
+  A lead of the cross-ancestry analysis of Cho 2024, Supplementary Data 2 (pmid-38658550#q74): the table prints C
+  as the effect allele against G, effect 0.019 with a standard error of 0.0024, probability 4.451e-15, at
+  2:122004596 on GRCh37 (pmid-38658550#q7), which is where Ensembl's GRCh37 record puts this rs number. The table
+  prints no frequency. The summary statistics the authors deposited (pmid-38658550#q13) give C a frequency of
+  0.5413 (db-gwas-catalog-gcst90319904#q52), on a line whose alleles, effect, standard error and probability equal
+  the table's. Unit: mg/dl, which the paper states for its own UK Biobank and Korean analyses (pmid-38658550#q5,
+  pmid-38658550#q6); it does not state the unit of the consortium results it pools with them. It states no dosage
+  model, so the texts attach the figure to the version and never to a count of copies. Tier B: genome-wide
+  significant in a pooled analysis (pmid-38658550#q2) that tested no lead in a separate group; the 22,607 further
+  Koreans served a score only (pmid-38658550#q8). The study contains UK Biobank and the kidney consortium's
+  earlier results, so a later study reusing either cannot confirm it. C and G mirror each other on the two
+  strands; C is at 0.5413 in the study, 0.59 in 1000 Genomes Europeans and 0.63 in gnomAD's non-Finnish Europeans
+  (Ensembl), near one half in at least one of them, so the row carries strand_unconfirmed. No weight. Gene:
+  TFCP2L1, from the table's Associated Gene column (TFCP2L1, intronic), a label and never a claim about cause.
+tier:
+  value: B
+  cites:
+  - pmid-38658550#q74
+  - pmid-38658550#q2
+  - pmid-38658550#q8
+effect:
+  effect_allele: C
+  effect_size: 0.019
+  effect_measure: beta
+  effect_unit: >-
+    mg/dl of urate in the blood for the C version against G; the dosage model is not stated
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-38658550#q74
+  - pmid-38658550#q5
+flags:
+- token: 'strand_unconfirmed'
+  cites:
+  - pmid-38658550#q74
+  - db-gwas-catalog-gcst90319904#q52
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Urate: cannot be matched'
+  conclusion: >-
+    At this spot, in or beside the gene TFCP2L1, your genome file shows C/C. The two versions here are mirror
+    letters on the two strands of DNA, and both are common, so which of them the study counted cannot be matched
+    to your file with certainty. This result therefore says nothing about your own level. What follows is the
+    study's result, for reference only. Urate is a waste product the body makes as it recycles old cells and
+    digests some foods, and the kidneys clear most of it. When the level in the blood stays high for years,
+    crystals can form in a joint, which is gout. In a pooled study of about one million people of several
+    ancestries, the C version went with a urate level 0.019 mg/dl higher than the G version. People in the study's
+    groups averaged between 4.7 and 5.4 mg/dl, so this is roughly 0.4 % of a usual level. The study does not state
+    how two copies compare with one. The study did not check its findings again in a separate group of people,
+    which would have made them more certain. This is an average difference between large groups: it does not tell
+    you your own level, which a blood test measures. Kidney function, body weight, alcohol and some medicines move
+    the level too. This is not a diagnosis.
+- genotype: C/G
+  state: neutral
+  phenotype: 'Higher urate: carries C (+0.019 mg/dl)'
+  conclusion: >-
+    At this spot, in or beside the gene TFCP2L1, your genome file shows C/G. The two versions here are mirror
+    letters on the two strands of DNA, so files can show either letter for the same version. You have one of each,
+    so you carry one copy of the version the study counted, whichever way your file is written. Urate is a waste
+    product the body makes as it recycles old cells and digests some foods, and the kidneys clear most of it. When
+    the level in the blood stays high for years, crystals can form in a joint, which is gout. In a pooled study of
+    about one million people of several ancestries, the C version went with a urate level 0.019 mg/dl higher than
+    the G version. People in the study's groups averaged between 4.7 and 5.4 mg/dl, so this is roughly 0.4 % of a
+    usual level. The study does not state how two copies compare with one. C is on about 54 % of chromosomes in
+    the study. The study did not check its findings again in a separate group of people, which would have made
+    them more certain. This is an average difference between large groups: it does not tell you your own level,
+    which a blood test measures. Kidney function, body weight, alcohol and some medicines move the level too. This
+    is not a diagnosis.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Urate: cannot be matched'
+  conclusion: >-
+    At this spot, in or beside the gene TFCP2L1, your genome file shows G/G. The two versions here are mirror
+    letters on the two strands of DNA, and both are common, so which of them the study counted cannot be matched
+    to your file with certainty. This result therefore says nothing about your own level. What follows is the
+    study's result, for reference only. Urate is a waste product the body makes as it recycles old cells and
+    digests some foods, and the kidneys clear most of it. When the level in the blood stays high for years,
+    crystals can form in a joint, which is gout. In a pooled study of about one million people of several
+    ancestries, the C version went with a urate level 0.019 mg/dl higher than the G version. People in the study's
+    groups averaged between 4.7 and 5.4 mg/dl, so this is roughly 0.4 % of a usual level. The study does not state
+    how two copies compare with one. The study did not check its findings again in a separate group of people,
+    which would have made them more certain. This is an average difference between large groups: it does not tell
+    you your own level, which a blood test measures. Kidney function, body weight, alcohol and some medicines move
+    the level too. This is not a diagnosis.
+studies:
+- note: pmid-38658550
+  quote: q74
+  role: anchor
+  trait: serum_urate
+  population: >-
+    1,029,323 people pooled from UK Biobank, the CKDGen consortium and the Korean Genome and Epidemiology Study:
+    mostly of European and East Asian ancestry, with African American, South Asian and Hispanic participants
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - SAS
+  - AMR
+  study_design: gwas_meta_analysis
+  p_value: '4.451e-15'
+  p_value_num: 4.451e-15
+  stat_significance: significant
+  sample_size: 1029323
+  sample_unit: individuals
+  effect_allele: C
+  effect_size: 0.019
+  effect_measure: beta
+  effect_unit: >-
+    mg/dl of urate in the blood for the C version against G; the dosage model is not stated
+  analysis_note: "fixed-effect inverse-variance-weighted meta-analysis (METAL) of UK Biobank European and non-European, CKDGen cross-ancestry and KoGES; Supplementary Data 2; standard error 0.0024; the sample size is the analysis's whole, not this variant's own"
+  statistical_test: >-
+    Results from several large collections of people pooled, each weighted by how precise its own estimate was
+  curator: claude-fable-5-2

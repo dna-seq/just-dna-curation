@@ -16,22 +16,14 @@ verdict_reason: >-
   registers rather than from a specialist's classification, which is why the row carries `single_study` and says
   both in the reader's own words. No weight. Gene: AP3D1, the nearest label the paper gives, never a claim about
   cause.
+  Changed 2026-12-25 on the lead's call (654987707): the row has no effect entry and its headline prints no figure,
+  because the scan prints no size and a database record cannot be a study line; the Finnish figure stays in the
+  reader's text, which names Finland as its source.
 tier:
   value: A
   cites:
   - db-finngen-r12#q44
   - pmid-37653029#q21
-effect:
-  effect_allele: T
-  effect_size: 0.899
-  effect_measure: OR
-  effect_unit: >-
-    odds ratio per copy of T in FinnGen's Finnish, with a 95 per cent confidence interval of 0.819-0.986
-  effect_model: per_allele
-  direction: lower
-  weight_scale: none
-  cites:
-  - db-finngen-r12#q44
 flags:
 - token: 'single_study'
   cites:
@@ -39,43 +31,45 @@ flags:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Lower generalised-seizure odds: 2 T (0.90×/copy)'
+  phenotype: 'Lower generalised-seizure odds: 2 T'
   conclusion: >-
-    At this spot, in or beside the gene AP3D1, you carry two copies of T. A scan of nearly thirty thousand people
-    with epilepsy found this place, and it published no figure for how much the spot moves the odds, so the figure
-    here was measured separately in Finland. There, 1,690 people with generalised epilepsy, where a seizure takes
-    in the whole brain from the start, were compared with 484,697 people without it. Each copy of T went with
-    0.899 times the odds, about 10.1% lower odds per copy. Finnish families are more closely related to one
-    another than most European populations are, and the diagnosis was read from health registers, so the figure
-    may be larger or smaller elsewhere. This is an average difference between large groups and says nothing about
-    whether you have epilepsy or will get it, which is a diagnosis a doctor makes after seizures. Nothing here is
-    a reason to start, stop or change any treatment.
+    At this spot, in or beside the gene AP3D1, you carry two copies of T. A scan of nearly thirty thousand
+    people with epilepsy found this place, and it published no figure for how much the spot moves the odds, so
+    the figure here was measured separately in Finland. There, 1,690 people with generalised epilepsy, where a
+    seizure takes in the whole brain from the start, were compared with 484,697 people without it. There, each
+    copy of the T version went with 0.899 times the odds, about 10.1% lower odds. Finnish families are more
+    closely related to one another than most European populations are, and the diagnosis was read from health
+    registers, so the figure may be larger or smaller elsewhere. This is an average difference between large
+    groups and says nothing about whether you have epilepsy or will get it, which is a diagnosis a doctor
+    makes after seizures. Nothing here is a reason to start, stop or change any treatment.
 - genotype: C/T
   state: neutral
-  phenotype: 'Lower generalised-seizure odds: 1 T (0.90×/copy)'
+  phenotype: 'Lower generalised-seizure odds: 1 T'
   conclusion: >-
     At this spot, in or beside the gene AP3D1, you carry one copy of T and one of C. A scan of nearly thirty
     thousand people with epilepsy found this place, and it published no figure for how much the spot moves the
-    odds, so the figure here was measured separately in Finland. There, 1,690 people with generalised epilepsy,
-    where a seizure takes in the whole brain from the start, were compared with 484,697 people without it. Each
-    copy of T went with 0.899 times the odds, about 10.1% lower odds per copy. Finnish families are more closely
-    related to one another than most European populations are, and the diagnosis was read from health registers,
-    so the figure may be larger or smaller elsewhere. This is an average difference between large groups and says
-    nothing about whether you have epilepsy or will get it, which is a diagnosis a doctor makes after seizures.
-    Nothing here is a reason to start, stop or change any treatment.
+    odds, so the figure here was measured separately in Finland. There, 1,690 people with generalised
+    epilepsy, where a seizure takes in the whole brain from the start, were compared with 484,697 people
+    without it. There, each copy of the T version went with 0.899 times the odds, about 10.1% lower odds.
+    Finnish families are more closely related to one another than most European populations are, and the
+    diagnosis was read from health registers, so the figure may be larger or smaller elsewhere. This is an
+    average difference between large groups and says nothing about whether you have epilepsy or will get it,
+    which is a diagnosis a doctor makes after seizures. Nothing here is a reason to start, stop or change any
+    treatment.
 - genotype: C/C
   state: neutral
   phenotype: 'Generalised seizures: 0 T copies'
   conclusion: >-
     At this spot, in or beside the gene AP3D1, you carry two copies of C and none of the T version. A scan of
-    nearly thirty thousand people with epilepsy found this place, and it published no figure for how much the spot
-    moves the odds, so the figure here was measured separately in Finland. There, 1,690 people with generalised
-    epilepsy, where a seizure takes in the whole brain from the start, were compared with 484,697 people without
-    it. Each copy of T went with 0.899 times the odds, about 10.1% lower odds per copy. Finnish families are more
-    closely related to one another than most European populations are, and the diagnosis was read from health
-    registers, so the figure may be larger or smaller elsewhere. This is an average difference between large
-    groups and says nothing about whether you have epilepsy or will get it, which is a diagnosis a doctor makes
-    after seizures. Nothing here is a reason to start, stop or change any treatment.
+    nearly thirty thousand people with epilepsy found this place, and it published no figure for how much the
+    spot moves the odds, so the figure here was measured separately in Finland. There, 1,690 people with
+    generalised epilepsy, where a seizure takes in the whole brain from the start, were compared with 484,697
+    people without it. There, each copy of the T version went with 0.899 times the odds, about 10.1% lower
+    odds. Finnish families are more closely related to one another than most European populations are, and the
+    diagnosis was read from health registers, so the figure may be larger or smaller elsewhere. This is an
+    average difference between large groups and says nothing about whether you have epilepsy or will get it,
+    which is a diagnosis a doctor makes after seizures. Nothing here is a reason to start, stop or change any
+    treatment.
 studies:
 - note: pmid-37653029
   quote: q21
@@ -92,6 +86,7 @@ studies:
   p_value: '4.85x10−10'
   p_value_num: 4.85e-10
   stat_significance: significant
+  effect_allele: T
   statistical_test: >-
     A scan of the whole genome that weighted each contributing study by how many people it had, which gives the
     strength of the result and no size

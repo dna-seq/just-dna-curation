@@ -988,3 +988,47 @@ def test_check_rows_refuses_a_headline_against_its_result(tree: Path) -> None:
     mutate(tree, change)
     assert any(f.where == "genotypes[0].phenotype" and f.kind is Kind.RULE and "marked protective" in f.detail
                for f in check_rows(tree, [MODULE]))
+
+
+def test_each_copy_may_rest_on_a_database_record_the_tier_cites(tmp_path: Path) -> None:
+    """The curator, 2026-12-25: brain_ageing's 13 epilepsy rows keep no effect entry, because the scan prints no size and
+    a database record cannot be a study line; their figure is FinnGen's, per copy. The text may say "each copy" where
+    the record the tier cites gives its figure per allele, and nowhere else."""
+    from just_dna_curation.check import PER_COPY_KIND
+
+    module, rsid = "brain_ageing", "rs11191156"
+    (tmp_path / "modules").mkdir()
+    shutil.copytree(REPO / "modules" / module / "rows", tmp_path / "modules" / module / "rows")
+    shutil.copy(REPO / "modules" / module / "vocab.yaml", tmp_path / "modules" / module / "vocab.yaml")
+    shutil.copytree(REPO / "corpus", tmp_path / "corpus")
+    path = row_path(tmp_path, rsid, module)
+    row = read(path)
+    assert "effect" not in row and any(c.startswith("db-finngen-r12#") for c in row["tier"]["cites"])
+    record = next(c for c in row["tier"]["cites"] if c.startswith("db-"))
+
+    def flagged() -> bool:
+        return any(f.kind is PER_COPY_KIND and f.where == "genotypes[0].conclusion"
+                   for f in check_rows(tmp_path, [module]) if f.path == path)
+
+    def write_text(cites: list[str]) -> None:
+        changed = read(path)
+        changed["genotypes"][0]["conclusion"] = row["genotypes"][0]["conclusion"].replace(
+            "the A version went with", "each copy of the A version went with")
+        changed["tier"]["cites"] = cites
+        write(path, changed)
+
+    assert "each copy" not in row["genotypes"][0]["conclusion"] and not flagged()
+    write_text(row["tier"]["cites"])
+    assert "each copy" in read(path)["genotypes"][0]["conclusion"]
+    assert not flagged(), "the cited FinnGen record gives its beta per allele"
+    write_text([c for c in row["tier"]["cites"] if not c.startswith("db-")])
+    assert flagged(), "no database record cited: nothing states a per-copy figure"
+    write_text(row["tier"]["cites"])
+    note = tmp_path / "corpus" / "db-finngen-r12.md"
+    qid = record.split("#")[1]
+    lines = note.read_text(encoding="utf-8").splitlines()
+    at = next(i for i, line in enumerate(lines) if line.startswith(f"> [{qid}]"))
+    assert "per alt allele" in lines[at]
+    lines[at] = lines[at].replace("per alt allele", "")
+    note.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    assert flagged(), "a record that does not say per allele states no per-copy figure"

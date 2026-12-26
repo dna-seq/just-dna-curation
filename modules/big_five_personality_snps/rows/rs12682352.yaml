@@ -26,10 +26,10 @@ genotypes:
     At this spot near the MFHAS1 gene you carry two copies of the C version. In an earlier study of about
     453,000 people, the C version went with lower neuroticism scores than the T version, on average. The study
     reports the direction and how strong the statistical evidence is, not how large the difference is on a
-    personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead
-    variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
-    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    personality scale. The newest and largest study (about 1.1 million people) does not count this spot among
+    its main findings. Personality is shaped far more by upbringing, life experience and chance than by any
+    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 - genotype: C/T
   state: neutral
   phenotype: "Higher neuroticism: 1 T"
@@ -38,9 +38,9 @@ genotypes:
     earlier study of about 453,000 people, each T copy went with higher neuroticism scores than a C copy, on
     average. The study reports the direction and how strong the statistical evidence is, not how large the
     difference is on a personality scale. The newest and largest study (about 1.1 million people) does not
-    list it among its lead variants. Personality is shaped far more by upbringing, life experience and chance
-    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
-    a psychological assessment.
+    count this spot among its main findings. Personality is shaped far more by upbringing, life experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
+    diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
   phenotype: "Higher neuroticism: 2 T"
@@ -48,10 +48,10 @@ genotypes:
     At this spot near the MFHAS1 gene you carry two copies of the T version. In an earlier study of about
     453,000 people, the T version went with higher neuroticism scores than the C version, on average. The
     study reports the direction and how strong the statistical evidence is, not how large the difference is on
-    a personality scale. The newest and largest study (about 1.1 million people) does not list it among its
-    lead variants. Personality is shaped far more by upbringing, life experience and chance than by any single
-    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    a personality scale. The newest and largest study (about 1.1 million people) does not count this spot
+    among its main findings. Personality is shaped far more by upbringing, life experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 studies:
 - note: pmid-29255261
   quote: q173
@@ -77,8 +77,8 @@ studies:
   role: other
   trait: neuroticism
   population: >-
-    Smith 2016 neuroticism GWAS meta-analysis of UK Biobank, GS:SFHS and QIMR (combined N 106,716), people of
-    European ancestry
+    UK Biobank pooled with a Scottish family health study (Generation Scotland) and an Australian cohort
+    (QIMR), 106,716 people of European ancestry
   ancestry:
   - EUR
   p_value: 1.5 × 10−15
@@ -93,7 +93,7 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "meta-analysis of UK Biobank, GS:SFHS and QIMR, Table 2A; beta 0.115 (SE 0.014) for A1 T, directions +++"
   statistical_test: >-
-    Results of UK Biobank, GS:SFHS and QIMR pooled, for the version T
+    Results of the three cohorts pooled, for the version T
   sample_size: 106716
   sample_unit: individuals
   curator: claude-opus-5-5

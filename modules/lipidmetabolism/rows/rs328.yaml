@@ -3,47 +3,58 @@ gene: LPL
 group: legacy
 trait: triglycerides
 verdict: re-tiered
-verdict_reason: 'Kathiresan 2008 (pmid-18193044#q1): -0.19 SD per copy of G, P 2 × 10−28. Genome-wide significant in this
-  GWAS, not a separate lead of Graham 2021: B. The seed''s hand-set weights are gone.'
+verdict_reason: >-
+  Kathiresan 2008 (pmid-18193044#q1): -0.19 SD per copy of G, P 2 × 10−28. Genome-wide significant in this GWAS, not a
+  separate lead of Graham 2021: B. The seed's hand-set weights are gone. The row counts G, as the paper does: G is on
+  9 % of chromosomes there, so one or two copies of the rarer, lowering version are the result that differs from most
+  people, and two copies of C are the usual result (page review of 3.0.11, 2026-12-25; until then the row counted C
+  and marked nine people in ten as at risk).
 tier:
   value: B
   cites: &id001
   - pmid-18193044#q1
   previous_tier: A
 effect:
-  effect_allele: C
-  effect_size: 0.19
+  effect_allele: G
+  effect_size: -0.19
   effect_measure: beta
   effect_unit: >-
     standard deviations of the lipid level, per copy of the effect allele
   effect_model: per_allele
-  oriented_from: G
-  direction: higher
+  direction: lower
   weight_scale: none
   cites: *id001
 genotypes:
 - genotype: G/G
-  state: neutral
-  phenotype: 'Blood fat: 0 C copies'
-  conclusion: At this spot near the LPL gene you carry two copies of the G version. In a genetic study of blood fats in up
-    to 18,554 people, each copy of the C version went with higher triglycerides (+0.19 standard deviations per C copy). The G version was on about 9 % of chromosomes in that study. One spot moves the level only a little; food,
-    weight, medicines and many other spots count together. A routine blood test shows your actual level, and that number,
-    not this result, is what a doctor acts on.
+  state: protective
+  phenotype: 'Less blood fat: 2 G'
+  conclusion: >-
+    At this spot near the LPL gene you carry two copies of the G version. In a genetic study of blood fats in
+    up to 18,554 people, each copy of the G version went with lower triglycerides, a blood fat (-0.19 standard
+    deviations per G copy). The G version was on about 9 % of chromosomes in that study. Most people carry two
+    copies of C; two copies of G are uncommon and go with a lower level. One spot moves the level only a
+    little; food, weight, medicines and many other spots count together. A routine blood test shows your
+    actual level, and that number, not this result, is what a doctor acts on.
 - genotype: C/G
-  state: risk
-  phenotype: 'More blood fat: 1 C'
-  conclusion: At this spot near the LPL gene you carry one copy of the C version and one of the G version. In a genetic study
-    of blood fats in up to 18,554 people, each copy of the C version went with higher triglycerides (+0.19 standard deviations
-    per C copy). The G version was on about 9 % of chromosomes in that study. One spot moves the level only
-    a little; food, weight, medicines and many other spots count together. A routine blood test shows your actual level, and
-    that number, not this result, is what a doctor acts on.
+  state: protective
+  phenotype: 'Less blood fat: 1 G'
+  conclusion: >-
+    At this spot near the LPL gene you carry one copy of the C version and one of the G version. In a genetic
+    study of blood fats in up to 18,554 people, each copy of the G version went with lower triglycerides, a
+    blood fat (-0.19 standard deviations per G copy). The G version was on about 9 % of chromosomes in that
+    study. Most people carry two copies of C; one copy of G is less common and goes with a lower level. One
+    spot moves the level only a little; food, weight, medicines and many other spots count together. A routine
+    blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: C/C
-  state: risk
-  phenotype: 'More blood fat: 2 C'
-  conclusion: At this spot near the LPL gene you carry two copies of the C version. In a genetic study of blood fats in up
-    to 18,554 people, each copy of the C version went with higher triglycerides (+0.19 standard deviations per C copy). The G version was on about 9 % of chromosomes in that study. One spot moves the level only a little; food,
-    weight, medicines and many other spots count together. A routine blood test shows your actual level, and that number,
-    not this result, is what a doctor acts on.
+  state: neutral
+  phenotype: 'Blood fat: 0 G copies'
+  conclusion: >-
+    At this spot near the LPL gene you carry two copies of the C version. In a genetic study of blood fats in
+    up to 18,554 people, each copy of the G version went with lower triglycerides, a blood fat (-0.19 standard
+    deviations per G copy). The G version was on about 9 % of chromosomes in that study. Most people carry two
+    copies of C, so yours is the usual result and not a warning. One spot moves the level only a little; food,
+    weight, medicines and many other spots count together. A routine blood test shows your actual level, and
+    that number, not this result, is what a doctor acts on.
 studies:
 - note: pmid-18193044
   quote: q1

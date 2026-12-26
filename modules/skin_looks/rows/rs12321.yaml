@@ -47,10 +47,8 @@ genotypes:
     At this spot near the ZNRF3 gene you carry one copy of the G version and one of the C version. In three European
     studies together (34,422 people with acne and 364,991 without), the G version went with 1.06 times the odds of
     acne against the C version; the study does not state how two copies compare with one. The less common version
-    here, C, is on about 36 % of chromosomes in those studies. Caution: G and C read the same on either DNA strand,
-    so your file may name these two versions the other way round from the study, and no direction is given for you.
-    One spot changes the odds only a little; hormones, skin care and age matter far more, and a doctor, not a DNA
-    file, assesses acne.
+    here, C, is on about 36 % of chromosomes in those studies. One spot changes the odds only a little; hormones,
+    skin care and age matter far more, and a doctor, not a DNA file, assesses acne.
 - genotype: C/C
   state: neutral
   phenotype: 'Acne: cannot be matched'

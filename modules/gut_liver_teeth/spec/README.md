@@ -1,4 +1,4 @@
-# Gut, liver and teeth (version 0.3.7)
+# Gut, liver and teeth (version 0.3.8)
 
 This module reads places in your DNA linked to fifteen traits of the gut, the gullet, the liver and the teeth: common
 complaints such as haemorrhoids and gallstones, measures such as liver fat, and a few conditions a doctor treats.
@@ -55,8 +55,8 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 
 **Gullet**
 
-- **Barrett's oesophagus:** the lining of the lower gullet changes after years of acid reflux. The study compared 16,790
-  people with it with 32,476 without. It slightly raises the chance of gullet cancer, so doctors may
+- **Barrett's oesophagus:** the lining of the lower gullet changes after years of acid reflux. The study took
+  11,208 people with it together with 5,582 people who had gullet cancer, and compared them with 32,476 people who had neither. It slightly raises the chance of gullet cancer, so doctors may
   watch it with repeat camera tests.
 - **Eosinophilic oesophagitis:** an allergic inflammation of the gullet that makes swallowing hard, often in children and
   young adults. The study compared 1,930 diagnosed people with 13,634 without; it is small, and its findings are not yet
@@ -66,6 +66,7 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 
 - **Gallstones:** hard lumps that form in the gallbladder from bile; many cause no symptoms. The study compared 28,627 people
   with gallstones in UK Biobank with 348,373 without, and checked the leads in FinnGen.
+  About a third of the spots stood out only when the two were read together: 43,639 people with gallstones and 506,798 without.
 - **Primary biliary cholangitis (PBC):** a rare long-term condition in which the body's own immune system slowly damages the
   small bile ducts in the liver; it mostly affects women. The study compared 8,021 diagnosed people with 16,489 without.
   Even with risk versions, very few people develop it.
@@ -80,7 +81,8 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 - **Liver iron:** the amount of iron stored in the liver, measured by a magnetic resonance imaging (MRI) scan in 8,289 people. Too much iron over
   years can harm the liver; a blood test of iron and ferritin checks it.
 - **Blood bilirubin:** bilirubin is the yellow pigment left when old red blood cells are broken down; the liver clears it
-  with the enzyme the UGT1A1 gene makes. One spot near that gene, measured in 430 people in Spain and confirmed in 9,464 in
+  with the enzyme the UGT1A1 gene makes. One spot near that gene, measured in 430 people in Spain, who
+  all had metabolic syndrome, and confirmed in 9,464 in
   the USA, the Netherlands and Iceland. Gilbert's syndrome is a common and harmless tendency to higher bilirubin, usually
   caused by a change in UGT1A1 itself. This spot is a marker that often travels with that change; it cannot confirm or
   rule out the condition. Fasting, illness, alcohol and some medicines change bilirubin too.
@@ -128,13 +130,13 @@ section holds rows of more than one trait, its row names each.
 | Liver fat estimated from blood tests, lower confidence | not yet found | not yet found | Unknown: no figure for liver fat estimated from blood tests; the twin figure is for liver fat measured by MRI |
 | Haemorrhoids | not yet found | about 5 % | Low |
 | Gallstones | about 29 % (symptomatic gallstones, one family study) | not yet found | Low to moderate (genes overall; common spots not yet found) |
-| Inguinal hernia | not yet found | about 12 % (liability scale, LD score regression; the paper's other two methods give lower values) | Low to moderate |
-| Diverticular disease | 36 to 46 % (family studies, from sibling risk; point estimate 0.406) | about 11 % (European) | Low to moderate |
+| Inguinal hernia | not yet found | about 12 % (a share of the underlying risk; the paper's other two methods give lower values) | Low to moderate |
+| Diverticular disease | 36 to 46 % (family studies, from brothers and sisters; the best single figure is about 41 %) | about 11 % (European) | Low to moderate |
 | Stool frequency | not yet found | about 7 % | Low |
-| Primary biliary cholangitis | not yet found, though among identical twins both are affected in 63 % of pairs, so what is inherited is far larger than what common spots see | 21 % (liability scale, from common spots in a Japanese sample; this module's rows come from European studies) | Moderate |
+| Primary biliary cholangitis | not yet found, though among identical twins both are affected in 63 % of pairs, so what is inherited is far larger than what common spots see | 21 % (a share of the underlying risk, from common spots in a Japanese sample; this module's rows come from European studies) | Moderate |
 | Tooth decay or dentures (self-reported), lower confidence | not yet found | about 9 % (decayed or filled tooth surfaces combined with denture use) | Low |
-| Fatty liver | about 52 % (twins, liver fat measured by MRI; 95% interval 0.31–0.73) | not yet found | Moderate (genes overall; common spots not yet found) |
-| Barrett's oesophagus | not yet found | about 17 % (liability scale, 1.6% lifetime risk assumed; 0.124 for oesophageal adenocarcinoma) | Low to moderate |
+| Fatty liver | about 52 % (twins, liver fat measured by MRI; the true figure could be from 31 to 73 %) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Barrett's oesophagus | not yet found | about 17 % (a share of the underlying risk, if 1.6 % of people get it in their lifetime; about 12 % for gullet cancer) | Low to moderate |
 | Liver iron | not yet found | about 7 % | Low |
 | Eosinophilic oesophagitis | not yet found | about 19 % | Low to moderate |
 | Tooth decay | 49.1 % to 62.7 % (up to 41,678 Swedish twins aged 7 to 97, their decay read from dental records) | not yet found for decay alone, and the same twin study says the known spots account for under 2 % of it | High overall, and common spots see very little of it |
@@ -147,6 +149,18 @@ section holds rows of more than one trait, its row names each.
 Where a share from common DNA spots is known, it is low: most of the differences between people come from something
 other than these spots. The family and twin figures are higher because they count all inherited influences. Bilirubin is
 the exception: much of its inherited part sits at the one gene this module reads.
+
+## What changed in 0.3.8
+
+- **Several statements about the studies were false and are corrected.** No result changed its direction.
+  - Barrett's oesophagus: the study's 16,790 people were 11,208 with the condition and 5,582 with gullet cancer.
+  - Liver fat estimated from blood tests: people were classed by a score from blood tests and body measures, and not by a diagnosis.
+  - Diverticular disease: 37 study lines rest on two biobanks and not three, so they count fewer people with the disease.
+  - Groin hernia: 19 spots now say where one of the follow-up groups had no result.
+  - rs2186797, haemorrhoids: a sentence on how many groups agreed is gone, because the study's own table contradicts itself there.
+- **Every gallstone headline with a figure says "/copy".**
+- The gallstone score's note says that it was built and tested in the same biobank.
+- No spot was added or removed.
 
 ## What changed in 0.3.7
 

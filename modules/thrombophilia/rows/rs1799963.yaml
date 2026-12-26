@@ -41,6 +41,7 @@ genotypes:
     doctor before surgery, pregnancy or starting oestrogen-containing medicine. Not a diagnosis.
 - genotype: A/A
   state: risk
+  effect_size: 6.74
   phenotype: 'Blood clots: 2 A, 6.74× odds'
   conclusion: 'At this spot in the F2 (prothrombin) gene you carry two copies of prothrombin G20210A (the A version). In a
     pooled analysis of 31 studies (11,239 adults after a first clot in the veins and 21,521 without), people with two copies

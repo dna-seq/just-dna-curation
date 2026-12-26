@@ -1033,7 +1033,7 @@ because `modules/bones_joints_pain/spec` has moved on to 0.1.2: publish 0.1.1 fr
 - Pages rendered from just-dna-lite a553194 or later word the score ratings, the score direction and the "no copy" odds anew: check the
   two score sentences on the first such page, since their builder has not seen them rendered.
 
-## 2026-12-25, ~10:30 local — start here
+## 2026-12-25, ~10:30 local — the morning (the updates under it are superseded by the 15:20 section at the end)
 
 Production publishes are still blocked for this seat (kit #1682); the ask is https://github.com/longevity-genie/desk/issues/251,
 which now names three modules. The table of 06:20 above holds for every module not listed here.
@@ -1054,3 +1054,332 @@ which now names three modules. The table of 06:20 above holds for every module n
 - The export takes four to five minutes on the busy login node: run it in the background.
 - The four old desk answers (114, 120, 121, 205) are marked taken.
 - eyes_ears 0.3.4 still waits for the curator's five points (654909121).
+
+### Update ~11:45
+
+- **drug_response 0.1.3 reviewed: HELD on two points, the repair right for all seven people** (`cohort_57eb744/review_drug/VERDICT.md`).
+  The README point is fixed (b11cb221c; the polygon's README replaced with `registry_amend_readme`, digest unchanged: the README
+  is outside the module's hash). The other is just-dna-lite's: the summary's key says assumed results are in the last row
+  marked "inferred" (654975082). Six wording points are with the curator for the next version (654975100). My reading, said to
+  the lead: publish 0.1.3 on Anton's step without waiting for the template point.
+- **brain_ageing 0.1.0 is on the polygon**, digest 331dcf4ee2d7 (52ad5f0b6); page job 7028248 at just-dna-lite; full review when it arrives.
+- **Reviews running:** bones 0.1.2 (rate-limited since 10:26, resumes by itself) and coronary 2.4.8 (`cohort_57eb744/review_coronary/`).
+  Next in order: thrombophilia, vo2max, Big Five, sleep, skin, gut, heart_vessels, lipid, statin. All twelve pages are in `cohort_57eb744/`.
+- The leak gate stops a licensing.csv line with NCBI's policy address: waive that one line with LEAK_ALLOW matching the URL.
+
+### Update ~12:05
+
+- **coronary 2.4.8 CLEARED with fixes to follow** (`cohort_57eb744/review_coronary/VERDICT.md`); the cleared spec is kept in
+  `cleared_specs/coronary_2.4.8`. Waits only on the publish step; named in desk 251 with bones and bodybuilding. For 2.4.9, mine:
+  the score note (both trained and tested in White British people of UK Biobank), the "How to read" text that quotes tier flags
+  and "since 2.3.6" (find its source: module_spec weighting?), separators in 67428 and 3000. The curator has six points (654979399).
+- **drug_response 0.1.3 rebuilt on the polygon: 16b67d4cf12a** (bc81b700e), with the curator's wordings. Held by the lead until
+  just-dna-lite's summary fix is on their main; then a new page, and the reviewer reads the summary point, the README sentence
+  and the repaired texts only. If their fix is not in by the evening of 26 December, tell the lead.
+- **metabolism_kidneys 0.1.0 on the polygon: e0214ac2304e**, first build (urate, 348 spots). Page to ask; full review.
+- **Reviews running:** thrombophilia 3.0.6 (`review_thrombophilia/`), bones 0.1.2 (rate-limited). Next: vo2max, Big Five, sleep,
+  skin, gut, heart_vessels, lipid, statin.
+
+### Update ~12:25
+
+- **bones_joints_pain 0.1.2 CLEARED with fixes to follow** (`cohort_57eb744/review_bones/VERDICT.md`); cleared spec in
+  `cleared_specs/bones_joints_pain_0.1.2`. It replaces 0.1.1 in the ask. For 0.1.3, mine: the README's count of position-keyed
+  rows (says eighteen, the reviewer counts 19) and the "/copy" added at rs10888692. Curator's two points: 654980098.
+- **Three modules wait only on the publish step:** bones 0.1.2 (49045c52b27e), coronary 2.4.8 (10c74173ff1d), bodybuilding 2.0.6
+  (2fa0a8c28602). The kept question `publish-bones` (654897358) and desk 251 name all three. On Anton's word: publish each from
+  its cleared spec with target prod, receipt into published.json, changelog, tell just-dna-lite/lead and writer, the lead for
+  the board, and edit the kept post with `keep module publish-bones`.
+- **Reviews running:** thrombophilia 3.0.6 and vo2max 3.0.5. Next: Big Five, sleep, skin, gut, heart_vessels, lipid, statin; then
+  brain_ageing and metabolism_kidneys when their pages arrive.
+
+### Update ~13:45
+
+- **Four modules wait only on the publish step:** bones 0.1.2, coronary 2.4.8, thrombophilia 3.0.6 (cleared with fixes to follow,
+  `cohort_57eb744/review_thrombophilia/VERDICT.md`, cleared spec kept), bodybuilding 2.0.6. Kept post `publish-bones` and desk 251 name all four.
+- **vo2max 3.0.5 HELD by me, the lead agrees** (`review_vo2max/VERDICT.md`): the insertion rs770537744 and two more, and three
+  training-gain headlines. With the curator (654983319); rebuild after their commit, new page, reviewer reads those points.
+- **drug_response 0.1.3** (16b67d4cf12a): just-dna-lite's fix is on their main (ba065ecc); new page asked (654987336). When it
+  arrives: the reviewer reads the summary's assumed mark, the README sentence and the three repaired texts; verdict to the lead.
+- **metabolism_kidneys 0.1.0** rebuilt with kidney stones: 58cf724254a9 (0e43aad01). Page asked. Full review. Its kidney stone
+  headlines carry no direction word.
+- **brain_ageing 0.1.0**: exported with the corrected tier B epilepsy rows, not built. The 13 tier A epilepsy spots have a per-copy
+  figure and no study line with a unit (the figure is FinnGen's); asked the curator for a FinnGen study line (654987500).
+  The tree holds the export uncommitted, resolution.csv and verification.json removed for a fresh enrichment.
+- **Review running:** Big Five 3.2.12 (`review_bigfive/`). Next: sleep, skin, gut, heart_vessels, lipid, statin.
+- `check indels` has its GRCh38 once `CURATION_ASSEMBLIES` is exported in the same command; the lead's message 654985029 gives the folder.
+- `git checkout -- PATH` to discard a build's tables is refused by auto mode: leave them; the next export overwrites them.
+
+## 2026-12-25, ~15:20 local — state then (read it for the publish steps and the rules; the 16:45 section at the end updates its table)
+
+**Production publishes are still refused by auto mode for this seat.** Anton approved the rule in words ("Not destructive
+publish", 654997955), but it is not installed: the tooling seat's recording step was refused too, and Anton has three commands
+to run (654998184). Do not route around it. When a publish goes through, do these four from their kept specs in the audits
+folder's `cleared_specs/` (target prod, namespace just-dna-seq), then receipts into published.json, changelog, just-dna-lite/lead
+and writer told, the lead for the board, and the kept post edited with `keep module publish-bones`:
+
+| Module | Version | Polygon digest | Verdict |
+|---|---|---|---|
+| bones_joints_pain | 0.1.2 | 49045c52b27e | `cohort_57eb744/review_bones/VERDICT.md` |
+| coronary | 2.4.8 | 10c74173ff1d | `cohort_57eb744/review_coronary/VERDICT.md` |
+| thrombophilia | 3.0.6 | 6367fef28d94 | `cohort_57eb744/review_thrombophilia/VERDICT.md` |
+| bodybuilding | 2.0.6 | 2fa0a8c28602 | `cohort_bf60020/review_bodybuilding/VERDICT.md` |
+
+bodybuilding's spec was not copied to `cleared_specs/`: check that `modules/bodybuilding/spec` is still the build 2fa0a8c28602
+before publishing from it. The main clone's specs of bones, coronary and thrombophilia will move on with the next versions.
+
+**Anton, 2026-12-25 (655012708): no "Your genes and" in titles.** Done in the sources (cb7b3f8a2) for cognitive_intelligence,
+drug_response, statin_response, lipidmetabolism and skin_looks; each needs a rebuild on the polygon. A changed module_spec.yaml
+makes `close_module` drop every recorded check, so enrich again first (remove the generated resolution.csv and verification.json
+where the module has no hand-written resolution lines), then close, then publish.
+
+**Anton, 2026-12-25 (654998056, relayed by just-dna-lite's builder in 655001378 and 655007745): cognitive_intelligence must have
+polygenic scores on intelligence.** Five catalogue scores exist: PGS001232, PGS001919, PGS002135, PGS003510, PGS004427. The last
+three read over 100,000 variants, which `curate check scores` refuses (D45). Read just-prs's grade of the first two in
+`index/prs_grades.csv`, write `spec/pgs.csv` with a reader's note saying how weak each is (see Big Five below), rebuild.
+If neither passes D45, say so to Anton with the grades; that is a real answer, not a reason to add a failing score.
+
+| Module | State | Next |
+|---|---|---|
+| drug_response 0.1.3 | being rebuilt for the new title; enrichment was running at 15:20; the old polygon build 16b67d4cf12a is deleted | compile, run `call_built.py` on it, close (dropped_checks must be empty), publish to the polygon, commit, give just-dna-lite the digest; the page of 16b67d4cf12a with their summary fix is in `cohort_ba065ecc/`, unreviewed; the review reads the summary's assumed mark, the README sentence, the three repaired texts and the new title; verdict to the lead, who holds it |
+| Big Five 3.2.12 | **HELD** (`cohort_57eb744/review_bigfive/VERDICT.md`): the score blocks say "Moderate ... a rough guide" while the README says a little better than a coin toss | mine: get each score's published figure with and without age and sex (`pgs_perf.py`), write it into the three pgs.csv notes in plain words, fix the description (curator words) and the "How to read" tier text; the curator has F3 to F6 and F8; then rebuild, page, re-review of the score blocks |
+| vo2max 3.0.5 | held; the curator fixed both points (cdeb40ec3) and the follow-ups (cd6ee7cd8); my export and enrichment predate cd6ee7cd8 and sit uncommitted in the tree with my README and description edits | export again, enrich afresh, compile, replace polygon 3.0.5, commit; mine also: the section introductions that name VO2max, "High" over a weak section, a line under "Athlete status" (654991157); page, then the reviewer reads the three insertions and the headlines |
+| brain_ageing 0.1.0 | rebuilt: 6c083d63777b (a4ab8c792); page job 7029167 at just-dna-lite | full review when the page arrives |
+| metabolism_kidneys 0.1.0 | rebuilt with kidney stones: 58cf724254a9; its page is in `cohort_ba065ecc/` | full review; the kidney stone headlines carry no direction word |
+| bones 0.1.3, coronary 2.4.9, thrombophilia 3.0.7 | the curator's points are on main (79bea16fe, b72496f8f, 4169c6c94) | rebuild each as the next version after the cleared one is published or at once on the polygon; mine in coronary: the score note (trained and tested in White British people of one biobank), the "How to read" text, separators; mine in bones: README count of position-keyed rows; read 655007463, 655007997, 655006428 first |
+| sleep 1.0.12, skin 0.4.8, gut 0.3.7, heart_vessels 0.1.1, lipid 3.0.11, statin 0.3.3 | pages in `cohort_57eb744/`, not reviewed | skin, lipid and statin are rebuilt for their titles first, so their pages will be stale; review sleep, gut and heart_vessels now |
+| eyes_ears 0.3.4 | waits for the curator's five points (654909121) | |
+
+- **Reviews** cost 160,000 to 270,000 tokens each and take 10 to 30 minutes; two can run side by side. The briefs are in this
+  session's transcript; each names `brief_common.txt`, the page, a scratch folder beside it and the points to check.
+- **Caller test for panel modules:** `call_built.py COMPILED_DIR` in `module_seat_scripts/`, with just-dna-lite's caller taken from
+  their origin/main by `git archive`.
+- The curator once stashed this clone's uncommitted build tables; a stash of theirs is still listed. Never drop it.
+- Unanswered at 15:20: 655007463 (coronary), 655007997 (bones), 655006428 and 654994887 (thrombophilia), 655001378 and 655007745
+  (intelligence scores, just-dna-lite's builder).
+
+## 2026-12-25, ~16:45 local — start here, then the 15:20 section above for the publish steps
+
+Production publishes: unchanged, refused until Anton runs the three commands of 654998184. Four cleared modules wait (the 15:20 table).
+
+| Module | Polygon digest | State | Next |
+|---|---|---|---|
+| **drug_response 0.1.3** ("Medicines") | 16b67d4cf12a | **cleared with fixes to follow** on its second review (`cohort_ba065ecc/review_drug/VERDICT.md`); cleared spec kept in `cleared_specs/drug_response_0.1.3`. The lead holds it and was asked to lift the hold (655022051) | on the lead's word: add it to the kept post `publish-bones` and to desk 251 as the fifth |
+| brain_ageing 0.1.0 | 6c083d63777b | page in `cohort_ff1e9f8/`, 0 failed checks, not reviewed | **start a full review** (first page of a new module) |
+| vo2max 3.0.5 | be6f2b0f8032 (c74eb831a) | page job 7030306 at just-dna-lite, output user `module-review-vo2d` | copy the page; the reviewer reads the three insertions (who shows what), the training-gain headlines, the new introductions; rest passed in `cohort_57eb744/review_vo2max/VERDICT.md` |
+| metabolism_kidneys 0.1.0 | 58cf724254a9 | **stale:** the curator changed the rows after a plan review (28ff8b289: headlines no longer count copies; read 655020486) | export, enrich afresh, compile, replace the polygon version, new page, full review; the page in `cohort_ba065ecc/` is of the old rows |
+| Big Five | 3.2.12 held | my part is on main (0a7e9a2a6: score notes with real strength, README, description); the curator does six points (655020745), about two hours | build 3.2.13 when the curator posts the commit; page; the reviewer reads the score blocks and those six points. Still mine: the "How to read" tier paragraph in the README that explains nothing to a reader |
+| cognitive_intelligence | 3.0.1 in production | new title on main; Anton wants intelligence scores; the lead settled PGS001232 and PGS001919, research only, and writes the exception into `curate check scores` (655018718) | wait for the lead's commit; write `spec/pgs.csv` (columns as Big Five's), each note saying it is graded Low, how weak it is (run `pgs_perf.py` for the figures), and that the two often place one person differently; bump the version; build; page; review |
+| statin_response 0.3.3, lipidmetabolism 3.0.11, skin_looks 0.4.8 | as in the morning | new titles on main, not built | for each: enrich afresh, close, replace the polygon version; the digest may not change (drug_response's did not: the title is outside the built content), and then the pages in `cohort_57eb744/` stay valid for review |
+| sleep 1.0.12, gut 0.3.7, heart_vessels 0.1.1 | as in the morning | pages in `cohort_57eb744/`, not reviewed | review, one or two at a time |
+| bones 0.1.3, coronary 2.4.9, thrombophilia 3.0.7 | not built | curator's rows on main; my README and score-note points are listed in the 15:20 table | build after the cleared versions are published, or now on the polygon as the next version |
+
+- Unread in full at 16:45: 655007463 (coronary), 655007997 (bones), 655006428 and 654994887 (thrombophilia), 655020486
+  (metabolism), 655019392 (just-dna-lite's builder on just-prs's two grades of the intelligence scores).
+- `modules/coronary/heritability.csv` is modified in the tree by someone's export; it is not mine to commit alone.
+
+## 2026-12-25, ~16:00 by the machine's clock — update to the 16:45 table above (its times were an hour ahead)
+
+- **drug_response 0.1.3:** the lead lifted the hold (655022906). It is the fifth module on desk 251 and in the kept post
+  `publish-bones`. Production publishes are still refused; five cleared modules wait.
+- **statin_response 0.3.3, lipidmetabolism 3.0.11, skin_looks 0.4.8:** rebuilt on the polygon for their titles (e19b1fdea),
+  enriched afresh. Content signatures unchanged. Registry digests 0e3814ba5715, 7c8fab772c82, bfc1679fb854 (skin's is
+  the one it had). Pages asked in `#agent-chat > cohort pages` (655024125). The old sidecars are kept in the audits folder's
+  `title_rebuild_backup/`. statin's fresh resolution.csv gives four authored positions an alt and an id they did not have;
+  the built content is the same.
+- **Reviews running:** brain_ageing 0.1.0 (`cohort_ff1e9f8/review_brain/`) and sleep 1.0.12 (`cohort_57eb744/review_sleep/`).
+  Next: gut 0.3.7, heart_vessels 0.1.1.
+- **metabolism_kidneys:** the curator is writing more kidney stone rows in the tree (16 untracked rows, vocab.yaml changed), so
+  the rebuild waits for that commit. Export from the worktree `.worktrees/mk-build` (`uv run curate export M --root
+  .worktrees/mk-build`, run from the main clone), which keeps uncommitted rows out; fast-forward it to origin/main first.
+- **bones 0.1.3, coronary 2.4.9, thrombophilia 3.0.7:** exports run in that worktree (logs `export_logs_next_<module>.log` in
+  the audits folder). In the main clone, uncommitted and mine: a reader's tier key in the READMEs of coronary and Big Five
+  (the report prints the README's list item `- **Tiers.** ...` under "How to read this section": `readme_tier_text` in
+  just-dna-lite's report_logic.py), coronary's score note (both groups named, from the PGS Catalog's record), and the
+  introduction of thrombophilia's "smaller or less certain effects" section. Still to do per module: copy the exported
+  tables in, version and "What changed", the README's section table counts, enrich afresh, close, compile, publish to the
+  polygon, commit, ask for the page.
+- READMEs without a `- **Tiers.**` item: bodybuilding, brain_ageing, drug_response, eyes_ears, gut_liver_teeth,
+  lactose_tolerance, lipidmetabolism, skin_looks, sleep_rhythm_quirks, statin_response, thrombophilia, vo2max. The report then
+  takes the first paragraph that speaks of "the tier", which may be curator text; add the item at each one's next build.
+- vo2max page: its output folder held two of seven people at 15:36; asked just-dna-lite in 655024125.
+
+## 2026-12-25, ~16:15 by the machine's clock — start here; the 15:20 section above has the publish steps
+
+**Production publishes: still refused** until Anton runs the three commands of 654998184. **Six cleared modules wait**, all named
+on desk 251 and in the kept post `publish-bones`, each with its spec in the audits folder's `cleared_specs/` (bodybuilding's is
+the main clone's, check its digest first):
+
+| Module | Version | Polygon digest | Verdict |
+|---|---|---|---|
+| bones_joints_pain | 0.1.2 | 49045c52b27e | `cohort_57eb744/review_bones/` |
+| coronary | 2.4.8 | 10c74173ff1d | `cohort_57eb744/review_coronary/` |
+| thrombophilia | 3.0.6 | 6367fef28d94 | `cohort_57eb744/review_thrombophilia/` |
+| bodybuilding | 2.0.6 | 2fa0a8c28602 | `cohort_bf60020/review_bodybuilding/` |
+| drug_response | 0.1.3 | 16b67d4cf12a | `cohort_ba065ecc/review_drug/`; the lead lifted the hold (655022906) |
+| sleep_rhythm_quirks | 1.0.12 | ff4f7526a869 | `cohort_57eb744/review_sleep/`, cleared with fixes to follow |
+
+**Built on the polygon today, each waiting for its page from just-dna-lite** (asked in `#agent-chat > cohort pages`: 655024125,
+655026997, 655027389, 655028927; their cluster allowance is full):
+
+| Module | Version | Digest | Commit | The review reads |
+|---|---|---|---|---|
+| cognitive_intelligence | 3.0.2 | 1bfdc3a948d5 | 0d8a20cd5 | the two reasoning scores' block ("Not rated" in the new template), the notes, the new title |
+| coronary | 2.4.9 | 49fa157d953a | 0d8a20cd5 | the points of 2.4.8's verdict, the tier key under "How to read this section", the score note |
+| bones_joints_pain | 0.1.3 | 5f8bd073b57a | 0e023820a | the 30 study cells |
+| metabolism_kidneys | 0.1.0 | f8199dacfeac | 215cba3ab | full review; the curator is adding Cao 2025 rows, so a further rebuild follows |
+| thrombophilia | 3.0.7 | 8ebefaa024a6 | 36f06810b | the two-copy figures of rs6025 and rs1799963, the 72 deficiency texts, the six points of 3.0.6's verdict |
+| statin 0.3.3, lipid 3.0.11, skin 0.4.8 | title rebuilds | 0e3814ba5715, 7c8fab772c82, bfc1679fb854 | e19b1fdea | full review each; content unchanged since the pages in `cohort_57eb744/` |
+
+- **Reviews running when this was written:** brain_ageing 0.1.0 (`cohort_ff1e9f8/review_brain/`) and vo2max 3.0.5, second review
+  (`cohort_ced2e39/review_vo2max/`). A reset kills them: reset between reviews. Next pages to review, already in `cohort_57eb744/`:
+  gut_liver_teeth 0.3.7, heart_vessels 0.1.1.
+- **How a build went today:** fast-forward `.worktrees/mk-build` to origin/main, `uv run curate export M --root .worktrees/mk-build`
+  from the main clone in the background, compare and copy the tables (and `quote_sources.csv`, `heritability.csv`) into the main
+  clone, version and README, remove `resolution.csv` and `verification.json`, enrich strict (`use=unstated` where there is a
+  pgs.csv), close, publish with target test, changelog line, `git commit --only` with the `LEAK_ALLOW` line for licensing.csv.
+  **thrombophilia keeps its resolution.csv** (a hand-corrected line for rs1572088853): remove only verification.json there.
+  The old sidecars of today's builds are in `title_rebuild_backup/`.
+- **Mine, open:** a `- **Tiers.**` item in the READMEs that lack one (the list in the 16:00 section; coronary, thrombophilia, Big
+  Five and metabolism_kidneys have theirs now); sleep's README counts of mirror-letter spots (21 and 22) and its tier key, at its
+  next build; Big Five 3.2.13 when the curator posts its six points.
+- `ids.txt` and `modules/eyes_ears/spec/logs/` are untracked: the first is not mine, the second goes in with eyes_ears 0.3.4.
+
+## 2026-12-25, ~16:55 by the machine's clock — start here (it updates the 16:15 section above)
+
+**The lead is publishing six modules to production on Anton's word at its terminal** (655036983): bones_joints_pain 0.1.3,
+coronary 2.4.9, thrombophilia 3.0.7, bodybuilding 2.0.6, drug_response 0.1.3, sleep_rhythm_quirks 1.0.13. **Do not publish these
+six and do not touch their spec folders until the lead posts the result** in `#just-dna-curation > general chat`. I told the lead
+(655037853) that four of them are newer than the reviewed version (bones 0.1.2, coronary 2.4.8, thrombophilia 3.0.6, sleep
+1.0.12 were the cleared ones). When the result is posted: read it, check each production digest against the polygon's, add the
+receipts' state to this file, tell just-dna-lite/lead and just-dna-lite/writer what went out and what changed (CLAUDE.md §8),
+edit the kept post `publish-bones` to ✅ with the outcome, and relay the answer to desk 251. This seat's own production publish
+is still refused by auto mode; that has not changed.
+
+**Reviews owed on what is going out unreviewed, in this order** (pages in the audits folder's `cohort_pages_1630/`, each checked
+to carry its build): `thromb307.html` (8ebefaa024a6; read the two-copy figures of rs6025 and rs1799963 and the six points of
+`cohort_57eb744/review_thrombophilia/VERDICT.md`), `coronary249.html` (49fa157d953a; the points of `review_coronary/`, the tier key,
+the score note), `bones013.html` (5f8bd073b57a; the 30 study cells), then sleep 1.0.13 (8b8952c395a3, page asked in 655037343;
+the points of `review_sleep/`). A fault found goes out as the next patch version.
+
+**Reviews running when this was written:** vo2max 3.0.5 second review (`cohort_ced2e39/review_vo2max/`) and statin_response 0.3.3
+(`cohort_pages_1630/review_statin/`, page `statin11.html`). A reset kills them. Two reviewers at most; the node's load was over 120.
+
+| Module | On the polygon | Page | Next |
+|---|---|---|---|
+| brain_ageing 0.1.0 | 05145eaf8e38 (4430963cd) | asked (655037976) | second review: do all eight sections show an introduction and a reason beside a missing heritability figure; first verdict `cohort_ff1e9f8/review_brain/` (HELD, on my README). The lead decides the "each copy" wording of 13 epilepsy texts, then one more rebuild |
+| metabolism_kidneys 0.1.0 | 01523b1139dd (2b2d70981), 403 places | being drawn | first full review |
+| cognitive_intelligence 3.0.2 | 1bfdc3a948d5, renamed "Cognitive intelligence" (5374b86b0) | `cogscores.html` (old name on it) | review the score block; this is the page Anton waits for |
+| lipidmetabolism 3.0.11, skin_looks 0.4.8 | 7c8fab772c82, bfc1679fb854 | `lipid10.html`, `skin13.html` | full review each |
+| gut_liver_teeth 0.3.7, heart_vessels 0.1.1 | as in the morning | in `cohort_57eb744/` | full review each |
+| Big Five 3.2.13 | not built | | when the curator posts its six points (655020745); the tier key is in the README |
+
+- **Anton, 2026-12-25 (655034288): short module names, no "research preview" in a name, most modules should have icons.** Done for
+  cognitive_intelligence. At their next build: dog_traits becomes "Dog traits", lactose_tolerance "Lactose tolerance"; an icon
+  (`icon`, `icon_set: fomantic`, `color`) for bones_joints_pain, cancer_risk, dog_traits, heart_vessels, immune_inflammation,
+  metabolism_kidneys, mood_mind_habits (brain_ageing has one now). just-dna-lite draws icons in the report after their score block.
+- **A lesson of today:** never start `enrich_module` in the same step as a shell command that removes the sidecars; the shell
+  command ran slow on the loaded node and would have deleted the files under the enrichment. Remove, check the folder, then enrich.
+- A name change alone does not move a digest (the title is outside the built content), so a drawn page's results stay valid.
+
+## 2026-12-25, ~17:15 by the machine's clock — the six are in production (updates the 16:55 section)
+
+The lead published on Anton's word at 15:50 UTC (9486b70c9): bones_joints_pain 0.1.3, coronary 2.4.9, thrombophilia 3.0.7,
+bodybuilding 2.0.6, drug_response 0.1.3, sleep_rhythm_quirks 1.0.13. I compared the six production receipts with their polygon
+rehearsals: the content signatures are equal. The kept post `publish-bones` is closed (✅), the answer is on desk 251, the lead told
+just-dna-lite's lead and writer (655037786). The spec folders are mine again. Nothing waits for a production publish now.
+**Still owed: the page reviews of thrombophilia 3.0.7, coronary 2.4.9, bones 0.1.3 and sleep 1.0.13** (the 16:55 section says
+where the pages are), started as the two running reviews (vo2max, statin) free a slot. The lead's def5f9467 lets the 13 epilepsy
+texts of brain_ageing say "each copy"; rebuild brain_ageing when the curator commits them.
+- **17:40: statin_response 0.3.3's page is HELD** (`cohort_pages_1630/review_statin/VERDICT.md`): the template shows one of two fitting
+  pairs with no inferred mark (just-dna-lite told, 655046622); "LDL", "e4 type" and "e2 type" stand in headlines (curator told,
+  655046602). My part is in the tree, uncommitted: the description in `modules/statin_response/spec/module_spec.yaml` no longer says
+  LDL. Build 0.3.4 when the curator's rows land (a changed module_spec needs enrich, close, publish). The thrombophilia 3.0.7 page
+  review runs in `cohort_pages_1630/review_thromb/`; coronary 2.4.9 and bones 0.1.3 are next.
+- **18:25: four more pages are in the audits folder's `cohort_pages_1820/`**, each checked to carry its build: `cogscores2.html`
+  (cognitive_intelligence 3.0.2, the renamed one with the score block; Anton waits for it), `metab-01523.html`, `brain-05145.html`,
+  `sleep1013.html`. Reviews of vo2max 3.0.5 and thrombophilia 3.0.7 still count as running; vo2max had written no file since 16:19
+  and was sent a message to go on. Next slots: cognitive_intelligence, coronary 2.4.9, bones 0.1.3, sleep 1.0.13, brain_ageing,
+  metabolism_kidneys, then lipid, skin, gut, heart_vessels.
+
+## 2026-12-25, ~20:25 by the machine's clock — icons done; two reviews resumed after the quota
+
+- **Icons:** the twelve missing `logo.png` files are drawn, committed (6a5edeea0) and set by `registry_amend_version`: eight on the
+  polygon, five in production (that call is accepted for production, unlike `registry_publish`). The script is kept in the audits
+  folder, `module_seat_scripts/logo/mk3.py` with `sheet.py`; the picture of all 22 was posted for Anton (655081499). A title or
+  logo is outside the digest. `icon`/`color` in module_spec.yaml is a separate thing (the web page's symbol) and is still missing in
+  bones_joints_pain, cancer_risk, dog_traits, heart_vessels, immune_inflammation, metabolism_kidneys, mood_mind_habits.
+- **Reviews:** vo2max 3.0.5 and thrombophilia 3.0.7 stood still while the 5-hour window was full; both were told at 20:20 to finish
+  from their logs. Next: cognitive_intelligence 3.0.2 (`cohort_pages_1820/cogscores2.html`), coronary 2.4.9, bones 0.1.3, sleep 1.0.13.
+- **brain_ageing:** exporting from the curator's 9b7616bd7 ("each copy" in 13 epilepsy texts); then enrich, close, replace on the
+  polygon with its logo, commit, ask for the page. The page `cohort_pages_1820/brain-05145.html` is of the build before.
+- **20:40: thrombophilia 3.0.7 is reviewed and cleared** (`cohort_pages_1630/review_thromb/VERDICT.md`), so production stands; the curator
+  owes 48 two-copy headlines for 3.0.8. **statin_response 0.3.4** (4828e842b64e) and **brain_ageing 0.1.0** (5965c62156e0) are on the
+  polygon; pages asked. Reviews running: vo2max 3.0.5 and cognitive_intelligence 3.0.2 (`cohort_pages_1820/review_cog/`).
+- **A subagent that hangs when a usage window fills does not come back by a message:** the message queues for a "next tool round" that
+  never comes. Read the age of its transcript, stop it with TaskStop, then SendMessage resumes it with its context.
+- `call_statin36.py` in `module_seat_scripts/` runs CYP2C9 cases of statin_response through just-dna-lite's caller.
+- **20:42: vo2max 3.0.5** (be6f2b0f8032, digest unchanged by the README fix) was HELD by its second review for the README's heritability
+  notes only (`cohort_ced2e39/review_vo2max/VERDICT.md`); fixed and republished on the polygon, one redraw asked. When the page comes, read
+  the four heritability notes, the introductions and the tier key on it; all else is reviewed. **Then ask for its production publish
+  first of all:** 3.0.3 there tells most people they carry no copy of a version they carry twice. Reviews running: cognitive_intelligence
+  3.0.2 (`cohort_pages_1820/review_cog/`) and coronary 2.4.9 (`cohort_pages_1630/review_coronary/`).
+- **21:00: cognitive_intelligence 3.0.2 is HELD** (`cohort_pages_1820/review_cog/VERDICT.md`). (1) **rs7594645's two headlines say "lower" where
+  its text and quote say better, and production 3.0.1 has it**; the curator is asked (655087808). (2) just-dna-lite's opening score block
+  reads as a ranking by intelligence (655087826). Mine is done and uncommitted in `modules/cognitive_intelligence/spec/`: both score
+  notes (they had claimed "no better one exists", which is false), the README's tier key and its line on the five spots near APOE.
+  When the curator's row lands: export, enrich with `use=unstated`, close, replace 3.0.2 on the polygon, commit, ask for the page,
+  then ask for its production publish.
+- `module_seat_scripts/headline_vs_text.py` compares headline and text direction in every module. It compares nothing in bones, gut,
+  heart_vessels, lactose, metabolism_kidneys, statin and thrombophilia, whose texts or headlines state no direction it can read: unknown there.
+- The bones 0.1.3 page review runs in `cohort_pages_1630/review_bones/`, coronary 2.4.9 in `review_coronary/`; sleep 1.0.13 is next.
+
+## 2026-12-26, ~01:00 by the machine's clock — START HERE (what is owed, in order)
+
+**This seat publishes to production itself.** The rule is installed (desk-antonkulaga rule 1, 2026-12-26 00:05): `registry_publish` with target prod, one
+version at a time, when the model-reviewer or a substitute reviewer cleared that exact build's report page in writing and no seat holds it.
+My own check is not a review. No yank, delete, rename or readme amendment. Verdicts below are in the audits folder's `cohort_pages_2100/`.
+
+**Publishing waits for the plugin.** Both registries serve format 0.14 since 2026-12-26 00:03 and refuse the 0.13 plugin (409). just-module-creator
+v0.48.63 carries 0.14.1. The lead is asked to move the plugin pin and the library pins (655133381); then this session reloads its plugins.
+Check with `registry_health`: `contract_compatible` must be true. The polygon refuses too, so no build can be rehearsed before that.
+
+| Order | Module | State | Next |
+|---|---|---|---|
+| 1 | metabolism_kidneys 0.1.1 (293ce938f5c3) | **CLEARED** by the model-reviewer (655128482), not published: 502, then 409 | publish to prod once the plugin is on 0.14. Compiles to the same bytes under 0.13.1 and 0.14.1 (measured) |
+| 2 | eyes_ears 0.3.4 (e95f55039399) | **CLEARED** (`review_four/VERDICT_eyes.md`), not published | as above, same measurement. 0.3.5: the curator has the row points (655125142); mine: the raw `**` in the air-puff introduction, "small" to "smaller", the re-test limits |
+| 3 | statin_response 0.3.5 (bdaecae3ca0e) | on the polygon; the most urgent page, asked of just-dna-lite/report-ui-builder (655124554). Anton wants the LILRB5 muscle damage highlighted (655118672) and was told that it carries no risk mark | page `statin-0.3.5.html`; a substitute reads the changed rows and the README's opening against `review_final/VERDICT_statin.md`; publish |
+| 4 | skin_looks 0.4.10 | 0.4.9 **HELD** (`review_five/VERDICT_skin.md`). The three holds are fixed in the rows (e7ea57c65); README points are on main; the curator was still editing eight melanoma rows | when these land: the sun-patch introduction (77 spots: 35 held, 31 did not show, 1 pointed the other way, 9 a neighbour was tested, 1 could not be tested), "What changed in 0.4.10", build |
+| 5 | sleep_rhythm_quirks 1.0.16 | 1.0.15 is public. 23 turned spots are in the rows (61578c122) | build |
+| 6 | vo2max 3.0.6, cognitive_intelligence 3.0.3 | 3.0.5 and 3.0.2 are public. The curator's points are in the rows (6bacfba56) | build both |
+| 7 | bones_joints_pain 0.1.5 | 0.1.4 **HELD** (`review_five/VERDICT_bones.md`), curator asked (655129372); the four Finnish lines per the model-reviewer (655130067) | the README's letter B, veterans line, turned versions and largest effect are written ahead of the rows: check them against the rows when these land, write "What changed in 0.1.5" |
+| 8 | big_five_personality_snps 3.2.15 | 3.2.14 **HELD** by the model-reviewer (655133594): 14 Hill 2020 lines point against their headlines | the curator's rows, then the README's neuroticism share (8.3 %), build |
+| 9 | gut_liver_teeth 0.3.9 | 0.3.8 **HELD** by the model-reviewer (655129370): 33 Barrett's headlines cover two conditions | the curator's rows and section name; in the same step the README: introduction, heritability row with each figure under its condition |
+| 10 | brain_ageing 0.1.2 | 0.1.1 **HELD** (`review_four/VERDICT_brain.md`), curator asked (655131814): heritability figures exist | then the README's heritability table, build |
+| 11 | heart_vessels 0.1.3 | 0.1.2 **HELD** (`review_six/VERDICT_heart.md`), curator asked (655133246): common-spot shares 17.4, 18.8, 16.1 % exist | then the README table and the score notes, build. The evidence-letter text is fixed on main |
+| 12 | lipidmetabolism 3.0.13 | 3.0.12 is public | the curator's nine spots (655119701); README "at least 88 %" to "in the study" |
+
+Public since 2026-12-25 evening: thrombophilia 3.0.8, vo2max 3.0.5, cognitive_intelligence 3.0.2, lipidmetabolism 3.0.12, coronary 2.4.11,
+sleep_rhythm_quirks 1.0.15. Coronary's leftovers are in `review_five/VERDICT_coronary_2.4.11.md`.
+
+**What the reviews of that night found, to ask of every reviewer:** a text that denies its headline's direction; a row that tells one side of its paper; a
+failed repeat test left unsaid; a counted version on 88 % or more of chromosomes; a README count of people "asked" that is the number compared;
+"the study measured no inherited share" where it did; a comparison group that is not the one used. Read the paper, never the earlier review.
+At most two substitutes at once; a verdict counts only when its controls section is filled in.
+
+### Older points that still hold
+
+Ask every reviewer to compare each headline with its own text over the whole table, by script: that found rs7594645.
+- vo2max 3.0.6: the curator's three points are in the rows (af6367f16). Do not mix them into 3.0.5, which is reviewed and waits only for its redraw.
+- `readme_on_page.py PAGE README` in `module_seat_scripts/` checks that a page shows every section text, heritability cell and the tier key, and its width at 390 px: use it for a redraw where only the README changed.
+- **Kit release v0.8.6 names this seat as the one that moves this clone's kit pin** (655093990): `bin/move-to-tag.py --take v0.8.6`, then the reload. Do it when no review runs, just before a reset.
+- **"The largest study" is claimed in four more descriptions**: thrombophilia, bones_joints_pain, heart_vessels, skin_looks (and in several
+  READMEs). It was false for sleep. Ask the scout to check each, or write "a large study".
+- **False sentences about studies in README introductions** were found in bones and sleep, by comparing them with `corpus/`. Ask every
+  reviewer for that comparison; it has not been done for coronary, thrombophilia, vo2max, cognitive, drug_response.
+- vo2max 3.0.6: the curator's points are in (af6367f16); build after 3.0.5 is published.
+- The kit pin already moved to v0.8.6 (another seat did it); this session was never reloaded, a clear takes it.
+- **~22:20, after the clear.** Anton asked what blocks the releases (655098284): answered 655098867. For a cleared version it is only the missing
+  publish rule: D19 needs no go from Anton per version, so do not write "waits for Anton's go" for one. Reviews running: brain_ageing
+  (`cohort_pages_2100/review_brain/`) and lipid 3.0.11 (`cohort_pages_1630/review_lipid/`). Thrombophilia, bones and sleep are built. The
+  curator's reaction-time unit for sleep 1.0.14 and six text rows for cognitive_intelligence 3.0.3 have landed.
+- `cohort_pages_2100/short_check/dump.py PAGE OUT.json` writes every row, cell and opened detail of a page; `cmp.py` beside it compares them with a build.

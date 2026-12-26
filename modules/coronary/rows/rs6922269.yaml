@@ -43,7 +43,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: risk
-  phenotype: 'Higher odds: 2 A, 1.026×/copy'
+  phenotype: 'Higher odds, weak: 2 A (1.026×/copy)'
   conclusion: >-
     Weak evidence (research grade): You carry two copies of the A version at this spot in the MTHFD1L gene. An estimated 7
     in 100 people of European ancestry carry this combination. A was linked to higher odds of coronary artery disease in a
@@ -52,7 +52,7 @@ genotypes:
     smoking and diabetes matter far more. This is not a diagnosis.
 - genotype: A/G
   state: risk
-  phenotype: 'Higher odds: 1 A, 1.026×/copy'
+  phenotype: 'Higher odds, weak: 1 A (1.026×/copy)'
   conclusion: >-
     Weak evidence (research grade): You carry one copy of the A version and one of the G version at this spot in the MTHFD1L
     gene. An estimated 39 in 100 people of European ancestry carry this combination. A was linked to higher odds of coronary
@@ -73,7 +73,7 @@ studies:
   quote: q8
   role: other
   population: >-
-    WTCCC, UK; replicated in the German MI Family Study (q9)
+    WTCCC, UK; replicated in the German MI Family Study
   ancestry:
   - EUR
   p_value: 6.33×10−6
@@ -86,7 +86,8 @@ studies:
   study_design: gwas
   analysis_note: "Table 2, WTCCC, per risk allele (trend test); German OR 1.24 (1.09 to 1.41), P 0.001"
   statistical_test: >-
-    WTCCC, per risk allele (trend test); German OR 1.24 (1.09 to 1.41), P 0.001
+    WTCCC, per copy of the risk version (trend test); in the German study the odds ratio is 1.24 (range 1.09
+    to 1.41)
   curator: claude-opus-5-5
 - note: pmid-19164808
   quote: q8
@@ -105,7 +106,8 @@ studies:
   study_design: case_control
   analysis_note: "Table 2, pooled, CAD, per risk allele A; corrected P 0.255"
   statistical_test: >-
-    Pooled, CAD, per risk allele A; corrected P 0.255
+    Pooled, coronary artery disease, per copy of the paper's risk version A; not significant after correction
+    for the number of tests
   sample_size: 22755
   sample_unit: individuals
   n_cases: 11550
@@ -124,8 +126,9 @@ studies:
   ci: 0.53 to 0.88
   study_design: cross_sectional
   statistical_test: >-
-    Results, additive model on the published risk allele's count, adjusted, myocardial infarction (q4; the abstract
-    rounds to 0.68); a retrospective cross-sectional design (q5); the opposite direction
+    From the Results: each copy of the published risk version counted alike, adjusted, for heart attack (the
+    paper's summary rounds to 0.68); people were looked at once, after the fact; the direction is the opposite
+    one
   curator: claude-opus-5-5
 - note: pmid-36474045
   quote: q42
@@ -166,7 +169,8 @@ studies:
   study_design: meta_analysis
   analysis_note: "fixed-effects meta-analysis of CHD events; which allele the OR counts is not settled in the text read"
   statistical_test: >-
-    Fixed-effects meta-analysis of CHD events; which allele the OR counts is not settled in the text read
+    Studies of coronary heart disease events pooled; which version the odds ratio counts is not settled in the
+    text read
   curator: claude-opus-5-5
 - note: pmid-22042884
   quote: q4
@@ -185,7 +189,7 @@ studies:
   study_design: cohort
   analysis_note: "Table 3, Cox, coded allele A"
   statistical_test: >-
-    Cox, coded allele A
+    People followed over time; the version counted is A
   sample_size: 12394
   sample_unit: individuals
   n_cases: 3995
@@ -226,5 +230,5 @@ studies:
   study_design: gwas
   analysis_note: "combined analysis of the two studies, as the Results state; no combined OR printed"
   statistical_test: >-
-    Combined analysis of the two studies, as the Results state; no combined OR printed
+    Combined analysis of the two studies, as the Results state; no combined odds ratio printed
   curator: claude-opus-5-5

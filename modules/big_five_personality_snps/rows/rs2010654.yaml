@@ -32,34 +32,37 @@ genotypes:
   state: neutral
   phenotype: "Lower neuroticism: 2 A"
   conclusion: >-
-    At this spot you carry two copies of the A version, the more common one in people of European ancestry.
-    Each copy of the more common A version went with a neuroticism score -0.0109 per copy compared with the
-    less common T version (on about 38 % of chromosomes in people of European ancestry) (on the study's score
-    scale, whose unit the paper does not state) in a study of about 1.1 million people; you have no T copy.
-    The study counts this spot as new: no earlier personality study had reported it. Personality is shaped far
-    more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing
-    useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot you carry two copies of the A version, the more common one in people of European ancestry. In
+    a study of about 1.1 million people, each copy of the more common A version went with a lower neuroticism
+    score than the less common T version (on about 38 % of chromosomes in people of European ancestry), on
+    average; you have no T copy. The study gives the size of that difference on a score scale of its own and
+    does not say what one point of that scale means, so this text gives the direction only. The study counts
+    this spot as new: no earlier personality study had reported it. Personality is shaped far more by
+    upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful
+    about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: A/T
   state: neutral
   phenotype: "Lower neuroticism: 1 A"
   conclusion: >-
     At this spot you carry one copy of the less common T version (on about 38 % of chromosomes in people of
     European ancestry) and one of the common A version. In a study of about 1.1 million people, each copy of
-    the A version went with a neuroticism score -0.0109 per copy compared with the T version (on the study's
-    score scale, whose unit the paper does not state). The study counts this spot as new: no earlier
-    personality study had reported it. Personality is shaped far more by upbringing, life experience and
-    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
-    diagnosis or a psychological assessment.
+    the A version went with a lower neuroticism score than the T version, on average. The study gives the size
+    of that difference on a score scale of its own and does not say what one point of that scale means, so
+    this text gives the direction only. The study counts this spot as new: no earlier personality study had
+    reported it. Personality is shaped far more by upbringing, life experience and chance than by any single
+    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 - genotype: T/T
   state: neutral
   phenotype: "Neuroticism: 0 A copies"
   conclusion: >-
     At this spot you carry two copies of the less common T version (on about 38 % of chromosomes in people of
-    European ancestry). In a study of about 1.1 million people, each copy of the A version went with a
-    neuroticism score -0.0109 per copy compared with the T version (on the study's score scale, whose unit the
-    paper does not state). The study counts this spot as new: no earlier personality study had reported it.
-    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and
-    this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    European ancestry). In a study of about 1.1 million people, each copy of the A version went with a lower
+    neuroticism score than the T version, on average. The study gives the size of that difference on a score
+    scale of its own and does not say what one point of that scale means, so this text gives the direction
+    only. The study counts this spot as new: no earlier personality study had reported it. Personality is
+    shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 flags:
 - token: analysis:EUR-like
   cites:

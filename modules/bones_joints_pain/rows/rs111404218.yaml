@@ -11,7 +11,12 @@ verdict_reason: >-
   (pmid-35115687#q172). Tier B: a lead of this meta-analysis, significant by its own threshold, with no
   independent replication. The later veterans migraine study lists this variant but reports no p-value for it, so
   it was not tested there (pmid-41420111#q125). No weight. Gene: JAG1, the gene the paper names the locus after, a
-  label and not a claim about cause.
+  label and not a claim about cause. G and C mirror each other on the two strands of DNA. The study gives G a
+  frequency of 0.3369. The spot lies in a run of repeated letters, and neither 1000 Genomes nor gnomAD gives a
+  European frequency for it (Ensembl, and gnomAD's own service, 2026-12-25); TOPMed, a collection of mixed
+  ancestry, gives G 0.345. Both are below 0.4 on the same side of one half, so the study's letter is taken as the
+  genome's and the row carries no strand_unconfirmed; the support is weaker here than at the other spots, since no
+  European reference confirms it.
 tier:
   value: B
   cites:

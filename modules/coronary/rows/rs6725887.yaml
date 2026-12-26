@@ -47,26 +47,28 @@ genotypes:
     This is not a diagnosis.
 - genotype: C/T
   state: risk
-  phenotype: 'Higher odds: 1 C, 1.14×/copy'
+  phenotype: 'Higher odds: 1 C (1.14× odds/copy)'
   conclusion: >-
     Well established, small effect (research grade): You carry one copy of the less common C version at this
     spot near the WDR12 and NBEAL1 genes. An estimated 23 in 100 people of European ancestry carry this
     combination. Each copy of C was linked to higher odds of coronary artery disease, about 12 to 14 % per
     copy in large studies of mostly European ancestry. This module also reports the same signal through
-    rs148812085, so the two are one finding, not two. Here you are compared with people who carry T/T; that
-    row is compared with its most common combination, so the two lines can point different ways for the same
-    person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    rs148812085, so the two are one finding, not two. Here you are compared with people who carry T/T, while
+    the result for that other spot is compared with the most common combination there, so the two results can
+    point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far
+    more. This is not a diagnosis.
 - genotype: C/C
   state: risk
-  phenotype: 'Higher odds: 2 C, 1.14×/copy'
+  phenotype: 'Higher odds: 2 C (1.14× odds/copy)'
   conclusion: >-
     Well established, small effect (research grade): You carry two copies of the less common C version at this
     spot near the WDR12 and NBEAL1 genes. An estimated 2 in 100 people of European ancestry carry this
     combination. Each copy of C was linked to higher odds of coronary artery disease, about 12 to 14 % per
     copy in large studies of mostly European ancestry. This module also reports the same signal through
-    rs148812085, so the two are one finding, not two. Here you are compared with people who carry T/T; that
-    row is compared with its most common combination, so the two lines can point different ways for the same
-    person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    rs148812085, so the two are one finding, not two. Here you are compared with people who carry T/T, while
+    the result for that other spot is compared with the most common combination there, so the two results can
+    point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far
+    more. This is not a diagnosis.
 flags:
 - token: locus_overlap:rs148812085
   cites:
@@ -93,7 +95,8 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Table 1, per risk allele; the reference study's OR 1.16 (1.10 to 1.22) in the last column"
   statistical_test: >-
-    Per risk allele; the reference study's OR 1.16 (1.10 to 1.22) in the last column
+    Per copy of the risk version; the table's last column gives the earlier study's odds ratio, 1.16 (range
+    1.10 to 1.22)
   sample_size: 77954
   sample_unit: individuals
   curator: claude-opus-5-5

@@ -5,26 +5,29 @@ trait: parkinsons_disease
 verdict: added
 verdict_reason: >-
   A new signal of Nalls 2019, Table 1 (pmid-31701892#q28): the table prints A as the effect allele against G,
-  frequency 0.851, odds ratio 0.92 with an interval of 0.90-0.95, fixed-effects probability 1.05e-09. Tier B: it
-  is genome-wide significant in that scan, which kept no separate group to confirm its signals (pmid-31701892#q4).
+  frequency 0.851, odds ratio 0.92 with an interval of 0.90-0.95, fixed-effects probability 1.05e-09. Tier B: it is
+  genome-wide significant in that scan, which kept no separate group to confirm its signals (pmid-31701892#q4).
   Checked against FinnGen R12 (the same direction, odds ratio 0.999 per A, P 0.961, db-finngen-r12#q77); the scan
-  includes Finnish patients and whether they are in FinnGen too is unknown, so an upgrade to tier A waits. The
-  study counts people with a first-degree relative who has the disease as cases beside people who have it
+  includes Finnish patients and whether they are in FinnGen too is unknown, so an upgrade to tier A waits. The study
+  counts people with a first-degree relative who has the disease as cases beside people who have it
   (pmid-31701892#q2), which the reader's text says. No weight. Gene: GBF1, the nearest gene as the paper names it,
-  never a claim about cause.
+  never a claim about cause. The row counts G, the less common version, where the table counts A: most people carry
+  two copies of A, so a headline counting A told a reader with one copy the opposite of what the text said about
+  them (second page review, 2026-12-25). The size is the table's turned over, 1/0.92 = 1.09, interval 1.05-1.11.
 tier:
   value: B
   cites:
   - pmid-31701892#q28
   - pmid-31701892#q4
 effect:
-  effect_allele: A
-  effect_size: 0.92
+  effect_allele: G
+  effect_size: 1.09
   effect_measure: OR
   effect_unit: >-
-    odds ratio per copy of A, with a 95 per cent confidence interval of 0.90-0.95
+    odds ratio per copy of G, with a 95 per cent confidence interval of 1.05-1.11
   effect_model: per_allele
-  direction: lower
+  oriented_from: A
+  direction: higher
   weight_scale: none
   cites:
   - pmid-31701892#q28
@@ -35,53 +38,55 @@ flags:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Lower Parkinson''s odds: 2 A (0.92×/copy)'
+  phenotype: 'Parkinson''s: 0 G copies'
   conclusion: >-
-    At this spot, in or beside the gene GBF1, you carry two copies of A. Parkinson's disease slowly affects
-    movement: shaking, stiffness and slowness are its best-known signs. The study counted two kinds of person as a
-    case: 37,688 people with the disease, some of whom reported it themselves, and 18,618 people who do not have
-    it but have a parent, brother, sister or child who does. So a figure from it describes that mixed group rather
-    than diagnosed people alone. Set against about 1.4 million other people, each copy of A went with 0.92 times
-    the odds, about 8 % lower odds per copy. A is on about 85 % of chromosomes in the study. Most people carry two
-    copies of A, as you do. In Finland's FinnGen study, which has 5,861 people with a Parkinson's diagnosis on
-    record, the direction was the same, but too weakly to confirm it. Everyone in the study was of European
-    ancestry, so the figure may read differently elsewhere. This is an average difference between large groups and
-    does not say whether you will develop the disease. Rare changes in genes such as LRRK2 and GBA have larger
-    effects, and they are not in this section. Shaking, stiffness or slowness that does not go away is for a
-    doctor to look at.
+    At this spot, in or beside the gene GBF1, you carry two copies of A and none of the G version this study
+    measured. Parkinson's disease slowly affects movement: shaking, stiffness and slowness are its best-known signs.
+    The study counted two kinds of person as a case: 37,688 people with the disease, some of whom reported it
+    themselves, and 18,618 people who do not have it but have a parent, brother, sister or child who does. So a
+    figure from it describes that mixed group rather than diagnosed people alone. Set against about 1.4 million
+    other people, each copy of G went with 1.09 times the odds, about 9 % higher odds per copy. G is on about 15 %
+    of chromosomes in the study, and you carry none of it. Most people carry two copies of A, as you do. In FinnGen,
+    a Finnish research project that links the DNA of about half a million volunteers to their health records and has
+    5,861 people with a Parkinson's diagnosis on record, the direction was the same, but too weakly to confirm it.
+    Everyone in the study was of European ancestry, so the figure may read differently elsewhere. This is an average
+    difference between large groups and does not say whether you will develop the disease. Rare changes in genes
+    such as LRRK2 and GBA have larger effects, and they are not in this section. Shaking, stiffness or slowness that
+    does not go away is for a doctor to look at.
 - genotype: A/G
   state: neutral
-  phenotype: 'Lower Parkinson''s odds: 1 A (0.92×/copy)'
+  phenotype: 'Higher Parkinson''s odds: 1 G (1.09×/copy)'
   conclusion: >-
     At this spot, in or beside the gene GBF1, you carry one copy of A and one of G. Parkinson's disease slowly
     affects movement: shaking, stiffness and slowness are its best-known signs. The study counted two kinds of
-    person as a case: 37,688 people with the disease, some of whom reported it themselves, and 18,618 people who
-    do not have it but have a parent, brother, sister or child who does. So a figure from it describes that mixed
-    group rather than diagnosed people alone. Set against about 1.4 million other people, each copy of A went with
-    0.92 times the odds, about 8 % lower odds per copy. A is on about 85 % of chromosomes in the study. Most
-    people carry two copies of A, so one copy is fewer than usual and goes with higher odds than most people have
-    here. In Finland's FinnGen study, which has 5,861 people with a Parkinson's diagnosis on record, the direction
-    was the same, but too weakly to confirm it. Everyone in the study was of European ancestry, so the figure may
-    read differently elsewhere. This is an average difference between large groups and does not say whether you
-    will develop the disease. Rare changes in genes such as LRRK2 and GBA have larger effects, and they are not in
-    this section. Shaking, stiffness or slowness that does not go away is for a doctor to look at.
+    person as a case: 37,688 people with the disease, some of whom reported it themselves, and 18,618 people who do
+    not have it but have a parent, brother, sister or child who does. So a figure from it describes that mixed group
+    rather than diagnosed people alone. Set against about 1.4 million other people, each copy of G went with 1.09
+    times the odds, about 9 % higher odds per copy. G is on about 15 % of chromosomes in the study. Most people
+    carry two copies of A, so one copy of G is less common and goes with higher odds than most people have here. In
+    FinnGen, a Finnish research project that links the DNA of about half a million volunteers to their health
+    records and has 5,861 people with a Parkinson's diagnosis on record, the direction was the same, but too weakly
+    to confirm it. Everyone in the study was of European ancestry, so the figure may read differently elsewhere.
+    This is an average difference between large groups and does not say whether you will develop the disease. Rare
+    changes in genes such as LRRK2 and GBA have larger effects, and they are not in this section. Shaking, stiffness
+    or slowness that does not go away is for a doctor to look at.
 - genotype: G/G
   state: neutral
-  phenotype: 'Parkinson''s: 0 A copies'
+  phenotype: 'Higher Parkinson''s odds: 2 G (1.09×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene GBF1, you carry two copies of G and none of the A version this study
-    measured. Parkinson's disease slowly affects movement: shaking, stiffness and slowness are its best-known
-    signs. The study counted two kinds of person as a case: 37,688 people with the disease, some of whom reported
-    it themselves, and 18,618 people who do not have it but have a parent, brother, sister or child who does. So a
-    figure from it describes that mixed group rather than diagnosed people alone. Set against about 1.4 million
-    other people, each copy of A went with 0.92 times the odds, about 8 % lower odds per copy. A is on about 85 %
-    of chromosomes in the study, and you carry none of it. Most people carry two copies of A, so having none is
-    uncommon and goes with higher odds than most people have here. In Finland's FinnGen study, which has 5,861
-    people with a Parkinson's diagnosis on record, the direction was the same, but too weakly to confirm it.
-    Everyone in the study was of European ancestry, so the figure may read differently elsewhere. This is an
-    average difference between large groups and does not say whether you will develop the disease. Rare changes in
-    genes such as LRRK2 and GBA have larger effects, and they are not in this section. Shaking, stiffness or
-    slowness that does not go away is for a doctor to look at.
+    At this spot, in or beside the gene GBF1, you carry two copies of G. Parkinson's disease slowly affects
+    movement: shaking, stiffness and slowness are its best-known signs. The study counted two kinds of person as a
+    case: 37,688 people with the disease, some of whom reported it themselves, and 18,618 people who do not have it
+    but have a parent, brother, sister or child who does. So a figure from it describes that mixed group rather than
+    diagnosed people alone. Set against about 1.4 million other people, each copy of G went with 1.09 times the
+    odds, about 9 % higher odds per copy. G is on about 15 % of chromosomes in the study. Most people carry two
+    copies of A, so two copies of G are uncommon and go with higher odds than most people have here. In FinnGen, a
+    Finnish research project that links the DNA of about half a million volunteers to their health records and has
+    5,861 people with a Parkinson's diagnosis on record, the direction was the same, but too weakly to confirm it.
+    Everyone in the study was of European ancestry, so the figure may read differently elsewhere. This is an average
+    difference between large groups and does not say whether you will develop the disease. Rare changes in genes
+    such as LRRK2 and GBA have larger effects, and they are not in this section. Shaking, stiffness or slowness that
+    does not go away is for a doctor to look at.
 studies:
 - note: pmid-31701892
   quote: q28

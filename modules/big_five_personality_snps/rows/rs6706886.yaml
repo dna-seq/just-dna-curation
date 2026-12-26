@@ -37,12 +37,14 @@ genotypes:
   conclusion: >-
     At this spot your genome file shows A/A. The two versions here are mirror letters on the two strands of
     DNA and both are common, so which of them the study counted cannot be matched to your file with certainty.
-    This result therefore says nothing about your own personality. For reference only: the less common T
-    version (on about 45 % of chromosomes in people of European ancestry) went with a neuroticism score
-    -0.00856 per copy (on the study's score scale, whose unit the paper does not state) in a study of about
-    1.1 million people. The study counts this spot as new: no earlier personality study had reported it.
-    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and
-    this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    This result therefore says nothing about your own personality. For reference only: in a study of about 1.1
+    million people, each copy of the less common T version (on about 45 % of chromosomes in people of European
+    ancestry) went with a lower neuroticism score than the A version, on average. The study gives the size of
+    that difference on a score scale of its own and does not say what one point of that scale means, so this
+    text gives the direction only. The study counts this spot as new: no earlier personality study had
+    reported it. Personality is shaped far more by upbringing, life experience and chance than by any single
+    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 - genotype: A/T
   state: neutral
   phenotype: "Lower neuroticism: 1 T"
@@ -50,12 +52,12 @@ genotypes:
     At this spot your genome file shows A/T. The two versions here are mirror letters on the two strands of
     DNA, so files can show either letter for the same version. You have one of each, so you carry one copy of
     the version the study counted, whichever way your file is written. In a study of about 1.1 million people,
-    each copy of the T version went with a neuroticism score -0.00856 per copy compared with the A version (on
-    the study's score scale, whose unit the paper does not state). The T version is on about 45 % of
-    chromosomes in people of European ancestry. The study counts this spot as new: no earlier personality
-    study had reported it. Personality is shaped far more by upbringing, life experience and chance than by
-    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
-    psychological assessment.
+    each copy of the T version went with a lower neuroticism score than the A version, on average. The study
+    gives the size of that difference on a score scale of its own and does not say what one point of that
+    scale means, so this text gives the direction only. The T version is on about 45 % of chromosomes in
+    people of European ancestry. The study counts this spot as new: no earlier personality study had reported
+    it. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot,
+    and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
   phenotype: 'Neuroticism: cannot be matched'
@@ -63,12 +65,13 @@ genotypes:
     At this spot your genome file shows T/T. The two versions here are mirror letters on the two strands of
     DNA and both are common, so which of them the study counted cannot be matched to your file with certainty.
     This result therefore says nothing about your own personality. For reference only: in a study of about 1.1
-    million people, each copy of the T version went with a neuroticism score -0.00856 per copy compared with
-    the A version (on the study's score scale, whose unit the paper does not state). The T version is on about
-    45 % of chromosomes in people of European ancestry. The study counts this spot as new: no earlier
-    personality study had reported it. Personality is shaped far more by upbringing, life experience and
-    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
-    diagnosis or a psychological assessment.
+    million people, each copy of the T version went with a lower neuroticism score than the A version, on
+    average. The study gives the size of that difference on a score scale of its own and does not say what one
+    point of that scale means, so this text gives the direction only. The T version is on about 45 % of
+    chromosomes in people of European ancestry. The study counts this spot as new: no earlier personality
+    study had reported it. Personality is shaped far more by upbringing, life experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 flags:
 - token: analysis:EUR-like
   cites:

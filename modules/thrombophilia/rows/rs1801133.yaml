@@ -67,10 +67,10 @@ studies:
   quote: q1
   role: other
   population: >-
-    Meta-analysis of 99 published genetic association studies of MTHFR and VTE
+    Meta-analysis of 99 published genetic association studies of MTHFR and blood clots in the veins
   stat_significance: significant
   study_design: meta_analysis
   analysis_note: "pooled published odds ratios, dominant, recessive and allele models (abstract only)"
   statistical_test: >-
-    Pooled published odds ratios, dominant, recessive and allele models (abstract only)
+    Pooled published odds ratios, dominant, recessive and allele models (read from the paper's summary)
   curator: claude-opus-5-5

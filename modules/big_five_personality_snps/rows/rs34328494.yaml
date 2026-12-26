@@ -32,10 +32,10 @@ genotypes:
     At this spot near the MSRA gene you carry two copies of the C version. In an earlier study of about
     453,000 people, the C version went with lower neuroticism scores than the T version, on average. The study
     reports the direction and how strong the statistical evidence is, not how large the difference is on a
-    personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead
-    variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
-    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    personality scale. The newest and largest study (about 1.1 million people) does not count this spot among
+    its main findings. Personality is shaped far more by upbringing, life experience and chance than by any
+    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 - genotype: C/T
   state: neutral
   phenotype: "Higher neuroticism: 1 T"
@@ -44,9 +44,9 @@ genotypes:
     earlier study of about 453,000 people, each T copy went with higher neuroticism scores than a C copy, on
     average. The study reports the direction and how strong the statistical evidence is, not how large the
     difference is on a personality scale. The newest and largest study (about 1.1 million people) does not
-    list it among its lead variants. Personality is shaped far more by upbringing, life experience and chance
-    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
-    a psychological assessment.
+    count this spot among its main findings. Personality is shaped far more by upbringing, life experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
+    diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
   phenotype: "Higher neuroticism: 2 T"
@@ -54,10 +54,10 @@ genotypes:
     At this spot near the MSRA gene you carry two copies of the T version. In an earlier study of about
     453,000 people, the T version went with higher neuroticism scores than the C version, on average. The
     study reports the direction and how strong the statistical evidence is, not how large the difference is on
-    a personality scale. The newest and largest study (about 1.1 million people) does not list it among its
-    lead variants. Personality is shaped far more by upbringing, life experience and chance than by any single
-    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    a personality scale. The newest and largest study (about 1.1 million people) does not count this spot
+    among its main findings. Personality is shaped far more by upbringing, life experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 studies:
 - note: pmid-29255261
   quote: q148
@@ -83,7 +83,7 @@ studies:
   role: other
   trait: neuroticism
   population: >-
-    270,059 British ancestry individuals, as the seed records it
+    270,059 people of British ancestry, as the GWAS Catalog, a public list of such studies, records it
   ancestry:
   - EUR
   study_design: gwas
@@ -98,6 +98,5 @@ studies:
     odds ratio and holds a beta, which the GWAS Catalog read the same way
   analysis_note: "genome-wide association scan in the UK Biobank; Supplementary Table 3, the line where this variant is its own lead, the other letter being C"
   statistical_test: >-
-    Genome-wide association scan in the UK Biobank, the line where this variant is its own lead, the other letter
-    being C
+    A scan of the whole genome in the UK Biobank; the other letter is C
   curator: claude-opus-5

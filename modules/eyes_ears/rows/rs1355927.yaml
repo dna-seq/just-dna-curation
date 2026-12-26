@@ -19,7 +19,7 @@ effect:
   effect_size: 0.09
   effect_measure: beta
   effect_unit: >-
-    the paper's "Beta" for the effect allele (scale not stated)
+    on a scale the paper does not explain, for the effect allele
   effect_model: unknown
   direction: higher
   weight_scale: none
@@ -82,7 +82,7 @@ studies:
   effect_size: 0.09
   effect_measure: beta
   effect_unit: >-
-    the paper's "Beta" for the effect allele (scale not stated)
+    on a scale the paper does not explain, for the effect allele
   study_design: gwas_meta_analysis
   analysis_note: "per-biobank GWAS, fixed-effect inverse-variance meta-analysis; Table 1"
   statistical_test: >-

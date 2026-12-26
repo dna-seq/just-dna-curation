@@ -1,4 +1,4 @@
-# Bones, joints and pain, version 0.1.2
+# Bones, joints and pain, version 0.1.4
 
 A module about painful joints, long-lasting back pain, migraine, a squeezed nerve at the wrist, broken bones and
 fingers that curl into the palm. Each row says which version of a DNA spot went, on average, with higher or
@@ -23,12 +23,13 @@ Each entry says what the condition is, which study the rows come from, and the m
 section per entry.
 
 - **Osteoarthritis in any joint: joint wear that brings pain and stiffness:** This section is about the common form of joint disease, in which the smooth cartilage covering the
-  ends of the bones wears away and the joint becomes stiff and painful. The rows come from a study of about a
-  million people across five ancestry groups, in which roughly 100,000 had osteoarthritis somewhere in the body.
+  ends of the bones wears away and the joint becomes stiff and painful. The rows come from a study that
+  pooled 87 datasets of several ancestry groups: up to 489,975 people with osteoarthritis at any joint and 1,472,094
+  without. Each result gives the count for its own spot.
   Because that count pools every joint, a spot here may act at one joint and not at another.
-- **Osteoarthritis of the hip: joint wear that brings pain and stiffness:** This section is about osteoarthritis counted only at the hip, in the study of about a million people described under osteoarthritis in any joint. Hip osteoarthritis
+- **Osteoarthritis of the hip: joint wear that brings pain and stiffness:** This section is about osteoarthritis counted only at the hip, in the same pooled study that is described under osteoarthritis in any joint. Hip osteoarthritis
   is the kind most often ending in a joint replacement.
-- **Osteoarthritis of the knee: joint wear that brings pain and stiffness:** This section is about osteoarthritis counted only at the knee, in the study of about a million people described under osteoarthritis in any joint. Carrying extra
+- **Osteoarthritis of the knee: joint wear that brings pain and stiffness:** This section is about osteoarthritis counted only at the knee, in the same pooled study that is described under osteoarthritis in any joint. Carrying extra
   weight raises the risk at the knee more than at any other joint, and far more than a spot in this section does.
 - **Long-lasting back pain:** This section is about back pain that has lasted three months or more. The rows come from a study of 553,601
   United States veterans, almost all of them men, of whom 294,723 had such pain. Back pain has many causes, most of them
@@ -39,8 +40,8 @@ section per entry.
   hand work, pregnancy, diabetes and thyroid disease all raise the risk, and a doctor assesses numbness that persists.
 - **Migraine headaches:** This section is about recurring headaches, often on one side and often with sickness or a dislike of light.
   Some people see flickering lights or blind spots first, which is called aura. The rows come from a study of
-  873,341 people of European ancestry, of whom 102,084 had migraine. Fourteen rows say that the spot acts in one
-  subtype rather than the other; the rest make no distinction.
+  873,341 people of European ancestry, of whom 102,084 had migraine. The results here are for migraine of
+  any kind and do not say whether a spot acts in the kind with aura or the kind without.
 - **Breaking a bone:** This section is about any bone broken at any site, as the records of a large volunteer study hold it. The rows
   come from a study of the UK Biobank in which 53,184 people had broken a bone and 373,661 had not, and each
   spot was then tested again in a separate cohort. The study also measured bone density, which this module does
@@ -84,6 +85,13 @@ section per entry.
   who did not, all of European ancestry. Age, being male, diabetes, smoking and heavy drinking all bear on it,
   and a hand surgeon assesses a finger that no longer straightens.
 
+## How to read the evidence letter
+
+- **Tiers.** The letter says how well a spot's link to the condition is supported, never how large its effect is. **S**: it
+  doubles the odds or more, and was found again in a separate group of people; one spot here has it.
+  **A**: found in a large study and found again in a separate group of people. **B**: found in one large study. Either a
+  second group of people was asked and did not confirm it, or nobody has asked one yet; the text of each result says which.
+
 ## How heritable is it
 
 One row per report section. **Genes overall** (twin or family studies) says how much of the differences between
@@ -113,6 +121,23 @@ The hip and knee figures come from one twin study of 992 women whose joints were
 estimates of everything inherited, not the share these spots explain, and the two kinds of figure are not
 comparable with each other.
 
+## What changed in 0.1.4
+
+- **Two sentences about the studies were wrong and are corrected.** The osteoarthritis study had up to 489,975 people with
+  the condition, and not roughly 100,000. The section on migraine said that
+  fourteen rows tell migraine with aura from migraine without; none of them does.
+- The study details of 14 frailty rows say that the same result is counted in health problems, out of 49.
+- The module says that each condition is read from a large study, and no longer from the largest one.
+- No spot was added or removed, and no figure, direction or headline changed.
+
+## What changed in 0.1.3
+
+- **The study details of 30 rows say how the study was done in plain words.** The grip rows say that 22 groups of
+  people were pooled, each weighted by how precise its own estimate was. The frailty rows say how uncertain their
+  second figure is. The row near the FGFRL1 gene names no computer program.
+- Two osteoarthritis spots, rs429358 and rs13107325, are marked as also carried by the kidney module.
+- No spot was added or removed, and no figure, direction or headline changed.
+
 ## What changed in 0.1.2
 
 - **Thirty-one results that your file cannot settle are no longer marked as raising or lowering anything.** The two letters at
@@ -122,6 +147,7 @@ comparable with each other.
 - The texts on pain in several places now say how large an effect is in plainer words: about a twentieth of a painful place per
   copy for the largest one.
 - The study details for one hip fracture spot, rs4142680, now say that three biobanks could read it.
+- The headline of one spot, rs10888692, now says that its figure is per copy.
 - No spot was added or removed, and no study's figure changed.
 
 ## What changed in 0.1.1
@@ -148,26 +174,27 @@ The first release: 765 spots in fourteen sections.
 
 - **One independent signal, one row.** Each lead variant the source paper calls independent is a row. A variant
   reported only as correlated with a lead is not a row.
-- **Tiers.** Tier A is a lead that replicated: in the paper's own independent replication sample, or genome-wide
+- **Which rows hold which letter.** Tier A is a lead that replicated: in the paper's own independent replication sample, or genome-wide
   significant in a later study of the same condition whose sample does not overlap the source's, with the same
   allele and the same direction. Tier B is a lead significant in the source study alone. Tier C is not released.
   Tier D is contradicted by a larger study of the same condition and ancestry. Tier S asks for an effect at
   least twice the baseline odds together with a replication, and one row reaches it: a Dupuytren's disease spot
   whose odds ratio is 2.04 per copy. A second Dupuytren's spot has the larger effect, 2.59, and stays at tier B
-  because it did not replicate. Outside that condition the largest effect is 1.24.
+  because it did not replicate. Outside that condition the largest effect
+  is a trigger finger spot, rs10203066: 0.75 times the odds per copy, or 1.33 times for the other version.
 - **Migraine replication.** The source study ran no replication of its own, so each of its 123 leads was looked
   up in a later study of more than 433,000 United States veterans whose participants did not contribute to the
   source. That study prints a p-value without an allele for most variants, so the direction could be confirmed
-  for three leads only, and those three are the module's only tier A migraine rows. The other 116 rows say what
-  the veterans study found and that the direction there could not be checked.
-- **Effect alleles are not re-oriented.** The effect allele is exactly the one the source paper prints, which is
-  sometimes the commoner version and sometimes the rarer one. The row says which, with the frequency the source
+  for three leads only, and those three are the module's only tier A migraine rows. Where a study line for the
+  veterans study is given on another row, it says what that study found and that the direction there could not be checked.
+- **Effect alleles are not re-oriented.** The effect allele is exactly the one the source paper prints, except that a spot
+  whose counted version is on 88 % or more of chromosomes counts the rarer version, with the figure turned round. The row says which, with the frequency the source
   itself reports. Re-orienting by a European frequency from Ensembl would fill a value from the same source that
   later checks it.
 - **Insertions and deletions are keyed on their position, not an rs number.** Eighteen rows name the
   chromosome, the position and both spellings instead. At several of those places the public databases file one
   rs number under two or three different events, so the position is the only name that says which event the row
-  is about.
+  is about. One more row, a single-letter change at chromosome 9, position 137,357,006, is keyed on its position too.
 - **Flags** mark a spot that leads another of this module's conditions, a spot already carried by another
   just-dna module, an A/T or C/G pair at a frequency too close to half for the strand to be certain, a study
   whose own test finds the effect differs between its cohorts, and the migraine subtype findings.

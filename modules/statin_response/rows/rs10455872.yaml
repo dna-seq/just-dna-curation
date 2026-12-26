@@ -14,25 +14,27 @@ tier:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'LDL fall: 5.9% smaller per copy'
+  phenotype: 'Cholesterol fall: 5.9% smaller per copy'
   conclusion: >-
-    You carry two copies of the G version at rs10455872, which marks high lipoprotein(a), a cholesterol-carrying particle
-    set mostly by genes. The usual LDL blood test also counts the cholesterol in these particles, which statins do not lower,
-    so the measured LDL fall looks smaller: in one large study about 5.9% smaller per copy. This is a research finding: no
-    guideline uses it, and the size is small next to the dose and the statin chosen. A lipoprotein(a) blood test measures
-    it directly.
+    You carry two copies of the G version at rs10455872, which marks high lipoprotein(a), a
+    cholesterol-carrying particle set mostly by genes. The usual blood test for LDL cholesterol (the "bad"
+    cholesterol that statins lower) also counts the cholesterol in these particles, which statins do not
+    lower, so the measured LDL fall looks smaller: in one large study about 5.9% smaller per copy. This is a
+    research finding: no guideline uses it, and the size is small next to the dose and the statin chosen. A
+    lipoprotein(a) blood test measures it directly.
 - genotype: A/G
   state: neutral
-  phenotype: 'LDL fall: 5.9% smaller per copy'
+  phenotype: 'Cholesterol fall: 5.9% smaller per copy'
   conclusion: >-
-    You carry one copy of the G version at rs10455872, which marks high lipoprotein(a), a cholesterol-carrying particle set
-    mostly by genes. The usual LDL blood test also counts the cholesterol in these particles, which statins do not lower,
-    so the measured LDL fall looks smaller: in one large study about 5.9% smaller per copy. This is a research finding: no
-    guideline uses it, and the size is small next to the dose and the statin chosen. A lipoprotein(a) blood test measures
-    it directly.
+    You carry one copy of the G version at rs10455872, which marks high lipoprotein(a), a cholesterol-carrying
+    particle set mostly by genes. The usual blood test for LDL cholesterol (the "bad" cholesterol that statins
+    lower) also counts the cholesterol in these particles, which statins do not lower, so the measured LDL
+    fall looks smaller: in one large study about 5.9% smaller per copy. This is a research finding: no
+    guideline uses it, and the size is small next to the dose and the statin chosen. A lipoprotein(a) blood
+    test measures it directly.
 - genotype: A/A
   state: neutral
-  phenotype: 'LDL fall: usual at this spot'
+  phenotype: 'Cholesterol fall: usual at this spot'
   conclusion: >-
     Your result at rs10455872 is A/A: no copy of the version that marks high lipoprotein(a) at this site. Other sites also
     set lipoprotein(a); a blood test measures it directly.

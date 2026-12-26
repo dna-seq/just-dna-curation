@@ -19,6 +19,8 @@ from pathlib import Path
 from .check import Finding, Kind, module_names
 
 GRADES = Path("index") / "prs_grades.csv"
+DECLARED = "low_scores.csv"   # beside vocab.yaml: scores the person asked for although they are graded Low (D46)
+RESEARCH_ONLY = "research_only"
 USED = frozenset({"High", "Normal", "Moderate"})
 MOST_VARIANTS = 100_000   # the lead's reading of "hundreds of thousands" (D45)
 
@@ -40,14 +42,14 @@ def same_trait(trait: str, tested_on: str) -> bool:
             or bool(_words(trait) & _words(tested_on)))
 
 
-def fault(score: str, grades: dict[str, dict[str, str]]) -> str | None:
-    """Why this score may not be in a module, or None."""
+def fault(score: str, grades: dict[str, dict[str, str]], low_declared: bool = False) -> str | None:
+    """Why this score may not be in a module, or None. `low_declared` waives the grade Low and nothing else."""
     known = grades.get(score)
     if known is None:
         return "just-prs's catalogue does not hold this score"
     if known["excluded"] == "yes":
         return "just-prs excludes this score as unreliable"
-    if known["grade"] not in USED:
+    if known["grade"] not in USED and not (low_declared and known["grade"] == "Low"):
         return f"just-prs grades this score {known['grade']}"
     if not known["n_variants"].isdigit():
         return "how many variants this score reads is not known"
@@ -88,12 +90,25 @@ def score_findings(root: Path, modules: list[str] | None) -> list[Finding]:
                 out.append(Finding(Kind.RULE, name, path, f"line {number}", f"{len(cells)} fields where the header has "
                                    f"{len(header)}: a cell with a comma in it needs quotes"))
         ids = [str(dict(zip(header, r)).get("pgs_id") or "") for _, r in lines]
+        tiers = {i: dict(zip(header, r)).get("research_tier") or "" for i, (_, r) in zip(ids, lines, strict=True)}
+        declared: dict[str, str] = {}
+        if (folder / DECLARED).is_file():
+            with (folder / DECLARED).open(encoding="utf-8", newline="") as fh:
+                declared = {r["pgs_id"]: (r["reason"] or "").strip() for r in csv.DictReader(fh)}
+            for score in sorted(set(declared) - set(ids)):
+                out.append(Finding(Kind.STALE_DECLARATION, name, folder / DECLARED, score, "declared, and not in spec/pgs.csv"))
         if not grades:
             out.append(Finding(Kind.NO_REFERENCE, name, path, "pgs_id",
                                f"{GRADES} is missing or empty, so {len(ids)} score(s) were not checked: unknown"))
             continue
         for score in ids:
             out.append(Finding(Kind.ROW, name, path, score))
-            if why := fault(score, grades):
+            if why := fault(score, grades, low_declared=bool(declared.get(score))):
                 out.append(Finding(Kind.RULE, name, path, score, why))
+            elif fault(score, grades):   # Low, and declared
+                if tiers[score] != RESEARCH_ONLY:
+                    out.append(Finding(Kind.RULE, name, path, score, f"graded Low and declared in {DECLARED}, so its "
+                                       f"research_tier must be {RESEARCH_ONLY}, not {tiers[score]!r}"))
+                else:
+                    out.append(Finding(Kind.UNVERIFIED, name, path, score, f"graded Low, carried as declared: {declared[score]}"))
     return out

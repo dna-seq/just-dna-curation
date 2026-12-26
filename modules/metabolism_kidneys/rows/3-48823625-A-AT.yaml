@@ -1,0 +1,136 @@
+gene: PRKAR2A
+group: kidney_stone_lead
+trait: kidney_stones
+verdict: added
+verdict_reason: >-
+  The lead of a new region of Hao 2023, Table 1 (pmid-37980427#q27): the table prints A as the effect allele
+  against AT (pmid-37980427#q51), frequency 0.943, odds ratio 1.3 with an interval of 1.22–1.39, probability
+  2.67e-15, at 3:48861058 on GRCh37 (pmid-37980427#q11, pmid-37980427#q12), which is where Ensembl's GRCh37 record
+  puts this rs number (one base on, at the first letter of the run). The paper names logistic regression and no
+  dosage model (pmid-37980427#q10), so the texts attach the figure to the version and never to a count of copies.
+  A case is a record of a stone of the kidney or ureter; UK Biobank's field mixes hospital, primary care and death
+  records with the person's own report (pmid-37980427#q6, pmid-37980427#q7), which the reader's text says. The
+  Japanese lookup did not support this region: its best variant there is rs3895736 at 2.09e-1, which does not pass
+  the paper's 0.05/28 (pmid-37980427#q16, pmid-37980427#q52), so the pilot left the row out and it is written now
+  as a lead of the pooled scan alone; a missed threshold in a lookup is no contradiction. The Michigan lookup
+  holds no result for this lead: Supplementary Data 5 prints a dash in both columns (pmid-37980427#q58), and the
+  paper says 27 of the 28 leads were available there (pmid-37980427#q17). Tier B: genome-wide significant in the
+  pooled scan only. GRCh38 reads A at 3:48823625 and then nine T (Ensembl's sequence, 2026-12-25), so the
+  nine-letter version is the reference and a file shows the tenth T as A>AT at that position, the leftmost
+  spelling. Ensembl's record of this rs number also holds an eight-letter version, so the row is named on its
+  position. The short version is at 0.980 in 1000 Genomes Europeans, 0.988 in gnomAD's non-Finnish Europeans and
+  0.928 in its Finns (Ensembl), which fits the table's 0.943 for a British and Finnish mix, so the table's A is
+  the short version and not the gain. The short version is at 0.928 in gnomAD's Finns against 0.988 in its
+  non-Finnish Europeans (Ensembl), which the reader's text says. No weight. Gene: PRKAR2A, the nearby
+  protein-coding gene as the table names it, a label and never a claim about cause.
+tier:
+  value: B
+  cites:
+  - pmid-37980427#q27
+  - pmid-37980427#q58
+  - pmid-37980427#q17
+effect:
+  effect_allele: A
+  effect_size: 1.3
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio for the nine-letter version (A) against the ten-letter version (AT), with a 95 per cent confidence
+    interval of 1.22–1.39; the dosage model is not stated
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-37980427#q27
+  - pmid-37980427#q51
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Kidney stones: shorter version (1.3× odds)'
+  conclusion: >-
+    At this spot, in or beside the gene PRKAR2A, there is a run of the letter T that is nine letters long in most
+    people and ten in some. Here you carry two copies of the nine-letter version. Kidney stones are hard lumps of
+    minerals, mostly calcium salts, that form in the kidney; one that lodges in the tube to the bladder can cause
+    severe pain. The study pooled two large collections, UK Biobank and Finland's FinnGen: 17,969 people with a
+    stone in the kidney or that tube on record, set against about 700,000 people without one. In the British
+    collection a record could be a hospital, family doctor or death record, or the person's own report. In the
+    pooled result, the nine-letter version went with 1.3 times the odds of a stone compared with the ten-letter
+    version, about 30 % higher odds. The study does not state how two copies compare with one. The nine-letter
+    version is on about 94 % of chromosomes in the study. It is less common in Finland than in the rest of Europe,
+    so that figure describes the study's mix of British and Finnish people. Most people carry two copies of the
+    nine-letter version, as you do. This spot is missing from the results of a hospital system in Michigan, in the
+    United States, where the study looked its other new finds up, so nobody has looked at it a second time. A
+    Japanese study showed no clear signal in this stretch of DNA either, so this find is less sure than most in
+    this section. Everyone in the pooled study was of European ancestry, so the figure may read differently
+    elsewhere. This is an average difference between large groups: it does not say whether you will get a stone.
+    Things outside DNA matter too; the authors name dehydration, a salty diet and obesity. This is not a
+    diagnosis.
+- genotype: A/AT
+  state: neutral
+  phenotype: 'Kidney stones: shorter version (1.3× odds)'
+  conclusion: >-
+    At this spot, in or beside the gene PRKAR2A, there is a run of the letter T that is nine letters long in most
+    people and ten in some. Here you carry one copy of the nine-letter version and one of the ten-letter version.
+    Kidney stones are hard lumps of minerals, mostly calcium salts, that form in the kidney; one that lodges in
+    the tube to the bladder can cause severe pain. The study pooled two large collections, UK Biobank and
+    Finland's FinnGen: 17,969 people with a stone in the kidney or that tube on record, set against about 700,000
+    people without one. In the British collection a record could be a hospital, family doctor or death record, or
+    the person's own report. In the pooled result, the nine-letter version went with 1.3 times the odds of a stone
+    compared with the ten-letter version, about 30 % higher odds. The study does not state how two copies compare
+    with one. The nine-letter version is on about 94 % of chromosomes in the study. It is less common in Finland
+    than in the rest of Europe, so that figure describes the study's mix of British and Finnish people. Most
+    people carry two copies of the nine-letter version, so one copy is fewer than usual. This spot is missing from
+    the results of a hospital system in Michigan, in the United States, where the study looked its other new finds
+    up, so nobody has looked at it a second time. A Japanese study showed no clear signal in this stretch of DNA
+    either, so this find is less sure than most in this section. Everyone in the pooled study was of European
+    ancestry, so the figure may read differently elsewhere. This is an average difference between large groups: it
+    does not say whether you will get a stone. Things outside DNA matter too; the authors name dehydration, a
+    salty diet and obesity. This is not a diagnosis.
+- genotype: AT/AT
+  state: neutral
+  phenotype: 'Kidney stones: 0 shorter copies'
+  conclusion: >-
+    At this spot, in or beside the gene PRKAR2A, there is a run of the letter T that is nine letters long in most
+    people and ten in some. Here you carry two copies of the ten-letter version and none of the nine-letter
+    version, the one this study gives a figure for. Kidney stones are hard lumps of minerals, mostly calcium
+    salts, that form in the kidney; one that lodges in the tube to the bladder can cause severe pain. The study
+    pooled two large collections, UK Biobank and Finland's FinnGen: 17,969 people with a stone in the kidney or
+    that tube on record, set against about 700,000 people without one. In the British collection a record could be
+    a hospital, family doctor or death record, or the person's own report. In the pooled result, the nine-letter
+    version went with 1.3 times the odds of a stone compared with the ten-letter version, about 30 % higher odds.
+    The study does not state how two copies compare with one. The nine-letter version is on about 94 % of
+    chromosomes in the study, and you carry none of it. It is less common in Finland than in the rest of Europe,
+    so that figure describes the study's mix of British and Finnish people. Most people carry two copies of the
+    nine-letter version, so having none is uncommon. This spot is missing from the results of a hospital system in
+    Michigan, in the United States, where the study looked its other new finds up, so nobody has looked at it a
+    second time. A Japanese study showed no clear signal in this stretch of DNA either, so this find is less sure
+    than most in this section. Everyone in the pooled study was of European ancestry, so the figure may read
+    differently elsewhere. This is an average difference between large groups: it does not say whether you will
+    get a stone. Things outside DNA matter too; the authors name dehydration, a salty diet and obesity. This is
+    not a diagnosis.
+studies:
+- note: pmid-37980427
+  quote: q27
+  role: anchor
+  trait: kidney_stones
+  population: >-
+    17,969 people with a stone of the kidney or ureter on record and 702,230 people without one, from UK Biobank
+    and FinnGen, all of European ancestry
+  ancestry:
+  - EUR
+  study_design: gwas_meta_analysis
+  p_value: '2.67e-15'
+  p_value_num: 2.67e-15
+  stat_significance: significant
+  sample_size: 720199
+  sample_unit: individuals
+  n_cases: 17969
+  effect_allele: A
+  effect_size: 1.3
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio for the nine-letter version (A) against the ten-letter version (AT); the dosage model is not stated
+  ci: 1.22–1.39
+  analysis_note: "fixed-effect inverse-variance-weighted meta-analysis (METAL, genomic control) of UK Biobank (logistic regression, PLINK) and FinnGen freeze 8; Table 1; the sample size is the analysis's whole, not this variant's own"
+  statistical_test: >-
+    Results from two large collections of people pooled, each weighted by how precise its own estimate was
+  curator: claude-fable-5-2

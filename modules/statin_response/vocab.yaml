@@ -35,7 +35,7 @@ flags:
   - "also_in:"
 
 heritability:   # how heritable each reported trait is (scout, 2026-12-19, Anton: "If it is low heritable the user must know"); muscle symptoms and statin blood levels: none found, unknown
-  - {trait: "LDL lowering on a statin", kind: "family", value: "0.117", cites: ["pmid-30354326#q1"], groups: [statin_ldl], short: "Cholesterol drop on a statin, families", note: "first-degree relatives who both took a statin; uncertain (standard error 0.086, not significant)"}
+  - {trait: "LDL lowering on a statin", kind: "family", value: "0.117", cites: ["pmid-30354326#q1"], groups: [statin_ldl], short: "Cholesterol drop on a statin, families", note: "from first-degree relatives who both took a statin; the estimate is uncertain, and the study could not rule out that the true share is zero"}
 heritability_unknown:   # groups with no figure, and why (scout)
   statin_muscle: "nobody has measured how much of muscle aching on a statin is inherited. The trials large enough to do it did not include twins or families, and the one gene version this section reports was found by comparing people who ached with people who did not, which says nothing about the share for a population"
   statin_exposure: "nobody has measured how much of the statin level in the blood is inherited. The studies that measured those levels dosed unrelated volunteers, which cannot separate what is inherited from what is not"

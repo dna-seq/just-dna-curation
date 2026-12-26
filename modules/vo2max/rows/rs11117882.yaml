@@ -26,39 +26,41 @@ genotypes:
   state: neutral
   phenotype: 'Fitness: 0 A copies'
   conclusion: >-
-    At this spot near the GPATCH2 gene you carry two copies of the G version. In a study of 69,416 UK Biobank
-    participants of European ancestry who did a cycling test, each copy of the A version went with slightly
-    higher fitness (+0.087 per A copy, in ml of oxygen per minute per kg of fat-free mass); the average was
-    about 43 in men and 40 in women. The A version is on about 77 % of chromosomes in that study. This is weak
-    evidence: the spot was first found through resting heart rate, its link with fitness did not pass the
-    strict bar for a genetic finding, and it was picked in the same people who gave the number, so the number
-    is probably too high. All 160 spots together explained about 1 % of the differences in fitness between
-    people in a second study: training, age and body composition matter far more.
+    At this spot near the GPATCH2 gene you carry two copies of the G version. In the UK Biobank, which
+    recruited ordinary adults aged 40 to 69 across the UK, 69,416 people of European ancestry did a cycling
+    test. Each copy of the A version went with higher fitness (+0.087 per A copy, in ml of oxygen per minute
+    per kg of fat-free mass, which is body weight without its fat); the average was about 43 in men and 40 in
+    women. The A version is on about 77 % of chromosomes in that study. This is weak evidence: the spot was
+    first found through resting heart rate, its link with fitness did not pass the strict bar for a genetic
+    finding, and it was picked in the same people who gave the number, so the number is probably too high. All
+    160 spots together explained about 1 % of the differences in fitness between people in a second study:
+    training, age and body composition matter far more.
 - genotype: A/G
   state: neutral
   phenotype: 'Higher fitness: 1 A'
   conclusion: >-
-    At this spot near the GPATCH2 gene you carry one copy of the A version and one of the G version. In a
-    study of 69,416 UK Biobank participants of European ancestry who did a cycling test, each copy of the A
-    version went with slightly higher fitness (+0.087 per A copy, in ml of oxygen per minute per kg of
-    fat-free mass); the average was about 43 in men and 40 in women. The A version is on about 77 % of
-    chromosomes in that study. This is weak evidence: the spot was first found through resting heart rate, its
-    link with fitness did not pass the strict bar for a genetic finding, and it was picked in the same people
-    who gave the number, so the number is probably too high. All 160 spots together explained about 1 % of the
-    differences in fitness between people in a second study: training, age and body composition matter far
-    more.
-- genotype: A/A
-  state: neutral
-  phenotype: 'Higher fitness: 2 A'
-  conclusion: >-
-    At this spot near the GPATCH2 gene you carry two copies of the A version. In a study of 69,416 UK Biobank
-    participants of European ancestry who did a cycling test, each copy of the A version went with slightly
-    higher fitness (+0.087 per A copy, in ml of oxygen per minute per kg of fat-free mass); the average was
-    about 43 in men and 40 in women. The A version is on about 77 % of chromosomes in that study. This is weak
+    At this spot near the GPATCH2 gene you carry one copy of the A version and one of the G version. In the UK
+    Biobank, which recruited ordinary adults aged 40 to 69 across the UK, 69,416 people of European ancestry
+    did a cycling test. Each copy of the A version went with higher fitness (+0.087 per A copy, in ml of
+    oxygen per minute per kg of fat-free mass, which is body weight without its fat); the average was about 43
+    in men and 40 in women. The A version is on about 77 % of chromosomes in that study. This is weak
     evidence: the spot was first found through resting heart rate, its link with fitness did not pass the
     strict bar for a genetic finding, and it was picked in the same people who gave the number, so the number
     is probably too high. All 160 spots together explained about 1 % of the differences in fitness between
     people in a second study: training, age and body composition matter far more.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Higher fitness: 2 A'
+  conclusion: >-
+    At this spot near the GPATCH2 gene you carry two copies of the A version. In the UK Biobank, which
+    recruited ordinary adults aged 40 to 69 across the UK, 69,416 people of European ancestry did a cycling
+    test. Each copy of the A version went with higher fitness (+0.087 per A copy, in ml of oxygen per minute
+    per kg of fat-free mass, which is body weight without its fat); the average was about 43 in men and 40 in
+    women. The A version is on about 77 % of chromosomes in that study. This is weak evidence: the spot was
+    first found through resting heart rate, its link with fitness did not pass the strict bar for a genetic
+    finding, and it was picked in the same people who gave the number, so the number is probably too high. All
+    160 spots together explained about 1 % of the differences in fitness between people in a second study:
+    training, age and body composition matter far more.
 flags:
 - token: weak_evidence
 - token: selection_on_same_data
@@ -70,7 +72,8 @@ studies:
   role: anchor
   trait: fitness
   population: >-
-    Cai 2023, UK Biobank cycle test: 69,416 participants of European ancestry
+    Cai 2023, UK Biobank cycle test: 69,416 participants of European ancestry, recruited from the general
+    population at ages 40 to 69
   ancestry:
   - EUR
   p_value: '0.038'

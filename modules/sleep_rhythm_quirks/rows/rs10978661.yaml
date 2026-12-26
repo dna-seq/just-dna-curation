@@ -4,21 +4,25 @@ group: beat_synchronization_lead
 trait: beat_synchronization
 verdict: added
 verdict_reason: >-
-  Not in any earlier version: a sentinel SNP of Niarchou 2022's GWAS of beat synchronization in 23andMe (Supplementary Table
-  2, pmid-35710621#q27; OR 0.94 for A1 T, P 7.74e-09; A1 is the effect allele, pmid-35710621#q4, pmid-35710621#q28; cases
-  answered yes, pmid-35710621#q6), added by the module's build (REQUIREMENTS, seed list). The paper had no replication GWAS
-  (pmid-35710621#q8): tier B, no weight (scale none).
+  Not in any earlier version: a sentinel SNP of Niarchou 2022's GWAS of beat synchronization in 23andMe
+  (Supplementary Table 2, pmid-35710621#q27; OR 0.94 for A1 T, P 7.74e-09; A1 is the effect allele,
+  pmid-35710621#q4, pmid-35710621#q28; cases answered yes, pmid-35710621#q6), added by the module's build
+  (REQUIREMENTS, seed list). The paper had no replication GWAS (pmid-35710621#q8): tier B, no weight (scale none).
+  The row counts C, the less common version, where the study counts T: T is on about 89 % of European chromosomes in
+  the 1000 Genomes (Ensembl), so a row counting T gave nearly everyone its headline (review of 1.0.14, 2026-12-25).
+  The size is the study's turned over, 1/0.94 = 1.06.
 tier:
   value: B
   cites:
   - pmid-35710621#q27
 effect:
-  effect_allele: T
-  effect_size: 0.94
+  effect_allele: C
+  effect_size: 1.06
   effect_measure: OR
   effect_unit: "odds ratio per copy of the effect allele"
   effect_model: per_allele
-  direction: lower
+  direction: higher
+  oriented_from: T
   weight_scale: none
   cites:
   - pmid-35710621#q27
@@ -26,32 +30,36 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Keeping time: 0 T copies"
+  phenotype: "Keeping time: 2 C (1.06× odds/copy)"
   conclusion: >-
-    At this spot near the ZNF462 gene you carry two copies of the C version. In a study of about 607,000 people,
-    each copy of the C version went with higher odds of answering yes to "Can you clap in time with a
-    musical beat?" than the T version: about 6 % per copy. The less common of the two is on about 12 % of
-    chromosomes in the study's participants (the table does not say which). A single DNA spot like this says very
-    little about any one person's sense of rhythm, and this result says nothing useful about you on its own.
+    At this spot near the ZNF462 gene you carry two copies of the C version. In a study of about 607,000
+    people, each copy of the C version went with higher odds of answering yes to "Can you clap in time with a
+    musical beat?" than the T version: about 6 % per copy. The C version is the less common one (on about 12 %
+    of chromosomes in the study's participants; which of the two it is comes from public records of European
+    genomes). Most people carry two copies of T, so two copies of C are uncommon. A single DNA spot like this
+    says very little about any one person's sense of rhythm, and this result says nothing useful about you on
+    its own.
 - genotype: C/T
   state: neutral
-  phenotype: "Keeping time: 1 T (0.94× odds/copy)"
+  phenotype: "Keeping time: 1 C (1.06× odds/copy)"
   conclusion: >-
-    At this spot near the ZNF462 gene you carry one copy of the C version and one of the T version. In a study of
-    about 607,000 people, each copy of the C version went with higher odds of answering yes to "Can you
-    clap in time with a musical beat?" than the T version: about 6 % per copy. The less common of the two is on
-    about 12 % of chromosomes in the study's participants (the table does not say which). A single DNA spot like
-    this says very little about any one person's sense of rhythm, and this result says nothing useful about you on
-    its own.
+    At this spot near the ZNF462 gene you carry one copy of the C version and one of the T version. In a study
+    of about 607,000 people, each copy of the C version went with higher odds of answering yes to "Can you
+    clap in time with a musical beat?" than the T version: about 6 % per copy. The C version is the less
+    common one (on about 12 % of chromosomes in the study's participants; which of the two it is comes from
+    public records of European genomes). Most people carry two copies of T, so one copy of C is less common. A
+    single DNA spot like this says very little about any one person's sense of rhythm, and this result says
+    nothing useful about you on its own.
 - genotype: T/T
   state: neutral
-  phenotype: "Keeping time: 2 T (0.94× odds/copy)"
+  phenotype: "Keeping time: 0 C copies"
   conclusion: >-
-    At this spot near the ZNF462 gene you carry two copies of the T version. In a study of about 607,000 people,
-    each copy of the C version went with higher odds of answering yes to "Can you clap in time with a
-    musical beat?" than the T version: about 6 % per copy. The less common of the two is on about 12 % of
-    chromosomes in the study's participants (the table does not say which). A single DNA spot like this says very
-    little about any one person's sense of rhythm, and this result says nothing useful about you on its own.
+    At this spot near the ZNF462 gene you carry two copies of the T version. In a study of about 607,000
+    people, each copy of the C version went with higher odds of answering yes to "Can you clap in time with a
+    musical beat?" than the T version: about 6 % per copy. The C version is the less common one (on about 12 %
+    of chromosomes in the study's participants; which of the two it is comes from public records of European
+    genomes). Most people carry two copies of T, as you do. A single DNA spot like this says very little about
+    any one person's sense of rhythm, and this result says nothing useful about you on its own.
 studies:
 - note: pmid-35710621
   quote: q27

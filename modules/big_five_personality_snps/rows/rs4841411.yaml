@@ -35,9 +35,10 @@ genotypes:
     an earlier study of about 453,000 people, the C version went with higher neuroticism scores than the G
     version, on average. The study reports the direction and how strong the statistical evidence is, not how
     large the difference is on a personality scale. The newest and largest study (about 1.1 million people)
-    counts it among its clear neuroticism findings, though not as a lead, and prints no result of its own for
-    it. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot,
-    and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    counts it among its clear neuroticism findings, though not as the main spot of its region, and prints no
+    result of its own for it. Personality is shaped far more by upbringing, life experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 - genotype: C/G
   state: neutral
   phenotype: "Higher neuroticism: 1 C"
@@ -48,9 +49,9 @@ genotypes:
     of about 453,000 people, each C copy went with higher neuroticism scores than a G copy, on average. The
     study reports the direction and how strong the statistical evidence is, not how large the difference is on
     a personality scale. The newest and largest study (about 1.1 million people) counts it among its clear
-    neuroticism findings, though not as a lead, and prints no result of its own for it. Personality is shaped
-    far more by upbringing, life experience and chance than by any single DNA spot, and this result says
-    nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    neuroticism findings, though not as the main spot of its region, and prints no result of its own for it.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and
+    this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
   phenotype: 'Neuroticism: cannot be matched'
@@ -61,9 +62,10 @@ genotypes:
     an earlier study of about 453,000 people, the G version went with lower neuroticism scores than the C
     version, on average. The study reports the direction and how strong the statistical evidence is, not how
     large the difference is on a personality scale. The newest and largest study (about 1.1 million people)
-    counts it among its clear neuroticism findings, though not as a lead, and prints no result of its own for
-    it. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot,
-    and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    counts it among its clear neuroticism findings, though not as the main spot of its region, and prints no
+    result of its own for it. Personality is shaped far more by upbringing, life experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 flags:
 - token: strand_unconfirmed
   cites:

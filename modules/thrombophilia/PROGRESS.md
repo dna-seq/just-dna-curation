@@ -8,3 +8,6 @@ The curator's order of work for this module, and why that order.
   against current ASH guidance (no association with VTE); both readers flagged it. First among the legacy rows.
 
 ## Done
+
+- 2026-12-25, the points for 3.0.7 from the review of 3.0.6 (654986376): by `thrombophilia/review_3_0_6.py` (curator-scripts). The two-copy rows of rs6025 (11.45) and
+  rs1799963 (6.74) now carry their own figure, which the export writes on their lines (the lead's a1f268b7e).

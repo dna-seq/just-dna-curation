@@ -10,64 +10,67 @@ verdict_reason: >-
   stroke, the kind caused by a clot rather than a bleed. Tier A: Supplementary Table 14 gives this place a
   confidence of high (pmid-36180795#q47), which means it was seen again in the separate set of 89,084 people the
   authors gathered, in the same direction. The paper marks the locus as already known. No weight. Gene:
-  LOC100505841, the nearest label the paper gives, never a claim about cause.
+  LOC100505841, the nearest label the paper gives, never a claim about cause. The row counts C, the less common
+  version, where the table counts A: most people carry two copies of A, so a headline counting A told a reader with
+  one copy the opposite of what the text said about them (second page review, 2026-12-25). The size is the table's
+  turned over, 1/1.07 = 0.93, interval 0.93-0.95.
 tier:
   value: A
   cites:
   - pmid-36180795#q47
   - pmid-36180795#q46
 effect:
-  effect_allele: A
-  effect_size: 1.07
+  effect_allele: C
+  effect_size: 0.93
   effect_measure: OR
   effect_unit: >-
-    odds ratio per copy of A, with a 95 per cent confidence interval of 1.05-1.08
+    odds ratio per copy of C, with a 95 per cent confidence interval of 0.93-0.95
   effect_model: per_allele
-  direction: higher
+  oriented_from: A
+  direction: lower
   weight_scale: none
   cites:
   - pmid-36180795#q46
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Higher clot-stroke odds: 2 A (1.07×/copy)'
+  phenotype: 'Clot-caused stroke: 0 C copies'
   conclusion: >-
-    At this spot, in or beside the gene LOC100505841, you carry two copies of A. The study measured ischaemic
-    stroke, the kind caused by a clot rather than a bleed. It compared 79,282 people who had it with the rest of
-    1,434,840 people, in people of European, East Asian, African American, South Asian and Hispanic ancestry
-    together. Each copy of A went with 1.07 times the odds, about 7% higher odds per copy. A is carried on about
-    82.7% of chromosomes in the study. Most people carry two copies of A, as you do. This is an average difference
-    between large groups and does not say whether you will have a stroke. The things that matter most are blood
-    pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed
-    or treated. Sudden weakness on one side, a drooping face or speech that will not come is an emergency: call an
-    ambulance at once.
+    At this spot, in or beside the gene LOC100505841, you carry two copies of A and none of the C version this study
+    measured. The study measured ischaemic stroke, the kind caused by a clot rather than a bleed. It compared 79,282
+    people who had it with the rest of 1,434,840 people, in people of European, East Asian, African American, South
+    Asian and Hispanic ancestry together. Each copy of C went with 0.93 times the odds, about 7% lower odds per
+    copy. C is carried on about 17.3% of chromosomes in the study, and you carry none of it. Most people carry two
+    copies of A, as you do. This is an average difference between large groups and does not say whether you will
+    have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight
+    and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
+    speech that will not come is an emergency: call an ambulance at once.
 - genotype: A/C
   state: neutral
-  phenotype: 'Higher clot-stroke odds: 1 A (1.07×/copy)'
+  phenotype: 'Lower clot-stroke odds: 1 C (0.93×/copy)'
   conclusion: >-
     At this spot, in or beside the gene LOC100505841, you carry one copy of A and one of C. The study measured
     ischaemic stroke, the kind caused by a clot rather than a bleed. It compared 79,282 people who had it with the
-    rest of 1,434,840 people, in people of European, East Asian, African American, South Asian and Hispanic
-    ancestry together. Each copy of A went with 1.07 times the odds, about 7% higher odds per copy. A is carried
-    on about 82.7% of chromosomes in the study. Most people carry two copies of A, so one copy is fewer than usual
-    and goes with lower odds than most people have here. This is an average difference between large groups and
-    does not say whether you will have a stroke. The things that matter most are blood pressure, smoking, an
-    irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed or treated. Sudden
-    weakness on one side, a drooping face or speech that will not come is an emergency: call an ambulance at once.
+    rest of 1,434,840 people, in people of European, East Asian, African American, South Asian and Hispanic ancestry
+    together. Each copy of C went with 0.93 times the odds, about 7% lower odds per copy. C is carried on about
+    17.3% of chromosomes in the study. Most people carry two copies of A, so one copy of C is less common and goes
+    with lower odds than most people have here. This is an average difference between large groups and does not say
+    whether you will have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat,
+    diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a
+    drooping face or speech that will not come is an emergency: call an ambulance at once.
 - genotype: C/C
   state: neutral
-  phenotype: 'Clot-caused stroke: 0 A copies'
+  phenotype: 'Lower clot-stroke odds: 2 C (0.93×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene LOC100505841, you carry two copies of C and none of the A version this
-    study measured. The study measured ischaemic stroke, the kind caused by a clot rather than a bleed. It
-    compared 79,282 people who had it with the rest of 1,434,840 people, in people of European, East Asian,
-    African American, South Asian and Hispanic ancestry together. Each copy of A went with 1.07 times the odds,
-    about 7% higher odds per copy. A is carried on about 82.7% of chromosomes in the study, and you carry none of
-    it. Most people carry two copies of A, so having none is uncommon and goes with lower odds than most people
-    have here. This is an average difference between large groups and does not say whether you will have a stroke.
-    The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and
-    exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
-    speech that will not come is an emergency: call an ambulance at once.
+    At this spot, in or beside the gene LOC100505841, you carry two copies of C. The study measured ischaemic
+    stroke, the kind caused by a clot rather than a bleed. It compared 79,282 people who had it with the rest of
+    1,434,840 people, in people of European, East Asian, African American, South Asian and Hispanic ancestry
+    together. Each copy of C went with 0.93 times the odds, about 7% lower odds per copy. C is carried on about
+    17.3% of chromosomes in the study. Most people carry two copies of A, so two copies of C are uncommon and go
+    with lower odds than most people have here. This is an average difference between large groups and does not say
+    whether you will have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat,
+    diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a
+    drooping face or speech that will not come is an emergency: call an ambulance at once.
 studies:
 - note: pmid-36180795
   quote: q46

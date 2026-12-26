@@ -25,35 +25,37 @@ flags: []
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Memory: 2 copies, lower'
+  phenotype: 'Memory: 2 C, lower'
   conclusion: >-
-    At this spot in the gene APOE you carry two copies of the C version. In 23,066 older people followed over years,
-    each copy of C went with a lower memory score. The gap grew as people aged. This spot is the one that defines
-    the APOE ε4 type, which is the best known inherited risk factor for Alzheimer's disease; two copies is the ε4/ε4
-    pairing. This module measures memory scores and does not measure that risk, and reading your APOE type in full
-    needs a second spot as well, which this module does not carry. If what you want to know is your risk of
-    dementia, this row is not the place to find it, and that question is worth taking to a doctor rather than to a
-    report.
+    At this spot in the gene APOE you carry two copies of the C version. In 23,066 older people followed over
+    years, each copy of C went with a lower memory score. The gap grew as people aged. This spot is the one
+    that defines the APOE ε4 type, which is the best known inherited risk factor for Alzheimer's disease; two
+    copies is the ε4/ε4 pairing. This module measures memory scores and does not measure that risk, and
+    reading your APOE type in full needs a second spot as well, which this module does not carry. If what you
+    want to know is your risk of dementia, this row is not the place to find it, and that question is worth
+    taking to a doctor rather than to a report. Most people in these studies were of European ancestry, and
+    one of the studies also included people of African ancestry.
 - genotype: C/T
   state: neutral
-  phenotype: 'Memory: 1 copy, lower'
+  phenotype: 'Memory: 1 C, lower'
   conclusion: >-
-    At this spot in the gene APOE you carry one copy of the C version and one of T. In 23,066 older people followed
-    over years, each copy of C went with a lower memory score, and the gap grew as people aged. This spot is the one
-    that defines the APOE ε4 type, which is the best known inherited risk factor for Alzheimer's disease; one copy
-    of C is one copy of ε4. This module measures memory scores and does not measure that risk, and reading your APOE
-    type in full needs a second spot as well, which this module does not carry. The study does not say what one unit
-    of its memory scale means, so the size cannot be put in everyday terms; many people carrying this version keep
-    their memory well into old age.
+    At this spot in the gene APOE you carry one copy of the C version and one of T. In 23,066 older people
+    followed over years, each copy of C went with a lower memory score, and the gap grew as people aged. This
+    spot is the one that defines the APOE ε4 type, which is the best known inherited risk factor for
+    Alzheimer's disease; one copy of C is one copy of ε4. This module measures memory scores and does not
+    measure that risk, and reading your APOE type in full needs a second spot as well, which this module does
+    not carry. The study does not say what one unit of its memory scale means, so the size cannot be put in
+    everyday terms; many people carrying this version keep their memory well into old age. Most people in
+    these studies were of European ancestry, and one of the studies also included people of African ancestry.
 - genotype: T/T
   state: neutral
   phenotype: 'Memory: no copies of C'
   conclusion: >-
-    At this spot in the gene APOE you carry two copies of T and none of the C version these studies measured. Each
-    copy of C went with a lower memory score, and you carry none of it. The C version is the one that defines the
-    APOE ε4 type, the best known inherited risk factor for Alzheimer's disease, and you do not carry it here. That
-    is one risk factor absent rather than a clean bill of health: most people who develop dementia do not carry it
-    either.
+    At this spot in the gene APOE you carry two copies of T and none of the C version these studies measured.
+    Each copy of C went with a lower memory score, and you carry none of it. The C version is the one that
+    defines the APOE ε4 type, the best known inherited risk factor for Alzheimer's disease, and you do not
+    carry it here. That is one risk factor absent, and it is not a clean bill of health. Most people in these
+    studies were of European ancestry, and one of the studies also included people of African ancestry.
 studies:
 - note: pmid-37349795
   quote: q6

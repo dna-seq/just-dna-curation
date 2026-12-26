@@ -214,5 +214,41 @@
     "content_signature": "sha256:2cb5aec47b4aafa8dfe3fe8e67a810b774893619ada76e6d9d0be86bf1d2db34",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-25T05:46:10+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/lipidmetabolism@3.0.11",
+    "namespace": "test-just-dna-curation",
+    "name": "lipidmetabolism",
+    "version": "3.0.11",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:7c8fab772c82f8e2bca1b7120fbc65f7be50ff27e6dd544fe20e0675be9b3d8e",
+    "content_signature": "sha256:2cb5aec47b4aafa8dfe3fe8e67a810b774893619ada76e6d9d0be86bf1d2db34",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-25T14:41:31+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/lipidmetabolism@3.0.12",
+    "namespace": "test-just-dna-curation",
+    "name": "lipidmetabolism",
+    "version": "3.0.12",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:15e59038656d8c70ed749e71f45cd5fab8925dc9e9a2a8475a2cdbd5b648b836",
+    "content_signature": "sha256:923835cb300eea4f0110c8f033b23c1c78d67773b2ea1dd24f97d785e4efde24",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-25T21:22:58+00:00"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/lipidmetabolism@3.0.12",
+    "namespace": "just-dna-seq",
+    "name": "lipidmetabolism",
+    "version": "3.0.12",
+    "owner": "just-dna-seq",
+    "artifact_digest": "sha256:15e59038656d8c70ed749e71f45cd5fab8925dc9e9a2a8475a2cdbd5b648b836",
+    "content_signature": "sha256:923835cb300eea4f0110c8f033b23c1c78d67773b2ea1dd24f97d785e4efde24",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-25T22:18:35+00:00"
   }
 ]

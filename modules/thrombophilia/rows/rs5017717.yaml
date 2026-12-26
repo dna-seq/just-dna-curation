@@ -23,37 +23,43 @@ genotypes:
 - genotype: G/G
   state: neutral
   phenotype: 'Blood clots: 0 A copies'
-  conclusion: At this spot in the PROS1 gene (protein S, one of the body's natural brakes on clotting) you do not carry the
-    change NM_000313.4(PROS1):c.1351C>T (p.Arg451Ter), which ClinVar classes as disease-causing. You carry two copies of the
-    usual G version.
+  conclusion: >-
+    At this spot in the PROS1 gene, which makes protein S (one of the body's natural brakes on clotting), you
+    do not carry a change that ClinVar, a public database where clinical laboratories record what DNA changes
+    do, classes as disease-causing. You carry two copies of the usual G version. For a doctor or a laboratory:
+    the change looked for is NM_000313.4(PROS1):c.1351C>T (p.Arg451Ter).
 - genotype: A/G
   state: risk
   phenotype: 'Blood clots: 1 A, 14.01× odds'
   conclusion: >-
-    At this spot in the PROS1 gene (protein S) you carry one copy of NM_000313.4(PROS1):c.1351C>T
-    (p.Arg451Ter) (ClinVar VCV000503726, classed pathogenic/likely pathogenic, criteria provided, multiple
-    submitters, no conflicts; condition: Thrombophilia due to protein S deficiency, autosomal recessive). In
-    UK Biobank, people carrying one of the most damaging PROS1 changes (nonsense, frameshift or splice) had
-    about 14 times the odds of a clot in the veins of people without one (odds ratio 14.01); a single change
-    may carry less risk than that. Most carriers never have a clot; the risk adds to age, surgery, long
-    immobility, pregnancy, oestrogen-containing pills and cancer. A clotting blood test confirms a deficiency;
-    if you carry this, it is worth telling a doctor, especially before surgery, pregnancy or
-    oestrogen-containing medicine. Not a diagnosis.
+    At this spot in the PROS1 gene, which makes protein S (one of the body's natural brakes on clotting), you
+    carry one copy of a change. ClinVar, a public database where clinical laboratories record what DNA changes
+    do, classes this change as disease-causing or likely disease-causing, and the laboratories that reported
+    it agree. In UK Biobank, people carrying one of the most damaging PROS1 changes (nonsense, frameshift or
+    splice) had about 14 times the odds of a clot in the veins of people without one (odds ratio 14.01); a
+    single change may carry less risk than that. Most carriers never have a clot; the risk adds to age,
+    surgery, long immobility, pregnancy, oestrogen-containing pills and cancer. A clotting blood test confirms
+    a deficiency; if you carry this, it is worth telling a doctor, especially before surgery, pregnancy or
+    oestrogen-containing medicine. Not a diagnosis. For a doctor or a laboratory: the change is
+    NM_000313.4(PROS1):c.1351C>T (p.Arg451Ter) (ClinVar record VCV000503726; condition as recorded:
+    Thrombophilia due to protein S deficiency, autosomal recessive).
 - genotype: A/A
   state: risk
-  phenotype: 'Blood clots: 2 A, 14.01× odds'
+  phenotype: 'Blood clots: 2 A, not studied'
   conclusion: >-
-    At this spot in the PROS1 gene (protein S) you carry two copies of NM_000313.4(PROS1):c.1351C>T
-    (p.Arg451Ter) (ClinVar VCV000503726, classed pathogenic/likely pathogenic, criteria provided, multiple
-    submitters, no conflicts; condition: Thrombophilia due to protein S deficiency, autosomal recessive). The
-    odds ratio below was measured in people carrying one copy; two copies were not studied there and can mean
-    a severe deficiency, so this needs a doctor and a clotting blood test. In UK Biobank, people carrying one
-    of the most damaging PROS1 changes (nonsense, frameshift or splice) had about 14 times the odds of a clot
-    in the veins of people without one (odds ratio 14.01); a single change may carry less risk than that. Most
-    carriers never have a clot; the risk adds to age, surgery, long immobility, pregnancy,
-    oestrogen-containing pills and cancer. A clotting blood test confirms a deficiency; if you carry this, it
-    is worth telling a doctor, especially before surgery, pregnancy or oestrogen-containing medicine. Not a
-    diagnosis.
+    At this spot in the PROS1 gene, which makes protein S (one of the body's natural brakes on clotting), you
+    carry two copies of a change. ClinVar, a public database where clinical laboratories record what DNA
+    changes do, classes this change as disease-causing or likely disease-causing, and the laboratories that
+    reported it agree. The odds ratio below was measured in people carrying one copy; two copies were not
+    studied there and can mean a severe deficiency, so this needs a doctor and a clotting blood test. In UK
+    Biobank, people carrying one of the most damaging PROS1 changes (nonsense, frameshift or splice) had about
+    14 times the odds of a clot in the veins of people without one (odds ratio 14.01); a single change may
+    carry less risk than that. Most carriers never have a clot; the risk adds to age, surgery, long
+    immobility, pregnancy, oestrogen-containing pills and cancer. A clotting blood test confirms a deficiency;
+    if you carry this, it is worth telling a doctor, especially before surgery, pregnancy or
+    oestrogen-containing medicine. Not a diagnosis. For a doctor or a laboratory: the change is
+    NM_000313.4(PROS1):c.1351C>T (p.Arg451Ter) (ClinVar record VCV000503726; condition as recorded:
+    Thrombophilia due to protein S deficiency, autosomal recessive).
 clinvar:
   accession: VCV000503726
   classification: Pathogenic/Likely pathogenic
@@ -66,7 +72,7 @@ studies:
   quote: q1
   role: anchor
   population: >-
-    UK Biobank, 426,436 participants (18,011 with VTE); validated in All of Us
+    UK Biobank, 426,436 participants (18,011 with a blood clot in the veins); validated in All of Us
   effect_allele: A
   effect_size: 14.01
   effect_measure: OR
@@ -76,7 +82,8 @@ studies:
   study_design: cohort
   analysis_note: "gene-level carrier estimate (abstract), not this variant's own"
   statistical_test: >-
-    Gene-level carrier estimate (abstract), not this variant's own
+    An estimate for carriers of any damaging change in the gene, read from the paper's summary; not this
+    change's own
   curator: claude-opus-5-5
   p_value: 9.09 × 10-11
   p_value_num: 9.09e-11

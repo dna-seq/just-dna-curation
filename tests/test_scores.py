@@ -74,3 +74,18 @@ def test_a_line_with_a_field_too_many_or_too_few_fails(tmp_path: Path) -> None:
     assert not [f for f in score_findings(tmp_path, ["m"]) if f.kind is Kind.RULE]
     path.write_text('pgs_id,note\nPGS1,"one, quoted"\nPGS5,one, unquoted\nPGS1\n')
     assert [f.where for f in score_findings(tmp_path, ["m"]) if f.kind is Kind.RULE] == ["line 3", "line 4"]
+
+
+def test_a_low_score_is_carried_only_where_declared_and_research_only(tmp_path: Path) -> None:
+    """D46: the declaration covers the grade Low, never an exclusion, a size or a missing mark."""
+    _world(tmp_path, ["PGS3"])
+    folder = tmp_path / "modules" / "m"
+    rules = lambda: [f.where for f in score_findings(tmp_path, ["m"]) if f.kind is Kind.RULE]  # noqa: E731
+    (folder / "low_scores.csv").write_text("pgs_id,reason\nPGS3,asked for\nPGS2,asked for\nPGS4,asked for\n")
+    assert rules() == ["PGS3"]  # no research_tier column
+    (folder / "spec" / "pgs.csv").write_text("pgs_id,research_tier\n" + "".join(f"PGS{i},research_only\n" for i in (2, 3, 4)))
+    assert rules() == ["PGS2", "PGS4"]
+    assert [f.where for f in score_findings(tmp_path, ["m"]) if f.kind is Kind.UNVERIFIED] == ["PGS3"]
+    (folder / "low_scores.csv").write_text("pgs_id,reason\nPGS3,\nPGS9,gone\n")  # no reason given is no declaration
+    assert "PGS3" in rules()
+    assert [f.where for f in score_findings(tmp_path, ["m"]) if f.kind is Kind.STALE_DECLARATION] == ["PGS9"]

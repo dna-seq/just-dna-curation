@@ -107,6 +107,7 @@ modules/<name>/REQUIREMENTS.md   what the module reports and what counts as evid
 modules/<name>/rows/             a curated row per variant or locus, the curator's (format: docs/FORMATS.md)
 modules/<name>/panel_additions/  definitions a pulled star-allele panel never carried, appended by the export, with SOURCES.md
 modules/<name>/PROGRESS.md       the curator's order of work for that module
+modules/<name>/phenotypes.yaml    how people's own answers are classed for `curate check phenotypes`, where a module has it
 corpus/<key>.md                  one note per article (pmid-<PMID>, doi-<DOI>), shared by every module
 index/                           the joint index of every module's variants and cited articles, generated (`curate index`);
                                  prs_grades.csv, just-prs's grade of every polygenic score (`scripts/prs_index.py`)
@@ -129,7 +130,7 @@ verdicts only.
 ## 4. Build, run, test
 
 - `uv sync`: the environment (Python 3.13, uv; never `uv pip install`). It carries `just-dna-compiler`,
-  `just-dna-enricher` and `just-dna-format` at the version `pyproject.toml` pins, 0.12.3 as this line is written.
+  `just-dna-enricher` and `just-dna-format` at the version `pyproject.toml` pins, 0.13.1 as this line is written.
   **No message, document or changelog line names that version from memory**: `export.format_version()` reads what
   is installed, and anything a person sees says that. A literal 0.11 outlived the pin by a week and misled a seat
   that was chasing a toolchain question.
@@ -195,7 +196,7 @@ verdicts only.
   **It also asks which way the change goes** (RM52): `AT>A` and `A>AT` read the same reference letter, so four reversed
   rows passed every check and reached production, giving the ordinary version the other one's result. A human row whose
   change is seen in under 1 % of European copies while its reverse is seen in more fails; one with neither is a
-  warning. Rows named by rsid are read at their place in `spec/resolution.csv`, and a place listed both ways there
+  warning. Where the 1000 Genomes holds neither way, gnomAD is asked for both. Rows named by rsid are read at their place in `spec/resolution.csv`, and a place listed both ways there
   fails. It needs `$CURATION_CACHE`, without which that half is unknown.
 - `uv run curate check reader [MODULE ...]`: the fields just-dna-lite's report actually prints, read for a
   curator's words in a reader's place (RM49) — a citation phrase in a studies column, a method word in the words
@@ -211,6 +212,7 @@ verdicts only.
   100,000 variants or more, or when the test its grade comes from was of another trait (PGS005315, built for lean
   mass, was tested on heart failure). The grades are `index/prs_grades.csv`, written by `scripts/prs_index.py` in just-prs's
   environment, so the grade is theirs and never a copy of their formula; rerun it when their catalogue moves.
+  One graded Low passes only where `modules/<name>/low_scores.csv` declares it on the person's word (D46).
 - `uv run curate check quotes [--module M]`: each note's quotes found verbatim in `$CURATION_CACHE` (no text is
   unknown, exit 4).
 - `uv run curate check alleles [MODULE ...] [--seed]`: each row's alleles (with `--seed`, each seed variant no row replaces too) against the variant's GRCh38 record and its 1000 Genomes
@@ -229,6 +231,12 @@ verdicts only.
   and no haplotype line defines fails — **unless no drug of `vocab.yaml`'s `release_drugs` uses its gene**, when it is a
   warning: the export leaves that gene out, so the gap holds up nothing until a drug of it is released, and a module may
   carry a panel it has not published yet (drug_response's NUDT15 and UGT1A1 blocked every export for a day, 2026-12-25).
+- `uv run curate check phenotypes MODULE`: a module's rows against what people who published their genome say about
+  themselves (RM39), openSNP's final dump read from the folder `$CURATION_OPENSNP` names (set on the machine, never
+  written here). The module's `phenotypes.yaml` classes the answers, and is committed before any genotype is read
+  (`docs/FORMATS.md`). **A finding, never a score**: it asks whether these people contradict the rows, and "too few people
+  to tell" is one of its answers (exit 4), never a pass. No person and no figure of it reaches a module's text, and a
+  trait a model of ours trains on is not checked with it (D43). It reads thousands of files: run it as a batch job.
 - `uv run curate check seed [MODULE ...] [--csv FILE]`: each module's frozen `seed/` against the pull it came from,
   **naming every differing cell rather than counting them**, with what is known about each: declared as ours in
   `seed/DECLARED.csv` with its reason, or unknown. A module whose `seed/PULL.json` says nothing (one pulled before
@@ -621,3 +629,9 @@ machine and this project that reading the code does not reveal.
   `chromium.launch(proxy={"server": ...})` from `https_proxy`, because the browser ignores those variables itself.
   The home quota is small and the browser is 130 MB, so it never goes there.
 
+- Anton, 2026-12-25: "please avoid too long names, I also think we should not put 'research preview' in the name of
+  module. We can tell about it in metadata or text as module names are tabs and we do not want too long ones. Also,
+  most of the modules should have icons, maybe worth including those icons in report as well?" A module's title is
+  a few words, because a report shows it as a tab; a state such as research preview goes in the description, never
+  the title; every module carries an icon (`spec/logo.png`), drawn at its next build where it lacks one. Showing
+  the icon in the report is just-dna-lite's template.

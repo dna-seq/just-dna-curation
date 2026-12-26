@@ -1,0 +1,146 @@
+rsid: rs242559
+gene: MAPT
+group: kidney_stone_lead
+trait: kidney_stones
+verdict: added
+verdict_reason: >-
+  The lead of a new region of Hao 2023, Table 1 (pmid-37980427#q47): the table prints A as the effect allele
+  against C (pmid-37980427#q51), frequency 0.808, odds ratio 0.92 with an interval of 0.89–0.94, probability
+  4.22e-09, at 17:44025888 on GRCh37 (pmid-37980427#q11, pmid-37980427#q12), which is where Ensembl's GRCh37
+  record puts this rs number. The paper names logistic regression and no dosage model (pmid-37980427#q10), so the
+  texts attach the figure to the version and never to a count of copies. A case is a record of a stone of the
+  kidney or ureter; UK Biobank's field mixes hospital, primary care and death records with the person's own report
+  (pmid-37980427#q6, pmid-37980427#q7), which the reader's text says. The Japanese lookup is why this region is in
+  the pilot and is not a confirmation of this spot: its best variant in the region is another one, rs197923 at
+  2.11E-04 (pmid-37980427#q16, pmid-37980427#q52), and its figures were inferred by taking UK Biobank's own
+  statistics out of a meta-analysis that holds it (pmid-37980427#q14). The Michigan lookup is of this lead itself,
+  in patients of an American hospital system, so outside the British and Finnish collections, which the paper does
+  not say in words (pmid-37980427#q18): odds ratio 0.95 (0.91–1.00), probability 0.03 (Supplementary Data 5,
+  pmid-37980427#q78). Tier B: that does not pass 0.05/28 = 1.79e-3, the threshold the paper sets for a lookup, so
+  the lead is genome-wide significant in the pooled scan only. No weight. Gene: MAPT, the nearby protein-coding
+  gene as the table names it, a label and never a claim about cause.
+tier:
+  value: B
+  cites:
+  - pmid-37980427#q47
+  - pmid-37980427#q78
+  - pmid-37980427#q17
+effect:
+  effect_allele: A
+  effect_size: 0.92
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio for the A version against C, with a 95 per cent confidence interval of 0.89–0.94; the dosage model
+    is not stated
+  effect_model: unknown
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-37980427#q47
+  - pmid-37980427#q51
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Kidney stones: carries A (0.92× odds)'
+  conclusion: >-
+    At this spot, in or beside the gene MAPT, you carry two copies of A. Kidney stones are hard lumps of minerals,
+    mostly calcium salts, that form in the kidney; one that lodges in the tube to the bladder can cause severe
+    pain. The study pooled two large collections, UK Biobank and Finland's FinnGen: 17,969 people with a stone in
+    the kidney or that tube on record, set against about 700,000 people without one. In the British collection a
+    record could be a hospital, family doctor or death record, or the person's own report. In the pooled result,
+    the A version went with 0.92 times the odds of a stone compared with the C version, about 8 % lower odds. The
+    study does not state how two copies compare with one. A is on about 81 % of chromosomes in the study. The same
+    spot was then looked up in about 50,000 patients of a hospital system in Michigan, in the United States. The
+    result pointed the same way there (0.95 times the odds), but not strongly enough to confirm it. A Japanese
+    study found a signal in the same stretch of DNA, at a different spot. Everyone in the pooled study was of
+    European ancestry, so the figure may read differently elsewhere. This is an average difference between large
+    groups: it does not say whether you will get a stone. Things outside DNA matter too; the authors name
+    dehydration, a salty diet and obesity. This is not a diagnosis.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Kidney stones: carries A (0.92× odds)'
+  conclusion: >-
+    At this spot, in or beside the gene MAPT, you carry one copy of A and one of C. Kidney stones are hard lumps
+    of minerals, mostly calcium salts, that form in the kidney; one that lodges in the tube to the bladder can
+    cause severe pain. The study pooled two large collections, UK Biobank and Finland's FinnGen: 17,969 people
+    with a stone in the kidney or that tube on record, set against about 700,000 people without one. In the
+    British collection a record could be a hospital, family doctor or death record, or the person's own report. In
+    the pooled result, the A version went with 0.92 times the odds of a stone compared with the C version, about 8
+    % lower odds. The study does not state how two copies compare with one. A is on about 81 % of chromosomes in
+    the study. The same spot was then looked up in about 50,000 patients of a hospital system in Michigan, in the
+    United States. The result pointed the same way there (0.95 times the odds), but not strongly enough to confirm
+    it. A Japanese study found a signal in the same stretch of DNA, at a different spot. Everyone in the pooled
+    study was of European ancestry, so the figure may read differently elsewhere. This is an average difference
+    between large groups: it does not say whether you will get a stone. Things outside DNA matter too; the authors
+    name dehydration, a salty diet and obesity. This is not a diagnosis.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Kidney stones: 0 A copies'
+  conclusion: >-
+    At this spot, in or beside the gene MAPT, you carry two copies of C and none of the A version this study
+    measured. Kidney stones are hard lumps of minerals, mostly calcium salts, that form in the kidney; one that
+    lodges in the tube to the bladder can cause severe pain. The study pooled two large collections, UK Biobank
+    and Finland's FinnGen: 17,969 people with a stone in the kidney or that tube on record, set against about
+    700,000 people without one. In the British collection a record could be a hospital, family doctor or death
+    record, or the person's own report. In the pooled result, the A version went with 0.92 times the odds of a
+    stone compared with the C version, about 8 % lower odds. The study does not state how two copies compare with
+    one. A is on about 81 % of chromosomes in the study, and you carry none of it. The same spot was then looked
+    up in about 50,000 patients of a hospital system in Michigan, in the United States. The result pointed the
+    same way there (0.95 times the odds), but not strongly enough to confirm it. A Japanese study found a signal
+    in the same stretch of DNA, at a different spot. Everyone in the pooled study was of European ancestry, so the
+    figure may read differently elsewhere. This is an average difference between large groups: it does not say
+    whether you will get a stone. Things outside DNA matter too; the authors name dehydration, a salty diet and
+    obesity. This is not a diagnosis.
+studies:
+- note: pmid-37980427
+  quote: q47
+  role: anchor
+  trait: kidney_stones
+  population: >-
+    17,969 people with a stone of the kidney or ureter on record and 702,230 people without one, from UK Biobank
+    and FinnGen, all of European ancestry
+  ancestry:
+  - EUR
+  study_design: gwas_meta_analysis
+  p_value: '4.22e-09'
+  p_value_num: 4.22e-09
+  stat_significance: significant
+  sample_size: 720199
+  sample_unit: individuals
+  n_cases: 17969
+  effect_allele: A
+  effect_size: 0.92
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio for the A version against C; the dosage model is not stated
+  ci: 0.89–0.94
+  analysis_note: "fixed-effect inverse-variance-weighted meta-analysis (METAL, genomic control) of UK Biobank (logistic regression, PLINK) and FinnGen freeze 8; Table 1; the sample size is the analysis's whole, not this variant's own"
+  statistical_test: >-
+    Results from two large collections of people pooled, each weighted by how precise its own estimate was
+  curator: claude-fable-5-2
+- note: pmid-37980427
+  quote: q78
+  role: other
+  trait: kidney_stones
+  population: >-
+    6,358 people with kidney stones and 43,669 without, patients of Michigan Medicine in the Michigan Genomics
+    Initiative, of European ancestry
+  ancestry:
+  - EUR
+  study_design: gwas
+  p_value: '0.03'
+  p_value_num: 0.03
+  stat_significance: suggestive
+  sample_size: 50027
+  sample_unit: individuals
+  n_cases: 6358
+  effect_allele: A
+  effect_size: 0.95
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio for the A version against C; the dosage model is not stated
+  ci: 0.91–1.00
+  analysis_note: "a lookup of the lead in the Michigan Genomics Initiative's published results, as the paper's Supplementary Data 5 prints it; the paper says the direction agrees and does not print the allele the Michigan figure is for; 0.05/28 = 1.79e-3 is the paper's threshold for a lookup"
+  statistical_test: >-
+    The same spot looked up in the published results of a separate group of hospital patients
+  curator: claude-fable-5-2

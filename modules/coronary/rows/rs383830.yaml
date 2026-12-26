@@ -68,8 +68,7 @@ studies:
   study_design: gwas
   analysis_note: "Table 4, two copies of risk allele T against none (genotype OR; one copy 1.60, 1.16 to 2.21), with the genotypic test's P; trend P 5.72e-6"
   statistical_test: >-
-    Two copies of risk allele T against none (genotype OR; one copy 1.60, 1.16 to 2.21), with the genotypic test's
-    P; trend P 5.72e-6
+    Two copies of the risk version T against none; for one copy the odds ratio is 1.60 (range 1.16 to 2.21)
   curator: claude-opus-5-5
 - note: pmid-26436499
   quote: q1

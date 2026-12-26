@@ -26,9 +26,9 @@ genotypes:
     neuroticism scores than the G version, on average. In that study's samples A is the more common version
     and G the less common one (on about 4 % of chromosomes). The study reports the direction and how strong
     the statistical evidence is, not how large the difference is on a personality scale. The newest and
-    largest study (about 1.1 million people) does not list it among its lead variants. Personality is shaped
-    far more by upbringing, life experience and chance than by any single DNA spot, and this result says
-    nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    largest study (about 1.1 million people) does not count this spot among its main findings. Personality is
+    shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
   phenotype: "Higher neuroticism: 1 G"
@@ -38,9 +38,9 @@ genotypes:
     went with higher neuroticism scores than an A copy, on average. In that study's samples A is the more
     common version and G the less common one (on about 4 % of chromosomes). The study reports the direction
     and how strong the statistical evidence is, not how large the difference is on a personality scale. The
-    newest and largest study (about 1.1 million people) does not list it among its lead variants. Personality
-    is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
-    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    newest and largest study (about 1.1 million people) does not count this spot among its main findings.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and
+    this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
   phenotype: "Higher neuroticism: 2 G"
@@ -50,9 +50,9 @@ genotypes:
     neuroticism scores than the A version, on average. In that study's samples A is the more common version
     and G the less common one (on about 4 % of chromosomes). The study reports the direction and how strong
     the statistical evidence is, not how large the difference is on a personality scale. The newest and
-    largest study (about 1.1 million people) does not list it among its lead variants. Personality is shaped
-    far more by upbringing, life experience and chance than by any single DNA spot, and this result says
-    nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    largest study (about 1.1 million people) does not count this spot among its main findings. Personality is
+    shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 studies:
 - note: pmid-30643256
   quote: q30

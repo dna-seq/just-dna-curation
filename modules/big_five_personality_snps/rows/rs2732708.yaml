@@ -26,10 +26,10 @@ genotypes:
     At this spot near the ARL17B gene you carry two copies of the C version. In an earlier study of about
     358,000 people, the C version went with lower neuroticism scores than the T version, on average. The study
     reports the direction and how strong the statistical evidence is, not how large the difference is on a
-    personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead
-    variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
-    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    personality scale. The newest and largest study (about 1.1 million people) does not count this spot among
+    its main findings. Personality is shaped far more by upbringing, life experience and chance than by any
+    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 - genotype: C/T
   state: neutral
   phenotype: "Higher neuroticism: 1 T"
@@ -38,9 +38,9 @@ genotypes:
     earlier study of about 358,000 people, each T copy went with higher neuroticism scores than a C copy, on
     average. The study reports the direction and how strong the statistical evidence is, not how large the
     difference is on a personality scale. The newest and largest study (about 1.1 million people) does not
-    list it among its lead variants. Personality is shaped far more by upbringing, life experience and chance
-    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
-    a psychological assessment.
+    count this spot among its main findings. Personality is shaped far more by upbringing, life experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
+    diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
   phenotype: "Higher neuroticism: 2 T"
@@ -48,18 +48,18 @@ genotypes:
     At this spot near the ARL17B gene you carry two copies of the T version. In an earlier study of about
     358,000 people, the T version went with higher neuroticism scores than the C version, on average. The
     study reports the direction and how strong the statistical evidence is, not how large the difference is on
-    a personality scale. The newest and largest study (about 1.1 million people) does not list it among its
-    lead variants. Personality is shaped far more by upbringing, life experience and chance than by any single
-    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    a personality scale. The newest and largest study (about 1.1 million people) does not count this spot
+    among its main findings. Personality is shaped far more by upbringing, life experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 studies:
 - note: pmid-29942085
   quote: q142
   role: anchor
   trait: neuroticism
   population: >-
-    Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry; at this SNP only UK
-    Biobank contributed (??, N 357,961)
+    UK Biobank, 23andMe and an earlier personality consortium pooled, people of European ancestry; at this
+    spot only the UK Biobank contributed (357,961 people)
   ancestry:
   - EUR
   p_value: '3.833e-28'
@@ -78,8 +78,8 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    UK Biobank, 23andMe and an earlier personality consortium pooled, all of European ancestry, at this SNP only UK
-    Biobank contributed (329,821 people)
+    UK Biobank, 23andMe and an earlier personality consortium pooled, all of European ancestry, at this spot
+    only the UK Biobank contributed (329,821 people)
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -99,7 +99,8 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+    UK Biobank, two samples pooled, people of European ancestry; a study of the single questions of a
+    neuroticism questionnaire
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -119,7 +120,8 @@ studies:
   role: other
   trait: worry
   population: >-
-    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+    UK Biobank, two samples pooled, people of European ancestry; a study of the single questions of a
+    neuroticism questionnaire
   ancestry:
   - EUR
   p_value: '3.598e-09'
@@ -138,7 +140,7 @@ studies:
   role: other
   trait: worry
   population: >-
-    Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
+    UK Biobank, people of European ancestry; a worry score built from four questions
   ancestry:
   - EUR
   p_value: '1.673e-13'
@@ -157,7 +159,8 @@ studies:
   role: other
   trait: mood_instability
   population: >-
-    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+    UK Biobank, two samples pooled, people of European ancestry; a study of the single questions of a
+    neuroticism questionnaire
   ancestry:
   - EUR
   p_value: '2.442e-18'
