@@ -1,5 +1,7 @@
 ## 2026-12-26
 
+- cognitive_intelligence 3.0.5 on the test registry (9f38ba6601e2), waiting for its page and review: the KIBRA section's plainer name,
+  and its heritability line. The README, version and tables of the other five modules held or reviewed that night follow one by one.
 - cognitive_intelligence, the hold of 3.0.4: the KIBRA section is named "Memory for events and the KIBRA gene", and its
   heritability note no longer says that nobody has published how much of memory is inherited. Not built yet.
 - big_five_personality_snps, the hold of 3.2.16: common spots explain 4.2 to 8.1 % of loneliness, from the two large studies behind

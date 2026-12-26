@@ -34,7 +34,7 @@ Each entry says what the section measures and the main limit. The report lists o
   and the spots here say very little about any one person.
 - **How quickly people answer a simple test:** This section is about reaction time on a short timed test. It has no
   rows in this version.
-- **Memory: one more spot, which explains half a percent of the differences between people:** This section is about one spot in the gene KIBRA (also called WWC1), studied on its own
+- **Memory for events and the KIBRA gene:** This section is about one spot in the gene KIBRA (also called WWC1), studied on its own
   rather than found by a genome-wide search, pooled over seventeen samples. Its own authors report that it accounts for about half of
   one percent of the differences between people.
 
@@ -58,7 +58,7 @@ exact measure: it never means that no DNA spots were found.
 | Scores on tests of thinking and reasoning | not yet found | 19 to 22 % (the share common spots account for, in 269,867 people; Savage 2018, PMID 29942086) | Low: common spots together explain about a fifth of the differences, and the spots in this module far less |
 | Remembering events | not yet found | not yet found | Not yet found: no study behind this section publishes how much of memory is inherited |
 | How quickly people answer a simple test | not yet found | not yet found | Not yet found: this section has no rows in this version |
-| Memory: one more spot, which explains half a percent of the differences between people | not yet found | not yet found | Not yet found: the study of this single DNA change does not estimate how much of the variation in memory is inherited |
+| Memory for events and the KIBRA gene | not yet found | not yet found | Not yet found: the study of this single DNA change does not estimate how much of the variation in memory is inherited |
 
 ## The two reasoning scores
 
@@ -68,6 +68,13 @@ about 3 to 5 of every 100 parts of the differences between people's results, and
 catalogue of scores grades both Low, its lowest grade. They are here because a score for this trait was asked for
 and every published one of a size we accept is graded Low. A score places a person within a reference group. It is
 not a measure of that person's intelligence, and the two can place the same person differently.
+
+## What changed in 3.0.5
+
+- **The section on the KIBRA gene has a plainer name,** "Memory for events and the KIBRA gene".
+- Its line on how much is inherited says only what its study did not estimate. Before, it said that nobody has published
+  how much of memory is inherited, which is not so.
+- No spot, figure or direction changed.
 
 ## What changed in 3.0.4
 
