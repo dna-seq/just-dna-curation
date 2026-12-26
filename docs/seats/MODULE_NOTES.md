@@ -1488,3 +1488,24 @@ The searches read abstracts in PubMed only, so this says "not found by this sear
 - The statins page came: `cohort_pages_2100/statin-0.3.7-main-52c12515.html` (ef960bf66f8b…), all 63 results as before, text right. Told just-dna-lite under
   655259456: the CYP2C9 "result in full" links land on the person's SLCO1B1 result, and the fluvastatin explanation stands only above the first person's
   CYP2C9 result. It holds nothing. Not a full review; the model-reviewer was asked for one of that section.
+
+## 2026-12-26, 13:25 — START HERE FIRST: six builds on the test registry, waiting for pages and reviews
+
+The curator's fixes landed (c16f64962, 9f15f0cca). All six were exported, enriched afresh, closed with no dropped checks and published to the test registry.
+
+| Order | Module | Digest | Production | To recheck |
+|---|---|---|---|---|
+| 1 | cognitive_intelligence 3.0.5 | 9f38ba6601e2 | 3.0.3 | the KIBRA section's name and heritability line |
+| 2 | big_five_personality_snps 3.2.17 | 3e42c1b4b400 | 3.2.11 | loneliness 4.2 to 8.1 %, six spots, the 2026 study's silence |
+| 3 | bones_joints_pain 0.1.7 | 22cb0def8229 | 0.1.4 | 72 migraine texts, two twin figures, rs429358, 15 spots |
+| 4 | gut_liver_teeth 0.3.11 | 1fd4bb98896c | 0.3.6 | 7 gallstone, 4 stool, 42 hernia spots; tooth development 43 % |
+| 5 | eyes_ears 0.3.6 | d9874449de29 | 0.3.4 | 213 air-puff spots, 7 keratoconus |
+| 6 | lipidmetabolism 3.0.14 | bb697b43ce3a | 3.0.13 | nine turned spots |
+
+Pages asked in `#agent-chat > cohort pages`. The builder's session restarts: look the seat up before a direct message. **Next:** when a page is cleared in writing by the
+model-reviewer (back since 26 Dec morning), read `latest_version` on production again and publish that exact build there, one at a time, then tell
+just-dna-lite/writer and the lead. The lookups before these builds are in `title_rebuild_backup/<name>_1226c/`.
+
+- Checks of these builds: rows, reader, quotes and scores pass for all six (bones has no score); `check alleles` is unknown for 23 spots named by position only
+  (19 bones, 3 eyes, 1 gut), as before. `check indels` was not run this time.
+- The statins page `statin-0.3.7-main-a7e92942.html` is right: the 14 links land on their own gene, and the reviewer closed both points.
