@@ -1,4 +1,4 @@
-# Thrombophilia: inherited blood-clotting risk (version 3.0.10)
+# Thrombophilia: inherited blood-clotting risk (version 3.0.11)
 
 This module reads the places in your DNA that change the odds of a blood clot in a vein (venous
 thromboembolism: deep vein thrombosis or a clot in the lungs). It covers the classic inherited
@@ -9,6 +9,14 @@ spots of large genetic studies of these clots.
 Most common spots change the odds by a few percent each. A result here is not a diagnosis: age, body
 weight, surgery, long immobility, cancer, pregnancy and hormone medicines matter far more, and a clotting
 blood test, not a DNA file, confirms a deficiency.
+
+## What changed in 3.0.11
+
+- **Five results at spots on the X chromosome now say what they mean for men.** Men carry one X chromosome, so they have one copy there, where the
+  texts said two. The spots are rs12388118, rs3002416, rs4898406, rs6048 and rs6632109.
+- **Factor V Leiden and prothrombin G20210A now name the contraceptives that matter.** United States guidance of 2024 rates the combined pill, patch and
+  ring as an unacceptable risk with these changes. The coils, the implant and the progestogen-only pill remain open.
+- No spot, figure or direction of a result changed.
 
 ## What changed in 3.0.10
 
