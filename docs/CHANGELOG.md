@@ -1,5 +1,6 @@
 ## 2026-12-26
 
+- **thrombophilia 3.0.10 is in production** (just-dna-seq, 0e3dd73bc89c, the reviewed digest): the right gene at rs11224340, and how common clots are.
 - coronary: ten leads of its main study that the module never held, seven insertions or deletions and three single letters, three of them seen
   again in a second study. rs527052 no longer tells people with A/A that they carry the common version: sequencing shows A/A for nearly
   everyone there. Nine more leads are left out because their letters cannot be matched to a file. Not built yet.
