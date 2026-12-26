@@ -1,5 +1,6 @@
 ## 2026-12-26
 
+- **eyes_ears 0.3.8 is in production** (just-dna-seq, 6cdef3b613a4, the reviewed digest): a family figure for Fuchs dystrophy, and how common each condition is.
 - **bones_joints_pain 0.1.8 is in production** (just-dna-seq, 66e282ec4df2, the reviewed digest), in place of 0.1.4: 97 results say that a repeat test did not confirm them, 43 spots count
   their less common version, and each section says how common its condition is.
 - **cognitive_intelligence 3.0.6 is in production** (just-dna-seq, 9f38ba6601e2, the reviewed digest): inherited shares from twin studies for four sections.

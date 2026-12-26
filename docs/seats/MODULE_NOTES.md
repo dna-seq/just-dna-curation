@@ -1537,7 +1537,8 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
 | bones_joints_pain 0.1.8 (66e282ec4df2) | **public** since 16:43, cleared by the model-reviewer | nothing |
 | thrombophilia 3.0.10 (0e3dd73bc89c) | **public** since 16:35, cleared by the model-reviewer | nothing |
 | coronary 2.4.13 | **held**: seven new insertions and deletions are listed both ways, asked of the curator (655293159) to name them by position | when they land: export, clear `resolution.csv` and `verification.json`, enrich strict `use=unstated`, `check indels`, close, compile, publish on the test registry, ask its page |
-| gut_liver_teeth 0.3.12 (1fd4bb98896c), eyes_ears 0.3.8 (6cdef3b613a4) | on the test registry, README text cleared (655285122); digests are the public ones | the reviewer reads the pages, then publish |
+| eyes_ears 0.3.8 (6cdef3b613a4) | **public** since 16:44, cleared by the model-reviewer | nothing |
+| gut_liver_teeth 0.3.12 (1fd4bb98896c) | on the test registry, README text cleared (655285122); digests are the public ones | the reviewer reads the pages, then publish |
 | cognitive_intelligence 3.0.6 (9f38ba6601e2) | **public** since 16:41, cleared by the model-reviewer | nothing |
 | brain_ageing 0.1.4 (4e070046d408), skin_looks 0.4.12 (b23ed86a2876) | on the test registry; the README lines the reviewer asked for are corrected there and here (its second look asked); digests are the public ones | as above |
 | bodybuilding 2.0.9 (**96dfb598f8aa**, content ef12504adb13) | rebuilt with "no clear difference" for one C copy and republished on the test registry 16:23 | its page is asked with the new digest; review, publish (production has 2.0.7) |
