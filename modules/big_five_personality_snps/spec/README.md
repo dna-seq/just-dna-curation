@@ -1,4 +1,4 @@
-# Big Five Personality SNPs, version 3.2.15
+# Big Five Personality SNPs, version 3.2.16
 
 Common DNA variants associated with the five broad personality traits (extraversion, agreeableness,
 conscientiousness, neuroticism, openness to experience). Each row says whether a person's version of a spot was
@@ -64,7 +64,7 @@ section holds rows of more than one trait, its row names each.
 | Openness | about 61 % (twins, one study using a standard personality questionnaire) | about 7.4 % (the 2026 study) | Moderate |
 | Agreeableness | about 41 % (twins, one study using a standard personality questionnaire) | about 4.8 % (the 2026 study) | Low to moderate |
 
-## What changed in 3.2.15
+## What changed in 3.2.16
 
 - **Fourteen results, 13 for neuroticism and one for worry, now say that one of their studies disagrees.** The table of Hill 2020 points the opposite way to the main
   study there, and it may name the two versions the other way round. Its lines no longer count as agreeing. The results keep the main
@@ -73,6 +73,8 @@ section holds rows of more than one trait, its row names each.
 - Four extraversion study lines say more carefully what the added groups showed.
 - The share of neuroticism that common spots explain comes from the 2026 study now, as for the other four traits.
 - No spot was added or removed.
+
+Version 3.2.15 was made by the registry itself when its file format changed. It has the same content as 3.2.14.
 
 ## What changed in 3.2.14
 

@@ -1,4 +1,4 @@
-# Bones, joints and pain, version 0.1.5
+# Bones, joints and pain, version 0.1.6
 
 A module about painful joints, long-lasting back pain, migraine, a squeezed nerve at the wrist, broken bones and
 fingers that curl into the palm. Each row says which version of a DNA spot went, on average, with higher or
@@ -121,7 +121,7 @@ The hip and knee figures come from one twin study of 992 women whose joints were
 estimates of everything inherited, not the share these spots explain, and the two kinds of figure are not
 comparable with each other.
 
-## What changed in 0.1.5
+## What changed in 0.1.6
 
 - **Ninety-seven results now say that a repeat test did not confirm them.** They are for migraine, back pain, Dupuytren's disease, trigger
   finger and the count of health problems. The earlier texts did not say so.
@@ -130,6 +130,8 @@ comparable with each other.
 - Four Dupuytren's spots say that the repeat study's table gives conflicting results, so nobody can tell from it whether the link was confirmed.
 - The osteoarthritis texts no longer call their study the largest one.
 - No spot was added or removed.
+
+Version 0.1.5 was made by the registry itself when its file format changed. It has the same content as 0.1.4.
 
 ## What changed in 0.1.4
 

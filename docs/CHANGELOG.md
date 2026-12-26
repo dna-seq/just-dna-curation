@@ -3,6 +3,9 @@
 - **On the test registry, rebuilt on format 0.14: statin_response 0.3.7 (875a0f199f28), cognitive_intelligence 3.0.4 (c2bf2fabdd1b),
   heart_vessels 0.1.4 (f9c447f91055), brain_ageing 0.1.3 (4e070046d408), sleep_rhythm_quirks 1.0.17 (74a0e0d1026e) and skin_looks
   0.4.11 (b23ed86a2876).** They hold the rows written below as "not built yet". What each changes is in its README. No review yet.
+- **Also on the test registry: big_five_personality_snps 3.2.16 (2d5e5483e90d), bones_joints_pain 0.1.6 (d8b1596e3da4), vo2max 3.0.7
+  (f6792dbc118c), gut_liver_teeth 0.3.10 (0cc8cb882271) and metabolism_kidneys 0.1.3 (b6e7876c24e4).** The kidney stones README counts
+  fifteen spots with evidence letter A and forty with B, after the East Asian results. No review yet.
 - One version number is skipped in each: shortly after midnight both registries re-published every module's newest version under the next
   patch number, recompiled by themselves for format 0.14 with the same content. Our numbers go one past the higher of the two registries.
 - **In production: metabolism_kidneys 0.1.1 (293ce938f5c3), its first public version, and eyes_ears 0.3.4 (e95f55039399).** Both digests

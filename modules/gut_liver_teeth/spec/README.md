@@ -1,4 +1,4 @@
-# Gut, liver and teeth (version 0.3.9)
+# Gut, liver and teeth (version 0.3.10)
 
 This module reads places in your DNA linked to fifteen traits of the gut, the gullet, the liver and the teeth: common
 complaints such as haemorrhoids and gallstones, measures such as liver fat, and a few conditions a doctor treats.
@@ -151,11 +151,13 @@ Where a share from common DNA spots is known, it is low: most of the differences
 other than these spots. The family and twin figures are higher because they count all inherited influences. Bilirubin is
 the exception: much of its inherited part sits at the one gene this module reads.
 
-## What changed in 0.3.9
+## What changed in 0.3.10
 
 - **The Barrett's section says that it covers two conditions.** Its study counted people with Barrett's oesophagus and people with gullet
   cancer together, so the section and its headlines now say "either condition". Earlier headlines named only Barrett's.
 - No figure or direction changed.
+
+Version 0.3.9 was made by the registry itself when its file format changed. It has the same content as 0.3.8.
 
 ## What changed in 0.3.8
 
