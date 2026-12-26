@@ -2,22 +2,28 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
-## State (2026-12-26, 01:40 CET)
+## State (2026-12-26, 03:30 CET)
 
-- **Open, in this order.** (1) **Bones, joints and pain 0.1.4 is held** (module seat's 655129372, the reviewer's ruling 655130067;
-  list in the audits folder, `cohort_pages_2100/review_five/VERDICT_bones.md`): 98 texts silent about a repeat test that did not
-  confirm (30 back pain, 23 Dupuytren's, 3 trigger finger, 42 migraine, the last also lacking the veterans study line 69 other
-  spots have); three frailty spots where the Swedish twins pointed the other way; 43 rows counting a version nearly everyone
-  carries (turn them as in sleep); at rs28755830, rs8032158, rs12881869 and rs58716951 keep B and write "The repeat study's table
-  gives conflicting results, so we cannot tell whether it confirmed this link", never "opposite direction". Not started.
-  (2) Brain ageing, three points that do not hold it (655131814): ten stroke-subtype spots whose repeat counted stroke in general,
-  stroke texts silent on a repeat, a warning that Finnish patients may be in both epilepsy studies. (3) Heart and vessels: the
-  texts do not mention the comparison in Japanese people and people of African ancestry. (4) Sleep: untouched walking-pace rows
-  still say "the study does not say which" version is less common. (5) Skin: tanning headlines do not say odds of what.
-- **Done since midnight, each answered under its message:** joint index regenerated; gut's Barrett's section covers either
-  condition; brain ageing's epilepsy heritability (q25 of pmid-37653029) and true reasons for dementia and stroke; heart and
-  vessels' three common-spot figures (q125 of pmid-38689001); the Big Five hold (`big_five_review/hill.py`: 14 Hill lines carry
-  no effect, rs74338595, neuroticism 8.3 %, q1310); skin's three holds and the eight melanoma sentences (`skin_review/`).
+- **Nothing of mine is half done; the five items open at 01:40 are written, pushed and answered.** Bones, joints and pain's hold
+  (fa5354082, answered under 655129372): 101 repeat-test sentences, 42 veterans study lines, 43 rows turned, four Dupuytren's rows
+  saying the table conflicts. Brain ageing's three points (73d44d20e, under 655131814). Heart and vessels' comparison in Japanese
+  people and people of African ancestry (643d25bf5). Sleep's 93 rows naming the less common version (87063b895). Skin's 34 tanning
+  headlines (15faa06bc). Scripts: `bones_review/review_0_1_4.py`, `brain_review2/review_0_1_1c.py`, `heart/review_0_1_2b.py`,
+  `sleep_review/which.py`, `skin_review/tanning_heads.py`.
+- **Next, in this order:** the rest of kidney stones (the 16 known regions, the five unsupported new ones, Cao 2025; change
+  `stones/rows.py` and `urate/rows.py` first, they still write "1 T" and "2 T" headlines where the rows say "carries T"). Then
+  what the module seat's next builds bring back.
+- **Waiting on others:** the module seat's README lines (bones: what letter B means and the migraine line; heart and vessels:
+  the heritability table, on which `check rows` and the export fail until it follows the vocabulary's 17.4, 18.8 and 16.1 %).
+  The lead's export change for a genotype's own figure (654994887), then thrombophilia's rs6025 T/T (11.45) and rs1799963 A/A
+  (6.74).
+- **Turning a row whose states are not neutral** (bones): the common version's two copies become `neutral` and "0 X copies", the
+  other two results take the opposite state; the text of the old no-copies result becomes the text of the new one. Take the
+  turned figure from the study's own printed figure in the reason, not from the row's rounded `effect_size`.
+- **A paper's "high confidence" is not "seen again in a separate group"** (stroke): it can rest on a check inside the discovery
+  data. Read the external column of the row's own table line before a text says that a spot was seen again.
+- **"Took no part" needs the cohort table read**: the epilepsy consortium's scan lists Finnish cohorts of its own.
+- **A reading heading's depth is `abstract`, `full_text`, `supplement` or `record`**; "full text" with a space is malformed.
 - **A heritability figure in vocab.yaml must be printed in its quote as a number of its own**: a table line holding it with
   sixteen digits fails; quote the line that prints "8.3%". **A vocab change to a heritability figure or section name always
   fails `check rows` on the README until the module seat follows**: commit, say which lines fail, and they change it.
