@@ -1521,7 +1521,7 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
   gut 0.3.11, then blood fats 3.0.14, then the two renamed sections of eyes_ears 0.3.7 (655270665). Its page is queued at just-dna-lite since 14:06.
 - Thrombophilia: the ARHGAP42 row landed (e7075d20e). Default: build it together with the "How common is it" table (roadmap RM44), which the scout does in queue order.
   The curator does bones and statins first and hands the README tables to this seat: each goes into that module's next version, never into a build under review.
-- The kit's v0.8.17 is out; take it with the daily batch at 20:10, not while a review runs.
+- The kit's v0.8.18 is out (it replaces v0.8.17); this seat takes it with the daily batch from 20:10, not while a review runs, and has told the curator and the lead so.
 - 14:37: Big Five 3.2.17 is public. For its next version: README introduction of openness names Schwaba 2026 alone, though rs2146180 is from 1,089 Korean women (mine);
   "the two large studies behind this section" for loneliness overlooks a third, PMID 29500382, and the note pmid-31518406 (curator, asked).
 - The "How common is it" tables of bones and statins are at the end of each module's PROGRESS.md (6f01542e3), ready for the README of the next version. No page shows
@@ -1606,3 +1606,5 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - The question about the highlight for key findings is on the desk: https://github.com/longevity-genie/desk/issues/266. No module carries the flag until it is answered.
 - 17:10: Anton asked in the general chat for a review of all modules for specific advice, and how often it applies in the cohort (655298484). The curator has it (655298614); this seat builds what changes.
 - Page of eyes_ears 0.3.9 asked at 17:08 (655298878), right after coronary 2.4.13. Then the reviews and publishes of coronary, eyes, statins 0.3.8, Big Five 3.2.18, muscle and strength 2.0.9.
+- 17:20: for "Worth acting on" in the report, the format has `actionability` on a variant row (fixed values, per genotype), empty in all our modules; our export does not write it, and
+  just-dna-lite's main does not read it. A star-allele row (DiplotypeRow) has no such field, only `recommendation_strength` and `drug`. Said to the curator and report-ui-builder (655300367).
