@@ -1349,9 +1349,9 @@ version, read `latest_version` on **both** registries and go one past the higher
 
 | Order | Module | State | Next |
 |---|---|---|---|
-| 1 | statin_response 0.3.7, sleep_rhythm_quirks 1.0.17, skin_looks 0.4.11, heart_vessels 0.1.4, brain_ageing 0.1.3 | **public** since 2026-12-26 05:30 | nothing |
+| 1 | statin_response 0.3.7, sleep_rhythm_quirks 1.0.17, skin_looks 0.4.11, heart_vessels 0.1.4, brain_ageing 0.1.3, metabolism_kidneys 0.1.3 | **public** since 2026-12-26 05:30 | nothing |
 | 2 | cognitive_intelligence 3.0.4 | **HELD** (655190333): the sentence "nobody has published how much of memory is inherited" and the section's name | the curator changes `vocab.yaml`, I the README; build 3.0.5, page, recheck |
-| 3 | metabolism_kidneys 0.1.3, vo2max 3.0.7, big_five_personality_snps 3.2.16, bones_joints_pain 0.1.6, gut_liver_teeth 0.3.10 | on the test registry; the kidney page is with the model-reviewer, the other four pages are being made | publish each once it is cleared |
+| 3 | vo2max 3.0.7, big_five_personality_snps 3.2.16, bones_joints_pain 0.1.6, gut_liver_teeth 0.3.10 | on the test registry; the VO2max page is with the model-reviewer, the other three pages are being made | publish each once it is cleared |
 | 4 | lipidmetabolism 3.0.14, eyes_ears 0.3.6 | the curator has the points (655119701, 655125142), not landed at 04:05 | then README: "at least 88 %" to "in the study"; the raw `**` in the air-puff introduction, "small" to "smaller"; build |
 
 The lookups of each earlier build are in `title_rebuild_backup/<name>_1226/` and `_1226b/`; they can go once the build is public.
