@@ -64,7 +64,7 @@ line, because a blood level, a fall in cholesterol and a pair of gene versions a
 
 | Report section | How common | Population | Source |
 |---|---|---|---|
-| Muscle symptoms on a statin | 27 in 100 on a statin and 27 in 100 on a dummy pill reported them over about 4 years | 19 trials, 123,940 people, mean age 63; so most such pain is not caused by the statin | PMID 36049498 |
+| Muscle symptoms on a statin | Over about four years, 27.1 % of people taking a statin reported muscle pain or weakness, compared with 26.6 % taking a dummy pill | 19 trials, 123,940 people, mean age 63. The statin caused a small excess, mostly mild; more than 90 % of the reports on a statin were not due to it | PMID 36049498 |
 
 ## What is in it
 
