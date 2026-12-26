@@ -1,5 +1,8 @@
 ## 2026-12-26
 
+- **Five builds on the test registry, none public yet**: thrombophilia 3.0.11 (74525f90fa8d), coronary 2.4.14 (517f4391c76a), gut_liver_teeth 0.3.13 (bce3baf0bdb3), eyes_ears
+  0.3.10 (1fa3f6ba220e) and big_five_personality_snps 3.2.19 (d1373d67763c). They carry the X-chromosome texts for men and the guideline steps below. Coronary leaves rs527052 out and has
+  351 spots. In the other four, no spot, figure or direction changed.
 - **Rows the module seat was waiting for**: fourteen results on the X chromosome (five in eyes_ears, five in thrombophilia,
   four in Big Five) now say that a man carries one copy, so two same letters in his file are that one copy; five eyes_ears texts that
   said "about 0 % of chromosomes" give the study's figure (0.1 to 0.5 %); coronary rs527052 is dropped, because the report printed a copy

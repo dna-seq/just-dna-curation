@@ -1632,3 +1632,7 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   desk tooling are told (655344974). The lead's session has done nothing since 03:25. When the curator is reachable again, update that kept post (✅ and the outcome).
 - **Lipids 3.0.15: its page is right and clicked through** (655344875), but it is not sent to review: it waits for the `actionable` mark, which our export cannot write yet (the lead's code). Clots and
   Coronary do not wait for the mark, because they correct public errors.
+- 22:57: **all five builds are on the test registry and their pages are asked** (655351689 Clots, 655351954 Coronary, 655352531 the other three). This replaces every "waits for the curator" line above.
+  Content signatures, to compare with a scratch strict compile before production: thrombophilia 3b978384f16a, coronary 6704043f693d, gut 040f5b8ec00d, eyes_ears b79ec6692941, Big Five
+  b32d78b4cdca. Next for each: `page_check.sh`, a review (a substitute before 01:00 for Clots and Coronary, else the model-reviewer), production, records, `done:` posts.
+  Unknown, not failed: alleles exit 4 for position-named or very rare spots with no Ensembl record; thrombophilia has no score to check; Big Five has no insertion or deletion to check.
