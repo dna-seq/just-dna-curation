@@ -28,6 +28,13 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - **Two roadmap items are done on this seat's side, told to the lead 2026-12-26:** statins' note on disagreeing units (real, one spot, in its
   PROGRESS) and the 31 open positions (all written; CYP2C19's are in production in drug_response 0.1.3, SLCO1B1 `*45` and CYP2C9 `*36` in
   statin_response 0.3.7; CYP2D6's and CYP2B6's wait in `panel_additions/` for those genes' release).
+- **The gene a variant acts on (roadmap, 30 Dec): start here** (`curator-scripts/effector_genes/genes.py`, 2026-12-26). The osteoarthritis study scored
+  8,785 genes itself on 24 lines of evidence: Supplementary Table 13 of `manual/pmid-40205036/files/41586_2025_8771_MOESM3_ESM.xlsx`, effector gene = score 3
+  or more. Of 291 rows, 277 placed: our gene is the only or the clear best one in 73, one other gene in 36, several in 126 (ours among them in 59),
+  none in 42; 14 rows named by position are not placed yet. So never swap in the top score: name the gene only where one stands, else say several or none.
+  A score is for the region, not the spot, and a region can hold several signals. Check old names first (AQPEP is LVRN, ACPL2 is PXYLP1): part of the 36
+  is only that. No tier moves. Then the other sections: Open Targets answers from here (GraphQL). "In or beside" now stands in 1,405 rows of five
+  modules, not 810. Rows of bones_joints_pain change only once 0.1.8 is reviewed.
 - **Coronary's 20 missing leads are settled** (`curator-scripts/coronary_leads/`, PROGRESS): ten rows, one already held under a newer name, nine left
   out for their letters. **Before a lead is called missing, look up its name at Ensembl**: three of the 20 were older names.
   **A new insertion or deletion is named by GRCh38 position from the start**, never by rs number, when dbSNP holds it both ways.
