@@ -1485,3 +1485,6 @@ The searches read abstracts in PubMed only, so this says "not found by this sear
   for sun patches. Two old papers without an abstract are unread: otosclerosis (PMID 5907023), constipation (PMID 4100315).
 - just-dna-lite's 52c12515 is on its main: the neutral "compared with" wording, the section title and text above the CYP2C9 result, and "Heritability does not
   apply to this section". Asked for the public statin_response 0.3.7's page drawn with it, for us and the model-reviewer.
+- The statins page came: `cohort_pages_2100/statin-0.3.7-main-52c12515.html` (ef960bf66f8b…), all 63 results as before, text right. Told just-dna-lite under
+  655259456: the CYP2C9 "result in full" links land on the person's SLCO1B1 result, and the fluvastatin explanation stands only above the first person's
+  CYP2C9 result. It holds nothing. Not a full review; the model-reviewer was asked for one of that section.
