@@ -1,6 +1,14 @@
 # Module release readiness
 
-## 26 December · Replacement reports pending
+## 26 December · Cohort verdicts
+
+The audit files in cohort_pages_2100/review_seven identify each exact HTML and Polygon digest. The initial desktop hold is closed. [Lite confirmed the design](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655189589) and I scrolled right in Chromium to verify that the gene stays in view and the last column is reachable. Both phone widths fit. The updated hint and cleanup of raw build codes were not in these pages. External destinations were intercepted and remain unknown.
+
+- [Statins 0.3.7, Sleep 1.0.17 and Skin 0.4.11 cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655189784). The statin comparison is correct in the opened row. Checked every changed sleep position against its earlier letter and size. All 154 populated results at those positions agree. The skin text no longer denies mixed-letter findings.
+- [Heart and vessels 0.1.4 and Brain ageing 0.1.3 cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655190293). The pressure gap has its own estimate. The five ambiguous sites with identical letters give no direction. The epilepsy overlap is explicit. Of 24 reoriented brain sites, 23 appear and rs4298492 is deliberately dropped.
+- [Cognition 3.0.4 held](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655190333). The memory statement is contradicted by [published twin research](https://pubmed.ncbi.nlm.nih.gov/10363039/). Curator and module asked to narrow it to the cited study and give the KIBRA table a standalone title. Follow up by 05:56 CET. Recheck the revised page. No need to add a new estimate.
+
+## 26 December · Initial source checks
 
 Done when the revised cohort pages match the exports, every table and control works on desktop and phone, and the module team has each verdict. [The builder took all eleven](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655185394). [Requested direct mentions](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655185605). Start with statins. No release clearance from source checks alone.
 
@@ -15,7 +23,7 @@ At 1cf2687ad the shared index check passed. The row check for statins, Big Five 
 | Skin and looks 0.4.11 | b23ed86a2876 | All 46 ambiguous identical pairs have unmatched headlines. Check that the details give no personal direction. |
 | Metabolism and kidneys 0.1.3 | b6e7876c24e4 | Found 16 East Asian study entries for PMID 40216741. Check the population and any repeated estimates. |
 
-Also awaiting sleep, brain ageing, heart and vessels, cognitive intelligence and maximal oxygen uptake. Check for any substitute verdict before duplicating a review.
+Awaiting the remaining reports on maximal oxygen uptake, Big Five, bones and gut. Check for any substitute verdict before duplicating a review.
 
 ## 26 December · Big Five secondary evidence hold before rebuild
 
