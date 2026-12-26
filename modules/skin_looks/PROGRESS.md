@@ -138,3 +138,16 @@ The curator's order of work for this module, and why that order.
   a table not read, one headline. Not done: the quotes of rs11829 and rs3765755, melanoma figures at eight spots of other
   traits. Done 2026-12-26 (curator-scripts/skin_review/tanning_heads.py): the 34 tanning headlines say
   "Lower poor-tanning odds: 2 C (0.93×/copy)", which six words do hold.
+
+## For the README: how common is it (written 2026-12-26, for the module seat)
+
+Every figure is quoted in its paper's note in `corpus/`. Colours are scales, so no share of people has them. No row for: Eye colour; Hair colour; Red hair; Skin colour (East Asian); Skin colour (European); Tanning (European).
+Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on this table).
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Melanoma | 6 in 100 white men and 4 to 5 in 100 white women are diagnosed in their lifetime | United States, 2018, the earliest stage included; by the authors' estimate half or more would never have caused harm | PMID 38242569 |
+| Hand eczema | about 15 in 100 have had it; 4 in 100 have it now | 66 studies of the general population | PMID 33548072 |
+| Acne | about 69 in 100 have had it by 16; after 25, 12 in 100 women and 3 in 100 men have it | pupils in Tirana, Albania; 749 adults examined | PMID 32259879, PMID 10495379 |
+| Atopic dermatitis (eczema) | 11 in 100 children and teenagers and 6 in 100 adults have it now | worldwide, 310 studies | PMID 39134072 |
+| Rough scaly patches from years of sun, which can turn into a skin cancer | 49 in 100 men and 28 in 100 women at an average age of 72 | Rotterdam, aged 45 and over | PMID 23510990 |

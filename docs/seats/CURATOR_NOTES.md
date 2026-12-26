@@ -19,12 +19,14 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - **Gout (Major 2024, PMID 39406924) is not readable yet, and that is unknown, not closed** (still so at 03:40 CET, 26 Dec): Europe PMC holds the
   abstract alone and no PMC copy; nature.com and its static host answered 503 to every request, a file known to exist
   included. Retry both, then the browser step, before anyone is asked.
-- **Next, unblocked: "how common is it" for the other modules.** The scout's table holds them all since 7c7b76e9b
-  (`scout/leads/how-common.tsv`, abstracts only). Bones and statins are done: `curator-scripts/holds1226/common.py` writes a note per
-  paper and the table into the module's PROGRESS.md, and the module seat puts it in the README. Take the modules in queue order. **Open
-  each paper**: the scout's weak-grip figure used a stricter mark (27 and 16 kg) than our section's study (30 and 20), and its
-  back-pain pair came from overlapping age bands. `check quotes --module` reads only notes a row cites; new notes need the full
-  `check quotes`, about four minutes in the background.
+- **"How common is it" is written for every module that can have it** (2026-12-26): a table in each PROGRESS.md for the module seat, a
+  note per paper; `curator-scripts/holds1226/common.py`, `common2.py`, `common3.py`, `commonlib.py`. just-dna-lite reads no such table
+  yet (the lead asked them). Open: raised lipoprotein(a)'s source study; napping's and red hair's counts, in the sections' own studies.
+  `check quotes --module` reads only notes a row cites; new notes need the full `check quotes`, some minutes in the background.
+- **A scout's figure is read in its paper before it is used**: weak grip had a stricter mark than our study's, loneliness was northern
+  Europe's alone, insomnia's 16 % is not the figure its paper calls the best (12 %), haemorrhoids' pool holds pregnant women and patients.
+- **A long background loop keeps this session "working"**, so the kit types neither /compact nor /reload-plugins. Test Springer by hand
+  at a wake (`curl -A curation-fetch/1.0 https://link.springer.com/`), never with a loop.
 - Thrombophilia's next version carries rs11224340's gene as ARHGAP42 (the paper prints ARHGAP4, on chromosome X).
 - **2026-12-26, 13:15 CET: six modules' review points are in, all by `curator-scripts/holds1226/`** (`lib.py` edits one block scalar
   in place and checks the parsed row). c16f64962: cognition, Big Five, bones, gut; 9f15f0cca: eyes and ears, cholesterol. Waiting on

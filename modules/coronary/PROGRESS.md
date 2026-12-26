@@ -157,3 +157,12 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
   pair without the raising version. rs12413409 counts the less common A (0.89 per copy, oriented_from G), because G is on about
   91 % of chromosomes. rs1333049's texts give the headline's pooled 1.24 and name the seven new studies' 1.29 beside it.
   rs6922269 and rs8055236 say "weak" in the headline; six words is the limit, so "weak evidence" with the figure does not fit.
+
+## For the README: how common is it (written 2026-12-26, for the module seat)
+
+Every figure is quoted in its paper's note in `corpus/`. 
+Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on this table).
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Coronary artery disease | 49 in 100 men and 32 in 100 women, from age 40 on | Framingham, United States, people examined in the 1970s, an older generation; chest pain from the heart counts | PMID 10023892 |

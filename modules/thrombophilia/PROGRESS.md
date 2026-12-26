@@ -13,3 +13,18 @@ The curator's order of work for this module, and why that order.
   rs1799963 (6.74) now carry their own figure, which the export writes on their lines (the lead's a1f268b7e).
 - 2026-12-26: rs11224340's gene is ARHGAP42, where the paper prints ARHGAP4, a gene on chromosome X (655269539). For the next version,
   with the section title "Blood clots in the veins in studies across several continents" proposed in place of "from biobanks worldwide".
+
+## For the README: how common is it (written 2026-12-26, for the module seat)
+
+Every figure is quoted in its paper's note in `corpus/`. The section titled "from biobanks worldwide" takes its new title at the next build.
+Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on this table).
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Blood clots in the veins (leg and lung clots) | about 9 in 100 women and 8 in 100 men by age 100; by age 70 about 4 in 100 of each | the whole of Denmark, 1995 to 2016, a first clot in a leg or lung | PMID 34746973 |
+| Blood clots in the veins, from a second large study | about 9 in 100 women and 8 in 100 men by age 100; by age 70 about 4 in 100 of each | the whole of Denmark, 1995 to 2016, a first clot in a leg or lung | PMID 34746973 |
+| Blood clots in the veins, from biobanks worldwide | about 9 in 100 women and 8 in 100 men by age 100; by age 70 about 4 in 100 of each | the whole of Denmark, 1995 to 2016, a first clot in a leg or lung | PMID 34746973 |
+| Blood clots in the veins, smaller or less certain effects | about 9 in 100 women and 8 in 100 men by age 100; by age 70 about 4 in 100 of each | the whole of Denmark, 1995 to 2016, a first clot in a leg or lung | PMID 34746973 |
+| Still sold in clotting test panels, no proven effect on clots | about 9 in 100 women and 8 in 100 men by age 100; by age 70 about 4 in 100 of each | the whole of Denmark, 1995 to 2016, a first clot in a leg or lung | PMID 34746973 |
+| The well-known inherited clotting changes | about 4 in 100 carry factor V Leiden and 3 in 100 the prothrombin change; a clot by age 100: about 9 in 100 women and 8 in 100 men, carriers or not | carriers: France, people with no clot in their history; clots: Denmark | PMID 19730248, PMID 34746973 |
+| Rare faults in the body's own clot brakes | 1 to 2 in 1,000 for protein C, and the same for antithrombin | blood donors, nearly all with a mild form; protein S not found | PMID 7740502, PMID 7947234 |

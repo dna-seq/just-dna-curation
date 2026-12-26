@@ -29,3 +29,12 @@ The curator's order of work for this module, and why that order.
   matched (PMID 6432676). Symptoms depend on more than this gene."
 
 ## Done
+
+## For the README: how common is it (written 2026-12-26, for the module seat)
+
+Every figure is quoted in its paper's note in `corpus/`. 
+Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on this table).
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Lactase persistence | about 72 in 100 in western, southern and northern Europe and 32 in 100 worldwide keep digesting milk sugar | people aged 10 and over, 89 countries; worked out from those who do not, 28 and 68 in 100 | PMID 28690131 |

@@ -227,3 +227,12 @@ The curator's order of work for this module, and why that order.
   rs1150752, rs62551639, rs72765272, rs2282040, rs12524535 and rs28510415 say how common the counted version is; the mood, wellbeing,
   worry and loneliness texts no longer read the 2026 study's silence as evidence; its size per trait for extraversion and openness.
   Left: worry's own share (a supplementary figure of Nagel 2018) and wellbeing's (Baselmans 2018, Okbay 2016).
+
+## For the README: how common is it (written 2026-12-26, for the module seat)
+
+Every figure is quoted in its paper's note in `corpus/`. A questionnaire score is something everyone has, so only loneliness has a share. No row for: Agreeableness; Conscientiousness; Extraversion; Mood instability; Neuroticism; Openness; Wellbeing; Worry.
+Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on this table).
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Loneliness | about 3 in 100 adults under 60 in northern Europe and 8 to 10 in eastern Europe; from age 60 about 5 and 21 | national surveys in Europe, one question on loneliness | PMID 35140066 |

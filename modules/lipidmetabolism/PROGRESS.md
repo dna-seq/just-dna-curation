@@ -21,3 +21,12 @@ The curator's order of work for this module, and why that order.
 - 2026-12-26, the review of 3.0.12 (the curator's holds1226/lipid.py): a raising version is now turned when it is on 88 % or more of
   chromosomes in the study or in 1000 Genomes Europeans, nine more spots; the most people at any one spot is 1,548,460; the PCSK9 texts'
   outcome is heart attack, coronary death or an artery operation, as the paper defines it.
+
+## For the README: how common is it (written 2026-12-26, for the module seat)
+
+Every figure is quoted in its paper's note in `corpus/`. A blood level is something everyone has. Raised lipoprotein(a), over 50 mg/dl, is quoted as 20 in 100 by a paper that did not measure it (PMID 27108248), so it waits for its source. No row for: Bad cholesterol, the LDL on a blood test; Blood fats, the triglycerides on a blood test; Good cholesterol, the HDL on a blood test; Lipoprotein(a), a fat particle you inherit; More spots for cholesterol and blood fats.
+Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on this table).
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Rare strong changes to cholesterol and heart risk | about 1 in 300 carry inherited very high cholesterol, one of the conditions in this section | 42 studies of the general population | PMID 32468833 |

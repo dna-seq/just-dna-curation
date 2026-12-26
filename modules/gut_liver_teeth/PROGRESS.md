@@ -111,3 +111,21 @@ The curator's order of work for this module, and why that order.
 - 2026-12-26, the hold of 0.3.10 (the curator's holds1226/gut.py): FinnGen's result in seven gallstone rows, Díaz-Muñoz 2026's East Asian
   result in four stool rows, the follow-up groups in 42 hernia rows. rs12700026 points the other way in East Asia, where the review had it
   pointing the same way. The twin figure for tooth development (pmid-9207765) is from its abstract.
+
+## For the README: how common is it (written 2026-12-26, for the module seat)
+
+Every figure is quoted in its paper's note in `corpus/`. Tooth decay or dentures is left out: the figure found counts people with no teeth left, another thing. No row for: Alcohol-related cirrhosis; Blood bilirubin; Liver fat estimated from blood tests, lower confidence; Liver iron; Stool frequency; Tooth decay or dentures (self-reported), lower confidence; Tooth development in children; Tooth development with baby-tooth counts, lower confidence.
+Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on this table).
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Haemorrhoids | about 1 in 4 have had them | 150 studies worldwide; clinic patients and pregnant women are among them, so probably fewer in people at large | PMID 41450176 |
+| Diverticular disease | over 5 in 100 are in hospital with an inflamed pouch once in their lifetime | New Zealand, aged 30 and over; many more have pouches without knowing | PMID 31396759 |
+| Fatty liver | about 30 in 100 adults have it now; 37 in 100 men and 26 in 100 women over all ages | worldwide, not caused by alcohol | PMID 39094335 |
+| Gallstones | 8 in 100 women and 5 in 100 men have them now; at 60, 25 and 15 have or had them | worldwide; at 60, 556 people in Stockholm | PMID 38382725, PMID 8578175 |
+| Irritable bowel syndrome | 12 in 100 women and 9 in 100 men by one definition; 4 in 100 overall by a stricter, newer one | adults, more than 30 countries | PMID 32702295 |
+| Inguinal hernia | 27 to 43 in 100 men and 3 to 6 in 100 women have an operation for it in their lifetime | Oxford, England, 1976 to 1986, and one county in Minnesota, 1989 to 2008 | PMID 8921464, PMID 23388353 |
+| Primary biliary cholangitis | about 2 in 10,000 | 25 countries | PMID 40398833 |
+| Barrett's oesophagus or gullet cancer | about 1 in 100 without risk signs and 6 in 100 over 50 have Barrett's | worldwide, seen through a camera; the cancer is not counted here | PMID 31152737 |
+| Tooth decay | about 28 in 100 have untreated decay in their adult teeth now | worldwide, 2021, all ages | PMID 40024264 |
+| Eosinophilic oesophagitis | about 4 in 10,000 | 15 countries; found more often in recent years | PMID 37331411 |

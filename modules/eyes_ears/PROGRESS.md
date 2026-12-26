@@ -154,3 +154,17 @@ The curator's order of work for this module, and why that order.
   Supplementary Data 2; vertigo's and glaucoma's case definitions.
 - 2026-12-26, the hold of 0.3.6: two section titles named in plain words, "Corneal thickness after accounting for a nearby DNA change" and
   "Open-angle glaucoma in studies across several continents".
+
+## For the README: how common is it (written 2026-12-26, for the module seat)
+
+Every figure is quoted in its paper's note in `corpus/`. A measurement is something everyone has. No row for: Corneal thickness; Corneal thickness after accounting for a nearby DNA change; How the cornea responds to an air puff.
+Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on this table).
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Fuchs corneal dystrophy | about 7 in 100 over 30 show signs on examination; 1 in 100 over 65 have the diagnosis | four studies worldwide; health records in the United States | PMID 35462618, PMID 37906001 |
+| Glaucoma (open-angle) | after age 70: 6 in 100 white, 16 in 100 black and 3 in 100 Asian people | 46 studies worldwide | PMID 17003413 |
+| Open-angle glaucoma in studies across several continents | after age 70: 6 in 100 white, 16 in 100 black and 3 in 100 Asian people | 46 studies worldwide | PMID 17003413 |
+| Keratoconus | about 5 in 1,000 at ages 20 to 29, the age with the most | worldwide; very uncertain, from 1 to 28 in 1,000 | PMID 40833011 |
+| Otosclerosis: a stiffened ear bone that dulls hearing | at least 10 in 1,000 women and 5 in 1,000 men at ages 50 to 59 | South Australia, 1984, counting only people who were operated on | PMID 6333941 |
+| Vertigo: the spinning feeling that comes from the balance organs | about 7 in 100 have had it | adults in Germany, by interview | PMID 16186531 |
