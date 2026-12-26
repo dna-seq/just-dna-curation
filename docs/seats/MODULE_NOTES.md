@@ -1534,7 +1534,7 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
 | cognitive_intelligence 3.0.5, big_five_personality_snps 3.2.17 | **public** | nothing |
 | gut_liver_teeth 0.3.11 (1fd4bb98896c), lipidmetabolism 3.0.14 (bb697b43ce3a) | **public** since 15:03, cleared by the model-reviewer | nothing |
 | eyes_ears 0.3.7 (6cdef3b613a4) | **public** since 15:05, cleared by the model-reviewer | nothing |
-| bones_joints_pain 0.1.8 (66e282ec4df2) | on the test registry since 15:06; its page is asked of just-dna-lite | page check, then the model-reviewer reads the two pain lines and the new table, then publish (production has 0.1.4) |
+| bones_joints_pain 0.1.8 (66e282ec4df2) | **public** since 16:43, cleared by the model-reviewer | nothing |
 | thrombophilia 3.0.10 (0e3dd73bc89c) | **public** since 16:35, cleared by the model-reviewer | nothing |
 | coronary 2.4.13 | **held**: seven new insertions and deletions are listed both ways, asked of the curator (655293159) to name them by position | when they land: export, clear `resolution.csv` and `verification.json`, enrich strict `use=unstated`, `check indels`, close, compile, publish on the test registry, ask its page |
 | gut_liver_teeth 0.3.12 (1fd4bb98896c), eyes_ears 0.3.8 (6cdef3b613a4) | on the test registry, README text cleared (655285122); digests are the public ones | the reviewer reads the pages, then publish |

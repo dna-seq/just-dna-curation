@@ -1,5 +1,7 @@
 ## 2026-12-26
 
+- **bones_joints_pain 0.1.8 is in production** (just-dna-seq, 66e282ec4df2, the reviewed digest), in place of 0.1.4: 97 results say that a repeat test did not confirm them, 43 spots count
+  their less common version, and each section says how common its condition is.
 - **cognitive_intelligence 3.0.6 is in production** (just-dna-seq, 9f38ba6601e2, the reviewed digest): inherited shares from twin studies for four sections.
 - **thrombophilia 3.0.10 is in production** (just-dna-seq, 0e3dd73bc89c, the reviewed digest): the right gene at rs11224340, and how common clots are.
 - coronary: ten leads of its main study that the module never held, seven insertions or deletions and three single letters, three of them seen
