@@ -140,27 +140,36 @@ heritability:
     short: "Parkinson's, from common spots"
     note: "between 18 % and 26 % of what makes people differ in their tendency to the disease, in patients examined by a clinician; what common spots explain together, not the 47 in this section"
 
+  - trait: "epilepsy of any kind"
+    kind: snp
+    value: "0.177"
+    cites: ["pmid-37653029#q25"]
+    groups: [epilepsy_lead]
+    short: "Epilepsy of any kind, from common spots"
+    note: "between 15.5 % and 19.9 % of what makes people differ in their tendency to epilepsy; what common spots explain together, not the spots in this section alone"
+  - trait: "generalised epilepsy"
+    kind: snp
+    value: "0.396"
+    cites: ["pmid-37653029#q25"]
+    groups: [generalised_epilepsy_lead]
+    short: "Generalised epilepsy, from common spots"
+    note: "between 34.3 % and 44.6 % of what makes people differ in their tendency to generalised epilepsy; what common spots explain together, not the spots in this section alone"
+
 heritability_unknown:
   dementia_lead: >-
-    Not yet found. The scan these rows come from measures no inherited share of its own, and a figure from
-    a study this module does not cite would be a number nobody here has checked. What the scan does say is that
+    Not yet found. The study gives a figure only on a scale that depends on how many patients it happened to
+    include, so it is no share for people in general. What the scan does say is that
     these spots together move the odds a little and that one spot outside this section, APOE, moves them a great
     deal more
   stroke_lead: >-
-    Not yet found. The scan these rows come from measures no inherited share of its own, and a figure taken from
-    a study this module does not cite would be a number nobody here has checked
+    Not yet found. The study gives a figure only on a scale that depends on how many patients it happened to
+    include, so it is no share for people in general
   stroke_large_artery_lead: >-
-    Not yet found. The scan these rows come from measures no inherited share of its own, and a figure taken from
-    a study this module does not cite would be a number nobody here has checked
+    Not yet found. The study gives a figure only on a scale that depends on how many patients it happened to
+    include, so it is no share for people in general
   stroke_cardioembolic_lead: >-
-    Not yet found. The scan these rows come from measures no inherited share of its own, and a figure taken from
-    a study this module does not cite would be a number nobody here has checked
+    Not yet found. The study gives a figure only on a scale that depends on how many patients it happened to
+    include, so it is no share for people in general
   stroke_small_vessel_lead: >-
-    Not yet found. The scan these rows come from measures no inherited share of its own, and a figure taken from
-    a study this module does not cite would be a number nobody here has checked
-  epilepsy_lead: >-
-    Not yet found. The scan these rows come from measures no inherited share of its own, and a figure taken from
-    a study this module does not cite would be a number nobody here has checked
-  generalised_epilepsy_lead: >-
-    Not yet found. The scan these rows come from measures no inherited share of its own, and a figure taken from
-    a study this module does not cite would be a number nobody here has checked
+    Not yet found. The study gives a figure only on a scale that depends on how many patients it happened to
+    include, so it is no share for people in general
