@@ -6,12 +6,12 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 
 | Priority | Module | Holder | State |
 |---|---|---|---|
-| 1 | coronary | | 2.4.12 in production (the registry's own copy of 2.4.11, misleads at rs527052); 2.4.13 on the test registry is held over rs527052 alone, the curator is asked to drop that spot |
-| 2 | big_five_personality_snps | | 3.2.17 in production; 3.2.18 on the test registry is held (26 Dec): four X-chromosome results tell men "two copies", the curator is asked for the rows |
+| 1 | coronary | | 2.4.12 in production (the registry's own copy of 2.4.11, misleads at rs527052); 2.4.14 on the test registry (26 Dec) leaves rs527052 out, 351 spots; waits for its page and review |
+| 2 | big_five_personality_snps | | 3.2.17 in production; 3.2.19 on the test registry (26 Dec): four X-chromosome results say what they mean for men; waits for its page and review |
 | 3 | sleep_rhythm_quirks | | 1.0.17 in production (just-dna-seq, 26 Dec) |
 | 4 | skin_looks | curator | 0.4.12 in production (just-dna-seq, 26 Dec); no wrinkles section: the paper that could have reopened it reports perceived facial age (1bee3752) |
-| 5 | eyes_ears | curator | 0.3.9 in production, 642 spots (26 Dec); next: five air-puff spots on the X chromosome tell men that they carry two copies |
-| 6 | gut_liver_teeth | curator | 0.3.12 in production (26 Dec) |
+| 5 | eyes_ears | curator | 0.3.9 in production, 642 spots; 0.3.10 on the test registry (26 Dec): X-chromosome results for men; waits for its page and review |
+| 6 | gut_liver_teeth | curator | 0.3.12 in production; 0.3.13 on the test registry (26 Dec): five results with guideline steps; waits for its page and review |
 | 7 | bones_joints_pain | curator | 0.1.8 in production (26 Dec) |
 | 8 | heart_vessels | curator | 0.1.4 in production, its first public version (just-dna-seq, 26 Dec): blood pressure only; the other traits follow |
 | 9 | brain_ageing | curator | 0.1.4 in production (26 Dec) |
@@ -20,7 +20,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 12 | metabolism_kidneys | curator | 0.1.3 in production (just-dna-seq, 26 Dec): urate and kidney stones; the other traits follow |
 | 13 | cancer_risk | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 14 | lipidmetabolism | | 3.0.14 in production; 3.0.15 on the test registry (26 Dec), waits for its page and review |
-| 15 | thrombophilia | | 3.0.10 in production (26 Dec) |
+| 15 | thrombophilia | | 3.0.10 in production; 3.0.11 on the test registry (26 Dec): X-chromosome results for men, contraceptives named; waits for its page and review |
 | 16 | vo2max | | 3.0.7 in production (just-dna-seq, 26 Dec), the three deletions written backwards corrected; 152 variants, weak evidence flagged |
 | 17 | risk_impulsivity_snps | | not assessed: antonkulaga/risk_impulsivity_snps 2.0.4 on the main registry (474 variants); pull, check against the shared standard, re-curate |
 | 18 | longevitymap | | 3.0.1 in production (just-dna-seq, 16 Dec), re-curated; reports on both genomes checked by the model-reviewer 14 Dec; open: the evidence-tier legend |
