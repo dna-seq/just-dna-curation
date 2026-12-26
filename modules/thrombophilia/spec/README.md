@@ -1,4 +1,4 @@
-# Thrombophilia: inherited blood-clotting risk (version 3.0.8)
+# Thrombophilia: inherited blood-clotting risk (version 3.0.10)
 
 This module reads the places in your DNA that change the odds of a blood clot in a vein (venous
 thromboembolism: deep vein thrombosis or a clot in the lungs). It covers the classic inherited
@@ -9,6 +9,15 @@ spots of large genetic studies of these clots.
 Most common spots change the odds by a few percent each. A result here is not a diagnosis: age, body
 weight, surgery, long immobility, cancer, pregnancy and hormone medicines matter far more, and a clotting
 blood test, not a DNA file, confirms a deficiency.
+
+## What changed in 3.0.10
+
+- **rs11224340 names the right gene, ARHGAP42,** on chromosome 11, where the spot is. The study's table prints ARHGAP4, a gene on the X chromosome.
+- **A new table says how common blood clots in the veins are,** and how many people carry the well-known changes.
+- One section has a plainer name, "Blood clots in the veins in studies across several continents".
+- No spot, figure or direction of a result changed.
+
+Version 3.0.9 was made by the registry itself when its file format changed. It has the same content as 3.0.8.
 
 ## What changed in 3.0.8
 
@@ -90,7 +99,7 @@ claim resting on a verbatim quote of the paper or the database record it came fr
 | Rare faults in the body's own clot brakes | 72 | S | ClinVar, read 2026-12-16; PMIDs 29452444, 7742536, 40029645 |
 | Blood clots in the veins (leg and lung clots) | 90 | B | Ghouse 2023 (PMID 36658437), Supplementary Table 2 |
 | Blood clots in the veins, from a second large study | 48 | B | Thibord 2022 (PMID 36154123); GWAS Catalog |
-| Blood clots in the veins, from biobanks worldwide | 2 | B | PMID 40554366, Table 1 |
+| Blood clots in the veins in studies across several continents | 2 | B | PMID 40554366, Table 1 |
 | Blood clots in the veins, smaller or less certain effects | 2 | B, C | Heit 2011 (PMID 21463476) |
 | Still sold in clotting test panels, no proven effect on clots | 4 | C, D | Simone 2013; PMIDs 31948344, 8598867 |
 
@@ -112,7 +121,7 @@ The report lists one section per entry below.
   and lungs (Ghouse 2023). Each changes the odds by a few percent.
 - **Blood clots in the veins, from a second large study:** common spots from a second large study (Thibord 2022), away from
   every spot in the section above.
-- **Blood clots in the veins, from biobanks worldwide:** two further spots from a study pooling biobanks on several
+- **Blood clots in the veins in studies across several continents:** two further spots from a study pooling biobanks on several
   continents.
 - **Blood clots in the veins, smaller or less certain effects:** two spots. One sits in the gene for clotting factor V and
   is not factor V Leiden; its link to clots did not meet the strict standard that large studies use. The other sits near
@@ -129,6 +138,21 @@ The report lists one section per entry below.
   **S**: an effect that matters by itself. **A**: found in a large study and found again in a separate group of
   people. **B**: found in one large study. **C**: the link did not meet the strict standard that large studies use.
   **D**: looked for and not found, or contradicted.
+
+## How common is it
+
+How many people get a blood clot in a vein, or carry a change, so that "higher odds" means something. Each figure is for the people named
+beside it, and it may differ where you live. Do not multiply a percentage here by the odds of a DNA spot: the answer would be wrong.
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Blood clots in the veins (leg and lung clots) | about 9 in 100 women and 8 in 100 men by age 100; by age 70 about 4 in 100 of each | the whole of Denmark, 1995 to 2016, a first clot in a leg or lung | PMID 34746973 |
+| Blood clots in the veins, from a second large study | about 9 in 100 women and 8 in 100 men by age 100; by age 70 about 4 in 100 of each | the whole of Denmark, 1995 to 2016, a first clot in a leg or lung | PMID 34746973 |
+| Blood clots in the veins in studies across several continents | about 9 in 100 women and 8 in 100 men by age 100; by age 70 about 4 in 100 of each | the whole of Denmark, 1995 to 2016, a first clot in a leg or lung | PMID 34746973 |
+| Blood clots in the veins, smaller or less certain effects | about 9 in 100 women and 8 in 100 men by age 100; by age 70 about 4 in 100 of each | the whole of Denmark, 1995 to 2016, a first clot in a leg or lung | PMID 34746973 |
+| Still sold in clotting test panels, no proven effect on clots | about 9 in 100 women and 8 in 100 men by age 100; by age 70 about 4 in 100 of each | the whole of Denmark, 1995 to 2016, a first clot in a leg or lung | PMID 34746973 |
+| The well-known inherited clotting changes | about 4 in 100 carry factor V Leiden and 3 in 100 the prothrombin change; a clot by age 100: about 9 in 100 women and 8 in 100 men, carriers or not | carriers: France, people with no clot in their history; clots: Denmark | PMID 19730248, PMID 34746973 |
+| Rare faults in the body's own clot brakes | 1 to 2 in 1,000 for protein C, and the same for antithrombin | blood donors, nearly all with a mild form; protein S not found | PMID 7740502, PMID 7947234 |
 
 ## How heritable is it
 
@@ -147,7 +171,7 @@ section holds rows of more than one trait, its row names each.
 | Blood clots in the veins, smaller or less certain effects | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Blood clots in the veins (leg and lung clots) | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Blood clots in the veins, from a second large study | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
-| Blood clots in the veins, from biobanks worldwide | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Blood clots in the veins in studies across several continents | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Rare faults in the body's own clot brakes | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
 
 ## Read rows, not a sum

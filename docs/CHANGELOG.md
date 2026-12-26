@@ -1,5 +1,7 @@
 ## 2026-12-26
 
+- thrombophilia 3.0.10 on the test registry (0e3dd73bc89c): rs11224340 names ARHGAP42, a plainer section title, and a README table on how common clots are.
+- big_five_personality_snps: mood instability has a twin figure, 31 % (PMID 20695804). Worry still has none. Not built yet.
 - Twin and family figures for 13 report sections of six modules that said "not yet found": schooling, thinking tests, two on memory, reaction time,
   Parkinson's disease, epilepsy, stroke, lean mass, haemorrhoids, eosinophilic oesophagitis, skin colour in East Asians and Fuchs dystrophy.
   21 papers noted, mostly from their abstracts. Dementia, three kinds of stroke and keratoconus still have none; their reasons name what was measured nearby. Not built yet.

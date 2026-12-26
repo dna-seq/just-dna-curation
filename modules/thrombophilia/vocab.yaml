@@ -16,7 +16,7 @@ neutral_tiers: [A, B, C, D]   # no per-variant weights: every genotype weighs 0;
 groups:
   anchor_lead: {method: gwas-lead, category: "Blood clots in the veins (leg and lung clots)", source: "Ghouse 2023, PMID 36658437, Supplementary Table 2 (93 loci)"}
   merged_locus: {method: gwas-lead, category: "Blood clots in the veins, from a second large study", source: "Thibord 2022, PMID 36154123, combined analyses"}
-  gbmi_novel: {method: gwas-lead, category: "Blood clots in the veins, from biobanks worldwide", source: "PMID 40554366, Table 1"}
+  gbmi_novel: {method: gwas-lead, category: "Blood clots in the veins in studies across several continents", source: "PMID 40554366, Table 1"}
   functional: {method: functional, category: "The well-known inherited clotting changes", source: "factor V Leiden, prothrombin G20210A, ABO non-O, PROCR"}
   deficiency: {method: clinvar, category: "Rare faults in the body's own clot brakes", source: "ClinVar P/LP in SERPINC1, PROC, PROS1"}
   legacy: {method: expert-curated, category: "Still sold in clotting test panels, no proven effect on clots", source: "MTHFR C677T, SERPINE1 4G/5G, FGB -455G>A, ITGB3 Leu33Pro: kept so an old test report can be answered; the FGB and ITGB3 studies measured other outcomes, so this is absence of evidence for venous clots, not a measured null for every outcome"}

@@ -1535,7 +1535,8 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
 | gut_liver_teeth 0.3.11 (1fd4bb98896c), lipidmetabolism 3.0.14 (bb697b43ce3a) | **public** since 15:03, cleared by the model-reviewer | nothing |
 | eyes_ears 0.3.7 (6cdef3b613a4) | **public** since 15:05, cleared by the model-reviewer | nothing |
 | bones_joints_pain 0.1.8 (66e282ec4df2) | on the test registry since 15:06; its page is asked of just-dna-lite | page check, then the model-reviewer reads the two pain lines and the new table, then publish (production has 0.1.4) |
-| thrombophilia, statin_response | rows or tables ready for a next version | after the above, see the bullets of 14:20 and 14:37 |
+| thrombophilia 3.0.10 (0e3dd73bc89c) | on the test registry since 15:19; its page is asked | page check, review, publish (production has 3.0.9, the registry's own copy of 3.0.8) |
+| statin_response, then the modules below | tables ready | next builds |
 
 **The README of bones 0.1.8 (mine):** line 1 still says 0.1.6; both heritability tables (pain in several places, and back pain as the curator settles it); "did not ask in how many
 places" is untrue, the Italian study collected a body map it has not reported; the "nearest figure there is" sentence under 0.1.7; the curator's "How common is it" table from
@@ -1552,3 +1553,9 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   `CURATION_ASSEMBLIES` is the `assemblies` folder beside `sources` on the large volume; set it in the same command.
 - The curator's "How common is it" tables stand at the end of `PROGRESS.md` in every module that can have one (22df7ce57). Each goes into that module's next version,
   never a build under review. Next versions with something ready: thrombophilia (the ARHGAP42 row and its table), then statin_response.
+- **thrombophilia: never remove `spec/resolution.csv` before enriching, only `verification.json`.** It holds a hand-corrected line for rs1572088853 (TC>T alone). I removed it
+  today: the enrichment brought back the reversed T>TC line as a second one. Seen by comparing by rsid, restored from git, enriched again; the committed file is unchanged.
+  Before any module's enrichment: `grep -n 'keeps its resolution' docs/seats/MODULE_NOTES.md`, and compare the new file with the old by rsid, never line by line.
+- `check indels` on thrombophilia is unknown for two rare changes without a public record (rs2468376955, rs2526594866); neither changed.
+- Thirteen sections in cognitive_intelligence, brain_ageing, bodybuilding, gut_liver_teeth, skin_looks and eyes_ears have a twin or family figure now (77b91c3a5). The README
+  lines are at the end of each PROGRESS.md; until they are copied, `check rows` fails there on exactly those lines. Put them in with each module's "How common is it" table.
