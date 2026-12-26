@@ -66,8 +66,9 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Table 1, discovery meta-analysis (23andMe and GPC, sample-size based): P 4.15×10−8, N 122,886; betas on cohort scales (GPC 0.018 for G); final analysis with 23andMe replication, deCODE and UK Biobank P 5.44×10−10, N 169,507"
   statistical_test: >-
-    The study's first stage: two groups pooled by how many people each held, 122,886 people. Its final
-    analysis added three more groups, 169,507 people in all, and the evidence was stronger there
+    The study's first stage: two groups pooled by how many people each held, 122,886 people. Its final analysis
+    added three more groups, 169,507 people in all, and the combined analysis gave stronger evidence; how each added
+    group pointed on its own is not read here
   sample_size: 122886
   sample_unit: individuals
   curator: claude-opus-5-5

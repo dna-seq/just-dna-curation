@@ -4,15 +4,17 @@ group: loneliness_affective_legacy
 trait: loneliness
 verdict: re-tiered
 verdict_reason: >-
-  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of 0.02 for T written as a beta;
-  that value is in none of the tables read for this row. The row rests on Nagel 2018 (item-level) (pmid-29500382#q371):
-  genome-wide significant for loneliness there, Z 5.743 for T, P 9.306e-09. It is not a lead variant of Schwaba 2026 nor
-  listed among a lead's independent significant SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For
-  Nagel 2018 (item-level), its UK Biobank sample is inside the anchor, so the two are not independent. Schwaba 2026's Table
-  S33 (genes mapped to genome-wide significant neuroticism SNPs) lists it among the independent significant SNPs of ERBB4
-  (pmid-42686911#q1306), without an effect or a lead of its own, so it is significant there too but not a lead: tier C stands.
-  The seed's other records are kept unchecked (pmid-29970889, pmid-31518406): the analysis behind it is not one of the tables
-  read for this row.
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of 0.02 for T written as a
+  beta; that value is in none of the tables read for this row. The row rests on Nagel 2018 (item-level)
+  (pmid-29500382#q371): genome-wide significant for loneliness there, Z 5.743 for T, P 9.306e-09. It is not a lead
+  variant of Schwaba 2026 nor listed among a lead's independent significant SNPs (Supplementary Tables 6 to 10):
+  tier C (REQUIREMENTS), no weight. For Nagel 2018 (item-level), its UK Biobank sample is inside the anchor, so the
+  two are not independent. Schwaba 2026's Table S33 (genes mapped to genome-wide significant neuroticism SNPs) lists
+  it among the independent significant SNPs of ERBB4 (pmid-42686911#q1306), without an effect or a lead of its own,
+  so it is significant there too but not a lead: tier C stands. The seed's other records are kept unchecked
+  (pmid-29970889, pmid-31518406): the analysis behind it is not one of the tables read for this row. Abdellaoui
+  2019's Table 1 prints the pair C/T and a standardised beta of 0.02 without saying which letter the beta is for, as
+  at rs599550 and rs773020; the line carries no effect letter since 2026-12-26.
 previous_tier: none
 tier:
   value: C
@@ -112,12 +114,7 @@ studies:
   p_value: '2.19e-9'
   p_value_num: 2.19e-9
   stat_significance: significant
-  effect_allele: C
-  effect_size: 0.02
-  effect_measure: beta
-  effect_unit: >-
-    change in the study's loneliness measure, standardised per copy of the effect allele
-  analysis_note: "Table 1 of the paper, read from the cached full text; the other letter is T"
+  analysis_note: "Table 1 of the paper, read from the cached full text: A1/A2 C/T, standardised beta 0.02 (SE 0.003); the paper does not say which allele the beta is for"
   statistical_test: >-
-    Several studies pooled; the other letter is T
+    Several studies pooled; the paper does not say which version of the variant its figure is for
   curator: claude-opus-5

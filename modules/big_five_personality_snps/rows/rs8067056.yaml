@@ -4,14 +4,18 @@ group: neuroticism_legacy
 trait: neuroticism
 verdict: re-tiered
 verdict_reason: >-
-  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of -9.322 for T written as a beta;
-  it is Nagel 2018's meta-analysis Z (pmid-29942085#q13, Z -9.322 for T), a z-score, not a beta. The seed allele and sign
-  match it. Genome-wide significant for neuroticism there (P 1.146e-20), not a lead in Schwaba 2026, but listed among the
-  independent significant SNPs of anchor leads neuroticism/rs111273167, neuroticism/rs199457, which carry the signal in
-  their own row: tier C, no weight. For Nagel 2018, it shares UK Biobank and 23andMe with the anchor, so the two are not
-  independent. The seed's record from Hill 2020 is kept unchecked: the variant is not in its main text and its supplement
-  was not read. The seed's genotypes were written on A/T, an alternate Nagel 2018 did not test; Ensembl 116 lists the site
-  as multi-allelic (db-ensembl-116#q11) with Nagel 2018's T and C among its alleles, so the genotypes are now Nagel 2018's.
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of -9.322 for T written as
+  a beta; it is Nagel 2018's meta-analysis Z (pmid-29942085#q13, Z -9.322 for T), a z-score, not a beta. The seed
+  allele and sign match it. Genome-wide significant for neuroticism there (P 1.146e-20), not a lead in Schwaba 2026,
+  but listed among the independent significant SNPs of anchor leads neuroticism/rs111273167, neuroticism/rs199457,
+  which carry the signal in their own row: tier C, no weight. For Nagel 2018, it shares UK Biobank and 23andMe with
+  the anchor, so the two are not independent. The seed's record from Hill 2020 is kept unchecked: the variant is not
+  in its main text and its supplement was not read. The seed's genotypes were written on A/T, an alternate Nagel
+  2018 did not test; Ensembl 116 lists the site as multi-allelic (db-ensembl-116#q11) with Nagel 2018's T and C
+  among its alleles, so the genotypes are now Nagel 2018's. Hill 2020's line (pmid-30867560) points the opposite way
+  to the row's main study, as it does at all 14 rows that carry one; its letter columns may be swapped, which
+  nothing read here settles. No sign is changed: the line keeps its place and its probability, carries no effect,
+  and counts neither for nor against (model-reviewer, 2026-12-26).
 previous_tier: none
 tier:
   value: C
@@ -27,9 +31,10 @@ genotypes:
     study reports the direction and how strong the statistical evidence is, not how large the difference is on
     a personality scale. The newest and largest study (about 1.1 million people) places this spot within a
     signal it links to personality, led by nearby variants (rs111273167, rs199457), whose own results are
-    reported separately. Personality is shaped far more by upbringing, life experience and chance than by any
-    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
-    psychological assessment.
+    reported separately. One more study, of about 270,000 people, points the other way at this spot. Its table
+    may name the two versions the other way round, so it is not counted here as agreeing or disagreeing.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and
+    this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: C/T
   state: neutral
   phenotype: "Lower neuroticism: 1 T"
@@ -39,9 +44,11 @@ genotypes:
     average. The study reports the direction and how strong the statistical evidence is, not how large the
     difference is on a personality scale. The newest and largest study (about 1.1 million people) places this
     spot within a signal it links to personality, led by nearby variants (rs111273167, rs199457), whose own
-    results are reported separately. Personality is shaped far more by upbringing, life experience and chance
-    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
-    a psychological assessment.
+    results are reported separately. One more study, of about 270,000 people, points the other way at this
+    spot. Its table may name the two versions the other way round, so it is not counted here as agreeing or
+    disagreeing. Personality is shaped far more by upbringing, life experience and chance than by any single
+    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 - genotype: T/T
   state: neutral
   phenotype: "Lower neuroticism: 2 T"
@@ -51,9 +58,10 @@ genotypes:
     reports the direction and how strong the statistical evidence is, not how large the difference is on a
     personality scale. The newest and largest study (about 1.1 million people) places this spot within a
     signal it links to personality, led by nearby variants (rs111273167, rs199457), whose own results are
-    reported separately. Personality is shaped far more by upbringing, life experience and chance than by any
-    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
-    psychological assessment.
+    reported separately. One more study, of about 270,000 people, points the other way at this spot. Its table
+    may name the two versions the other way round, so it is not counted here as agreeing or disagreeing.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and
+    this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 flags:
 - token: in_lead_set:neuroticism/rs111273167
   cites:
@@ -94,13 +102,8 @@ studies:
   p_value: '1.11686324778e-12'
   p_value_num: 1.11686324778e-12
   stat_significance: significant
-  effect_allele: T
-  effect_size: 0.012341
-  effect_measure: beta
-  effect_unit: >-
-    change in the score for the general factor of neuroticism per copy of the effect allele; the paper's column is headed
-    odds ratio and holds a beta, which the GWAS Catalog read the same way
-  analysis_note: "genome-wide association scan in the UK Biobank; Supplementary Table 3, the line where this variant is its own lead, the other letter being C"
+  analysis_note: "genome-wide association scan in the UK Biobank; Supplementary Table 3, the line where this variant is its own lead, the other letter being C; the table's letter and beta are T 0.012341, the opposite way to this row's main study; the letter columns may be swapped, so no effect is written"
   statistical_test: >-
-    A scan of the whole genome in the UK Biobank; the other letter is C
+    A scan of the whole genome in the UK Biobank. Its table points the opposite way to this row's main study and may
+    name the two versions the other way round, so it is not counted as agreeing
   curator: claude-opus-5

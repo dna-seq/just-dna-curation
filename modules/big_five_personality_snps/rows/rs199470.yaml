@@ -4,17 +4,20 @@ group: neuroticism_legacy
 trait: neuroticism
 verdict: re-tiered
 verdict_reason: >-
-  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of -0.014231 for C written as a
-  beta; that value is Hill 2020's own, Supplementary Table 3 (pmid-30867560#q7), read from the publisher's file host and
-  confirmed on 2026-12-23. The row rests on Nagel 2018 (pmid-29942085#q117): genome-wide
-  significant for neuroticism there, Z -9.421 for T, P 4.478e-21. It is not a lead variant of Schwaba 2026 nor listed among
-  a lead's independent significant SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Nagel 2018,
-  its UK Biobank sample is inside the anchor, so the two are not independent. Also genome-wide significant in Luciano 2018,
-  Nagel 2018 (item-level), the same direction once aligned to one allele, a sample not independent of the first. Genome-wide
-  significant for the worry cluster score in Nagel 2018 (worry cluster), mood swings in Nagel 2018 (item-level) too, a different
-  analysis, kept as further studies. At this SNP only UK Biobank contributed to Nagel 2018 (directions -??, N 362,312).
-  The seed's other record is kept unchecked (pmid-30867560): the analysis behind it is not one of the tables read for this
-  row.
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of -0.014231 for C written
+  as a beta; that value is Hill 2020's own, Supplementary Table 3 (pmid-30867560#q7), read from the publisher's file
+  host and confirmed on 2026-12-23. The row rests on Nagel 2018 (pmid-29942085#q117): genome-wide significant for
+  neuroticism there, Z -9.421 for T, P 4.478e-21. It is not a lead variant of Schwaba 2026 nor listed among a lead's
+  independent significant SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Nagel 2018, its
+  UK Biobank sample is inside the anchor, so the two are not independent. Also genome-wide significant in Luciano
+  2018, Nagel 2018 (item-level), the same direction once aligned to one allele, a sample not independent of the
+  first. Genome-wide significant for the worry cluster score in Nagel 2018 (worry cluster), mood swings in Nagel
+  2018 (item-level) too, a different analysis, kept as further studies. At this SNP only UK Biobank contributed to
+  Nagel 2018 (directions -??, N 362,312). The seed's other record is kept unchecked (pmid-30867560): the analysis
+  behind it is not one of the tables read for this row. Hill 2020's line (pmid-30867560) points the opposite way to
+  the row's main study, as it does at all 14 rows that carry one; its letter columns may be swapped, which nothing
+  read here settles. No sign is changed: the line keeps its place and its probability, carries no effect, and counts
+  neither for nor against (model-reviewer, 2026-12-26).
 previous_tier: none
 tier:
   value: C
@@ -29,9 +32,10 @@ genotypes:
     people, the C version went with higher neuroticism scores than the T version, on average. The study
     reports the direction and how strong the statistical evidence is, not how large the difference is on a
     personality scale. The newest and largest study (about 1.1 million people) does not count this spot among
-    its main findings. Personality is shaped far more by upbringing, life experience and chance than by any
-    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
-    psychological assessment.
+    its main findings. One more study, of about 270,000 people, points the other way at this spot. Its table
+    may name the two versions the other way round, so it is not counted here as agreeing or disagreeing.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and
+    this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: C/T
   state: neutral
   phenotype: "Lower neuroticism: 1 T"
@@ -40,9 +44,11 @@ genotypes:
     study of about 362,000 people, each T copy went with lower neuroticism scores than a C copy, on average.
     The study reports the direction and how strong the statistical evidence is, not how large the difference
     is on a personality scale. The newest and largest study (about 1.1 million people) does not count this
-    spot among its main findings. Personality is shaped far more by upbringing, life experience and chance
-    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
-    a psychological assessment.
+    spot among its main findings. One more study, of about 270,000 people, points the other way at this spot.
+    Its table may name the two versions the other way round, so it is not counted here as agreeing or
+    disagreeing. Personality is shaped far more by upbringing, life experience and chance than by any single
+    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 - genotype: T/T
   state: neutral
   phenotype: "Lower neuroticism: 2 T"
@@ -51,9 +57,10 @@ genotypes:
     people, the T version went with lower neuroticism scores than the C version, on average. The study reports
     the direction and how strong the statistical evidence is, not how large the difference is on a personality
     scale. The newest and largest study (about 1.1 million people) does not count this spot among its main
-    findings. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
-    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    findings. One more study, of about 270,000 people, points the other way at this spot. Its table may name
+    the two versions the other way round, so it is not counted here as agreeing or disagreeing. Personality is
+    shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 studies:
 - note: pmid-29942085
   quote: q117
@@ -168,13 +175,8 @@ studies:
   p_value: '6.13762005165e-16'
   p_value_num: 6.13762005165e-16
   stat_significance: significant
-  effect_allele: C
-  effect_size: -0.014231
-  effect_measure: beta
-  effect_unit: >-
-    change in the score for the general factor of neuroticism per copy of the effect allele; the paper's column is headed
-    odds ratio and holds a beta, which the GWAS Catalog read the same way
-  analysis_note: "genome-wide association scan in the UK Biobank; Supplementary Table 3, the line where this variant is its own lead, the other letter being T"
+  analysis_note: "genome-wide association scan in the UK Biobank; Supplementary Table 3, the line where this variant is its own lead, the other letter being T; the table's letter and beta are C -0.014231, the opposite way to this row's main study; the letter columns may be swapped, so no effect is written"
   statistical_test: >-
-    A scan of the whole genome in the UK Biobank; the other letter is T
+    A scan of the whole genome in the UK Biobank. Its table points the opposite way to this row's main study and may
+    name the two versions the other way round, so it is not counted as agreeing
   curator: claude-opus-5
