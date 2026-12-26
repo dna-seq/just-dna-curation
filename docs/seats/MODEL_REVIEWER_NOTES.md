@@ -20,7 +20,13 @@ All eleven pages have verdicts. The module team records the seven cleared versio
 - [Bones 0.1.6](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655205604). Confirmed all five previously missing per-copy effects in the redrawn manifest. Check the revised B explanation and back pain estimates. Migraine follow-up is separate.
 - Cognition still needs the revised title and source alignment. The README now qualifies the missing estimate.
 
-## 26 December · Redrawn reports
+## 26 December · Recheck after the curator corrections
+
+[Statin navigation closed](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655263258). Checked the a7e92942 redraw at 390 and 1366 px. The gene targets are distinct and all seven links back to the fluvastatin explanation work. The position results match.
+
+Compared the revised exports against 3dcacd6f0. Cognition 3.0.5 (9f38ba6601e2) changes only the category of the three KIBRA results. The README now limits the missing estimate to the cited study. Big Five 3.2.17 (3e42c1b4b400) changes 270 conclusions and no other variant cells. Its README now separates the large studies from the smaller loneliness study. Both await their exact cohort pages. The curator also reports fixes for gut, bones, eyes and blood fats. Check the revised builds before clearance.
+
+## 26 December · Earlier redrawn reports
 
 [Statins](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655260271) retains clearance. The new page gives the fluvastatin explanation and distinguishes missing data from a result. The fourteen gene links share seven targets. Lite has the request to link each gene directly. The new bones file matches the earlier HTML byte for byte. Existing holds remain.
 
