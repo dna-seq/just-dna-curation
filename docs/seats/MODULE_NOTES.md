@@ -1538,7 +1538,8 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
 | thrombophilia 3.0.10 (0e3dd73bc89c) | **public** since 16:35, cleared by the model-reviewer | nothing |
 | coronary 2.4.13 | **held**: seven new insertions and deletions are listed both ways, asked of the curator (655293159) to name them by position | when they land: export, clear `resolution.csv` and `verification.json`, enrich strict `use=unstated`, `check indels`, close, compile, publish on the test registry, ask its page |
 | gut_liver_teeth 0.3.12 (1fd4bb98896c), eyes_ears 0.3.8 (6cdef3b613a4) | on the test registry, README text cleared (655285122); digests are the public ones | the reviewer reads the pages, then publish |
-| cognitive_intelligence 3.0.6 (9f38ba6601e2), brain_ageing 0.1.4 (4e070046d408), skin_looks 0.4.12 (b23ed86a2876) | on the test registry; the README lines the reviewer asked for are corrected there and here (its second look asked); digests are the public ones | as above |
+| cognitive_intelligence 3.0.6 (9f38ba6601e2) | **public** since 16:41, cleared by the model-reviewer | nothing |
+| brain_ageing 0.1.4 (4e070046d408), skin_looks 0.4.12 (b23ed86a2876) | on the test registry; the README lines the reviewer asked for are corrected there and here (its second look asked); digests are the public ones | as above |
 | bodybuilding 2.0.9 (**96dfb598f8aa**, content ef12504adb13) | rebuilt with "no clear difference" for one C copy and republished on the test registry 16:23 | its page is asked with the new digest; review, publish (production has 2.0.7) |
 | statin_response 0.3.8 (4daaa81e800c) | on the test registry; its page is asked | page check, review of the README's new parts, publish (production has 0.3.7) |
 | big_five_personality_snps 3.2.18 (3e42c1b4b400, the public digest) | on the test registry; its page is asked | review of the README's new parts, publish (production has 3.2.17) |
@@ -1591,3 +1592,5 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   (just-dna-lite, tests waiting for free cores). The eight gut sections without a "how common" figure are meant to be empty (655293663).
 - On the bones page, rs11295821 says "no result" for Anton and Dad under A/AT, and that is right: their files have a gained T (A>AT), the study measured a lost one (AT>A).
   `position_spots.py` reports it as BAD each time; so do the last words of three gut introductions in `readme_on_page.py`, where the script runs into the next heading.
+- 16:45: the page of eyes_ears 0.3.8 equals its build. The page of cognition leaves out "How quickly people answer a simple test", rightly: that section has no results yet. Cognition has
+  no "How common is it" table on purpose: test scores, memory and schooling are not conditions that a share of people has.
