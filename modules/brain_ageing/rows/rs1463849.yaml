@@ -15,15 +15,21 @@ verdict_reason: >-
   and reaches a probability under 0.05, so the place has been seen again in people who took no part in finding it.
   The figure was measured in Finland alone and the diagnosis comes from national health registers rather than from a
   specialist's classification, which is why the row carries `single_study` and says both in the reader's own words.
-  No weight. Gene: PCDH7, the nearest label the paper gives, never a claim about cause.
-  Changed 2026-12-25 on the lead's call (654987707): the row has no effect entry and its headline prints no figure,
-  because the scan prints no size and a database record cannot be a study line; the Finnish figure stays in the
-  reader's text, which names Finland as its source.
+  No weight. Gene: PCDH7, the nearest label the paper gives, never a claim about cause. Changed 2026-12-25 on the
+  lead's call (654987707): the row has no effect entry and its headline prints no figure, because the scan prints no
+  size and a database record cannot be a study line; the Finnish figure stays in the reader's text, which names
+  Finland as its source. Corrected 2026-12-26 (review of 0.1.1): the consortium's own cohorts include Finnish ones,
+  among them GenEpa with 715 Finnish cases and controls and 1,586 Finnish controls of the Helsinki Birth Cohort
+  (pmid-37653029#q26, pmid-37653029#q27), so it is not certain that FinnGen's people took no part in finding this
+  place: whether any of them are in both is unknown. They are a small part of a scan of over 29,000 people with
+  epilepsy, so the tier stands, and the text now says that the two may share patients.
 tier:
   value: A
   cites:
   - db-finngen-r12#q24
   - pmid-37653029#q12
+  - pmid-37653029#q26
+  - pmid-37653029#q27
 flags:
 - token: 'single_study'
   cites:
@@ -33,43 +39,46 @@ genotypes:
   state: neutral
   phenotype: 'Lower generalised-seizure odds: 2 A'
   conclusion: >-
-    At this spot, in or beside the gene PCDH7, you carry two copies of A. A scan of nearly thirty thousand
-    people with epilepsy found this place, and it published no figure for how much the spot moves the odds, so
-    the figure here was measured separately in Finland. There, 1,690 people with generalised epilepsy, where a
-    seizure takes in the whole brain from the start, were compared with 484,697 people without it. There, each
-    copy of the A version went with 0.932 times the odds, about 6.8% lower odds. Finnish families are more
-    closely related to one another than most European populations are, and the diagnosis was read from health
-    registers, so the figure may be larger or smaller elsewhere. This is an average difference between large
-    groups and says nothing about whether you have epilepsy or will get it, which is a diagnosis a doctor
-    makes after seizures. Nothing here is a reason to start, stop or change any treatment.
+    At this spot, in or beside the gene PCDH7, you carry two copies of A. A scan of nearly thirty thousand people
+    with epilepsy found this place, and it published no figure for how much the spot moves the odds, so the figure
+    here was measured separately in Finland. There, 1,690 people with generalised epilepsy, where a seizure takes in
+    the whole brain from the start, were compared with 484,697 people without it. There, each copy of the A version
+    went with 0.932 times the odds, about 6.8% lower odds. Finnish families are more closely related to one another
+    than most European populations are, and the diagnosis was read from health registers, so the figure may be
+    larger or smaller elsewhere. The scan that found this place included some Finnish patients of its own, and some
+    of them may also be in the Finnish figure, so the two are not certain to be fully separate. This is an average
+    difference between large groups and says nothing about whether you have epilepsy or will get it, which is a
+    diagnosis a doctor makes after seizures. Nothing here is a reason to start, stop or change any treatment.
 - genotype: A/G
   state: neutral
   phenotype: 'Lower generalised-seizure odds: 1 A'
   conclusion: >-
     At this spot, in or beside the gene PCDH7, you carry one copy of A and one of G. A scan of nearly thirty
-    thousand people with epilepsy found this place, and it published no figure for how much the spot moves the
-    odds, so the figure here was measured separately in Finland. There, 1,690 people with generalised
-    epilepsy, where a seizure takes in the whole brain from the start, were compared with 484,697 people
-    without it. There, each copy of the A version went with 0.932 times the odds, about 6.8% lower odds.
-    Finnish families are more closely related to one another than most European populations are, and the
-    diagnosis was read from health registers, so the figure may be larger or smaller elsewhere. This is an
-    average difference between large groups and says nothing about whether you have epilepsy or will get it,
-    which is a diagnosis a doctor makes after seizures. Nothing here is a reason to start, stop or change any
+    thousand people with epilepsy found this place, and it published no figure for how much the spot moves the odds,
+    so the figure here was measured separately in Finland. There, 1,690 people with generalised epilepsy, where a
+    seizure takes in the whole brain from the start, were compared with 484,697 people without it. There, each copy
+    of the A version went with 0.932 times the odds, about 6.8% lower odds. Finnish families are more closely
+    related to one another than most European populations are, and the diagnosis was read from health registers, so
+    the figure may be larger or smaller elsewhere. The scan that found this place included some Finnish patients of
+    its own, and some of them may also be in the Finnish figure, so the two are not certain to be fully separate.
+    This is an average difference between large groups and says nothing about whether you have epilepsy or will get
+    it, which is a diagnosis a doctor makes after seizures. Nothing here is a reason to start, stop or change any
     treatment.
 - genotype: G/G
   state: neutral
   phenotype: 'Generalised seizures: 0 A copies'
   conclusion: >-
-    At this spot, in or beside the gene PCDH7, you carry two copies of G and none of the A version. A scan of
-    nearly thirty thousand people with epilepsy found this place, and it published no figure for how much the
-    spot moves the odds, so the figure here was measured separately in Finland. There, 1,690 people with
-    generalised epilepsy, where a seizure takes in the whole brain from the start, were compared with 484,697
-    people without it. There, each copy of the A version went with 0.932 times the odds, about 6.8% lower
-    odds. Finnish families are more closely related to one another than most European populations are, and the
-    diagnosis was read from health registers, so the figure may be larger or smaller elsewhere. This is an
-    average difference between large groups and says nothing about whether you have epilepsy or will get it,
-    which is a diagnosis a doctor makes after seizures. Nothing here is a reason to start, stop or change any
-    treatment.
+    At this spot, in or beside the gene PCDH7, you carry two copies of G and none of the A version. A scan of nearly
+    thirty thousand people with epilepsy found this place, and it published no figure for how much the spot moves
+    the odds, so the figure here was measured separately in Finland. There, 1,690 people with generalised epilepsy,
+    where a seizure takes in the whole brain from the start, were compared with 484,697 people without it. There,
+    each copy of the A version went with 0.932 times the odds, about 6.8% lower odds. Finnish families are more
+    closely related to one another than most European populations are, and the diagnosis was read from health
+    registers, so the figure may be larger or smaller elsewhere. The scan that found this place included some
+    Finnish patients of its own, and some of them may also be in the Finnish figure, so the two are not certain to
+    be fully separate. This is an average difference between large groups and says nothing about whether you have
+    epilepsy or will get it, which is a diagnosis a doctor makes after seizures. Nothing here is a reason to start,
+    stop or change any treatment.
 studies:
 - note: pmid-37653029
   quote: q12

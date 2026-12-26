@@ -31,39 +31,42 @@ genotypes:
   state: neutral
   phenotype: 'Higher stroke odds: 2 A (1.04×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene THADA, you carry two copies of A. The study measured any stroke, which
-    here means a clot or a bleed. It compared 104,295 people who had it with the rest of 1,559,730 people, in
-    people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each copy of A
-    went with 1.04 times the odds, about 4% higher odds per copy. A is carried on about 66.4% of chromosomes in
-    the study. This is an average difference between large groups and does not say whether you will have a stroke.
-    The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and
-    exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
-    speech that will not come is an emergency: call an ambulance at once.
+    At this spot, in or beside the gene THADA, you carry two copies of A. The study measured any stroke, which here
+    means a clot or a bleed. It compared 104,295 people who had it with the rest of 1,559,730 people, in people of
+    European, East Asian, African American, South Asian and Hispanic ancestry together. Each copy of A went with
+    1.04 times the odds, about 4% higher odds per copy. A is carried on about 66.4% of chromosomes in the study. The
+    authors tested this spot again in a separate set of 89,084 people who had a stroke, and it was seen again there
+    in the same direction, though not strongly. This is an average difference between large groups and does not say
+    whether you will have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat,
+    diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a
+    drooping face or speech that will not come is an emergency: call an ambulance at once.
 - genotype: A/T
   state: neutral
   phenotype: 'Higher stroke odds: 1 A (1.04×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene THADA, you carry one copy of A and one of T. The study measured any
-    stroke, which here means a clot or a bleed. It compared 104,295 people who had it with the rest of 1,559,730
-    people, in people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each
-    copy of A went with 1.04 times the odds, about 4% higher odds per copy. A is carried on about 66.4% of
-    chromosomes in the study. This is an average difference between large groups and does not say whether you will
-    have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes,
-    weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping
-    face or speech that will not come is an emergency: call an ambulance at once.
+    At this spot, in or beside the gene THADA, you carry one copy of A and one of T. The study measured any stroke,
+    which here means a clot or a bleed. It compared 104,295 people who had it with the rest of 1,559,730 people, in
+    people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each copy of A
+    went with 1.04 times the odds, about 4% higher odds per copy. A is carried on about 66.4% of chromosomes in the
+    study. The authors tested this spot again in a separate set of 89,084 people who had a stroke, and it was seen
+    again there in the same direction, though not strongly. This is an average difference between large groups and
+    does not say whether you will have a stroke. The things that matter most are blood pressure, smoking, an
+    irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed or treated. Sudden
+    weakness on one side, a drooping face or speech that will not come is an emergency: call an ambulance at once.
 - genotype: T/T
   state: neutral
   phenotype: 'Stroke: 0 A copies'
   conclusion: >-
     At this spot, in or beside the gene THADA, you carry two copies of T and none of the A version this study
-    measured. The study measured any stroke, which here means a clot or a bleed. It compared 104,295 people who
-    had it with the rest of 1,559,730 people, in people of European, East Asian, African American, South Asian and
+    measured. The study measured any stroke, which here means a clot or a bleed. It compared 104,295 people who had
+    it with the rest of 1,559,730 people, in people of European, East Asian, African American, South Asian and
     Hispanic ancestry together. Each copy of A went with 1.04 times the odds, about 4% higher odds per copy. A is
-    carried on about 66.4% of chromosomes in the study, and you carry none of it. This is an average difference
-    between large groups and does not say whether you will have a stroke. The things that matter most are blood
-    pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed
-    or treated. Sudden weakness on one side, a drooping face or speech that will not come is an emergency: call an
-    ambulance at once.
+    carried on about 66.4% of chromosomes in the study, and you carry none of it. The authors tested this spot again
+    in a separate set of 89,084 people who had a stroke, and it was seen again there in the same direction, though
+    not strongly. This is an average difference between large groups and does not say whether you will have a
+    stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and
+    exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
+    speech that will not come is an emergency: call an ambulance at once.
 studies:
 - note: pmid-36180795
   quote: q76

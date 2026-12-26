@@ -16,6 +16,7 @@ tier:
   cites:
   - pmid-36180795#q101
   - pmid-36180795#q100
+  - pmid-36180795#q130
 effect:
   effect_allele: C
   effect_size: 1.09
@@ -32,26 +33,32 @@ genotypes:
   state: neutral
   phenotype: 'Higher heart-clot-stroke odds: 2 C (1.09×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene FGA, you carry two copies of C. The study measured a stroke caused by a
-    clot that travelled to the brain from the heart. It compared 12,057 people who had it with the rest of 692,405
+    At this spot, in or beside the gene FGA, you carry two copies of C. The study measured a stroke caused by a clot
+    that travelled to the brain from the heart. It compared 12,057 people who had it with the rest of 692,405
     people, in people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each
     copy of C went with 1.09 times the odds, about 9% higher odds per copy. C is carried on about 53.8% of
-    chromosomes in the study. This is an average difference between large groups and does not say whether you will
-    have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes,
-    weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping
-    face or speech that will not come is an emergency: call an ambulance at once.
+    chromosomes in the study. The authors tested this spot again in a separate set of 89,084 people who had a
+    stroke, and it was seen again there, in the same direction. That set could not tell the kinds of stroke apart,
+    so what was seen again is a link with stroke in general, which is a weaker test of this one kind. This is an
+    average difference between large groups and does not say whether you will have a stroke. The things that matter
+    most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them
+    can be changed or treated. Sudden weakness on one side, a drooping face or speech that will not come is an
+    emergency: call an ambulance at once.
 - genotype: C/T
   state: neutral
   phenotype: 'Higher heart-clot-stroke odds: 1 C (1.09×/copy)'
   conclusion: >-
     At this spot, in or beside the gene FGA, you carry one copy of C and one of T. The study measured a stroke
-    caused by a clot that travelled to the brain from the heart. It compared 12,057 people who had it with the
-    rest of 692,405 people, in people of European, East Asian, African American, South Asian and Hispanic ancestry
+    caused by a clot that travelled to the brain from the heart. It compared 12,057 people who had it with the rest
+    of 692,405 people, in people of European, East Asian, African American, South Asian and Hispanic ancestry
     together. Each copy of C went with 1.09 times the odds, about 9% higher odds per copy. C is carried on about
-    53.8% of chromosomes in the study. This is an average difference between large groups and does not say whether
-    you will have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat,
-    diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a
-    drooping face or speech that will not come is an emergency: call an ambulance at once.
+    53.8% of chromosomes in the study. The authors tested this spot again in a separate set of 89,084 people who had
+    a stroke, and it was seen again there, in the same direction. That set could not tell the kinds of stroke apart,
+    so what was seen again is a link with stroke in general, which is a weaker test of this one kind. This is an
+    average difference between large groups and does not say whether you will have a stroke. The things that matter
+    most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them
+    can be changed or treated. Sudden weakness on one side, a drooping face or speech that will not come is an
+    emergency: call an ambulance at once.
 - genotype: T/T
   state: neutral
   phenotype: 'Heart-clot stroke: 0 C copies'
@@ -60,11 +67,13 @@ genotypes:
     measured. The study measured a stroke caused by a clot that travelled to the brain from the heart. It compared
     12,057 people who had it with the rest of 692,405 people, in people of European, East Asian, African American,
     South Asian and Hispanic ancestry together. Each copy of C went with 1.09 times the odds, about 9% higher odds
-    per copy. C is carried on about 53.8% of chromosomes in the study, and you carry none of it. This is an
-    average difference between large groups and does not say whether you will have a stroke. The things that
-    matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one
-    of them can be changed or treated. Sudden weakness on one side, a drooping face or speech that will not come
-    is an emergency: call an ambulance at once.
+    per copy. C is carried on about 53.8% of chromosomes in the study, and you carry none of it. The authors tested
+    this spot again in a separate set of 89,084 people who had a stroke, and it was seen again there, in the same
+    direction. That set could not tell the kinds of stroke apart, so what was seen again is a link with stroke in
+    general, which is a weaker test of this one kind. This is an average difference between large groups and does
+    not say whether you will have a stroke. The things that matter most are blood pressure, smoking, an irregular
+    heartbeat, diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on
+    one side, a drooping face or speech that will not come is an emergency: call an ambulance at once.
 studies:
 - note: pmid-36180795
   quote: q100

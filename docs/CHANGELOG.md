@@ -1,5 +1,8 @@
 ## 2026-12-26
 
+- brain_ageing, three points of the review of 0.1.1 that did not hold it: all 60 stroke rows say what the separate repeat test
+  found, read from that test's own column; the 15 rows on one kind of stroke say that the repeat counted stroke in general;
+  the 24 epilepsy rows warn that some Finnish patients may be in both the scan and the Finnish figure. Not built yet.
 - bones_joints_pain, the hold of the review of 0.1.4: 101 texts say that a repeat test did not confirm the spot, and 42 migraine
   rows list the veterans study that looked; 43 rows count their less common version, so "higher" or "protective" no longer
   reaches nearly everyone; four Dupuytren's spots say that the repeat study's table gives conflicting results. Not built yet.

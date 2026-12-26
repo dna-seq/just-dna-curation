@@ -18,6 +18,7 @@ tier:
   cites:
   - pmid-36180795#q123
   - pmid-36180795#q122
+  - pmid-36180795#q130
 effect:
   effect_allele: T
   effect_size: 0.91
@@ -40,10 +41,12 @@ genotypes:
     compared 12,370 people who had it with the rest of 622,810 people, in people of European, East Asian, African
     American, South Asian and Hispanic ancestry together. Each copy of T went with 0.91 times the odds, about 9%
     lower odds per copy. T is carried on about 27% of chromosomes in the study, and you carry none of it. Most
-    people carry two copies of C, as you do. This is an average difference between large groups and does not say
-    whether you will have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat,
-    diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a
-    drooping face or speech that will not come is an emergency: call an ambulance at once.
+    people carry two copies of C, as you do. The authors tested this spot again in a separate set of 89,084 people
+    who had a stroke, and it was not seen again there. That set could not tell the kinds of stroke apart, so the
+    test was of stroke in general and not of this one kind. This is an average difference between large groups and
+    does not say whether you will have a stroke. The things that matter most are blood pressure, smoking, an
+    irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed or treated. Sudden
+    weakness on one side, a drooping face or speech that will not come is an emergency: call an ambulance at once.
 - genotype: C/T
   state: neutral
   phenotype: 'Lower small-vessel-stroke odds: 1 T (0.91×/copy)'
@@ -53,10 +56,12 @@ genotypes:
     the rest of 622,810 people, in people of European, East Asian, African American, South Asian and Hispanic
     ancestry together. Each copy of T went with 0.91 times the odds, about 9% lower odds per copy. T is carried on
     about 27% of chromosomes in the study. Most people carry two copies of C, so one copy of T is less common and
-    goes with lower odds than most people have here. This is an average difference between large groups and does not
-    say whether you will have a stroke. The things that matter most are blood pressure, smoking, an irregular
-    heartbeat, diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on
-    one side, a drooping face or speech that will not come is an emergency: call an ambulance at once.
+    goes with lower odds than most people have here. The authors tested this spot again in a separate set of 89,084
+    people who had a stroke, and it was not seen again there. That set could not tell the kinds of stroke apart, so
+    the test was of stroke in general and not of this one kind. This is an average difference between large groups
+    and does not say whether you will have a stroke. The things that matter most are blood pressure, smoking, an
+    irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed or treated. Sudden
+    weakness on one side, a drooping face or speech that will not come is an emergency: call an ambulance at once.
 - genotype: T/T
   state: neutral
   phenotype: 'Lower small-vessel-stroke odds: 2 T (0.91×/copy)'
@@ -66,10 +71,12 @@ genotypes:
     622,810 people, in people of European, East Asian, African American, South Asian and Hispanic ancestry together.
     Each copy of T went with 0.91 times the odds, about 9% lower odds per copy. T is carried on about 27% of
     chromosomes in the study. Most people carry two copies of C, so two copies of T are uncommon and go with lower
-    odds than most people have here. This is an average difference between large groups and does not say whether you
-    will have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes,
-    weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping
-    face or speech that will not come is an emergency: call an ambulance at once.
+    odds than most people have here. The authors tested this spot again in a separate set of 89,084 people who had a
+    stroke, and it was not seen again there. That set could not tell the kinds of stroke apart, so the test was of
+    stroke in general and not of this one kind. This is an average difference between large groups and does not say
+    whether you will have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat,
+    diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a
+    drooping face or speech that will not come is an emergency: call an ambulance at once.
 studies:
 - note: pmid-36180795
   quote: q122

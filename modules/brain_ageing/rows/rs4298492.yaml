@@ -40,10 +40,11 @@ genotypes:
     it with the rest of 1,568,420 people, in people of European, East Asian, African American, South Asian and
     Hispanic ancestry together. Each copy of G went with 0.96 times the odds, about 4% lower odds per copy. G is
     carried on about 24.4% of chromosomes in the study, and you carry none of it. Most people carry two copies of A,
-    as you do. This is an average difference between large groups and does not say whether you will have a stroke.
-    The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise,
-    and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or speech that
-    will not come is an emergency: call an ambulance at once.
+    as you do. The authors tested this spot again in a separate set of 89,084 people who had a stroke, and it was
+    not seen again there. This is an average difference between large groups and does not say whether you will have
+    a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and
+    exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
+    speech that will not come is an emergency: call an ambulance at once.
 - genotype: A/G
   state: neutral
   phenotype: 'Lower stroke odds: 1 G (0.96×/copy)'
@@ -53,9 +54,10 @@ genotypes:
     people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each copy of G
     went with 0.96 times the odds, about 4% lower odds per copy. G is carried on about 24.4% of chromosomes in the
     study. Most people carry two copies of A, so one copy of G is less common and goes with lower odds than most
-    people have here. This is an average difference between large groups and does not say whether you will have a
-    stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and
-    exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
+    people have here. The authors tested this spot again in a separate set of 89,084 people who had a stroke, and it
+    was not seen again there. This is an average difference between large groups and does not say whether you will
+    have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight
+    and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
     speech that will not come is an emergency: call an ambulance at once.
 - genotype: G/G
   state: neutral
@@ -66,10 +68,11 @@ genotypes:
     European, East Asian, African American, South Asian and Hispanic ancestry together. Each copy of G went with
     0.96 times the odds, about 4% lower odds per copy. G is carried on about 24.4% of chromosomes in the study. Most
     people carry two copies of A, so two copies of G are uncommon and go with lower odds than most people have here.
-    This is an average difference between large groups and does not say whether you will have a stroke. The things
-    that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every
-    one of them can be changed or treated. Sudden weakness on one side, a drooping face or speech that will not come
-    is an emergency: call an ambulance at once.
+    The authors tested this spot again in a separate set of 89,084 people who had a stroke, and it was not seen
+    again there. This is an average difference between large groups and does not say whether you will have a stroke.
+    The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise,
+    and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or speech that
+    will not come is an emergency: call an ambulance at once.
 studies:
 - note: pmid-36180795
   quote: q90

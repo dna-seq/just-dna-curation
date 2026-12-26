@@ -41,10 +41,11 @@ genotypes:
     people who had it with the rest of 1,247,220 people, in people of European, East Asian, African American, South
     Asian and Hispanic ancestry together. Each copy of A went with 0.95 times the odds, about 5% lower odds per
     copy. A is carried on about 20.9% of chromosomes in the study, and you carry none of it. Most people carry two
-    copies of G, as you do. This is an average difference between large groups and does not say whether you will
-    have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight
-    and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
-    speech that will not come is an emergency: call an ambulance at once.
+    copies of G, as you do. The authors tested this spot again in a separate set of 89,084 people who had a stroke,
+    and it was seen again there, in the same direction. This is an average difference between large groups and does
+    not say whether you will have a stroke. The things that matter most are blood pressure, smoking, an irregular
+    heartbeat, diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on
+    one side, a drooping face or speech that will not come is an emergency: call an ambulance at once.
 - genotype: A/G
   state: neutral
   phenotype: 'Lower clot-stroke odds: 1 A (0.95×/copy)'
@@ -54,10 +55,12 @@ genotypes:
     1,247,220 people, in people of European, East Asian, African American, South Asian and Hispanic ancestry
     together. Each copy of A went with 0.95 times the odds, about 5% lower odds per copy. A is carried on about
     20.9% of chromosomes in the study. Most people carry two copies of G, so one copy of A is less common and goes
-    with lower odds than most people have here. This is an average difference between large groups and does not say
-    whether you will have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat,
-    diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a
-    drooping face or speech that will not come is an emergency: call an ambulance at once.
+    with lower odds than most people have here. The authors tested this spot again in a separate set of 89,084
+    people who had a stroke, and it was seen again there, in the same direction. This is an average difference
+    between large groups and does not say whether you will have a stroke. The things that matter most are blood
+    pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed
+    or treated. Sudden weakness on one side, a drooping face or speech that will not come is an emergency: call an
+    ambulance at once.
 - genotype: A/A
   state: neutral
   phenotype: 'Lower clot-stroke odds: 2 A (0.95×/copy)'
@@ -67,10 +70,11 @@ genotypes:
     people, in people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each
     copy of A went with 0.95 times the odds, about 5% lower odds per copy. A is carried on about 20.9% of
     chromosomes in the study. Most people carry two copies of G, so two copies of A are uncommon and go with lower
-    odds than most people have here. This is an average difference between large groups and does not say whether you
-    will have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes,
-    weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping
-    face or speech that will not come is an emergency: call an ambulance at once.
+    odds than most people have here. The authors tested this spot again in a separate set of 89,084 people who had a
+    stroke, and it was seen again there, in the same direction. This is an average difference between large groups
+    and does not say whether you will have a stroke. The things that matter most are blood pressure, smoking, an
+    irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed or treated. Sudden
+    weakness on one side, a drooping face or speech that will not come is an emergency: call an ambulance at once.
 studies:
 - note: pmid-36180795
   quote: q42

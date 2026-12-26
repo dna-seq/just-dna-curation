@@ -43,10 +43,12 @@ genotypes:
     measured. The study measured ischaemic stroke, the kind caused by a clot rather than a bleed. It compared 59,748
     people who had it with the rest of 1,227,020 people, in people of European ancestry. Each copy of G went with
     0.95 times the odds, about 5% lower odds per copy. G is carried on about 27% of chromosomes in the study, and
-    you carry none of it. Most people carry two copies of A, as you do. This is an average difference between large
-    groups and does not say whether you will have a stroke. The things that matter most are blood pressure, smoking,
-    an irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed or treated. Sudden
-    weakness on one side, a drooping face or speech that will not come is an emergency: call an ambulance at once.
+    you carry none of it. Most people carry two copies of A, as you do. The authors tested this spot again in a
+    separate set of 89,084 people who had a stroke, and it was seen again there in the same direction, though not
+    strongly. This is an average difference between large groups and does not say whether you will have a stroke.
+    The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise,
+    and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or speech that
+    will not come is an emergency: call an ambulance at once.
 - genotype: A/G
   state: neutral
   phenotype: 'Lower clot-stroke odds: 1 G (0.95×/copy)'
@@ -55,11 +57,12 @@ genotypes:
     stroke, the kind caused by a clot rather than a bleed. It compared 59,748 people who had it with the rest of
     1,227,020 people, in people of European ancestry. Each copy of G went with 0.95 times the odds, about 5% lower
     odds per copy. G is carried on about 27% of chromosomes in the study. Most people carry two copies of A, so one
-    copy of G is less common and goes with lower odds than most people have here. This is an average difference
-    between large groups and does not say whether you will have a stroke. The things that matter most are blood
-    pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed
-    or treated. Sudden weakness on one side, a drooping face or speech that will not come is an emergency: call an
-    ambulance at once.
+    copy of G is less common and goes with lower odds than most people have here. The authors tested this spot again
+    in a separate set of 89,084 people who had a stroke, and it was seen again there in the same direction, though
+    not strongly. This is an average difference between large groups and does not say whether you will have a
+    stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and
+    exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
+    speech that will not come is an emergency: call an ambulance at once.
 - genotype: G/G
   state: neutral
   phenotype: 'Lower clot-stroke odds: 2 G (0.95×/copy)'
@@ -68,10 +71,12 @@ genotypes:
     kind caused by a clot rather than a bleed. It compared 59,748 people who had it with the rest of 1,227,020
     people, in people of European ancestry. Each copy of G went with 0.95 times the odds, about 5% lower odds per
     copy. G is carried on about 27% of chromosomes in the study. Most people carry two copies of A, so two copies of
-    G are uncommon and go with lower odds than most people have here. This is an average difference between large
-    groups and does not say whether you will have a stroke. The things that matter most are blood pressure, smoking,
-    an irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed or treated. Sudden
-    weakness on one side, a drooping face or speech that will not come is an emergency: call an ambulance at once.
+    G are uncommon and go with lower odds than most people have here. The authors tested this spot again in a
+    separate set of 89,084 people who had a stroke, and it was seen again there in the same direction, though not
+    strongly. This is an average difference between large groups and does not say whether you will have a stroke.
+    The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise,
+    and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or speech that
+    will not come is an emergency: call an ambulance at once.
 studies:
 - note: pmid-36180795
   quote: q86

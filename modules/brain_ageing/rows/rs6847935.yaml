@@ -16,6 +16,7 @@ tier:
   cites:
   - pmid-36180795#q103
   - pmid-36180795#q102
+  - pmid-36180795#q130
 effect:
   effect_allele: T
   effect_size: 1.32
@@ -36,22 +37,28 @@ genotypes:
     clot that travelled to the brain from the heart. It compared 12,032 people who had it with the rest of 693,130
     people, in people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each
     copy of T went with 1.32 times the odds, about 32% higher odds per copy. T is carried on about 26.1% of
-    chromosomes in the study. This is an average difference between large groups and does not say whether you will
-    have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes,
-    weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping
-    face or speech that will not come is an emergency: call an ambulance at once.
+    chromosomes in the study. The authors tested this spot again in a separate set of 89,084 people who had a
+    stroke, and it was seen again there, in the same direction. That set could not tell the kinds of stroke apart,
+    so what was seen again is a link with stroke in general, which is a weaker test of this one kind. This is an
+    average difference between large groups and does not say whether you will have a stroke. The things that matter
+    most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them
+    can be changed or treated. Sudden weakness on one side, a drooping face or speech that will not come is an
+    emergency: call an ambulance at once.
 - genotype: A/T
   state: neutral
   phenotype: 'Higher heart-clot-stroke odds: 1 T (1.32×/copy)'
   conclusion: >-
     At this spot, in or beside the gene PITX2, you carry one copy of T and one of A. The study measured a stroke
-    caused by a clot that travelled to the brain from the heart. It compared 12,032 people who had it with the
-    rest of 693,130 people, in people of European, East Asian, African American, South Asian and Hispanic ancestry
+    caused by a clot that travelled to the brain from the heart. It compared 12,032 people who had it with the rest
+    of 693,130 people, in people of European, East Asian, African American, South Asian and Hispanic ancestry
     together. Each copy of T went with 1.32 times the odds, about 32% higher odds per copy. T is carried on about
-    26.1% of chromosomes in the study. This is an average difference between large groups and does not say whether
-    you will have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat,
-    diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a
-    drooping face or speech that will not come is an emergency: call an ambulance at once.
+    26.1% of chromosomes in the study. The authors tested this spot again in a separate set of 89,084 people who had
+    a stroke, and it was seen again there, in the same direction. That set could not tell the kinds of stroke apart,
+    so what was seen again is a link with stroke in general, which is a weaker test of this one kind. This is an
+    average difference between large groups and does not say whether you will have a stroke. The things that matter
+    most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them
+    can be changed or treated. Sudden weakness on one side, a drooping face or speech that will not come is an
+    emergency: call an ambulance at once.
 - genotype: A/A
   state: neutral
   phenotype: 'Heart-clot stroke: 0 T copies'
@@ -59,12 +66,14 @@ genotypes:
     At this spot, in or beside the gene PITX2, you carry two copies of A and none of the T version this study
     measured. The study measured a stroke caused by a clot that travelled to the brain from the heart. It compared
     12,032 people who had it with the rest of 693,130 people, in people of European, East Asian, African American,
-    South Asian and Hispanic ancestry together. Each copy of T went with 1.32 times the odds, about 32% higher
-    odds per copy. T is carried on about 26.1% of chromosomes in the study, and you carry none of it. This is an
-    average difference between large groups and does not say whether you will have a stroke. The things that
-    matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one
-    of them can be changed or treated. Sudden weakness on one side, a drooping face or speech that will not come
-    is an emergency: call an ambulance at once.
+    South Asian and Hispanic ancestry together. Each copy of T went with 1.32 times the odds, about 32% higher odds
+    per copy. T is carried on about 26.1% of chromosomes in the study, and you carry none of it. The authors tested
+    this spot again in a separate set of 89,084 people who had a stroke, and it was seen again there, in the same
+    direction. That set could not tell the kinds of stroke apart, so what was seen again is a link with stroke in
+    general, which is a weaker test of this one kind. This is an average difference between large groups and does
+    not say whether you will have a stroke. The things that matter most are blood pressure, smoking, an irregular
+    heartbeat, diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on
+    one side, a drooping face or speech that will not come is an emergency: call an ambulance at once.
 studies:
 - note: pmid-36180795
   quote: q102

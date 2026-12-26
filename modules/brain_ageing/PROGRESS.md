@@ -4,6 +4,15 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **Done 2026-12-26, three points of the review of 0.1.1 that did not hold it (655131814;
+  `curator-scripts/brain_review2/review_0_1_1c.py`).** Every stroke text says what the separate set of 89,084 people
+  found, read from the "External replication" column of each row's own Supplementary Table 14 line: seen again, seen
+  again weakly, or not seen again. The paper's "high confidence" can rest on the check inside the discovery data, so
+  the letter alone did not say it; every tier A row does have the external test. The 15 rows on one kind of stroke say
+  that the repeat counted stroke in general (pmid-36180795#q130). The 24 epilepsy rows warn that some Finnish patients
+  may be in both the scan and FinnGen; the note's "took no part" is corrected (pmid-37653029#q26, q27), and the tiers
+  stand because those cohorts are a small part of the scan. Two mirror-letter epilepsy texts (rs2905552) carry no
+  figure and so no warning.
 - **The second page review of 0.1.0 (cohort_pages_2100/review_brain), the curator's points, done 2026-12-25**
   (`curator-scripts/brain_review2/turn.py` and `rest.py`).
   **24 rows turned to the less common version** (14 Parkinson's, 10 stroke): every row whose text said "most people

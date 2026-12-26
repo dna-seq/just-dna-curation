@@ -5,24 +5,31 @@ trait: epilepsy
 verdict: added
 verdict_reason: >-
   A lead of the International League Against Epilepsy consortium's 2023 meta-analysis, Table 1 (pmid-37653029#q3):
-  the table prints A against G at a frequency of 0.82, with a Z score of -5.74 and a probability of 9.69x10−9.
-  That scan weighted each contributing study by how many people it had rather than by how large the effect was, so
-  it publishes no effect size at all, and the figure here comes instead from FinnGen's public results, release R12
+  the table prints A against G at a frequency of 0.82, with a Z score of -5.74 and a probability of 9.69x10−9. That
+  scan weighted each contributing study by how many people it had rather than by how large the effect was, so it
+  publishes no effect size at all, and the figure here comes instead from FinnGen's public results, release R12
   (db-finngen-r12#q5): 15645 cases of epilepsy of any kind, which means repeated seizures a doctor has diagnosed
   against 374605 controls, odds ratio 0.979 per copy of A with an interval of 0.950-1.008, probability 0.15381.
-  FinnGen counts its figure for G, the other letter at this spot, so the odds ratio was turned over to A, the
-  letter the paper counts; both numbers are in the record this row cites. Tier B: FinnGen points the same way as
-  the scan but does not reach a probability under 0.05, so the place rests on the scan that found it. The figure
-  was measured in Finland alone and the diagnosis comes from national health registers rather than from a
-  specialist's classification, which is why the row carries `single_study` and says both in the reader's own
-  words. No weight. Gene: RORB, the nearest label the paper gives, never a claim about cause. Corrected
-  2026-12-25, on the lead's reading (654982260): the row's direction is the scan's, lower for A from its Z score
-  of -5.74, and the FinnGen figure is no longer the row's effect, because its interval crosses one. It stays in this record only: the row has no effect entry, and the headline prints no figure.
+  FinnGen counts its figure for G, the other letter at this spot, so the odds ratio was turned over to A, the letter
+  the paper counts; both numbers are in the record this row cites. Tier B: FinnGen points the same way as the scan
+  but does not reach a probability under 0.05, so the place rests on the scan that found it. The figure was measured
+  in Finland alone and the diagnosis comes from national health registers rather than from a specialist's
+  classification, which is why the row carries `single_study` and says both in the reader's own words. No weight.
+  Gene: RORB, the nearest label the paper gives, never a claim about cause. Corrected 2026-12-25, on the lead's
+  reading (654982260): the row's direction is the scan's, lower for A from its Z score of -5.74, and the FinnGen
+  figure is no longer the row's effect, because its interval crosses one. It stays in this record only: the row has
+  no effect entry, and the headline prints no figure. Corrected 2026-12-26 (review of 0.1.1): the consortium's own
+  cohorts include Finnish ones, among them GenEpa with 715 Finnish cases and controls and 1,586 Finnish controls of
+  the Helsinki Birth Cohort (pmid-37653029#q26, pmid-37653029#q27), so it is not certain that FinnGen's people took
+  no part in finding this place: whether any of them are in both is unknown. They are a small part of a scan of over
+  29,000 people with epilepsy, so the tier stands, and the text now says that the two may share patients.
 tier:
   value: B
   cites:
   - db-finngen-r12#q5
   - pmid-37653029#q3
+  - pmid-37653029#q26
+  - pmid-37653029#q27
 flags:
 - token: 'single_study'
   cites:
@@ -34,36 +41,42 @@ genotypes:
   conclusion: >-
     At this spot, in or beside the gene RORB, you carry two copies of A. A scan of nearly thirty thousand people
     with epilepsy found this place: there the A version went with lower odds of epilepsy. The scan published no
-    figure for how much. The same spot was then looked at in Finland, where 15,645 people with epilepsy of any
-    kind, which means repeated seizures a doctor has diagnosed, were compared with 374,605 people without it. The
-    Finnish figure leaned the same way, but on its own it was too uncertain to show an effect, so it does not
-    confirm what the scan found. For that reason no figure is given here. This is an average difference between
-    large groups and says nothing about whether you have epilepsy or will get it, which is a diagnosis a doctor
-    makes after seizures. Nothing here is a reason to start, stop or change any treatment.
+    figure for how much. The same spot was then looked at in Finland, where 15,645 people with epilepsy of any kind,
+    which means repeated seizures a doctor has diagnosed, were compared with 374,605 people without it. The Finnish
+    figure leaned the same way, but on its own it was too uncertain to show an effect, so it does not confirm what
+    the scan found. For that reason no figure is given here. The scan that found this place included some Finnish
+    patients of its own, and some of them may also be in the Finnish figure, so the two are not certain to be fully
+    separate. This is an average difference between large groups and says nothing about whether you have epilepsy or
+    will get it, which is a diagnosis a doctor makes after seizures. Nothing here is a reason to start, stop or
+    change any treatment.
 - genotype: A/G
   state: neutral
   phenotype: 'Lower epilepsy odds: 1 A'
   conclusion: >-
-    At this spot, in or beside the gene RORB, you carry one copy of A and one of G. A scan of nearly thirty
-    thousand people with epilepsy found this place: there the A version went with lower odds of epilepsy. The scan
-    published no figure for how much. The same spot was then looked at in Finland, where 15,645 people with
-    epilepsy of any kind, which means repeated seizures a doctor has diagnosed, were compared with 374,605 people
-    without it. The Finnish figure leaned the same way, but on its own it was too uncertain to show an effect, so
-    it does not confirm what the scan found. For that reason no figure is given here. This is an average
-    difference between large groups and says nothing about whether you have epilepsy or will get it, which is a
-    diagnosis a doctor makes after seizures. Nothing here is a reason to start, stop or change any treatment.
+    At this spot, in or beside the gene RORB, you carry one copy of A and one of G. A scan of nearly thirty thousand
+    people with epilepsy found this place: there the A version went with lower odds of epilepsy. The scan published
+    no figure for how much. The same spot was then looked at in Finland, where 15,645 people with epilepsy of any
+    kind, which means repeated seizures a doctor has diagnosed, were compared with 374,605 people without it. The
+    Finnish figure leaned the same way, but on its own it was too uncertain to show an effect, so it does not
+    confirm what the scan found. For that reason no figure is given here. The scan that found this place included
+    some Finnish patients of its own, and some of them may also be in the Finnish figure, so the two are not certain
+    to be fully separate. This is an average difference between large groups and says nothing about whether you have
+    epilepsy or will get it, which is a diagnosis a doctor makes after seizures. Nothing here is a reason to start,
+    stop or change any treatment.
 - genotype: G/G
   state: neutral
   phenotype: 'Epilepsy: 0 A copies'
   conclusion: >-
-    At this spot, in or beside the gene RORB, you carry two copies of G and none of the A version. A scan of
-    nearly thirty thousand people with epilepsy found this place: there the A version went with lower odds of
-    epilepsy. The scan published no figure for how much. The same spot was then looked at in Finland, where 15,645
-    people with epilepsy of any kind, which means repeated seizures a doctor has diagnosed, were compared with
-    374,605 people without it. The Finnish figure leaned the same way, but on its own it was too uncertain to show
-    an effect, so it does not confirm what the scan found. For that reason no figure is given here. This is an
-    average difference between large groups and says nothing about whether you have epilepsy or will get it, which
-    is a diagnosis a doctor makes after seizures. Nothing here is a reason to start, stop or change any treatment.
+    At this spot, in or beside the gene RORB, you carry two copies of G and none of the A version. A scan of nearly
+    thirty thousand people with epilepsy found this place: there the A version went with lower odds of epilepsy. The
+    scan published no figure for how much. The same spot was then looked at in Finland, where 15,645 people with
+    epilepsy of any kind, which means repeated seizures a doctor has diagnosed, were compared with 374,605 people
+    without it. The Finnish figure leaned the same way, but on its own it was too uncertain to show an effect, so it
+    does not confirm what the scan found. For that reason no figure is given here. The scan that found this place
+    included some Finnish patients of its own, and some of them may also be in the Finnish figure, so the two are
+    not certain to be fully separate. This is an average difference between large groups and says nothing about
+    whether you have epilepsy or will get it, which is a diagnosis a doctor makes after seizures. Nothing here is a
+    reason to start, stop or change any treatment.
 studies:
 - note: pmid-37653029
   quote: q3

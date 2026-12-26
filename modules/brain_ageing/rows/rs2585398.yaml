@@ -4,25 +4,32 @@ group: generalised_epilepsy_lead
 trait: generalised_epilepsy
 verdict: added
 verdict_reason: >-
-  A lead of the International League Against Epilepsy consortium's 2023 meta-analysis, Table 1
-  (pmid-37653029#q19): the table prints A against C at a frequency of 0.53, with a Z score of -6.37 and a
-  probability of 1.84x10−10. That scan weighted each contributing study by how many people it had rather than by
-  how large the effect was, so it publishes no effect size at all, and the figure here comes instead from
-  FinnGen's public results, release R12 (db-finngen-r12#q40): 1690 cases of generalised epilepsy, where a seizure
-  takes in the whole brain from the start against 484697 controls, odds ratio 1.061 per copy of A with an interval
-  of 0.990-1.138, probability 0.0941846. FinnGen counts its figure for the same letter the paper counts, so
-  nothing was turned. Tier B: FinnGen points the other way, with an interval that crosses one, so the place rests
-  on the scan that found it and this figure settles nothing. The figure was measured in Finland alone and the
-  diagnosis comes from national health registers rather than from a specialist's classification, which is why the
-  row carries `single_study` and says both in the reader's own words. No weight. Gene: ARHGEF15, the nearest label
-  the paper gives, never a claim about cause. Corrected 2026-12-25, on the lead's reading (654982260): the row's
-  direction is the scan's, lower for A from its Z score of -6.37, and the FinnGen figure is no longer the row's
-  effect, because its interval crosses one and it points the other way. It stays in this record only: the row has no effect entry, and the headline prints no figure.
+  A lead of the International League Against Epilepsy consortium's 2023 meta-analysis, Table 1 (pmid-37653029#q19):
+  the table prints A against C at a frequency of 0.53, with a Z score of -6.37 and a probability of 1.84x10−10. That
+  scan weighted each contributing study by how many people it had rather than by how large the effect was, so it
+  publishes no effect size at all, and the figure here comes instead from FinnGen's public results, release R12
+  (db-finngen-r12#q40): 1690 cases of generalised epilepsy, where a seizure takes in the whole brain from the start
+  against 484697 controls, odds ratio 1.061 per copy of A with an interval of 0.990-1.138, probability 0.0941846.
+  FinnGen counts its figure for the same letter the paper counts, so nothing was turned. Tier B: FinnGen points the
+  other way, with an interval that crosses one, so the place rests on the scan that found it and this figure settles
+  nothing. The figure was measured in Finland alone and the diagnosis comes from national health registers rather
+  than from a specialist's classification, which is why the row carries `single_study` and says both in the reader's
+  own words. No weight. Gene: ARHGEF15, the nearest label the paper gives, never a claim about cause. Corrected
+  2026-12-25, on the lead's reading (654982260): the row's direction is the scan's, lower for A from its Z score of
+  -6.37, and the FinnGen figure is no longer the row's effect, because its interval crosses one and it points the
+  other way. It stays in this record only: the row has no effect entry, and the headline prints no figure. Corrected
+  2026-12-26 (review of 0.1.1): the consortium's own cohorts include Finnish ones, among them GenEpa with 715
+  Finnish cases and controls and 1,586 Finnish controls of the Helsinki Birth Cohort (pmid-37653029#q26,
+  pmid-37653029#q27), so it is not certain that FinnGen's people took no part in finding this place: whether any of
+  them are in both is unknown. They are a small part of a scan of over 29,000 people with epilepsy, so the tier
+  stands, and the text now says that the two may share patients.
 tier:
   value: B
   cites:
   - db-finngen-r12#q40
   - pmid-37653029#q19
+  - pmid-37653029#q26
+  - pmid-37653029#q27
 flags:
 - token: 'single_study'
   cites:
@@ -32,14 +39,16 @@ genotypes:
   state: neutral
   phenotype: 'Lower generalised-seizure odds: 2 A'
   conclusion: >-
-    At this spot, in or beside the gene ARHGEF15, you carry two copies of A. A scan of nearly thirty thousand
-    people with epilepsy found this place: there the A version went with lower odds of generalised epilepsy. The
-    scan published no figure for how much. The same spot was then looked at in Finland, where 1,690 people with
-    generalised epilepsy, where a seizure takes in the whole brain from the start, were compared with 484,697
-    people without it. The Finnish figure leaned the other way and was too uncertain to show an effect, so the
-    Finnish data could not confirm what the scan found. For that reason no figure is given here. This is an
-    average difference between large groups and says nothing about whether you have epilepsy or will get it, which
-    is a diagnosis a doctor makes after seizures. Nothing here is a reason to start, stop or change any treatment.
+    At this spot, in or beside the gene ARHGEF15, you carry two copies of A. A scan of nearly thirty thousand people
+    with epilepsy found this place: there the A version went with lower odds of generalised epilepsy. The scan
+    published no figure for how much. The same spot was then looked at in Finland, where 1,690 people with
+    generalised epilepsy, where a seizure takes in the whole brain from the start, were compared with 484,697 people
+    without it. The Finnish figure leaned the other way and was too uncertain to show an effect, so the Finnish data
+    could not confirm what the scan found. For that reason no figure is given here. The scan that found this place
+    included some Finnish patients of its own, and some of them may also be in the Finnish figure, so the two are
+    not certain to be fully separate. This is an average difference between large groups and says nothing about
+    whether you have epilepsy or will get it, which is a diagnosis a doctor makes after seizures. Nothing here is a
+    reason to start, stop or change any treatment.
 - genotype: A/C
   state: neutral
   phenotype: 'Lower generalised-seizure odds: 1 A'
@@ -49,9 +58,11 @@ genotypes:
     epilepsy. The scan published no figure for how much. The same spot was then looked at in Finland, where 1,690
     people with generalised epilepsy, where a seizure takes in the whole brain from the start, were compared with
     484,697 people without it. The Finnish figure leaned the other way and was too uncertain to show an effect, so
-    the Finnish data could not confirm what the scan found. For that reason no figure is given here. This is an
-    average difference between large groups and says nothing about whether you have epilepsy or will get it, which
-    is a diagnosis a doctor makes after seizures. Nothing here is a reason to start, stop or change any treatment.
+    the Finnish data could not confirm what the scan found. For that reason no figure is given here. The scan that
+    found this place included some Finnish patients of its own, and some of them may also be in the Finnish figure,
+    so the two are not certain to be fully separate. This is an average difference between large groups and says
+    nothing about whether you have epilepsy or will get it, which is a diagnosis a doctor makes after seizures.
+    Nothing here is a reason to start, stop or change any treatment.
 - genotype: C/C
   state: neutral
   phenotype: 'Generalised seizures: 0 A copies'
@@ -62,9 +73,10 @@ genotypes:
     where 1,690 people with generalised epilepsy, where a seizure takes in the whole brain from the start, were
     compared with 484,697 people without it. The Finnish figure leaned the other way and was too uncertain to show
     an effect, so the Finnish data could not confirm what the scan found. For that reason no figure is given here.
-    This is an average difference between large groups and says nothing about whether you have epilepsy or will
-    get it, which is a diagnosis a doctor makes after seizures. Nothing here is a reason to start, stop or change
-    any treatment.
+    The scan that found this place included some Finnish patients of its own, and some of them may also be in the
+    Finnish figure, so the two are not certain to be fully separate. This is an average difference between large
+    groups and says nothing about whether you have epilepsy or will get it, which is a diagnosis a doctor makes
+    after seizures. Nothing here is a reason to start, stop or change any treatment.
 studies:
 - note: pmid-37653029
   quote: q19
