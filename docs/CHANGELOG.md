@@ -1,5 +1,6 @@
 ## 2026-12-26
 
+- lipidmetabolism 3.0.14 on the test registry (bb697b43ce3a), waiting for its page and review. What changed is in its README.
 - eyes_ears 0.3.6 on the test registry (d9874449de29), waiting for its page and review. What changed is in its README.
 - gut_liver_teeth 0.3.11 on the test registry (1fd4bb98896c), waiting for its page and review. What changed is in its README.
 - bones_joints_pain 0.1.7 on the test registry (22cb0def8229), waiting for its page and review. What changed is in its README.

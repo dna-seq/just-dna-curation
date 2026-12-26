@@ -1,4 +1,4 @@
-# Cholesterol and blood fats (version 3.0.12)
+# Cholesterol and blood fats (version 3.0.14)
 
 **Read first: the 21 lipoprotein(a) spots lie close together in one gene and share one signal. Never add their effects up.**
 
@@ -24,6 +24,19 @@ section holds rows of more than one trait, its row names each.
 | Good cholesterol, the HDL on a blood test | about 27 % (Chinese adult twins) | not yet found | Low to moderate (genes overall; common spots not yet found) |
 | Lipoprotein(a), a fat particle you inherit | about 94 % (a study of women twins) | not yet found | High (genes overall; common spots not yet found) |
 | Rare strong changes to cholesterol and heart risk | bad cholesterol: about 66 % (Chinese adult twins); heart disease: 40 to 60 % (twins, deaths from heart disease) | heart disease: 30 to 36 % (a share of the underlying risk, in the Million Veteran Program) | Moderate |
+
+## What changed in 3.0.14
+
+- **At nine more spots, people with the common version are no longer marked "Higher risk".** They are rs10886863, rs11845699,
+  rs12591142, rs1800978, rs285186, rs4739514, rs4883201, rs6493583 and rs750772. The version that raises the level is on at least
+  88 % of chromosomes in Europeans there. These spots now count the rarer version, which goes with a lower level.
+- **The line for turning a spot** is now 88 % of chromosomes in the study or in Europeans. Before, it looked at the study only.
+- The texts give the most people read at any one spot, 1.55 million, where they said 1.65 million.
+- Two texts near PCSK9 say what their study counted as heart disease: a heart attack, a death from heart disease, or an
+  operation on the heart's arteries.
+- No spot was added or removed. Where the counted version changed, the figure is the same size with the opposite sign.
+
+Version 3.0.13 was made by the registry itself when its file format changed. It has the same content as 3.0.12.
 
 ## What changed in 3.0.12
 

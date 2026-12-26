@@ -10,7 +10,7 @@ module:
   icon: droplets
   color: '#fbbd08'
   icon_set: fomantic
-  version: 3.0.12
+  version: 3.0.14
 defaults:
   curator: just-dna-seq
   method: expert-curated
