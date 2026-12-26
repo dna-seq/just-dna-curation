@@ -1,5 +1,9 @@
 ## 2026-12-26
 
+- README lines of cognitive_intelligence, brain_ageing, skin_looks and gut_liver_teeth made more exact after the model-reviewer's reading; replaced on the test registry too.
+  bodybuilding 2.0.8 is held: the ACTN3 figure per copy is not what its study found by genotype.
+- bodybuilding, rs1815739 (ACTN3): "1.28× odds/copy" is gone. The study compared how common the letter is; by genotype two C copies are more common
+  among power athletes, one copy is not. The public 2.0.7 carries the fault until the next build. All 7,591 rows searched for the same fault: no other.
 - Six modules on the test registry with twin or family figures for thirteen report sections that said "not yet found": cognitive_intelligence 3.0.6, brain_ageing 0.1.4,
   bodybuilding 2.0.8, gut_liver_teeth 0.3.12, skin_looks 0.4.12, eyes_ears 0.3.8. Four of them have a README table on how common each condition is. No result changed.
 - thrombophilia 3.0.10 on the test registry (0e3dd73bc89c): rs11224340 names ARHGAP42, a plainer section title, and a README table on how common clots are.

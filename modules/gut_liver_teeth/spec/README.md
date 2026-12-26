@@ -148,7 +148,7 @@ section holds rows of more than one trait, its row names each.
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
 | Liver fat estimated from blood tests, lower confidence | not yet found | not yet found | Unknown: no figure for liver fat estimated from blood tests; the twin figure is for liver fat measured by MRI |
-| Haemorrhoids | 56 to 61 % (2,060 pairs of women twins in the United Kingdom) | about 5 % | Moderate to high overall: common spots see only a small part of it |
+| Haemorrhoids | 56 to 61 % (2,060 pairs of women twins in the United Kingdom) | about 5 % | Moderate to high overall: common spots together explain about 5 % of the differences |
 | Gallstones | about 29 % (symptomatic gallstones, one family study) | not yet found | Low to moderate (genes overall; common spots not yet found) |
 | Inguinal hernia | not yet found | about 12 % (a share of the underlying risk; the paper's other two methods give lower values) | Low to moderate |
 | Diverticular disease | 36 to 46 % (family studies, from brothers and sisters; the best single figure is about 41 %) | about 11 % (European) | Low to moderate |

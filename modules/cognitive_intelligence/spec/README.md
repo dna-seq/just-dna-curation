@@ -55,10 +55,10 @@ exact measure: it never means that no DNA spots were found.
 | Report section | Genes overall (twin or family studies) | Share explained by common DNA spots | What it means |
 |---|---|---|---|
 | How long people stayed in education | 43 % (193,518 twins from 16 countries) | not yet found | Moderate: what twins shared at home explained a further 31 %, and the country and the century a person is born into matter too. The scans here measure how well a score predicts schooling, not how much of it is inherited |
-| Scores on tests of thinking and reasoning | 54 to 81 % (twins in Minnesota and Sweden: 81 % up to the age of 65, 54 % from 65 to 85) | 19 to 22 % (the share common spots account for, in 269,867 people; Savage 2018, PMID 29942086) | High overall, and lower late in life: common spots together explain about a fifth of the differences, and the spots in this module far less |
+| Scores on tests of thinking and reasoning | 54 to 81 % (twins in Minnesota and Sweden: 81 % up to the age of 65, 54 % from 65 to 85) | 19 to 22 % (the share common spots account for, in 269,867 people; Savage 2018, PMID 29942086) | High overall, and lower in the older group studied: common spots together explain about a fifth of the differences, and the spots in this module far less |
 | Remembering events | 36 % (learning and recalling a list of words, in 573 pairs of men in their fifties) | not yet found | Moderate: this is one kind of memory test in one group of men, and other tests give other figures |
 | How quickly people answer a simple test | 48 % (Australian twins aged 65 and over) | not yet found | Moderate: this section has no rows in this version |
-| Memory for events and the KIBRA gene | 36 % (learning and recalling a list of words, in 573 pairs of men in their fifties) | not yet found | Moderate: this is for memory as a whole. One DNA change explains only a small part of it |
+| Memory for events and the KIBRA gene | 36 % (learning and recalling a list of words, in 573 pairs of men in their fifties) | not yet found | Moderate: the estimate is for differences in learning and recalling words among the men tested. It does not measure the contribution of KIBRA alone |
 
 ## The two reasoning scores
 

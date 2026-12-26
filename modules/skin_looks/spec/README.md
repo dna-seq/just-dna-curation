@@ -63,7 +63,7 @@ DNA spot: the answer would be wrong. A section with no line has no figure we cou
 |---|---|---|---|
 | Melanoma | 6 in 100 white men and 4 to 5 in 100 white women are diagnosed in their lifetime | United States, 2018, the earliest stage included; by the authors' estimate half or more would never have caused harm | PMID 38242569 |
 | Hand eczema | about 15 in 100 have had it; 4 in 100 have it now | 66 studies of the general population | PMID 33548072 |
-| Acne | about 69 in 100 have had it by 16; after 25, 12 in 100 women and 3 in 100 men have it | pupils in Tirana, Albania; 749 adults examined | PMID 32259879, PMID 10495379 |
+| Acne | about 69 in 100 pupils said that they had ever had acne; after the age of 25, 12 in 100 women and 3 in 100 men have it | pupils in Tirana, Albania, 16 years old on average; 749 adults examined | PMID 32259879, PMID 10495379 |
 | Atopic dermatitis (eczema) | 11 in 100 children and teenagers and 6 in 100 adults have it now | worldwide, 310 studies | PMID 39134072 |
 | Rough scaly patches from years of sun, which can turn into a skin cancer | 49 in 100 men and 28 in 100 women at an average age of 72 | Rotterdam, aged 45 and over | PMID 23510990 |
 

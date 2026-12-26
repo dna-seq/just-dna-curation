@@ -81,7 +81,7 @@ DNA spot: the answer would be wrong. A section with no line has no figure we cou
 | Dementia: common spots, not counting the APOE gene | about 42 in 100, from age 55 to 95 | United States; more in women | PMID 39806070 |
 | Stroke: a blood clot or a bleed that cuts the brain's blood supply | about 25 in 100 women and 25 in 100 men, from age 25 on | worldwide, 2016; 18 in 100 by a clot and 8 in 100 by a bleed | PMID 30575491 |
 | Epilepsy of any kind: repeated seizures a doctor diagnoses | about 8 in 1,000 have had it, 6 in 1,000 have it now | worldwide | PMID 27986877 |
-| Generalised epilepsy: seizures that take in the whole brain from the start | 1 to 3 in 1,000 adults | the Danish island of Funen | PMID 31838768 |
+| Generalised epilepsy: seizures that take in the whole brain from the start | records identified about 1 in 1,000 adults; the researchers estimated about 3 in 1,000 after adjusting for age | the Danish island of Funen; only the kind with no other known cause (idiopathic) | PMID 31838768 |
 | Parkinson's disease: common spots | 5 to 6 in 100 women and 6 to 7 in 100 men, from age 45 on | France, 2010; male doctors in the United States | PMID 30145805, PMID 19188574 |
 
 ## How heritable is it
@@ -100,7 +100,7 @@ found" means that no figure that can be read as a share for people in general ha
 | Stroke in one of the brain's smallest vessels, which leaves a small deep scar | not yet found | not yet found | Unknown: the study behind these spots gives a figure only on a scale that depends on how many patients it included, so it is no share for people in general. This does not mean that genes play no part |
 | Epilepsy of any kind: repeated seizures a doctor diagnoses | 70 to 88 % (Danish twins, two studies) | about 17.7 % (15.5 to 19.9 %) | High overall: common spots explain about a fifth of the differences together, and the spots here only a part of that |
 | Generalised epilepsy: seizures that take in the whole brain from the start | not yet found | about 39.6 % (34.3 to 44.6 %) | Moderate; this is what common spots explain together, and the spots here explain only a part of it |
-| Parkinson's disease: common spots | 27 to 34 % (twins in the United States and Sweden) | about 22 % (18 to 26 %, in patients examined by a clinician) | Moderate: it was much higher, 83 %, when the disease was found by the age of 50. The 47 spots here explain only a part of it |
+| Parkinson's disease: common spots | 27 to 34 % (twins in the United States and Sweden) | about 22 % (18 to 26 %, in patients examined by a clinician) | Moderate: in the United States twin study, the inherited share was 83 % where the disease was found by the age of 50, and 19 % where it was found later. The 47 spots here explain only a part of it |
 
 ## What changed in 0.1.4
 

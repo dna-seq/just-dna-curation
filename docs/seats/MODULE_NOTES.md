@@ -1536,7 +1536,9 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
 | eyes_ears 0.3.7 (6cdef3b613a4) | **public** since 15:05, cleared by the model-reviewer | nothing |
 | bones_joints_pain 0.1.8 (66e282ec4df2) | on the test registry since 15:06; its page is asked of just-dna-lite | page check, then the model-reviewer reads the two pain lines and the new table, then publish (production has 0.1.4) |
 | thrombophilia 3.0.10 (0e3dd73bc89c) | on the test registry since 15:19; its page is asked | page check, review, publish (production has 3.0.9, the registry's own copy of 3.0.8) |
-| cognitive_intelligence 3.0.6 (9f38ba6601e2), brain_ageing 0.1.4 (4e070046d408), bodybuilding 2.0.8 (1db8f3117bfb), skin_looks 0.4.12 (b23ed86a2876), gut_liver_teeth 0.3.12 (1fd4bb98896c), eyes_ears 0.3.8 (6cdef3b613a4) | on the test registry since 15:34, README texts and heritability only | the model-reviewer reads the new README lines; gut and eyes have the digests cleared today, so their results need no second look |
+| gut_liver_teeth 0.3.12 (1fd4bb98896c), eyes_ears 0.3.8 (6cdef3b613a4) | on the test registry, README text cleared (655285122); digests are the public ones | the reviewer reads the pages, then publish |
+| cognitive_intelligence 3.0.6 (9f38ba6601e2), brain_ageing 0.1.4 (4e070046d408), skin_looks 0.4.12 (b23ed86a2876) | on the test registry; the README lines the reviewer asked for are corrected there and here (its second look asked); digests are the public ones | as above |
+| bodybuilding 2.0.8 (1db8f3117bfb) | **HELD**: ACTN3 rs1815739 says 1.28 per copy, and the paper's genotypes deny it (two C 1.48, one C 0.84, none 0.73). Public 2.0.7 says it too. Curator asked, 655285583 | when the row lands: 2.0.9, and take the README line on rs1815739 out of "What changed in 2.0.8" |
 | statin_response | one README line ready | waits for another change there: that line reaches no report |
 | big_five_personality_snps | mood instability has a twin figure (e43a55c14), loneliness wording fixed | next version, with the Openness introduction (mine) |
 
@@ -1563,3 +1565,6 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   lines are at the end of each PROGRESS.md; until they are copied, `check rows` fails there on exactly those lines. Put them in with each module's "How common is it" table.
 - 15:36: lookups compared by spot with `module_seat_scripts/resolution_compare.py OLD NEW` (new): no difference in any of the six. Closing after a version change drops nine
   checks, so every new version needs the enrichment, even when no table changed. `check indels` answers "nothing to check" for cognition, bodybuilding and skin: they hold none.
+- 15:55: a README on the TEST registry is corrected in place with `registry_amend_readme` (target test), no new version. Never on production. The PROGRESS tables of brain and skin
+  keep the curator's older wording for acne and generalised epilepsy: copy from the README, not from there.
+- Pages asked of just-dna-lite, in this order: bones 0.1.8 (655280698), thrombophilia 3.0.10 (655282208), then the six (655284734).
