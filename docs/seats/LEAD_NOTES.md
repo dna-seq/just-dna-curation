@@ -93,7 +93,34 @@ Three things for whoever builds the next rung (RM47):
 - **The ladder's rungs are now: Europe PMC's archive, the publisher's own host, the browser, a person.** The
   browser rung is still there and still needed for a publisher whose files are not numbered on a static host.
 
-## Where it stands, 2026-12-25 16:40 UTC by the machine's clock — start here (the section below is older)
+## Where it stands, 2026-12-26 01:25 CET — start here (the sections below are older)
+
+- **The 0.14 move is half done and is the urgent item.** Both registries serve format 0.14.0 since about midnight and refuse
+  0.13 clients, so nothing publishes. Branch `lead/format-014` (worktree `format-014`, its own `.venv` at 0.14.2) holds the
+  pins, the plugin pin v0.48.63 and the changelog (606b7908f); the machine's marketplace clone is refreshed. **The suite on it
+  is job 7035769** (`suite-7035769-*.out` in the suite's run folder). When it passes: fast-forward main to that branch after
+  merging main in (the leak gate wants `LEAK_ALLOW='public-domain,https://www\.ncbi\.nlm\.nih\.gov'` on a merge commit that
+  carries licensing tables), `uv sync` in the shared clone only after asking the module seat (it builds from that `.venv`;
+  `--dry-run` first), then tell the module seat under 655133381. Cleared and waiting on it: Metabolism and kidneys 0.1.1,
+  Eyes and ears 0.3.4. A test failing on 0.14 is a finding to read, not to skip.
+- **Colour model:** the split, the table and nine of ten fits are done; **eye candidate 4 is job 7032292**, over four hours
+  in (hair's took 4 h 49 min). Then, on the login node with 4 cores: `fit.py RUN REPO choose` (versions pinned as in
+  `fit.sbatch`), then the one read, `evaluate.py RUN REPO 10ba839b3`, from the worktree `lead-colour-model` — check first
+  that `git log -1 --format=%h --abbrev=9 -- scripts/colour_model modules/skin_looks/spec/variants.csv` still says
+  10ba839b3; a merge of main that touched the skin leads table moves it, and then the protocol's line is replaced with a
+  dated reason before the read. `ancestry.csv` is written. The read is promised for 26 Dec.
+- **The module seat publishes by itself now** (Anton ran the tooling seat's commands at about midnight). Public since my
+  six: thrombophilia 3.0.8, vo2max 3.0.5, Cognitive intelligence 3.0.2, lipids 3.0.12, coronary 2.4.11, sleep 1.0.15, on the
+  module seat's word. The board posts of those modules are stale: bring each to its public version.
+- **Roadmap check (acting duty):** every item has an owner and an estimate. Two acting duties are mine while no seat holds
+  them: ownership calls and the roadmap check (the kit's `classes/pm/PM.md`).
+- **Anton's corrections of the day:** never name a plan item by its code in a channel he reads, name it in words (also to a
+  seat); module titles short, no "research preview" in a title, every module an icon.
+- **Open with others:** the model-reviewer asked the curator to regenerate the joint index (655128493); the intelligence
+  score check against openSNP is planned for 28 Dec and promised to Anton (655036516).
+- No retro was run: ask `retro-due` at the next reset.
+
+## Where it stood, 2026-12-25 16:40 UTC by the machine's clock
 
 - **Six modules went to production on Anton's word at this terminal** (15:50 UTC): bones_joints_pain 0.1.3, coronary 2.4.9,
   thrombophilia 3.0.7, bodybuilding 2.0.6, drug_response 0.1.3, sleep_rhythm_quirks 1.0.13. Receipts 9486b70c9 on main, board
