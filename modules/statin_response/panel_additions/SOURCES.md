@@ -369,3 +369,17 @@ and are not touched by it.
   already have them and as SLCO1B1 `*45` is written above.
 - **Source:** CPIC's allele definition table for CYP2C9, read 2026-12-24 (the sweep recorded in drug_response's
   `panel_additions/SOURCES.md`).
+
+## The reference letter on the six open-site lines, 2026-12-26
+
+The four `*45` lines and the two `*36` lines above were appended with `ref` and `requires_callable` empty, while every
+other line of the panel at the same three places has both. They now carry the same values as those lines.
+
+| Site | `ref` | Read from |
+|---|---|---|
+| rs2306283, 12:21176804 | A | the panel's own `*1` line for SLCO1B1 |
+| rs4149056, 12:21178615 | T | the panel's own `*1` line for SLCO1B1 |
+| rs28371686, 10:94981301 | C | the panel's own `*1` line for CYP2C9 |
+
+`requires_callable` is `False`, as on the `*1` line at each place. The panel states the letter and the enrichment checks
+it against the genome, which is a different source.

@@ -39,7 +39,7 @@ section holds rows of more than one trait, its row names each.
 
 - **One result for power athletes was wrong and is corrected.** At rs1815739, in the ACTN3 gene, earlier versions gave 1.28 times the odds
   for each C copy. That figure compares how common the letter is among athletes and other people; it does not say what one copy does. By
-  the copies people carry, the same study found two C copies more often among power athletes, one copy no more often, and none less often.
+  the copies people carry, the same study found two C copies more often among power athletes and none less often. For people with one C copy it found no clear difference.
   The headlines and texts now say that.
 - **Lean mass now has a figure from twins or families,** where the table said "not yet found".
 - No spot was added or removed, and no other result changed.

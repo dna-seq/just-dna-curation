@@ -1538,9 +1538,9 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
 | thrombophilia 3.0.10 (0e3dd73bc89c) | on the test registry since 15:19; its page is asked | page check, review, publish (production has 3.0.9, the registry's own copy of 3.0.8) |
 | gut_liver_teeth 0.3.12 (1fd4bb98896c), eyes_ears 0.3.8 (6cdef3b613a4) | on the test registry, README text cleared (655285122); digests are the public ones | the reviewer reads the pages, then publish |
 | cognitive_intelligence 3.0.6 (9f38ba6601e2), brain_ageing 0.1.4 (4e070046d408), skin_looks 0.4.12 (b23ed86a2876) | on the test registry; the README lines the reviewer asked for are corrected there and here (its second look asked); digests are the public ones | as above |
-| bodybuilding 2.0.8 (1db8f3117bfb) | **HELD**: ACTN3 rs1815739 says 1.28 per copy, and the paper's genotypes deny it (two C 1.48, one C 0.84, none 0.73). Public 2.0.7 says it too. Curator asked, 655285583 | when the row lands: 2.0.9, and take the README line on rs1815739 out of "What changed in 2.0.8" |
-| statin_response | one README line ready | waits for another change there: that line reaches no report |
-| big_five_personality_snps | mood instability has a twin figure (e43a55c14), loneliness wording fixed | next version, with the Openness introduction (mine) |
+| bodybuilding 2.0.9 (b68fb25ccb7d, to be replaced) | ACTN3 corrected; the reviewer asks for "no clear difference" for one C copy (655287695). README done, the row is the curator's | when the row lands: export, delete 2.0.9 from the test registry, enrich, close, publish 2.0.9 again, give report-ui-builder the new digest (its page is on hold) |
+| statin_response 0.3.8 (4daaa81e800c) | on the test registry; its page is asked | page check, review of the README's new parts, publish (production has 0.3.7) |
+| big_five_personality_snps 3.2.18 | written, exported, all four checks pass; enrichment running | compare with `title_rebuild_backup/big_five_personality_snps_1226d/`, close, publish to test, ask for the page |
 
 **The README of bones 0.1.8 (mine):** line 1 still says 0.1.6; both heritability tables (pain in several places, and back pain as the curator settles it); "did not ask in how many
 places" is untrue, the Italian study collected a body map it has not reported; the "nearest figure there is" sentence under 0.1.7; the curator's "How common is it" table from
@@ -1568,3 +1568,5 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - 15:55: a README on the TEST registry is corrected in place with `registry_amend_readme` (target test), no new version. Never on production. The PROGRESS tables of brain and skin
   keep the curator's older wording for acne and generalised epilepsy: copy from the README, not from there.
 - Pages asked of just-dna-lite, in this order: bones 0.1.8 (655280698), thrombophilia 3.0.10 (655282208), then the six (655284734).
+- 15:55: just-dna-lite/lead is stopped by a safeguard menu and waits for Anton (frida, 655286195). **Page requests go to just-dna-lite/report-ui-builder**, which draws the seven
+  since 15:50 and expects them by about 17:00 (655286787).

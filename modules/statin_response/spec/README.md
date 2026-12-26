@@ -1,4 +1,4 @@
-# Statins (version 0.3.7)
+# Statins (version 0.3.8)
 
 Statins are the commonest medicines for lowering cholesterol. They are taken daily, they work by slowing how much
 cholesterol the liver makes, and the genes here change how the body handles them rather than whether anyone needs one.
@@ -56,6 +56,16 @@ For how far a statin lowers bad cholesterol, most of the difference between peop
 medicines, diet and taking it as prescribed. The guideline variants for muscle symptoms and blood levels are single
 spots with larger effects, but no study has measured how much of either trait as a whole is inherited.
 
+## How common is it
+
+How many people have the problem at all, so that "higher odds" means something. The figure is for the people named beside it, and it may
+differ where you live. Do not multiply a percentage here by the odds of a DNA spot: the answer would be wrong. The other sections have no
+line, because a blood level, a fall in cholesterol and a pair of gene versions are not things that a share of people has.
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Muscle symptoms on a statin | 27 in 100 on a statin and 27 in 100 on a dummy pill reported them over about 4 years | 19 trials, 123,940 people, mean age 63; so most such pain is not caused by the statin | PMID 36049498 |
+
 ## What is in it
 
 | Variant | Gene | Section | Tier |
@@ -86,6 +96,13 @@ defer to the full SLCO1B1 result where the genome file gives one.
 - **LPA:** carriers can look like poor responders partly because routine LDL tests count cholesterol inside Lp(a), which
   statins do not lower.
 - **KIF6** is carried to give a settled negative to anyone holding an old test report.
+
+## What changed in 0.3.8
+
+- **The page says what it assumes when your file does not list a place.** See "What this module cannot say".
+- A new table says how common muscle symptoms are, on a statin and on a dummy pill.
+- Six lines that define the versions SLCO1B1 `*45` and CYP2C9 `*36` now state the ordinary letter at their place, as all the other lines do.
+- No spot, result, figure or guideline text changed.
 
 ## What changed in 0.3.7
 
@@ -162,6 +179,10 @@ The first version curated in just-dna-curation, from test-sheep/test_statin_resp
 
 ## What this module cannot say
 
+- **Whether a place missing from your file was read at all.** Most genome files list only the places where a person differs from the
+  standard human DNA sequence. When your file says nothing about a place that a SLCO1B1 or CYP2C9 result reads, the result takes it that
+  you carry the ordinary letter there, except at two stretches of CYP2C9 that are hard for any test to read. A place that the test failed to read is missing in just the same way. So a result of usual function
+  can rest partly on places that nobody read. Only a file that also records how well each place was read can tell the two apart.
 - **Two-gene recommendations:** CPIC bases rosuvastatin advice on SLCO1B1 and ABCG2 together, and fluvastatin advice on
   CYP2C9 and SLCO1B1 together. No table here is keyed on two genes, so the combined advice is not stated: the
   fluvastatin section speaks for CYP2C9 alone and says so. For the combined advice, read the CPIC guideline.

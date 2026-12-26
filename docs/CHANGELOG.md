@@ -1,5 +1,7 @@
 ## 2026-12-26
 
+- statin_response 0.3.8 on the test registry (4daaa81e800c): the README says what a result assumes when a file does not list a place, and how common muscle symptoms
+  are. The six lines of SLCO1B1 `*45` and CYP2C9 `*36` that had no reference letter carry the panel's own; the genome agrees with all 131 places. No result changed.
 - bodybuilding 2.0.9 on the test registry (b68fb25ccb7d): the ACTN3 result gives no figure per copy any more, in its headlines, texts and README. It replaces
   2.0.8, which was held for that and never released. The public 2.0.7 carries the fault until 2.0.9 is cleared.
 - README lines of cognitive_intelligence, brain_ageing, skin_looks and gut_liver_teeth made more exact after the model-reviewer's reading; replaced on the test registry too.
