@@ -28,7 +28,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Lower Barrett''s odds: 2 A (×0.82/copy)'
+  phenotype: 'Lower either-condition odds: 2 A (×0.82/copy)'
   conclusion: >-
     At this spot near the HIST1H2BL gene you carry two copies of the A version. Barrett's oesophagus is a
     change in the lining of the lower gullet, usually after years of acid reflux; a small share of people with
@@ -41,7 +41,7 @@ genotypes:
     can check the gullet with a camera.
 - genotype: A/T
   state: neutral
-  phenotype: 'Lower Barrett''s odds: 1 A (×0.82/copy)'
+  phenotype: 'Lower either-condition odds: 1 A (×0.82/copy)'
   conclusion: >-
     At this spot near the HIST1H2BL gene you carry one copy of the A version and one of the T version.
     Barrett's oesophagus is a change in the lining of the lower gullet, usually after years of acid reflux; a
@@ -54,7 +54,7 @@ genotypes:
     is a reason to see a doctor, who can check the gullet with a camera.
 - genotype: T/T
   state: neutral
-  phenotype: 'Barrett''s odds: 0 A copies'
+  phenotype: 'Either-condition odds: 0 A copies'
   conclusion: >-
     At this spot near the HIST1H2BL gene you carry two copies of the T version. Barrett's oesophagus is a
     change in the lining of the lower gullet, usually after years of acid reflux; a small share of people with
