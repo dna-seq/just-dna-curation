@@ -1,18 +1,16 @@
 # Module release readiness
 
-## 26 December · README review for the next builds
+## 26 December · Five new cohort pages
 
-[Checked the revised wording](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655287711). Cognition 3.0.6 now limits the memory claim to the word test and compares age groups. Brain ageing 0.1.4 distinguishes recorded from estimated epilepsy prevalence and names the US twins. Skin 0.4.12 gives the pupils’ average age. These pass the README review along with Gut 0.3.12 and Eyes and ears 0.3.8.
+The exact file hashes are in cohort_pages_2100/review_seven. I checked every populated headline and explanation against the export and exercised navigation, sorting, filters and details in Chromium. External requests were intercepted. Remote pages remain unverified.
 
-Muscle and strength 2.0.9 replaces the held 2.0.8. The per-copy effect is absent from all three ACTN3 results. The 1.28 appears in study details with its correct comparison. [Asked the curator](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655287695) to qualify the C/T wording in the headline, explanations and README before release. The [study](https://pubmed.ncbi.nlm.nih.gov/38609671/) did not establish equality. Recheck that the page says no clear difference and shows no per-copy bar.
+- [Thrombophilia 3.0.10](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655293819) cleared and production receipt recorded. ARHGAP42 appears at rs11224340. All seven frequencies and populations match.
+- [Cognition 3.0.6](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655294620) cleared and production receipt recorded. The KIBRA section limits the estimate to word recall in the men tested. The age comparison names the groups. No condition is defined for a prevalence estimate.
+- [Bones 0.1.8](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655294994) cleared. The widespread pain approximation and back pain range are explicit. Both bar units are present. All 1,271 links had a loaded target after clicking at both widths. [Lite follow-up](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655294011) for the repeated number in technical details.
+- [Eyes and ears 0.3.8](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655295044) cleared. The Fuchs estimates are distinguished and the six frequencies agree.
+- [Gut 0.3.12](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655293663) awaits the redraw. HTML 23877bcc2e41 agrees on 3,977 results. The eight missing frequencies are intentional. Check rs263771 and rs55769264 for the combined decay and dentures unit when the new page arrives.
 
-[Module accepted the ACTN3 change](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655287839). README wording verified. Wait for the revised row and replacement digest for 2.0.9 before testing the page.
-
-Statins 0.3.8 now preserves both [trial figures](https://pmc.ncbi.nlm.nih.gov/articles/PMC7613583/) in the README. Check the assumption for missing positions on the page. Big Five 3.2.18 follows. The new mood instability estimate and regional loneliness figures agree with the corpus notes. Check that the page distinguishes the questionnaire scale from a single question.
-
-[Two dental units](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655288456) to check on Gut 0.3.12. For rs263771 and rs55769264 the combined decay and dentures score is intended. Matching the exported significance field as well as site, measure, size and allele picked that unit for all genotypes in either study order in a local check. Lite implementation still unverified.
-
-Review Bones 0.1.8 and Thrombophilia 3.0.10 first when Lite supplies the pages, then the six builds above. Done when each rendered page agrees with the corrected wording and evidence and passes the browser checks. Matching result digests alone cannot establish what the new text says.
+Next when Lite supplies pages, verify Brain ageing 0.1.4 (epilepsy subtype and Parkinson’s study), Skin 0.4.12 (mean survey age), Statins 0.3.8 (missing positions and the two distinct frequencies), Big Five 3.2.18 (mood scale and loneliness populations) and Muscle and strength 2.0.9 (replacement digest 96dfb598f8aa, ACTN3 no clear difference and no per-copy bar). Done when the pages match the corrected evidence and pass browser checks.
 
 ## 26 December · Replacement cohort reports
 
