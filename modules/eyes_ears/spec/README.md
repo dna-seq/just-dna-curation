@@ -47,8 +47,8 @@ Each entry says what the trait is, what the study measured, and the main limit. 
   4,669 people with it with 116,547 without, of European, South Asian and African ancestry. An eye specialist diagnoses
   it from a scan of the cornea.
 - **How the cornea responds to an air puff:** an eye test blows a brief puff of air at the cornea, the clear front of the
-  eye, which flattens and springs back. Two things are measured from that: **corneal hysteresis**, how much of the
-  puff's energy the cornea soaks up, and **corneal resistance factor**, how much it resists being flattened at all.
+  eye, which flattens and springs back. Two things are measured from that: corneal hysteresis, how much of the
+  puff's energy the cornea soaks up, and corneal resistance factor, how much it resists being flattened at all.
   Both are read in millimetres of mercury, the same unit as an eye pressure reading. They are measurements of the eye
   itself, not a disease: a low reading is linked to glaucoma in other studies, but nothing here says anyone has or will
   get it. The study measured both in UK Biobank and re-tested each spot in two other groups of people, EPIC-Norfolk and
@@ -84,7 +84,7 @@ Three more spots at least double the odds, and each rests on one study, so they 
 - **rs190157577, glaucoma:** 2.56 times the odds per copy of a version on about 0.1 % of European chromosomes.
 - **rs142493024, keratoconus:** 2.14 times the odds per copy of a version on about 2 % of European chromosomes.
 
-All other effects are small. The spots listed here are not added up. The glaucoma score is a separate, published one.
+All other effects are smaller. The spots listed here are not added up. The glaucoma score is a separate, published one.
 
 ## How to read the evidence letter
 

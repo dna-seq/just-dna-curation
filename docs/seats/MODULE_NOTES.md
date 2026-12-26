@@ -1386,3 +1386,71 @@ Ask every reviewer to compare each headline with its own text over the whole tab
   (`cohort_pages_2100/review_brain/`) and lipid 3.0.11 (`cohort_pages_1630/review_lipid/`). Thrombophilia, bones and sleep are built. The
   curator's reaction-time unit for sleep 1.0.14 and six text rows for cognitive_intelligence 3.0.3 have landed.
 - `cohort_pages_2100/short_check/dump.py PAGE OUT.json` writes every row, cell and opened detail of a page; `cmp.py` beside it compares them with a build.
+
+## 2026-12-26, ~07:30 by the machine's clock — START HERE FIRST, then the 02:15 section above
+
+**The curator, the scout and the lead stand still since about 03:45,** each on a request that never returned: the Fable allowance ran out at
+03:40, and the next comes 28 December, 10:00 CET (desk https://github.com/longevity-genie/desk/issues/262, where the choice of model is
+asked already). Their messages are queued, not read. They wait; nobody restarts them or asks Anton again. So **every held module waits for the
+curator**: cognitive_intelligence, big_five_personality_snps, gut_liver_teeth, bones_joints_pain, and the next lipidmetabolism and eyes_ears.
+The dog module waits for the lead's two checks.
+
+**Done meanwhile, not built yet, no version moved:** the README corrections that are this seat's. cognitive_intelligence: the KIBRA line no longer says that
+nobody has published how much of memory is inherited (its section name waits for the same rename in `vocab.yaml`). eyes_ears: no raw asterisks in the air-puff
+introduction, "All other effects are smaller". lipidmetabolism: the 88 % line says "in the study". **At the next eyes_ears build** also change "the effect
+of each of the others is small" to "smaller" in the description in `module_spec.yaml`; not before, because it makes the enrichment stale.
+
+### Twin and family figures for the sections that say "not yet found"
+
+Two PubMed passes on 2026-12-26 over all 43 traits (title and abstract terms, with twin, family or heritability; at most 100 records read for each), then narrower
+ones for the empty traits. **Read from abstracts only**: a candidate to read, not a citation ready to use. It answers what the scout was asked in 655205620.
+"Near" means that the study measured a related thing, so the figure may not stand for the section.
+
+| Section | Figure in the abstract | Who | PMID | Fit |
+|---|---|---|---|---|
+| Years in education | 43 % (41 to 44), shared surroundings 31 % | 193,518 twins, 28 cohorts | 32728164 | same |
+| Thinking tests | 81 % younger and middle-aged, 54 % at 65 to 85 | Minnesota and Swedish twins | 7487839 | same |
+| Thinking tests | 74 % (broad sense) | 1,238 people, twins and adoptees | 34990157 | same |
+| Remembering events; the KIBRA spot | 36 % (word-list learning and recall) | 573 pairs, men | 21463045 | same |
+| Remembering events | 4 to 49 % over the tests, memory at the low end | 282 pairs aged 80 and over | 10363039 | same |
+| Reaction time | 48 % simple, 35 % complex | 215 pairs aged 65 and over | 21617952 | same |
+| Parkinson's disease | 27 % overall, 83 % when diagnosed by 50, 19 % later | US twins, 223 pairs | 30786044 | same |
+| Parkinson's disease | 34 % | 46,436 Swedish twins, 542 with it | 21482443 | same |
+| Dementia | 48 % for Alzheimer's | 662 Swedish pairs | 14755721 | near: APOE is included |
+| Epilepsy of any kind | 70 % younger, 88 % older cohort | 11,900 Danish pairs | 11325572 | same |
+| Epilepsy of any kind | 80 % | 34,076 twins screened | 12948623 | same |
+| Generalised epilepsy | both twins 65 % (identical), 12 % (fraternal) | the same study | 12948623 | concordance, no share |
+| Stroke | both twins 18 % and 10 % | Danish pairs | 11872902 | concordance, no share |
+| Stroke, first event | significant only after 80; the figure is in the paper | 63,038 Danish twins | 32880216 | read the paper |
+| Large artery stroke | 78 % for plaque in the neck artery | 275 pairs | 23086674 | near |
+| Stroke from the heart | 62 % for atrial fibrillation (Denmark); 20 % (Taiwan, families) | 1,137 pairs; 177,770 people with it | 19808493, 28678986 | near |
+| Small vessel stroke | 71 % for white matter damage on a scan | 145 pairs, men | 9626291 | near |
+| Lean mass | 52 % (women after menopause); 81 % | 353 pairs; 1,550 twins | 9421240, 27144936 | same; muscle mass |
+| Osteoarthritis, any joint | 30 to 46 % by joint, women | 1,242 pairs | 11931687 | near: single joints |
+| Back pain | 26 %; 32 %; review 21 to 67 % | 1,598 twins; 105 pairs | 31243863, 24733726, 23335362 | same |
+| Pain in several places | about 50 % for chronic widespread pain | review | 22823509 | same; find its source |
+| Pain in several places | 36 % (broad sense) for any chronic pain | 750 Italian pairs | 36363479 | near |
+| Weak grip | 30 %; 55 to 60 % | 353 pairs; 379 pairs | 9421240, 28105962 | near: strength, not weakness |
+| Keratoconus | both twins 13 of 13, and 4 of 5 | 18 pairs | 22682160 | concordance, no share |
+| Fuchs dystrophy | 30 % severe disease, 37 to 39 % the grade | families | 22045388 | same |
+| Haemorrhoids | 56 to 61 % | 2,060 pairs, women | 15744037 | same |
+| Inguinal hernia | brothers and sisters 1.97 times the risk | Swedish register | 23870221 | risk, no share |
+| Primary biliary cholangitis | both twins 5 of 8, and 0 of 8 | 16 pairs | 15300581 | concordance, no share |
+| Tooth decay or dentures | tooth loss 14 % women, 39 % men | 10,000 Swedish pairs | 16109987 | near |
+| Liver iron | ferritin 47 %, transferrin saturation 33 % men, 47 % women | 1,233 pairs | 10739755 | near: blood, not liver |
+| Eosinophilic oesophagitis | 14.5 %, shared family surroundings 81 % | 63 affected twins | 25258143 | same |
+| Tooth development | 43 %, shared surroundings 50 % | 58 pairs | 9207765 | same |
+| Baby-tooth counts | about 90 % for when most teeth come through | 219 pairs | 21142934 | near |
+| Liver fat from blood tests | 52 % on a scan; none seen (0 to 36 %) by ultrasound | 60 pairs; 91 pairs | 26299412, 22651705 | near, and they disagree |
+| Lactase persistence | all 52 identical pairs agreed; fits one gene | 102 Hungarian pairs | 6432676 | same, no share |
+| Skin colour (East Asian) | 82 % on skin the sun never sees | 344 Mongolians, 59 families | 22198297 | near: which people |
+| Skin colour (European), tanning | "high" on the upper arm, none on the forehead; no number in the abstract | 134 pairs | 7199888 | read the paper |
+| Keeping a beat | 50 % for a music listening test | 1,302 complete pairs | 39330466 | near |
+| Walking pace | 16 % (0 to 54); families 24 to 32 % | 197 pairs, women; 2,379 people | 17077203, 34156441 | near: measured speed |
+| Using both hands | 24 to 25 % for left or right | 25,732 families; 21,127 pairs | 18824185, 16611467 | near: not mixed use |
+| Mood instability | 25 to 29 % by kind of shift | 301 pairs, men | 21788082 | near |
+| Worry | 47 % for neuroticism (broad sense) | Dutch families | 29043520 | near |
+| Barrett's or gullet cancer | 31 % for reflux; common spots 35 % (Barrett's), 25 % (cancer) | 8,411 pairs; scan | 11781280, 24168968 | near; same |
+
+**Nothing usable found:** a finger that catches, otosclerosis, vertigo, stool frequency, sun patches, muscle symptoms on a statin, statin blood levels.
+The searches read abstracts in PubMed only, so this says "not found by this search", never "no figure exists".

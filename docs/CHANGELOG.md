@@ -1,5 +1,8 @@
 ## 2026-12-26
 
+- READMEs, not built yet: cognitive_intelligence no longer says that nobody has published how much of memory is inherited; eyes_ears says
+  that its other effects are "smaller", not "small"; lipidmetabolism says that its 88 % line is counted in the study. The module notes hold
+  candidate twin and family figures for most of the report sections that say "not yet found", read from abstracts only.
 - bones_joints_pain 0.1.6 is held by a substitute reviewer: the README's meaning of evidence letter B was untrue for 69 migraine spots
   (corrected there, not built yet), and back pain is called little inherited although twin studies give 26 to 32 %. 45 report sections
   of all modules say that no twin or family figure was found; the scout is asked to search them all.

@@ -42,8 +42,8 @@ section holds rows of more than one trait, its row names each.
   version that raises the level. Version 3.0.10 counted that version, so someone with one copy of it was marked at risk,
   although one copy means a lower level than most people have. These spots now count the rarer version. One copy reads, for
   example, "Less bad cholesterol: 1 T" and is marked as helpful, and two copies of the common version are neutral.
-- **Where the line is:** the raising version is on at least 88 % of chromosomes, so more than three people in four carry two
-  copies of it. Below that line a result still counts the raising version.
+- **Where the line is:** the raising version is on at least 88 % of chromosomes in the study, so more than three people in
+  four there carry two copies of it. Below that line a result still counts the raising version.
 - **Two lipoprotein(a) spots, rs4708871 and rs6919346, name the right letter as the rarer one.** Before, they had it the other way round.
 - **Two copies of T at rs7412, near the APOE gene, are neutral,** because this spot alone does not show the APOE type.
 - The section texts explain what a standard deviation is and what a mark means. Each study line gives the number of people read at

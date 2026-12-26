@@ -58,7 +58,7 @@ exact measure: it never means that no DNA spots were found.
 | Scores on tests of thinking and reasoning | not yet found | 19 to 22 % (the share common spots account for, in 269,867 people; Savage 2018, PMID 29942086) | Low: common spots together explain about a fifth of the differences, and the spots in this module far less |
 | Remembering events | not yet found | not yet found | Not yet found: no study behind this section publishes how much of memory is inherited |
 | How quickly people answer a simple test | not yet found | not yet found | Not yet found: this section has no rows in this version |
-| Memory: one more spot, which explains half a percent of the differences between people | not yet found | not yet found | Not yet found: nobody has published how much of memory is inherited, and one spot measured on its own answers a different question |
+| Memory: one more spot, which explains half a percent of the differences between people | not yet found | not yet found | Not yet found: the study of this single DNA change does not estimate how much of the variation in memory is inherited |
 
 ## The two reasoning scores
 
