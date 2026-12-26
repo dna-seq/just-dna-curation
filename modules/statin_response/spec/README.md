@@ -92,6 +92,9 @@ defer to the full SLCO1B1 result where the genome file gives one.
 - **One sentence at rs12975366 (LILRB5) named the wrong comparison and is corrected.** For one T copy and for none, version 0.3.5 said that every
   figure compares two copies of T with everyone else. The trial's figure does not: it compares the drug with a dummy pill, among
   people who carry a C.
+- **The same trial's figure for both pills together is 1.17 times the odds of muscle pain.** The 1.35 given before describes the
+  dummy-pill group alone.
+- All three texts say that one of the paper's four studies found no clear difference, and that one was a trial with a dummy pill.
 - The description says that the LILRB5 finding is research too.
 - No spot was added or removed.
 
