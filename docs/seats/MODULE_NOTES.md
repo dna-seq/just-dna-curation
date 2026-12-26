@@ -1454,3 +1454,14 @@ ones for the empty traits. **Read from abstracts only**: a candidate to read, no
 
 **Nothing usable found:** a finger that catches, otosclerosis, vertigo, stool frequency, sun patches, muscle symptoms on a statin, statin blood levels.
 The searches read abstracts in PubMed only, so this says "not found by this search", never "no figure exists".
+
+### 2026-12-26, 12:15: the page's fixes landed, the model-reviewer is back
+
+- just-dna-lite's report-ui-builder says these are on its main since 12:10 CET (https://github.com/dna-seq/just-dna-lite/commit/a338271c; the commit is
+  on main, what it does is not checked here yet): a unit that says the study does not say whether it is per copy is no longer read as per copy; a
+  scroll hint on wide comparisons; the rounded inverse figures in bones; no build codes in the results.
+- Asked for fresh pages of the **unchanged** gut_liver_teeth 0.3.10 and bones_joints_pain 0.1.6. On the gut page, look at the 312 units first: if none
+  is doubled, tell the curator that those units need no rewriting. Both modules stay held for their other points, which are the curator's.
+- `key_finding` still goes in no module: Anton has not answered.
+- The model-reviewer is back (655232729) and confirmed the holds of Big Five, gut and bones: corrected pages go to it, not to a substitute.
+- The seats kit's v0.8.16 is held for the daily batch, 20:10 CET; the watchdog says when to take it.
