@@ -1,5 +1,10 @@
 ## 2026-12-26
 
+- **gut_liver_teeth 0.3.12 is in production** (just-dna-seq, 1fd4bb98896c, the reviewed digest): figures from twins or families for two conditions, and how common each condition is.
+- **skin_looks 0.4.12 is in production** (just-dna-seq, b23ed86a2876, the reviewed digest): a family figure for skin colour in East Asian people, and how common each condition is.
+- **brain_ageing 0.1.4 is in production** (just-dna-seq, 4e070046d408, the reviewed digest): figures from twins or families for three conditions, and how common each condition is.
+- eyes_ears 0.3.9 on the test registry (329570eb69bd): rs249768 and rs116998555 carry the letter T, and rs544072714 is left out, so 642 spots. No other result changed. The
+  public 0.3.8 gives people with a T at those two spots no result until 0.3.9 is cleared.
 - coronary 2.4.13 on the test registry (e9e76c8673a3): ten new spots, seven of them named by position; rs527052 no longer misleads people with A/A. The public
   2.4.12, the registry's own copy of 2.4.11, carries that fault until 2.4.13 is cleared.
 - **eyes_ears 0.3.8 is in production** (just-dna-seq, 6cdef3b613a4, the reviewed digest): a family figure for Fuchs dystrophy, and how common each condition is.

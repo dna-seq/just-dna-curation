@@ -1538,9 +1538,10 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
 | thrombophilia 3.0.10 (0e3dd73bc89c) | **public** since 16:35, cleared by the model-reviewer | nothing |
 | coronary 2.4.13 (e9e76c8673a3, content 2b1c17d6df00) | on the test registry since 16:52; its page is asked before the README-only ones, because the public 2.4.12 misleads at rs527052 | page check, review, publish (production has 2.4.12, the registry's own copy of 2.4.11) |
 | eyes_ears 0.3.8 (6cdef3b613a4) | **public** since 16:44, cleared by the model-reviewer | nothing |
-| gut_liver_teeth 0.3.12 (1fd4bb98896c) | on the test registry, README text cleared (655285122); digests are the public ones | the reviewer reads the pages, then publish |
+| gut_liver_teeth 0.3.12 (1fd4bb98896c) | **public** since 17:06, cleared by the model-reviewer | nothing |
 | cognitive_intelligence 3.0.6 (9f38ba6601e2) | **public** since 16:41, cleared by the model-reviewer | nothing |
-| brain_ageing 0.1.4 (4e070046d408), skin_looks 0.4.12 (b23ed86a2876) | on the test registry; the README lines the reviewer asked for are corrected there and here (its second look asked); digests are the public ones | as above |
+| brain_ageing 0.1.4 (4e070046d408), skin_looks 0.4.12 (b23ed86a2876) | **public** since 17:04 and 17:05, cleared by the model-reviewer | nothing |
+| eyes_ears 0.3.9 (329570eb69bd, content 0a7038fc3a23) | on the test registry since 17:04; two letters corrected, one spot dropped; its page is asked after coronary's | page check, review, publish (production has 0.3.8) |
 | bodybuilding 2.0.9 (**96dfb598f8aa**, content ef12504adb13) | rebuilt with "no clear difference" for one C copy and republished on the test registry 16:23 | its page is asked with the new digest; review, publish (production has 2.0.7) |
 | statin_response 0.3.8 (4daaa81e800c) | on the test registry; its page is asked | page check, review of the README's new parts, publish (production has 0.3.7) |
 | big_five_personality_snps 3.2.18 (3e42c1b4b400, the public digest) | on the test registry; its page is asked | review of the README's new parts, publish (production has 3.2.17) |
@@ -1600,3 +1601,6 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - In `check alleles`, a spot named by position is always unknown (exit 4); `check indels` covers those that are insertions or deletions.
 - **One page check does it all, in about 20 seconds:** `module_seat_scripts/page_check.sh PAGE.html MODULE` (audits folder). "norow" lines are spots named by position; `spots.py`, run by it, covers them.
 - 17:00: the page of brain_ageing 0.1.4 equals its build; the model-reviewer has it (655296761). The two dental units are on just-dna-lite's main, and gut 0.3.12 is queued again.
+- eyes_ears 0.3.9: the lookups before it are in `title_rebuild_backup/eyes_ears_1226f/`; only the dropped spot differs.
+- The compiler's warning "names another genotype" on 14 gut texts is a false alarm: it reads "CT" in "CT or MRI" as the genotype C/T.
+- The question about the highlight for key findings is on the desk: https://github.com/longevity-genie/desk/issues/266. No module carries the flag until it is answered.

@@ -1,4 +1,4 @@
-# Eyes and ears (version 0.3.8)
+# Eyes and ears (version 0.3.9)
 
 This module reads places in your DNA linked to three eye conditions, to the thickness of the cornea (the clear front of the
 eye) and how it springs back under a puff of air, and to two ear and balance conditions: otosclerosis and vertigo.
@@ -17,7 +17,7 @@ check finds glaucoma early whatever your DNA says.
 | Open-angle glaucoma in studies across several continents | 2 | B 2 | Lo Faro 2024 (PMID 38382466) |
 | Otosclerosis | 27 | B 27 | Ramo 2023 (PMID 36653343) |
 | Vertigo | 6 | B 6 | Skuladottir 2021 (PMID 34620984) |
-| How the cornea responds to an air puff | 355 | A 135, B 220 | Simcoe 2020 (PMID 32716492) |
+| How the cornea responds to an air puff | 354 | A 135, B 219 | Simcoe 2020 (PMID 32716492) |
 
 Every variant is a genome-wide significant lead of its study, or, for 16 corneal thickness spots, a second signal its
 conditional analysis found near a lead. S: the odds at least double, and other samples confirm it. A:
@@ -129,6 +129,14 @@ section holds rows of more than one trait, its row names each.
 | Keratoconus | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for keratoconus |
 | Fuchs corneal dystrophy | 30 to 39 % (322 families picked for having it: 30 % for severe disease, 37 to 39 % for how far it has gone) | about 43 % (very uncertain: the true share could be far lower or higher; partly one gene, TCF4) | Moderate, and uncertain: the figure for common spots is higher than the one from families, and it could be far off |
 | Open-angle glaucoma in studies across several continents | 17 to 81 % (family studies, range across the studies in a systematic review; no pooled figure in its abstract) | not yet found | Uncertain: studies disagree |
+
+## What changed in 0.3.9
+
+- **Two air-puff spots name the right letter.** At rs249768 and rs116998555 the changed letter is T, where earlier versions said A. People
+  with a T at these spots got no result before, and now they get one. At rs249768 about 21 % of European chromosomes carry the T.
+- **One air-puff spot is left out, rs544072714.** Its study counted the less common version on about 8 % of chromosomes, while sequenced
+  genomes show it on about 0.14 %, and no other group of people tested it. So the result could not be matched to a person's file.
+- No other result changed.
 
 ## What changed in 0.3.8
 
