@@ -1,4 +1,4 @@
-# Coronary Artery Disease (coronary) — version 2.4.11
+# Coronary Artery Disease (coronary) — version 2.4.13
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
@@ -29,6 +29,29 @@ section holds rows of more than one trait, its row names each.
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
 | Coronary artery disease | 40 to 60 % (twins, fatal coronary disease) | 30 to 36 % (across four ancestry groups in the Million Veteran Program) | Moderate |
+
+## How common is it
+
+How many people get the disease at all, so that "higher odds" means something. The figure is for the people named beside it, and it may
+differ where you live. Do not multiply a percentage here by the odds of a DNA spot: the answer would be wrong.
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Coronary artery disease | From age 40 on, 49 in 100 men and 32 in 100 women get it | Framingham, United States: people examined in the 1970s, an older generation. Chest pain from the heart counts | PMID 10023892 |
+
+## What changed in 2.4.13
+
+- **The result for A/A at rs527052 was misleading and is corrected.** Earlier versions said that people with A/A carry the common version. The study
+  put the other version, G, on about 10 in 100 copies of this place, but sequenced genomes of people of European ancestry show it on fewer than 1 in 1,000. A
+  file made by sequencing therefore shows A/A for nearly everyone, and the result now says that it cannot be told.
+- **Ten spots are new.** They come from the main study behind this module, and earlier versions had left them out. The module now has 352 spots.
+  - Three are changes of a single letter: rs10857147, rs12468870 and rs4345341.
+  - Seven are short pieces of DNA that some people have and others lack. They are named by their place, because their rs numbers cover more than
+    one change: 7:140060740, 9:120964471, 10:33227445, 11:13274204, 11:111750675, 19:41284181 and 21:43698032 (GRCh38).
+  - Three of the ten were seen again in a second study: rs12468870, 9:120964471 and 19:41284181.
+- A table says how common coronary artery disease is.
+
+Version 2.4.12 was made by the registry itself when its file format changed. It has the same content as 2.4.11.
 
 ## What changed in 2.4.11
 

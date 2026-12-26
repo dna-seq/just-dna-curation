@@ -1,5 +1,7 @@
 ## 2026-12-26
 
+- coronary 2.4.13 on the test registry (e9e76c8673a3): ten new spots, seven of them named by position; rs527052 no longer misleads people with A/A. The public
+  2.4.12, the registry's own copy of 2.4.11, carries that fault until 2.4.13 is cleared.
 - **eyes_ears 0.3.8 is in production** (just-dna-seq, 6cdef3b613a4, the reviewed digest): a family figure for Fuchs dystrophy, and how common each condition is.
 - **bones_joints_pain 0.1.8 is in production** (just-dna-seq, 66e282ec4df2, the reviewed digest), in place of 0.1.4: 97 results say that a repeat test did not confirm them, 43 spots count
   their less common version, and each section says how common its condition is.
