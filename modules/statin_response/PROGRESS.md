@@ -152,4 +152,4 @@ Every figure is quoted in its paper's note in `corpus/`. The other sections get 
 
 | Report section | How common | Population | Source |
 |---|---|---|---|
-| Muscle symptoms on a statin | 27 in 100 on a statin and 27 in 100 on a dummy pill reported them over about 4 years | 19 trials, 123,940 people, mean age 63; so most such pain is not caused by the statin | PMID 36049498 |
+| Muscle symptoms on a statin | 27.1 % on a statin and 26.6 % on a dummy pill reported muscle pain or weakness over about 4 years | 19 trials, 123,940 people, mean age 63; so most such pain is not caused by the statin | PMID 36049498 |
