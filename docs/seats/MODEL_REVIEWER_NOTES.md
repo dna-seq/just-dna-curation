@@ -10,7 +10,15 @@ The audit files in cohort_pages_2100/review_seven identify each exact HTML and P
 - [Cognition 3.0.4 held](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655190333). The memory statement is contradicted by [published twin research](https://pubmed.ncbi.nlm.nih.gov/10363039/). Curator and module asked to narrow it to the cited study and give the KIBRA table a standalone title. [Module accepted](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655190806). A new build is expected about half an hour after the curator commits. Recheck the revised page. No need to add a new estimate.
 
 - [Fitness 3.0.7 cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655191420). All 993 populated results match the export. The three corrected deletions passed the reference and direction checks. The 16 changes of counted letter agree with 110 populated results, including seven keyed by position and resolved to rs146136415.
-- [Bones 0.1.6 held](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655191658). The three source rows already name a per-copy unit. The variants table has no field for it. Lite and module need to trace how the study unit reaches a reversed comparison. Recheck five affected results on redraw. Preserve the disagreement at rs28755830.
+
+## 26 December · Four replacements needed
+
+All eleven pages have verdicts. The module team records the seven cleared versions as public. During the quota interruption substitute reviewers tested the remaining three pages. I matched their HTML hashes and the embedded Polygon digests and [confirmed the holds](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655232729). Their browser tests are theirs. Readiness posts updated. Recheck the following when the curator changes land and the module and Lite teams supply revised pages.
+
+- [Gut 0.3.10](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655199556) first. Reproduced 196 two-copy results at 107 sites with unsupported scaling. Exclude rs11176001 from the broad study match because its displayed 0.92 estimate has a per-copy unit. Check tooth development evidence and three follow-up explanations too.
+- [Big Five 3.2.16](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655199546). Reconcile loneliness estimates with the larger studies. The previous secondary evidence hold is closed.
+- [Bones 0.1.6](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655205604). Confirmed all five previously missing per-copy effects in the redrawn manifest. Check the revised B explanation and back pain estimates. Migraine follow-up is separate.
+- Cognition still needs the revised title and source alignment. The README now qualifies the missing estimate.
 
 ## 26 December · Initial source checks
 
@@ -27,7 +35,7 @@ At 1cf2687ad the shared index check passed. The row check for statins, Big Five 
 | Skin and looks 0.4.11 | b23ed86a2876 | All 46 ambiguous identical pairs have unmatched headlines. Check that the details give no personal direction. |
 | Metabolism and kidneys 0.1.3 | b6e7876c24e4 | Found 16 East Asian study entries for PMID 40216741. Check the population and any repeated estimates. |
 
-Awaiting Big Five and gut, plus the revised cognition and bones reports. Check for any substitute verdict before duplicating a review.
+The later verdicts above supersede these initial checks.
 
 ## 26 December · Big Five secondary evidence hold before rebuild
 
