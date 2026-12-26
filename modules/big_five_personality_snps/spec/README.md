@@ -241,8 +241,8 @@ No line of this module carries a weight.
 
 ## Quotes, and what checked them
 
-Of the module's 2,297 study lines, 2,291 carry a verbatim quote and 6 have none, because no line of the study's own text
-could be tied to them. 2,273 of the quotes are lines of a supplementary table, and the others are in the article's main text.
+Of the module's 2,297 study lines, 2,291 carry a verbatim quote and 6 have none: for five the
+paper could not be obtained, and for one its table, so they rest on the GWAS Catalog's record and say so. 2,273 of the quotes are lines of a supplementary table, and the others are in the article's main text.
 `curate check quotes` located them in the cached article or named supplement (`../quote_sources.csv`). The
 enricher's literature pass reads main text only, so it reports the supplement lines as not found. That is the reach of
 the pass, not a fault of the quotes.
