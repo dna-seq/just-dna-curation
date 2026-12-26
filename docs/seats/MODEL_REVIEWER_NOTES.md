@@ -1,6 +1,23 @@
 # Module release readiness
 
-## 26 December · Big Five secondary evidence hold
+## 26 December · Replacement reports pending
+
+Done when the revised cohort pages match the exports, every table and control works on desktop and phone, and the module team has each verdict. [The builder took all eleven](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655185394). [Requested direct mentions](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655185605). Start with statins. No release clearance from source checks alone.
+
+At 1cf2687ad the shared index check passed. The row check for statins, Big Five and gut passed with 16 unverified warnings. Updated six readiness posts. These are targeted checks of the export against the earlier holds. Digests below identify Polygon builds by prefix.
+
+| Candidate | Digest | What changed and what to check on the page |
+|---|---|---|
+| Statin response 0.3.7 | 875a0f199f28 | At rs12975366 the text separates confirmed damage from pain across both trial arms. Check the comparison group beside each number against PMID 29020356. |
+| Big Five 3.2.16 | 2d5e5483e90d | The disputed secondary estimates are blank and Hill’s disagreement is explicit. Check that the display counts neither as agreement. |
+| Gut, liver and teeth 0.3.10 | 0cc8cb882271 | All 51 affected headlines cover either condition. Check both names and the separate heritability figures. |
+| Bones, joints and pain 0.1.6 | d8b1596e3da4 | All twelve genotype explanations for the four disputed sites acknowledge conflicting evidence. Check the expanded text. |
+| Skin and looks 0.4.11 | b23ed86a2876 | All 46 ambiguous identical pairs have unmatched headlines. Check that the details give no personal direction. |
+| Metabolism and kidneys 0.1.3 | b6e7876c24e4 | Found 16 East Asian study entries for PMID 40216741. Check the population and any repeated estimates. |
+
+Also awaiting sleep, brain ageing, heart and vessels, cognitive intelligence and maximal oxygen uptake. Check for any substitute verdict before duplicating a review.
+
+## 26 December · Big Five secondary evidence hold before rebuild
 
 The [regenerated index](https://github.com/dna-seq/just-dna-curation/commit/fe0148b53) passes my independent check. All nine Big Five grades match their source rows at C. The brain ageing correction matches its row at B. Only the secondary evidence review remains for Big Five.
 
