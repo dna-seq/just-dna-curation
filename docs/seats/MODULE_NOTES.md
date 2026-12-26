@@ -1641,3 +1641,7 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   model-reviewer (655362221), which is back at 01:00; if it has not started by 02:00, substitutes take them.
 - **The 19:50 line is wrong about Gut and Bones: they do not say it for men.** Gut 0.3.13 is not released: its hernia texts at rs35318931, rs56976399, rs5905042, rs5934505, rs6608476 and rs7890102
   need the sentence about a man's one copy (655362142). Then build 0.3.14. Bones needs it at rs1507220 and rs4403550, in its next version. Coronary and sleep do say it, in other words.
+- 00:20: **Clots 3.0.11 is held by its substitute reviewer.** The contraception guidance lines at rs6025 and rs1799963 carry five ancestry codes that the guidance does not state, so the page says that the
+  evidence includes everyone's ancestry. Checked and right. The curator is asked to remove them, to turn rs3002416's replication figure to the C version (about 1.08) and to word the injection as usually not
+  recommended. Then build 3.0.12. The same fault changes the label at gut rs6742078, lipids rs10455872, statins rs2231142 and rs59502379; in Coronary and Eyes it changes nothing a reader sees.
+  **Before each build: compare each spot's ancestry with and without its guideline lines.** A check for this is the lead's code.
