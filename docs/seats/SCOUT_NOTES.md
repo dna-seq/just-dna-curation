@@ -341,7 +341,8 @@ mood_mind_habits:
   and the table's cohort column is rebuilt. One New Zealand read carries the FGF5 change; two Rex reads lack the LIPH loss. **EBI serves one download at a
   time**: a second stream gets a 199-byte error with curl exit 0, which once produced empty counts that looked like "no reads";
   the job now accepts a file only at its full size. FGF5: the Angora change is the codon's second base, not OMIA's carried-over place.
-- RM14 swept 2026-12-25 for entries 2026-12-20 to 2026-12-25 (two queued); next from 2026-12-25. Grey horse (39209879): its supplementary figure 6 confirms
+- RM14 swept 2026-12-25 for entries 2026-12-20 to 2026-12-25 (two queued), and 2026-12-26 for 12-25 to 12-26 (none: PubMed entered
+  almost nothing over Christmas); next from 2026-12-25 again. Grey horse (39209879): its supplementary figure 6 confirms
   the STX17 position the scout had derived. **A fourth rung for an open-access paper's supplement**: PMC's public store lists every
   file of the article, `https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC<id>`, and served this one while all of
   Springer Nature answered 503 and Europe PMC would not serve its archive.
