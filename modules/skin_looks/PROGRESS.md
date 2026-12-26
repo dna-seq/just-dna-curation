@@ -136,4 +136,5 @@ The curator's order of work for this module, and why that order.
   not testable at 1 (rs17879961). rs17879961, rs117744081 and rs11571833 count their less common version (oriented_from).
   Smaller: a garbled analysis cell at rs6011058, seven red-hair analysis cells in plain words, the tanning texts' clause about
   a table not read, one headline. Not done: the quotes of rs11829 and rs3765755, melanoma figures at eight spots of other
-  traits, and "odds of what" in the tanning headlines, which six words do not hold.
+  traits. Done 2026-12-26 (curator-scripts/skin_review/tanning_heads.py): the 34 tanning headlines say
+  "Lower poor-tanning odds: 2 C (0.93×/copy)", which six words do hold.

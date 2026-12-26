@@ -1,5 +1,7 @@
 ## 2026-12-26
 
+- skin_looks: the 34 tanning headlines say what the odds are of, "Lower poor-tanning odds: 2 C (0.93×/copy)" where they said
+  "Tans better: 2 C, 0.93× odds/copy". Not built yet.
 - sleep_rhythm_quirks: 93 rows on walking pace, keeping time to a beat and reaction time name their less common version, where
   the text said that the study does not say which. 46 rows stay as they were: the two versions are near equally common, or
   the study and the European records disagree. Not built yet.
