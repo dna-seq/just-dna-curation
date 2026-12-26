@@ -1,4 +1,4 @@
-# Big Five Personality SNPs, version 3.2.16
+# Big Five Personality SNPs, version 3.2.17
 
 Common DNA variants associated with the five broad personality traits (extraversion, agreeableness,
 conscientiousness, neuroticism, openness to experience). Each row says whether a person's version of a spot was
@@ -69,9 +69,11 @@ section holds rows of more than one trait, its row names each.
 - **Common spots explain less of loneliness than this page said:** 4.2 to 8.1 %, from the two large studies behind the section.
   The earlier 14 to 27 % came from one small study.
 - Six spots now say that most people carry two copies of the version they count.
-- The texts on mood, wellbeing, worry and loneliness say that the newest study did not measure those traits. Its silence says
-  nothing for or against them.
-- No spot, figure or direction of a result changed.
+- At 80 spots for mood, wellbeing, worry or loneliness, the texts say that the newest study did not measure those traits. Its silence
+  says nothing for or against them. At 12 more, the texts say that it links the spot to a personality trait.
+- Five spots give the newest study's real number of people for their trait: about 660,000 for extraversion and 612,000 for openness.
+- At rs6481128, the study details now say what an added group found.
+- No spot was added or removed, and no result changed its direction or size.
 
 ## What changed in 3.2.16
 
@@ -256,7 +258,7 @@ paper could not be obtained, and for one its table, so they rest on the GWAS Cat
 enricher's literature pass reads main text only, so it reports the supplement lines as not found. That is the reach of
 the pass, not a fault of the quotes.
 
-The anchor (Schwaba 2026) is licensed CC BY-NC-ND: its 1,258 quoted table lines are publisher text in this module,
+The anchor (Schwaba 2026) is licensed CC BY-NC-ND: its 1,257 quoted table lines are publisher text in this module,
 which declares CC-BY-4.0. The module owner keeps CC-BY-4.0 with these quotes (2026-12-13,
 https://github.com/longevity-genie/desk/issues/114, option 1); the anchor's own terms (CC BY-NC-ND) still apply to
 its text, and a commercial distribution has to answer for those lines.

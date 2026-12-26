@@ -1,5 +1,7 @@
 ## 2026-12-26
 
+- big_five_personality_snps 3.2.17 in production (3e42c1b4b400), cleared by a substitute reviewer while the model-reviewer was stopped. Its README points
+  were corrected before the publish; the digest is the reviewed one.
 - bones_joints_pain and statin_response: how common each condition is, 13 sections and one, for the README's table "How common is it".
   Fourteen papers noted, eight of them from the abstract only; the tables stand in each module's PROGRESS.md. just-dna-lite does not read
   such a table yet.

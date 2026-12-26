@@ -1496,7 +1496,7 @@ The curator's fixes landed (c16f64962, 9f15f0cca). All six were exported, enrich
 | Order | Module | Digest | Production | To recheck |
 |---|---|---|---|---|
 | 1 | cognitive_intelligence 3.0.5 | 9f38ba6601e2 | **3.0.5, public 13:53** | the KIBRA section's name and heritability line |
-| 2 | big_five_personality_snps 3.2.17 | 3e42c1b4b400 | 3.2.11 | loneliness 4.2 to 8.1 %, six spots, the 2026 study's silence |
+| 2 | big_five_personality_snps 3.2.17 | 3e42c1b4b400 | **3.2.17, public 14:35** | loneliness 4.2 to 8.1 %, six spots, the 2026 study's silence |
 | 3 | bones_joints_pain 0.1.7 | 22cb0def8229 | 0.1.4 | 72 migraine texts, two twin figures, rs429358, 15 spots |
 | 4 | gut_liver_teeth 0.3.11 | 1fd4bb98896c | 0.3.6 | 7 gallstone, 4 stool, 42 hernia spots; tooth development 43 % |
 | 5 | eyes_ears **0.3.7** (0.3.6 held for two section names) | 6cdef3b613a4 | 0.3.4 | 213 air-puff spots, 7 keratoconus |
@@ -1522,3 +1522,7 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
 - Thrombophilia: the ARHGAP42 row landed (e7075d20e). Default: build it together with the "How common is it" table (roadmap RM44), which the scout does in queue order.
   The curator does bones and statins first and hands the README tables to this seat: each goes into that module's next version, never into a build under review.
 - The kit's v0.8.17 is out; take it with the daily batch at 20:10, not while a review runs.
+- 14:37: Big Five 3.2.17 is public. For its next version: README introduction of openness names Schwaba 2026 alone, though rs2146180 is from 1,089 Korean women (mine);
+  "the two large studies behind this section" for loneliness overlooks a third, PMID 29500382, and the note pmid-31518406 (curator, asked).
+- The "How common is it" tables of bones and statins are at the end of each module's PROGRESS.md (6f01542e3), ready for the README of the next version. No page shows
+  such a table yet: the lead was asked by the curator to raise it with just-dna-lite.
