@@ -1532,7 +1532,7 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
 | Module | State | Next |
 |---|---|---|
 | cognitive_intelligence 3.0.5, big_five_personality_snps 3.2.17 | **public** | nothing |
-| gut_liver_teeth 0.3.11 (1fd4bb98896c), lipidmetabolism 3.0.14 (bb697b43ce3a) | pages equal the builds; with the model-reviewer, back about 14:58 | verdict file, then publish |
+| gut_liver_teeth 0.3.11 (1fd4bb98896c), lipidmetabolism 3.0.14 (bb697b43ce3a) | **public** since 15:03, cleared by the model-reviewer | nothing |
 | eyes_ears 0.3.7 (6cdef3b613a4) | page equals 0.3.6's but for the two section names; the model-reviewer rechecks those two sections (its page is posted, 655275205) | verdict file, then publish |
 | bones_joints_pain 0.1.7 (22cb0def8229) | **HELD** by a substitute (`review_seven/VERDICT_bones_joints_pain_0.1.7.md`): pain in several places says "36 %, the nearest measure", but twins give about 50 % and more for chronic widespread pain. Curator asked, 655276771 (opens with wait:) | when `vocab.yaml` lands: 0.1.8, list below |
 | thrombophilia, statin_response | rows or tables ready for a next version | after the above, see the bullets of 14:20 and 14:37 |
@@ -1547,3 +1547,4 @@ README text can still be corrected before that publish, since it does not move t
 
 **Page checks, a minute each, side by side** (audits folder, `module_seat_scripts/`): `readme_on_page.py`, `page_vs_build.py` (reads the JSON of `short_check/dump.py`), `position_spots.py` for
 rows named by position only, `manifest_compare.py`. The last three hold a scratch path and the page names at the top: set them first. Set `PLAYWRIGHT_BROWSERS_PATH` after sourcing `~/.bashrc`.
+- 15:05: the curator's bones figures landed (13c1eaa1f) and the README for 0.1.8 is written; its enrichment runs. Old lookups in `title_rebuild_backup/bones_joints_pain_1226d/`.

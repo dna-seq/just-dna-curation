@@ -1,7 +1,8 @@
 ## 2026-12-26
 
+- lipidmetabolism 3.0.14 in production (bb697b43ce3a), cleared by the model-reviewer on that exact build.
 - gut_liver_teeth 0.3.11 in production (1fd4bb98896c), cleared by the model-reviewer on that exact build.
-- How common each condition is, for eleven more modules: 43 sections, from 43 papers noted (ten read whole, the rest as abstracts). The
+- How common each condition is, for eleven more modules: 42 sections, from 43 papers noted (ten read whole, the rest as abstracts). The
   tables stand in each module's PROGRESS.md for its README; sections that report a measurement get none.
 - bones_joints_pain, the hold of 0.1.7: pain in several places takes the twin figure for widespread lasting pain, about 50 %, in place of
   any lasting pain's 36 %; back pain's is 26 to 35 %. big_five_personality_snps: loneliness names "two of the large studies". Not built yet.
