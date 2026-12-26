@@ -1,4 +1,4 @@
-# Big Five Personality SNPs, version 3.2.17
+# Big Five Personality SNPs, version 3.2.18
 
 Common DNA variants associated with the five broad personality traits (extraversion, agreeableness,
 conscientiousness, neuroticism, openness to experience). Each row says whether a person's version of a spot was
@@ -20,8 +20,8 @@ The report lists one section per entry below. Every effect is tiny; none of thes
   studies. Each spot makes only a tiny difference.
 - **Conscientiousness:** how organised, careful and dependable a person is, by questionnaire. From Schwaba 2026.
   Each spot makes only a tiny difference.
-- **Openness:** curiosity and openness to new ideas, art and experience, by questionnaire. From Schwaba 2026.
-  Each spot makes only a tiny difference.
+- **Openness:** curiosity and openness to new ideas, art and experience, by questionnaire. From Schwaba 2026, except one
+  spot, rs2146180, from an earlier study of 1,089 young Korean women that was not confirmed in a second group. Each spot makes only a tiny difference.
 - **Agreeableness:** how trusting, kind and cooperative a person is, by questionnaire. From Schwaba 2026, which found the
   fewest spots for this trait. Each spot makes only a tiny difference.
 - **Worry:** a single questionnaire item, not a full personality score. Each study asked one of two questions, whether
@@ -56,13 +56,30 @@ section holds rows of more than one trait, its row names each.
 |---|---|---|---|
 | Neuroticism | about 41 % (twins, one study using a standard personality questionnaire) | about 8.3 % (the 2026 study; older, smaller studies gave 9 to 15 %) | Low to moderate |
 | Worry | not yet found | not yet found | Unknown: no figure for worry alone; common variants explain 8-12% across all neuroticism items, worry among them |
-| Mood instability | not yet found | about 9 % (UK Biobank) | Low |
+| Mood instability | about 31 % (twins and their brothers and sisters, three countries, on a scale of quick, strong shifts of mood; most likely between 27 and 35 %) | about 9 % (UK Biobank) | Low to moderate |
 | Wellbeing | about 36 % (twins and families, several studies pooled; most likely between 34 and 38 %) | 5 to 10 % (from genotyped unrelated people, as cited by Bartels 2015) | Low to moderate |
 | Extraversion | about 53 % (twins, one study using a standard personality questionnaire) | about 9.3 % (the 2026 study) | Moderate |
-| Loneliness | 37 to 55 % (twins, twin and family studies, as cited by Gao 2017) | 4.2 to 8.1 % (the two large studies behind this section, of up to 452,302 and 511,280 people; an early study of 10,760 people aged 50 and over gave 14 to 27 %, far less certain) | Moderate |
+| Loneliness | 37 to 55 % (twins, twin and family studies, as cited by Gao 2017) | 4.2 to 8.1 % (two of the large studies behind this section, of up to 452,302 and 511,280 people; an early study of 10,760 people aged 50 and over gave 14 to 27 %, far less certain) | Moderate |
 | Conscientiousness | about 44 % (twins, one study using a standard personality questionnaire) | about 7.1 % (the 2026 study) | Low to moderate |
 | Openness | about 61 % (twins, one study using a standard personality questionnaire) | about 7.4 % (the 2026 study) | Moderate |
 | Agreeableness | about 41 % (twins, one study using a standard personality questionnaire) | about 4.8 % (the 2026 study) | Low to moderate |
+
+## How common is it
+
+How many people feel lonely, so that a result means something. Each figure is for the people named beside it, and it may differ where you
+live. Do not multiply a percentage here by the effect of a DNA spot: the answer would be wrong. The other sections have no line, because
+a score on a questionnaire is something that everyone has.
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Loneliness | about 3 in 100 adults under 60 in northern Europe and 8 to 10 in eastern Europe; from age 60 about 5 and 21 | national surveys in Europe, one question on loneliness | PMID 35140066 |
+
+## What changed in 3.2.18
+
+- **Mood instability now has a figure from twins,** about 31 %, where the table said "not yet found".
+- A new table says how common loneliness is.
+- The introduction of openness says that one of its spots comes from an earlier, small study.
+- No spot, result or figure of a spot changed.
 
 ## What changed in 3.2.17
 

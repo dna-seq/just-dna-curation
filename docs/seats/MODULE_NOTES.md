@@ -1540,7 +1540,7 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
 | cognitive_intelligence 3.0.6 (9f38ba6601e2), brain_ageing 0.1.4 (4e070046d408), skin_looks 0.4.12 (b23ed86a2876) | on the test registry; the README lines the reviewer asked for are corrected there and here (its second look asked); digests are the public ones | as above |
 | bodybuilding 2.0.9 (b68fb25ccb7d, to be replaced) | ACTN3 corrected; the reviewer asks for "no clear difference" for one C copy (655287695). README done, the row is the curator's | when the row lands: export, delete 2.0.9 from the test registry, enrich, close, publish 2.0.9 again, give report-ui-builder the new digest (its page is on hold) |
 | statin_response 0.3.8 (4daaa81e800c) | on the test registry; its page is asked | page check, review of the README's new parts, publish (production has 0.3.7) |
-| big_five_personality_snps 3.2.18 | written, exported, all four checks pass; enrichment running | compare with `title_rebuild_backup/big_five_personality_snps_1226d/`, close, publish to test, ask for the page |
+| big_five_personality_snps 3.2.18 (3e42c1b4b400, the public digest) | on the test registry; its page is asked | review of the README's new parts, publish (production has 3.2.17) |
 
 **The README of bones 0.1.8 (mine):** line 1 still says 0.1.6; both heritability tables (pain in several places, and back pain as the curator settles it); "did not ask in how many
 places" is untrue, the Italian study collected a body map it has not reported; the "nearest figure there is" sentence under 0.1.7; the curator's "How common is it" table from

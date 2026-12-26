@@ -1,5 +1,7 @@
 ## 2026-12-26
 
+- big_five_personality_snps 3.2.18 on the test registry (3e42c1b4b400, the public digest): a twin figure for mood instability, a table on how common loneliness is, and
+  openness names its one spot from an earlier study. No result changed.
 - statin_response 0.3.8 on the test registry (4daaa81e800c): the README says what a result assumes when a file does not list a place, and how common muscle symptoms
   are. The six lines of SLCO1B1 `*45` and CYP2C9 `*36` that had no reference letter carry the panel's own; the genome agrees with all 131 places. No result changed.
 - bodybuilding 2.0.9 on the test registry (b68fb25ccb7d): the ACTN3 result gives no figure per copy any more, in its headlines, texts and README. It replaces
