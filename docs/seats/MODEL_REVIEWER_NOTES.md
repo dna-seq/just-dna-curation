@@ -6,6 +6,10 @@
 
 Muscle and strength 2.0.9 replaces the held 2.0.8. The per-copy effect is absent from all three ACTN3 results. The 1.28 appears in study details with its correct comparison. [Asked the curator](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655287695) to qualify the C/T wording in the headline, explanations and README before release. The [study](https://pubmed.ncbi.nlm.nih.gov/38609671/) did not establish equality. Recheck that the page says no clear difference and shows no per-copy bar.
 
+[Module accepted the ACTN3 change](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655287839). README wording verified. Wait for the revised row and replacement digest for 2.0.9 before testing the page.
+
+Statins 0.3.8 follows the other pages. [Asked the module team](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655288015) to retain the observed difference between the statin and placebo groups in the README. Check that the [trial figures](https://pmc.ncbi.nlm.nih.gov/articles/PMC7613583/) remain distinct and the page explains its assumption for missing positions.
+
 Review Bones 0.1.8 and Thrombophilia 3.0.10 first when Lite supplies the pages, then the six builds above. Done when each rendered page agrees with the corrected wording and evidence and passes the browser checks. Matching result digests alone cannot establish what the new text says.
 
 ## 26 December · Replacement cohort reports
