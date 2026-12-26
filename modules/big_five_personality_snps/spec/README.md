@@ -59,10 +59,19 @@ section holds rows of more than one trait, its row names each.
 | Mood instability | not yet found | about 9 % (UK Biobank) | Low |
 | Wellbeing | about 36 % (twins and families, several studies pooled; most likely between 34 and 38 %) | 5 to 10 % (from genotyped unrelated people, as cited by Bartels 2015) | Low to moderate |
 | Extraversion | about 53 % (twins, one study using a standard personality questionnaire) | about 9.3 % (the 2026 study) | Moderate |
-| Loneliness | 37 to 55 % (twins, twin and family studies, as cited by Gao 2017) | 14 to 27 % (adults aged 50 and over) | Moderate |
+| Loneliness | 37 to 55 % (twins, twin and family studies, as cited by Gao 2017) | 4.2 to 8.1 % (the two large studies behind this section, of up to 452,302 and 511,280 people; an early study of 10,760 people aged 50 and over gave 14 to 27 %, far less certain) | Moderate |
 | Conscientiousness | about 44 % (twins, one study using a standard personality questionnaire) | about 7.1 % (the 2026 study) | Low to moderate |
 | Openness | about 61 % (twins, one study using a standard personality questionnaire) | about 7.4 % (the 2026 study) | Moderate |
 | Agreeableness | about 41 % (twins, one study using a standard personality questionnaire) | about 4.8 % (the 2026 study) | Low to moderate |
+
+## What changed in 3.2.17
+
+- **Common spots explain less of loneliness than this page said:** 4.2 to 8.1 %, from the two large studies behind the section.
+  The earlier 14 to 27 % came from one small study.
+- Six spots now say that most people carry two copies of the version they count.
+- The texts on mood, wellbeing, worry and loneliness say that the newest study did not measure those traits. Its silence says
+  nothing for or against them.
+- No spot, figure or direction of a result changed.
 
 ## What changed in 3.2.16
 

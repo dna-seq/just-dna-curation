@@ -229,5 +229,17 @@
     "content_signature": "sha256:4e5b8539aeb046224cc30cf9497c7dd358e7f85a86a101f251d9e6d673436695",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-26T03:08:10+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/big_five_personality_snps@3.2.17",
+    "namespace": "test-just-dna-curation",
+    "name": "big_five_personality_snps",
+    "version": "3.2.17",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:3e42c1b4b400207a07b462736affe990bbabd62c786f7a49bf51e8d49f5ce17b",
+    "content_signature": "sha256:c0cf8da8c44c1b6fcfc5cf351541a3013b936267aad05c990fd190dd8c5a0112",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-26T12:19:16+00:00"
   }
 ]

@@ -1,5 +1,6 @@
 ## 2026-12-26
 
+- big_five_personality_snps 3.2.17 on the test registry (3e42c1b4b400), waiting for its page and review. What changed is in its README.
 - cognitive_intelligence 3.0.5 on the test registry (9f38ba6601e2), waiting for its page and review: the KIBRA section's plainer name,
   and its heritability line. The README, version and tables of the other five modules held or reviewed that night follow one by one.
 - cognitive_intelligence, the hold of 3.0.4: the KIBRA section is named "Memory for events and the KIBRA gene", and its
