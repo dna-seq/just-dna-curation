@@ -1,5 +1,8 @@
 ## 2026-12-26
 
+- **vo2max 3.0.7 (f6792dbc118c) is in production,** cleared by the model-reviewer on that build.
+- bones_joints_pain 0.1.6: the page failed its check at three turned Dupuytren's spots whose two studies are in different units. The
+  cause is the page's test for a turned-over figure, which rounded figures miss; the module stays as built, and the page is redrawn.
 - **metabolism_kidneys 0.1.3 (b6e7876c24e4) is in production,** cleared by the model-reviewer on that build.
 - **In production (just-dna-seq), each cleared by the model-reviewer on that build: statin_response 0.3.7, sleep_rhythm_quirks 1.0.17,
   skin_looks 0.4.11, and for the first time heart_vessels 0.1.4 and brain_ageing 0.1.3.** The digests equal the reviewed ones. The
