@@ -34,43 +34,41 @@ genotypes:
   phenotype: 'Osteoarthritis: 2 T (0.977× odds/copy)'
   conclusion: >-
     At this spot near the C17orf67 gene you carry two copies of the T version. Osteoarthritis is joint disease: the
-    smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In the largest study
-    of it so far, 87 datasets pooled, 480,335 people with osteoarthritis in any joint and 1,396,715 people without,
-    each copy of the T version went with 0.977 times the odds of osteoarthritis in any joint — about 2.3 % lower
-    odds per copy. That is a small difference, and it is typical of this study: none of its hundreds of findings is
-    large. The T version is the less common one, on about 49 % of chromosomes in the study. The study pooled people
-    of several ancestries and is about seven in eight European. This is an average difference between large groups
-    and cannot tell you whether you will develop osteoarthritis in any joint: age, weight, injury and the work a
-    joint has done matter more than any one spot, and hundreds of spots like this one each add a little.
+    smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In a study that
+    pooled 87 datasets, 480,335 people with osteoarthritis in any joint and 1,396,715 people without, each copy of
+    the T version went with 0.977 times the odds of osteoarthritis in any joint — about 2.3 % lower odds per copy.
+    That is a small difference, and it is typical of this study: none of its hundreds of findings is large. The T
+    version is the less common one, on about 49 % of chromosomes in the study. The study pooled people of several
+    ancestries and is about seven in eight European. This is an average difference between large groups and cannot
+    tell you whether you will develop osteoarthritis in any joint: age, weight, injury and the work a joint has done
+    matter more than any one spot, and hundreds of spots like this one each add a little.
 - genotype: C/T
   state: protective
   phenotype: 'Osteoarthritis: 1 T (0.977× odds/copy)'
   conclusion: >-
     At this spot near the C17orf67 gene you carry one copy of the T version and one of the C version. Osteoarthritis
     is joint disease: the smooth cartilage that cushions a joint wears away, and the joint becomes painful and
-    stiff. In the largest study of it so far, 87 datasets pooled, 480,335 people with osteoarthritis in any joint
-    and 1,396,715 people without, each copy of the T version went with 0.977 times the odds of osteoarthritis in any
-    joint — about 2.3 % lower odds per copy. That is a small difference, and it is typical of this study: none of
-    its hundreds of findings is large. The T version is the less common one, on about 49 % of chromosomes in the
-    study. The study pooled people of several ancestries and is about seven in eight European. This is an average
-    difference between large groups and cannot tell you whether you will develop osteoarthritis in any joint: age,
-    weight, injury and the work a joint has done matter more than any one spot, and hundreds of spots like this one
-    each add a little.
+    stiff. In a study that pooled 87 datasets, 480,335 people with osteoarthritis in any joint and 1,396,715 people
+    without, each copy of the T version went with 0.977 times the odds of osteoarthritis in any joint — about 2.3 %
+    lower odds per copy. That is a small difference, and it is typical of this study: none of its hundreds of
+    findings is large. The T version is the less common one, on about 49 % of chromosomes in the study. The study
+    pooled people of several ancestries and is about seven in eight European. This is an average difference between
+    large groups and cannot tell you whether you will develop osteoarthritis in any joint: age, weight, injury and
+    the work a joint has done matter more than any one spot, and hundreds of spots like this one each add a little.
 - genotype: C/C
   state: neutral
   phenotype: 'Osteoarthritis: 0 T copies'
   conclusion: >-
     At this spot near the C17orf67 gene you carry two copies of the C version, and none of the T version this study
     measured. Osteoarthritis is joint disease: the smooth cartilage that cushions a joint wears away, and the joint
-    becomes painful and stiff. In the largest study of it so far, 87 datasets pooled, 480,335 people with
-    osteoarthritis in any joint and 1,396,715 people without, each copy of the T version went with 0.977 times the
-    odds of osteoarthritis in any joint — about 2.3 % lower odds per copy. You carry none of that version, so
-    nothing is added or taken away here. That is a small difference, and it is typical of this study: none of its
-    hundreds of findings is large. The T version is the less common one, on about 49 % of chromosomes in the study.
-    The study pooled people of several ancestries and is about seven in eight European. This is an average
-    difference between large groups and cannot tell you whether you will develop osteoarthritis in any joint: age,
-    weight, injury and the work a joint has done matter more than any one spot, and hundreds of spots like this one
-    each add a little.
+    becomes painful and stiff. In a study that pooled 87 datasets, 480,335 people with osteoarthritis in any joint
+    and 1,396,715 people without, each copy of the T version went with 0.977 times the odds of osteoarthritis in any
+    joint — about 2.3 % lower odds per copy. You carry none of that version, so nothing is added or taken away here.
+    That is a small difference, and it is typical of this study: none of its hundreds of findings is large. The T
+    version is the less common one, on about 49 % of chromosomes in the study. The study pooled people of several
+    ancestries and is about seven in eight European. This is an average difference between large groups and cannot
+    tell you whether you will develop osteoarthritis in any joint: age, weight, injury and the work a joint has done
+    matter more than any one spot, and hundreds of spots like this one each add a little.
 studies:
 - note: pmid-40205036
   quote: q418

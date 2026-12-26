@@ -52,14 +52,14 @@ genotypes:
     disease: the smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. The two
     versions at this spot are A and T, which swap places when a laboratory reads the other strand of the DNA. That
     does not matter for your own result: carrying one of each means you carry exactly one copy of the version the
-    study measured, whichever letter it wrote for it. In the largest study of it so far, 87 datasets pooled, 45,301
-    people with hip osteoarthritis and 612,158 people without, each copy of the A version went with 1.047 times the
-    odds of hip osteoarthritis — about 4.7 % higher odds per copy. That is a small difference, and it is typical of
-    this study: none of its hundreds of findings is large. The A version is the less common one, on about 44 % of
-    chromosomes in the study. The study pooled people of several ancestries and is about seven in eight European.
-    This is an average difference between large groups and cannot tell you whether you will develop osteoarthritis
-    in the hip: age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of
-    spots like this one each add a little.
+    study measured, whichever letter it wrote for it. In a study that pooled 87 datasets, 45,301 people with hip
+    osteoarthritis and 612,158 people without, each copy of the A version went with 1.047 times the odds of hip
+    osteoarthritis — about 4.7 % higher odds per copy. That is a small difference, and it is typical of this study:
+    none of its hundreds of findings is large. The A version is the less common one, on about 44 % of chromosomes in
+    the study. The study pooled people of several ancestries and is about seven in eight European. This is an
+    average difference between large groups and cannot tell you whether you will develop osteoarthritis in the hip:
+    age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of spots like this
+    one each add a little.
 - genotype: T/T
   state: neutral
   phenotype: 'Hip osteoarthritis: cannot be matched'

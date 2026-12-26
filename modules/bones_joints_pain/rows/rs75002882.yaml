@@ -11,67 +11,80 @@ verdict_reason: >-
   study of more than 433,000 United States veterans, independent of the cohorts here, the same variant has P =
   0.2085, not significant (pmid-41420111#q105). That lookup prints no allele and no effect, so the direction there
   could not be checked, and it is support rather than a replication. No weight. Gene: IFT43, the gene the paper
-  names the locus after, a label and not a claim about cause.
+  names the locus after, a label and not a claim about cause. The row counts T, the less common version, where the
+  study counts G: G is on about 99 % of chromosomes in the study itself and G is on about 99 % of European
+  chromosomes in the 1000 Genomes (Ensembl), so a row counting G gave nearly everyone its headline (review of 0.1.4,
+  2026-12-26). The size is the study's turned over, 1/1.1699 = 0.85.
 tier:
   value: B
   cites:
   - pmid-35115687#q111
   - pmid-41420111#q105
 effect:
-  effect_allele: G
-  effect_size: 1.17
+  effect_allele: T
+  effect_size: 0.85
   effect_measure: OR
   effect_unit: >-
     odds ratio per copy of the effect allele
   effect_model: per_allele
-  direction: higher
+  direction: lower
+  oriented_from: G
   weight_scale: none
   cites:
   - pmid-35115687#q111
 genotypes:
 - genotype: G/G
-  state: risk
-  phenotype: 'Migraine: 2 G (1.17× odds/copy)'
+  state: neutral
+  phenotype: 'Migraine: 0 T copies'
   conclusion: >-
-    At this spot in or beside the IFT43 gene you carry two copies of G. Migraine is a headache disorder, not a
-    single headache: attacks of moderate to severe, usually one-sided throbbing pain, often with nausea and with a
-    dislike of light and sound. About one person in six has migraine at some point, and it is about three times as
-    common in women as in men. In a meta-analysis of 873,341 people of European ancestry, 102,084 of whom had
-    migraine, each copy of G went with 1.17 times the odds of migraine. That is about 17.0 % higher odds per copy. G
-    is on about 99 % of chromosomes in the study. Everyone studied was of European ancestry, and in four of the five
-    collections migraine was self-reported rather than diagnosed in a clinic, so the figure may read differently
-    elsewhere. The difference is small, and every one of this study's 123 findings is small. This is an average
-    difference between large groups, and it cannot tell you whether you will have migraine attacks: sleep, stress,
-    hormones and many other spots like this one each add a little.
+    At this spot in or beside the IFT43 gene you carry two copies of G, and none of the T version, the less common
+    one here. Migraine is a headache disorder, not a single headache: attacks of moderate to severe, usually one-
+    sided throbbing pain, often with nausea and with a dislike of light and sound. About one person in six has
+    migraine at some point, and it is about three times as common in women as in men. In a meta-analysis of 873,341
+    people of European ancestry, 102,084 of whom had migraine, each copy of T went with 0.85 times the odds of
+    migraine. That is about 15.0 % lower odds per copy. You carry none of that version, so nothing is added or taken
+    away here. T is the less common version here: G is on about 99 % of chromosomes in the study. Most people carry
+    two copies of G, as you do. The study gave its figure for G, 1.17 times the odds per copy; the figure here is
+    that one turned over to count T. A later study of more than 433,000 United States veterans read this spot again
+    and did not confirm it: its result there was too weak to tell from chance. Everyone studied was of European
+    ancestry, and in four of the five collections migraine was self-reported rather than diagnosed in a clinic, so
+    the figure may read differently elsewhere. The difference is small, and every one of this study's 123 findings
+    is small. This is an average difference between large groups, and it cannot tell you whether you will have
+    migraine attacks: sleep, stress, hormones and many other spots like this one each add a little.
 - genotype: G/T
-  state: risk
-  phenotype: 'Migraine: 1 G (1.17× odds/copy)'
+  state: protective
+  phenotype: 'Migraine: 1 T (0.85× odds/copy)'
   conclusion: >-
-    At this spot in or beside the IFT43 gene you carry one copy of G and one of T. Migraine is a headache disorder,
+    At this spot in or beside the IFT43 gene you carry one copy of T and one of G. Migraine is a headache disorder,
     not a single headache: attacks of moderate to severe, usually one-sided throbbing pain, often with nausea and
     with a dislike of light and sound. About one person in six has migraine at some point, and it is about three
     times as common in women as in men. In a meta-analysis of 873,341 people of European ancestry, 102,084 of whom
-    had migraine, each copy of G went with 1.17 times the odds of migraine. That is about 17.0 % higher odds per
-    copy. G is on about 99 % of chromosomes in the study. Everyone studied was of European ancestry, and in four of
-    the five collections migraine was self-reported rather than diagnosed in a clinic, so the figure may read
-    differently elsewhere. The difference is small, and every one of this study's 123 findings is small. This is an
-    average difference between large groups, and it cannot tell you whether you will have migraine attacks: sleep,
-    stress, hormones and many other spots like this one each add a little.
+    had migraine, each copy of T went with 0.85 times the odds of migraine. That is about 15.0 % lower odds per
+    copy. T is the less common version here: G is on about 99 % of chromosomes in the study. Most people carry two
+    copies of G, so one copy of T is less common. The study gave its figure for G, 1.17 times the odds per copy; the
+    figure here is that one turned over to count T. A later study of more than 433,000 United States veterans read
+    this spot again and did not confirm it: its result there was too weak to tell from chance. Everyone studied was
+    of European ancestry, and in four of the five collections migraine was self-reported rather than diagnosed in a
+    clinic, so the figure may read differently elsewhere. The difference is small, and every one of this study's 123
+    findings is small. This is an average difference between large groups, and it cannot tell you whether you will
+    have migraine attacks: sleep, stress, hormones and many other spots like this one each add a little.
 - genotype: T/T
-  state: neutral
-  phenotype: 'Migraine: 0 G copies'
+  state: protective
+  phenotype: 'Migraine: 2 T (0.85× odds/copy)'
   conclusion: >-
-    At this spot in or beside the IFT43 gene you carry two copies of T, and none of the G version this study
-    measured. Migraine is a headache disorder, not a single headache: attacks of moderate to severe, usually one-
-    sided throbbing pain, often with nausea and with a dislike of light and sound. About one person in six has
-    migraine at some point, and it is about three times as common in women as in men. In a meta-analysis of 873,341
-    people of European ancestry, 102,084 of whom had migraine, each copy of G went with 1.17 times the odds of
-    migraine. That is about 17.0 % higher odds per copy. You carry none of that version, so nothing is added or
-    taken away here. G is on about 99 % of chromosomes in the study. Everyone studied was of European ancestry, and
-    in four of the five collections migraine was self-reported rather than diagnosed in a clinic, so the figure may
-    read differently elsewhere. The difference is small, and every one of this study's 123 findings is small. This
-    is an average difference between large groups, and it cannot tell you whether you will have migraine attacks:
-    sleep, stress, hormones and many other spots like this one each add a little.
+    At this spot in or beside the IFT43 gene you carry two copies of T. Migraine is a headache disorder, not a
+    single headache: attacks of moderate to severe, usually one-sided throbbing pain, often with nausea and with a
+    dislike of light and sound. About one person in six has migraine at some point, and it is about three times as
+    common in women as in men. In a meta-analysis of 873,341 people of European ancestry, 102,084 of whom had
+    migraine, each copy of T went with 0.85 times the odds of migraine. That is about 15.0 % lower odds per copy. T
+    is the less common version here: G is on about 99 % of chromosomes in the study. Most people carry two copies of
+    G, so two copies of T are uncommon. The study gave its figure for G, 1.17 times the odds per copy; the figure
+    here is that one turned over to count T. A later study of more than 433,000 United States veterans read this
+    spot again and did not confirm it: its result there was too weak to tell from chance. Everyone studied was of
+    European ancestry, and in four of the five collections migraine was self-reported rather than diagnosed in a
+    clinic, so the figure may read differently elsewhere. The difference is small, and every one of this study's 123
+    findings is small. This is an average difference between large groups, and it cannot tell you whether you will
+    have migraine attacks: sleep, stress, hormones and many other spots like this one each add a little.
 studies:
 - note: pmid-35115687
   quote: q111
@@ -98,4 +111,27 @@ studies:
   sample_size: 699840
   sample_unit: individuals
   n_cases: 102084
+  curator: claude-opus-5
+- note: pmid-41420111
+  quote: q105
+  role: replication
+  trait: migraine
+  independent_of_anchor: true
+  population: >-
+    more than 433,000 United States veterans of European, African and Hispanic ancestry, 87,859 of them with
+    migraine; independent of the collections above
+  ancestry:
+  - EUR
+  - AFR
+  - AMR
+  p_value: '0.2085'
+  p_value_num: 0.2085
+  stat_significance: not_significant
+  study_design: gwas
+  analysis_note: "lookup of previously reported migraine variants in the veterans meta-analysis; Supplementary Table 8, which prints a p-value only"
+  statistical_test: >-
+    Spots found by earlier work, read again in a study of military veterans, which prints a probability and no size
+  sample_size: 433010
+  sample_unit: individuals
+  n_cases: 87859
   curator: claude-opus-5

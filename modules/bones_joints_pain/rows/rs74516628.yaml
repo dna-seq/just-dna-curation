@@ -7,62 +7,75 @@ verdict_reason: >-
   A genome-wide significant variant of Riesmeijer 2024 for Dupuytren's disease, Supplementary Data 3
   (pmid-38172110#q32): the table prints T as the effect allele, odds ratio 1.41 with an interval of 1.25-1.59, P
   8.25x10-9, in a meta-analysis of six studies with 11,320 cases and 47,023 controls. Supplementary Data 5 prints
-  its position on the current genome build, chromosome 5 at 158456665, its other allele G, the effect allele on
-  97.4 % of chromosomes, and the gene nearest it (pmid-38172110#q120). Tier B: in FinnGen, the paper's
-  replication cohort, the effect does not meet this module's rule for a replication (pmid-38172110#q120). The
-  paper marks this variant in bold as newly reported. No weight. Gene: EBF1, the gene the paper names as nearest,
-  a label and not a claim about cause.
+  its position on the current genome build, chromosome 5 at 158456665, its other allele G, the effect allele on 97.4
+  % of chromosomes, and the gene nearest it (pmid-38172110#q120). Tier B: in FinnGen, the paper's replication
+  cohort, the effect does not meet this module's rule for a replication (pmid-38172110#q120). The paper marks this
+  variant in bold as newly reported. No weight. Gene: EBF1, the gene the paper names as nearest, a label and not a
+  claim about cause. The row counts G, the less common version, where the study counts T: T is on about 97.4 % of
+  chromosomes in the study itself and T is on about 98 % of European chromosomes in the 1000 Genomes (Ensembl), so a
+  row counting T gave nearly everyone its headline (review of 0.1.4, 2026-12-26). The size is the study's turned
+  over, 1/1.41 = 0.71.
 tier:
   value: B
   cites:
   - pmid-38172110#q32
   - pmid-38172110#q120
 effect:
-  effect_allele: T
-  effect_size: 1.41
+  effect_allele: G
+  effect_size: 0.71
   effect_measure: OR
   effect_unit: >-
     odds ratio per copy of the effect allele
   effect_model: per_allele
-  direction: higher
+  direction: lower
+  oriented_from: T
   weight_scale: none
   cites:
   - pmid-38172110#q32
 genotypes:
 - genotype: T/T
-  state: risk
-  phenotype: 'Dupuytren: 2 T (1.41× odds/copy)'
+  state: neutral
+  phenotype: 'Dupuytren: 0 G copies'
   conclusion: >-
-    At this spot in or beside the EBF1 gene you carry two copies of T. Dupuytren's disease thickens the tissue just
-    under the skin of the palm, so that over years one or more fingers curl towards the palm and will not
-    straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of T went with 1.41
-    times the odds of having it. That is about 41 % higher odds per copy. T is on about 97.4 % of chromosomes in the
-    study. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being male,
-    diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking at and
-    feeling the palm, which no DNA file can do.
+    At this spot in or beside the EBF1 gene you carry two copies of T, and none of the G version, the less common
+    one here. Dupuytren's disease thickens the tissue just under the skin of the palm, so that over years one or
+    more fingers curl towards the palm and will not straighten. In a study of 11,320 people with the condition and
+    47,023 without it, each copy of G went with 0.71 times the odds of having it. That is about 29 % lower odds per
+    copy. You carry none of that version, so nothing is added or taken away here. G is the less common version here:
+    T is on about 97.4 % of chromosomes in the study. Most people carry two copies of T, as you do. The study gave
+    its figure for T, 1.41 times the odds per copy; the figure here is that one turned over to count G. A separate
+    Finnish study looked at this spot and did not confirm it: its result there was too weak to tell from chance.
+    Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being male, diabetes,
+    smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking at and feeling
+    the palm, which no DNA file can do.
 - genotype: G/T
-  state: risk
-  phenotype: 'Dupuytren: 1 T (1.41× odds/copy)'
+  state: protective
+  phenotype: 'Dupuytren: 1 G (0.71× odds/copy)'
   conclusion: >-
-    At this spot in or beside the EBF1 gene you carry one copy of T and one of G. Dupuytren's disease thickens the
+    At this spot in or beside the EBF1 gene you carry one copy of G and one of T. Dupuytren's disease thickens the
     tissue just under the skin of the palm, so that over years one or more fingers curl towards the palm and will
-    not straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of T went with
-    1.41 times the odds of having it. That is about 41 % higher odds per copy. T is on about 97.4 % of chromosomes
-    in the study. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being
+    not straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of G went with
+    0.71 times the odds of having it. That is about 29 % lower odds per copy. G is the less common version here: T
+    is on about 97.4 % of chromosomes in the study. Most people carry two copies of T, so one copy of G is less
+    common. The study gave its figure for T, 1.41 times the odds per copy; the figure here is that one turned over
+    to count G. A separate Finnish study looked at this spot and did not confirm it: its result there was too weak
+    to tell from chance. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age,
+    being male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by
+    looking at and feeling the palm, which no DNA file can do.
+- genotype: G/G
+  state: protective
+  phenotype: 'Dupuytren: 2 G (0.71× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the EBF1 gene you carry two copies of G. Dupuytren's disease thickens the tissue just
+    under the skin of the palm, so that over years one or more fingers curl towards the palm and will not
+    straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of G went with 0.71
+    times the odds of having it. That is about 29 % lower odds per copy. G is the less common version here: T is on
+    about 97.4 % of chromosomes in the study. Most people carry two copies of T, so two copies of G are uncommon.
+    The study gave its figure for T, 1.41 times the odds per copy; the figure here is that one turned over to count
+    G. A separate Finnish study looked at this spot and did not confirm it: its result there was too weak to tell
+    from chance. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being
     male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking
     at and feeling the palm, which no DNA file can do.
-- genotype: G/G
-  state: neutral
-  phenotype: 'Dupuytren: 0 T copies'
-  conclusion: >-
-    At this spot in or beside the EBF1 gene you carry two copies of G, and none of the T version this study
-    measured. Dupuytren's disease thickens the tissue just under the skin of the palm, so that over years one or
-    more fingers curl towards the palm and will not straighten. In a study of 11,320 people with the condition and
-    47,023 without it, each copy of T went with 1.41 times the odds of having it. That is about 41 % higher odds per
-    copy. You carry none of that version, so nothing is added or taken away here. T is on about 97.4 % of
-    chromosomes in the study. Everyone studied had European ancestry, so the figure may read differently elsewhere.
-    Age, being male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it
-    by looking at and feeling the palm, which no DNA file can do.
 studies:
 - note: pmid-38172110
   quote: q32

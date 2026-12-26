@@ -4,6 +4,16 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **Done 2026-12-26, the hold of 0.1.4 (655129372; `curator-scripts/bones_review/review_0_1_4.py`):** 101 texts say in one
+  sentence that a repeat test did not confirm the spot (30 back pain, 23 Dupuytren's, 3 trigger finger, 42 migraine, 3
+  frailty); the 42 migraine rows carry the veterans study line; 43 rows count their less common version (20 that told nearly
+  everyone "higher", 23 "protective"), with `oriented_from`; four Dupuytren's rows (rs28755830, rs8032158, rs12881869,
+  rs58716951) keep B and say that the repeat study's table gives conflicting results, the reason naming whose arithmetic
+  that is; no osteoarthritis text says "the largest study of it so far". **Left for the module seat:** the README's
+  sentence on what letter B means, and its line on the 116 migraine rows (now 111 with a veterans line, 5 never tested).
+- **Still open, does not hold:** the back pain sentence covers all 30 B spots as "not among those it reports as confirmed";
+  the note cannot say which two of the 87 leads had no statistics in the repeat study. The 5 Dupuytren's spots absent from
+  FinnGen and the 5 migraine spots without a veterans result have no sentence, because nothing tested them.
 - **For 0.1.3, from the review of 0.1.2 (654980098):** study cells that still carry a statistician's words ("Fixed-effects
   meta-analysis of 22 cohorts" in 15 grip rows, "(GCTA) … the p-value" in one, "give or take 0.013" and "untransformed column"
   in 14). And the multisite-pain rows can now say how common each effect allele is, from the authors' deposited results

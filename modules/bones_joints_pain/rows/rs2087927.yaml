@@ -37,10 +37,12 @@ genotypes:
     catches, clicks or locks as it bends, because the tendon that pulls it no longer slides freely through its
     sheath at the base of the finger. In a scan of 2,908 people treated for trigger finger and 436,579 without it,
     all in the UK Biobank, each copy of A went with 0.84 times the odds of trigger finger. That is about 16.0 %
-    lower odds per copy. A is on about 26 % of chromosomes in the study. Everyone in the scan was of European
-    ancestry in the United Kingdom, because too few people of other ancestries in the cohort had the condition for a
-    scan to work, so the figure may read differently elsewhere. Hand use, diabetes and rheumatoid arthritis all bear
-    on this condition, and a doctor can see a catching finger directly, which no DNA file can do.
+    lower odds per copy. A is on about 26 % of chromosomes in the study. A Finnish group of 1,485 people with
+    trigger finger did not confirm this spot: its result there was too weak to tell from chance. Everyone in the
+    scan was of European ancestry in the United Kingdom, because too few people of other ancestries in the cohort
+    had the condition for a scan to work, so the figure may read differently elsewhere. Hand use, diabetes and
+    rheumatoid arthritis all bear on this condition, and a doctor can see a catching finger directly, which no DNA
+    file can do.
 - genotype: A/G
   state: protective
   phenotype: 'Trigger finger: 1 A (0.84× odds/copy)'
@@ -49,10 +51,12 @@ genotypes:
     thumb that catches, clicks or locks as it bends, because the tendon that pulls it no longer slides freely
     through its sheath at the base of the finger. In a scan of 2,908 people treated for trigger finger and 436,579
     without it, all in the UK Biobank, each copy of A went with 0.84 times the odds of trigger finger. That is about
-    16.0 % lower odds per copy. A is on about 26 % of chromosomes in the study. Everyone in the scan was of European
-    ancestry in the United Kingdom, because too few people of other ancestries in the cohort had the condition for a
-    scan to work, so the figure may read differently elsewhere. Hand use, diabetes and rheumatoid arthritis all bear
-    on this condition, and a doctor can see a catching finger directly, which no DNA file can do.
+    16.0 % lower odds per copy. A is on about 26 % of chromosomes in the study. A Finnish group of 1,485 people with
+    trigger finger did not confirm this spot: its result there was too weak to tell from chance. Everyone in the
+    scan was of European ancestry in the United Kingdom, because too few people of other ancestries in the cohort
+    had the condition for a scan to work, so the figure may read differently elsewhere. Hand use, diabetes and
+    rheumatoid arthritis all bear on this condition, and a doctor can see a catching finger directly, which no DNA
+    file can do.
 - genotype: G/G
   state: neutral
   phenotype: 'Trigger finger: 0 A copies'
@@ -62,10 +66,11 @@ genotypes:
     pulls it no longer slides freely through its sheath at the base of the finger. In a scan of 2,908 people treated
     for trigger finger and 436,579 without it, all in the UK Biobank, each copy of A went with 0.84 times the odds
     of trigger finger. That is about 16.0 % lower odds per copy. A is on about 26 % of chromosomes in the study. You
-    carry none of that version, so nothing is added or taken away here. Everyone in the scan was of European
-    ancestry in the United Kingdom, because too few people of other ancestries in the cohort had the condition for a
-    scan to work, so the figure may read differently elsewhere. Hand use, diabetes and rheumatoid arthritis all bear
-    on this condition, and a doctor can see a catching finger directly, which no DNA file can do.
+    carry none of that version, so nothing is added or taken away here. A Finnish group of 1,485 people with trigger
+    finger did not confirm this spot: its result there was too weak to tell from chance. Everyone in the scan was of
+    European ancestry in the United Kingdom, because too few people of other ancestries in the cohort had the
+    condition for a scan to work, so the figure may read differently elsewhere. Hand use, diabetes and rheumatoid
+    arthritis all bear on this condition, and a doctor can see a catching finger directly, which no DNA file can do.
 studies:
 - note: pmid-36043126
   quote: q15

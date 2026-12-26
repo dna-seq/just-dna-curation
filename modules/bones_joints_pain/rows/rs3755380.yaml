@@ -52,14 +52,14 @@ genotypes:
     disease: the smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. The two
     versions at this spot are C and G, which swap places when a laboratory reads the other strand of the DNA. That
     does not matter for your own result: carrying one of each means you carry exactly one copy of the version the
-    study measured, whichever letter it wrote for it. In the largest study of it so far, 87 datasets pooled, 456,327
-    people with osteoarthritis in any joint and 1,435,175 people without, each copy of the C version went with 1.038
-    times the odds of osteoarthritis in any joint — about 3.8 % higher odds per copy. That is a small difference,
-    and it is typical of this study: none of its hundreds of findings is large. The C version is the less common
-    one, on about 45 % of chromosomes in the study. The study pooled people of several ancestries and is about seven
-    in eight European. This is an average difference between large groups and cannot tell you whether you will
-    develop osteoarthritis in any joint: age, weight, injury and the work a joint has done matter more than any one
-    spot, and hundreds of spots like this one each add a little.
+    study measured, whichever letter it wrote for it. In a study that pooled 87 datasets, 456,327 people with
+    osteoarthritis in any joint and 1,435,175 people without, each copy of the C version went with 1.038 times the
+    odds of osteoarthritis in any joint — about 3.8 % higher odds per copy. That is a small difference, and it is
+    typical of this study: none of its hundreds of findings is large. The C version is the less common one, on about
+    45 % of chromosomes in the study. The study pooled people of several ancestries and is about seven in eight
+    European. This is an average difference between large groups and cannot tell you whether you will develop
+    osteoarthritis in any joint: age, weight, injury and the work a joint has done matter more than any one spot,
+    and hundreds of spots like this one each add a little.
 - genotype: G/G
   state: neutral
   phenotype: 'Osteoarthritis: cannot be matched'

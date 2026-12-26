@@ -6,15 +6,21 @@ verdict: added
 verdict_reason: >-
   A genome-wide significant variant of Riesmeijer 2024 for Dupuytren's disease, Supplementary Data 3
   (pmid-38172110#q71): the table prints T as the effect allele, odds ratio 1.27 with an interval of 1.20-1.35, P
-  1.34x10-12, in a meta-analysis of six studies with 11,320 cases and 47,023 controls. Supplementary Data 5
-  prints its position on the current genome build, chromosome 14 at 50456531, its other allele C, the effect
-  allele on 7.37 % of chromosomes, and the gene nearest it (pmid-38172110#q159). Tier B: in FinnGen, the paper's
-  replication cohort, the effect does not meet this module's rule for a replication (pmid-38172110#q159).
-  Supplementary Data 3 prints the effect allele as A, the complementary letter, while giving the same frequency
-  and the same effect, so the two tables mean one allele and one of them spells it on the opposite strand; the
-  row follows Supplementary Data 5, which prints both alleles of the pair. The paper marks this variant in bold
-  as newly reported. No weight. Gene: MAP4K5, the gene the paper names as nearest, a label and not a claim about
-  cause.
+  1.34x10-12, in a meta-analysis of six studies with 11,320 cases and 47,023 controls. Supplementary Data 5 prints
+  its position on the current genome build, chromosome 14 at 50456531, its other allele C, the effect allele on 7.37
+  % of chromosomes, and the gene nearest it (pmid-38172110#q159). Tier B: in FinnGen, the paper's replication
+  cohort, the effect does not meet this module's rule for a replication (pmid-38172110#q159). Supplementary Data 3
+  prints the effect allele as A, the complementary letter, while giving the same frequency and the same effect, so
+  the two tables mean one allele and one of them spells it on the opposite strand; the row follows Supplementary
+  Data 5, which prints both alleles of the pair. The paper marks this variant in bold as newly reported. No weight.
+  Gene: MAP4K5, the gene the paper names as nearest, a label and not a claim about cause. In Supplementary Data 5
+  the FinnGen effect of this variant is printed with the sign opposite to the discovery effect (-0.13536 in log
+  odds, P 0.00239), and the paper marks it not replicated. The model-reviewer recalculated the table's pooled
+  estimate from its own lines with inverse-variance weights (655130067, 2026-12-26): for this variant the reported
+  pooled figure is reached only when the printed FinnGen sign is turned, which would make FinnGen agree. That is
+  arithmetic on the table and not a statement of the paper, and it does not establish which cell is wrong. So the
+  row keeps tier B, changes no sign, and its text says that the table gives conflicting results; it does not say
+  that Finland pointed the other way.
 tier:
   value: B
   cites:
@@ -40,9 +46,10 @@ genotypes:
     just under the skin of the palm, so that over years one or more fingers curl towards the palm and will not
     straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of T went with 1.27
     times the odds of having it. That is about 27 % higher odds per copy. T is on about 7.37 % of chromosomes in the
-    study. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being male,
-    diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking at and
-    feeling the palm, which no DNA file can do.
+    study. The repeat study's table gives conflicting results, so we cannot tell whether it confirmed this link.
+    Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being male, diabetes,
+    smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking at and feeling
+    the palm, which no DNA file can do.
 - genotype: C/T
   state: risk
   phenotype: 'Dupuytren: 1 T (1.27× odds/copy)'
@@ -51,9 +58,10 @@ genotypes:
     tissue just under the skin of the palm, so that over years one or more fingers curl towards the palm and will
     not straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of T went with
     1.27 times the odds of having it. That is about 27 % higher odds per copy. T is on about 7.37 % of chromosomes
-    in the study. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being
-    male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking
-    at and feeling the palm, which no DNA file can do.
+    in the study. The repeat study's table gives conflicting results, so we cannot tell whether it confirmed this
+    link. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being male,
+    diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking at and
+    feeling the palm, which no DNA file can do.
 - genotype: C/C
   state: neutral
   phenotype: 'Dupuytren: 0 T copies'
@@ -63,9 +71,10 @@ genotypes:
     more fingers curl towards the palm and will not straighten. In a study of 11,320 people with the condition and
     47,023 without it, each copy of T went with 1.27 times the odds of having it. That is about 27 % higher odds per
     copy. You carry none of that version, so nothing is added or taken away here. T is on about 7.37 % of
-    chromosomes in the study. Everyone studied had European ancestry, so the figure may read differently elsewhere.
-    Age, being male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it
-    by looking at and feeling the palm, which no DNA file can do.
+    chromosomes in the study. The repeat study's table gives conflicting results, so we cannot tell whether it
+    confirmed this link. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age,
+    being male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by
+    looking at and feeling the palm, which no DNA file can do.
 flags:
 - token: 'allele_spelled_on_other_strand'
   cites:

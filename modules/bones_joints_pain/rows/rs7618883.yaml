@@ -40,11 +40,12 @@ genotypes:
     this spot are T and A, which swap places when a laboratory reads the other strand of the DNA, and both are
     common, so there is no way to tell whether the study's T is the T in your file or the A. The study found one of
     the two versions going with 1.029 times the odds of migraine, and which of them you carry cannot be said, so no
-    result is shown for you at this spot. Everyone studied was of European ancestry, and in four of the five
-    collections migraine was self-reported rather than diagnosed in a clinic, so the figure may read differently
-    elsewhere. The difference is small, and every one of this study's 123 findings is small. This is an average
-    difference between large groups, and it cannot tell you whether you will have migraine attacks: sleep, stress,
-    hormones and many other spots like this one each add a little.
+    result is shown for you at this spot. A later study of more than 433,000 United States veterans read this spot
+    again and did not confirm it: its result there was too weak to tell from chance. Everyone studied was of
+    European ancestry, and in four of the five collections migraine was self-reported rather than diagnosed in a
+    clinic, so the figure may read differently elsewhere. The difference is small, and every one of this study's 123
+    findings is small. This is an average difference between large groups, and it cannot tell you whether you will
+    have migraine attacks: sleep, stress, hormones and many other spots like this one each add a little.
 - genotype: A/T
   state: risk
   phenotype: 'Migraine: 1 copy (1.029× odds/copy)'
@@ -57,11 +58,12 @@ genotypes:
     each means you carry exactly one copy of the version the study measured, whichever letter it wrote for it. In a
     meta-analysis of 873,341 people of European ancestry, 102,084 of whom had migraine, each copy of T went with
     1.029 times the odds of migraine. That is about 2.9 % higher odds per copy. T is on about 46 % of chromosomes in
-    the study. Everyone studied was of European ancestry, and in four of the five collections migraine was
-    self-reported rather than diagnosed in a clinic, so the figure may read differently elsewhere. The difference is
-    small, and every one of this study's 123 findings is small. This is an average difference between large groups,
-    and it cannot tell you whether you will have migraine attacks: sleep, stress, hormones and many other spots like
-    this one each add a little.
+    the study. A later study of more than 433,000 United States veterans read this spot again and did not confirm
+    it: its result there was too weak to tell from chance. Everyone studied was of European ancestry, and in four of
+    the five collections migraine was self-reported rather than diagnosed in a clinic, so the figure may read
+    differently elsewhere. The difference is small, and every one of this study's 123 findings is small. This is an
+    average difference between large groups, and it cannot tell you whether you will have migraine attacks: sleep,
+    stress, hormones and many other spots like this one each add a little.
 - genotype: A/A
   state: neutral
   phenotype: 'Migraine: cannot be matched'
@@ -73,11 +75,12 @@ genotypes:
     this spot are T and A, which swap places when a laboratory reads the other strand of the DNA, and both are
     common, so there is no way to tell whether the study's T is the T in your file or the A. The study found one of
     the two versions going with 1.029 times the odds of migraine, and which of them you carry cannot be said, so no
-    result is shown for you at this spot. Everyone studied was of European ancestry, and in four of the five
-    collections migraine was self-reported rather than diagnosed in a clinic, so the figure may read differently
-    elsewhere. The difference is small, and every one of this study's 123 findings is small. This is an average
-    difference between large groups, and it cannot tell you whether you will have migraine attacks: sleep, stress,
-    hormones and many other spots like this one each add a little.
+    result is shown for you at this spot. A later study of more than 433,000 United States veterans read this spot
+    again and did not confirm it: its result there was too weak to tell from chance. Everyone studied was of
+    European ancestry, and in four of the five collections migraine was self-reported rather than diagnosed in a
+    clinic, so the figure may read differently elsewhere. The difference is small, and every one of this study's 123
+    findings is small. This is an average difference between large groups, and it cannot tell you whether you will
+    have migraine attacks: sleep, stress, hormones and many other spots like this one each add a little.
 flags:
 - token: 'strand_unconfirmed'
   cites:
@@ -108,4 +111,27 @@ studies:
   sample_size: 872294
   sample_unit: individuals
   n_cases: 102084
+  curator: claude-opus-5
+- note: pmid-41420111
+  quote: q90
+  role: replication
+  trait: migraine
+  independent_of_anchor: true
+  population: >-
+    more than 433,000 United States veterans of European, African and Hispanic ancestry, 87,859 of them with
+    migraine; independent of the collections above
+  ancestry:
+  - EUR
+  - AFR
+  - AMR
+  p_value: '0.07134'
+  p_value_num: 0.07134
+  stat_significance: not_significant
+  study_design: gwas
+  analysis_note: "lookup of previously reported migraine variants in the veterans meta-analysis; Supplementary Table 8, which prints a p-value only"
+  statistical_test: >-
+    Spots found by earlier work, read again in a study of military veterans, which prints a probability and no size
+  sample_size: 433010
+  sample_unit: individuals
+  n_cases: 87859
   curator: claude-opus-5

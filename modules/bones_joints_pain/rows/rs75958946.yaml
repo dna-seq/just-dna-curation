@@ -6,63 +6,76 @@ verdict: added
 verdict_reason: >-
   A genome-wide significant variant of Riesmeijer 2024 for Dupuytren's disease, Supplementary Data 3
   (pmid-38172110#q46): the table prints T as the effect allele, odds ratio 1.36 with an interval of 1.23-1.50, P
-  3.04x10-10, in a meta-analysis of six studies with 11,320 cases and 47,023 controls. Supplementary Data 5
-  prints its position on the current genome build, chromosome 7 at 38017394, its other allele C, the effect
-  allele on 94.7 % of chromosomes, and the gene nearest it (pmid-38172110#q134). Tier B: in FinnGen, the paper's
-  replication cohort, the effect does not meet this module's rule for a replication (pmid-38172110#q134). The
-  paper marks this variant in bold as newly reported. No weight. Gene: SFRP4, the gene the paper names as
-  nearest, a label and not a claim about cause.
+  3.04x10-10, in a meta-analysis of six studies with 11,320 cases and 47,023 controls. Supplementary Data 5 prints
+  its position on the current genome build, chromosome 7 at 38017394, its other allele C, the effect allele on 94.7
+  % of chromosomes, and the gene nearest it (pmid-38172110#q134). Tier B: in FinnGen, the paper's replication
+  cohort, the effect does not meet this module's rule for a replication (pmid-38172110#q134). The paper marks this
+  variant in bold as newly reported. No weight. Gene: SFRP4, the gene the paper names as nearest, a label and not a
+  claim about cause. The row counts C, the less common version, where the study counts T: T is on about 94.7 % of
+  chromosomes in the study itself and T is on about 94 % of European chromosomes in the 1000 Genomes (Ensembl), so a
+  row counting T gave nearly everyone its headline (review of 0.1.4, 2026-12-26). The size is the study's turned
+  over, 1/1.36 = 0.74.
 tier:
   value: B
   cites:
   - pmid-38172110#q46
   - pmid-38172110#q134
 effect:
-  effect_allele: T
-  effect_size: 1.36
+  effect_allele: C
+  effect_size: 0.74
   effect_measure: OR
   effect_unit: >-
     odds ratio per copy of the effect allele
   effect_model: per_allele
-  direction: higher
+  direction: lower
+  oriented_from: T
   weight_scale: none
   cites:
   - pmid-38172110#q46
 genotypes:
 - genotype: T/T
-  state: risk
-  phenotype: 'Dupuytren: 2 T (1.36× odds/copy)'
+  state: neutral
+  phenotype: 'Dupuytren: 0 C copies'
   conclusion: >-
-    At this spot in or beside the SFRP4 gene you carry two copies of T. Dupuytren's disease thickens the tissue just
-    under the skin of the palm, so that over years one or more fingers curl towards the palm and will not
-    straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of T went with 1.36
-    times the odds of having it. That is about 36 % higher odds per copy. T is on about 94.7 % of chromosomes in the
-    study. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being male,
-    diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking at and
-    feeling the palm, which no DNA file can do.
+    At this spot in or beside the SFRP4 gene you carry two copies of T, and none of the C version, the less common
+    one here. Dupuytren's disease thickens the tissue just under the skin of the palm, so that over years one or
+    more fingers curl towards the palm and will not straighten. In a study of 11,320 people with the condition and
+    47,023 without it, each copy of C went with 0.74 times the odds of having it. That is about 26 % lower odds per
+    copy. You carry none of that version, so nothing is added or taken away here. C is the less common version here:
+    T is on about 94.7 % of chromosomes in the study. Most people carry two copies of T, as you do. The study gave
+    its figure for T, 1.36 times the odds per copy; the figure here is that one turned over to count C. A separate
+    Finnish study looked at this spot and did not confirm it: its result there was too weak to tell from chance.
+    Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being male, diabetes,
+    smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking at and feeling
+    the palm, which no DNA file can do.
 - genotype: C/T
-  state: risk
-  phenotype: 'Dupuytren: 1 T (1.36× odds/copy)'
+  state: protective
+  phenotype: 'Dupuytren: 1 C (0.74× odds/copy)'
   conclusion: >-
-    At this spot in or beside the SFRP4 gene you carry one copy of T and one of C. Dupuytren's disease thickens the
+    At this spot in or beside the SFRP4 gene you carry one copy of C and one of T. Dupuytren's disease thickens the
     tissue just under the skin of the palm, so that over years one or more fingers curl towards the palm and will
-    not straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of T went with
-    1.36 times the odds of having it. That is about 36 % higher odds per copy. T is on about 94.7 % of chromosomes
-    in the study. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being
+    not straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of C went with
+    0.74 times the odds of having it. That is about 26 % lower odds per copy. C is the less common version here: T
+    is on about 94.7 % of chromosomes in the study. Most people carry two copies of T, so one copy of C is less
+    common. The study gave its figure for T, 1.36 times the odds per copy; the figure here is that one turned over
+    to count C. A separate Finnish study looked at this spot and did not confirm it: its result there was too weak
+    to tell from chance. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age,
+    being male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by
+    looking at and feeling the palm, which no DNA file can do.
+- genotype: C/C
+  state: protective
+  phenotype: 'Dupuytren: 2 C (0.74× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the SFRP4 gene you carry two copies of C. Dupuytren's disease thickens the tissue just
+    under the skin of the palm, so that over years one or more fingers curl towards the palm and will not
+    straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of C went with 0.74
+    times the odds of having it. That is about 26 % lower odds per copy. C is the less common version here: T is on
+    about 94.7 % of chromosomes in the study. Most people carry two copies of T, so two copies of C are uncommon.
+    The study gave its figure for T, 1.36 times the odds per copy; the figure here is that one turned over to count
+    C. A separate Finnish study looked at this spot and did not confirm it: its result there was too weak to tell
+    from chance. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being
     male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking
     at and feeling the palm, which no DNA file can do.
-- genotype: C/C
-  state: neutral
-  phenotype: 'Dupuytren: 0 T copies'
-  conclusion: >-
-    At this spot in or beside the SFRP4 gene you carry two copies of C, and none of the T version this study
-    measured. Dupuytren's disease thickens the tissue just under the skin of the palm, so that over years one or
-    more fingers curl towards the palm and will not straighten. In a study of 11,320 people with the condition and
-    47,023 without it, each copy of T went with 1.36 times the odds of having it. That is about 36 % higher odds per
-    copy. You carry none of that version, so nothing is added or taken away here. T is on about 94.7 % of
-    chromosomes in the study. Everyone studied had European ancestry, so the figure may read differently elsewhere.
-    Age, being male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it
-    by looking at and feeling the palm, which no DNA file can do.
 studies:
 - note: pmid-38172110
   quote: q46

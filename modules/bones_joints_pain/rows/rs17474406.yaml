@@ -4,69 +4,85 @@ group: multisite_pain_lead
 trait: multisite_chronic_pain
 verdict: added
 verdict_reason: >-
-  A genome-wide significant lead of Johnston 2019 for pain in several places at once, Table 1
-  (pmid-31194737#q21): the table prints G as the effect allele against A, a change of -0.0492 body sites per copy
-  with a standard error of 0.0088, P 2.4e-08, in 387,649 people in the UK Biobank, a general-population cohort
-  recruited across the United Kingdom. It is the lead variant for its place in the genome, one of 39. Tier B:
-  this study has one cohort and no replication sample, so nothing here has been confirmed in people it did not
-  use. The variant that represents each place was picked by a further analysis that allows for the other signals
-  there, but the effect size and the p-value this row reports are the scan's own, as Table 1 prints them. No
-  weight. Gene: CEP120, the nearest gene as the paper names it, a label and not a claim about cause. The table
-  prints the frequency of the less common version, 0.0181, which cannot be attached to one allele, so the row
-  does not say how common the effect allele is. Eighteen of the table's positions are rounded to the nearest
-  million by the journal's typesetting, so the row is keyed on its rs number and uses no position from it.
+  A genome-wide significant lead of Johnston 2019 for pain in several places at once, Table 1 (pmid-31194737#q21):
+  the table prints G as the effect allele against A, a change of -0.0492 body sites per copy with a standard error
+  of 0.0088, P 2.4e-08, in 387,649 people in the UK Biobank, a general-population cohort recruited across the United
+  Kingdom. It is the lead variant for its place in the genome, one of 39. Tier B: this study has one cohort and no
+  replication sample, so nothing here has been confirmed in people it did not use. The variant that represents each
+  place was picked by a further analysis that allows for the other signals there, but the effect size and the
+  p-value this row reports are the scan's own, as Table 1 prints them. No weight. Gene: CEP120, the nearest gene as
+  the paper names it, a label and not a claim about cause. The table prints the frequency of the less common
+  version, 0.0181, which cannot be attached to one allele, so the row does not say how common the effect allele is.
+  Eighteen of the table's positions are rounded to the nearest million by the journal's typesetting, so the row is
+  keyed on its rs number and uses no position from it. The row counts A, the less common version, where the study
+  counts G: the study's less common version is on about 1.8 % of chromosomes, G is on about 98 % of European
+  chromosomes in the 1000 Genomes (Ensembl), so a row counting G gave nearly everyone its headline (review of 0.1.4,
+  2026-12-26). The size is the study's with its sign changed.
 tier:
   value: B
   cites:
   - pmid-31194737#q21
 effect:
-  effect_allele: G
-  effect_size: -0.0492
+  effect_allele: A
+  effect_size: 0.0492
   effect_measure: beta
   effect_unit: >-
     change in the number of painful body sites, out of seven, per copy of the effect allele
   effect_model: per_allele
-  direction: lower
+  direction: higher
+  oriented_from: G
   weight_scale: none
   cites:
   - pmid-31194737#q21
 genotypes:
 - genotype: G/G
-  state: protective
-  phenotype: 'Multisite pain: 2 G (-0.0492 sites/copy)'
+  state: neutral
+  phenotype: 'Multisite pain: 0 A copies'
   conclusion: >-
-    At this spot in or beside the CEP120 gene you carry two copies of G. This study counted how many of seven body
-    sites had hurt in the past month: the head, the face, the neck or shoulder, the back, the stomach, the hip and
-    the knee. In 387,649 people in the UK Biobank, a general-population cohort recruited across the United Kingdom,
-    each copy of G went with 0.0492 fewer painful sites, which is about one site in 20 copies. That is a very small difference, though it is the largest this study found.
-    The study found no second group in which to confirm it. The study is of people in the United Kingdom, most of
-    them of European ancestry, so the figure may read differently elsewhere. Injury, illness, work, sleep and mood
-    bear far more on long-lasting pain than any single spot does, and a doctor, not a DNA file, works out why
-    something hurts.
+    At this spot in or beside the CEP120 gene you carry two copies of G, and none of the A version, the less common
+    one here. This study counted how many of seven body sites had hurt in the past month: the head, the face, the
+    neck or shoulder, the back, the stomach, the hip and the knee. In 387,649 people in the UK Biobank, a
+    general-population cohort recruited across the United Kingdom, each copy of A went with 0.0492 more painful
+    sites, which is about one site in 20 copies. That is a very small difference, though it is the largest this
+    study found. You carry none of that version, so nothing is added or taken away here. A is the less common
+    version here: the study says that the less common version is on about 1.8 % of chromosomes without naming it,
+    and public records of European genomes show that it is A. Most people carry two copies of G, as you do. The
+    study gave its figure for G, 0.0492 fewer sites per copy; the figure here is the same one counted for A. The
+    study found no second group in which to confirm it. The study is of people in the United Kingdom, most of them
+    of European ancestry, so the figure may read differently elsewhere. Injury, illness, work, sleep and mood bear
+    far more on long-lasting pain than any single spot does, and a doctor, not a DNA file, works out why something
+    hurts.
 - genotype: A/G
-  state: protective
-  phenotype: 'Multisite pain: 1 G (-0.0492 sites/copy)'
+  state: risk
+  phenotype: 'Multisite pain: 1 A (+0.0492 sites/copy)'
   conclusion: >-
-    At this spot in or beside the CEP120 gene you carry one copy of G and one of A. This study counted how many of
+    At this spot in or beside the CEP120 gene you carry one copy of A and one of G. This study counted how many of
     seven body sites had hurt in the past month: the head, the face, the neck or shoulder, the back, the stomach,
     the hip and the knee. In 387,649 people in the UK Biobank, a general-population cohort recruited across the
-    United Kingdom, each copy of G went with 0.0492 fewer painful sites, which is about one site in 20 copies. That is a very small difference, though it is the largest this study found. The study found no second group in which to confirm it. The study is of people in the United
-    Kingdom, most of them of European ancestry, so the figure may read differently elsewhere. Injury, illness, work,
-    sleep and mood bear far more on long-lasting pain than any single spot does, and a doctor, not a DNA file, works
-    out why something hurts.
+    United Kingdom, each copy of A went with 0.0492 more painful sites, which is about one site in 20 copies. That
+    is a very small difference, though it is the largest this study found. A is the less common version here: the
+    study says that the less common version is on about 1.8 % of chromosomes without naming it, and public records
+    of European genomes show that it is A. Most people carry two copies of G, so one copy of A is less common. The
+    study gave its figure for G, 0.0492 fewer sites per copy; the figure here is the same one counted for A. The
+    study found no second group in which to confirm it. The study is of people in the United Kingdom, most of them
+    of European ancestry, so the figure may read differently elsewhere. Injury, illness, work, sleep and mood bear
+    far more on long-lasting pain than any single spot does, and a doctor, not a DNA file, works out why something
+    hurts.
 - genotype: A/A
-  state: neutral
-  phenotype: 'Multisite pain: 0 G copies'
+  state: risk
+  phenotype: 'Multisite pain: 2 A (+0.0492 sites/copy)'
   conclusion: >-
-    At this spot in or beside the CEP120 gene you carry two copies of A, and none of the G version this study
-    measured. This study counted how many of seven body sites had hurt in the past month: the head, the face, the
-    neck or shoulder, the back, the stomach, the hip and the knee. In 387,649 people in the UK Biobank, a
-    general-population cohort recruited across the United Kingdom, each copy of G went with 0.0492 fewer painful
-    sites, which is about one site in 20 copies. That is a very small difference, though it is the largest this study found. You carry none of that version, so nothing
-    is added or taken away here. The study found no second group in which to confirm it. The study is of people in
-    the United Kingdom, most of them of European ancestry, so the figure may read differently elsewhere. Injury,
-    illness, work, sleep and mood bear far more on long-lasting pain than any single spot does, and a doctor, not a
-    DNA file, works out why something hurts.
+    At this spot in or beside the CEP120 gene you carry two copies of A. This study counted how many of seven body
+    sites had hurt in the past month: the head, the face, the neck or shoulder, the back, the stomach, the hip and
+    the knee. In 387,649 people in the UK Biobank, a general-population cohort recruited across the United Kingdom,
+    each copy of A went with 0.0492 more painful sites, which is about one site in 20 copies. That is a very small
+    difference, though it is the largest this study found. A is the less common version here: the study says that
+    the less common version is on about 1.8 % of chromosomes without naming it, and public records of European
+    genomes show that it is A. Most people carry two copies of G, so two copies of A are uncommon. The study gave
+    its figure for G, 0.0492 fewer sites per copy; the figure here is the same one counted for A. The study found no
+    second group in which to confirm it. The study is of people in the United Kingdom, most of them of European
+    ancestry, so the figure may read differently elsewhere. Injury, illness, work, sleep and mood bear far more on
+    long-lasting pain than any single spot does, and a doctor, not a DNA file, works out why something hurts.
 studies:
 - note: pmid-31194737
   quote: q21

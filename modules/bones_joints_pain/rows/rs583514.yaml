@@ -40,9 +40,11 @@ genotypes:
     slower, weaker and more likely to fall ill or be admitted to hospital. In a study of 164,610 people of the UK
     Biobank aged 60 to 70 and 10,616 Swedish twins, this spot went with a lower count of health problems. In the
     British half, each copy of T went with about 0.07 of one health problem fewer out of the 49 counted. T is on
-    about 49 % of chromosomes in the study. Everyone studied was of European descent, most of them between 60 and
-    70, so the figure belongs to older European people. What a person does, what they have had, and where they live
-    shape this count far more than any one spot, and dozens of spots like this one each add a very little.
+    about 49 % of chromosomes in the study. The two groups did not agree here: the link comes from the British half
+    and from both pooled, and the Swedish twins on their own leaned the other way. Everyone studied was of European
+    descent, most of them between 60 and 70, so the figure belongs to older European people. What a person does,
+    what they have had, and where they live shape this count far more than any one spot, and dozens of spots like
+    this one each add a very little.
 - genotype: C/T
   state: protective
   phenotype: 'Frailty: 1 T (-0.074 problems/copy)'
@@ -52,9 +54,11 @@ genotypes:
     being slower, weaker and more likely to fall ill or be admitted to hospital. In a study of 164,610 people of the
     UK Biobank aged 60 to 70 and 10,616 Swedish twins, this spot went with a lower count of health problems. In the
     British half, each copy of T went with about 0.07 of one health problem fewer out of the 49 counted. T is on
-    about 49 % of chromosomes in the study. Everyone studied was of European descent, most of them between 60 and
-    70, so the figure belongs to older European people. What a person does, what they have had, and where they live
-    shape this count far more than any one spot, and dozens of spots like this one each add a very little.
+    about 49 % of chromosomes in the study. The two groups did not agree here: the link comes from the British half
+    and from both pooled, and the Swedish twins on their own leaned the other way. Everyone studied was of European
+    descent, most of them between 60 and 70, so the figure belongs to older European people. What a person does,
+    what they have had, and where they live shape this count far more than any one spot, and dozens of spots like
+    this one each add a very little.
 - genotype: C/C
   state: neutral
   phenotype: 'Frailty: 0 T copies'
@@ -65,9 +69,11 @@ genotypes:
     hospital. In a study of 164,610 people of the UK Biobank aged 60 to 70 and 10,616 Swedish twins, this spot went
     with a lower count of health problems. In the British half, each copy of T went with about 0.07 of one health
     problem fewer out of the 49 counted. T is on about 49 % of chromosomes in the study. You carry none of that
-    version, so nothing is added or taken away here. Everyone studied was of European descent, most of them between
-    60 and 70, so the figure belongs to older European people. What a person does, what they have had, and where
-    they live shape this count far more than any one spot, and dozens of spots like this one each add a very little.
+    version, so nothing is added or taken away here. The two groups did not agree here: the link comes from the
+    British half and from both pooled, and the Swedish twins on their own leaned the other way. Everyone studied was
+    of European descent, most of them between 60 and 70, so the figure belongs to older European people. What a
+    person does, what they have had, and where they live shape this count far more than any one spot, and dozens of
+    spots like this one each add a very little.
 studies:
 - note: pmid-34431594
   quote: q11

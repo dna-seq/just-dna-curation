@@ -46,10 +46,12 @@ genotypes:
     United States military veterans, 294,723 of whom had it, each copy of CA (the longer of the two versions here)
     went with 1.025 times the odds of chronic back pain — about 2.5 % higher odds per copy. That is a small
     difference, and it is typical of this study: every one of its 87 findings is small. CA is on about 59 % of
-    chromosomes in the study. The people studied were almost all men — 504,527 of the 553,601 — and they were
-    veterans, about seven in ten of European ancestry, one in five of African ancestry and one in twelve Hispanic.
-    This is an average difference between large groups and cannot tell you whether your back will hurt: age, injury,
-    work, weight and mood all matter more than any one spot, and dozens of spots like this one each add a little.
+    chromosomes in the study. The paper checked its findings in a separate study of 119,100 people with neck or back
+    pain, and this spot is not among those it reports as confirmed there. The people studied were almost all men —
+    504,527 of the 553,601 — and they were veterans, about seven in ten of European ancestry, one in five of African
+    ancestry and one in twelve Hispanic. This is an average difference between large groups and cannot tell you
+    whether your back will hurt: age, injury, work, weight and mood all matter more than any one spot, and dozens of
+    spots like this one each add a little.
 - genotype: C/CA
   state: risk
   phenotype: 'Back pain: 1 CA (1.025× odds/copy)'
@@ -60,10 +62,12 @@ genotypes:
     of 553,601 United States military veterans, 294,723 of whom had it, each copy of CA (the longer of the two
     versions here) went with 1.025 times the odds of chronic back pain — about 2.5 % higher odds per copy. That is a
     small difference, and it is typical of this study: every one of its 87 findings is small. CA is on about 59 % of
-    chromosomes in the study. The people studied were almost all men — 504,527 of the 553,601 — and they were
-    veterans, about seven in ten of European ancestry, one in five of African ancestry and one in twelve Hispanic.
-    This is an average difference between large groups and cannot tell you whether your back will hurt: age, injury,
-    work, weight and mood all matter more than any one spot, and dozens of spots like this one each add a little.
+    chromosomes in the study. The paper checked its findings in a separate study of 119,100 people with neck or back
+    pain, and this spot is not among those it reports as confirmed there. The people studied were almost all men —
+    504,527 of the 553,601 — and they were veterans, about seven in ten of European ancestry, one in five of African
+    ancestry and one in twelve Hispanic. This is an average difference between large groups and cannot tell you
+    whether your back will hurt: age, injury, work, weight and mood all matter more than any one spot, and dozens of
+    spots like this one each add a little.
 - genotype: C/C
   state: neutral
   phenotype: 'Back pain: 0 CA copies'
@@ -75,10 +79,12 @@ genotypes:
     of the two versions here) went with 1.025 times the odds of chronic back pain — about 2.5 % higher odds per
     copy. You carry none of that version, so nothing is added or taken away here. That is a small difference, and it
     is typical of this study: every one of its 87 findings is small. CA is on about 59 % of chromosomes in the
-    study. The people studied were almost all men — 504,527 of the 553,601 — and they were veterans, about seven in
-    ten of European ancestry, one in five of African ancestry and one in twelve Hispanic. This is an average
-    difference between large groups and cannot tell you whether your back will hurt: age, injury, work, weight and
-    mood all matter more than any one spot, and dozens of spots like this one each add a little.
+    study. The paper checked its findings in a separate study of 119,100 people with neck or back pain, and this
+    spot is not among those it reports as confirmed there. The people studied were almost all men — 504,527 of the
+    553,601 — and they were veterans, about seven in ten of European ancestry, one in five of African ancestry and
+    one in twelve Hispanic. This is an average difference between large groups and cannot tell you whether your back
+    will hurt: age, injury, work, weight and mood all matter more than any one spot, and dozens of spots like this
+    one each add a little.
 flags:
 - token: heterogeneous_cohorts
   cites:

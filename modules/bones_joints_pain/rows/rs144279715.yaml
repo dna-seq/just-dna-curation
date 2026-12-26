@@ -6,70 +6,77 @@ verdict: added
 verdict_reason: >-
   A genome-wide significant signal of Nethander 2023 for forearm fracture, Table 1 (pmid-37919453#q12): the table
   prints A as the effect allele against G, at frequency 0.98, odds ratio 1.20 with an interval of 1.14-1.26 and P
-  1.8e-13, in 50,471 cases and 969,623 controls of the discovery scan. The pair reported here is that one set.
-  Tier A: the signal replicated in two further cohorts, in Iceland and in Denmark, with the same allele and the
-  same direction, odds ratio 1.16 and P 6.9e-08 (pmid-37919453#q12). That p-value meets the paper's own rule for
-  a replication, which asks only for a p-value below 0.05 in the same direction, and it is above this module's
-  bound for a significant result, so the replication entry says so. Combining discovery and replication, 100,026
-  cases and 1,589,983 controls, gives odds ratio 1.18 and P 9.7e-20. No weight. Gene: EN1, the closest gene as
-  the paper names it, a label and not a claim about cause. The table's positions are on the older genome build,
-  so the row is keyed on its rs number.
+  1.8e-13, in 50,471 cases and 969,623 controls of the discovery scan. The pair reported here is that one set. Tier
+  A: the signal replicated in two further cohorts, in Iceland and in Denmark, with the same allele and the same
+  direction, odds ratio 1.16 and P 6.9e-08 (pmid-37919453#q12). That p-value meets the paper's own rule for a
+  replication, which asks only for a p-value below 0.05 in the same direction, and it is above this module's bound
+  for a significant result, so the replication entry says so. Combining discovery and replication, 100,026 cases and
+  1,589,983 controls, gives odds ratio 1.18 and P 9.7e-20. No weight. Gene: EN1, the closest gene as the paper names
+  it, a label and not a claim about cause. The table's positions are on the older genome build, so the row is keyed
+  on its rs number. The row counts G, the less common version, where the study counts A: A is on about 98 % of
+  chromosomes in the study itself and A is on about 99 % of European chromosomes in the 1000 Genomes (Ensembl), so a
+  row counting A gave nearly everyone its headline (review of 0.1.4, 2026-12-26). The size is the study's turned
+  over, 1/1.20 = 0.8.
 tier:
   value: A
   cites:
   - pmid-37919453#q12
 effect:
-  effect_allele: A
-  effect_size: 1.2
+  effect_allele: G
+  effect_size: 0.8
   effect_measure: OR
   effect_unit: >-
     odds ratio per copy of the effect allele
   effect_model: per_allele
-  direction: higher
+  direction: lower
+  oriented_from: A
   weight_scale: none
   cites:
   - pmid-37919453#q12
 genotypes:
 - genotype: A/A
-  state: risk
-  phenotype: 'Forearm fracture: 2 A (1.2× odds/copy)'
+  state: neutral
+  phenotype: 'Forearm fracture: 0 G copies'
   conclusion: >-
-    At this spot in or beside the EN1 gene you carry two copies of A. A forearm fracture is a break in the radius or
-    ulna, the two bones between the elbow and the wrist. It is the commonest broken bone that brings an adult to
-    hospital, and it usually happens in a fall onto an outstretched hand. In a study of 50,471 people with a forearm
-    fracture and 969,623 without it, from five cohorts in Sweden, Norway, Estonia, Finland and the United Kingdom,
-    each copy of A went with 1.2 times the odds of breaking a forearm — about 20 % higher odds per copy. That is a
-    small difference. A is the more common version here, on about 98 % of chromosomes in the study. Everyone studied
-    was of European ancestry, so the figure may read differently elsewhere. Falls, age, bone strength, what you
-    weigh and what you do bear far more on whether a bone breaks than any single spot does, and only a doctor can
-    say why a bone broke.
+    At this spot in or beside the EN1 gene you carry two copies of A, and none of the G version, the less common one
+    here. A forearm fracture is a break in the radius or ulna, the two bones between the elbow and the wrist. It is
+    the commonest broken bone that brings an adult to hospital, and it usually happens in a fall onto an
+    outstretched hand. In a study of 50,471 people with a forearm fracture and 969,623 without it, from five cohorts
+    in Sweden, Norway, Estonia, Finland and the United Kingdom, each copy of G went with 0.8 times the odds of
+    breaking a forearm — about 20 % lower odds per copy. That is a small difference. You carry none of that version,
+    so nothing is added or taken away here. G is the less common version here: A is on about 98 % of chromosomes in
+    the study. Most people carry two copies of A, as you do. The study gave its figure for A, 1.2 times the odds per
+    copy; the figure here is that one turned over to count G. Everyone studied was of European ancestry, so the
+    figure may read differently elsewhere. Falls, age, bone strength, what you weigh and what you do bear far more
+    on whether a bone breaks than any single spot does, and only a doctor can say why a bone broke.
 - genotype: A/G
-  state: risk
-  phenotype: 'Forearm fracture: 1 A (1.2× odds/copy)'
+  state: protective
+  phenotype: 'Forearm fracture: 1 G (0.8× odds/copy)'
   conclusion: >-
-    At this spot in or beside the EN1 gene you carry one copy of A and one of G. A forearm fracture is a break in
+    At this spot in or beside the EN1 gene you carry one copy of G and one of A. A forearm fracture is a break in
     the radius or ulna, the two bones between the elbow and the wrist. It is the commonest broken bone that brings
     an adult to hospital, and it usually happens in a fall onto an outstretched hand. In a study of 50,471 people
     with a forearm fracture and 969,623 without it, from five cohorts in Sweden, Norway, Estonia, Finland and the
-    United Kingdom, each copy of A went with 1.2 times the odds of breaking a forearm — about 20 % higher odds per
-    copy. That is a small difference. A is the more common version here, on about 98 % of chromosomes in the study.
-    Everyone studied was of European ancestry, so the figure may read differently elsewhere. Falls, age, bone
-    strength, what you weigh and what you do bear far more on whether a bone breaks than any single spot does, and
-    only a doctor can say why a bone broke.
+    United Kingdom, each copy of G went with 0.8 times the odds of breaking a forearm — about 20 % lower odds per
+    copy. That is a small difference. G is the less common version here: A is on about 98 % of chromosomes in the
+    study. Most people carry two copies of A, so one copy of G is less common. The study gave its figure for A, 1.2
+    times the odds per copy; the figure here is that one turned over to count G. Everyone studied was of European
+    ancestry, so the figure may read differently elsewhere. Falls, age, bone strength, what you weigh and what you
+    do bear far more on whether a bone breaks than any single spot does, and only a doctor can say why a bone broke.
 - genotype: G/G
-  state: neutral
-  phenotype: 'Forearm fracture: 0 A copies'
+  state: protective
+  phenotype: 'Forearm fracture: 2 G (0.8× odds/copy)'
   conclusion: >-
-    At this spot in or beside the EN1 gene you carry two copies of G, and none of the A version this study measured.
-    A forearm fracture is a break in the radius or ulna, the two bones between the elbow and the wrist. It is the
-    commonest broken bone that brings an adult to hospital, and it usually happens in a fall onto an outstretched
-    hand. In a study of 50,471 people with a forearm fracture and 969,623 without it, from five cohorts in Sweden,
-    Norway, Estonia, Finland and the United Kingdom, each copy of A went with 1.2 times the odds of breaking a
-    forearm — about 20 % higher odds per copy. That is a small difference. You carry none of that version, so
-    nothing is added or taken away here. A is the more common version here, on about 98 % of chromosomes in the
-    study. Everyone studied was of European ancestry, so the figure may read differently elsewhere. Falls, age, bone
-    strength, what you weigh and what you do bear far more on whether a bone breaks than any single spot does, and
-    only a doctor can say why a bone broke.
+    At this spot in or beside the EN1 gene you carry two copies of G. A forearm fracture is a break in the radius or
+    ulna, the two bones between the elbow and the wrist. It is the commonest broken bone that brings an adult to
+    hospital, and it usually happens in a fall onto an outstretched hand. In a study of 50,471 people with a forearm
+    fracture and 969,623 without it, from five cohorts in Sweden, Norway, Estonia, Finland and the United Kingdom,
+    each copy of G went with 0.8 times the odds of breaking a forearm — about 20 % lower odds per copy. That is a
+    small difference. G is the less common version here: A is on about 98 % of chromosomes in the study. Most people
+    carry two copies of A, so two copies of G are uncommon. The study gave its figure for A, 1.2 times the odds per
+    copy; the figure here is that one turned over to count G. Everyone studied was of European ancestry, so the
+    figure may read differently elsewhere. Falls, age, bone strength, what you weigh and what you do bear far more
+    on whether a bone breaks than any single spot does, and only a doctor can say why a bone broke.
 studies:
 - note: pmid-37919453
   quote: q12

@@ -121,7 +121,12 @@ orientation: "the effect allele exactly as Hatzikotoulas 2025 prints it in Suppl
   itself reports. It is not re-oriented to the less common European allele, as eyes_ears' rows are: the odds ratio
   comes from a multi-ancestry meta-analysis, the European frequency would come from Ensembl, and `curate check
   alleles` checks rows against Ensembl, so orienting by it would fill a value from the source that checks it.
-  direction says whether that printed allele goes with higher or lower odds"
+  direction says whether that printed allele goes with higher or lower odds. One exception, from the review of
+  0.1.4 (2026-12-26): where the printed allele is on 88 % or more of chromosomes in the study itself and in
+  Europeans alike, the row counts the other, less common allele and names the printed one in oriented_from, the
+  size turned over; counting the printed one gave nearly everyone a risk or protective mark. 43 rows. The three
+  multisite-pain rows among them rest on the study's unnamed minor allele frequency with Ensembl saying which
+  letter that is, and their reasons say so"
 
 weight_scales:
   none:

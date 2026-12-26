@@ -6,63 +6,73 @@ verdict: added
 verdict_reason: >-
   A genome-wide significant variant of Riesmeijer 2024 for Dupuytren's disease, Supplementary Data 3
   (pmid-38172110#q99): the table prints A as the effect allele, odds ratio 0.55 with an interval of 0.48-0.63, P
-  1.63x10-19, in a meta-analysis of six studies with 11,320 cases and 47,023 controls. Supplementary Data 5
-  prints its position on the current genome build, chromosome 22 at 45991991, its other allele G, the effect
-  allele on 98.1 % of chromosomes, and the gene nearest it (pmid-38172110#q187). Tier A: it replicated in
-  FinnGen, an independent cohort, at the threshold the paper set for all 85 lookups, with the same allele and the
-  same direction (pmid-38172110#q187). The paper marks this variant in bold as newly reported. No weight. Gene:
-  WNT7B, the gene the paper names as nearest, a label and not a claim about cause.
+  1.63x10-19, in a meta-analysis of six studies with 11,320 cases and 47,023 controls. Supplementary Data 5 prints
+  its position on the current genome build, chromosome 22 at 45991991, its other allele G, the effect allele on 98.1
+  % of chromosomes, and the gene nearest it (pmid-38172110#q187). Tier A: it replicated in FinnGen, an independent
+  cohort, at the threshold the paper set for all 85 lookups, with the same allele and the same direction
+  (pmid-38172110#q187). The paper marks this variant in bold as newly reported. No weight. Gene: WNT7B, the gene the
+  paper names as nearest, a label and not a claim about cause. The row counts G, the less common version, where the
+  study counts A: A is on about 98.1 % of chromosomes in the study itself and A is on about 98 % of European
+  chromosomes in the 1000 Genomes (Ensembl), so a row counting A gave nearly everyone its headline (review of 0.1.4,
+  2026-12-26). The size is the study's turned over, 1/0.55 = 1.82.
 tier:
   value: A
   cites:
   - pmid-38172110#q99
   - pmid-38172110#q187
 effect:
-  effect_allele: A
-  effect_size: 0.55
+  effect_allele: G
+  effect_size: 1.82
   effect_measure: OR
   effect_unit: >-
     odds ratio per copy of the effect allele
   effect_model: per_allele
-  direction: lower
+  direction: higher
+  oriented_from: A
   weight_scale: none
   cites:
   - pmid-38172110#q99
 genotypes:
 - genotype: A/A
-  state: protective
-  phenotype: 'Dupuytren: 2 A (0.55× odds/copy)'
+  state: neutral
+  phenotype: 'Dupuytren: 0 G copies'
   conclusion: >-
-    At this spot in or beside the WNT7B gene you carry two copies of A. Dupuytren's disease thickens the tissue just
-    under the skin of the palm, so that over years one or more fingers curl towards the palm and will not
-    straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of A went with 0.55
-    times the odds of having it. That is about 45 % lower odds per copy. A is on about 98.1 % of chromosomes in the
-    study. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being male,
-    diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking at and
-    feeling the palm, which no DNA file can do.
+    At this spot in or beside the WNT7B gene you carry two copies of A, and none of the G version, the less common
+    one here. Dupuytren's disease thickens the tissue just under the skin of the palm, so that over years one or
+    more fingers curl towards the palm and will not straighten. In a study of 11,320 people with the condition and
+    47,023 without it, each copy of G went with 1.82 times the odds of having it. That is about 82 % higher odds per
+    copy. You carry none of that version, so nothing is added or taken away here. G is the less common version here:
+    A is on about 98.1 % of chromosomes in the study. Most people carry two copies of A, as you do. The study gave
+    its figure for A, 0.55 times the odds per copy; the figure here is that one turned over to count G. Everyone
+    studied had European ancestry, so the figure may read differently elsewhere. Age, being male, diabetes, smoking
+    and heavy drinking all bear on this condition, and a hand surgeon can see it by looking at and feeling the palm,
+    which no DNA file can do.
 - genotype: A/G
-  state: protective
-  phenotype: 'Dupuytren: 1 A (0.55× odds/copy)'
+  state: risk
+  phenotype: 'Dupuytren: 1 G (1.82× odds/copy)'
   conclusion: >-
-    At this spot in or beside the WNT7B gene you carry one copy of A and one of G. Dupuytren's disease thickens the
+    At this spot in or beside the WNT7B gene you carry one copy of G and one of A. Dupuytren's disease thickens the
     tissue just under the skin of the palm, so that over years one or more fingers curl towards the palm and will
-    not straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of A went with
-    0.55 times the odds of having it. That is about 45 % lower odds per copy. A is on about 98.1 % of chromosomes in
-    the study. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being
+    not straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of G went with
+    1.82 times the odds of having it. That is about 82 % higher odds per copy. G is the less common version here: A
+    is on about 98.1 % of chromosomes in the study. Most people carry two copies of A, so one copy of G is less
+    common. The study gave its figure for A, 0.55 times the odds per copy; the figure here is that one turned over
+    to count G. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being
     male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking
     at and feeling the palm, which no DNA file can do.
 - genotype: G/G
-  state: neutral
-  phenotype: 'Dupuytren: 0 A copies'
+  state: risk
+  phenotype: 'Dupuytren: 2 G (1.82× odds/copy)'
   conclusion: >-
-    At this spot in or beside the WNT7B gene you carry two copies of G, and none of the A version this study
-    measured. Dupuytren's disease thickens the tissue just under the skin of the palm, so that over years one or
-    more fingers curl towards the palm and will not straighten. In a study of 11,320 people with the condition and
-    47,023 without it, each copy of A went with 0.55 times the odds of having it. That is about 45 % lower odds per
-    copy. You carry none of that version, so nothing is added or taken away here. A is on about 98.1 % of
-    chromosomes in the study. Everyone studied had European ancestry, so the figure may read differently elsewhere.
-    Age, being male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it
-    by looking at and feeling the palm, which no DNA file can do.
+    At this spot in or beside the WNT7B gene you carry two copies of G. Dupuytren's disease thickens the tissue just
+    under the skin of the palm, so that over years one or more fingers curl towards the palm and will not
+    straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of G went with 1.82
+    times the odds of having it. That is about 82 % higher odds per copy. G is the less common version here: A is on
+    about 98.1 % of chromosomes in the study. Most people carry two copies of A, so two copies of G are uncommon.
+    The study gave its figure for A, 0.55 times the odds per copy; the figure here is that one turned over to count
+    G. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being male,
+    diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking at and
+    feeling the palm, which no DNA file can do.
 flags:
 - token: 'replicated_strictly'
   cites:

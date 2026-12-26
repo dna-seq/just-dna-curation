@@ -39,12 +39,12 @@ genotypes:
   conclusion: >-
     At this spot on chromosome 2, with no gene close by — the nearest, REG3G, is about 440 kilobases away you carry
     two copies of the C version. Osteoarthritis is joint disease: the smooth cartilage that cushions a joint wears
-    away, and the joint becomes painful and stiff. In the largest study of it so far, 87 datasets pooled, 489,644
-    people with osteoarthritis in any joint and 1,472,035 people without, each copy of the C version went with 0.983
-    times the odds of osteoarthritis in any joint — about 1.7 % lower odds per copy. That is a small difference, and
-    it is typical of this study: none of its hundreds of findings is large. The C version is the more common one, on
-    about 69 % of chromosomes in the study. The study pooled people of several ancestries and is about seven in
-    eight European. This is an average difference between large groups and cannot tell you whether you will develop
+    away, and the joint becomes painful and stiff. In a study that pooled 87 datasets, 489,644 people with
+    osteoarthritis in any joint and 1,472,035 people without, each copy of the C version went with 0.983 times the
+    odds of osteoarthritis in any joint — about 1.7 % lower odds per copy. That is a small difference, and it is
+    typical of this study: none of its hundreds of findings is large. The C version is the more common one, on about
+    69 % of chromosomes in the study. The study pooled people of several ancestries and is about seven in eight
+    European. This is an average difference between large groups and cannot tell you whether you will develop
     osteoarthritis in any joint: age, weight, injury and the work a joint has done matter more than any one spot,
     and hundreds of spots like this one each add a little.
 - genotype: C/G
@@ -53,29 +53,29 @@ genotypes:
   conclusion: >-
     At this spot on chromosome 2, with no gene close by — the nearest, REG3G, is about 440 kilobases away you carry
     one copy of the C version and one of the G version. Osteoarthritis is joint disease: the smooth cartilage that
-    cushions a joint wears away, and the joint becomes painful and stiff. In the largest study of it so far, 87
-    datasets pooled, 489,644 people with osteoarthritis in any joint and 1,472,035 people without, each copy of the
-    C version went with 0.983 times the odds of osteoarthritis in any joint — about 1.7 % lower odds per copy. That
-    is a small difference, and it is typical of this study: none of its hundreds of findings is large. The C version
-    is the more common one, on about 69 % of chromosomes in the study. The study pooled people of several ancestries
-    and is about seven in eight European. This is an average difference between large groups and cannot tell you
-    whether you will develop osteoarthritis in any joint: age, weight, injury and the work a joint has done matter
-    more than any one spot, and hundreds of spots like this one each add a little.
+    cushions a joint wears away, and the joint becomes painful and stiff. In a study that pooled 87 datasets,
+    489,644 people with osteoarthritis in any joint and 1,472,035 people without, each copy of the C version went
+    with 0.983 times the odds of osteoarthritis in any joint — about 1.7 % lower odds per copy. That is a small
+    difference, and it is typical of this study: none of its hundreds of findings is large. The C version is the
+    more common one, on about 69 % of chromosomes in the study. The study pooled people of several ancestries and is
+    about seven in eight European. This is an average difference between large groups and cannot tell you whether
+    you will develop osteoarthritis in any joint: age, weight, injury and the work a joint has done matter more than
+    any one spot, and hundreds of spots like this one each add a little.
 - genotype: G/G
   state: neutral
   phenotype: 'Osteoarthritis: 0 C copies'
   conclusion: >-
     At this spot on chromosome 2, with no gene close by — the nearest, REG3G, is about 440 kilobases away you carry
     two copies of the G version, and none of the C version this study measured. Osteoarthritis is joint disease: the
-    smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In the largest study
-    of it so far, 87 datasets pooled, 489,644 people with osteoarthritis in any joint and 1,472,035 people without,
-    each copy of the C version went with 0.983 times the odds of osteoarthritis in any joint — about 1.7 % lower
-    odds per copy. You carry none of that version, so nothing is added or taken away here. That is a small
-    difference, and it is typical of this study: none of its hundreds of findings is large. The C version is the
-    more common one, on about 69 % of chromosomes in the study. The study pooled people of several ancestries and is
-    about seven in eight European. This is an average difference between large groups and cannot tell you whether
-    you will develop osteoarthritis in any joint: age, weight, injury and the work a joint has done matter more than
-    any one spot, and hundreds of spots like this one each add a little.
+    smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In a study that
+    pooled 87 datasets, 489,644 people with osteoarthritis in any joint and 1,472,035 people without, each copy of
+    the C version went with 0.983 times the odds of osteoarthritis in any joint — about 1.7 % lower odds per copy.
+    You carry none of that version, so nothing is added or taken away here. That is a small difference, and it is
+    typical of this study: none of its hundreds of findings is large. The C version is the more common one, on about
+    69 % of chromosomes in the study. The study pooled people of several ancestries and is about seven in eight
+    European. This is an average difference between large groups and cannot tell you whether you will develop
+    osteoarthritis in any joint: age, weight, injury and the work a joint has done matter more than any one spot,
+    and hundreds of spots like this one each add a little.
 studies:
 - note: pmid-40205036
   quote: q77

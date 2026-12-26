@@ -36,43 +36,43 @@ genotypes:
   conclusion: >-
     At this spot on chromosome 2, with no gene close by — the nearest, TMEFF2, is about 187 kilobases away you carry
     two copies of the A version. Osteoarthritis is joint disease: the smooth cartilage that cushions a joint wears
-    away, and the joint becomes painful and stiff. In the largest study of it so far, 87 datasets pooled, 150,563
-    people with knee osteoarthritis and 991,448 people without, each copy of the A version went with 1.048 times the
-    odds of knee osteoarthritis — about 4.8 % higher odds per copy. That is a small difference, and it is typical of
-    this study: none of its hundreds of findings is large. The A version is the less common one, on about 11 % of
-    chromosomes in the study. The study pooled people of several ancestries and is about seven in eight European.
-    This is an average difference between large groups and cannot tell you whether you will develop osteoarthritis
-    in the knee: age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of
-    spots like this one each add a little.
+    away, and the joint becomes painful and stiff. In a study that pooled 87 datasets, 150,563 people with knee
+    osteoarthritis and 991,448 people without, each copy of the A version went with 1.048 times the odds of knee
+    osteoarthritis — about 4.8 % higher odds per copy. That is a small difference, and it is typical of this study:
+    none of its hundreds of findings is large. The A version is the less common one, on about 11 % of chromosomes in
+    the study. The study pooled people of several ancestries and is about seven in eight European. This is an
+    average difference between large groups and cannot tell you whether you will develop osteoarthritis in the knee:
+    age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of spots like this
+    one each add a little.
 - genotype: A/G
   state: risk
   phenotype: 'Knee osteoarthritis: 1 A (1.048× odds/copy)'
   conclusion: >-
     At this spot on chromosome 2, with no gene close by — the nearest, TMEFF2, is about 187 kilobases away you carry
     one copy of the A version and one of the G version. Osteoarthritis is joint disease: the smooth cartilage that
-    cushions a joint wears away, and the joint becomes painful and stiff. In the largest study of it so far, 87
-    datasets pooled, 150,563 people with knee osteoarthritis and 991,448 people without, each copy of the A version
-    went with 1.048 times the odds of knee osteoarthritis — about 4.8 % higher odds per copy. That is a small
-    difference, and it is typical of this study: none of its hundreds of findings is large. The A version is the
-    less common one, on about 11 % of chromosomes in the study. The study pooled people of several ancestries and is
-    about seven in eight European. This is an average difference between large groups and cannot tell you whether
-    you will develop osteoarthritis in the knee: age, weight, injury and the work a joint has done matter more than
-    any one spot, and hundreds of spots like this one each add a little.
+    cushions a joint wears away, and the joint becomes painful and stiff. In a study that pooled 87 datasets,
+    150,563 people with knee osteoarthritis and 991,448 people without, each copy of the A version went with 1.048
+    times the odds of knee osteoarthritis — about 4.8 % higher odds per copy. That is a small difference, and it is
+    typical of this study: none of its hundreds of findings is large. The A version is the less common one, on about
+    11 % of chromosomes in the study. The study pooled people of several ancestries and is about seven in eight
+    European. This is an average difference between large groups and cannot tell you whether you will develop
+    osteoarthritis in the knee: age, weight, injury and the work a joint has done matter more than any one spot, and
+    hundreds of spots like this one each add a little.
 - genotype: G/G
   state: neutral
   phenotype: 'Knee osteoarthritis: 0 A copies'
   conclusion: >-
     At this spot on chromosome 2, with no gene close by — the nearest, TMEFF2, is about 187 kilobases away you carry
     two copies of the G version, and none of the A version this study measured. Osteoarthritis is joint disease: the
-    smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In the largest study
-    of it so far, 87 datasets pooled, 150,563 people with knee osteoarthritis and 991,448 people without, each copy
-    of the A version went with 1.048 times the odds of knee osteoarthritis — about 4.8 % higher odds per copy. You
-    carry none of that version, so nothing is added or taken away here. That is a small difference, and it is
-    typical of this study: none of its hundreds of findings is large. The A version is the less common one, on about
-    11 % of chromosomes in the study. The study pooled people of several ancestries and is about seven in eight
-    European. This is an average difference between large groups and cannot tell you whether you will develop
-    osteoarthritis in the knee: age, weight, injury and the work a joint has done matter more than any one spot, and
-    hundreds of spots like this one each add a little.
+    smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In a study that
+    pooled 87 datasets, 150,563 people with knee osteoarthritis and 991,448 people without, each copy of the A
+    version went with 1.048 times the odds of knee osteoarthritis — about 4.8 % higher odds per copy. You carry none
+    of that version, so nothing is added or taken away here. That is a small difference, and it is typical of this
+    study: none of its hundreds of findings is large. The A version is the less common one, on about 11 % of
+    chromosomes in the study. The study pooled people of several ancestries and is about seven in eight European.
+    This is an average difference between large groups and cannot tell you whether you will develop osteoarthritis
+    in the knee: age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of
+    spots like this one each add a little.
 studies:
 - note: pmid-40205036
   quote: q85

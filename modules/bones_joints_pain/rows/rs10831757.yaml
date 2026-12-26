@@ -37,9 +37,10 @@ genotypes:
     just under the skin of the palm, so that over years one or more fingers curl towards the palm and will not
     straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of A went with 0.89
     times the odds of having it. That is about 11 % lower odds per copy. A is on about 38.7 % of chromosomes in the
-    study. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being male,
-    diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking at and
-    feeling the palm, which no DNA file can do.
+    study. A separate Finnish study looked at this spot and did not confirm it: its result there was too weak to
+    tell from chance. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age,
+    being male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by
+    looking at and feeling the palm, which no DNA file can do.
 - genotype: A/C
   state: protective
   phenotype: 'Dupuytren: 1 A (0.89× odds/copy)'
@@ -48,9 +49,10 @@ genotypes:
     tissue just under the skin of the palm, so that over years one or more fingers curl towards the palm and will
     not straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of A went with
     0.89 times the odds of having it. That is about 11 % lower odds per copy. A is on about 38.7 % of chromosomes in
-    the study. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being
-    male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking
-    at and feeling the palm, which no DNA file can do.
+    the study. A separate Finnish study looked at this spot and did not confirm it: its result there was too weak to
+    tell from chance. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age,
+    being male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by
+    looking at and feeling the palm, which no DNA file can do.
 - genotype: C/C
   state: neutral
   phenotype: 'Dupuytren: 0 A copies'
@@ -60,9 +62,10 @@ genotypes:
     more fingers curl towards the palm and will not straighten. In a study of 11,320 people with the condition and
     47,023 without it, each copy of A went with 0.89 times the odds of having it. That is about 11 % lower odds per
     copy. You carry none of that version, so nothing is added or taken away here. A is on about 38.7 % of
-    chromosomes in the study. Everyone studied had European ancestry, so the figure may read differently elsewhere.
-    Age, being male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it
-    by looking at and feeling the palm, which no DNA file can do.
+    chromosomes in the study. A separate Finnish study looked at this spot and did not confirm it: its result there
+    was too weak to tell from chance. Everyone studied had European ancestry, so the figure may read differently
+    elsewhere. Age, being male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon
+    can see it by looking at and feeling the palm, which no DNA file can do.
 studies:
 - note: pmid-38172110
   quote: q66
