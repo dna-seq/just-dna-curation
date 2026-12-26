@@ -1,4 +1,4 @@
-# VO2max / athletic performance (version 3.0.5)
+# VO2max / athletic performance (version 3.0.6)
 
 This module reads places in your DNA linked to cardiorespiratory fitness (VO2max, how much oxygen your body can use in
 hard exercise), to how much fitness rises with training, and to being an endurance athlete.
@@ -45,6 +45,14 @@ section holds rows of more than one trait, its row names each.
 | Fitness level | about 72 % (from twin and sibling studies of children and young adults, pooled; fitness there is the most oxygen the body can use per minute at full effort, called VO2max, per kg of body weight, while the studies in this section count it per kg of body weight without its fat) | not yet found | High for fitness itself, from everything inherited. Together the 14 spots here explained about half of 1 % of the differences in fitness in a separate test group |
 | Fitness level (weak evidence) | about 72 % (from twin and sibling studies of children and young adults, pooled; fitness there is the most oxygen the body can use per minute at full effort, called VO2max, per kg of body weight, while the studies in this section count it per kg of body weight without its fat) | not yet found | High for fitness itself. The spots in this section are weak evidence, and this figure does not make them stronger |
 | Athlete status | about 66 % (from British women twins; an athlete there is someone who competed at county or national level) | not yet found | High for having been a competing athlete, from everything inherited. The two spots here are weak evidence |
+
+## What changed in 3.0.6
+
+- **Sixteen spots now count their less common version.** The version counted before is on 88 % or more of chromosomes, so nearly everyone
+  read, for example, "Higher fitness: 2 C" (rs142556838). The figures are the same, told from the other version.
+- **Two training results say more plainly what was found.** At rs17602729 (AMPD1) the headline says that the difference is unclear. At rs11715829 (ZIC4) it
+  says who gained less.
+- Some study details are in plainer words. No spot was added or removed.
 
 ## What changed in 3.0.5
 

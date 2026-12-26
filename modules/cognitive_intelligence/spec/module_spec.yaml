@@ -10,7 +10,7 @@ module:
   icon: brain
   color: '#a333c8'
   icon_set: fomantic
-  version: 3.0.2
+  version: 3.0.3
 defaults:
   curator: just-dna-seq
   method: literature-review

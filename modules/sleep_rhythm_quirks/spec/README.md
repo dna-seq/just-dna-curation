@@ -1,4 +1,4 @@
-# Sleep, rhythm and quirks, version 1.0.15
+# Sleep, rhythm and quirks, version 1.0.16
 
 A curiosity module: common DNA variants associated with everyday traits of sleep, timing and small oddities. Each
 row says whether a person's version of a spot went, on average, with a little more or a little less of a trait in a
@@ -27,6 +27,13 @@ and makes no per-copy claim; same variants and values.
 - **Tiers.** The letter says how well a spot's link to the trait is supported, never how large its effect is.
   **A**: found in a large study and found again in a separate group of people. **B**: found in one large study.
   **C**: weak in this module's main study, although an earlier study had found it clearly.
+
+## What changed in 1.0.16
+
+- **Twenty-three spots now count their less common version.** The version counted before is on 88 % or more of chromosomes, so nearly everyone read,
+  for example, "Slower walking: 2 A copies". The figures are the same, told from the other version, and each text says that most
+  people carry two copies of the common one.
+- No spot was added or removed.
 
 ## What changed in 1.0.15
 

@@ -1,6 +1,6 @@
 category,kind,low,high,bound,status,short,groups,pmid,note
 Alcohol-related cirrhosis,twin_or_family,0.50,0.50,,found,"Cirrhosis from alcohol, twin study",cirrhosis_lead,8986199,"about half of the variation in the diagnoses related to alcoholism, cirrhosis among them, in 15,924 twin pairs followed into their seventies (Reed 1996); among identical twins both had cirrhosis in 16.9 % of pairs against 5.3 % of non-identical pairs. The same analysis finds that most of what is inherited here is the tendency to alcoholism itself rather than to the liver damage"
-Barrett's oesophagus,common_variants,0.174,0.174,,found,"Barrett's oesophagus, common spots",barretts_lead,35882562,"a share of the underlying risk, if 1.6 % of people get it in their lifetime; about 12 % for gullet cancer"
+Barrett's oesophagus or gullet cancer,common_variants,0.174,0.174,,found,"Barrett's oesophagus, common spots",barretts_lead,35882562,"a share of the underlying risk, if 1.6 % of people get it in their lifetime; about 12 % for gullet cancer"
 Blood bilirubin,twin_or_family,0.49,0.49,,found,"Blood bilirubin, family study",bilirubin_lead,12618960,Framingham families; much of it sits at the UGT1A1 gene
 Diverticular disease,common_variants,0.113,0.113,,found,"Diverticular disease, common spots",diverticular_lead,37492107,European
 Diverticular disease,twin_or_family,0.357,0.456,,found,"Diverticular disease, from siblings",diverticular_lead,37492107,from the risk in brothers and sisters; the best single figure is about 41 %

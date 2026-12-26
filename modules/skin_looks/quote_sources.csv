@@ -1,7 +1,7 @@
 rsid,pmid,note,quote,depth,result,file
 rs8444,32341527,pmid-32341527,q7,full_text,located,pmid-32341527.txt
 rs10833,37794016,pmid-37794016,q77,supplement,located,pmid-37794016.txt
-rs11829,43218619,pmid-43218619,q9,supplement,located,pmid-43218619.supp-42003_2026_10830_MOESM4_ESM.txt
+rs11829,43218619,pmid-43218619,q97,supplement,located,pmid-43218619.supp-42003_2026_10830_MOESM4_ESM.txt
 rs12321,36922633,pmid-36922633,q28,full_text,located,pmid-36922633.txt
 rs20541,37794016,pmid-37794016,q32,supplement,located,pmid-37794016.txt
 rs32578,32341527,pmid-32341527,q33,full_text,located,pmid-32341527.txt
@@ -153,7 +153,7 @@ rs3021523,29662168,pmid-29662168,q83,supplement,located,pmid-29662168.supp-MOESM
 rs3087243,43218619,pmid-43218619,q39,supplement,located,pmid-43218619.supp-42003_2026_10830_MOESM4_ESM.txt
 rs3118181,36922633,pmid-36922633,q9,full_text,located,pmid-36922633.txt
 rs3213737,43218619,pmid-43218619,q131,supplement,located,pmid-43218619.supp-42003_2026_10830_MOESM4_ESM.txt
-rs3765755,43218619,pmid-43218619,q7,supplement,located,pmid-43218619.supp-42003_2026_10830_MOESM4_ESM.txt
+rs3765755,43218619,pmid-43218619,q9,supplement,located,pmid-43218619.supp-42003_2026_10830_MOESM4_ESM.txt
 rs3769821,43218619,pmid-43218619,q37,supplement,located,pmid-43218619.supp-42003_2026_10830_MOESM4_ESM.txt
 rs3780269,32341527,pmid-32341527,q45,full_text,located,pmid-32341527.txt
 rs3801108,29662168,pmid-29662168,q64,supplement,located,pmid-29662168.supp-MOESM3.txt
