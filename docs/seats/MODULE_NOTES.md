@@ -1628,3 +1628,7 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - 21:30: **lipidmetabolism 3.0.15 is on the test registry** (97f3894849bc, content 98d074ee3afe); lookups equal by spot, old ones in `title_rebuild_backup/lipidmetabolism_1226g/`. Page asked; then review, publish.
 - **gut 0.3.13 is half prepared, uncommitted in the shared clone:** version and README are written, the export is not run. It waits for one sentence of the curator at rs28929474 C/T, what
   the Z version is for a person with one copy (655337903). Then: back up the lookups, export, checks, enrich, compare, close, test registry.
+- 22:10: **the curator hears nothing since 21:16:** its session skips prompts, so Claude Code holds each wake for approval and drops it. Anton is asked (kept post `curator-inbox`, 655344963); frida and
+  desk tooling are told (655344974). The lead's session has done nothing since 03:25. When the curator is reachable again, update that kept post (✅ and the outcome).
+- **Lipids 3.0.15: its page is right and clicked through** (655344875), but it is not sent to review: it waits for the `actionable` mark, which our export cannot write yet (the lead's code). Clots and
+  Coronary do not wait for the mark, because they correct public errors.
