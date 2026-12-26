@@ -217,5 +217,17 @@
     "content_signature": "sha256:a1c76e906949614e9872149f03860d8bdf23d947b926433259a4f49488268604",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-26T02:59:16+00:00"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/statin_response@0.3.7",
+    "namespace": "just-dna-seq",
+    "name": "statin_response",
+    "version": "0.3.7",
+    "owner": "just-dna-seq",
+    "artifact_digest": "sha256:875a0f199f28ab1ccc7e1fee671d4defb1c68fd5a4e252413da9a520cfc60428",
+    "content_signature": "sha256:a1c76e906949614e9872149f03860d8bdf23d947b926433259a4f49488268604",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-26T04:26:22+00:00"
   }
 ]

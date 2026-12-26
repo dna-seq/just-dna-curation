@@ -1,5 +1,10 @@
 ## 2026-12-26
 
+- **In production (just-dna-seq), each cleared by the model-reviewer on that build: statin_response 0.3.7, sleep_rhythm_quirks 1.0.17,
+  skin_looks 0.4.11, and for the first time heart_vessels 0.1.4 and brain_ageing 0.1.3.** The digests equal the reviewed ones. The
+  release note of brain_ageing 0.1.3 leaves out Parkinson's disease; the module's description and README name it.
+- cognitive_intelligence 3.0.4 is held by the model-reviewer: the section on one memory spot says that nobody has published how much of
+  memory is inherited, and twin studies have. The sentence and the section's name change in the next version.
 - **On the test registry, rebuilt on format 0.14: statin_response 0.3.7 (875a0f199f28), cognitive_intelligence 3.0.4 (c2bf2fabdd1b),
   heart_vessels 0.1.4 (f9c447f91055), brain_ageing 0.1.3 (4e070046d408), sleep_rhythm_quirks 1.0.17 (74a0e0d1026e) and skin_looks
   0.4.11 (b23ed86a2876).** They hold the rows written below as "not built yet". What each changes is in its README. No review yet.
