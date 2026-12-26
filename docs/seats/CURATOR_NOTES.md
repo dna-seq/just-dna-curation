@@ -32,7 +32,8 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   out for their letters. **Before a lead is called missing, look up its name at Ensembl**: three of the 20 were older names.
   **A new insertion or deletion is named by GRCh38 position from the start**, never by rs number, when dbSNP holds it both ways.
 - **The study's frequency against sequenced genomes is compared in every module (2026-12-26)**: `curator-scripts/letters/` (`claims2.py` the texts,
-  `tri2.py` the letters). Faults: Coronary's rs527052 and three spots of Eyes and ears, all fixed. A gap is usually the people studied (Finns, Koreans,
+  `tri2.py` the letters). Faults: Coronary's rs527052 and three spots of Eyes and ears, all fixed. About 590 texts state no frequency
+  and are not compared. A gap is usually the people studied (Finns, Koreans,
   Japanese): look at those before calling it a fault. Open: rs58127855 in Sleep (1 % in the study, 0.1 % in Europeans, unconfirmed; its text says so).
 - **A table that prints one letter: take the other from the paper, never from the catalogue's list**, which may hold several. `check alleles` misses
   a wrong one where the 1000 Genomes has no frequency (told to the lead).

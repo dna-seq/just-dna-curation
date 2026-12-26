@@ -8,8 +8,9 @@
 - **cognitive_intelligence 3.0.6 is in production** (just-dna-seq, 9f38ba6601e2, the reviewed digest): inherited shares from twin studies for four sections.
 - **thrombophilia 3.0.10 is in production** (just-dna-seq, 0e3dd73bc89c, the reviewed digest): the right gene at rs11224340, and how common clots are.
 - eyes_ears: two corneal spots, rs249768 and rs116998555, carry the letter T where the row said A, so people with T now get a match (about 21 %
-  of chromosomes at rs249768). A third, rs544072714, is dropped: sequenced genomes do not show the version its study counted. All 7,107 spots of
-  the modules with a reference frequency were compared: no other row has either fault. Not built yet.
+  of chromosomes at rs249768). A third, rs544072714, is dropped: sequenced genomes do not show the version its study counted. The letters
+  of 6,811 single-letter rows were compared with the reference, and the frequency in the 6,516 texts that state one: no other fault was found.
+  About 590 texts state no frequency, so theirs is not compared. Not built yet.
 - coronary: ten leads of its main study that the module never held, seven insertions or deletions and three single letters, three of them seen
   again in a second study. rs527052 no longer tells people with A/A that they carry the common version: sequencing shows A/A for nearly
   everyone there. Nine more leads are left out because their letters cannot be matched to a file. Not built yet.
