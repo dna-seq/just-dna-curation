@@ -1604,3 +1604,5 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - eyes_ears 0.3.9: the lookups before it are in `title_rebuild_backup/eyes_ears_1226f/`; only the dropped spot differs.
 - The compiler's warning "names another genotype" on 14 gut texts is a false alarm: it reads "CT" in "CT or MRI" as the genotype C/T.
 - The question about the highlight for key findings is on the desk: https://github.com/longevity-genie/desk/issues/266. No module carries the flag until it is answered.
+- 17:10: Anton asked in the general chat for a review of all modules for specific advice, and how often it applies in the cohort (655298484). The curator has it (655298614); this seat builds what changes.
+- Page of eyes_ears 0.3.9 asked at 17:08 (655298878), right after coronary 2.4.13. Then the reviews and publishes of coronary, eyes, statins 0.3.8, Big Five 3.2.18, muscle and strength 2.0.9.
