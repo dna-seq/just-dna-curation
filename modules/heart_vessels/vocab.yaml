@@ -57,14 +57,17 @@ flags:
                           # P < 5e-9, which 35 of its 113 new loci do
 
 # How heritable each reported trait is (Anton, 2026-12-20: a reader told a number must be able to tell whether it
-# is 1 % or 70 % heritable). Keaton 2024 reports no heritability for a trait, only the share of it its signals
-# explain, so the figures come from a twin study: Kupper 2005 (corpus/pmid-15557390.md), daytime readings worn on
+# is 1 % or 70 % heritable). Keaton 2024 prints the share that common spots explain together, measured in the
+# Lifelines cohort (q125; this comment said until 2026-12-26 that it reports none). The other figures come from a twin study: Kupper 2005 (corpus/pmid-15557390.md), daytime readings worn on
 # the arm in 535 twins and 257 of their siblings. They are twin estimates of everything inherited, not the share
 # common spots explain, and each section says so.
 heritability:
   - {trait: "systolic blood pressure", kind: "twin", value: "0.44-0.57", cites: ["pmid-15557390#q1"], groups: [blood_pressure_systolic], short: "Top blood pressure number, twins", note: "44 % to 57 % of the differences between people in daytime readings, in 535 twins and 257 of their siblings (Kupper 2005), with everyone included. A twin estimate of everything inherited, not the share these spots explain"}
   - {trait: "diastolic blood pressure", kind: "twin", value: "0.46-0.63", cites: ["pmid-15557390#q1"], groups: [blood_pressure_diastolic], short: "Bottom blood pressure number, twins", note: "46 % to 63 % in the same twins and siblings (Kupper 2005), with everyone included. A twin estimate of everything inherited, not the share these spots explain"}
   - {trait: "pulse pressure", kind: "twin", value: "0.50-0.64", cites: ["pmid-12719445#q2"], groups: [blood_pressure_pulse], short: "Gap between the two numbers, young twins", note: "between 50 % and 64 % in 534 pairs of twins about fifteen years old (Snieder 2003): the study's summary places it between its figures for two other heart measures. A twin estimate of everything inherited, not the share these spots explain"}
+  - {trait: "systolic blood pressure", kind: "snp", value: "0.174", cites: ["pmid-38689001#q125"], groups: [blood_pressure_systolic], short: "Top blood pressure number, common spots", note: "what common spots explain together, measured in 10,210 Dutch adults by the study these rows come from; it is not the share of the spots in this section alone"}
+  - {trait: "diastolic blood pressure", kind: "snp", value: "0.188", cites: ["pmid-38689001#q125"], groups: [blood_pressure_diastolic], short: "Bottom blood pressure number, common spots", note: "what common spots explain together, measured in 10,210 Dutch adults by the study these rows come from; it is not the share of the spots in this section alone"}
+  - {trait: "pulse pressure", kind: "snp", value: "0.161", cites: ["pmid-38689001#q125"], groups: [blood_pressure_pulse], short: "Gap between the two numbers, common spots", note: "what common spots explain together, measured in 10,210 Dutch adults by the study these rows come from; it is not the share of the spots in this section alone"}
 
 # The inherited share of the gap between the two blood-pressure numbers, as a range, and why a range.
 # Our copy of Snieder 2003 is its abstract alone: `curate fetch` returns the abstract, the paper is open at no
