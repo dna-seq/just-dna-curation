@@ -1,5 +1,9 @@
 ## 2026-12-26
 
+- **eyes_ears 0.3.9 is in production** (just-dna-seq, 329570eb69bd, the reviewed digest), cleared by a substitute reviewer (D32): people with a T at rs249768 or rs116998555 now get a
+  result, and rs544072714 is left out.
+- **bodybuilding 2.0.9 is in production** (just-dna-seq, 96dfb598f8aa, the reviewed digest), cleared by a substitute reviewer (D32): the ACTN3 result no longer gives a figure per copy.
+- coronary 2.4.13 is held by its substitute reviewer over rs527052 alone: the page says "cannot be told" and also "carries no copy of G". It is not released.
 - **gut_liver_teeth 0.3.12 is in production** (just-dna-seq, 1fd4bb98896c, the reviewed digest): figures from twins or families for two conditions, and how common each condition is.
 - **skin_looks 0.4.12 is in production** (just-dna-seq, b23ed86a2876, the reviewed digest): a family figure for skin colour in East Asian people, and how common each condition is.
 - **brain_ageing 0.1.4 is in production** (just-dna-seq, 4e070046d408, the reviewed digest): figures from twins or families for three conditions, and how common each condition is.

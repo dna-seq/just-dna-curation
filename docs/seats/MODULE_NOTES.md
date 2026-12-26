@@ -1536,15 +1536,15 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
 | eyes_ears 0.3.7 (6cdef3b613a4) | **public** since 15:05, cleared by the model-reviewer | nothing |
 | bones_joints_pain 0.1.8 (66e282ec4df2) | **public** since 16:43, cleared by the model-reviewer | nothing |
 | thrombophilia 3.0.10 (0e3dd73bc89c) | **public** since 16:35, cleared by the model-reviewer | nothing |
-| coronary 2.4.13 (e9e76c8673a3, content 2b1c17d6df00) | on the test registry since 16:52; its page is asked before the README-only ones, because the public 2.4.12 misleads at rs527052 | page check, review, publish (production has 2.4.12, the registry's own copy of 2.4.11) |
+| coronary 2.4.13 (e9e76c8673a3, content 2b1c17d6df00) | **held** by a substitute reviewer, over rs527052 A/A alone; everything else passed | the curator's row (asked to drop the spot, 655322285), then rebuild, README (351 spots), page, review |
 | eyes_ears 0.3.8 (6cdef3b613a4) | **public** since 16:44, cleared by the model-reviewer | nothing |
 | gut_liver_teeth 0.3.12 (1fd4bb98896c) | **public** since 17:06, cleared by the model-reviewer | nothing |
 | cognitive_intelligence 3.0.6 (9f38ba6601e2) | **public** since 16:41, cleared by the model-reviewer | nothing |
 | brain_ageing 0.1.4 (4e070046d408), skin_looks 0.4.12 (b23ed86a2876) | **public** since 17:04 and 17:05, cleared by the model-reviewer | nothing |
-| eyes_ears 0.3.9 (329570eb69bd, content 0a7038fc3a23) | on the test registry since 17:04; two letters corrected, one spot dropped; its page is asked after coronary's | page check, review, publish (production has 0.3.8) |
-| bodybuilding 2.0.9 (**96dfb598f8aa**, content ef12504adb13) | rebuilt with "no clear difference" for one C copy and republished on the test registry 16:23 | its page is asked with the new digest; review, publish (production has 2.0.7) |
-| statin_response 0.3.8 (4daaa81e800c) | on the test registry; its page is asked | page check, review of the README's new parts, publish (production has 0.3.7) |
-| big_five_personality_snps 3.2.18 (3e42c1b4b400, the public digest) | on the test registry; its page is asked | review of the README's new parts, publish (production has 3.2.17) |
+| eyes_ears 0.3.9 (329570eb69bd) | **public** since 19:41, cleared by a substitute reviewer | next version: the X-chromosome spots below |
+| bodybuilding 2.0.9 (96dfb598f8aa) | **public** since 19:42, cleared by a substitute reviewer | nothing |
+| statin_response 0.3.8 (4daaa81e800c) | on the test registry; its page is checked and right | review of the README's new parts, publish (production has 0.3.7) |
+| big_five_personality_snps 3.2.18 (3e42c1b4b400, the public digest) | on the test registry; its page is checked and right | review of the README's new parts, publish (production has 3.2.17) |
 
 **The README of bones 0.1.8 (mine):** line 1 still says 0.1.6; both heritability tables (pain in several places, and back pain as the curator settles it); "did not ask in how many
 places" is untrue, the Italian study collected a body map it has not reported; the "nearest figure there is" sentence under 0.1.7; the curator's "How common is it" table from
@@ -1608,3 +1608,13 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - Page of eyes_ears 0.3.9 asked at 17:08 (655298878), right after coronary 2.4.13. Then the reviews and publishes of coronary, eyes, statins 0.3.8, Big Five 3.2.18, muscle and strength 2.0.9.
 - 17:20: for "Worth acting on" in the report, the format has `actionability` on a variant row (fixed values, per genotype), empty in all our modules; our export does not write it, and
   just-dna-lite's main does not read it. A star-allele row (DiplotypeRow) has no such field, only `recommendation_strength` and `drug`. Said to the curator and report-ui-builder (655300367).
+- 19:45: three substitute reviewers (D32) read coronary, eyes_ears and bodybuilding while the model-reviewer was out of quota; verdicts are `cohort_pages_2100/review_seven/VERDICT_*_substitute.md` (audits folder).
+  **Statins 0.3.8 and Big Five 3.2.18 wait for the model-reviewer from 20:00**; `readme_on_page.py`'s "False" lines for statins are false alarms, read on the page.
+- coronary rs527052: the report counts copies wherever a line has an effect size and allele. An empty size takes the bar and its sentence away; "0 of 2 (G)" goes only when the allele is empty
+  too, and our export cannot do that for one genotype. Dropping the spot needs no code. Also: give the rs numbers of the seven position-named spots in the README, and say
+  that the three "seen again" spots were seen through neighbours.
+- **eyes_ears, next version (the curator's rows):** rs185413393, rs2980046, rs4827893, rs6527987 and rs7886690 are on the X chromosome and tell men "you carry two copies". Five
+  spots say "about 0 % of chromosomes": rs139498917, rs142662688, rs145217118, rs180976308, rs187977459.
+- **bodybuilding, next version:** the README's section intro says the studies are small and disagree, which does not fit ACTN3 (mine); the study table lacks the 0.84 for one copy (the curator).
+- **statin_response, next version:** the SLCO1B1 medicine rows have an empty `direction`, and just-dna-lite's list of results to confirm with a doctor needs `risk` there (655305707). A single
+  position is listed there when `actionability` is `actionable`, with its `conclusion_concise` as the step (655311509).

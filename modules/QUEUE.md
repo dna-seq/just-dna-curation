@@ -6,11 +6,11 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 
 | Priority | Module | Holder | State |
 |---|---|---|---|
-| 1 | coronary | | 2.4.12 in production (the registry's own copy of 2.4.11, misleads at rs527052); 2.4.13 corrects it, on the test registry 26 Dec, waits for its page and review |
+| 1 | coronary | | 2.4.12 in production (the registry's own copy of 2.4.11, misleads at rs527052); 2.4.13 on the test registry is held over rs527052 alone, the curator is asked to drop that spot |
 | 2 | big_five_personality_snps | | 3.2.8 in production (20 Dec; re-published by the registry up to 3.2.11); 3.2.16 on the test registry, held in review 26 Dec, the next version waits on the curator |
 | 3 | sleep_rhythm_quirks | | 1.0.17 in production (just-dna-seq, 26 Dec) |
 | 4 | skin_looks | curator | 0.4.12 in production (just-dna-seq, 26 Dec); no wrinkles section: the paper that could have reopened it reports perceived facial age (1bee3752) |
-| 5 | eyes_ears | curator | 0.3.8 in production (26 Dec), two corneal spots there name the wrong letter; 0.3.9 corrects them, on the test registry, waits for its page and review |
+| 5 | eyes_ears | curator | 0.3.9 in production, 642 spots (26 Dec); next: five air-puff spots on the X chromosome tell men that they carry two copies |
 | 6 | gut_liver_teeth | curator | 0.3.12 in production (26 Dec) |
 | 7 | bones_joints_pain | curator | 0.1.8 in production (26 Dec) |
 | 8 | heart_vessels | curator | 0.1.4 in production, its first public version (just-dna-seq, 26 Dec): blood pressure only; the other traits follow |
@@ -26,7 +26,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 18 | longevitymap | | 3.0.1 in production (just-dna-seq, 16 Dec), re-curated; reports on both genomes checked by the model-reviewer 14 Dec; open: the evidence-tier legend |
 | 19 | cognitive_intelligence | | 3.0.6 in production (26 Dec) |
 | 20 | aggression_anger_snps | | not assessed: antonkulaga/aggression_anger_snps 2.0.4 (28 variants) |
-| 21 | bodybuilding | | 2.0.6 in production, 244 variants (25 Dec; re-published by the registry as 2.0.7) |
+| 21 | bodybuilding | | 2.0.9 in production, 244 variants (26 Dec) |
 | 22 | superhuman | | not assessed: just-dna-seq/superhuman 2.4.3 |
 | 23 | smell | | not assessed: antonkulaga/smell 0.1.3 |
 | 24 | statin_response | curator | 0.3.7 in production (just-dna-seq, 26 Dec) |
