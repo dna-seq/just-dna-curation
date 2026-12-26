@@ -19,7 +19,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 11 | immune_inflammation | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 12 | metabolism_kidneys | curator | 0.1.3 in production (just-dna-seq, 26 Dec): urate and kidney stones; the other traits follow |
 | 13 | cancer_risk | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
-| 14 | lipidmetabolism | | 3.0.12 in production (25 Dec; re-published by the registry as 3.0.13); the next version waits on the curator's points |
+| 14 | lipidmetabolism | | 3.0.14 in production; 3.0.15 on the test registry (26 Dec), waits for its page and review |
 | 15 | thrombophilia | | 3.0.10 in production (26 Dec) |
 | 16 | vo2max | | 3.0.7 in production (just-dna-seq, 26 Dec), the three deletions written backwards corrected; 152 variants, weak evidence flagged |
 | 17 | risk_impulsivity_snps | | not assessed: antonkulaga/risk_impulsivity_snps 2.0.4 on the main registry (474 variants); pull, check against the shared standard, re-curate |

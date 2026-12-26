@@ -1625,3 +1625,6 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - 21:20: **the curator works again.** 127679cd7 gives specific steps in six results (gut 3, thrombophilia 2, coronary 1). Build each module once, when the curator says its rows are complete:
   thrombophilia after its five X-chromosome texts, coronary after rs527052 is dropped and lipoprotein(a) is in, gut after PNPLA3 and UGT1A1, then eyes_ears and Big Five. The model-reviewer is
   out of quota until 01:00 on 27 December. The lead is asked for `actionability` in the export (reply under 655329334).
+- 21:30: **lipidmetabolism 3.0.15 is on the test registry** (97f3894849bc, content 98d074ee3afe); lookups equal by spot, old ones in `title_rebuild_backup/lipidmetabolism_1226g/`. Page asked; then review, publish.
+- **gut 0.3.13 is half prepared, uncommitted in the shared clone:** version and README are written, the export is not run. It waits for one sentence of the curator at rs28929474 C/T, what
+  the Z version is for a person with one copy (655337903). Then: back up the lookups, export, checks, enrich, compare, close, test registry.

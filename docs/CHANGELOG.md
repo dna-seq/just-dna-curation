@@ -1,5 +1,7 @@
 ## 2026-12-26
 
+- lipidmetabolism 3.0.15 on the test registry (97f3894849bc): two lipoprotein(a) results say when relatives are worth testing, and a table says how common inherited very high
+  cholesterol is. No figure or direction changed. The public version is 3.0.14.
 - **Specific steps in six more results**: coronary's lipoprotein(a) spot now says that European heart experts advise one
   measurement for every adult, where it left the test to the doctor (EAS 2022); the two lipoprotein(a) spots in Lipids add that relatives
   are worth testing when the level is raised (NLA 2024); PNPLA3 says that the gene test is not used for care outside research yet (EASL
