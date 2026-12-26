@@ -152,3 +152,5 @@ The curator's order of work for this module, and why that order.
 - 2026-12-26, the review of 0.3.4 (the curator's holds1226/eyes.py): the air-puff re-test said as it pointed, 187 same and 26 opposite
   (pmid-32716492 now quotes the group's size and the overall agreement); the neighbouring spots of seven keratoconus regions, from
   Supplementary Data 2; vertigo's and glaucoma's case definitions.
+- 2026-12-26, the hold of 0.3.6: two section titles named in plain words, "Corneal thickness after accounting for a nearby DNA change" and
+  "Open-angle glaucoma in studies across several continents".

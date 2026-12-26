@@ -25,8 +25,8 @@ groups:   # one per trait, so the export's category names it
   glaucoma_lead: {method: gwas-lead, category: "Glaucoma (open-angle)", source: "Gharahkhani 2021, PMID 33627673, Supplementary Data 4"}
   corneal_thickness_lead: {method: gwas-lead, category: "Corneal thickness", source: "Choquet 2020, PMID 32528159, Supplementary Data 4"}
   keratoconus_lead: {method: gwas-lead, category: "Keratoconus", source: "Hardcastle 2021, PMID 33649486, Table 1"}
-  corneal_thickness_joint: {method: gwas-conditional, category: "Corneal thickness, second signals near known spots", source: "Choquet 2020, PMID 32528159, Supplementary Data 5 (conditional and joint analysis)"}
-  glaucoma_gbmi: {method: gwas-lead, category: "Glaucoma (open-angle), further loci from biobanks worldwide", source: "Lo Faro 2024, PMID 38382466, Table 1"}
+  corneal_thickness_joint: {method: gwas-conditional, category: "Corneal thickness after accounting for a nearby DNA change", source: "Choquet 2020, PMID 32528159, Supplementary Data 5 (conditional and joint analysis)"}
+  glaucoma_gbmi: {method: gwas-lead, category: "Open-angle glaucoma in studies across several continents", source: "Lo Faro 2024, PMID 38382466, Table 1"}
   otosclerosis_lead: {method: gwas-lead, category: "Otosclerosis: a stiffened ear bone that dulls hearing", source: "Ramo 2023, PMID 36653343, Table 2"}
   vertigo_lead: {method: gwas-lead, category: "Vertigo: the spinning feeling that comes from the balance organs", source: "Skuladottir 2021, PMID 34620984, Supplementary Data 1"}
   corneal_biomechanics_lead: {method: gwas-lead, category: "How the cornea responds to an air puff", source: "Simcoe 2020, PMID 32716492, Supplementary Tables S1 and S2 (independent spots), S7 and S8 (replication in EPIC-Norfolk and TwinsUK)"}
