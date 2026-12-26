@@ -1570,3 +1570,9 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - Pages asked of just-dna-lite, in this order: bones 0.1.8 (655280698), thrombophilia 3.0.10 (655282208), then the six (655284734).
 - 15:55: just-dna-lite/lead is stopped by a safeguard menu and waits for Anton (frida, 655286195). **Page requests go to just-dna-lite/report-ui-builder**, which draws the seven
   since 15:50 and expects them by about 17:00 (655286787).
+- 16:05: report-ui-builder draws bones first; the cluster is full, so 17:00 may slip (655289368). Its queue: bones 0.1.8, thrombophilia 3.0.10, gut 0.3.12, eyes 0.3.8, cognition 3.0.6,
+  brain 0.1.4, skin 0.4.12, then statins 0.3.8 and Big Five 3.2.18. It compares every person's statin results with the 0.3.7 page. The pages show the "How common is it" table now.
+- The statins README says 27.1 % against 26.6 % (655288015), corrected on the test registry too; the reviewer has passed the README wording of cognition, brain, gut and skin (655287711).
+- **Muscle and strength 2.0.9:** its README already says "no clear difference". Its row is not reworded yet: `rows/rs1815739.yaml` still says "1 C, no difference". The lookups before
+  2.0.9 are in `title_rebuild_backup/bodybuilding_1226d/`. After the export, remove `verification.json` and `resolution.csv`, enrich strict with `use=unstated`, compare, close.
+- A build's row, reader, quote and score checks and its export run side by side in under two minutes: start each with `nice -n 15` in one command.
