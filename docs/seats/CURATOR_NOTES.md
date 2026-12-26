@@ -16,8 +16,15 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   list. `stones/rows.py` and `urate/rows.py` now refuse `--write`: the rows moved past them. **A pooled paper's other-ancestry
   half is a separate look** where its own half repeats the row's figure: read the per-ancestry columns before writing that a
   later pooled paper "confirms nothing".
-- **Next:** what the module seat's builds bring back. Then gout as a diagnosis (Major 2024, PMID 39406924) if its paper can be
-  read, and the two urate leads waiting on the lead's word about letters on another build's strand.
+- **Gout (Major 2024, PMID 39406924) is not readable yet, and that is unknown, not closed** (04:25 CET): Europe PMC holds the
+  abstract alone and no PMC copy; nature.com and its static host answered 503 to every request, a file known to exist
+  included. Retry both, then the browser step, before anyone is asked.
+- **Next: mood_mind_habits, the first module in the queue with no holder** (priority 10). Its pilot is one endpoint, diagnosed
+  alcohol use disorder, from Icick 2025 (PMID 40322774, PMC12048032; scout/queue.md line 168, REQUIREMENTS.md as the plan review
+  of 649709684 left it). Write `curator` in its holder cell of modules/QUEUE.md when the first file is written, not before.
+  Heart and vessels and metabolism_kidneys both stop after their first release for the two genome reports, by their own
+  requirements, so their later traits (atrial fibrillation, heart failure; type 2 diabetes, waist-to-hip ratio, TSH) are not
+  next. What the module seat's builds bring back comes before any of it.
 - **Waiting on others:** the module seat's README lines (bones: what letter B means and the migraine line; heart and vessels:
   the heritability table, on which `check rows` and the export fail until it follows the vocabulary's 17.4, 18.8 and 16.1 %).
   The lead's export change for a genotype's own figure (654994887), then thrombophilia's rs6025 T/T (11.45) and rs1799963 A/A
