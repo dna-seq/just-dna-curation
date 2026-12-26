@@ -17,6 +17,7 @@ tier:
   cites:
   - pmid-38689001#q100
   - pmid-38689001#q2
+  - pmid-38689001#q126
 effect:
   effect_allele: T
   effect_size: -0.101
@@ -34,15 +35,18 @@ genotypes:
   phenotype: 'Pressure gap: cannot be matched'
   conclusion: >-
     At this spot in or beside the C2CD3 gene your file reads two copies of T. Blood pressure is written as two
-    numbers, and this row is about the gap between the two numbers. The study's result cannot be lined up with
-    your letters here. The two versions at this spot are T and A, which swap places when a laboratory reads the
-    other strand of the DNA, and both are common, so there is no way to tell whether the study's T is the T in
-    your file or the A. The study found one of the two versions going with a gap 0.101 millimetres of mercury
-    narrower on average, and which of them you carry cannot be said, so no result is shown for you at this spot. A
-    cuff on your arm measures the thing itself in a minute, which no DNA file can do, and weight, salt, alcohol,
-    exercise and medicines move a reading far more than any one spot. The difference here is a fraction of a
-    millimetre of mercury per copy, far smaller than the change between one reading and the next in the same
-    person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
+    numbers, and this row is about the gap between the two numbers. The study's result cannot be lined up with your
+    letters here. The two versions at this spot are T and A, which swap places when a laboratory reads the other
+    strand of the DNA, and both are common, so there is no way to tell whether the study's T is the T in your file
+    or the A. The study found one of the two versions going with a gap 0.101 millimetres of mercury narrower on
+    average, and which of them you carry cannot be said, so no result is shown for you at this spot. A cuff on your
+    arm measures the thing itself in a minute, which no DNA file can do, and weight, salt, alcohol, exercise and
+    medicines move a reading far more than any one spot. The difference here is a fraction of a millimetre of
+    mercury per copy, far smaller than the change between one reading and the next in the same person. Everyone
+    studied was of European ancestry, so the figure may read differently elsewhere. The authors did compare their
+    newly found spots, taken together, in about 145,000 Japanese people and 83,890 people of African ancestry: about
+    70 % and 66 % of them pointed the same way there, where chance alone would give about half. The paper's text
+    does not say how this one spot did.
 - genotype: A/T
   state: protective
   phenotype: 'Pressure gap: 1 copy (-0.101 mmHg/copy)'
@@ -52,25 +56,31 @@ genotypes:
     A, which swap places when a laboratory reads the other strand of the DNA. That does not matter for your own
     result: carrying one of each means you carry exactly one copy of the version the study measured, whichever
     letter it wrote for it. In a study of up to 1,028,980 people of European ancestry, each copy of T went with a
-    gap 0.101 millimetres of mercury narrower on average. T is on about 48 % of chromosomes in the study. A cuff
-    on your arm measures the thing itself in a minute, which no DNA file can do, and weight, salt, alcohol,
-    exercise and medicines move a reading far more than any one spot. The difference here is a fraction of a
-    millimetre of mercury per copy, far smaller than the change between one reading and the next in the same
-    person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
+    gap 0.101 millimetres of mercury narrower on average. T is on about 48 % of chromosomes in the study. A cuff on
+    your arm measures the thing itself in a minute, which no DNA file can do, and weight, salt, alcohol, exercise
+    and medicines move a reading far more than any one spot. The difference here is a fraction of a millimetre of
+    mercury per copy, far smaller than the change between one reading and the next in the same person. Everyone
+    studied was of European ancestry, so the figure may read differently elsewhere. The authors did compare their
+    newly found spots, taken together, in about 145,000 Japanese people and 83,890 people of African ancestry: about
+    70 % and 66 % of them pointed the same way there, where chance alone would give about half. The paper's text
+    does not say how this one spot did.
 - genotype: A/A
   state: neutral
   phenotype: 'Pressure gap: cannot be matched'
   conclusion: >-
     At this spot in or beside the C2CD3 gene your file reads two copies of A. Blood pressure is written as two
-    numbers, and this row is about the gap between the two numbers. The study's result cannot be lined up with
-    your letters here. The two versions at this spot are T and A, which swap places when a laboratory reads the
-    other strand of the DNA, and both are common, so there is no way to tell whether the study's T is the T in
-    your file or the A. The study found one of the two versions going with a gap 0.101 millimetres of mercury
-    narrower on average, and which of them you carry cannot be said, so no result is shown for you at this spot. A
-    cuff on your arm measures the thing itself in a minute, which no DNA file can do, and weight, salt, alcohol,
-    exercise and medicines move a reading far more than any one spot. The difference here is a fraction of a
-    millimetre of mercury per copy, far smaller than the change between one reading and the next in the same
-    person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
+    numbers, and this row is about the gap between the two numbers. The study's result cannot be lined up with your
+    letters here. The two versions at this spot are T and A, which swap places when a laboratory reads the other
+    strand of the DNA, and both are common, so there is no way to tell whether the study's T is the T in your file
+    or the A. The study found one of the two versions going with a gap 0.101 millimetres of mercury narrower on
+    average, and which of them you carry cannot be said, so no result is shown for you at this spot. A cuff on your
+    arm measures the thing itself in a minute, which no DNA file can do, and weight, salt, alcohol, exercise and
+    medicines move a reading far more than any one spot. The difference here is a fraction of a millimetre of
+    mercury per copy, far smaller than the change between one reading and the next in the same person. Everyone
+    studied was of European ancestry, so the figure may read differently elsewhere. The authors did compare their
+    newly found spots, taken together, in about 145,000 Japanese people and 83,890 people of African ancestry: about
+    70 % and 66 % of them pointed the same way there, where chance alone would give about half. The paper's text
+    does not say how this one spot did.
 flags:
 - token: 'strand_unconfirmed'
   cites:

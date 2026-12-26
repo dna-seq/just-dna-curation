@@ -17,6 +17,7 @@ tier:
   cites:
   - pmid-38689001#q62
   - pmid-38689001#q2
+  - pmid-38689001#q126
 effect:
   effect_allele: C
   effect_size: -0.089
@@ -38,25 +39,31 @@ genotypes:
     The two versions at this spot are C and G, which swap places when a laboratory reads the other strand of the
     DNA, and both are common, so there is no way to tell whether the study's C is the C in your file or the G. The
     study found one of the two versions going with a reading 0.089 millimetres of mercury lower on average, and
-    which of them you carry cannot be said, so no result is shown for you at this spot. A cuff on your arm
-    measures the thing itself in a minute, which no DNA file can do, and weight, salt, alcohol, exercise and
-    medicines move a reading far more than any one spot. The difference here is a fraction of a millimetre of
-    mercury per copy, far smaller than the change between one reading and the next in the same person. Everyone
-    studied was of European ancestry, so the figure may read differently elsewhere.
+    which of them you carry cannot be said, so no result is shown for you at this spot. A cuff on your arm measures
+    the thing itself in a minute, which no DNA file can do, and weight, salt, alcohol, exercise and medicines move a
+    reading far more than any one spot. The difference here is a fraction of a millimetre of mercury per copy, far
+    smaller than the change between one reading and the next in the same person. Everyone studied was of European
+    ancestry, so the figure may read differently elsewhere. The authors did compare their newly found spots, taken
+    together, in about 145,000 Japanese people and 83,890 people of African ancestry: about 70 % and 66 % of them
+    pointed the same way there, where chance alone would give about half. The paper's text does not say how this one
+    spot did.
 - genotype: C/G
   state: protective
   phenotype: 'Lower number: 1 copy (-0.089 mmHg/copy)'
   conclusion: >-
     At this spot in or beside the MIR4713HG gene your file reads one copy of C and one of G. Blood pressure is
-    written as two numbers, and this row is about the lower number. The two versions at this spot are C and G,
-    which swap places when a laboratory reads the other strand of the DNA. That does not matter for your own
-    result: carrying one of each means you carry exactly one copy of the version the study measured, whichever
-    letter it wrote for it. In a study of up to 1,028,980 people of European ancestry, each copy of C went with a
-    reading 0.089 millimetres of mercury lower on average. C is on about 45 % of chromosomes in the study. A cuff
-    on your arm measures the thing itself in a minute, which no DNA file can do, and weight, salt, alcohol,
-    exercise and medicines move a reading far more than any one spot. The difference here is a fraction of a
-    millimetre of mercury per copy, far smaller than the change between one reading and the next in the same
-    person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
+    written as two numbers, and this row is about the lower number. The two versions at this spot are C and G, which
+    swap places when a laboratory reads the other strand of the DNA. That does not matter for your own result:
+    carrying one of each means you carry exactly one copy of the version the study measured, whichever letter it
+    wrote for it. In a study of up to 1,028,980 people of European ancestry, each copy of C went with a reading
+    0.089 millimetres of mercury lower on average. C is on about 45 % of chromosomes in the study. A cuff on your
+    arm measures the thing itself in a minute, which no DNA file can do, and weight, salt, alcohol, exercise and
+    medicines move a reading far more than any one spot. The difference here is a fraction of a millimetre of
+    mercury per copy, far smaller than the change between one reading and the next in the same person. Everyone
+    studied was of European ancestry, so the figure may read differently elsewhere. The authors did compare their
+    newly found spots, taken together, in about 145,000 Japanese people and 83,890 people of African ancestry: about
+    70 % and 66 % of them pointed the same way there, where chance alone would give about half. The paper's text
+    does not say how this one spot did.
 - genotype: G/G
   state: neutral
   phenotype: 'Lower number: cannot be matched'
@@ -66,11 +73,14 @@ genotypes:
     The two versions at this spot are C and G, which swap places when a laboratory reads the other strand of the
     DNA, and both are common, so there is no way to tell whether the study's C is the C in your file or the G. The
     study found one of the two versions going with a reading 0.089 millimetres of mercury lower on average, and
-    which of them you carry cannot be said, so no result is shown for you at this spot. A cuff on your arm
-    measures the thing itself in a minute, which no DNA file can do, and weight, salt, alcohol, exercise and
-    medicines move a reading far more than any one spot. The difference here is a fraction of a millimetre of
-    mercury per copy, far smaller than the change between one reading and the next in the same person. Everyone
-    studied was of European ancestry, so the figure may read differently elsewhere.
+    which of them you carry cannot be said, so no result is shown for you at this spot. A cuff on your arm measures
+    the thing itself in a minute, which no DNA file can do, and weight, salt, alcohol, exercise and medicines move a
+    reading far more than any one spot. The difference here is a fraction of a millimetre of mercury per copy, far
+    smaller than the change between one reading and the next in the same person. Everyone studied was of European
+    ancestry, so the figure may read differently elsewhere. The authors did compare their newly found spots, taken
+    together, in about 145,000 Japanese people and 83,890 people of African ancestry: about 70 % and 66 % of them
+    pointed the same way there, where chance alone would give about half. The paper's text does not say how this one
+    spot did.
 flags:
 - token: 'strand_unconfirmed'
   cites:

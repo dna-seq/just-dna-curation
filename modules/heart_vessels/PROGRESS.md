@@ -4,6 +4,11 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **Done 2026-12-26, from the review of 0.1.2 (`curator-scripts/heart/review_0_1_2b.py`):** every text says that the paper
+  compared its newly found spots, together, in Japanese people and in people of African ancestry (pmid-38689001#q126), and
+  that its text gives no figure for a single spot. Supplementary Table 10, which may give one per spot, is not in the cache.
+  `check rows` still fails on three README lines of the heritability table, which wait for the module seat to follow the
+  vocabulary's 17.4, 18.8 and 16.1 %.
 - Blood pressure is written; atrial fibrillation and heart failure wait for the two genome reports, as the plan review asked.
 - Plan review done (649707750, 2026-12-13): the first release narrowed and the review's rules folded into REQUIREMENTS.md. Waits for its turn in the queue (one module at a time).
 

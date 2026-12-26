@@ -1,5 +1,7 @@
 ## 2026-12-26
 
+- heart_vessels, a point of the review of 0.1.2 that did not hold it: all 339 texts say that the paper compared its new spots
+  in about 145,000 Japanese people and 83,890 people of African ancestry, where 70 % and 66 % pointed the same way. Not built yet.
 - brain_ageing, three points of the review of 0.1.1 that did not hold it: all 60 stroke rows say what the separate repeat test
   found, read from that test's own column; the 15 rows on one kind of stroke say that the repeat counted stroke in general;
   the 24 epilepsy rows warn that some Finnish patients may be in both the scan and the Finnish figure. Not built yet.

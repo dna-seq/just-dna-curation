@@ -16,6 +16,7 @@ tier:
   cites:
   - pmid-38689001#q117
   - pmid-38689001#q2
+  - pmid-38689001#q126
 effect:
   effect_allele: C
   effect_size: 0.122
@@ -32,39 +33,45 @@ genotypes:
   state: risk
   phenotype: 'Pressure gap: 2 C (+0.122 mmHg/copy)'
   conclusion: >-
-    At this spot in or beside the AGMO gene you carry two copies of C. Blood pressure is written as two numbers,
-    and this row is about the gap between the two numbers. In a study of up to 1,028,980 people of European
-    ancestry, each copy of C went with a gap 0.122 millimetres of mercury wider on average. C is on about 20 % of
-    chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do,
-    and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference
-    here is a fraction of a millimetre of mercury per copy, far smaller than the change between one reading and
-    the next in the same person. Everyone studied was of European ancestry, so the figure may read differently
-    elsewhere.
+    At this spot in or beside the AGMO gene you carry two copies of C. Blood pressure is written as two numbers, and
+    this row is about the gap between the two numbers. In a study of up to 1,028,980 people of European ancestry,
+    each copy of C went with a gap 0.122 millimetres of mercury wider on average. C is on about 20 % of chromosomes
+    in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do, and weight,
+    salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference here is a
+    fraction of a millimetre of mercury per copy, far smaller than the change between one reading and the next in
+    the same person. Everyone studied was of European ancestry, so the figure may read differently elsewhere. The
+    authors did compare their newly found spots, taken together, in about 145,000 Japanese people and 83,890 people
+    of African ancestry: about 70 % and 66 % of them pointed the same way there, where chance alone would give about
+    half. The paper's text does not say how this one spot did.
 - genotype: C/T
   state: risk
   phenotype: 'Pressure gap: 1 C (+0.122 mmHg/copy)'
   conclusion: >-
     At this spot in or beside the AGMO gene you carry one copy of C and one of T. Blood pressure is written as two
-    numbers, and this row is about the gap between the two numbers. In a study of up to 1,028,980 people of
-    European ancestry, each copy of C went with a gap 0.122 millimetres of mercury wider on average. C is on about
-    20 % of chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file
-    can do, and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The
-    difference here is a fraction of a millimetre of mercury per copy, far smaller than the change between one
-    reading and the next in the same person. Everyone studied was of European ancestry, so the figure may read
-    differently elsewhere.
+    numbers, and this row is about the gap between the two numbers. In a study of up to 1,028,980 people of European
+    ancestry, each copy of C went with a gap 0.122 millimetres of mercury wider on average. C is on about 20 % of
+    chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do,
+    and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference here
+    is a fraction of a millimetre of mercury per copy, far smaller than the change between one reading and the next
+    in the same person. Everyone studied was of European ancestry, so the figure may read differently elsewhere. The
+    authors did compare their newly found spots, taken together, in about 145,000 Japanese people and 83,890 people
+    of African ancestry: about 70 % and 66 % of them pointed the same way there, where chance alone would give about
+    half. The paper's text does not say how this one spot did.
 - genotype: T/T
   state: neutral
   phenotype: 'Pressure gap: 0 C copies'
   conclusion: >-
     At this spot in or beside the AGMO gene you carry two copies of T, and none of the C version this study
-    measured. Blood pressure is written as two numbers, and this row is about the gap between the two numbers. In
-    a study of up to 1,028,980 people of European ancestry, each copy of C went with a gap 0.122 millimetres of
-    mercury wider on average. You carry none of that version, so nothing is added or taken away here. C is on
-    about 20 % of chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA
-    file can do, and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The
+    measured. Blood pressure is written as two numbers, and this row is about the gap between the two numbers. In a
+    study of up to 1,028,980 people of European ancestry, each copy of C went with a gap 0.122 millimetres of
+    mercury wider on average. You carry none of that version, so nothing is added or taken away here. C is on about
+    20 % of chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file
+    can do, and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The
     difference here is a fraction of a millimetre of mercury per copy, far smaller than the change between one
     reading and the next in the same person. Everyone studied was of European ancestry, so the figure may read
-    differently elsewhere.
+    differently elsewhere. The authors did compare their newly found spots, taken together, in about 145,000
+    Japanese people and 83,890 people of African ancestry: about 70 % and 66 % of them pointed the same way there,
+    where chance alone would give about half. The paper's text does not say how this one spot did.
 studies:
 - note: pmid-38689001
   quote: q117
