@@ -1516,3 +1516,9 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
   need the recheck. Blood fats' page came, equals its build, and is with the reviewer (655269476).
 - Thrombophilia's next version: rs11224340 names ARHGAP4 (chromosome X); the gene is ARHGAP42 (chromosome 11). The paper's table has the slip. The curator was asked.
 - `curate export` of a large module takes about two minutes: run it in the background with 580 seconds, never in the foreground.
+- 14:20: the model-reviewer stopped on its usage limit at 14:05 and restarts about 14:58 (frida, 655270367). Two substitutes of this session recheck Big Five 3.2.17 and
+  bones 0.1.7; their verdicts go to `review_seven/VERDICT_<name>_<version>.md`. **A clear kills them: no reset before both files exist.** The model-reviewer was asked to take
+  gut 0.3.11, then blood fats 3.0.14, then the two renamed sections of eyes_ears 0.3.7 (655270665). Its page is queued at just-dna-lite since 14:06.
+- Thrombophilia: the ARHGAP42 row landed (e7075d20e). Default: build it together with the "How common is it" table (roadmap RM44), which the scout does in queue order.
+  The curator does bones and statins first and hands the README tables to this seat: each goes into that module's next version, never into a build under review.
+- The kit's v0.8.17 is out; take it with the daily batch at 20:10, not while a review runs.
