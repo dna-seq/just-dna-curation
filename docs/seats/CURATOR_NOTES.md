@@ -10,9 +10,14 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   people and people of African ancestry (643d25bf5). Sleep's 93 rows naming the less common version (87063b895). Skin's 34 tanning
   headlines (15faa06bc). Scripts: `bones_review/review_0_1_4.py`, `brain_review2/review_0_1_1c.py`, `heart/review_0_1_2b.py`,
   `sleep_review/which.py`, `skin_review/tanning_heads.py`.
-- **Next, in this order:** the rest of kidney stones (the 16 known regions, the five unsupported new ones, Cao 2025; change
-  `stones/rows.py` and `urate/rows.py` first, they still write "1 T" and "2 T" headlines where the rows say "carries T"). Then
-  what the module seat's next builds bring back.
+- **Kidney stones is as far as the papers go** (a277b88ad, 04:10 CET, told in 655157917): the 16 Hao 2023 rows whose spot Cao
+  2025 also leads carry Cao 2025's East Asian half as a study and a sentence; five are tier A on it. `stones4/eas.py`. The
+  earlier note's "16 known regions, five unsupported new ones" were already written on 2026-12-25; read PROGRESS before a note's
+  list. `stones/rows.py` and `urate/rows.py` now refuse `--write`: the rows moved past them. **A pooled paper's other-ancestry
+  half is a separate look** where its own half repeats the row's figure: read the per-ancestry columns before writing that a
+  later pooled paper "confirms nothing".
+- **Next:** what the module seat's builds bring back. Then gout as a diagnosis (Major 2024, PMID 39406924) if its paper can be
+  read, and the two urate leads waiting on the lead's word about letters on another build's strand.
 - **Waiting on others:** the module seat's README lines (bones: what letter B means and the migraine line; heart and vessels:
   the heritability table, on which `check rows` and the export fail until it follows the vocabulary's 17.4, 18.8 and 16.1 %).
   The lead's export change for a genotype's own figure (654994887), then thrombophilia's rs6025 T/T (11.45) and rs1799963 A/A
