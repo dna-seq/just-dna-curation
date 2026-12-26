@@ -1,5 +1,8 @@
 ## 2026-12-26
 
+- sleep_rhythm_quirks: 93 rows on walking pace, keeping time to a beat and reaction time name their less common version, where
+  the text said that the study does not say which. 46 rows stay as they were: the two versions are near equally common, or
+  the study and the European records disagree. Not built yet.
 - heart_vessels, a point of the review of 0.1.2 that did not hold it: all 339 texts say that the paper compared its new spots
   in about 145,000 Japanese people and 83,890 people of African ancestry, where 70 % and 66 % pointed the same way. Not built yet.
 - brain_ageing, three points of the review of 0.1.1 that did not hold it: all 60 stroke rows say what the separate repeat test

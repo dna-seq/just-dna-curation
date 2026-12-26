@@ -4,6 +4,10 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- Done 2026-12-26 (curator-scripts/sleep_review/which.py): 93 rows that said "the study does not say which" version is the
+  less common one now name it, from the 1000 Genomes Europeans, where the study's own frequency for the less common
+  version lies within ten points of it and neither is above 40 %; the text says where the letter comes from. Left as
+  they were: 45 rows near one half, and rs17698630, where the study says 18 % and Europe 28 %.
 - Done 2026-12-25 (curator-scripts/sleep_review/review_1_0_12.py), the curator's two points from the review of 1.0.12
   (module seat 655028909): in 309 texts of 103 rows the text named the version that raises the trait while the headline
   counted the study's effect version; the text now speaks of the effect version ("lower odds", "a slower pace", "less
