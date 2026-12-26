@@ -123,7 +123,7 @@ comparable with each other.
 
 ## What changed in 0.1.5
 
-- **One hundred and one results now say that a repeat test did not confirm them.** They are for migraine, back pain, Dupuytren's disease, trigger
+- **Ninety-seven results now say that a repeat test did not confirm them.** They are for migraine, back pain, Dupuytren's disease, trigger
   finger and the count of health problems. The earlier texts did not say so.
 - **Forty-three spots now count their less common version.** The version counted before is on 88 % or more of chromosomes, so nearly everyone read
   that their odds were higher, or lower. Two copies of the common version is now a neutral result.
