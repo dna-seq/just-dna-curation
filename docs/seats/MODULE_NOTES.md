@@ -1618,3 +1618,5 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - **bodybuilding, next version:** the README's section intro says the studies are small and disagree, which does not fit ACTN3 (mine); the study table lacks the 0.84 for one copy (the curator).
 - **statin_response, next version:** the SLCO1B1 medicine rows have an empty `direction`, and just-dna-lite's list of results to confirm with a doctor needs `risk` there (655305707). A single
   position is listed there when `actionability` is `actionable`, with its `conclusion_concise` as the step (655311509).
+- 19:50: 14 spots on the X chromosome tell men that they carry two copies: five in eyes_ears (above), rs12388118, rs3002416, rs4898406, rs6048 and rs6632109 in thrombophilia,
+  rs151765, rs5937809, rs5985963 and rs6633421 in Big Five. The curator is asked for the rows; coronary, bones, gut and sleep already say it for men. Build thrombophilia first.
