@@ -15,10 +15,14 @@ The audit files in cohort_pages_2100/review_seven identify each exact HTML and P
 
 All eleven pages have verdicts. The module team records the seven cleared versions as public. During the quota interruption substitute reviewers tested the remaining three pages. I matched their HTML hashes and the embedded Polygon digests and [confirmed the holds](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655232729). Their browser tests are theirs. Readiness posts updated. Recheck the following when the curator changes land and the module and Lite teams supply revised pages.
 
-- [Gut 0.3.10](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655199556) first. Reproduced 196 two-copy results at 107 sites with unsupported scaling. Exclude rs11176001 from the broad study match because its displayed 0.92 estimate has a per-copy unit. Check tooth development evidence and three follow-up explanations too.
+- [Gut 0.3.10](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655199556) first. Corrected count after matching the displayed study at each site. Both rs11176001 and rs4556017 use explicit per-copy haemorrhoid estimates. The [redraw](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655260350) fixes 195 two-copy results at 106 sites. The measure still assumes a comparison with noncarriers at rs5784791. Lite has the wording request. Check tooth development evidence and three follow-up explanations too.
 - [Big Five 3.2.16](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655199546). Reconcile loneliness estimates with the larger studies. The previous secondary evidence hold is closed.
 - [Bones 0.1.6](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655205604). Confirmed all five previously missing per-copy effects in the redrawn manifest. Check the revised B explanation and back pain estimates. Migraine follow-up is separate.
 - Cognition still needs the revised title and source alignment. The README now qualifies the missing estimate.
+
+## 26 December · Redrawn reports
+
+[Statins](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655260271) retains clearance. The new page gives the fluvastatin explanation and distinguishes missing data from a result. The fourteen gene links share seven targets. Lite has the request to link each gene directly. The new bones file matches the earlier HTML byte for byte. Existing holds remain.
 
 ## 26 December · Initial source checks
 
