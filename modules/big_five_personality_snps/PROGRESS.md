@@ -236,3 +236,14 @@ Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on
 | Report section | How common | Population | Source |
 |---|---|---|---|
 | Loneliness | about 3 in 100 adults under 60 in northern Europe and 8 to 10 in eastern Europe; from age 60 about 5 and 21 | national surveys in Europe, one question on loneliness | PMID 35140066 |
+
+## For the README: a heritability figure that replaces "not yet found" (written 2026-12-26, for the module seat)
+
+`check rows` fails on this line until the README follows.
+
+| Report section | Genes overall | Who was studied | Source |
+|---|---|---|---|
+| Mood instability | about 31 % (27 to 35 %), on a scale of quick, strong shifts of mood | 5,533 twins and 1,202 brothers and sisters, three countries | PMID 20695804 |
+
+Worry stays "not yet found": a PubMed search on 2026-12-26 for twin studies of worry found one review, which gives none for worry itself (PMID 28867940).
+Wellbeing already has both its figures (PMID 25715755), so that point of the list above is closed.
