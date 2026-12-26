@@ -1,5 +1,9 @@
 ## 2026-12-26
 
+- statin_response, the hold of 0.3.5: rs12975366's one-copy and no-copy texts no longer say that every figure compares two copies
+  of T with the rest, since the trial's 1.23 compares the drug with the dummy pill among C carriers. The trial's figure for both
+  pills together is Table 4's 1.17 (1.02 to 1.35), where the text printed the dummy-pill arm's 1.35; the pooled 1.34 is no longer
+  called trouble on a statin; all three texts name the pooled study that found no clear difference. Not built yet.
 - metabolism_kidneys: 16 kidney stone rows gain the result of two East Asian collections (Biobank Japan and the China Kadoorie
   Biobank, from Cao 2025's Supplementary Data 2) as a study and as a sentence in the reader's text. Five spots are genome-wide
   significant there too and move from tier B to tier A. Not built yet.

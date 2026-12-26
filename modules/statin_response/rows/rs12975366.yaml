@@ -5,27 +5,35 @@ trait: statin_muscle
 verdict: re-tiered
 previous_tier: none
 verdict_reason: >-
-  Tier E, no guideline, no weight. **The row was rewritten twice on 2026-12-23, and the second rewrite reverses what
-  it tells a reader.** It first printed 1.81 as odds of muscle symptoms; that figure belongs to another outcome,
-  raised muscle enzyme together with stopping the statin (pmid-29020356#q3). It then printed 1.35 as odds of muscle
-  pain for two copies of T, which is a comparison between genotypes and not a statin effect. The trial also compared
-  the drug against placebo inside each genotype group, and that is the comparison a reader wants: in people with two
-  copies of T there was no clear difference, 0.87 with an interval from 0.67 to 1.12, while in people carrying at
-  least one C the drug went with more pain, 1.23 from 1.01 to 1.50 (pmid-29020356#q9). The paper says it plainly:
-  people with two copies have a higher risk of muscle pain whatever they take, and the pain a statin itself brings
-  on was seen only in the others (pmid-29020356#q7). The row now says that, and the interval for the genotype
-  comparison is Table 4's, which differs from the abstract's (pmid-29020356#q8). The one copy and no copy groups are
-  pooled in that table, so neither has an estimate of its own, and the row says so. **Rewritten a third time on
-  2026-12-25**, after the review of 0.3.4 found that the second rewrite told only the trial's side, and on the
-  maintainer's word that the confirmed muscle damage is the important finding. Two copies of T lead with the
-  expert-confirmed cases of the PREDICTION-ADR consortium, OR 1.48 against C carriers in 229 cases and 432 controls
-  (pmid-29020356#q11, q10; the abstract prints the interval's lower end as 1.05, q4), then the pooled 1.34 (q12),
-  with the one study that found no clear difference named (q13); the trial's comparison against placebo follows as
-  the finding that pulls the other way. The T/T result stays neutral: the tier is E, no guideline using the spot, and the
-  module's vocabulary keeps every tier E result neutral (neutral_tiers). The effect entry is the confirmed cases' figure for two copies against the rest,
-  written as a carrier-style comparison because every test in the paper pools one copy with none (q5). 'Two copies
-  is the common result' was wrong for Europeans: T is 0.566 in the 1000 Genomes Europeans (Ensembl record in the
-  article cache), so about 32 in 100 carry two T, 49 one of each and 19 two C.
+  Tier E, no guideline, no weight. **The row was rewritten twice on 2026-12-23, and the second rewrite reverses
+  what it tells a reader.** It first printed 1.81 as odds of muscle symptoms; that figure belongs to another
+  outcome, raised muscle enzyme together with stopping the statin (pmid-29020356#q3). It then printed 1.35 as odds
+  of muscle pain for two copies of T, which is a comparison between genotypes and not a statin effect. The trial
+  also compared the drug against placebo inside each genotype group, and that is the comparison a reader wants: in
+  people with two copies of T there was no clear difference, 0.87 with an interval from 0.67 to 1.12, while in
+  people carrying at least one C the drug went with more pain, 1.23 from 1.01 to 1.50 (pmid-29020356#q9). The
+  paper says it plainly: people with two copies have a higher risk of muscle pain whatever they take, and the pain
+  a statin itself brings on was seen only in the others (pmid-29020356#q7). The row now says that, and the
+  interval for the genotype comparison is Table 4's, which differs from the abstract's (pmid-29020356#q8). The one
+  copy and no copy groups are pooled in that table, so neither has an estimate of its own, and the row says so.
+  **Rewritten a third time on 2026-12-25**, after the review of 0.3.4 found that the second rewrite told only the
+  trial's side, and on the maintainer's word that the confirmed muscle damage is the important finding. Two copies
+  of T lead with the expert-confirmed cases of the PREDICTION-ADR consortium, OR 1.48 against C carriers in 229
+  cases and 432 controls (pmid-29020356#q11, q10; the abstract prints the interval's lower end as 1.05, q4), then
+  the pooled 1.34 (q12), with the one study that found no clear difference named (q13); the trial's comparison
+  against placebo follows as the finding that pulls the other way. The T/T result stays neutral: the tier is E, no
+  guideline using the spot, and the module's vocabulary keeps every tier E result neutral (neutral_tiers). The
+  effect entry is the confirmed cases' figure for two copies against the rest, written as a carrier-style
+  comparison because every test in the paper pools one copy with none (q5). 'Two copies is the common result' was
+  wrong for Europeans: T is 0.566 in the 1000 Genomes Europeans (Ensembl record in the article cache), so about 32
+  in 100 carry two T, 49 one of each and 19 two C. **Corrected 2026-12-26**, on the review that held 0.3.5. The
+  1.35 of Table 4 comes from the model that also holds the genotype's interaction with the drug, so it describes
+  the placebo arm and not 'whichever pill'; the figure for both arms together is the main effects model's 1.17,
+  1.02 to 1.35 (pmid-29020356#q8), and the text and the study line now carry that one. The pooled 1.34 includes
+  the trial's placebo half and is no longer called trouble on a statin. The one-copy and no-copy texts no longer
+  say that every figure compares two copies of T with the rest: the trial's 1.23 compares the drug with placebo
+  among C carriers (pmid-29020356#q9). They now also name the pooled study that found no clear difference
+  (pmid-29020356#q13).
 tier:
   value: E
   cites:
@@ -49,48 +57,52 @@ genotypes:
   state: neutral
   phenotype: 'Statin muscle damage: 2 T (1.48×)'
   conclusion: >-
-    You carry two copies of the T version at rs12975366, in LILRB5, a gene that works in immune cells. About
-    one in three people of European ancestry do. In people whose muscle damage from a statin was confirmed by
-    doctors, 229 of them compared with 432 statin users without it, two copies of T went with 1.48 times the
-    odds of that damage, against people who carry a C; the range runs from 1.02 to 2.10. With all four of the
-    paper's studies pooled, two copies went with 1.34 times the odds of muscle trouble on a statin or of not
-    tolerating one, with a range from 1.16 to 1.54; one of the four found no clear difference. One finding
-    pulls the other way. In a large trial, people with two copies who were given rosuvastatin reported muscle
-    pain about as often as those given a dummy pill, 0.87 times as often with a range from 0.67 to 1.12. They
-    reported more muscle pain than other people whichever pill they took, 1.35 times the odds. So it is not
-    settled how much of the extra muscle trouble the statin itself causes. This is a research finding: no
-    prescribing guideline uses this spot. Do not stop or change a statin on this result alone; muscle pain or
+    You carry two copies of the T version at rs12975366, in LILRB5, a gene that works in immune cells. About one
+    in three people of European ancestry do. In people whose muscle damage from a statin was confirmed by doctors,
+    229 of them compared with 432 statin users without it, two copies of T went with 1.48 times the odds of that
+    damage, against people who carry a C; the range runs from 1.02 to 2.10. With all four of the paper's studies
+    pooled, two copies went with 1.34 times the odds of muscle trouble or of not tolerating a statin, with a range
+    from 1.16 to 1.54. Three of the four were of people on a statin; the fourth was a trial in which half took a
+    dummy pill, and one of the four found no clear difference. One finding pulls the other way. In a large trial,
+    people with two copies who were given rosuvastatin reported muscle pain about as often as those given a dummy
+    pill, 0.87 times as often with a range from 0.67 to 1.12. With both pills counted together, they reported
+    muscle pain more often than other people in the trial, 1.17 times the odds with a range from 1.02 to 1.35. So
+    it is not settled how much of the extra muscle trouble the statin itself causes. This is a research finding:
+    no prescribing guideline uses this spot. Do not stop or change a statin on this result alone; muscle pain or
     weakness on a statin is worth telling a doctor about.
 - genotype: C/T
   state: neutral
   phenotype: 'Statin muscle trouble: 1 T, uncertain'
   conclusion: >-
-    You carry one copy of the T version at rs12975366, in LILRB5, and one copy of C. This is the commonest
-    result: about half of people of European ancestry have it. In people whose muscle damage from a statin was
-    confirmed by doctors, it was the people with two copies of T who had higher odds of it, 1.48 times,
-    against people who carry a C as you do; all four of the paper's studies pooled gave 1.34 times. So on
-    those findings your result is the lower-odds one. One finding pulls the other way. In a large trial, the
-    muscle pain that the statin itself brought on was seen in people who carry a C: those given rosuvastatin
-    reported it 1.23 times as often as those given a dummy pill, with a range from 1.01 to 1.50, which only
-    just clears no difference at all. Every one of these figures compares two copies of T with everyone else,
-    so one copy and no copy of T were not told apart, and no estimate exists for one copy on its own. This is
-    a research finding: no prescribing guideline uses this spot. Do not stop or change a statin on this result
-    alone; muscle pain or weakness on a statin is worth telling a doctor about.
+    You carry one copy of the T version at rs12975366, in LILRB5, and one copy of C. This is the commonest result:
+    about half of people of European ancestry have it. In people whose muscle damage from a statin was confirmed
+    by doctors, it was the people with two copies of T who had higher odds of it, 1.48 times, against people who
+    carry a C as you do; all four of the paper's studies pooled gave 1.34 times for muscle trouble or not
+    tolerating a statin. One of the four was a trial in which half took a dummy pill, and one of the four found no
+    clear difference. So on those findings your result is the lower-odds one. One finding pulls the other way. In
+    a large trial, the muscle pain that the statin itself brought on was seen in people who carry a C: those given
+    rosuvastatin reported it 1.23 times as often as those given a dummy pill, with a range from 1.01 to 1.50,
+    which only just clears no difference at all. The first two figures compare two copies of T with everyone else.
+    The trial's figure covers everyone with at least one C, so one copy and no copy of T were not told apart, and
+    no estimate exists for one copy on its own. This is a research finding: no prescribing guideline uses this
+    spot. Do not stop or change a statin on this result alone; muscle pain or weakness on a statin is worth
+    telling a doctor about.
 - genotype: C/C
   state: neutral
   phenotype: 'Statin muscle trouble: 0 T, uncertain'
   conclusion: >-
-    You carry two copies of the C version at rs12975366, in LILRB5, and no copy of T, as about one in five
-    people of European ancestry do. In people whose muscle damage from a statin was confirmed by doctors, it
-    was the people with two copies of T who had higher odds of it, 1.48 times, against people who carry a C as
-    you do; all four of the paper's studies pooled gave 1.34 times. So on those findings your result is the
-    lower-odds one. One finding pulls the other way. In a large trial, the muscle pain that the statin itself
-    brought on was seen in people who carry a C: those given rosuvastatin reported it 1.23 times as often as
-    those given a dummy pill, with a range from 1.01 to 1.50, which only just clears no difference at all.
-    Every one of these figures compares two copies of T with everyone else, so no copy and one copy of T were
-    not told apart, and no estimate exists for your result on its own. This is a research finding: no
-    prescribing guideline uses this spot. Do not stop or change a statin on this result alone; muscle pain or
-    weakness on a statin is worth telling a doctor about.
+    You carry two copies of the C version at rs12975366, in LILRB5, and no copy of T, as about one in five people
+    of European ancestry do. In people whose muscle damage from a statin was confirmed by doctors, it was the
+    people with two copies of T who had higher odds of it, 1.48 times, against people who carry a C as you do; all
+    four of the paper's studies pooled gave 1.34 times for muscle trouble or not tolerating a statin. One of the
+    four was a trial in which half took a dummy pill, and one of the four found no clear difference. So on those
+    findings your result is the lower-odds one. One finding pulls the other way. In a large trial, the muscle pain
+    that the statin itself brought on was seen in people who carry a C: those given rosuvastatin reported it 1.23
+    times as often as those given a dummy pill, with a range from 1.01 to 1.50, which only just clears no
+    difference at all. The first two figures compare two copies of T with everyone else. The trial's figure covers
+    everyone with at least one C, so no copy and one copy of T were not told apart, and no estimate exists for
+    your result on its own. This is a research finding: no prescribing guideline uses this spot. Do not stop or
+    change a statin on this result alone; muscle pain or weakness on a statin is worth telling a doctor about.
 studies:
 - note: pmid-29020356
   quote: q11
@@ -122,7 +134,8 @@ studies:
   role: other
   trait: statin_muscle
   population: >-
-    the paper's four studies pooled: two cohorts of statin users, the confirmed cases and the trial
+    the paper's four studies pooled: two cohorts of statin users, the confirmed cases and the trial, half of whose
+    people took a dummy pill
   ancestry:
   - EUR
   study_design: meta_analysis
@@ -135,8 +148,8 @@ studies:
   effect_size: 1.34
   effect_measure: OR
   effect_unit: >-
-    odds of muscle trouble on a statin or of not tolerating one, for two copies of T against everyone else, 95 per
-    cent confidence interval 1.16 to 1.54
+    odds of muscle trouble or of not tolerating a statin, for two copies of T against everyone else, 95 per cent
+    confidence interval 1.16 to 1.54
 - note: pmid-29020356
   quote: q9
   role: anchor
@@ -188,18 +201,18 @@ studies:
   ancestry:
   - EUR
   study_design: rct
-  analysis_note: "Table 4's adjusted model, which accounts for which arm of the trial a person was in and for the last muscle enzyme reading; the abstract prints the same figure with a different interval, and this row follows the table"
+  analysis_note: "Table 4's main effects model, both arms of the trial together; the adjusted model, which also holds the genotype's interaction with the drug, gives 1.35 (1.07 to 1.71), a figure for the dummy-pill arm"
   statistical_test: >-
-    Compared allowing for which arm of the trial a person was in and for the last muscle enzyme reading; the
-    abstract prints the same figure with a different interval, and this row follows the results table
+    Two copies of T compared with everyone else, with the people given rosuvastatin and those given the dummy pill
+    counted together
   stat_significance: significant
   curator: claude-opus-5
   effect_allele: T
-  effect_size: 1.35
+  effect_size: 1.17
   effect_measure: OR
   effect_unit: >-
-    odds of muscle pain for two copies of T against everyone else, whatever they were taking, 95 per cent confidence
-    interval 1.07 to 1.71
+    odds of muscle pain for two copies of T against everyone else, both pills counted together, 95 per cent
+    confidence interval 1.02 to 1.35
 - note: pmid-29020356
   quote: q6
   role: other

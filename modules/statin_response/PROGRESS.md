@@ -134,3 +134,6 @@ The curator's order of work for this module, and why that order.
   neutral: the vocabulary's neutral_tiers keeps every tier E result neutral, and `check rows` refuses a risk mark there. The
   one-copy and no-copy texts give both sides too. "Two copies is the common result" was wrong for Europeans (T 0.566). The
   two APOE rows drop an unsourced clause; rs2231142 T/T's headline gives the figure.
+- 2026-12-26, the hold of 0.3.5 (the curator's statin_fix1226/fix.py): rs12975366 again. The trial's figure for both arms is
+  Table 4's main effects 1.17, the 1.35 being the placebo arm's; the pooled 1.34 includes the trial's placebo half; the C/T and
+  C/C texts say which figure compares what, and name the pooled study with no clear difference.
