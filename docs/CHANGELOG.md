@@ -1,5 +1,10 @@
 ## 2026-12-26
 
+- **Specific steps in six more results**: coronary's lipoprotein(a) spot now says that European heart experts advise one
+  measurement for every adult, where it left the test to the doctor (EAS 2022); the two lipoprotein(a) spots in Lipids add that relatives
+  are worth testing when the level is raised (NLA 2024); PNPLA3 says that the gene test is not used for care outside research yet (EASL
+  2024); the UGT1A1 marker says that a proper test is offered before irinotecan and that the marker cannot replace it (UK 2026); TCF4 says
+  what a surgeon checks before cataract surgery in Fuchs dystrophy (review 2022). Five corpus notes. Not built yet.
 - **Specific steps from guidelines in six results** (Anton's request for advice beyond "live healthy", scout's table
   `scout/leads/guideline-steps.tsv`): HFE C282Y with two copies names the two iron blood tests that diagnose haemochromatosis, says that
   early treatment prevents its harm and that relatives can be tested (EASL 2022); H63D no longer reads as a cause of haemochromatosis,
