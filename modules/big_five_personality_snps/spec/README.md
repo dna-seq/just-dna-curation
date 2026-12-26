@@ -225,8 +225,7 @@ of the trait association and the evidence tier. Summing tiny, correlated, partly
 number would read as a personality score it is not. An aggregate, where a reader wants one, comes from a published,
 validated polygenic score (`pgs.csv`), computed by the consumer.
 
-The 24 variants still as 2.1.2 wrote them lose 2.1.2's hand-set weights too (72 genotype lines): no line of this
-module carries a weight.
+No line of this module carries a weight.
 
 ## Reading the rows
 
@@ -242,12 +241,11 @@ module carries a weight.
 
 ## Quotes, and what checked them
 
-Of 2,225 verbatim quotes, 2,180 are lines of a supplementary table (the anchor's 1,258; Nagel 2018's two papers
-719; Luciano 2018 172; Baselmans 2019 73), 2 are main-text sentences and 43 could not be located (`unchecked`).
-`curate check quotes` located each in the cached article or named supplement (`../quote_sources.csv`). The
-enricher's literature pass (strict, full text) reads main text only: it found the 2 main-text quotes and none of the
-supplement lines, which its `verification.json` records as 1,849 findings. That is the reach of the pass, not 1,849
-wrong quotes.
+Of the module's 2,297 study lines, 2,291 carry a verbatim quote and 6 have none, because no line of the study's own text
+could be tied to them. 2,273 of the quotes are lines of a supplementary table, and the others are in the article's main text.
+`curate check quotes` located them in the cached article or named supplement (`../quote_sources.csv`). The
+enricher's literature pass reads main text only, so it reports the supplement lines as not found. That is the reach of
+the pass, not a fault of the quotes.
 
 The anchor (Schwaba 2026) is licensed CC BY-NC-ND: its 1,258 quoted table lines are publisher text in this module,
 which declares CC-BY-4.0. The module owner keeps CC-BY-4.0 with these quotes (2026-12-13,

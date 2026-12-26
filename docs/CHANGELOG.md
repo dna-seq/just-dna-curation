@@ -1,5 +1,10 @@
 ## 2026-12-26
 
+- big_five_personality_snps 3.2.16 and gut_liver_teeth 0.3.10 are held by substitute reviewers. Big Five gives 14 to 27 % as the share of
+  loneliness that common spots explain, from one early small study, where the two large ones find 4.2 to 8.1 %; the public version has
+  the same figure. In gut, the page doubles figures whose study does not say that they are per copy; one twin figure and three
+  repeat tests are left out. READMEs: IBS no longer "genes explain little of it", the kind of gullet cancer is named, Big Five's counts of quotes are
+  today's. Not built yet.
 - dog_traits states its species (NCBI taxon 9615) and is titled "Dog traits"; it has a README. Rehearsed on the newest dog assembly,
   ROS_Cfam_1.0: all ten changes carried over with their letters checked, two of them with reference and variant swapped, and the strict
   compile passes. Not switched over yet, because `check alleles` and `check indels` read the rows on the published assembly

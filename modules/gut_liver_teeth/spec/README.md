@@ -51,12 +51,12 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 - **Irritable bowel syndrome (IBS):** a long-lasting bowel complaint, belly pain with diarrhoea, constipation or both, with no
   visible damage. The study compared 53,400 people with IBS, by symptom questionnaire, their own report of a diagnosis or
   health records, with 433,201 without.
-  Its causes are not well understood, and genes explain little of it.
+  Its causes are not well understood, and twin studies disagree on how much genes matter.
 
 **Gullet**
 
 - **Barrett's oesophagus or gullet cancer:** in Barrett's oesophagus the lining of the lower gullet changes after years of acid reflux. The study took
-  11,208 people with it together with 5,582 people who had gullet cancer, and compared them with 32,476 people who had neither. So every figure here is for having either
+  11,208 people with it together with 5,582 people who had one type of gullet cancer (adenocarcinoma), and compared them with 32,476 people who had neither. So every figure here is for having either
   condition, never for one of them alone. Barrett's oesophagus slightly raises the chance of gullet cancer, so doctors may
   watch it with repeat camera tests.
 - **Eosinophilic oesophagitis:** an allergic inflammation of the gullet that makes swallowing hard, often in children and
@@ -97,7 +97,7 @@ Each entry says what the trait is, what the study measured, and the main limit. 
   besides decay, such as gum disease and injury, so these spots are lower confidence and shown apart.
 - **Tooth development in children:** how far a child's teeth have formed for their age, scored on a dental X-ray in 2,793
   children aged about 10 in Rotterdam. It was measured in children only and says nothing about adult teeth. The one spot
-  was not confirmed on its own in a second group of children, only through baby-tooth counts (next entry).
+  was not confirmed on its own in a second group of children, only through baby-tooth counts.
 - **Tooth development with baby-tooth counts, lower confidence:** spots that passed the genome-wide bar only when the
   X-ray study was combined with counts of how many teeth infants had (in two other studies), so they are shown apart.
 

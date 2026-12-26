@@ -25,8 +25,7 @@ authorship:
 license: CC-BY-4.0
 weighting:
   scale: 'none: no per-variant weights; every genotype''s weight is empty. Each row shows the direction
-    of its trait association and its evidence tier (flag tier:A, B or C; none on the 24 variants kept as
-    2.1.2 wrote them).'
+    of its trait association and its evidence tier (flag tier:A, B, C or U).'
   method: 'Tier A: a lead variant of Schwaba 2026 its table marks Replicated (reported before, in partly
     shared cohorts); B: a lead it marks Novel; C: genome-wide significant in its own earlier GWAS
     (neuroticism or a related affective trait), not an anchor lead.'
