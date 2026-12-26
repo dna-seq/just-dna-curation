@@ -35,6 +35,11 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   then the steps for HFE, LPA in coronary, APOB rs5742904, lactase, PNPLA3 (held through rs2294915) and SERPINA1 Z, each cited, none invented; the
   scout also lists where a guideline says to change nothing; (2) the drug_response panels, DPYD and TPMT first; (3) "Worth acting on" at the top of the
   report, asked of report-ui-builder: it says which field it reads.
+  **State 2026-12-26 evening:** step (1) done for twelve results in 127679cd7 and e60306056 (scripts `curator-scripts/actionable/batch1.py`,
+  `batch2.py`, `batch1_lib.py`), told to Anton (655337551) and the module seat. Left on purpose: statin milligrams (the module's rule),
+  MC1R (no guideline). Still open from the scout's table: APOE before lecanemab, MYOC relatives, MITF E318K, ABCG2 and allopurinol
+  (research only). Next is (2): CYP2C19 for acid blockers and citalopram from the panels we hold, then DPYD and TPMT. The format's
+  `actionability` field exists on a variant row and nothing writes or reads it yet (module seat, 655300367).
 - **The gene a variant acts on (roadmap, 30 Dec): start here** (`curator-scripts/effector_genes/genes.py`, 2026-12-26). The osteoarthritis study scored
   8,785 genes itself on 24 lines of evidence: Supplementary Table 13 of `manual/pmid-40205036/files/41586_2025_8771_MOESM3_ESM.xlsx`, effector gene = score 3
   or more. Of 291 rows, 277 placed: our gene is the only or the clear best one in 73, one other gene in 36, several in 126 (ours among them in 59),
