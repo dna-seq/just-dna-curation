@@ -555,6 +555,8 @@ left out with its reason above.
 - 2026-12-26, the hold of 0.1.6 (the curator's holds1226/bones.py): the veterans' study named in 72 migraine texts; twin figures for back
   pain (pmid-31243863, 24733726, 23335362) and any chronic pain (pmid-36363479), read as abstracts; rs429358's C and hip fracture; the weak
   grip and hip fracture texts say that no separate group has checked them. Left: 38 spots whose second condition points the same way unsaid.
+- 2026-12-26, the hold of 0.1.7 (the curator's holds1226/bones2.py): widespread pain's twin figure, about 50 % (pmid-22823509, with 24962672 and
+  28506778), where any lasting pain's 36 % stood; back pain 26 to 35 %; commas in large numbers.
 
 ## For the README: how common is it (written 2026-12-26, for the module seat)
 
