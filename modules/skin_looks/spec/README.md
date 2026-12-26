@@ -85,6 +85,7 @@ section holds rows of more than one trait, its row names each.
 - **Three sun-patch spots count their less common version now** (rs17879961, rs117744081, rs11571833), so that the usual result no
   longer reads as "more patches" or "fewer patches".
 - The eight pigment spots that the melanoma introduction points to now say what was found for melanoma.
+- The tanning headlines say what the odds are of, for example "Lower poor-tanning odds" where they said "Tans better".
 - The introductions to red hair and hand eczema are more exact, and some study cells are in plainer words.
 - No spot was added or removed.
 

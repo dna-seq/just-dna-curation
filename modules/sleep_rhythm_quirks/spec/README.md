@@ -33,6 +33,8 @@ and makes no per-copy claim; same variants and values.
 - **Twenty-three spots now count their less common version.** The version counted before is on 88 % or more of chromosomes, so nearly everyone read,
   for example, "Slower walking: 2 A copies". The figures are the same, told from the other version, and each text says that most
   people carry two copies of the common one.
+- Ninety-three spots on walking pace, keeping time to a beat and reaction time name their less common version. Before, the text said that
+  the study does not say which it is.
 - No spot was added or removed.
 
 ## What changed in 1.0.15
