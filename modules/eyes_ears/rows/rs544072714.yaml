@@ -2,19 +2,24 @@ rsid: rs544072714
 gene: C4orf36
 group: corneal_biomechanics_lead
 trait: corneal_resistance_factor
-verdict: added
+verdict: dropped
 verdict_reason: >-
   An independently associated spot of Simcoe 2020 for corneal resistance factor, Supplementary Table 2
   (pmid-32716492#q279): the table prints C at frequency 0.915554, beta -0.120667 mmHg per copy, standard error
-  0.0135168, P 1.2e-18, in UK Biobank. Written here for the less common A, beta 0.1207. Not among the spots
+  0.0135168, P 1.2e-18, in UK Biobank. Written here for the less common T, beta 0.1207. Not among the spots
   re-tested in EPIC-Norfolk and TwinsUK (Supplementary Table 8), so its replication is unknown rather than failed:
-  tier B. No weight. Gene: the nearest one the table names, a label.
+  tier B. No weight. Gene: the nearest one the table names, a label. Corrected 2026-12-26: this row said A for T.
+  Tables 1 and 2 print one letter only, and the catalogue lists more than one other letter here; Supplementary
+  Tables 5 and 6 name T as the changed one (pmid-32716492#q920), and the Europeans of gnomAD carry T and not A
+  (db-ensembl-116#q348). Dropped the same day: the study puts the version that is not C on 8 % of chromosomes,
+  while gnomAD finds T on 0.14 %, and no other sample tested it. What the study counted here is not what a genome
+  file shows, so the result says nothing about a reader.
 tier:
   value: B
   cites:
   - pmid-32716492#q279
 effect:
-  effect_allele: A
+  effect_allele: T
   effect_size: 0.1207
   effect_measure: beta
   effect_unit: >-
@@ -25,46 +30,6 @@ effect:
   weight_scale: none
   cites:
   - pmid-32716492#q279
-genotypes:
-- genotype: A/A
-  state: neutral
-  phenotype: 'Corneal stiffness 2 A (+0.1207 mmHg/copy)'
-  conclusion: >-
-    At this spot near the C4orf36 gene you carry two copies of the A version. The cornea is the clear front of
-    your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal resistance
-    factor, called stiffness above, is how strongly it resists changing shape. In UK Biobank each copy of the
-    A version went with +0.1207 millimetres of mercury (mmHg) of corneal resistance factor — the same unit as
-    an eye pressure; in this study these readings averaged about 11. It was not among the spots re-tested in
-    the other two groups of people, so nothing is known about whether it holds up elsewhere; that is not the
-    same as its having failed. The A version is the less common one here, on about 8 % of chromosomes in the
-    study. This is an average difference between groups: it cannot tell you your own measurement and it is not
-    a diagnosis, and an eye clinic measures this directly in seconds.
-- genotype: A/C
-  state: neutral
-  phenotype: 'Corneal stiffness 1 A (+0.1207 mmHg/copy)'
-  conclusion: >-
-    At this spot near the C4orf36 gene you carry one copy of the A version and one of the C version. The
-    cornea is the clear front of your eye; a brief puff of air in an eye test flattens it and it springs back,
-    and corneal resistance factor, called stiffness above, is how strongly it resists changing shape. In UK
-    Biobank each copy of the A version went with +0.1207 millimetres of mercury (mmHg) of corneal resistance
-    factor — the same unit as an eye pressure; in this study these readings averaged about 11. It was not
-    among the spots re-tested in the other two groups of people, so nothing is known about whether it holds up
-    elsewhere; that is not the same as its having failed. The A version is the less common one here, on about
-    8 % of chromosomes in the study. This is an average difference between groups: it cannot tell you your own
-    measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
-- genotype: C/C
-  state: neutral
-  phenotype: 'Corneal stiffness: 0 A copies'
-  conclusion: >-
-    At this spot near the C4orf36 gene you carry two copies of the C version. The cornea is the clear front of
-    your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal resistance
-    factor, called stiffness above, is how strongly it resists changing shape. In UK Biobank each copy of the
-    A version went with +0.1207 millimetres of mercury (mmHg) of corneal resistance factor — the same unit as
-    an eye pressure; in this study these readings averaged about 11. It was not among the spots re-tested in
-    the other two groups of people, so nothing is known about whether it holds up elsewhere; that is not the
-    same as its having failed. The A version is the less common one here, on about 8 % of chromosomes in the
-    study. This is an average difference between groups: it cannot tell you your own measurement and it is not
-    a diagnosis, and an eye clinic measures this directly in seconds.
 studies:
 - note: pmid-32716492
   quote: q279
@@ -77,7 +42,7 @@ studies:
   p_value: 1.2e-18
   p_value_num: 1.2e-18
   stat_significance: significant
-  effect_allele: A
+  effect_allele: T
   effect_size: 0.1207
   effect_measure: beta
   effect_unit: >-

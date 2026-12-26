@@ -4,6 +4,10 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **Three corneal spots had the wrong second letter, fixed 2026-12-26** (curator-scripts/letters/). Simcoe 2020's Tables 1 and 2 print one letter
+  only; at rs249768, rs116998555 and rs544072714 the row said A where the changed letter is T (Tables 5 and 6). At rs249768 T is on 21 % of
+  chromosomes, so everyone carrying it got no match. rs544072714 is dropped: the study counts 8 %, gnomAD 0.14 %, nobody re-tested it. All 355
+  rows on this study were held against Tables 5 and 6. One more differs, rs7886690 (C there): the row's A fits the study's frequency and stays.
 - **The page review of 0.3.3 (cohort page bf60020), the curator's points, done 2026-12-25** by
   `curator-scripts/eyes_review/review_0_3_3.py`. No result, tier, letter or figure changed; 470 rows changed in their
   words. 113 analysis cells lost their method names (the joint analysis of 16 corneal thickness spots, the mixed model

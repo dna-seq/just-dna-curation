@@ -864,3 +864,13 @@ Linkage and European frequencies for ten leads of the anchor, and the sequenced 
 > [q344] rest variation/human/rs75082222?pops=1, 1000GENOMES:phase_3:EUR: AAA 0.6859, AAAA 0.3141
 
 > [q345] rest variation/human/rs527052?pops=1, gnomADg:nfe: A 0.9995, G 0.0005263
+
+## Reading 2026-12-26, record, eyes_ears
+
+European frequencies of three spots whose second letter had been written wrongly:
+
+> [q346] rest variation/human/rs249768?pops=1, gnomADg:nfe: G 0.7911, T 0.2089
+
+> [q347] rest variation/human/rs116998555?pops=1, gnomADg:nfe: C 0.9987, T 0.001264
+
+> [q348] rest variation/human/rs544072714?pops=1, gnomADg:nfe: C 0.9986, T 0.001397
