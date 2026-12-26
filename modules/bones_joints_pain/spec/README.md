@@ -1,4 +1,4 @@
-# Bones, joints and pain, version 0.1.4
+# Bones, joints and pain, version 0.1.5
 
 A module about painful joints, long-lasting back pain, migraine, a squeezed nerve at the wrist, broken bones and
 fingers that curl into the palm. Each row says which version of a DNA spot went, on average, with higher or
@@ -90,7 +90,7 @@ section per entry.
 - **Tiers.** The letter says how well a spot's link to the condition is supported, never how large its effect is. **S**: it
   doubles the odds or more, and was found again in a separate group of people; one spot here has it.
   **A**: found in a large study and found again in a separate group of people. **B**: found in one large study. Either a
-  second group of people was asked and did not confirm it, or nobody has asked one yet; the text of each result says which.
+  second group of people was asked and did not confirm it, or its results conflict, or nobody has asked one yet; the text of each result says which.
 
 ## How heritable is it
 
@@ -120,6 +120,16 @@ one person. "Not yet found" means no estimate has been published, or none has be
 The hip and knee figures come from one twin study of 992 women whose joints were read from X-rays. They are twin
 estimates of everything inherited, not the share these spots explain, and the two kinds of figure are not
 comparable with each other.
+
+## What changed in 0.1.5
+
+- **One hundred and one results now say that a repeat test did not confirm them.** They are for migraine, back pain, Dupuytren's disease, trigger
+  finger and the count of health problems. The earlier texts did not say so.
+- **Forty-three spots now count their less common version.** The version counted before is on 88 % or more of chromosomes, so nearly everyone read
+  that their odds were higher, or lower. Two copies of the common version is now a neutral result.
+- Four Dupuytren's spots say that the repeat study's table gives conflicting results, so nobody can tell from it whether the link was confirmed.
+- The osteoarthritis texts no longer call their study the largest one.
+- No spot was added or removed.
 
 ## What changed in 0.1.4
 
@@ -185,7 +195,7 @@ The first release: 765 spots in fourteen sections.
 - **Migraine replication.** The source study ran no replication of its own, so each of its 123 leads was looked
   up in a later study of more than 433,000 United States veterans whose participants did not contribute to the
   source. That study prints a p-value without an allele for most variants, so the direction could be confirmed
-  for three leads only, and those three are the module's only tier A migraine rows. Where a study line for the
+  for three leads only, and those three are the module's only tier A migraine rows. Five of the migraine rows were not tested there. Where a study line for the
   veterans study is given on another row, it says what that study found and that the direction there could not be checked.
 - **Effect alleles are not re-oriented.** The effect allele is exactly the one the source paper prints, except that a spot
   whose counted version is on 88 % or more of chromosomes counts the rarer version, with the figure turned round. The row says which, with the frequency the source
