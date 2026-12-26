@@ -5,7 +5,7 @@ fingers that curl into the palm. Each row says which version of a DNA spot went,
 lower odds of a condition among the participants of a large study, and how strong the evidence for that is.
 **Almost every effect here is small**, and nothing in this module predicts whether a person will get any of
 these conditions. The strongest osteoarthritis spot changes the odds by about a fifth. Dupuytren's disease is
-the exception: a few rare spots there more than double the odds per copy, which is still far from telling one
+the exception: two rare spots there more than double the odds per copy, which is still far from telling one
 person what will happen to them. Not a diagnosis. Weight, activity, injuries and age matter far more than any
 spot listed here.
 
@@ -66,7 +66,7 @@ section per entry.
   copy, at the immune stretch of chromosome 6.
 - **Breaking a hip:** This section is about a broken hip, the break that most often ends an older person's independence. The rows
   come from a study of 11,516 people with a broken hip and 723,838 without one, in five biobanks in Norway,
-  Sweden, the United Kingdom, Estonia and Finland. Three further spots from that study were already rows here under another condition, so the hip finding was added to those rows instead of repeating them and this section reports two
+  Sweden, the United Kingdom, Estonia and Finland. Three further spots from that study were already rows here under another condition, so the hip finding is listed among those rows' studies instead of being repeated here and this section reports two
   variants of its own. One of the two, rs4142680, could be read in only three of the five biobanks, so its own result counts
   8,401 people with a broken hip. A broken hip follows a fall, and bone strength, balance and eyesight bear on it far more
   than any spot here.
@@ -89,8 +89,10 @@ section per entry.
 
 - **Tiers.** The letter says how well a spot's link to the condition is supported, never how large its effect is. **S**: it
   doubles the odds or more, and was found again in a separate group of people; one spot here has it.
-  **A**: found in a large study and found again in a separate group of people. **B**: found in one large study. Either a
-  second group of people was asked and did not confirm it, or its results conflict, or nobody has asked one yet; the text of each result says which.
+  **A**: found in a large study and found again in a separate group of people. **B**: found in one large study, and not
+  shown to hold in a separate group of people. Where a second group was asked and did not confirm it, or its results conflict, the text
+  says so. For 69 migraine spots a later study of American veterans also found a signal. It printed no direction, so nobody can
+  tell from it whether the two agree.
 
 ## How heritable is it
 
@@ -200,7 +202,7 @@ The first release: 765 spots in fourteen sections.
   for three leads only, and those three are the module's only tier A migraine rows. Five of the migraine rows were not tested there. Where a study line for the
   veterans study is given on another row, it says what that study found and that the direction there could not be checked.
 - **Effect alleles are not re-oriented.** The effect allele is exactly the one the source paper prints, except that a spot
-  whose counted version is on 88 % or more of chromosomes counts the rarer version, with the figure turned round. The row says which, with the frequency the source
+  whose counted version is on 88 % or more of chromosomes, in the study and in European reference data alike, counts the rarer version, with the figure turned round. The row says which, with the frequency the source
   itself reports. Re-orienting by a European frequency from Ensembl would fill a value from the same source that
   later checks it.
 - **Insertions and deletions are keyed on their position, not an rs number.** Eighteen rows name the

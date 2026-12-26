@@ -12,7 +12,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 4 | skin_looks | curator | 0.4.11 in production (just-dna-seq, 26 Dec); no wrinkles section: the paper that could have reopened it reports perceived facial age (1bee3752) |
 | 5 | eyes_ears | curator | 0.3.4 in production (just-dna-seq, 26 Dec); the next version waits on the curator's points |
 | 6 | gut_liver_teeth | curator | 0.3.3 in production (19 Dec; re-published by the registry up to 0.3.6); 0.3.10 on the test registry, held in review 26 Dec, the next version waits on the curator |
-| 7 | bones_joints_pain | curator | 0.1.3 in production (25 Dec; re-published by the registry as 0.1.4); 0.1.6 on the test registry, its redrawn page next in review (26 Dec) |
+| 7 | bones_joints_pain | curator | 0.1.3 in production (25 Dec; re-published by the registry as 0.1.4); 0.1.6 on the test registry, held in review 26 Dec, the next version waits on the curator |
 | 8 | heart_vessels | curator | 0.1.4 in production, its first public version (just-dna-seq, 26 Dec): blood pressure only; the other traits follow |
 | 9 | brain_ageing | curator | 0.1.3 in production, its first public version (just-dna-seq, 26 Dec) |
 | 10 | mood_mind_habits | curator | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |

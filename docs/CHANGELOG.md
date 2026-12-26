@@ -1,5 +1,8 @@
 ## 2026-12-26
 
+- bones_joints_pain 0.1.6 is held by a substitute reviewer: the README's meaning of evidence letter B was untrue for 69 migraine spots
+  (corrected there, not built yet), and back pain is called little inherited although twin studies give 26 to 32 %. 45 report sections
+  of all modules say that no twin or family figure was found; the scout is asked to search them all.
 - big_five_personality_snps 3.2.16 and gut_liver_teeth 0.3.10 are held by substitute reviewers. Big Five gives 14 to 27 % as the share of
   loneliness that common spots explain, from one early small study, where the two large ones find 4.2 to 8.1 %; the public version has
   the same figure. In gut, the page doubles figures whose study does not say that they are per copy; one twin figure and three
