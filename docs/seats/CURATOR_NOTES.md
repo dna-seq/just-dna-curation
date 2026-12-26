@@ -23,6 +23,8 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   on the README until the module seat follows). Left out on purpose as "near" only: liver iron, tooth loss, walking speed, a listening test, hand preference,
   mood shifts, reflux. **The candidates table in the module notes missed a printed share** (stroke, PMID 11872902): read the abstract, not the table.
 - Big Five: mood instability's twin figure is in (`holds1226/mood.py`), wellbeing had both already, and no twin study of worry was found.
+- **An odds ratio of a letter's frequency is not a figure per copy** (ACTN3, 2026-12-26): in a pooled study of one gene, read the figures by genotype and
+  look for an additive model before writing "per copy". `holds1226/allelic.py` and `allelic2.py` list per-copy figures that stand on no genome-wide scan.
 - **"How common is it" is written for every module that can have it** (2026-12-26): a table in each PROGRESS.md for the module seat, a
   note per paper; `curator-scripts/holds1226/common.py`, `common2.py`, `common3.py`, `commonlib.py`. just-dna-lite reads no such table
   yet (the lead asked them). Open: raised lipoprotein(a)'s source study; napping's and red hair's counts, in the sections' own studies.
