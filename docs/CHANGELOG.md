@@ -1,5 +1,8 @@
 ## 2026-12-26
 
+- gut_liver_teeth 0.3.11 in production (1fd4bb98896c), cleared by the model-reviewer on that exact build.
+- How common each condition is, for eleven more modules: 43 sections, from 43 papers noted (ten read whole, the rest as abstracts). The
+  tables stand in each module's PROGRESS.md for its README; sections that report a measurement get none.
 - bones_joints_pain, the hold of 0.1.7: pain in several places takes the twin figure for widespread lasting pain, about 50 %, in place of
   any lasting pain's 36 %; back pain's is 26 to 35 %. big_five_personality_snps: loneliness names "two of the large studies". Not built yet.
 - bones_joints_pain 0.1.7 held by a substitute review: a nearer and higher twin figure exists for pain in several places. 0.1.8 follows.
