@@ -14,7 +14,7 @@ check finds glaucoma early whatever your DNA says.
 | Corneal thickness | 86 | A 36, B 50 | Choquet 2020 (PMID 32528159) |
 | Keratoconus | 34 | A 6, B 28 | Hardcastle 2021 (PMID 33649486) |
 | Fuchs corneal dystrophy | 12 | S 1, A 6, B 5 | Gorman 2024 (PMID 38582945) |
-| Glaucoma, further loci from biobanks worldwide | 2 | B 2 | Lo Faro 2024 (PMID 38382466) |
+| Open-angle glaucoma in studies across several continents | 2 | B 2 | Lo Faro 2024 (PMID 38382466) |
 | Otosclerosis | 27 | B 27 | Ramo 2023 (PMID 36653343) |
 | Vertigo | 6 | B 6 | Skuladottir 2021 (PMID 34620984) |
 | How the cornea responds to an air puff | 355 | A 135, B 220 | Simcoe 2020 (PMID 32716492) |
@@ -30,16 +30,16 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 - **Glaucoma (open-angle):** slow damage to the optic nerve, often with raised pressure in the eye, that narrows side vision
   without pain until late. The study combined 21 studies, 34,179 people with glaucoma and 349,321 without, of European,
   Asian and African ancestry. A regular eye pressure and optic nerve check finds it early, whatever your DNA says.
-- **Glaucoma (open-angle), further loci from biobanks worldwide:** the same disease, from a second study that pooled
-  biobanks on several continents, up to 26,848 people with glaucoma and 1,460,599 without. It found two spots the first
+- **Open-angle glaucoma in studies across several continents:** open-angle glaucoma slowly damages the nerve that carries sight from
+  the eye. These spots come from a second study, which pooled health collections on several continents, up to 26,848 people with glaucoma and 1,460,599 without. It found two spots the first
   study did not. Both held when more studies were added, but those shared the same biobanks, so neither is confirmed in a
   separate group: tier B. The paper gives each effect on its own scale, not as odds, so no figure per copy is shown. The
   RPL37A spot was seen almost only in people of African or Hispanic American ancestry and may not apply to others.
 - **Corneal thickness:** how thick the cornea, the clear front window of the eye, is; about half a millimetre. The study
   measured it in 44,039 people of several ancestries. A thin cornea is not a disease, but it goes with keratoconus and
   affects eye pressure readings.
-- **Corneal thickness, second signals near known spots:** the same trait, corneal thickness, from the same study of 44,039
-  people. Each of these 16 spots lies close to a spot listed under corneal thickness. The study first allowed for that
+- **Corneal thickness after accounting for a nearby DNA change:** corneal thickness is how thick the clear front window of the eye is.
+  These spots come from the same study of 44,039 people as the section on corneal thickness. Each of these 16 spots lies close to a spot listed under corneal thickness. The study first allowed for that
   nearby spot, then found a further link here. So each figure is the extra effect on top of its neighbour's, measured with
   the neighbour held fixed; it is not a separate effect to add to the neighbour's figure, and the spots here are not added
   up. They were found only with all the groups of people combined and not confirmed in another sample, so all are tier B.
@@ -109,11 +109,17 @@ section holds rows of more than one trait, its row names each.
 | Glaucoma (open-angle) | 17 to 81 % (family studies, range across the studies in a systematic review; no pooled figure in its abstract) | not yet found | Uncertain: studies disagree |
 | How the cornea responds to an air puff | about 77 % (twins, corneal hysteresis only; no figure was found for corneal resistance factor, so this one does not stand for both) | not yet found | High (genes overall; common spots not yet found) |
 | Corneal thickness | 68 to 95 % (twins, broad-sense) | about 43 % | Moderate |
-| Corneal thickness, second signals near known spots | 68 to 95 % (twins, broad-sense) | about 43 % | Moderate |
+| Corneal thickness after accounting for a nearby DNA change | 68 to 95 % (twins, broad-sense) | about 43 % | Moderate |
 | Vertigo: the spinning feeling that comes from the balance organs | not yet found | 12 to 23 % (0.12 in Iceland and 0.23 in the UK, the two cohorts the study estimated it in) | Low to moderate |
 | Keratoconus | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for keratoconus |
 | Fuchs corneal dystrophy | not yet found | about 43 % (very uncertain: the true share could be far lower or higher; partly one gene, TCF4) | Uncertain |
-| Glaucoma (open-angle), further loci from biobanks worldwide | 17 to 81 % (family studies, range across the studies in a systematic review; no pooled figure in its abstract) | not yet found | Uncertain: studies disagree |
+| Open-angle glaucoma in studies across several continents | 17 to 81 % (family studies, range across the studies in a systematic review; no pooled figure in its abstract) | not yet found | Uncertain: studies disagree |
+
+## What changed in 0.3.7
+
+- **Two sections have plainer names,** "Open-angle glaucoma in studies across several continents" and
+  "Corneal thickness after accounting for a nearby DNA change". Their introductions now begin with what the trait is.
+- No spot, figure or direction of a result changed.
 
 ## What changed in 0.3.6
 

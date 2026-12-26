@@ -1,5 +1,7 @@
 ## 2026-12-26
 
+- eyes_ears 0.3.7 on the test registry (6cdef3b613a4) in place of 0.3.6, which the review held for two section names a reader had to decode.
+  Both are plain now, and their introductions begin with the trait. No result changed.
 - cognitive_intelligence 3.0.5 in production (9f38ba6601e2), cleared by the model-reviewer on that exact build.
 - eyes_ears, the hold of 0.3.6: two sections have plain titles, "Corneal thickness after accounting for a nearby DNA change" and
   "Open-angle glaucoma in studies across several continents". Not built yet.

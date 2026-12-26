@@ -1499,7 +1499,7 @@ The curator's fixes landed (c16f64962, 9f15f0cca). All six were exported, enrich
 | 2 | big_five_personality_snps 3.2.17 | 3e42c1b4b400 | 3.2.11 | loneliness 4.2 to 8.1 %, six spots, the 2026 study's silence |
 | 3 | bones_joints_pain 0.1.7 | 22cb0def8229 | 0.1.4 | 72 migraine texts, two twin figures, rs429358, 15 spots |
 | 4 | gut_liver_teeth 0.3.11 | 1fd4bb98896c | 0.3.6 | 7 gallstone, 4 stool, 42 hernia spots; tooth development 43 % |
-| 5 | eyes_ears 0.3.6 | d9874449de29 | 0.3.4 | 213 air-puff spots, 7 keratoconus |
+| 5 | eyes_ears **0.3.7** (0.3.6 held for two section names) | 6cdef3b613a4 | 0.3.4 | 213 air-puff spots, 7 keratoconus |
 | 6 | lipidmetabolism 3.0.14 | bb697b43ce3a | 3.0.13 | nine turned spots |
 
 Pages asked in `#agent-chat > cohort pages`. The builder's session restarts: look the seat up before a direct message. **Next:** when a page is cleared in writing by the
@@ -1512,3 +1512,7 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
 - The statins page `statin-0.3.7-main-a7e92942.html` is right: the 14 links land on their own gene, and the reviewer closed both points.
 - 13:50: the pages of the first five came and equal their builds (headlines and texts of every person, by script; 390 px fits). The model-reviewer took all five
   (655267923) and writes one verdict each in `review_seven/`. Blood fats' page is still being drawn. Desk 224 and 251 are withdrawn, both long settled.
+- 14:05: eyes_ears 0.3.7 built on the curator's b094f861c, page asked. The model-reviewer passed all results of 0.3.6, so only the two names and introductions
+  need the recheck. Blood fats' page came, equals its build, and is with the reviewer (655269476).
+- Thrombophilia's next version: rs11224340 names ARHGAP4 (chromosome X); the gene is ARHGAP42 (chromosome 11). The paper's table has the slip. The curator was asked.
+- `curate export` of a large module takes about two minutes: run it in the background with 580 seconds, never in the foreground.
