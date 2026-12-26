@@ -1,4 +1,4 @@
-# Big Five Personality SNPs, version 3.2.14
+# Big Five Personality SNPs, version 3.2.15
 
 Common DNA variants associated with the five broad personality traits (extraversion, agreeableness,
 conscientiousness, neuroticism, openness to experience). Each row says whether a person's version of a spot was
@@ -54,7 +54,7 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Neuroticism | about 41 % (twins, one study using a standard personality questionnaire) | 9 to 15 % (as cited by Nagel 2018) | Low to moderate |
+| Neuroticism | about 41 % (twins, one study using a standard personality questionnaire) | about 8.3 % (the 2026 study; older, smaller studies gave 9 to 15 %) | Low to moderate |
 | Worry | not yet found | not yet found | Unknown: no figure for worry alone; common variants explain 8-12% across all neuroticism items, worry among them |
 | Mood instability | not yet found | about 9 % (UK Biobank) | Low |
 | Wellbeing | about 36 % (twins and families, several studies pooled; most likely between 34 and 38 %) | 5 to 10 % (from genotyped unrelated people, as cited by Bartels 2015) | Low to moderate |
@@ -63,6 +63,16 @@ section holds rows of more than one trait, its row names each.
 | Conscientiousness | about 44 % (twins, one study using a standard personality questionnaire) | about 7.1 % (the 2026 study) | Low to moderate |
 | Openness | about 61 % (twins, one study using a standard personality questionnaire) | about 7.4 % (the 2026 study) | Moderate |
 | Agreeableness | about 41 % (twins, one study using a standard personality questionnaire) | about 4.8 % (the 2026 study) | Low to moderate |
+
+## What changed in 3.2.15
+
+- **Fourteen neuroticism results now say that one of their studies disagrees.** The table of Hill 2020 points the opposite way to the main
+  study there, and it may name the two versions the other way round. Its lines no longer count as agreeing. The results keep the main
+  study's direction.
+- At rs74338595 one study line no longer names a version, because its paper does not say which one it counted.
+- Four extraversion study lines say more carefully what the added groups showed.
+- The share of neuroticism that common spots explain comes from the 2026 study now, as for the other four traits.
+- No spot was added or removed.
 
 ## What changed in 3.2.14
 
