@@ -26,9 +26,9 @@ the lower, 31 for the gap between them.
   of one millimetre. Each conclusion says that a cuff measures the thing itself in a minute, and that weight,
   salt, alcohol, exercise and medicines move a reading far more.
 - **Heritability comes from a twin study**, Kupper 2005 (corpus/pmid-15557390.md): 44 % to 57 % for the upper
-  number and 46 % to 63 % for the lower, in 535 twins and 257 of their siblings. Keaton 2024 reports only the
-  share of common-variant heritability its signals explain, which is not a figure a reader can use. The gap
-  between the two numbers has no estimate of its own, and the vocabulary says so.
+  number and 46 % to 63 % for the lower, in 535 twins and 257 of their siblings. Keaton 2024 also prints the
+  share common spots explain together, 17.4 %, 18.8 % and 16.1 % in the Lifelines cohort (pmid-38689001#q125): this
+  line said until 2026-12-26 that it printed none. The gap between the two numbers has a twin range from Snieder 2003.
 - **Genotype states are kept, against draft Decision 4.** The draft said every genotype state should be `neutral`.
   Anton asked on 2026-12-13 for a risk-to-protection picture in the report, which needs a state, so a copy of an
   allele that raises a reading is `risk` and one that lowers it is `protective`, while no weight is computed. The
