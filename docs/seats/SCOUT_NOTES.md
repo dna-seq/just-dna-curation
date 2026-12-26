@@ -358,3 +358,6 @@ mood_mind_habits:
   A lifetime share and a share who have it now are never mixed; the two old twin papers are closed, the site answers with a bot check.
 - 2026-12-26, specific steps per result (Anton, 655298484; the curator leads and has the texts and the cohort): `scout/leads/guideline-steps.tsv`,
   built by `steps.py` in scout-tools/common, which refuses a quote not in its paper. Open: the 2025 ESC/EAS lipid update is unread.
+- 2026-12-27, drug genes for the curator's next step: seven lines added to `scout/leads/guideline-steps.tsv` (DPYD, TPMT with NUDT15, testing before
+  clopidogrel). Use CPIC's 2025 thiopurine update (PMID 41618934), not 2018; the US fluorouracil and capecitabine labels now ask for a DPYD test.
+  Sweep of 27 December: nothing. Next sweep from 2026/12/26, `rm14/sweep.py` then `rm14/diff.py`. Kit pin is v0.8.19; v0.8.20 waits for the evening batch.
