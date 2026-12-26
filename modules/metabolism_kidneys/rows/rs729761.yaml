@@ -18,8 +18,15 @@ verdict_reason: >-
   not say in words (pmid-37980427#q18): odds ratio 1.09 (1.05–1.14), probability 3e-05 (Supplementary Data 5,
   pmid-37980427#q66). Tier A: that passes the paper's own threshold for 28 tests, 0.05/28 = 1.79e-3, in the same
   direction (pmid-37980427#q17); the paper states that threshold for its Japanese lookup and none for Michigan, so
-  applying it here is the curator's reading. No weight. Gene: VEGFA, the nearby protein-coding gene as the table
-  names it, a label and never a claim about cause.
+  applying it here is the curator's reading. Cao 2025, a later scan that pools this scan's own data with Biobank
+  Japan and the China Kadoorie Biobank, has this same variant as a region's lead (Supplementary Data 2,
+  pmid-40216741#q61, its header pmid-40216741#q35 and pmid-40216741#q36). Its European half is this scan's data
+  and repeats the figure above (pmid-40216741#q3). Its East Asian half is a meta-analysis of the two East Asian
+  collections alone, 13,746 cases and 241,425 controls, people in neither UK Biobank nor FinnGen, and holds only
+  variants present in both collections (pmid-40216741#q4, pmid-40216741#q51, pmid-40216741#q52): T against G at
+  frequency 0.1001, odds ratio 1.07 (1.03–1.12), probability 1.63e-03. Ensembl gives T at 0.132 in 1000 Genomes
+  East Asians. The tier does not rest on it: it points the same way and is not genome-wide significant. No weight.
+  Gene: VEGFA, the nearby protein-coding gene as the table names it, a label and never a claim about cause.
 tier:
   value: A
   cites:
@@ -53,10 +60,12 @@ genotypes:
     higher odds. The study does not state how two copies compare with one. T is on about 30 % of chromosomes in
     the study. The same spot was then looked up in about 50,000 patients of a hospital system in Michigan, in the
     United States, and the result held there: 1.09 times the odds. A Japanese study found a signal in the same
-    stretch of DNA, at a different spot. Everyone in the pooled study was of European ancestry, so the figure may
-    read differently elsewhere. This is an average difference between large groups: it does not say whether you
-    will get a stone. Things outside DNA matter too; the authors name dehydration, a salty diet and obesity. This
-    is not a diagnosis.
+    stretch of DNA, at a different spot. Everyone in the pooled study was of European ancestry. A later study
+    looked at the same spot in two East Asian collections, Biobank Japan and the China Kadoorie Biobank: 13,746
+    people with a stone, set against about 240,000 without. The result pointed the same way there (1.07 times the
+    odds), but not strongly enough to confirm it. This is an average difference between large groups: it does not
+    say whether you will get a stone. Things outside DNA matter too; the authors name dehydration, a salty diet
+    and obesity. This is not a diagnosis.
 - genotype: G/T
   state: neutral
   phenotype: 'Kidney stones: carries T (1.08× odds)'
@@ -70,10 +79,12 @@ genotypes:
     % higher odds. The study does not state how two copies compare with one. T is on about 30 % of chromosomes in
     the study. The same spot was then looked up in about 50,000 patients of a hospital system in Michigan, in the
     United States, and the result held there: 1.09 times the odds. A Japanese study found a signal in the same
-    stretch of DNA, at a different spot. Everyone in the pooled study was of European ancestry, so the figure may
-    read differently elsewhere. This is an average difference between large groups: it does not say whether you
-    will get a stone. Things outside DNA matter too; the authors name dehydration, a salty diet and obesity. This
-    is not a diagnosis.
+    stretch of DNA, at a different spot. Everyone in the pooled study was of European ancestry. A later study
+    looked at the same spot in two East Asian collections, Biobank Japan and the China Kadoorie Biobank: 13,746
+    people with a stone, set against about 240,000 without. The result pointed the same way there (1.07 times the
+    odds), but not strongly enough to confirm it. This is an average difference between large groups: it does not
+    say whether you will get a stone. Things outside DNA matter too; the authors name dehydration, a salty diet
+    and obesity. This is not a diagnosis.
 - genotype: G/G
   state: neutral
   phenotype: 'Kidney stones: 0 T copies'
@@ -88,9 +99,12 @@ genotypes:
     one. T is on about 30 % of chromosomes in the study, and you carry none of it. The same spot was then looked
     up in about 50,000 patients of a hospital system in Michigan, in the United States, and the result held there:
     1.09 times the odds. A Japanese study found a signal in the same stretch of DNA, at a different spot. Everyone
-    in the pooled study was of European ancestry, so the figure may read differently elsewhere. This is an average
-    difference between large groups: it does not say whether you will get a stone. Things outside DNA matter too;
-    the authors name dehydration, a salty diet and obesity. This is not a diagnosis.
+    in the pooled study was of European ancestry. A later study looked at the same spot in two East Asian
+    collections, Biobank Japan and the China Kadoorie Biobank: 13,746 people with a stone, set against about
+    240,000 without. The result pointed the same way there (1.07 times the odds), but not strongly enough to
+    confirm it. This is an average difference between large groups: it does not say whether you will get a stone.
+    Things outside DNA matter too; the authors name dehydration, a salty diet and obesity. This is not a
+    diagnosis.
 studies:
 - note: pmid-37980427
   quote: q35
@@ -144,4 +158,30 @@ studies:
   analysis_note: "a lookup of the lead in the Michigan Genomics Initiative's published results, as the paper's Supplementary Data 5 prints it; the paper says the direction agrees and does not print the allele the Michigan figure is for; 0.05/28 = 1.79e-3 is the paper's threshold for a lookup"
   statistical_test: >-
     The same spot looked up in the published results of a separate group of hospital patients
+  curator: claude-fable-5-2
+- note: pmid-40216741
+  quote: q61
+  role: other
+  trait: kidney_stones
+  population: >-
+    13,746 people with a stone of the kidney or ureter on record and 241,425 people without one, from Biobank
+    Japan and the China Kadoorie Biobank, of East Asian ancestry
+  ancestry:
+  - EAS
+  study_design: gwas_meta_analysis
+  p_value: '1.63e-03'
+  p_value_num: 1.63e-03
+  stat_significance: suggestive
+  sample_size: 255171
+  sample_unit: individuals
+  n_cases: 13746
+  effect_allele: T
+  effect_size: 1.07
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio for the T version against G; the dosage model is not stated
+  ci: 1.03–1.12
+  analysis_note: "the East Asian half of Cao 2025's Supplementary Data 2: a fixed-effect inverse-variance-weighted meta-analysis (METAL, genomic control) of Biobank Japan and the China Kadoorie Biobank; the sample size is that analysis's whole, not this variant's own"
+  statistical_test: >-
+    Results from two East Asian collections of people pooled, each weighted by how precise its own estimate was
   curator: claude-fable-5-2

@@ -655,7 +655,7 @@ rs830627,sleep_rhythm_quirks,no,,yes,added,B
 rs833061,bones_joints_pain,no,,yes,added,B
 rs836968,metabolism_kidneys,no,,yes,added,B
 rs838133,lipidmetabolism,yes,B,yes,kept,B
-rs838717,metabolism_kidneys,no,,yes,added,B
+rs838717,metabolism_kidneys,no,,yes,added,A
 rs840464,eyes_ears,no,,yes,added,A
 rs842365,brain_ageing,no,,yes,added,B
 rs843215,bones_joints_pain,no,,yes,added,B
@@ -895,7 +895,7 @@ rs1150757,big_five_personality_snps,yes,,yes,re-tiered,C
 rs1150781,gut_liver_teeth,no,,yes,added,C
 rs1151574,lipidmetabolism,yes,B,yes,kept,B
 rs1152966,bones_joints_pain,no,,yes,added,B
-rs1155347,metabolism_kidneys,no,,yes,added,B
+rs1155347,metabolism_kidneys,no,,yes,added,A
 rs1156533,gut_liver_teeth,no,,yes,added,B
 rs1159798,bones_joints_pain,no,,yes,added,A
 rs1160962,thrombophilia,yes,B,yes,kept,B
@@ -1562,7 +1562,7 @@ rs2194028,sleep_rhythm_quirks,no,,yes,added,B
 rs2194411,bodybuilding,no,,yes,added,B
 rs2195272,sleep_rhythm_quirks,no,,yes,added,A
 rs2203452,lipidmetabolism,yes,A,yes,re-tiered,B
-rs2206271,metabolism_kidneys,no,,yes,added,B
+rs2206271,metabolism_kidneys,no,,yes,added,A
 rs2206853,metabolism_kidneys,no,,yes,added,B
 rs2207132,coronary,yes,B,no,,
 rs2207794,lipidmetabolism,yes,B,yes,kept,B
@@ -3897,7 +3897,7 @@ rs10047326,bones_joints_pain,no,,yes,added,B
 rs10048129,bones_joints_pain,no,,yes,added,B
 rs10048146,gut_liver_teeth,no,,yes,added,C
 rs10049466,lipidmetabolism,yes,B,yes,kept,B
-rs10051765,metabolism_kidneys,no,,yes,added,B
+rs10051765,metabolism_kidneys,no,,yes,added,A
 rs10052346,lipidmetabolism,yes,B,yes,kept,B
 rs10061553,heart_vessels,no,,yes,added,B
 rs10063400,big_five_personality_snps,no,,yes,added,B
@@ -6590,7 +6590,7 @@ rs77759442,heart_vessels,no,,yes,added,B
 rs77787671,coronary,yes,B,no,,
 rs77865749,bones_joints_pain,no,,yes,added,A
 rs77902029,lipidmetabolism,yes,B,yes,kept,B
-rs77924615,metabolism_kidneys,no,,yes,added,B
+rs77924615,metabolism_kidneys,no,,yes,added,A
 rs77960347,lipidmetabolism,yes,A,yes,re-tiered,B
 rs77972916,gut_liver_teeth,no,,yes,added,A
 rs77987645,big_five_personality_snps,no,,yes,added,B

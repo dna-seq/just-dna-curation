@@ -17,8 +17,8 @@ The curator's order of work for this module, and why that order.
 - Kidney stones, done 2026-12-25: Cao 2025 (PMID 40216741), the leads of its 13 new regions, by `stones3/rows.py`
   (curator-scripts). Eight pass the paper's own 0.05/13 in its Million Veteran Program lookup and are tier A; five are
   tier B. It pools Hao 2023's own UK Biobank and FinnGen data, so it confirms none of the earlier rows here.
-- Kidney stones, not written: the other 46 leads of Cao 2025's Supplementary Data 2, in regions known before it. Twenty
-  are spots this module holds; the rest are another lead of a region Hao 2023's rows cover, on data that includes Hao 2023's.
+- Kidney stones, not written: 28 leads of Cao 2025's Supplementary Data 2, each another lead of a region a Hao 2023
+  row covers, pooled with Hao 2023's own data. A second row in such a region would count one signal twice.
 - Kidney stones, held for the lead: one spot in two sections. rs9895661 and rs17216707 lead both scans; a spot has one
   row, so the kidney stones finding is a flag and a sentence in their urate rows and the kidney stones section shows no
   row for them, though rs17216707 (beside CYP24A1) is among that section's strongest. A second study line of another
@@ -32,6 +32,13 @@ The curator's order of work for this module, and why that order.
 
 ## Done
 
+- 2026-12-26: the 16 kidney stone rows of Hao 2023 whose spot Cao 2025 also has as a lead each gain the East Asian half
+  of Cao 2025's Supplementary Data 2 as a study, and a sentence in the reader's text. That half pools Biobank Japan and
+  the China Kadoorie Biobank alone, so it is a look at the same spot in people outside UK Biobank and FinnGen. Five are
+  genome-wide significant there for the same allele and direction and are now tier A (rs838717, rs10051765, rs1155347,
+  rs2206271, rs77924615); ten point the same way without reaching that; rs823121 is too rare in East Asians to tell.
+  For rs55637647 (C/G) the East Asian frequency is near one half, so the letter there rests on the authors' alignment;
+  the reason says so. The script is `stones4/eas.py` in the account's curator-scripts folder.
 - 2026-12-25: the rest of Hao 2023's leads, 19 new rows and two urate rows extended; the section now holds 42 rows.
   The five new regions the Japanese lookup did not support are tier B (one, at 3-48823625-A-AT, is missing from the
   Michigan results). Each of the 16 known regions is read for the scan's own lead: 14 rows, tier B, since the earlier

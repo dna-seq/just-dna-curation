@@ -1,5 +1,8 @@
 ## 2026-12-26
 
+- metabolism_kidneys: 16 kidney stone rows gain the result of two East Asian collections (Biobank Japan and the China Kadoorie
+  Biobank, from Cao 2025's Supplementary Data 2) as a study and as a sentence in the reader's text. Five spots are genome-wide
+  significant there too and move from tier B to tier A. Not built yet.
 - skin_looks: the 34 tanning headlines say what the odds are of, "Lower poor-tanning odds: 2 C (0.93×/copy)" where they said
   "Tans better: 2 C, 0.93× odds/copy". Not built yet.
 - sleep_rhythm_quirks: 93 rows on walking pace, keeping time to a beat and reaction time name their less common version, where

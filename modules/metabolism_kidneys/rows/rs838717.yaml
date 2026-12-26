@@ -18,15 +18,24 @@ verdict_reason: >-
   is the natural logarithm of the odds ratio. The paper names logistic regression and no dosage model
   (pmid-37980427#q10), so the texts attach the figure to the version and never to a count of copies. A case is a
   record of a stone of the kidney or ureter; UK Biobank's field mixes hospital, primary care and death records
-  with the person's own report (pmid-37980427#q6, pmid-37980427#q7), which the reader's text says. Tier B: the
-  earlier report pooled UK Biobank with a Japanese collection, and this scan holds UK Biobank too, so the earlier
-  report shares participants with it and is not a separate confirmation; the paper looks its new leads up in
-  Michigan and not its known ones, so no separate group has been checked for this spot. No weight. Gene: SAG, the
-  first of the two genes Supplementary Data 2 names for the region's earlier index variant (SAG - DGKD), a label
-  and never a claim about cause.
+  with the person's own report (pmid-37980427#q6, pmid-37980427#q7), which the reader's text says. On Hao 2023
+  alone the tier was B: the earlier report pooled UK Biobank with a Japanese collection, and this scan holds UK
+  Biobank too, so the earlier report shares participants with it and is not a separate confirmation; the paper
+  looks its new leads up in Michigan and not its known ones, so Hao 2023 itself checks no separate group for this
+  spot. Cao 2025, a later scan that pools this scan's own data with Biobank Japan and the China Kadoorie Biobank,
+  has this same variant as a region's lead (Supplementary Data 2, pmid-40216741#q55, its header pmid-40216741#q35
+  and pmid-40216741#q36). Its European half is this scan's data and repeats the figure above (pmid-40216741#q3).
+  Its East Asian half is a meta-analysis of the two East Asian collections alone, 13,746 cases and 241,425
+  controls, people in neither UK Biobank nor FinnGen, and holds only variants present in both collections
+  (pmid-40216741#q4, pmid-40216741#q51, pmid-40216741#q52): A against G at frequency 0.5714, odds ratio 0.93
+  (0.9–0.95), probability 1.77e-08. Ensembl gives A at 0.541 in 1000 Genomes East Asians. Tier A on that:
+  genome-wide significant in a later scan's East Asian half, whose people are in none of this scan's collections,
+  for the same allele and in the same direction. No weight. Gene: SAG, the first of the two genes Supplementary
+  Data 2 names for the region's earlier index variant (SAG - DGKD), a label and never a claim about cause.
 tier:
-  value: B
+  value: A
   cites:
+  - pmid-40216741#q55
   - pmid-37980427#q88
   - pmid-37980427#q105
 effect:
@@ -55,11 +64,12 @@ genotypes:
     pooled result, the A version went with 0.91 times the odds of a stone compared with the G version, about 9 %
     lower odds. The study does not state how two copies compare with one. A is on about 57 % of chromosomes in the
     study. This stretch of DNA was linked to kidney stones before this study, at a different spot. That earlier
-    study drew on the same British collection, so the two are not separate confirmations of each other, and no
-    group of other people has been checked for this spot here. Everyone in the pooled study was of European
-    ancestry, so the figure may read differently elsewhere. This is an average difference between large groups: it
-    does not say whether you will get a stone. Things outside DNA matter too; the authors name dehydration, a
-    salty diet and obesity. This is not a diagnosis.
+    study drew on the same British collection, so the two are not separate confirmations of each other. Everyone
+    in the pooled study was of European ancestry. A later study looked at the same spot in two East Asian
+    collections, Biobank Japan and the China Kadoorie Biobank: 13,746 people with a stone, set against about
+    240,000 without. The result held there: 0.93 times the odds. This is an average difference between large
+    groups: it does not say whether you will get a stone. Things outside DNA matter too; the authors name
+    dehydration, a salty diet and obesity. This is not a diagnosis.
 - genotype: A/G
   state: neutral
   phenotype: 'Kidney stones: carries A (0.91× odds)'
@@ -72,11 +82,12 @@ genotypes:
     the pooled result, the A version went with 0.91 times the odds of a stone compared with the G version, about 9
     % lower odds. The study does not state how two copies compare with one. A is on about 57 % of chromosomes in
     the study. This stretch of DNA was linked to kidney stones before this study, at a different spot. That
-    earlier study drew on the same British collection, so the two are not separate confirmations of each other,
-    and no group of other people has been checked for this spot here. Everyone in the pooled study was of European
-    ancestry, so the figure may read differently elsewhere. This is an average difference between large groups: it
-    does not say whether you will get a stone. Things outside DNA matter too; the authors name dehydration, a
-    salty diet and obesity. This is not a diagnosis.
+    earlier study drew on the same British collection, so the two are not separate confirmations of each other.
+    Everyone in the pooled study was of European ancestry. A later study looked at the same spot in two East Asian
+    collections, Biobank Japan and the China Kadoorie Biobank: 13,746 people with a stone, set against about
+    240,000 without. The result held there: 0.93 times the odds. This is an average difference between large
+    groups: it does not say whether you will get a stone. Things outside DNA matter too; the authors name
+    dehydration, a salty diet and obesity. This is not a diagnosis.
 - genotype: G/G
   state: neutral
   phenotype: 'Kidney stones: 0 A copies'
@@ -90,11 +101,12 @@ genotypes:
     stone compared with the G version, about 9 % lower odds. The study does not state how two copies compare with
     one. A is on about 57 % of chromosomes in the study, and you carry none of it. This stretch of DNA was linked
     to kidney stones before this study, at a different spot. That earlier study drew on the same British
-    collection, so the two are not separate confirmations of each other, and no group of other people has been
-    checked for this spot here. Everyone in the pooled study was of European ancestry, so the figure may read
-    differently elsewhere. This is an average difference between large groups: it does not say whether you will
-    get a stone. Things outside DNA matter too; the authors name dehydration, a salty diet and obesity. This is
-    not a diagnosis.
+    collection, so the two are not separate confirmations of each other. Everyone in the pooled study was of
+    European ancestry. A later study looked at the same spot in two East Asian collections, Biobank Japan and the
+    China Kadoorie Biobank: 13,746 people with a stone, set against about 240,000 without. The result held there:
+    0.93 times the odds. This is an average difference between large groups: it does not say whether you will get
+    a stone. Things outside DNA matter too; the authors name dehydration, a salty diet and obesity. This is not a
+    diagnosis.
 studies:
 - note: pmid-37980427
   quote: q88
@@ -120,4 +132,31 @@ studies:
   analysis_note: "fixed-effect inverse-variance-weighted meta-analysis (METAL, genomic control) of UK Biobank (logistic regression, PLINK) and FinnGen freeze 8; Supplementary Data 1 prints b -0.0914 with a standard error of 0.0112 on the log-odds scale, and the odds ratio and its interval are exp of those, the curator's arithmetic; the sample size is the analysis's whole, not this variant's own"
   statistical_test: >-
     Results from two large collections of people pooled, each weighted by how precise its own estimate was
+  curator: claude-fable-5-2
+- note: pmid-40216741
+  quote: q55
+  role: replication
+  trait: kidney_stones
+  population: >-
+    13,746 people with a stone of the kidney or ureter on record and 241,425 people without one, from Biobank
+    Japan and the China Kadoorie Biobank, of East Asian ancestry
+  ancestry:
+  - EAS
+  independent_of_anchor: true
+  study_design: gwas_meta_analysis
+  p_value: '1.77e-08'
+  p_value_num: 1.77e-08
+  stat_significance: significant
+  sample_size: 255171
+  sample_unit: individuals
+  n_cases: 13746
+  effect_allele: A
+  effect_size: 0.93
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio for the A version against G; the dosage model is not stated
+  ci: 0.9–0.95
+  analysis_note: "the East Asian half of Cao 2025's Supplementary Data 2: a fixed-effect inverse-variance-weighted meta-analysis (METAL, genomic control) of Biobank Japan and the China Kadoorie Biobank; the sample size is that analysis's whole, not this variant's own"
+  statistical_test: >-
+    Results from two East Asian collections of people pooled, each weighted by how precise its own estimate was
   curator: claude-fable-5-2
