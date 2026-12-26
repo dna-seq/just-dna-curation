@@ -3,13 +3,13 @@ module:
   name: eyes_ears
   title: Eyes and ears
   description: DNA spots linked to glaucoma, Fuchs dystrophy, keratoconus and the thickness of the cornea, and to two ear
-    and balance conditions, otosclerosis and vertigo. Five spots at least double the odds of a condition; the effect of each of the others is small. An eye or ear
+    and balance conditions, otosclerosis and vertigo. Five spots at least double the odds of a condition; the effect of each of the others is smaller. An eye or ear
     check, not DNA, finds these conditions.
   report_title: Eyes and ears
   icon: eye
   color: '#00b5ad'
   icon_set: fomantic
-  version: 0.3.4
+  version: 0.3.6
 defaults:
   curator: just-dna-seq
   method: gwas-lead

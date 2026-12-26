@@ -1,5 +1,6 @@
 ## 2026-12-26
 
+- eyes_ears 0.3.6 on the test registry (d9874449de29), waiting for its page and review. What changed is in its README.
 - gut_liver_teeth 0.3.11 on the test registry (1fd4bb98896c), waiting for its page and review. What changed is in its README.
 - bones_joints_pain 0.1.7 on the test registry (22cb0def8229), waiting for its page and review. What changed is in its README.
 - big_five_personality_snps 3.2.17 on the test registry (3e42c1b4b400), waiting for its page and review. What changed is in its README.

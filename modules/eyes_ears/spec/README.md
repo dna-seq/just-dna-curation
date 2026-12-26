@@ -1,4 +1,4 @@
-# Eyes and ears (version 0.3.4)
+# Eyes and ears (version 0.3.6)
 
 This module reads places in your DNA linked to three eye conditions, to the thickness of the cornea (the clear front of the
 eye) and how it springs back under a puff of air, and to two ear and balance conditions: otosclerosis and vertigo.
@@ -114,6 +114,16 @@ section holds rows of more than one trait, its row names each.
 | Keratoconus | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for keratoconus |
 | Fuchs corneal dystrophy | not yet found | about 43 % (very uncertain: the true share could be far lower or higher; partly one gene, TCF4) | Uncertain |
 | Glaucoma (open-angle), further loci from biobanks worldwide | 17 to 81 % (family studies, range across the studies in a systematic review; no pooled figure in its abstract) | not yet found | Uncertain: studies disagree |
+
+## What changed in 0.3.6
+
+- **The air-puff results say which way their re-test pointed.** Of 213 spots, 187 pointed the same way in the two smaller groups and 26
+  the other way. The texts said only that the result did not hold up. They now give the size of those groups, 9,029 people.
+- Seven keratoconus spots say that a neighbouring spot was found again in the study's second stage.
+- The vertigo and glaucoma texts say how people were counted: by their medical records, or by their own word.
+- No spot, figure or direction of a result changed.
+
+Version 0.3.5 was made by the registry itself when its file format changed. It has the same content as 0.3.4.
 
 ## What changed in 0.3.4
 
