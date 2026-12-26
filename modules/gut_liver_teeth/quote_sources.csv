@@ -49,6 +49,7 @@ rs722587,33888516,pmid-33888516,q49,supplement,located,pmid-33888516.supp-table2
 rs728327,33888516,pmid-33888516,q14,supplement,located,pmid-33888516.supp-table2.txt
 rs735286,34651315,pmid-34651315,q26,full_text,located,pmid-34651315.txt
 rs738408,37709864,pmid-37709864,q8,supplement,located,pmid-37709864.txt
+rs738408,38852583,pmid-38852583,q1,full_text,located,pmid-38852583.txt
 rs739730,37492107,pmid-37492107,q41,supplement,located,pmid-37492107.supp-mmc7.txt
 rs755209,33888516,pmid-33888516,q70,supplement,located,pmid-33888516.supp-table2.txt
 rs759555,37492107,pmid-37492107,q126,supplement,located,pmid-37492107.supp-mmc7.txt
@@ -112,7 +113,14 @@ rs1635852,35047847,pmid-35047847,q39,supplement,located,pmid-35047847.supp-table
 rs1689549,33888516,pmid-33888516,q26,supplement,located,pmid-33888516.supp-table2.txt
 rs1694068,35047847,pmid-35047847,q24,supplement,located,pmid-35047847.supp-table3.txt
 rs1799945,31226389,pmid-31226389,q9,full_text,located,pmid-31226389.txt
+rs1799945,37440950,pmid-37440950,q1,full_text,located,pmid-37440950.txt
+rs1799945,37440950,pmid-37440950,q2,full_text,located,pmid-37440950.txt
 rs1800562,31226389,pmid-31226389,q8,full_text,located,pmid-31226389.txt
+rs1800562,35662478,pmid-35662478,q1,abstract,located,pmid-35662478.txt
+rs1800562,35662478,pmid-35662478,q2,abstract,located,pmid-35662478.txt
+rs1800562,37440950,pmid-37440950,q1,full_text,located,pmid-37440950.txt
+rs1800562,37440950,pmid-37440950,q2,full_text,located,pmid-37440950.txt
+rs1800562,37440950,pmid-37440950,q3,full_text,located,pmid-37440950.txt
 rs1800693,34033851,pmid-34033851,q29,supplement,located,pmid-34033851.supp-table1.txt
 rs1800961,34651315,pmid-34651315,q63,full_text,located,pmid-34651315.txt
 rs1808094,34033851,pmid-34033851,q39,supplement,located,pmid-34033851.supp-table1.txt
@@ -280,6 +288,7 @@ rs6721145,37492107,pmid-37492107,q22,supplement,located,pmid-37492107.supp-mmc7.
 rs6723226,33888516,pmid-33888516,q12,supplement,located,pmid-33888516.supp-table2.txt
 rs6742078,19414484,pmid-19414484,q2,full_text,located,pmid-19414484.txt
 rs6742078,30621171,pmid-30621171,q5,full_text,located,pmid-30621171.txt
+rs6742078,42389808,pmid-42389808,q1,full_text,located,pmid-42389808.txt
 rs6749170,35680855,pmid-35680855,q11,supplement,located,pmid-35680855.supp-data3.txt
 rs6792493,33888516,pmid-33888516,q29,supplement,located,pmid-33888516.supp-table2.txt
 rs6802898,35047847,pmid-35047847,q13,supplement,located,pmid-35047847.supp-table3.txt
@@ -508,7 +517,9 @@ rs28657030,35047847,pmid-35047847,q20,supplement,located,pmid-35047847.supp-tabl
 rs28663472,33888516,pmid-33888516,q36,supplement,located,pmid-33888516.supp-table2.txt
 rs28822480,31235808,pmid-31235808,q48,supplement,located,pmid-31235808.supp-data3.txt
 rs28929474,32853455,pmid-32853455,q7,full_text,located,pmid-32853455.txt
+rs28929474,33981765,pmid-33981765,q3,full_text,located,pmid-33981765.txt
 rs28929474,34651315,pmid-34651315,q55,full_text,located,pmid-34651315.txt
+rs28929474,39880301,pmid-39880301,q1,abstract,located,pmid-39880301.txt
 rs34161672,33888516,pmid-33888516,q102,supplement,located,pmid-33888516.supp-table2.txt
 rs34208922,37492107,pmid-37492107,q61,supplement,located,pmid-37492107.supp-mmc7.txt
 rs34255979,34651315,pmid-34651315,q60,full_text,located,pmid-34651315.txt

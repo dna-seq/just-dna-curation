@@ -1,4 +1,4 @@
-# Gut, liver and teeth (version 0.3.12)
+# Gut, liver and teeth (version 0.3.13)
 
 This module reads places in your DNA linked to fifteen traits of the gut, the gullet, the liver and the teeth: common
 complaints such as haemorrhoids and gallstones, measures such as liver fat, and a few conditions a doctor treats.
@@ -107,7 +107,7 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 - **PNPLA3 rs2294915, alcohol-related cirrhosis:** 2.07 times the odds per copy, in heavy drinkers.
 - **RHOG rs147702004, eosinophilic oesophagitis:** 1.95 times the odds per copy, in one study not yet confirmed elsewhere.
 - **HFE rs1800562 (C282Y), liver iron:** 0.41 standard deviations more liver iron per copy. Two copies are the commonest
-  cause of hereditary iron overload; a blood test of iron and ferritin checks it.
+  cause of hereditary iron overload; two blood tests, ferritin and transferrin saturation, check it.
 - **UGT1A1 rs6742078, blood bilirubin:** one copy of T goes with about 27 % more bilirubin, two copies with about 61 % more,
   in 9,464 people. The marker often travels with a change linked to Gilbert's syndrome, but cannot confirm or rule it out.
 - **TM6SF2 and PNPLA3, fatty liver:** 0.28 and 0.20 standard deviations more liver fat per copy.
@@ -169,6 +169,17 @@ section holds rows of more than one trait, its row names each.
 Where a share from common DNA spots is known, it is low: most of the differences between people come from something
 other than these spots. Most family and twin figures are higher because they count all inherited influences. For eosinophilic oesophagitis the twin figure is lower: it comes from only 63 twins and triplets. Bilirubin is
 the exception: much of its inherited part sits at the one gene this module reads.
+
+## What changed in 0.3.13
+
+- **One statement was out of date and is corrected.** At rs1799945 (H63D), earlier versions said that this HFE version helps to cause inherited iron overload.
+  The European liver guideline of 2022 no longer counts it as a cause on its own.
+- **Four results now say what a guideline says about them:**
+  - rs1800562 (C282Y), two copies: which two blood tests diagnose iron overload, that early treatment prevents harm, and that relatives can be tested.
+  - rs28929474 (the Z version of alpha-1 antitrypsin): what one copy and two copies mean, and that relatives can be offered a test once a test confirms the version.
+  - rs6742078 (UGT1A1): a proper gene test should be offered before the cancer medicine irinotecan, and this marker cannot take its place.
+  - rs738408 (PNPLA3): the European guideline does not yet use this gene to decide anyone's care.
+- No spot, figure or direction of a result changed.
 
 ## What changed in 0.3.12
 

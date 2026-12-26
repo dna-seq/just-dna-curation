@@ -1,4 +1,4 @@
-# Eyes and ears (version 0.3.9)
+# Eyes and ears (version 0.3.10)
 
 This module reads places in your DNA linked to three eye conditions, to the thickness of the cornea (the clear front of the
 eye) and how it springs back under a puff of air, and to two ear and balance conditions: otosclerosis and vertigo.
@@ -129,6 +129,14 @@ section holds rows of more than one trait, its row names each.
 | Keratoconus | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for keratoconus |
 | Fuchs corneal dystrophy | 30 to 39 % (322 families picked for having it: 30 % for severe disease, 37 to 39 % for how far it has gone) | about 43 % (very uncertain: the true share could be far lower or higher; partly one gene, TCF4) | Moderate, and uncertain: the figure for common spots is higher than the one from families, and it could be far off |
 | Open-angle glaucoma in studies across several continents | 17 to 81 % (family studies, range across the studies in a systematic review; no pooled figure in its abstract) | not yet found | Uncertain: studies disagree |
+
+## What changed in 0.3.10
+
+- **Five air-puff results at spots on the X chromosome now say what they mean for men.** Men carry one X chromosome, so they have one copy there,
+  where the texts said two. The spots are rs185413393, rs2980046, rs4827893, rs6527987 and rs7886690.
+- **The Fuchs corneal dystrophy result at rs11659764 now says what a surgeon checks before a cataract operation,** if the condition is ever diagnosed.
+- **Five rare versions now show how rare they are.** Their texts said "about 0 % of chromosomes" and now give the figure, 0.1 to 0.5 %.
+- No spot, figure or direction of a result changed.
 
 ## What changed in 0.3.9
 
