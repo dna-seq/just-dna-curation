@@ -102,19 +102,7 @@ flags:
 # module reports the absence below rather than a number, and a figure goes in when one is read.
 heritability:
   - {trait: "intelligence", kind: "snp", value: "0.19-0.22", cites: ["pmid-29942086#q12"], groups: [thinking_lead], short: "Intelligence, from common spots", note: "the share of the differences between people that the common spots together account for: 0.19 in the whole sample with a standard error of 0.01, and 0.19 to 0.22 across age groups, in 269,867 people (Savage 2018). It is what common spots explain, smaller than a twin study would give for everything inherited and far larger than the handful of spots in this module account for"}
-
-heritability_unknown:
-  schooling_lead: >-
-    Not yet found. The two scans behind this section measure how well a score built from millions of spots
-    predicts how long people stayed in education, which is a different question from how much of it is
-    inherited. How long someone stays in education also depends on the country, the century and the family
-    a person is born into, at least as much as on anything inherited.
-  memory_lead: >-
-    Not yet found. No study behind this section publishes how much of a person's memory is inherited. The
-    figure given for tests of thinking was measured on intelligence tests and does not carry over to memory.
-  reaction_lead: >-
-    Not yet found. This section has no rows at all: the two records that looked like reaction-time results
-    turned out to be summary scores over several tests of thinking.
-  memory_candidate: >-
-    Not yet found. The study of this single DNA change does not estimate how much of the variation in memory
-    is inherited.
+  - {trait: "years of education", kind: "twin", value: "0.43", cites: ["pmid-32728164#q1", "pmid-32728164#q2"], groups: [schooling_lead], short: "Years of education, twin studies", note: "193,518 twins from 16 countries; what the twins shared at home explained a further 31 %, and the inherited share was a little lower in people born from 1950 on, 38 % against 44 %"}
+  - {trait: "intelligence", kind: "twin", value: "0.54–0.81", cites: ["pmid-7487839#q1"], groups: [thinking_lead], short: "Thinking tests, twin studies", note: "81 % in twins aged 27 to 65 from Minnesota and Sweden, and 54 % in Swedish twins aged 65 to 85; read from the abstract"}
+  - {trait: "memory for events", kind: "twin", value: "0.36", cites: ["pmid-21463045#q1"], groups: [memory_lead, memory_candidate], short: "Learning a word list, twin study", note: "learning and recalling a list of words, in 573 pairs of men in their fifties; at 80 and over another study found 4 to 49 %, depending on the test"}
+  - {trait: "reaction time", kind: "twin", value: "0.48", cites: ["pmid-21617952#q1"], groups: [reaction_lead], short: "Reaction time, twin study", note: "a simple reaction test in Australian twins aged 65 and over; 35 % when one answer had to be chosen among several"}

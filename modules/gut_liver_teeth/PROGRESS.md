@@ -129,3 +129,13 @@ Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on
 | Barrett's oesophagus or gullet cancer | about 1 in 100 without risk signs and 6 in 100 over 50 have Barrett's | worldwide, seen through a camera; the cancer is not counted here | PMID 31152737 |
 | Tooth decay | about 28 in 100 have untreated decay in their adult teeth now | worldwide, 2021, all ages | PMID 40024264 |
 | Eosinophilic oesophagitis | about 4 in 10,000 | 15 countries; found more often in recent years | PMID 37331411 |
+
+## For the README: heritability figures that replace "not yet found" (written 2026-12-26, for the module seat)
+
+The entries are in `vocab.yaml`; the README table follows at the next build, and `check rows` fails on these lines until it does.
+Each figure is quoted in its paper's note in `corpus/`.
+
+| Report section | Genes overall | Who was studied | Source |
+|---|---|---|---|
+| Haemorrhoids | 56 to 61 % | 2,060 pairs of women twins, United Kingdom | PMID 15744037 |
+| Eosinophilic oesophagitis | about 14.5 %; what the family shared explained 81 % | 63 affected twins and triplets | PMID 25258143 |

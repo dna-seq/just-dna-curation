@@ -115,3 +115,16 @@ The curator's order of work for this module, and why that order.
   1 C, -0.016 standard steps"); the one-copy texts of rs8056683, rs12150530 and rs56116382 say that most people carry two
   copies. rs8056683 is not turned: these rows carry no effect entry, and a headline may only count the study's own letter.
 - 2026-12-26, the hold of 3.0.4: the KIBRA section's name and its heritability note in `vocab.yaml`. The README table follows at the build.
+
+## For the README: heritability figures that replace "not yet found" (written 2026-12-26, for the module seat)
+
+The entries are in `vocab.yaml`; the README table follows at the next build, and `check rows` fails on these lines until it does.
+Each figure is quoted in its paper's note in `corpus/`.
+
+| Report section | Genes overall | Who was studied | Source |
+|---|---|---|---|
+| How long people stayed in education | about 43 %; what twins shared at home explained a further 31 % | 193,518 twins, 16 countries | PMID 32728164 |
+| Scores on tests of thinking and reasoning | 81 % up to the age of 65, 54 % from 65 to 85 | twins in Minnesota and Sweden | PMID 7487839 |
+| Remembering events | about 36 % for learning and recalling a word list | 573 pairs of men in their fifties | PMID 21463045 |
+| Memory for events and the KIBRA gene | the same 36 % | the same men | PMID 21463045 |
+| How quickly people answer a simple test | about 48 %; the section still has no rows | Australian twins aged 65 and over | PMID 21617952 |

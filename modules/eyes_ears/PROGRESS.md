@@ -168,3 +168,14 @@ Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on
 | Keratoconus | about 5 in 1,000 at ages 20 to 29, the age with the most | worldwide; very uncertain, from 1 to 28 in 1,000 | PMID 40833011 |
 | Otosclerosis: a stiffened ear bone that dulls hearing | at least 10 in 1,000 women and 5 in 1,000 men at ages 50 to 59 | South Australia, 1984, counting only people who were operated on | PMID 6333941 |
 | Vertigo: the spinning feeling that comes from the balance organs | about 7 in 100 have had it | adults in Germany, by interview | PMID 16186531 |
+
+## For the README: heritability figures that replace "not yet found" (written 2026-12-26, for the module seat)
+
+The entries are in `vocab.yaml`; the README table follows at the next build, and `check rows` fails on these lines until it does.
+Each figure is quoted in its paper's note in `corpus/`.
+
+| Report section | Genes overall | Who was studied | Source |
+|---|---|---|---|
+| Fuchs corneal dystrophy | 30 % for severe disease, 37 to 39 % for how far it has gone | 322 families picked for having it | PMID 22045388 |
+
+Keratoconus stays "not yet found"; its reason no longer says that nothing has been published, and names the 18 pairs of twins (PMID 22682160).

@@ -7,6 +7,7 @@ db-gla-researchdata-822,,,,record,,,
 db-gwas-catalog-2026-12-08,,,,record,,,
 db-gwas-catalog-gcst90319904,,,,record,,,
 pmid-10023892,10023892,,Lifetime risk of developing coronary heart disease.,abstract,,,
+pmid-10363039,10363039,,Origins of individual differences in episodic memory in the oldest-old: a population-based study of identical and same-sex fraternal twins aged 80 and older.,abstract,,,
 pmid-10411196,10411196,,Prevalence of carpal tunnel syndrome in a general population.,abstract,,,
 pmid-10477778,10477778,,,,,thrombophilia,rs6025
 pmid-10495379,10495379,,Prevalence of facial acne in adults.,abstract,,,
@@ -14,10 +15,12 @@ pmid-10602988,10602988,,Melanocortin 1 receptor variation in the domestic dog.,a
 pmid-10666427,10666427,,,,,thrombophilia,rs6025
 pmid-11095169,11095169,,Long-term risk of osteoporotic fracture in Malmö.,abstract,,,
 pmid-11124530,11124530,,Exclusion of the PDE6B gene for generalized progressive retinal atrophy in several breeds of dog and identification of an 8-bp insertion in Sloughis.,abstract,dog_traits,,3-91747685-T-TACTTCAGG
+pmid-11325572,11325572,,Genetic and environmental factors in epilepsy: a population-based study of 11900 Danish twin pairs.,abstract,,,
 pmid-11692082,11692082,,Ivermectin sensitivity in collies is associated with a deletion mutation of the mdr1 gene.,abstract,dog_traits,,14-13726593-GCTAT-G
 pmid-11723016,11723016,,,,,thrombophilia,rs5918
 pmid-11728921,11728921,,Epidemiology of fractures in England and Wales.,abstract,,,
 pmid-11788828,11788828,,Identification of a variant associated with adult-type hypolactasia.,abstract,lactose_tolerance,lactose_tolerance,rs182549|rs4988235
+pmid-11872902,11872902,,Genetic liability in stroke: a long-term follow-up study of Danish twins.,abstract,,,
 pmid-12035041,12035041,,Gallstones: genetics versus environment.,abstract,,,
 pmid-12140685,12140685,,TYRP1 and MC1R genotypes and their effects on coat color in dogs.,abstract,dog_traits,,11-33317810-T-A|11-33326685-C-T|11-33326726-ACCT-A|5-63694334-G-A
 pmid-12559367,12559367,,MDR1-deficient genotype in Collie dogs hypersensitive to the P-glycoprotein substrate ivermectin.,abstract,,,
@@ -27,7 +30,9 @@ pmid-12783984,12783984,,Associations between cardiorespiratory responses to exer
 pmid-12879365,12879365,,,,,bodybuilding,rs1815739
 pmid-12914565,12914565,,,,,lactose_tolerance,rs182549
 pmid-12915462,12915462,,Lactase persistence DNA variant enhances lactase promoter activity in vitro: functional role as a cis regulatory element.,abstract,lactose_tolerance,lactose_tolerance,rs4988235
+pmid-12948623,12948623,,Epileptic seizures and syndromes in twins: the importance of genetic factors.,abstract,,,
 pmid-1415225,1415225,,Lipoprotein(a) in women twins: heritability and relationship to apolipoprotein(a) phenotypes.,abstract,,,
+pmid-14755721,14755721,,How heritable is Alzheimer's disease late in life? Findings from Swedish twins.,abstract,,,
 pmid-14767871,14767871,,Apolipoprotein E genotype and changes in serum lipids and maximal oxygen uptake with exercise training.,abstract,vo2max,vo2max,rs7412|rs429358
 pmid-14996674,14996674,,,,,thrombophilia,rs6025
 pmid-15099278,15099278,,Familial segregation of venous thromboembolism.,abstract,,,
@@ -35,6 +40,7 @@ pmid-15114531,15114531,,,,,lactose_tolerance,rs182549|rs4988235
 pmid-15169604,15169604,,A genome scan for eye color in 502 twin families: most variation is due to a QTL on chromosome 15q.,abstract,,,
 pmid-15557390,15557390,,Heritability of daytime ambulatory blood pressure in an extended twin design.,abstract,,,
 pmid-15607009,15607009,,Genetic influences in self-reported symptoms of obstructive sleep apnoea and restless legs: a twin study.,abstract,,,
+pmid-15744037,15744037,,"Linkage to the FOXC2 region of chromosome 16 for varicose veins in otherwise healthy, unselected sibling pairs.",abstract,,,
 pmid-16157825,16157825,,Genetic liability to fractures in the elderly.,abstract,,,
 pmid-16186531,16186531,,Epidemiology of vestibular vertigo: a neurotologic survey of the general population.,abstract,,,
 pmid-16424345,16424345,,,,,thrombophilia,rs1799889
@@ -84,6 +90,7 @@ pmid-19583818,19583818,,Genetic variants associated with deep vein thrombosis: t
 pmid-19660754,19660754,,"Genetic variation at chromosome 1p13.3 affects sortilin mRNA expression, cellular LDL-uptake and serum LDL levels which translates to the risk of coronary artery disease.",abstract,coronary,coronary,rs599839
 pmid-19730248,19730248,,Prevalence of factor V Leiden and prothrombin G20210A mutation in a large French population selected for nonthrombotic history: geographical and age distribution.,abstract,,,
 pmid-19750184,19750184,,Genome-wide association studies for atherosclerotic vascular disease and its risk factors.,record,,coronary,rs501120|rs599839|rs2943634|rs17228212
+pmid-19808493,19808493,,Familial aggregation of atrial fibrillation: a study in Danish twins.,abstract,,,
 pmid-19951432,19951432,,,,,lipidmetabolism,rs471364
 pmid-19955471,19955471,,Genetic variants identified in a European genome-wide association study that were found to predict incident coronary heart disease in the atherosclerosis risk in communities study.,abstract,coronary,coronary,rs501120|rs7250581
 pmid-19956433,19956433,,Genetics of coronary artery disease: focus on genome-wide association studies.,abstract,coronary,coronary,rs383830|rs688034|rs1122608|rs1746048|rs2943634|rs6725887|rs7250581|rs8055236|rs17228212|rs17465637|rs17672135
@@ -108,26 +115,33 @@ pmid-21264445,21264445,,Extended evidence for association between the melanoma i
 pmid-21378988,21378988,,A genome-wide association study in Europeans and South Asians identifies five new loci for coronary artery disease.,abstract,,coronary,rs4977574|rs12413409
 pmid-21378990,21378990,,Large-scale association analysis identifies 13 new susceptibility loci for coronary artery disease.,supplement,coronary,coronary,rs383830|rs501120|rs599839|rs688034|rs964184|rs1122608|rs1746048|rs3184504|rs3798220|rs4977574|rs6725887|rs6922269|rs7250581|rs8055236|rs11206510|rs12413409|rs17228212|rs17465637|rs17672135
 pmid-21458191,21458191,,"No impact of KIF6 genotype on vascular risk and statin response among 18,348 randomized patients in the heart protection study.",abstract,statin_response,statin_response,rs20455
+pmid-21463045,21463045,,Genetic architecture of learning and delayed recall: a twin study of episodic memory.,abstract,,,
 pmid-21463476,21463476,,"Genetic variation within the anticoagulant, procoagulant, fibrinolytic and innate immunity pathways as risk factors for venous thromboembolism.",full_text,thrombophilia,thrombophilia,rs4524|rs2519093
+pmid-21482443,21482443,,Heritability of Parkinson disease in Swedish twins: a longitudinal study.,abstract,,,
 pmid-21493817,21493817,,Kinesin-like protein 6 (KIF6) polymorphism and the efficacy of rosuvastatin in primary prevention.,abstract,statin_response,statin_response,rs20455
 pmid-21557096,21557096,,Estimation of the lifetime risk of hip fracture for women and men in Canada.,abstract,,,
+pmid-21617952,21617952,,Genetic influences on five measures of processing speed and their covariation with general cognitive ability in the elderly: the older Australian twins study.,abstract,,,
 pmid-21738485,21738485,,,,,lipidmetabolism,rs471364
 pmid-21804106,21804106,,"Comparative analysis of genome-wide association studies signals for lipids, diabetes, and coronary heart disease: Cardiovascular Biomarker Genetics Collaboration.",full_text,coronary,coronary,rs383830|rs501120|rs6922269|rs17228212|rs17465637
 pmid-21967077,21967077,,A genetic predisposition score for muscular endophenotypes predicts the increase in aerobic power after training: the CAREGENE study.,full_text,vo2max,vo2max,rs17602729
 pmid-21984477,21984477,,"Genomic risk variants at 1p13.3, 1q41, and 3q22.3 are associated with subsequent cardiovascular outcomes in healthy controls and in established coronary artery disease.",abstract,,coronary,rs17465637
 pmid-22003152,22003152,,Eight genetic loci associated with variation in lipoprotein-associated phospholipase A2 mass and activity and coronary heart disease: meta-analysis of genome-wide association studies from five community-based studies.,abstract,,coronary,rs964184
 pmid-22042884,22042884,,Association of genetic variants and incident coronary heart disease in multiethnic cohorts: the PAGE study.,full_text,coronary,coronary,rs501120|rs2943634|rs6922269|rs17228212
+pmid-22045388,22045388,,A multicenter study to map genes for Fuchs endothelial corneal dystrophy: baseline characteristics and heritability.,abstract,,,
 pmid-22174202,22174202,,,,,lipidmetabolism,rs7412
+pmid-22198297,22198297,,Gene mapping study for constitutive skin color in an isolated Mongolian population.,abstract,,,
 pmid-22207032,22207032,,"Significant associations of the rs2943634 (2q36.3) genetic polymorphism with adiponectin, high density lipoprotein cholesterol and ischemic stroke.",abstract,coronary,coronary,rs2943634
 pmid-22216278,22216278,,Large scale association analysis identifies three susceptibility loci for coronary artery disease.,full_text,coronary,coronary,rs6922269
 pmid-22331829,22331829,,Genetic determinants of statin-induced low-density lipoprotein cholesterol reduction: the Justification for the Use of Statins in Prevention: an Intervention Trial Evaluating Rosuvastatin (JUPITER) trial.,abstract,statin_response,statin_response,rs7412|rs2231142|rs11591147
 pmid-22399527,22399527,,,,,lipidmetabolism,rs268
 pmid-22498635,22498635,,Prevalence of kidney stones in the United States.,full_text,,,
 pmid-22623978,22623978,,,,,coronary,rs1333049
+pmid-22682160,22682160,,Keratoconus in 18 pairs of twins.,abstract,,,
 pmid-22784820,22784820,,,,,thrombophilia,rs1799963
 pmid-22823509,22823509,,Twin studies of pain.,abstract,,,
 pmid-23065961,23065961,,Association of KIBRA with episodic and working memory: a meta-analysis.,abstract,cognitive_intelligence,cognitive_intelligence,rs17070145
 pmid-23083789,23083789,,,,,coronary,rs11591147
+pmid-23086674,23086674,,Evidence for a strong genetic influence on carotid plaque characteristics: an international twin study.,abstract,,,
 pmid-23150947,23150947,,,,,thrombophilia,rs2036914
 pmid-23180602,23180602,,,,,thrombophilia,rs1799889
 pmid-23202125,23202125,,Large-scale association analysis identifies new risk loci for coronary artery disease.,full_text,coronary,coronary,rs501120|rs515135|rs1122608|rs1333049|rs3184504|rs7692387|rs17514846
@@ -155,6 +169,7 @@ pmid-24916648,24916648,,,,,coronary,rs4977574
 pmid-24941081,24941081,,"Loss-of-function mutations in APOC3, triglycerides, and coronary disease.",full_text,coronary|lipidmetabolism,coronary|lipidmetabolism,rs76353203|rs138326449|rs140621530|rs147210663
 pmid-24962672,24962672,,Low back and common widespread pain share common genetic determinants.,abstract,,,
 pmid-25091233,25091233,,,,,thrombophilia,rs2036914
+pmid-25258143,25258143,,Twin and family studies reveal strong environmental and weaker genetic cues explaining heritability of eosinophilic esophagitis.,abstract,,,
 pmid-25350695,25350695,,Pharmacogenetic meta-analysis of genome-wide association studies of LDL cholesterol response to statins.,full_text,statin_response,lipidmetabolism|statin_response,rs10455872|rs12740374
 pmid-25385369,25385369,,FASTKD2 is associated with memory and hippocampal structure in older adults.,full_text,cognitive_intelligence,cognitive_intelligence,rs7594645
 pmid-25435667,25435667,,THE GSTP1 c.313A>G POLYMORPHISM MODULATES THE CARDIORESPIRATORY RESPONSE TO AEROBIC TRAINING.,full_text,vo2max,vo2max,rs1695
@@ -179,6 +194,7 @@ pmid-27050191,27050191,,Diagnostic Yield and Clinical Utility of Sequencing Fami
 pmid-27067015,27067015,,Genome-wide analysis of over 106 000 individuals identifies 9 neuroticism-associated loci.,full_text,big_five_personality_snps,big_five_personality_snps,rs12682352
 pmid-27089181,27089181,,"Genetic variants associated with subjective well-being, depressive symptoms, and neuroticism identified through genome-wide analyses.",abstract,big_five_personality_snps,big_five_personality_snps,rs7554469
 pmid-27133870,27133870,,The MC1R Gene and Youthful Looks.,abstract,,,
+pmid-27144936,27144936,,Contribution of Heritability and Epigenetic Factors to Skeletal Muscle Mass Variation in United Kingdom Twins.,abstract,,,
 pmid-27608031,27608031,,,,,lipidmetabolism,rs708272
 pmid-27629369,27629369,,Genome-Wide Association Study of Loneliness Demonstrates a Role for Common Variation.,abstract,,,
 pmid-27664493,27664493,,Association of rs1122608 with Coronary Artery Disease and Lipid Profile: A Meta-analysis.,abstract,coronary,coronary,rs1122608
@@ -243,6 +259,7 @@ pmid-30618180,30618180,,"Contemporary Prevalence of Gout and Hyperuricemia in th
 pmid-30621171,30621171,,Genome-Wide Association Study (GWAS) on Bilirubin Concentrations in Subjects with Metabolic Syndrome: Sex-Specific GWAS Analysis and Gene-Diet Interactions in a Mediterranean Population.,full_text,gut_liver_teeth,,rs6742078
 pmid-30643256,30643256,,Multivariate genome-wide analyses of the well-being spectrum.,supplement,big_five_personality_snps,big_five_personality_snps,rs297346|rs427731|rs483143|rs584564|rs655836|rs1150752|rs1150757|rs1378358|rs1557341|rs2071754|rs2075677|rs2269426|rs2488398|rs2921378|rs3115672|rs3130614|rs3734572|rs3768684|rs4671459|rs4841411|rs4841662|rs6589377|rs6906565|rs6923139|rs6981523|rs6982308|rs7107356|rs7634476|rs7830939|rs7832968|rs9298995|rs10087341|rs10096511|rs10512249|rs10774909|rs10959560|rs10959767|rs10960067|rs11082011|rs12488721|rs12962538|rs13212534|rs13213152|rs13282477|rs61687445|rs61905363|rs62551639|rs62553458|rs62620225|rs66530963|rs72740550|rs113322852|rs116537337
 pmid-30704525,30704525,,A genome-wide association study of mitochondrial DNA copy number in two population-based cohorts.,full_text,,,
+pmid-30786044,30786044,,Concordance for Parkinson's disease in twins: A 20-year update.,abstract,,,
 pmid-30804566,30804566,,Biological and clinical insights from genetics of insomnia symptoms.,supplement,sleep_rhythm_quirks,,rs4751|rs28061|rs302165|rs314280|rs324017|rs1031654|rs1430205|rs1544637|rs1592757|rs1841625|rs1923770|rs1942262|rs2062113|rs2147141|rs2192338|rs2296580|rs2613503|rs2644128|rs2956278|rs3104778|rs3824081|rs4577309|rs4683301|rs4688760|rs4886140|rs4886860|rs6593005|rs6664467|rs6785034|rs6932158|rs7711696|rs9845387|rs10156602|rs10280045|rs10838708|rs10865954|rs10947690|rs11097861|rs11184946|rs11191595|rs11635495|rs11651809|rs11673344|rs11793074|rs11793831|rs11804386|rs12405761|rs12713372|rs17139246|rs17151854|rs17669584|rs35881094|rs55946513|rs62158170|rs68094047|rs72826719|rs113851554
 pmid-30818990,30818990,,Interrogating the Genetic Determinants of Tourette's Syndrome and Other Tic Disorders Through Genome-Wide Association Studies.,full_text,,,
 pmid-30833571,30833571,,A genome-wide association analysis identifies 16 novel susceptibility loci for carpal tunnel syndrome.,full_text,,,
@@ -290,6 +307,7 @@ pmid-32528159,32528159,,"A multiethnic genome-wide analysis of 44,039 individual
 pmid-32541925,32541925,,Discovery of 318 new risk loci for type 2 diabetes and related vascular outcomes among 1.4 million participants in a multi-ancestry meta-analysis.,full_text,,,
 pmid-32702295,32702295,,Global prevalence of irritable bowel syndrome according to Rome III or IV criteria: a systematic review and meta-analysis.,abstract,,,
 pmid-32716492,32716492,,Genome-wide association study of corneal biomechanical properties identifies over 200 loci providing insight into the genetic etiology of ocular diseases.,supplement,eyes_ears,,rs9038|rs27323|rs215545|rs224979|rs226456|rs236940|rs238237|rs249768|rs256869|rs388738|rs393091|rs448265|rs471064|rs573455|rs663044|rs712097|rs715299|rs717605|rs764567|rs786914|rs807037|rs851615|rs868949|rs869219|rs882855|rs908839|rs943423|rs987237|rs998335|rs1042499|rs1042917|rs1044864|rs1113231|rs1113483|rs1200105|rs1206035|rs1344672|rs1360485|rs1366689|rs1414154|rs1445844|rs1451018|rs1469024|rs1499894|rs1544557|rs1573019|rs1580697|rs1746486|rs1755056|rs1772570|rs1776953|rs1794824|rs1844594|rs1888344|rs1905339|rs1952491|rs1956213|rs1991161|rs2014377|rs2032423|rs2035835|rs2109019|rs2143109|rs2160726|rs2167972|rs2237421|rs2246912|rs2256606|rs2286936|rs2301742|rs2325812|rs2348477|rs2393728|rs2468506|rs2468511|rs2605134|rs2616418|rs2645773|rs2645775|rs2745950|rs2745951|rs2755238|rs2797575|rs2806681|rs2836484|rs2879813|rs2910770|rs2950790|rs2980046|rs3004212|rs3118519|rs3132302|rs3775840|rs3810027|rs3819504|rs3890958|rs3904683|rs4008768|rs4077168|rs4345115|rs4363451|rs4374230|rs4537621|rs4561781|rs4578552|rs4582532|rs4641686|rs4643535|rs4653159|rs4656744|rs4790881|rs4794213|rs4819855|rs4827893|rs4834706|rs4846306|rs4848406|rs4889619|rs4948546|rs6072289|rs6113029|rs6137178|rs6415788|rs6456173|rs6501742|rs6527987|rs6557679|rs6567331|rs6676809|rs6709656|rs6715589|rs6725266|rs6726007|rs6749785|rs6792542|rs6816503|rs6874844|rs6971448|rs7019538|rs7025044|rs7084736|rs7282723|rs7301793|rs7319674|rs7394259|rs7403354|rs7443175|rs7518099|rs7524924|rs7585194|rs7586187|rs7593009|rs7613548|rs7623659|rs7624274|rs7635832|rs7651617|rs7722242|rs7863424|rs7886690|rs7903474|rs7904473|rs7919525|rs7936322|rs7952095|rs7973611|rs8016138|rs8041717|rs8068844|rs8070232|rs8071654|rs8072109|rs8074740|rs8079290|rs9285863|rs9364323|rs9510275|rs9669278|rs9688830|rs9747201|rs9844666|rs9853115|rs10010325|rs10045442|rs10071507|rs10124941|rs10138009|rs10139614|rs10151339|rs10170879|rs10172196|rs10233003|rs10492232|rs10510110|rs10742752|rs10758441|rs10758571|rs10788639|rs10814543|rs10817467|rs10838709|rs10853015|rs10865493|rs10871335|rs10901294|rs10922476|rs11014595|rs11024110|rs11126989|rs11142375|rs11156962|rs11245342|rs11499034|rs11594610|rs11602544|rs11616662|rs11645503|rs11688492|rs11689201|rs11712833|rs11730582|rs11743712|rs11772848|rs11774662|rs11786592|rs11789898|rs11857536|rs11869086|rs11882077|rs11923081|rs11974887|rs12150284|rs12193050|rs12196123|rs12309229|rs12354975|rs12448432|rs12476069|rs12483377|rs12493217|rs12498681|rs12526513|rs12594979|rs12686184|rs12686780|rs12731820|rs12760453|rs12790261|rs12913547|rs12939159|rs13018808|rs13071684|rs13073544|rs13089362|rs13108668|rs13138854|rs13141170|rs13167730|rs13208672|rs13297186|rs16843274|rs16856870|rs16893327|rs17006525|rs17089329|rs17182988|rs17512836|rs17665178|rs17819228|rs28368296|rs28425635|rs34372952|rs34552401|rs34944131|rs35624781|rs35973557|rs41281862|rs41310169|rs55923934|rs56042419|rs56114706|rs56921221|rs58627364|rs58671886|rs58933977|rs60581858|rs61162043|rs61301974|rs61528732|rs61814077|rs62014489|rs62014490|rs62075722|rs62257174|rs62269315|rs62279163|rs62289359|rs62292473|rs62475463|rs66560819|rs66613683|rs66756859|rs67239293|rs72620820|rs72828345|rs72843943|rs73080552|rs73181764|rs73224432|rs74454622|rs74948688|rs75327292|rs75529319|rs75828199|rs75995975|rs76210128|rs76667725|rs77016659|rs77542162|rs77583146|rs78036526|rs78253835|rs78625510|rs79177013|rs79552011|rs113542380|rs114797817|rs115040818|rs116072427|rs116713089|rs116899497|rs116998555|rs117693113|rs117801489|rs139002703|rs139498917|rs139657047|rs140869992|rs141621919|rs141773782|rs141951483|rs142662688|rs144403225|rs144596877|rs145217118|rs149879035|rs150202082|rs150629672|rs151190321|rs180976308|rs183759316|rs185413393|rs187977459|rs534975221|rs544072714
+pmid-32728164,32728164,,Genetic and environmental variation in educational attainment: an individual-based analysis of 28 twin cohorts.,abstract,,,
 pmid-32747698,32747698,,Common genetic risk variants identified in the SPARK cohort support DDHD2 as a candidate risk gene for autism.,full_text,,,
 pmid-32769997,32769997,,GWAS of thyroid stimulating hormone highlights pleiotropic effects and inverse association with thyroid cancer.,full_text,,,
 pmid-32853455,32853455,,Genome-wide Association Study and Meta-analysis on Alcohol-Associated Liver Cirrhosis Identifies Genetic Risk Factors.,full_text,gut_liver_teeth,,rs2294915|rs10401969|rs10433937|rs11134977|rs28929474
@@ -468,6 +486,7 @@ pmid-43218619,43218619,,A genome-wide meta-analysis of actinic keratosis identif
 pmid-6333941,6333941,,Otosclerosis in South Australia.,abstract,,,
 pmid-6432676,6432676,,A study of lactose absorption capacity in twins.,abstract,,,
 pmid-7199888,7199888,,A twin study of skin reflectance.,abstract,,,
+pmid-7487839,7487839,,Heritability of cognitive abilities in adult twins: comparison of Minnesota and Swedish data.,abstract,,,
 pmid-7740502,7740502,,Prevalence of protein C deficiency in the healthy population.,abstract,,,
 pmid-7742536,7742536,,Protein C deficiency in a controlled series of unselected outpatients: an infrequent but clear risk factor for venous thrombosis (Leiden Thrombophilia Study),abstract,thrombophilia,thrombophilia,rs121918143|rs121918145|rs121918146|rs121918148|rs121918149|rs121918152|rs121918153|rs121918154|rs121918158|rs121918160|rs142742242|rs199469470|rs199469471|rs199469476|rs201907715|rs757583846|rs758576042|rs764546127|rs767112991|rs772629538|rs774572099|rs780456728|rs1321566264|rs1333329860|rs1434042239|rs1456533664|rs1688218776|rs2468324848|rs2468376955
 pmid-7947234,7947234,,Prevalence of antithrombin deficiency in the healthy population.,abstract,,,
@@ -479,5 +498,7 @@ pmid-8776880,8776880,,Heritability of the big five personality dimensions and th
 pmid-8921464,8921464,,"Inguinal hernia repair: incidence of elective and emergency surgery, readmission and mortality.",abstract,,,
 pmid-8986199,8986199,,Genetic predisposition to organ-specific endpoints of alcoholism.,abstract,,,
 pmid-9207765,9207765,,The genetic contribution to dental maturation.,abstract,,,
+pmid-9421240,9421240,,"Genetic influences on muscle strength, lean body mass, and bone mineral density: a twin study.",abstract,,,
 pmid-9603795,9603795,,Association of mutations in the apolipoprotein B gene with hypercholesterolemia and the risk of ischemic heart disease.,abstract,coronary,coronary,rs5742904
+pmid-9626291,9626291,,Evidence for genetic variance in white matter hyperintensity volume in normal elderly male twins.,abstract,,,
 pmid-9700201,9700201,,,,,thrombophilia,rs5918|rs1799889

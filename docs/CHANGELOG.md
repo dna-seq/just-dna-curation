@@ -1,5 +1,8 @@
 ## 2026-12-26
 
+- Twin and family figures for 13 report sections of six modules that said "not yet found": schooling, thinking tests, two on memory, reaction time,
+  Parkinson's disease, epilepsy, stroke, lean mass, haemorrhoids, eosinophilic oesophagitis, skin colour in East Asians and Fuchs dystrophy.
+  21 papers noted, mostly from their abstracts. Dementia, three kinds of stroke and keratoconus still have none; their reasons name what was measured nearby. Not built yet.
 - eyes_ears 0.3.7 in production (6cdef3b613a4), cleared by the model-reviewer on that exact build. Its README title named 0.3.6; corrected before the publish, the digest unchanged.
 - bones_joints_pain 0.1.8 on the test registry (66e282ec4df2): about 50 % from twins for pain in several places, 26 to 35 % for back pain, and the first README table on how
   common each condition is.

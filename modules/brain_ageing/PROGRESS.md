@@ -158,3 +158,18 @@ Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on
 | Epilepsy of any kind: repeated seizures a doctor diagnoses | about 8 in 1,000 have had it, 6 in 1,000 have it now | worldwide | PMID 27986877 |
 | Generalised epilepsy: seizures that take in the whole brain from the start | 1 to 3 in 1,000 adults | the Danish island of Funen | PMID 31838768 |
 | Parkinson's disease: common spots | 5 to 6 in 100 women and 6 to 7 in 100 men, from age 45 on | France, 2010; male doctors in the United States | PMID 30145805, PMID 19188574 |
+
+## For the README: heritability figures that replace "not yet found" (written 2026-12-26, for the module seat)
+
+The entries are in `vocab.yaml`; the README table follows at the next build, and `check rows` fails on these lines until it does.
+Each figure is quoted in its paper's note in `corpus/`.
+
+| Report section | Genes overall | Who was studied | Source |
+|---|---|---|---|
+| Parkinson's disease: common spots | 27 to 34 % | twins in the United States and Sweden | PMID 30786044, PMID 21482443 |
+| Epilepsy of any kind: repeated seizures a doctor diagnoses | 70 to 88 % | Danish twins, two studies | PMID 11325572, PMID 12948623 |
+| Stroke: a blood clot or a bleed that cuts the brain's blood supply | 17 to 32 %; the higher figure is for dying of a stroke | Danish twins | PMID 11872902 |
+
+Dementia and the three kinds of stroke stay "not yet found", now with a related figure in the reason (Alzheimer's with the APOE gene, furring of the neck
+arteries, atrial fibrillation, damage to the white matter): a related figure never goes in the table's own column. Generalised epilepsy has no share either;
+among Danish twins both had it in 65 % of identical and 12 % of other pairs (pmid-12948623#q2).

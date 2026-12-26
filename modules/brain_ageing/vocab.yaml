@@ -154,22 +154,28 @@ heritability:
     groups: [generalised_epilepsy_lead]
     short: "Generalised epilepsy, from common spots"
     note: "between 34.3 % and 44.6 % of what makes people differ in their tendency to generalised epilepsy; what common spots explain together, not the spots in this section alone"
+  - {trait: "Parkinson's disease", kind: "twin", value: "0.27–0.34", cites: ["pmid-30786044#q1", "pmid-21482443#q1"], groups: [parkinsons_lead], short: "Parkinson's, twin studies", note: "27 % in twins from the United States and 34 % in Swedish twins; in the first study it was 83 % when the disease was found by the age of 50, and 19 % later"}
+  - {trait: "epilepsy of any kind", kind: "twin", value: "0.70–0.88", cites: ["pmid-11325572#q1", "pmid-12948623#q1"], groups: [epilepsy_lead], short: "Epilepsy of any kind, twin studies", note: "Danish twins, 70 % in the younger age group and 88 % in the older; 80 % in a second Danish study whose cases two neurologists confirmed"}
+  - {trait: "stroke", kind: "twin", value: "0.17–0.32", cites: ["pmid-11872902#q1"], groups: [stroke_lead], short: "Stroke of any kind, twin study", note: "Danish twins; 32 % for dying of a stroke, and 17 % for dying of one or being taken to hospital with one"}
 
 heritability_unknown:
   dementia_lead: >-
     Not yet found. The study gives a figure only on a scale that depends on how many patients it happened to
-    include, so it is no share for people in general. What the scan does say is that
-    these spots together move the odds a little and that one spot outside this section, APOE, moves them a great
-    deal more
-  stroke_lead: >-
-    Not yet found. The study gives a figure only on a scale that depends on how many patients it happened to
-    include, so it is no share for people in general
+    include, so it is no share for people in general. What the scan does say is that these spots together move
+    the odds a little and that one spot outside this section, APOE, moves them a great deal more. Related, and
+    not a stand-in: in 662 pairs of Swedish twins, 48 % of the tendency to Alzheimer's disease was inherited
+    (corpus/pmid-14755721.md), and that counts the APOE gene, which this section leaves out
   stroke_large_artery_lead: >-
     Not yet found. The study gives a figure only on a scale that depends on how many patients it happened to
-    include, so it is no share for people in general
+    include, so it is no share for people in general. Related, and not a stand-in: whether the neck arteries
+    hold any furring at all was 78 % inherited in 275 pairs of twins (corpus/pmid-23086674.md); that is not
+    the stroke itself
   stroke_cardioembolic_lead: >-
     Not yet found. The study gives a figure only on a scale that depends on how many patients it happened to
-    include, so it is no share for people in general
+    include, so it is no share for people in general. Related, and not a stand-in: atrial fibrillation, an
+    irregular heartbeat that can throw such a clot, was 62 % inherited in Danish twins
+    (corpus/pmid-19808493.md)
   stroke_small_vessel_lead: >-
     Not yet found. The study gives a figure only on a scale that depends on how many patients it happened to
-    include, so it is no share for people in general
+    include, so it is no share for people in general. Related, and not a stand-in: the amount of damage to the
+    brain's white matter seen on a scan was 71 % inherited in 145 pairs of older men (corpus/pmid-9626291.md)

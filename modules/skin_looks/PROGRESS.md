@@ -151,3 +151,12 @@ Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on
 | Acne | about 69 in 100 have had it by 16; after 25, 12 in 100 women and 3 in 100 men have it | pupils in Tirana, Albania; 749 adults examined | PMID 32259879, PMID 10495379 |
 | Atopic dermatitis (eczema) | 11 in 100 children and teenagers and 6 in 100 adults have it now | worldwide, 310 studies | PMID 39134072 |
 | Rough scaly patches from years of sun, which can turn into a skin cancer | 49 in 100 men and 28 in 100 women at an average age of 72 | Rotterdam, aged 45 and over | PMID 23510990 |
+
+## For the README: heritability figures that replace "not yet found" (written 2026-12-26, for the module seat)
+
+The entries are in `vocab.yaml`; the README table follows at the next build, and `check rows` fails on these lines until it does.
+Each figure is quoted in its paper's note in `corpus/`.
+
+| Report section | Genes overall | Who was studied | Source |
+|---|---|---|---|
+| Skin colour (East Asian) | about 82 %, on skin that the sun never reaches | 59 families in Mongolia | PMID 22198297 |
