@@ -352,5 +352,7 @@ mood_mind_habits:
   for its own trait; vertigo and sun patches have a near one. Unread, no abstract: 5907023 (otosclerosis twins), 4100315 (constipation twins).
 - 2026-12-26, how common each trait is (the roadmap item that waited on the scout, missed in the last handoff): `scout/leads/how-common.tsv` for
   bones_joints_pain and statin_response. Scripts in scout-tools/common: `prev.py QUERIES.json OUT.json` (one paced process, 14 sections in 22
-  seconds), `build.py` (refuses a quote that is not in its abstract). Next: the other modules in QUEUE order, once the curator accepts the shape.
+  seconds), `build.py` (refuses a quote that is not in its abstract). The curator accepted the shape (655271941) and asks for figures by
+  age and for women and men apart. **Done for all 18 modules with a heritability table** (`rows2.py` holds the other sixteen); 8 sections not found:
+  napping, both hands, red hair, alcohol cirrhosis, three stroke kinds, clopidogrel. dog_traits left out: it is no human module.
   A lifetime share and a share who have it now are never mixed; the two old twin papers are closed, the site answers with a bot check.
