@@ -1636,3 +1636,8 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   Content signatures, to compare with a scratch strict compile before production: thrombophilia 3b978384f16a, coronary 6704043f693d, gut 040f5b8ec00d, eyes_ears b79ec6692941, Big Five
   b32d78b4cdca. Next for each: `page_check.sh`, a review (a substitute before 01:00 for Clots and Coronary, else the model-reviewer), production, records, `done:` posts.
   Unknown, not failed: alleles exit 4 for position-named or very rare spots with no Ensembl record; thrombophilia has no score to check; Big Five has no insertion or deletion to check.
+- 00:05, 27 December: **all five pages are drawn** (`cohort_pages_2100/`: thrombophilia-3.0.11, coronary-2.4.14, gut_liver_teeth-0.3.13, eyes_ears-0.3.10, big_five-3.2.19) and agree with their builds.
+  Substitute reviewers read Clots and Coronary now; verdicts go to `review_seven/VERDICT_{thrombophilia_3.0.11,coronary_2.4.14}_substitute.md`. Big Five and Eyes and ears are asked of the
+  model-reviewer (655362221), which is back at 01:00; if it has not started by 02:00, substitutes take them.
+- **The 19:50 line is wrong about Gut and Bones: they do not say it for men.** Gut 0.3.13 is not released: its hernia texts at rs35318931, rs56976399, rs5905042, rs5934505, rs6608476 and rs7890102
+  need the sentence about a man's one copy (655362142). Then build 0.3.14. Bones needs it at rs1507220 and rs4403550, in its next version. Coronary and sleep do say it, in other words.

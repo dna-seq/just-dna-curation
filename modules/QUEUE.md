@@ -11,7 +11,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 3 | sleep_rhythm_quirks | | 1.0.17 in production (just-dna-seq, 26 Dec) |
 | 4 | skin_looks | curator | 0.4.12 in production (just-dna-seq, 26 Dec); no wrinkles section: the paper that could have reopened it reports perceived facial age (1bee3752) |
 | 5 | eyes_ears | curator | 0.3.9 in production, 642 spots; 0.3.10 on the test registry (26 Dec): X-chromosome results for men; waits for its page and review |
-| 6 | gut_liver_teeth | curator | 0.3.12 in production; 0.3.13 on the test registry (26 Dec): five results with guideline steps; waits for its page and review |
+| 6 | gut_liver_teeth | curator | 0.3.12 in production; 0.3.13 on the test registry has guideline steps in five results but goes no further: six hernia results on the X chromosome say nothing of men's one copy; 0.3.14 waits for the curator's rows |
 | 7 | bones_joints_pain | curator | 0.1.8 in production (26 Dec) |
 | 8 | heart_vessels | curator | 0.1.4 in production, its first public version (just-dna-seq, 26 Dec): blood pressure only; the other traits follow |
 | 9 | brain_ageing | curator | 0.1.4 in production (26 Dec) |
