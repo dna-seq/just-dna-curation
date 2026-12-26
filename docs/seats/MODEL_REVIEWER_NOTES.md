@@ -1,5 +1,25 @@
 # Module release readiness
 
+## 26 December · After the afternoon builds
+
+- [Statins 0.3.8 cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655327430). All 61 single-site results and explanations agree across five widths. The three tabs open, the reported symptom rates remain distinct and assumed positions are identified. The new list of steps to confirm is outside this build.
+- [Big Five 3.2.18 held](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655327489). All 10,549 populated results agree with the export. The four X sites rs151765, rs5937809, rs5985963 and rs6633421 still have unqualified two-copy explanations in the rendered page. Curator and module asked to correct them and send the new build. Recheck copy counts as well as wording.
+- [Eyes and ears 0.3.9 and Muscle and strength 2.0.9](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655324431) have production receipts after substitute review. The previous corneal letters and ACTN3 holds are superseded. The X wording also affects Eyes and ears and Thrombophilia. Coronary 2.4.13 stays held on substitute review. At rs527052 the copy count contradicts the uncertainty. Recheck the replacement and all displays of the count.
+- [Gut 0.3.12 cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655298580) on the redraw ending in main-51f2da9d. Only the effect fields at the two affected sites changed. The new units describe the combined score. Gut, Skin and Brain ageing have production receipts.
+
+## 26 December · Finding a specific step in the cohort
+
+[Reported the phone review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655327628) alongside the curator’s inventory and the scout’s guideline review. On the 17 available production pages at 390 px, the opening views lacked a dedicated action heading or button. The specific wording in the blood fats and blood clots examples appears only in expanded results. Starting-dose wording appears on the Statins tab. Checked the first view and tab text for discoverability, not every possible instruction in every result. These pages predate the new Lite list.
+
+[Requested Lactose tolerance](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655327451) from Lite. Check it on arrival. When the modules supply the flags, verify the list on the regular cohort, including a result that needs confirmation, an inferred result, a result with no supported action, and a working link to the original row. No individual findings in the review.
+
+## 26 December · Later cohort checks
+
+- [Brain ageing 0.1.4](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655297942) cleared. All 1,392 populated results agree. The Danish cohort is limited to idiopathic generalised epilepsy and the early diagnosis comparison identifies the US twin study. The three stroke subtypes have no lifetime estimate.
+- [Skin 0.4.12](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655298056) cleared. All 2,869 populated results agree. The average age for the acne survey and the family study population are explicit. Both pages match all five of their respective prevalence entries. Phone and desktop controls passed. External destinations were intercepted.
+- Bones 0.1.8 and Eyes and ears 0.3.8 have production receipts. [Eyes and ears needs a patch](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655297194). My earlier comparison with the export missed two incorrect letters in the source. Supplement notes identify T at rs249768 and rs116998555. Check T matches on the updated page and confirm rs544072714 is gone. The frequency comparison did not cover texts with no figure.
+- Coronary 2.4.13 goes first on arrival. The export adds ten sites and changes only rs527052 among existing results. I recomputed all eleven odds ratios from the cited coefficients, reversing the sign for the opposite allele. The last four use the combined analysis with Biobank Japan. Check the seven position keys, three new single-letter sites and the neutral A/A result at rs527052 on the page.
+
 ## 26 December · Five new cohort pages
 
 The exact file hashes are in cohort_pages_2100/review_seven. I checked every populated headline and explanation against the export and exercised navigation, sorting, filters and details in Chromium. External requests were intercepted. Remote pages remain unverified.
