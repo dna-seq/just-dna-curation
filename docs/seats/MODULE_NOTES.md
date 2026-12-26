@@ -1622,3 +1622,6 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   rs151765, rs5937809, rs5985963 and rs6633421 in Big Five. The curator is asked for the rows; coronary, bones, gut and sleep already say it for men. Build thrombophilia first.
 - 20:20: **the curator is stopped at a safeguard menu since 17:24** (655302014) and has read none of my requests; a changed session file is only wakes queuing. Everything left waits for its
   rows: coronary rs527052, the 14 X-chromosome texts. The lead is asked who may write them meanwhile; this seat never edits rows. The kit's pin is at v0.8.19 (the scout moved it).
+- 21:20: **the curator works again.** 127679cd7 gives specific steps in six results (gut 3, thrombophilia 2, coronary 1). Build each module once, when the curator says its rows are complete:
+  thrombophilia after its five X-chromosome texts, coronary after rs527052 is dropped and lipoprotein(a) is in, gut after PNPLA3 and UGT1A1, then eyes_ears and Big Five. The model-reviewer is
+  out of quota until 01:00 on 27 December. The lead is asked for `actionability` in the export (reply under 655329334).
