@@ -1,4 +1,4 @@
-# Gut, liver and teeth (version 0.3.10)
+# Gut, liver and teeth (version 0.3.11)
 
 This module reads places in your DNA linked to fifteen traits of the gut, the gullet, the liver and the teeth: common
 complaints such as haemorrhoids and gallstones, measures such as liver fat, and a few conditions a doctor treats.
@@ -144,12 +144,19 @@ section holds rows of more than one trait, its row names each.
 | Irritable bowel syndrome | 0 to 57 % (twins, twin studies disagree widely) | about 6 % | Uncertain: studies disagree |
 | Alcohol-related cirrhosis | 50 % (15,924 twin pairs followed into their seventies; most of what is inherited is the liability to alcoholism itself rather than to the liver damage) | not yet found | Moderate |
 | Blood bilirubin | about 49 % (family studies, Framingham families; much of it sits at the UGT1A1 gene) | not yet found | Moderate (genes overall; common spots not yet found) |
-| Tooth development with baby-tooth counts, lower confidence | not yet found | about 25 % (number of baby teeth in infancy, the lower-confidence measure; none published for development seen on X-rays) | Low to moderate |
-| Tooth development in children | not yet found | not yet found | Unknown: no figure for tooth development seen on X-rays; the published ones are for when baby teeth come through and how many there are |
+| Tooth development with baby-tooth counts, lower confidence | not yet found | about 25 % (number of baby teeth in infancy, the lower-confidence measure; for development seen on X-rays a small twin study gives about 43 %) | Low to moderate |
+| Tooth development in children | about 43 % (58 pairs of twins, teeth read from X-rays; what the twins shared at home explained about half; one small study from 1997, read from its abstract) | not yet found | Uncertain: one small twin study |
 
 Where a share from common DNA spots is known, it is low: most of the differences between people come from something
 other than these spots. The family and twin figures are higher because they count all inherited influences. Bilirubin is
 the exception: much of its inherited part sits at the one gene this module reads.
+
+## What changed in 0.3.11
+
+- **Repeat tests are told more fully.** Seven gallstone spots say what a separate Finnish group found. Four spots for stool
+  frequency say what a later study of 100,640 East Asian people showed. Forty-two hernia spots say how the four follow-up groups pointed.
+- **Tooth development seen on X-rays has a figure from twins,** about 43 %, from one small study.
+- No spot, figure or direction of a result changed.
 
 ## What changed in 0.3.10
 
