@@ -1,5 +1,8 @@
 ## 2026-12-26
 
+- cognitive_intelligence 3.0.5 in production (9f38ba6601e2), cleared by the model-reviewer on that exact build.
+- eyes_ears, the hold of 0.3.6: two sections have plain titles, "Corneal thickness after accounting for a nearby DNA change" and
+  "Open-angle glaucoma in studies across several continents". Not built yet.
 - lipidmetabolism 3.0.14 on the test registry (bb697b43ce3a), waiting for its page and review. What changed is in its README.
 - eyes_ears 0.3.6 on the test registry (d9874449de29), waiting for its page and review. What changed is in its README.
 - gut_liver_teeth 0.3.11 on the test registry (1fd4bb98896c), waiting for its page and review. What changed is in its README.

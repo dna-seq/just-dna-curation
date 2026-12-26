@@ -1495,7 +1495,7 @@ The curator's fixes landed (c16f64962, 9f15f0cca). All six were exported, enrich
 
 | Order | Module | Digest | Production | To recheck |
 |---|---|---|---|---|
-| 1 | cognitive_intelligence 3.0.5 | 9f38ba6601e2 | 3.0.3 | the KIBRA section's name and heritability line |
+| 1 | cognitive_intelligence 3.0.5 | 9f38ba6601e2 | **3.0.5, public 13:53** | the KIBRA section's name and heritability line |
 | 2 | big_five_personality_snps 3.2.17 | 3e42c1b4b400 | 3.2.11 | loneliness 4.2 to 8.1 %, six spots, the 2026 study's silence |
 | 3 | bones_joints_pain 0.1.7 | 22cb0def8229 | 0.1.4 | 72 migraine texts, two twin figures, rs429358, 15 spots |
 | 4 | gut_liver_teeth 0.3.11 | 1fd4bb98896c | 0.3.6 | 7 gallstone, 4 stool, 42 hernia spots; tooth development 43 % |
@@ -1510,3 +1510,5 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
   (19 bones, 3 eyes, 1 gut), as before. `check indels` passes for all 32 insertions and deletions
   (21 bones, 6 eyes, 3 blood fats, 2 gut); it needs `CURATION_ASSEMBLIES` set in the same command, else it answers unknown.
 - The statins page `statin-0.3.7-main-a7e92942.html` is right: the 14 links land on their own gene, and the reviewer closed both points.
+- 13:50: the pages of the first five came and equal their builds (headlines and texts of every person, by script; 390 px fits). The model-reviewer took all five
+  (655267923) and writes one verdict each in `review_seven/`. Blood fats' page is still being drawn. Desk 224 and 251 are withdrawn, both long settled.
