@@ -1533,8 +1533,8 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
 |---|---|---|
 | cognitive_intelligence 3.0.5, big_five_personality_snps 3.2.17 | **public** | nothing |
 | gut_liver_teeth 0.3.11 (1fd4bb98896c), lipidmetabolism 3.0.14 (bb697b43ce3a) | **public** since 15:03, cleared by the model-reviewer | nothing |
-| eyes_ears 0.3.7 (6cdef3b613a4) | page equals 0.3.6's but for the two section names; the model-reviewer rechecks those two sections (its page is posted, 655275205) | verdict file, then publish |
-| bones_joints_pain 0.1.7 (22cb0def8229) | **HELD** by a substitute (`review_seven/VERDICT_bones_joints_pain_0.1.7.md`): pain in several places says "36 %, the nearest measure", but twins give about 50 % and more for chronic widespread pain. Curator asked, 655276771 (opens with wait:) | when `vocab.yaml` lands: 0.1.8, list below |
+| eyes_ears 0.3.7 (6cdef3b613a4) | **public** since 15:05, cleared by the model-reviewer | nothing |
+| bones_joints_pain 0.1.8 (66e282ec4df2) | on the test registry since 15:06; its page is asked of just-dna-lite | page check, then the model-reviewer reads the two pain lines and the new table, then publish (production has 0.1.4) |
 | thrombophilia, statin_response | rows or tables ready for a next version | after the above, see the bullets of 14:20 and 14:37 |
 
 **The README of bones 0.1.8 (mine):** line 1 still says 0.1.6; both heritability tables (pain in several places, and back pain as the curator settles it); "did not ask in how many
@@ -1548,3 +1548,7 @@ README text can still be corrected before that publish, since it does not move t
 **Page checks, a minute each, side by side** (audits folder, `module_seat_scripts/`): `readme_on_page.py`, `page_vs_build.py` (reads the JSON of `short_check/dump.py`), `position_spots.py` for
 rows named by position only, `manifest_compare.py`. The last three hold a scratch path and the page names at the top: set them first. Set `PLAYWRIGHT_BROWSERS_PATH` after sourcing `~/.bashrc`.
 - 15:05: the curator's bones figures landed (13c1eaa1f) and the README for 0.1.8 is written; its enrichment runs. Old lookups in `title_rebuild_backup/bones_joints_pain_1226d/`.
+- 15:10: bones 0.1.8 passes rows, reader, quotes and indels; it carries no score. `check alleles` was not run on it: only one spot's text changed since 0.1.7.
+  `CURATION_ASSEMBLIES` is the `assemblies` folder beside `sources` on the large volume; set it in the same command.
+- The curator's "How common is it" tables stand at the end of `PROGRESS.md` in every module that can have one (22df7ce57). Each goes into that module's next version,
+  never a build under review. Next versions with something ready: thrombophilia (the ARHGAP42 row and its table), then statin_response.

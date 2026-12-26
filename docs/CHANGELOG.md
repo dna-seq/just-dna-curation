@@ -1,5 +1,8 @@
 ## 2026-12-26
 
+- eyes_ears 0.3.7 in production (6cdef3b613a4), cleared by the model-reviewer on that exact build. Its README title named 0.3.6; corrected before the publish, the digest unchanged.
+- bones_joints_pain 0.1.8 on the test registry (66e282ec4df2): about 50 % from twins for pain in several places, 26 to 35 % for back pain, and the first README table on how
+  common each condition is.
 - lipidmetabolism 3.0.14 in production (bb697b43ce3a), cleared by the model-reviewer on that exact build.
 - gut_liver_teeth 0.3.11 in production (1fd4bb98896c), cleared by the model-reviewer on that exact build.
 - How common each condition is, for eleven more modules: 42 sections, from 43 papers noted (ten read whole, the rest as abstracts). The

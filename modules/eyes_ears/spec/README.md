@@ -1,4 +1,4 @@
-# Eyes and ears (version 0.3.6)
+# Eyes and ears (version 0.3.7)
 
 This module reads places in your DNA linked to three eye conditions, to the thickness of the cornea (the clear front of the
 eye) and how it springs back under a puff of air, and to two ear and balance conditions: otosclerosis and vertigo.
