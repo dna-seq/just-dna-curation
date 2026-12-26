@@ -1507,5 +1507,6 @@ model-reviewer (back since 26 Dec morning), read `latest_version` on production 
 just-dna-lite/writer and the lead. The lookups before these builds are in `title_rebuild_backup/<name>_1226c/`.
 
 - Checks of these builds: rows, reader, quotes and scores pass for all six (bones has no score); `check alleles` is unknown for 23 spots named by position only
-  (19 bones, 3 eyes, 1 gut), as before. `check indels` was not run this time.
+  (19 bones, 3 eyes, 1 gut), as before. `check indels` passes for all 32 insertions and deletions
+  (21 bones, 6 eyes, 3 blood fats, 2 gut); it needs `CURATION_ASSEMBLIES` set in the same command, else it answers unknown.
 - The statins page `statin-0.3.7-main-a7e92942.html` is right: the 14 links land on their own gene, and the reviewer closed both points.
