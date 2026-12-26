@@ -40,7 +40,9 @@ genotypes:
     found the same direction. Most of the difference between blue and brown eyes comes from one spot near the HERC2
     gene; this one moves the score by a fraction of that. Your eye colour itself is the best guide to your eye
     colour. The same spot is also linked to tanning: in a UK Biobank study each copy of the A version went with 1.29
-    times the odds of tanning poorly.
+    times the odds of tanning poorly. The same spot is also among the findings for melanoma, the most serious kind
+    of skin cancer: in a study of about 412,000 people, each copy of the G version went with 0.83 times the odds of
+    melanoma.
 - genotype: A/G
   state: neutral
   phenotype: 'Browner eyes: 1 G'
@@ -52,7 +54,9 @@ genotypes:
     replication in 35,501 other Europeans found the same direction. Most of the difference between blue and brown
     eyes comes from one spot near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour
     itself is the best guide to your eye colour. The same spot is also linked to tanning: in a UK Biobank study each
-    copy of the A version went with 1.29 times the odds of tanning poorly.
+    copy of the A version went with 1.29 times the odds of tanning poorly. The same spot is also among the findings
+    for melanoma, the most serious kind of skin cancer: in a study of about 412,000 people, each copy of the G
+    version went with 0.83 times the odds of melanoma.
 - genotype: A/A
   state: neutral
   phenotype: 'Eye colour: 0 G copies'
@@ -64,7 +68,9 @@ genotypes:
     found the same direction. Most of the difference between blue and brown eyes comes from one spot near the HERC2
     gene; this one moves the score by a fraction of that. Your eye colour itself is the best guide to your eye
     colour. The same spot is also linked to tanning: in a UK Biobank study each copy of the A version went with 1.29
-    times the odds of tanning poorly.
+    times the odds of tanning poorly. The same spot is also among the findings for melanoma, the most serious kind
+    of skin cancer: in a study of about 412,000 people, each copy of the G version went with 0.83 times the odds of
+    melanoma.
 studies:
 - note: pmid-33692100
   quote: q36

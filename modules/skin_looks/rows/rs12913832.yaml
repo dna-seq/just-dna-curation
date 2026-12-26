@@ -49,7 +49,9 @@ genotypes:
     on a three-step skin darkness scale. The same spot is also linked to hair colour. In a study of 283,410 people
     of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond
     (lowest) to black (highest), the A version went with a score +0.499 standard deviations compared with the G
-    version; a plus means darker hair, a minus lighter.
+    version; a plus means darker hair, a minus lighter. The same spot is also among the findings for melanoma, the
+    most serious kind of skin cancer: in a study of about 412,000 people, each copy of the A version went with 0.88
+    times the odds of melanoma.
 - genotype: A/G
   state: neutral
   phenotype: 'Tans better: 1 A, 0.74× odds/copy'
@@ -65,7 +67,9 @@ genotypes:
     were rated darker on a three-step skin darkness scale. The same spot is also linked to hair colour. In a study
     of 283,410 people of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour,
     coded from blond (lowest) to black (highest), the A version went with a score +0.499 standard deviations
-    compared with the G version; a plus means darker hair, a minus lighter.
+    compared with the G version; a plus means darker hair, a minus lighter. The same spot is also among the findings
+    for melanoma, the most serious kind of skin cancer: in a study of about 412,000 people, each copy of the A
+    version went with 0.88 times the odds of melanoma.
 - genotype: G/G
   state: neutral
   phenotype: 'Tanning response: 0 A copies'
@@ -81,7 +85,9 @@ genotypes:
     on a three-step skin darkness scale. The same spot is also linked to hair colour. In a study of 283,410 people
     of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond
     (lowest) to black (highest), the A version went with a score +0.499 standard deviations compared with the G
-    version; a plus means darker hair, a minus lighter.
+    version; a plus means darker hair, a minus lighter. The same spot is also among the findings for melanoma, the
+    most serious kind of skin cancer: in a study of about 412,000 people, each copy of the A version went with 0.88
+    times the odds of melanoma.
 studies:
 - note: pmid-29739929
   quote: q22

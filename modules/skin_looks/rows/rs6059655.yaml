@@ -54,7 +54,8 @@ genotypes:
     version; a plus means darker hair, a minus lighter. The same spot is also linked to red hair. In UK Biobank,
     comparing 15,731 people with red hair against 283,920 with black or brown hair, each copy of the A version went
     with 1.879 times the odds of red hair compared with the G version. Most red hair comes from the MC1R gene, not
-    from here.
+    from here. The same spot is also among the findings for melanoma, the most serious kind of skin cancer: in a
+    study of about 412,000 people, each copy of the A version went with 1.45 times the odds of melanoma.
 - genotype: A/G
   state: neutral
   phenotype: 'Tans worse: 1 A, 1.69× odds/copy'
@@ -73,7 +74,9 @@ genotypes:
     compared with the G version; a plus means darker hair, a minus lighter. The same spot is also linked to red
     hair. In UK Biobank, comparing 15,731 people with red hair against 283,920 with black or brown hair, each copy
     of the A version went with 1.879 times the odds of red hair compared with the G version. Most red hair comes
-    from the MC1R gene, not from here.
+    from the MC1R gene, not from here. The same spot is also among the findings for melanoma, the most serious kind
+    of skin cancer: in a study of about 412,000 people, each copy of the A version went with 1.45 times the odds of
+    melanoma.
 - genotype: G/G
   state: neutral
   phenotype: 'Tanning response: 0 A copies'
@@ -92,7 +95,8 @@ genotypes:
     version; a plus means darker hair, a minus lighter. The same spot is also linked to red hair. In UK Biobank,
     comparing 15,731 people with red hair against 283,920 with black or brown hair, each copy of the A version went
     with 1.879 times the odds of red hair compared with the G version. Most red hair comes from the MC1R gene, not
-    from here.
+    from here. The same spot is also among the findings for melanoma, the most serious kind of skin cancer: in a
+    study of about 412,000 people, each copy of the A version went with 1.45 times the odds of melanoma.
 studies:
 - note: pmid-29739929
   quote: q24
