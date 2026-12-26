@@ -25,6 +25,13 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - Big Five: mood instability's twin figure is in (`holds1226/mood.py`), wellbeing had both already, and no twin study of worry was found.
 - **An odds ratio of a letter's frequency is not a figure per copy** (ACTN3, 2026-12-26): in a pooled study of one gene, read the figures by genotype and
   look for an additive model before writing "per copy". `holds1226/allelic.py` and `allelic2.py` list per-copy figures that stand on no genome-wide scan.
+- **Two roadmap items are done on this seat's side, told to the lead 2026-12-26:** statins' note on disagreeing units (real, one spot, in its
+  PROGRESS) and the 31 open positions (all written; CYP2C19's are in production in drug_response 0.1.3, SLCO1B1 `*45` and CYP2C9 `*36` in
+  statin_response 0.3.7; CYP2D6's and CYP2B6's wait in `panel_additions/` for those genes' release).
+- **A unit lost in the report:** the compiled row holds no unit where its study lines differ, and the report takes it from the line with the row's
+  own figure. `holds1226/units_lost.py` runs the report's own function over every spec: two gut spots stay without one (rs263771, rs55769264: the
+  paper prints the same number for two outcomes), asked of just-dna-lite; the rows are right.
+- **PMC's open-data store** (docs/ROADMAP.md) holds Icick 2025's text (PMC12048032) but none of its supplement, and the gout paper is not in PMC.
 - **"How common is it" is written for every module that can have it** (2026-12-26): a table in each PROGRESS.md for the module seat, a
   note per paper; `curator-scripts/holds1226/common.py`, `common2.py`, `common3.py`, `commonlib.py`. just-dna-lite reads no such table
   yet (the lead asked them). Open: raised lipoprotein(a)'s source study; napping's and red hair's counts, in the sections' own studies.

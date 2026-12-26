@@ -137,6 +137,13 @@ The curator's order of work for this module, and why that order.
 - 2026-12-26, the hold of 0.3.5 (the curator's statin_fix1226/fix.py): rs12975366 again. The trial's figure for both arms is
   Table 4's main effects 1.17, the 1.35 being the placebo arm's; the pooled 1.34 includes the trial's placebo half; the C/T and
   C/C texts say which figure compares what, and name the pooled study with no clear difference.
+- 2026-12-26, the build note "study effect units disagree" (the roadmap's item from 0.3.0) read at every place it fires, by the
+  compiler's own check. It fires at one spot, rs12975366, and already did in 0.3.0's table; no SLCO1B1 or CYP2C9 line raises it in either.
+  The seven study lines there measure seven different things (doctor-confirmed muscle damage, the pooled outcome, muscle pain on the
+  drug against the dummy pill in each of two groups, muscle pain by genotype, raised enzyme with stopping, not tolerating the lowest
+  dose), and each unit and figure is the one its quote prints (pmid-29020356#q3, q6, q8, q9, q11, q12). So the disagreement is
+  real, nothing changes, and the note will stay. The compiled file then holds no unit for the row, but the report takes the unit
+  from the study line with the row's own figure, 1.48, so the reader sees it.
 
 ## For the README: how common is it (written 2026-12-26, for the module seat)
 
