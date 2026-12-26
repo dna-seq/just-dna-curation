@@ -2680,7 +2680,6 @@ rs5766565,skin_looks,no,,yes,added,B
 rs5820757,coronary,yes,B,yes,kept,B
 rs5827412,brain_ageing,no,,yes,added,B
 rs5867305,coronary,yes,B,yes,kept,B
-rs5887949,coronary,no,,yes,added,B
 rs5905042,gut_liver_teeth,no,,yes,added,B
 rs5929743,coronary,yes,B,no,,
 rs5934505,gut_liver_teeth,no,,yes,added,B
@@ -4489,10 +4488,8 @@ rs11256168,big_five_personality_snps,no,,yes,added,A
 rs11258652,sleep_rhythm_quirks,no,,yes,added,A
 rs11260936,gut_liver_teeth,no,,yes,added,C
 rs11264302,sleep_rhythm_quirks,no,,yes,added,B
-rs11316597,coronary,no,,yes,added,B
 rs11381530,thrombophilia,yes,B,yes,kept,B
 rs11407151,lipidmetabolism,yes,B,yes,kept,B
-rs11410951,coronary,no,,yes,added,B
 rs11454753,vo2max,yes,C,yes,kept,C
 rs11465228,coronary,yes,B,no,,
 rs11466359,coronary,yes,B,no,,
@@ -5695,7 +5692,6 @@ rs35202074,brain_ageing,no,,yes,added,B
 rs35203651,lipidmetabolism,yes,A,yes,re-tiered,B
 rs35207506,big_five_personality_snps,no,,yes,added,B
 rs35217539,big_five_personality_snps,no,,yes,added,B
-rs35219138,coronary,no,,yes,added,B
 rs35225200,thrombophilia,yes,B,yes,kept,B
 rs35230793,big_five_personality_snps,no,,yes,added,B
 rs35232147,metabolism_kidneys,no,,yes,added,B
@@ -5798,7 +5794,6 @@ rs41293876,skin_looks,no,,yes,added,A
 rs41309280,lipidmetabolism,yes,B,yes,kept,B
 rs41310169,eyes_ears,no,,yes,added,B
 rs41311445,bodybuilding,no,,yes,added,B
-rs41312891,coronary,no,,yes,added,A
 rs41314549,bones_joints_pain,no,,yes,added,B
 rs41380347,lactose_tolerance,no,,yes,added,S
 rs41384744,big_five_personality_snps,no,,yes,added,A
@@ -5999,7 +5994,6 @@ rs60073596,brain_ageing,no,,yes,added,B
 rs60154123,coronary,yes,A,no,,
 rs60154857,bones_joints_pain,no,,yes,added,B
 rs60222088,sleep_rhythm_quirks,no,,yes,added,A
-rs60315715,coronary,no,,yes,added,A
 rs60360195,gut_liver_teeth,no,,yes,added,B
 rs60401382,brain_ageing,no,,yes,added,B
 rs60493905,big_five_personality_snps,no,,yes,added,B
@@ -6491,7 +6485,6 @@ rs74952329,big_five_personality_snps,no,,yes,added,A
 rs74963256,lipidmetabolism,yes,B,yes,kept,B
 rs75002882,bones_joints_pain,no,,yes,added,B
 rs75054794,lipidmetabolism,yes,B,yes,kept,B
-rs75082222,coronary,no,,yes,added,B
 rs75108487,big_five_personality_snps,no,,yes,added,B
 rs75113691,lipidmetabolism,yes,B,yes,kept,B
 rs75160195,coronary,yes,A,no,,
@@ -7177,7 +7170,10 @@ rs2526594866,thrombophilia,yes,S,yes,kept,S
 1-45853319-CAG-C,bones_joints_pain,no,,yes,added,B
 10-110813930-CAG-C,vo2max,no,,yes,added,C
 10-30775253-GCTTCTGGCTTAAGC-G,eyes_ears,no,,yes,added,B
+10-33227445-T-TA,coronary,no,,yes,added,B
 10-49109488-A-AT,gut_liver_teeth,no,,yes,added,B
+11-111750675-C-CA,coronary,no,,yes,added,B
+11-13274204-AT-A,coronary,no,,yes,added,B
 11-33317810-T-A,dog_traits,no,,yes,added,A
 11-33326685-C-T,dog_traits,no,,yes,added,A
 11-33326726-ACCT-A,dog_traits,no,,yes,added,A
@@ -7195,7 +7191,9 @@ rs2526594866,thrombophilia,yes,S,yes,kept,S
 16-58965448-TCCC-T,dog_traits,no,,yes,added,F
 17-47617876-AT-A,eyes_ears,no,,yes,added,A
 17-71191075-AT-A,bones_joints_pain,no,,yes,added,B
+19-41284181-GTTATGGTA-G,coronary,no,,yes,added,A
 2-55815715-TTGAAA-T,bones_joints_pain,no,,yes,added,B
+21-43698032-A-AT,coronary,no,,yes,added,B
 3-122223866-G-GA,metabolism_kidneys,no,,yes,added,B
 3-124763647-TTTGTTGAAC-T,bones_joints_pain,no,,yes,added,B
 3-35603948-GA-G,bones_joints_pain,no,,yes,added,B
@@ -7208,8 +7206,10 @@ rs2526594866,thrombophilia,yes,S,yes,kept,S
 6-151881486-GT-G,bones_joints_pain,no,,yes,added,B
 6-152025055-TC-T,bones_joints_pain,no,,yes,added,B
 6-45986774-ATCTC-A,vo2max,no,,yes,added,C
+7-140060740-TCCCTGCTCTC-T,coronary,no,,yes,added,B
 7-37932160-GT-G,bones_joints_pain,no,,yes,added,B
 8-30596692-CA-C,eyes_ears,no,,yes,added,A
+9-120964471-GCAAA-G,coronary,no,,yes,added,A
 9-137357006-G-A,bones_joints_pain,no,,yes,added,B
 cyp2c19_17_17_clopidogrel,drug_response,no,,yes,kept,S
 cyp2c19_17_2_clopidogrel,drug_response,no,,yes,kept,S

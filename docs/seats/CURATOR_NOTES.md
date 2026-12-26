@@ -30,6 +30,7 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   statin_response 0.3.7; CYP2D6's and CYP2B6's wait in `panel_additions/` for those genes' release).
 - **Coronary's 20 missing leads are settled** (`curator-scripts/coronary_leads/`, PROGRESS): ten rows, one already held under a newer name, nine left
   out for their letters. **Before a lead is called missing, look up its name at Ensembl**: three of the 20 were older names.
+  **A new insertion or deletion is named by GRCh38 position from the start**, never by rs number, when dbSNP holds it both ways.
 - **Open, worth doing in every module: the study's frequency against sequenced genomes** (`coronary_leads/freq2.py`, 18 names a request, five
   requests at once; 90 at once time out). A version common in imputed data and absent from sequencing makes the common result say nothing.
 - **"No difference" needs more than an interval that reaches 1.00**: write "no clear difference" (ACTN3, held by the model-reviewer).

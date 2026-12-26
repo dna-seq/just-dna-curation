@@ -1,4 +1,3 @@
-rsid: rs5887949
 gene: PARP12
 group: anchor_lead
 verdict: added
@@ -9,7 +8,10 @@ verdict_reason: >-
   (7:139760540_T_TCCCTGCTCTC). The anchor gives T (frequency 0.2165) an odds ratio of 0.9647, P 3.80729e-08, in
   its primary analysis (pmid-36474045#q73). Genotypes are the anchor's own letter strings; the 1000 Genomes
   Europeans hold the two lengths at the study's frequencies (db-ensembl-116#q339). Tier B: no genome-wide result
-  in a sample outside the anchor's was found in Tcheandjieu 2022's tables of known and new loci.
+  in a sample outside the anchor's was found in Tcheandjieu 2022's tables of known and new loci. Named by its
+  GRCh38 position, 7:140060740 TCCCTGCTCTC>T, and not by rs5887949: dbSNP holds both a gained and a lost stretch
+  under that number, and an enrichment by number writes the change both ways, which could read the ordinary
+  version as two copies of the changed one.
 tier:
   value: B
   cites:

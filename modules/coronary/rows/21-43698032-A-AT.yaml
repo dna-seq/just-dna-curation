@@ -1,4 +1,3 @@
-rsid: rs35219138
 gene: RRP1B
 group: anchor_lead
 verdict: added
@@ -8,7 +7,9 @@ verdict_reason: >-
   1.82e-08; the primary analysis alone gives P 7.535e-08, not genome-wide (pmid-36474045#q77). Genotypes are the
   anchor's own letter strings; the 1000 Genomes Europeans hold the two lengths at the study's frequencies
   (db-ensembl-116#q343). Tier B: no genome-wide result in a sample outside the anchor's was found in Tcheandjieu
-  2022's tables of known and new loci.
+  2022's tables of known and new loci. Named by its GRCh38 position, 21:43698032 A>AT, and not by rs35219138:
+  dbSNP holds both a gained and a lost stretch under that number, and an enrichment by number writes the change
+  both ways, which could read the ordinary version as two copies of the changed one.
 tier:
   value: B
   cites:

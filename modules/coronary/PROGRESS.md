@@ -8,7 +8,8 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
   insertion, deletion and mirror-letter pair among them, 20 by the scout's list of 2026-12-14. Written: rs10857147, rs11316597, rs4345341,
   rs5887949, rs11410951, rs35219138, rs75082222 at tier B; rs41312891, rs12468870 and rs60315715 at tier A, the last on US veterans alone.
   rs5887949 and rs60315715 are the anchor's rs756142636 and rs768453105, older names. The seven insertions and deletions were held against
-  GRCh38 by hand (base before them, leftmost place); `check indels` says "not checked" until the module seat's enrichment places them.
+  GRCh38 by hand and by `check indels`. Their files are named by GRCh38 position (11-13274204-AT-A and so on), the rs number standing in the
+  verdict's reason: dbSNP holds the change both ways under each number (held by the module seat, 2026-12-26).
 - **Nine of the 20 are left out on purpose**: rs10131894, rs10176176, rs11585169, rs2492304, rs8000794, rs884811, rs2285219, rs7622417,
   rs8176893. Each is A/T or C/G with both versions near half in Europeans, so two of the same letter cannot be matched and the row would
   say nothing to about half of its readers. Take them only if the strand rule changes. The twentieth, rs2457480, is rs527052, held already.

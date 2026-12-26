@@ -1,4 +1,3 @@
-rsid: rs11316597
 gene: ARNTL
 group: anchor_lead
 verdict: added
@@ -8,7 +7,9 @@ verdict_reason: >-
   analysis (pmid-36474045#q70). The effect is written for the less common AT, with the odds ratio inverted.
   Genotypes are the anchor's own letter strings; the 1000 Genomes Europeans hold the two lengths at the study's
   frequencies (db-ensembl-116#q336). Tier B: no genome-wide result in a sample outside the anchor's was found in
-  Tcheandjieu 2022's tables of known and new loci.
+  Tcheandjieu 2022's tables of known and new loci. Named by its GRCh38 position, 11:13274204 AT>A, and not by
+  rs11316597: dbSNP holds both a gained and a lost stretch under that number, and an enrichment by number writes
+  the change both ways, which could read the ordinary version as two copies of the changed one.
 tier:
   value: B
   cites:

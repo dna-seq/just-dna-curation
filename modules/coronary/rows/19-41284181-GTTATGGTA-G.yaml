@@ -1,4 +1,3 @@
-rsid: rs60315715
 gene: HNRNPUL1
 group: anchor_lead
 verdict: added
@@ -12,7 +11,10 @@ verdict_reason: >-
   1.511e-9 in the white participants of the Million Veteran Program alone, who are not in the anchor
   (pmid-35915156#q12, columns pmid-35915156#q10), and raises the odds as this row's G does. The anchor gives this
   lead r2 0.924 with rs73045269 (Supplementary Table 3), and rs15052 has r2 0.95 with rs73045269
-  (db-ensembl-116#q334); the pair itself is not in the record, so their link is inferred through it.
+  (db-ensembl-116#q334); the pair itself is not in the record, so their link is inferred through it. Named by its
+  GRCh38 position, 19:41284181 GTTATGGTA>G, and not by rs60315715: dbSNP holds both a gained and a lost stretch
+  under that number, and an enrichment by number writes the change both ways, which could read the ordinary
+  version as two copies of the changed one.
 tier:
   value: A
   cites:

@@ -1,4 +1,3 @@
-rsid: rs41312891
 gene: C5
 group: anchor_lead
 verdict: added
@@ -10,7 +9,9 @@ verdict_reason: >-
   adds the Million Veteran Program to the anchor's consortia, leads the same signal with rs62578408 C (frequency
   0.0663, beta -0.0469, P 8.377e-9) (pmid-35915156#q14); r2 0.98 in 1000 Genomes Europeans (db-ensembl-116#q332),
   and the two rarer versions pair by frequency and point the same way. It shares cohorts with the anchor, and the
-  veterans' own result is not printed.
+  veterans' own result is not printed. Named by its GRCh38 position, 9:120964471 GCAAA>G, and not by rs41312891:
+  dbSNP holds both a gained and a lost stretch under that number, and an enrichment by number writes the change
+  both ways, which could read the ordinary version as two copies of the changed one.
 tier:
   value: A
   cites:

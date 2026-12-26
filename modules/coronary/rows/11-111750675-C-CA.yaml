@@ -1,4 +1,3 @@
-rsid: rs11410951
 gene: PPP2R1B
 group: anchor_lead
 verdict: added
@@ -8,7 +7,9 @@ verdict_reason: >-
   2.569e-08; the primary analysis alone gives P 3.289e-05, not genome-wide (pmid-36474045#q75). Genotypes are the
   anchor's own letter strings; the 1000 Genomes Europeans hold the two lengths at the study's frequencies
   (db-ensembl-116#q341). Tier B: no genome-wide result in a sample outside the anchor's was found in Tcheandjieu
-  2022's tables of known and new loci.
+  2022's tables of known and new loci. Named by its GRCh38 position, 11:111750675 C>CA, and not by rs11410951:
+  dbSNP holds both a gained and a lost stretch under that number, and an enrichment by number writes the change
+  both ways, which could read the ordinary version as two copies of the changed one.
 tier:
   value: B
   cites:
