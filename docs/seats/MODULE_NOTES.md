@@ -1465,3 +1465,13 @@ The searches read abstracts in PubMed only, so this says "not found by this sear
 - `key_finding` still goes in no module: Anton has not answered.
 - The model-reviewer is back (655232729) and confirmed the holds of Big Five, gut and bones: corrected pages go to it, not to a substitute.
 - The seats kit's v0.8.16 is held for the daily batch, 20:10 CET; the watchdog says when to take it.
+
+### 2026-12-26, 13:00: the doubled gut figures are gone, checked
+
+- Page `cohort_pages_2100/gut_liver_teeth-0.3.10-main-ca220bbf.html` (56da927fe079…), the unchanged 0.3.10 drawn by just-dna-lite's main ca220bbf. The two
+  manifests compared over all 3977 results: 1972 effects changed, every one at a spot with a "does not say whether this is per copy" unit. Two such
+  spots still count per copy, rs11176001 and rs4556017, rightly: their figure is from PMID 33888516, whose unit says per copy.
+  **So the 312 units need no rewriting.** Gut stays held for the tooth-development twin figure (PMID 9207765) and the three rows silent on a failed repeat.
+- Told just-dna-lite's report-ui-builder: under "Effect measure" the page says "compared with people in the same study without the longer version" (that
+  kind of sentence is in 305 of 592 rows), which claims a carrier comparison the study does not state. Look for its new wording on the next page.
+- Bones `bones-0.1.6-main-ca220bbf.html` (609017d8eb1d…): all 5147 effects as on the 0.1.6 page reviewed before. Its holds are unchanged.
