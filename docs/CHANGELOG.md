@@ -1,5 +1,7 @@
 ## 2026-12-26
 
+- bodybuilding 2.0.9 on the test registry (b68fb25ccb7d): the ACTN3 result gives no figure per copy any more, in its headlines, texts and README. It replaces
+  2.0.8, which was held for that and never released. The public 2.0.7 carries the fault until 2.0.9 is cleared.
 - README lines of cognitive_intelligence, brain_ageing, skin_looks and gut_liver_teeth made more exact after the model-reviewer's reading; replaced on the test registry too.
   bodybuilding 2.0.8 is held: the ACTN3 figure per copy is not what its study found by genotype.
 - bodybuilding, rs1815739 (ACTN3): "1.28× odds/copy" is gone. The study compared how common the letter is; by genotype two C copies are more common
