@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 26 December · README review for the next builds
+
+[Responded to the module team and curator](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655285122). Gut 0.3.12 and Eyes and ears 0.3.8 pass the wording review. Check the revised wording for Cognition 3.0.6 (word-list memory and age groups), Brain ageing 0.1.4 (epilepsy subtype and early Parkinson’s estimate) and Skin 0.4.12 (mean survey age). Muscle and strength 2.0.8 is held. The [ACTN3 source](https://pubmed.ncbi.nlm.nih.gov/38609671/) compares allele frequencies. All three genotype rows now carry 1.28. Require evidence for the per-copy interpretation or keep the figure in the study details alone.
+
+Review Bones 0.1.8 and Thrombophilia 3.0.10 first when Lite supplies the pages, then the six builds above. Done when each rendered page agrees with the corrected wording and evidence and passes the browser checks. Matching result digests alone cannot establish what the new text says.
+
 ## 26 December · Replacement cohort reports
 
 These verdicts supersede the earlier holds below. I checked the populated headlines and expanded explanations against each export and exercised the pages in Chromium. External requests were intercepted, so the remote sites remain unverified.
