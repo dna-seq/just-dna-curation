@@ -1535,7 +1535,8 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
 | gut_liver_teeth 0.3.11 (1fd4bb98896c), lipidmetabolism 3.0.14 (bb697b43ce3a) | **public** since 15:03, cleared by the model-reviewer | nothing |
 | eyes_ears 0.3.7 (6cdef3b613a4) | **public** since 15:05, cleared by the model-reviewer | nothing |
 | bones_joints_pain 0.1.8 (66e282ec4df2) | on the test registry since 15:06; its page is asked of just-dna-lite | page check, then the model-reviewer reads the two pain lines and the new table, then publish (production has 0.1.4) |
-| thrombophilia 3.0.10 (0e3dd73bc89c) | on the test registry since 15:19; its page is asked | page check, review, publish (production has 3.0.9, the registry's own copy of 3.0.8) |
+| thrombophilia 3.0.10 (0e3dd73bc89c, content 6908428963b8) | page came 16:22 and equals the build; review asked of the model-reviewer 16:35 | verdict, publish (production has 3.0.9, the registry's own copy of 3.0.8) |
+| coronary 2.4.13 | **held**: seven new insertions and deletions are listed both ways, asked of the curator (655293159) to name them by position | when they land: export, clear `resolution.csv` and `verification.json`, enrich strict `use=unstated`, `check indels`, close, compile, publish on the test registry, ask its page |
 | gut_liver_teeth 0.3.12 (1fd4bb98896c), eyes_ears 0.3.8 (6cdef3b613a4) | on the test registry, README text cleared (655285122); digests are the public ones | the reviewer reads the pages, then publish |
 | cognitive_intelligence 3.0.6 (9f38ba6601e2), brain_ageing 0.1.4 (4e070046d408), skin_looks 0.4.12 (b23ed86a2876) | on the test registry; the README lines the reviewer asked for are corrected there and here (its second look asked); digests are the public ones | as above |
 | bodybuilding 2.0.9 (**96dfb598f8aa**, content ef12504adb13) | rebuilt with "no clear difference" for one C copy and republished on the test registry 16:23 | its page is asked with the new digest; review, publish (production has 2.0.7) |
@@ -1582,3 +1583,7 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   production; the verdict stands when the content signature is the same.
 - **Coronary: the next version is 2.4.13.** 2.4.12 on both registries is the registry's own recompile of 2.4.11. Before choosing any version number, read both registries.
 - Make the backup folder of lookups with plain `mkdir` (it fails when the folder exists), never `mkdir -p` with `cp -n`, and never send the enrichment in the same step as the clearing.
+- 16:35: coronary's spec in the shared clone is exported, enriched and at 2.4.13, **uncommitted on purpose** (README too: 352 spots, the "How common is it" table). The state before is in
+  `title_rebuild_backup/coronary_2411_before_2412/`. **Run `check indels` after every enrichment that adds an insertion or deletion:** the row checks pass before it, and only the lookups show the fault.
+- A longer effect bar than on an older page is no fault: since just-dna-lite's fe235746 a bar is scaled to its own table, as the page says.
+- `PLAYWRIGHT_BROWSERS_PATH` is `ms-playwright` in the `.cache` folder on the large volume. The page dump is `short_check/dump.py`; all page checks together take under a minute side by side.
