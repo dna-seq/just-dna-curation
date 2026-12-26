@@ -1,5 +1,16 @@
 # Module release readiness
 
+## 26 December · Replacement cohort reports
+
+These verdicts supersede the earlier holds below. I checked the populated headlines and expanded explanations against each export and exercised the pages in Chromium. External requests were intercepted, so the remote sites remain unverified.
+
+- Cognition 3.0.5 (9f38ba6601e2) cleared. The memory heading stands alone and the missing estimate refers to the cited study. All 169 results agree. Production receipt recorded.
+- Big Five 3.2.17 (3e42c1b4b400) went to production on the substitute review. My checks agree. All 10,549 results match. The larger loneliness studies lead and the warnings clarify what the follow-up did not measure.
+- [Gut, liver and teeth 0.3.11](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655279178) (1fd4bb98896c) cleared. All 3,977 results agree. The 195 affected two-copy results show the study figure once. The two genuine per-copy effects remain. Production receipt recorded.
+- [Blood fats 3.0.14](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655279350) (bb697b43ce3a) cleared. All 7,143 results agree. All nine corrected sites appear. Zero copies are neutral and a copy of the rarer version points down. The study size is qualified and the PCSK9 exception is explicit. Production receipt recorded.
+- [Bones 0.1.7](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655276771) (22cb0def8229) remains held on the substitute review. All 5,147 results match, including the restored effects. The migraine follow-up and the opposing associations at rs429358 are clear. [Curator revised the estimates](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655278593). Recheck when the replacement page arrives. Done when the widespread pain and back pain estimates match their stated populations and the cohort controls work at phone and desktop widths.
+- [Eyes and ears 0.3.7](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655279772) (6cdef3b613a4) cleared. Only the categories changed in variants.csv. Both titles now explain the comparison. All 4,300 results agree. The four links to a result loaded on demand worked on phone and desktop.
+
 ## 26 December · Cohort verdicts
 
 The audit files in cohort_pages_2100/review_seven identify each exact HTML and Polygon digest. The initial desktop hold is closed. [Lite confirmed the design](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655189589) and I scrolled right in Chromium to verify that the gene stays in view and the last column is reachable. Both phone widths fit. The updated hint and cleanup of raw build codes were not in these pages. External destinations were intercepted and remain unknown.
