@@ -1,4 +1,4 @@
-# Statins (version 0.3.5)
+# Statins (version 0.3.6)
 
 Statins are the commonest medicines for lowering cholesterol. They are taken daily, they work by slowing how much
 cholesterol the liver makes, and the genes here change how the body handles them rather than whether anyone needs one.
@@ -86,6 +86,14 @@ defer to the full SLCO1B1 result where the genome file gives one.
 - **LPA:** carriers can look like poor responders partly because routine LDL tests count cholesterol inside Lp(a), which
   statins do not lower.
 - **KIF6** is carried to give a settled negative to anyone holding an old test report.
+
+## What changed in 0.3.6
+
+- **One sentence at rs12975366 (LILRB5) named the wrong comparison and is corrected.** For one T copy and for none, version 0.3.5 said that every
+  figure compares two copies of T with everyone else. The trial's figure does not: it compares the drug with a dummy pill, among
+  people who carry a C.
+- The description says that the LILRB5 finding is research too.
+- No spot was added or removed.
 
 ## What changed in 0.3.5
 
