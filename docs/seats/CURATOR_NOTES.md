@@ -16,15 +16,26 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   list. `stones/rows.py` and `urate/rows.py` now refuse `--write`: the rows moved past them. **A pooled paper's other-ancestry
   half is a separate look** where its own half repeats the row's figure: read the per-ancestry columns before writing that a
   later pooled paper "confirms nothing".
-- **Gout (Major 2024, PMID 39406924) is not readable yet, and that is unknown, not closed** (04:25 CET): Europe PMC holds the
+- **Gout (Major 2024, PMID 39406924) is not readable yet, and that is unknown, not closed** (still so at 03:40 CET, 26 Dec): Europe PMC holds the
   abstract alone and no PMC copy; nature.com and its static host answered 503 to every request, a file known to exist
   included. Retry both, then the browser step, before anyone is asked.
-- **Next: mood_mind_habits, the first module in the queue with no holder** (priority 10). Its pilot is one endpoint, diagnosed
-  alcohol use disorder, from Icick 2025 (PMID 40322774, PMC12048032; scout/queue.md line 168, REQUIREMENTS.md as the plan review
-  of 649709684 left it). Write `curator` in its holder cell of modules/QUEUE.md when the first file is written, not before.
-  Heart and vessels and metabolism_kidneys both stop after their first release for the two genome reports, by their own
-  requirements, so their later traits (atrial fibrillation, heart failure; type 2 diabetes, waist-to-hip ratio, TSH) are not
-  next. What the module seat's builds bring back comes before any of it.
+- **mood_mind_habits is held by this seat since 2026-12-26; its pilot waits on one table.** Written and pushed (ae411a8ad): the
+  note on Icick 2025 (pmid-40322774, main text only), `vocab.yaml` (one section, trait id null, heritability from q9 and q10),
+  PROGRESS with the order of work. **Not written: any row.** Supplementary Table 2 (the independent variants by ancestry) was
+  out of reach at 03:40 CET: PMC's supplementary files sit behind a reCAPTCHA, which is not worked around; Europe PMC refuses
+  them; every Springer Nature host (nature.com, static-content.springer.com, link.springer.com) answered 503 "backend is
+  unhealthy", an outage rather than a refusal. That outage is also what keeps the gout paper unread. Retry the static host
+  (path in the module's PROGRESS), then `list_supplementary`. The preprint (Research Square rs-3755915) has no tables.
+- **The paper pools by sample size on Z-scores** (pmid-40322774#q4), so it may print no odds at all. Asked the lead in the
+  module's topic (655161813) with the default: rows with a direction and no multiple. Read the table before believing either.
+- **The headless browser's folder** is the `ms-playwright` one beside the other caches on the large volume, not
+  `cache-ms-playwright` (one stale build); `curator-scripts/common/pmc_look.py URL` shows what a page answers.
+- **Statins, rs12975366** (738affa52, the hold of 0.3.5): Table 4's 1.35 is the placebo arm's, because that model also holds the
+  interaction with the drug; both arms together is the main effects 1.17. `statin_fix1226/fix.py`. **A figure from a model with
+  an interaction term describes the reference group only**: read the table's model before writing "whichever".
+- After the pilot's rows: heart and vessels and metabolism_kidneys both stop after their first release for the two genome
+  reports, by their own requirements, so their later traits are not next. What the module seat's builds bring back comes
+  before any of it.
 - **Waiting on others:** the module seat's README lines (bones: what letter B means and the migraine line; heart and vessels:
   the heritability table, on which `check rows` and the export fail until it follows the vocabulary's 17.4, 18.8 and 16.1 %).
   The lead's export change for a genotype's own figure (654994887), then thrombophilia's rs6025 T/T (11.45) and rs1799963 A/A
