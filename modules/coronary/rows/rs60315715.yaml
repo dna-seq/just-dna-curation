@@ -1,0 +1,120 @@
+rsid: rs60315715
+gene: HNRNPUL1
+group: anchor_lead
+verdict: added
+verdict_reason: >-
+  Not in the seed, which left out insertions, deletions and mirror-letter pairs of the anchor's leads (scout,
+  2026-12-14). The anchor's Supplementary Table 3 names it rs768453105, an older name of the same place that dbSNP
+  has merged into rs60315715; Supplementary Table 10 prints rs60315715 at the same position
+  (19:41790086_G_GTTATGGTA). The anchor gives G (frequency 0.1695) an odds ratio of 1.0706, P 7.26588e-21, in its
+  primary analysis (pmid-36474045#q74). Genotypes are the anchor's own letter strings; the 1000 Genomes Europeans
+  hold the two lengths at the study's frequencies (db-ensembl-116#q340). Tier A: rs15052 C, 23 kb away, has P
+  1.511e-9 in the white participants of the Million Veteran Program alone, who are not in the anchor
+  (pmid-35915156#q12, columns pmid-35915156#q10), and raises the odds as this row's G does. The anchor gives this
+  lead r2 0.924 with rs73045269 (Supplementary Table 3), and rs15052 has r2 0.95 with rs73045269
+  (db-ensembl-116#q334); the pair itself is not in the record, so their link is inferred through it.
+tier:
+  value: A
+  cites:
+  - pmid-36474045#q74
+  - pmid-35915156#q12
+  - db-ensembl-116#q334
+effect:
+  effect_allele: G
+  effect_size: 1.0706091654703027
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: risk
+  weight_scale: log_odds
+  cites:
+  - pmid-36474045#q74
+  - pmid-36474045#q1
+genotypes:
+- genotype: GTTATGGTA/GTTATGGTA
+  state: neutral
+  phenotype: 'Coronary disease: 0 G copies'
+  conclusion: >-
+    Well established, small effect (research grade): You carry two copies of the longer GTTATGGTA version, the
+    more common one, at this spot near the HNRNPUL1 gene, which this module takes as the baseline chance of
+    coronary artery disease (narrowing of the heart's own arteries, which can cause chest pain or a heart attack).
+    About 31 in 100 people in the study population are estimated to carry the other version, which raises that
+    chance. The link comes from a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045).
+    In US veterans, who were not part of that study, the same signal passed the usual bar on its own, through a
+    nearby variant inherited together with this one (Tcheandjieu et al. 2022, PMID 35915156). Blood pressure,
+    cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
+- genotype: G/GTTATGGTA
+  state: risk
+  phenotype: 'Higher odds: 1 G (1.071× odds/copy)'
+  conclusion: >-
+    Well established, small effect (research grade): You carry one copy of the shorter G version, the less common
+    one, at a spot near the HNRNPUL1 gene. It is linked to a higher chance of coronary artery disease (narrowing
+    of the heart's own arteries, which can cause chest pain or a heart attack). In the study, each copy of G went
+    with 1.071 times the odds. About 28 in 100 people in the study population are estimated to carry one copy,
+    from how common the version is. The link is well established statistically in a genome-wide study of over a
+    million people (Aragam et al. 2022, PMID 36474045), but which gene the spot acts through is not known for
+    certain. In US veterans, who were not part of that study, the same signal passed the usual bar on its own,
+    through a nearby variant inherited together with this one (Tcheandjieu et al. 2022, PMID 35915156). Blood
+    pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
+- genotype: G/G
+  state: risk
+  phenotype: 'Higher odds: 2 G (1.071× odds/copy)'
+  conclusion: >-
+    Well established, small effect (research grade): You carry two copies of the shorter G version, the less
+    common one, at a spot near the HNRNPUL1 gene. It is linked to a higher chance of coronary artery disease
+    (narrowing of the heart's own arteries, which can cause chest pain or a heart attack). In the study, each copy
+    of G went with 1.071 times the odds. About 3 in 100 people in the study population are estimated to carry two
+    copies, from how common the version is. The link is well established statistically in a genome-wide study of
+    over a million people (Aragam et al. 2022, PMID 36474045), but which gene the spot acts through is not known
+    for certain. In US veterans, who were not part of that study, the same signal passed the usual bar on its own,
+    through a nearby variant inherited together with this one (Tcheandjieu et al. 2022, PMID 35915156). Blood
+    pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
+flags: []
+studies:
+- note: pmid-36474045
+  quote: q74
+  role: anchor
+  population: >-
+    1,105,860 people, mostly of European ancestry, of whom 158,177 had coronary artery disease
+  ancestry:
+  - EUR
+  p_value: '7.26588e-21'
+  p_value_num: 7.26588e-21
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 1.0706091654703027
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: 1.0554378941951954 to 1.0859985144488624
+  study_design: gwas_meta_analysis
+  analysis_note: "inverse-variance weighted fixed-effect meta-analysis; Supplementary Tables 3 and 10"
+  statistical_test: >-
+    Groups pooled, each weighted by how precise its own estimate was
+  sample_size: 1105860
+  sample_unit: individuals
+  n_cases: 158177
+  curator: claude-opus-5-6
+- note: pmid-35915156
+  quote: q12
+  role: replication
+  population: >-
+    White participants of the Million Veteran Program, a study of US veterans
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  proxy_rsid: rs15052
+  p_value: '1.511e-09'
+  p_value_num: 1.511e-09
+  stat_significance: significant
+  effect_allele: T
+  effect_size: -0.0497
+  effect_measure: beta
+  effect_unit: >-
+    natural logarithm of the odds ratio, per copy of the effect allele
+  study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 1, MVP whites alone; beta as printed (log odds)"
+  statistical_test: >-
+    One group of people tested on its own; the figure is for the nearby spot rs15052, which travels with this one
+  curator: claude-opus-5-6

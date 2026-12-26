@@ -1,0 +1,123 @@
+rsid: rs41312891
+gene: C5
+group: anchor_lead
+verdict: added
+verdict_reason: >-
+  Not in the seed, which left out insertions, deletions and mirror-letter pairs of the anchor's leads (scout,
+  2026-12-14). The anchor gives G (frequency 0.0664) an odds ratio of 0.9396, P 5.87277e-09, in its primary
+  analysis (pmid-36474045#q71). Genotypes are the anchor's own letter strings; the 1000 Genomes Europeans hold the
+  two lengths at the study's frequencies (db-ensembl-116#q337). Tier A as for rs11721038: Tcheandjieu 2022, which
+  adds the Million Veteran Program to the anchor's consortia, leads the same signal with rs62578408 C (frequency
+  0.0663, beta -0.0469, P 8.377e-9) (pmid-35915156#q14); r2 0.98 in 1000 Genomes Europeans (db-ensembl-116#q332),
+  and the two rarer versions pair by frequency and point the same way. It shares cohorts with the anchor, and the
+  veterans' own result is not printed.
+tier:
+  value: A
+  cites:
+  - pmid-36474045#q71
+  - pmid-35915156#q14
+  - db-ensembl-116#q332
+effect:
+  effect_allele: G
+  effect_size: 0.9395650721442622
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: protective
+  weight_scale: log_odds
+  cites:
+  - pmid-36474045#q71
+  - pmid-36474045#q1
+genotypes:
+- genotype: GCAAA/GCAAA
+  state: neutral
+  phenotype: 'Coronary disease: 0 G copies'
+  conclusion: >-
+    Well established, small effect (research grade): You carry two copies of the longer GCAAA version, the more
+    common one, at this spot near the C5 gene, which this module takes as the baseline chance of coronary artery
+    disease (narrowing of the heart's own arteries, which can cause chest pain or a heart attack). About 13 in 100
+    people in the study population are estimated to carry the other version, which lowers that chance. The link
+    comes from a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045). Another study of
+    2022 (Tcheandjieu et al., PMID 35915156), which pooled US veterans with some of the same cohorts, found the
+    same signal at genome-wide significance, through a nearby variant inherited together with this one. Blood
+    pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
+- genotype: G/GCAAA
+  state: protective
+  phenotype: 'Lower odds: 1 G (0.94× odds/copy)'
+  conclusion: >-
+    Well established, small effect (research grade): You carry one copy of the shorter G version, the less common
+    one, at a spot near the C5 gene. It is linked to a lower chance of coronary artery disease (narrowing of the
+    heart's own arteries, which can cause chest pain or a heart attack). In the study, each copy of G went with
+    0.94 times the odds. About 12 in 100 people in the study population are estimated to carry one copy, from how
+    common the version is. The link is well established statistically in a genome-wide study of over a million
+    people (Aragam et al. 2022, PMID 36474045), but which gene the spot acts through is not known for certain.
+    Another study of 2022 (Tcheandjieu et al., PMID 35915156), which pooled US veterans with some of the same
+    cohorts, found the same signal at genome-wide significance, through a nearby variant inherited together with
+    this one. Blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a
+    diagnosis.
+- genotype: G/G
+  state: protective
+  phenotype: 'Lower odds: 2 G (0.94× odds/copy)'
+  conclusion: >-
+    Well established, small effect (research grade): You carry two copies of the shorter G version, the less
+    common one, at a spot near the C5 gene. It is linked to a lower chance of coronary artery disease (narrowing
+    of the heart's own arteries, which can cause chest pain or a heart attack). In the study, each copy of G went
+    with 0.94 times the odds. Fewer than 1 in 100 people in the study population are estimated to carry two
+    copies, from how common the version is. The link is well established statistically in a genome-wide study of
+    over a million people (Aragam et al. 2022, PMID 36474045), but which gene the spot acts through is not known
+    for certain. Another study of 2022 (Tcheandjieu et al., PMID 35915156), which pooled US veterans with some of
+    the same cohorts, found the same signal at genome-wide significance, through a nearby variant inherited
+    together with this one. Blood pressure, cholesterol, smoking, diabetes and family history matter far more.
+    This is not a diagnosis.
+flags: []
+studies:
+- note: pmid-36474045
+  quote: q71
+  role: anchor
+  population: >-
+    1,105,950 people, mostly of European ancestry, of whom 158,180 had coronary artery disease
+  ancestry:
+  - EUR
+  p_value: '5.87277e-09'
+  p_value_num: 5.87277e-09
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 0.9395650721442622
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: 0.9200469441415777 to 0.9594972630631434
+  study_design: gwas_meta_analysis
+  analysis_note: "inverse-variance weighted fixed-effect meta-analysis; Supplementary Tables 3 and 10"
+  statistical_test: >-
+    Groups pooled, each weighted by how precise its own estimate was
+  sample_size: 1105950
+  sample_unit: individuals
+  n_cases: 158180
+  curator: claude-opus-5-6
+- note: pmid-35915156
+  quote: q14
+  role: replication
+  population: >-
+    Million Veteran Program (white, Black, Hispanic) with UK Biobank, CARDIoGRAMplusC4D and Biobank Japan
+  ancestry:
+  - EUR
+  - AFR
+  - AMR
+  - EAS
+  independent_of_anchor: true
+  proxy_rsid: rs62578408
+  p_value: '8.377e-09'
+  p_value_num: 8.377e-09
+  stat_significance: significant
+  effect_allele: C
+  effect_size: -0.0469
+  effect_measure: beta
+  effect_unit: >-
+    natural logarithm of the odds ratio, per copy of the effect allele
+  study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 3, multi-population meta-analysis, beta as printed (log odds)"
+  statistical_test: >-
+    Groups of several ancestries pooled; the figure is for the nearby spot rs62578408, which travels with this one
+  curator: claude-opus-5-6

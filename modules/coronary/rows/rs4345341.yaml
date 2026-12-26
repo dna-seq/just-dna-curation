@@ -1,0 +1,88 @@
+rsid: rs4345341
+gene: SRFBP1
+group: anchor_lead
+verdict: added
+verdict_reason: >-
+  Not in the seed, which left out insertions, deletions and mirror-letter pairs of the anchor's leads (scout,
+  2026-12-14). The anchor gives A (frequency 0.1824) an odds ratio of 1.0385, P 3.86986e-09, in its primary
+  analysis (pmid-36474045#q72). A and T are mirror letters; the 1000 Genomes Europeans give A 0.1571, T 0.8429
+  (db-ensembl-116#q338), outside the 0.4 to 0.6 where the strand is in doubt, and on the study's side of it. Tier
+  B: no genome-wide result in a sample outside the anchor's was found in Tcheandjieu 2022's tables of known and
+  new loci.
+tier:
+  value: B
+  cites:
+  - pmid-36474045#q72
+effect:
+  effect_allele: A
+  effect_size: 1.03849868698994
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: risk
+  weight_scale: log_odds
+  cites:
+  - pmid-36474045#q72
+  - pmid-36474045#q1
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Coronary disease: 0 A copies'
+  conclusion: >-
+    Genome-wide in one large study, small effect (research grade): You carry two copies of the T version, the more
+    common one, at this spot near the SRFBP1 gene, which this module takes as the baseline chance of coronary
+    artery disease (narrowing of the heart's own arteries, which can cause chest pain or a heart attack). About 33
+    in 100 people in the study population are estimated to carry the other version, which raises that chance. The
+    link comes from a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045). Blood
+    pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
+- genotype: A/T
+  state: risk
+  phenotype: 'Higher odds: 1 A (1.038× odds/copy)'
+  conclusion: >-
+    Genome-wide in one large study, small effect (research grade): You carry one copy of the A version, the less
+    common one, at a spot near the SRFBP1 gene. It is linked to a higher chance of coronary artery disease
+    (narrowing of the heart's own arteries, which can cause chest pain or a heart attack). In the study, each copy
+    of A went with 1.038 times the odds. About 30 in 100 people in the study population are estimated to carry one
+    copy, from how common the version is. The link passed the usual bar for a genetic finding in a genome-wide
+    study of over a million people (Aragam et al. 2022, PMID 36474045); which gene the spot acts through is not
+    known for certain. Blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is
+    not a diagnosis.
+- genotype: A/A
+  state: risk
+  phenotype: 'Higher odds: 2 A (1.038× odds/copy)'
+  conclusion: >-
+    Genome-wide in one large study, small effect (research grade): You carry two copies of the A version, the less
+    common one, at a spot near the SRFBP1 gene. It is linked to a higher chance of coronary artery disease
+    (narrowing of the heart's own arteries, which can cause chest pain or a heart attack). In the study, each copy
+    of A went with 1.038 times the odds. About 3 in 100 people in the study population are estimated to carry two
+    copies, from how common the version is. The link passed the usual bar for a genetic finding in a genome-wide
+    study of over a million people (Aragam et al. 2022, PMID 36474045); which gene the spot acts through is not
+    known for certain. Blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is
+    not a diagnosis.
+flags: []
+studies:
+- note: pmid-36474045
+  quote: q72
+  role: anchor
+  population: >-
+    1,158,690 people, mostly of European ancestry, of whom 177,779 had coronary artery disease
+  ancestry:
+  - EUR
+  p_value: '3.86986e-09'
+  p_value_num: 3.86986e-09
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.03849868698994
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: 1.02552504329236 to 1.0516364567923797
+  study_design: gwas_meta_analysis
+  analysis_note: "inverse-variance weighted fixed-effect meta-analysis; Supplementary Tables 3 and 10"
+  statistical_test: >-
+    Groups pooled, each weighted by how precise its own estimate was
+  sample_size: 1158690
+  sample_unit: individuals
+  n_cases: 177779
+  curator: claude-opus-5-6

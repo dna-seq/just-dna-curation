@@ -832,3 +832,35 @@ The European frequencies of the C/G and A/T pairs that `curate check alleles` fo
 > [q329] rest variation/human/rs112520848?pops=1, 1000GENOMES:phase_3:EUR: C 0.4215, G 0.5785
 
 > [q331] rest variation/human/rs10984506?pops=1, 1000GENOMES:phase_3:EUR: A 0.5974, T 0.4026
+
+## Reading 2026-12-26, record, coronary
+
+Linkage and European frequencies for ten leads of the anchor, and the sequenced frequency of rs527052, whose G the anchor puts at about 0.10:
+
+> [q332] rest ld/human/pairwise/rs41312891/rs62578408?population_name=1000GENOMES:phase_3:EUR: r2 0.982567, D' 1.000000
+
+> [q333] rest ld/human/pairwise/rs12468870/rs4346430?population_name=1000GENOMES:phase_3:EUR: r2 0.991644, D' 1.000000
+
+> [q334] rest ld/human/pairwise/rs15052/rs73045269?population_name=1000GENOMES:phase_3:EUR: r2 0.947994, D' 0.984706
+
+> [q335] rest variation/human/rs10857147?pops=1, 1000GENOMES:phase_3:EUR: A 0.7356, T 0.2644
+
+> [q336] rest variation/human/rs11316597?pops=1, 1000GENOMES:phase_3:EUR: TTTTTTTTT 0.7227, TTTTTTTTTT 0.2773
+
+> [q337] rest variation/human/rs41312891?pops=1, 1000GENOMES:phase_3:EUR: CAAACAAACAAACAAAC 0.0596, CAAACAAACAAACAAACAAAC 0.9404
+
+> [q338] rest variation/human/rs4345341?pops=1, 1000GENOMES:phase_3:EUR: A 0.1571, T 0.8429
+
+> [q339] rest variation/human/rs5887949?pops=1, 1000GENOMES:phase_3:EUR: CCCTG 0.2097, CCCTGCTCTCCCCTG 0.7903
+
+> [q340] rest variation/human/rs60315715?pops=1, 1000GENOMES:phase_3:EUR: TTA 0.1581, TTATGGTATTA 0.8419
+
+> [q341] rest variation/human/rs11410951?pops=1, 1000GENOMES:phase_3:EUR: AAAAAAA 0.6620, AAAAAAAA 0.3380
+
+> [q342] rest variation/human/rs12468870?pops=1, 1000GENOMES:phase_3:EUR: C 0.6153, G 0.3847
+
+> [q343] rest variation/human/rs35219138?pops=1, 1000GENOMES:phase_3:EUR: TTTTTTTT 0.3738, TTTTTTTTT 0.6262
+
+> [q344] rest variation/human/rs75082222?pops=1, 1000GENOMES:phase_3:EUR: AAA 0.6859, AAAA 0.3141
+
+> [q345] rest variation/human/rs527052?pops=1, gnomADg:nfe: A 0.9995, G 0.0005263

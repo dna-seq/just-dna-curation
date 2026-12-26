@@ -1,5 +1,9 @@
 ## 2026-12-26
 
+- coronary: ten leads of its main study that the module never held, seven insertions or deletions and three single letters, three of them seen
+  again in a second study. rs527052 no longer tells people with A/A that they carry the common version: sequencing shows A/A for nearly
+  everyone there. Nine more leads are left out because their letters cannot be matched to a file. Not built yet.
+- bodybuilding, rs1815739 (ACTN3): one C copy shows "no clear difference", where the row said "no difference" (0.84, 0.71 to 1.00).
 - big_five_personality_snps 3.2.18 on the test registry (3e42c1b4b400, the public digest): a twin figure for mood instability, a table on how common loneliness is, and
   openness names its one spot from an earlier study. No result changed.
 - statin_response 0.3.8 on the test registry (4daaa81e800c): the README says what a result assumes when a file does not list a place, and how common muscle symptoms

@@ -4,6 +4,17 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Next
 
+- Ten leads of the anchor that the seed had left out are rows (2026-12-26, the curator's coronary_leads/rows.py). The seed had skipped every
+  insertion, deletion and mirror-letter pair among them, 20 by the scout's list of 2026-12-14. Written: rs10857147, rs11316597, rs4345341,
+  rs5887949, rs11410951, rs35219138, rs75082222 at tier B; rs41312891, rs12468870 and rs60315715 at tier A, the last on US veterans alone.
+  rs5887949 and rs60315715 are the anchor's rs756142636 and rs768453105, older names. The seven insertions and deletions were held against
+  GRCh38 by hand (base before them, leftmost place); `check indels` says "not checked" until the module seat's enrichment places them.
+- **Nine of the 20 are left out on purpose**: rs10131894, rs10176176, rs11585169, rs2492304, rs8000794, rs884811, rs2285219, rs7622417,
+  rs8176893. Each is A/T or C/G with both versions near half in Europeans, so two of the same letter cannot be matched and the row would
+  say nothing to about half of its readers. Take them only if the strand rule changes. The twentieth, rs2457480, is rs527052, held already.
+- **rs527052 is corrected**: the anchor puts G at 10 %, sequenced genomes show it below 0.1 %, so A/A in a sequenced file does not tell which
+  version a person carries; its headline now says so. All 264 spots that the anchor's tables list were compared with gnomAD or 1000 Genomes
+  (coronary_leads/freq2.py): no other is off like this. rs6475608 differs by 0.10 (T 0.397 against 0.293) and is left as it is.
 - Headlines as numbers (Anton 649789926, 2026-12-14; RM16): the 47 rows' phenotypes read `Coronary disease: k E (OR x/copy)`
   (`Coronary disease: not confirmed (OR x)` for the four unconfirmed legacy leads), E and x from the row's effect block,
   else one study of the row by role (anchor, replication, null, other; Aragam 2022, then CARDIoGRAMplusC4D 2015, then

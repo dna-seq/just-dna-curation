@@ -1,0 +1,86 @@
+rsid: rs35219138
+gene: RRP1B
+group: anchor_lead
+verdict: added
+verdict_reason: >-
+  Not in the seed, which left out insertions, deletions and mirror-letter pairs of the anchor's leads (scout,
+  2026-12-14). Supplementary Table 17 gives A (frequency 0.3926) a combined beta of -0.0293 with Biobank Japan, P
+  1.82e-08; the primary analysis alone gives P 7.535e-08, not genome-wide (pmid-36474045#q77). Genotypes are the
+  anchor's own letter strings; the 1000 Genomes Europeans hold the two lengths at the study's frequencies
+  (db-ensembl-116#q343). Tier B: no genome-wide result in a sample outside the anchor's was found in Tcheandjieu
+  2022's tables of known and new loci.
+tier:
+  value: B
+  cites:
+  - pmid-36474045#q77
+effect:
+  effect_allele: A
+  effect_size: 0.9710799298833953
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: protective
+  weight_scale: log_odds
+  cites:
+  - pmid-36474045#q77
+  - pmid-36474045#q1
+genotypes:
+- genotype: AT/AT
+  state: neutral
+  phenotype: 'Coronary disease: 0 A copies'
+  conclusion: >-
+    Genome-wide in one large study, small effect (research grade): You carry two copies of the longer AT version,
+    the more common one, at this spot near the RRP1B gene, which this module takes as the baseline chance of
+    coronary artery disease (narrowing of the heart's own arteries, which can cause chest pain or a heart attack).
+    About 63 in 100 people in the study population are estimated to carry the other version, which lowers that
+    chance. The link comes from a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045),
+    and reached genome-wide significance only once a Japanese sample was added. Blood pressure, cholesterol,
+    smoking, diabetes and family history matter far more. This is not a diagnosis.
+- genotype: A/AT
+  state: protective
+  phenotype: 'Lower odds: 1 A (0.971× odds/copy)'
+  conclusion: >-
+    Genome-wide in one large study, small effect (research grade): You carry one copy of the shorter A version,
+    the less common one, at a spot near the RRP1B gene. It is linked to a lower chance of coronary artery disease
+    (narrowing of the heart's own arteries, which can cause chest pain or a heart attack). In the study, each copy
+    of A went with 0.971 times the odds. About 48 in 100 people in the study population are estimated to carry one
+    copy, from how common the version is. The link reached genome-wide significance in a study of over a million
+    people (Aragam et al. 2022, PMID 36474045) only once a Japanese sample was added; in the main, mostly European
+    analysis it fell short. Which gene the spot acts through is not known for certain. Blood pressure,
+    cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
+- genotype: A/A
+  state: protective
+  phenotype: 'Lower odds: 2 A (0.971× odds/copy)'
+  conclusion: >-
+    Genome-wide in one large study, small effect (research grade): You carry two copies of the shorter A version,
+    the less common one, at a spot near the RRP1B gene. It is linked to a lower chance of coronary artery disease
+    (narrowing of the heart's own arteries, which can cause chest pain or a heart attack). In the study, each copy
+    of A went with 0.971 times the odds. About 15 in 100 people in the study population are estimated to carry two
+    copies, from how common the version is. The link reached genome-wide significance in a study of over a million
+    people (Aragam et al. 2022, PMID 36474045) only once a Japanese sample was added; in the main, mostly European
+    analysis it fell short. Which gene the spot acts through is not known for certain. Blood pressure,
+    cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
+flags: []
+studies:
+- note: pmid-36474045
+  quote: q77
+  role: anchor
+  population: >-
+    The main study, mostly of European ancestry, combined with Biobank Japan
+  ancestry:
+  - EUR
+  - EAS
+  p_value: '1.82e-08'
+  p_value_num: 1.82e-08
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.9710799298833953
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 17, primary meta-analysis with Biobank Japan (fixed effect), OR as exp(beta); the primary analysis alone P 7.535e-08, not genome-wide"
+  statistical_test: >-
+    The main analysis, pooling the contributing studies with a Japanese biobank
+  curator: claude-opus-5-6

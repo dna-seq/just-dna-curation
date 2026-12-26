@@ -1,0 +1,92 @@
+rsid: rs527052
+gene: CXCL12
+group: anchor_lead
+verdict: kept
+verdict_reason: >-
+  The seed's line, now a row, because its text misled most readers. The anchor puts G on about 10 % of chromosomes
+  (A 0.9019, pmid-36474045#q68), and its odds ratio and P stand. Sequenced genomes almost never show G here: 0.05
+  % in gnomAD's non-Finnish Europeans (db-ensembl-116#q345). So a file from sequencing reads A/A for nearly
+  everyone, whatever the study would have called them, and the seed's 'about 19 in 100 carry the other version'
+  does not hold for such a file. The A/A result no longer says which version the reader carries; the other two
+  keep their direction with a word of caution. Of the module's 264 spots that the anchor's tables list, this is
+  the only one whose two frequencies disagree this far. Tier B, as seeded.
+tier:
+  value: B
+  cites:
+  - pmid-36474045#q68
+effect:
+  effect_allele: G
+  effect_size: 0.9009558713384824
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  oriented_from: A
+  direction: protective
+  weight_scale: log_odds
+  cites:
+  - pmid-36474045#q68
+  - pmid-36474045#q1
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Coronary disease: cannot be told'
+  conclusion: >-
+    At this spot near the CXCL12 gene your genome file shows two copies of the A version, and that does not tell
+    which version you carry. The study put the G version on about 10 in 100 copies of this place, while
+    collections of sequenced genomes find it on fewer than 1 in 1,000 in people of European ancestry. So a file
+    made by sequencing shows A/A for nearly everyone. In a genome-wide study of over a million people (Aragam et
+    al. 2022, PMID 36474045), each copy of G went with 0.901 times the odds of coronary artery disease (narrowing
+    of the heart's own arteries, which can cause chest pain or a heart attack). This module also reads rs494207, a
+    separate signal close by, where the study and sequenced genomes agree on how common each version is. Blood
+    pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
+- genotype: A/G
+  state: protective
+  phenotype: 'Lower odds: 1 G (0.901× odds/copy)'
+  conclusion: >-
+    Genome-wide in one large study, small effect (research grade): Your genome file shows one copy of the G
+    version at this spot near the CXCL12 gene. In a genome-wide study of over a million people (Aragam et al.
+    2022, PMID 36474045), each copy of G went with 0.901 times the odds of coronary artery disease (narrowing of
+    the heart's own arteries, which can cause chest pain or a heart attack). The study put the G version on about
+    10 in 100 copies of this place, while collections of sequenced genomes find it on fewer than 1 in 1,000 in
+    people of European ancestry. So this reading is unusual in a file made by sequencing, and it may be a reading
+    error there. Which gene the spot acts through is not known for certain. Blood pressure, cholesterol, smoking,
+    diabetes and family history matter far more. This is not a diagnosis.
+- genotype: G/G
+  state: protective
+  phenotype: 'Lower odds: 2 G (0.901× odds/copy)'
+  conclusion: >-
+    Genome-wide in one large study, small effect (research grade): Your genome file shows two copies of the G
+    version at this spot near the CXCL12 gene. In a genome-wide study of over a million people (Aragam et al.
+    2022, PMID 36474045), each copy of G went with 0.901 times the odds of coronary artery disease (narrowing of
+    the heart's own arteries, which can cause chest pain or a heart attack). The study put the G version on about
+    10 in 100 copies of this place, while collections of sequenced genomes find it on fewer than 1 in 1,000 in
+    people of European ancestry. So this reading is unusual in a file made by sequencing, and it may be a reading
+    error there. Which gene the spot acts through is not known for certain. Blood pressure, cholesterol, smoking,
+    diabetes and family history matter far more. This is not a diagnosis.
+flags: []
+studies:
+- note: pmid-36474045
+  quote: q68
+  role: anchor
+  population: >-
+    1,102,290 people, mostly of European ancestry, of whom 145,944 had coronary artery disease
+  ancestry:
+  - EUR
+  p_value: '2.98125e-17'
+  p_value_num: 2.98125e-17
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.1099322750562413
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: 1.0833939760509312 to 1.137120643500429
+  study_design: gwas_meta_analysis
+  analysis_note: "inverse-variance weighted fixed-effect meta-analysis; Supplementary Table 10"
+  statistical_test: >-
+    Groups pooled, each weighted by how precise its own estimate was
+  sample_size: 1102290
+  sample_unit: individuals
+  n_cases: 145944
+  curator: claude-opus-5-6
