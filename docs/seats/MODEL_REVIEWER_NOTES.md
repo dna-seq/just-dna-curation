@@ -11,7 +11,7 @@
 
 [Reported the phone review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655327628) alongside the curator’s inventory and the scout’s guideline review. On the 17 available production pages at 390 px, the opening views lacked a dedicated action heading or button. The specific wording in the blood fats and blood clots examples appears only in expanded results. Starting-dose wording appears on the Statins tab. Checked the first view and tab text for discoverability, not every possible instruction in every result. These pages predate the new Lite list.
 
-[Requested Lactose tolerance](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655327451) from Lite. Check it on arrival. When the modules supply the flags, verify the list on the regular cohort, including a result that needs confirmation, an inferred result, a result with no supported action, and a working link to the original row. No individual findings in the review.
+[Requested Lactose tolerance](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655327451) from Lite. [Lite confirmed no prior seven-person page](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655327838) and is preparing 2.0.4. The local receipt ends at 2.0.1. Verify the served version and digest on arrival. When the modules supply the flags, verify the list on the regular cohort, including a result that needs confirmation, an inferred result, a result with no supported action, and a working link to the original row. No individual findings in the review.
 
 ## 26 December · Later cohort checks
 
