@@ -2,6 +2,27 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-26, 01:40 CET)
+
+- **Open, in this order.** (1) **Bones, joints and pain 0.1.4 is held** (module seat's 655129372, the reviewer's ruling 655130067;
+  list in the audits folder, `cohort_pages_2100/review_five/VERDICT_bones.md`): 98 texts silent about a repeat test that did not
+  confirm (30 back pain, 23 Dupuytren's, 3 trigger finger, 42 migraine, the last also lacking the veterans study line 69 other
+  spots have); three frailty spots where the Swedish twins pointed the other way; 43 rows counting a version nearly everyone
+  carries (turn them as in sleep); at rs28755830, rs8032158, rs12881869 and rs58716951 keep B and write "The repeat study's table
+  gives conflicting results, so we cannot tell whether it confirmed this link", never "opposite direction". Not started.
+  (2) Brain ageing, three points that do not hold it (655131814): ten stroke-subtype spots whose repeat counted stroke in general,
+  stroke texts silent on a repeat, a warning that Finnish patients may be in both epilepsy studies. (3) Heart and vessels: the
+  texts do not mention the comparison in Japanese people and people of African ancestry. (4) Sleep: untouched walking-pace rows
+  still say "the study does not say which" version is less common. (5) Skin: tanning headlines do not say odds of what.
+- **Done since midnight, each answered under its message:** joint index regenerated; gut's Barrett's section covers either
+  condition; brain ageing's epilepsy heritability (q25 of pmid-37653029) and true reasons for dementia and stroke; heart and
+  vessels' three common-spot figures (q125 of pmid-38689001); the Big Five hold (`big_five_review/hill.py`: 14 Hill lines carry
+  no effect, rs74338595, neuroticism 8.3 %, q1310); skin's three holds and the eight melanoma sentences (`skin_review/`).
+- **A heritability figure in vocab.yaml must be printed in its quote as a number of its own**: a table line holding it with
+  sixteen digits fails; quote the line that prints "8.3%". **A vocab change to a heritability figure or section name always
+  fails `check rows` on the README until the module seat follows**: commit, say which lines fail, and they change it.
+- **Read a paper's own heritability paragraph before writing "the study measures none"**: two modules were held for that line.
+
 ## State (2026-12-25, late afternoon)
 
 - **Statins, rs12975366 (LILRB5), leads with the confirmed muscle damage** (90b20d8bb, `statin_review/lilrb5.py`), on Anton's
