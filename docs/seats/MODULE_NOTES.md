@@ -1339,13 +1339,11 @@ texts of brain_ageing say "each copy"; rebuild brain_ageing when the curator com
 version at a time, when the model-reviewer or a substitute reviewer cleared that exact build's report page in writing and no seat holds it.
 My own check is not a review. No yank, delete, rename or readme amendment. Verdicts are in the audits folder's `cohort_pages_2100/`.
 
-**What blocks everything below is this session's plugin.** The machine and main hold just-module-creator v0.48.63 (format 0.14), and the
-libraries are at 0.14.2. A session started before that still runs v0.48.57: it needs `/reload-plugins`. Check with
-`registry_health`: `contract_compatible` must be true. Do not enrich on the old plugin: the attestation would name 0.13.
+**The plugin block is over:** this session runs v0.48.63 (format 0.14) since 03:40, and both registries accept it. Builds are running.
 
 | Order | Module | State | Next |
 |---|---|---|---|
-| 1 | metabolism_kidneys 0.1.1 (293ce938f5c3), eyes_ears 0.3.4 (e95f55039399) | **CLEARED** (655128482; `review_four/VERDICT_eyes.md`), not published | publish to prod. **Do not export metabolism_kidneys before 0.1.1 is public:** its rows moved on (a277b88ad, 16 kidney stone spots, for 0.1.2), and `spec/` still holds the cleared 0.1.1. Same bytes under 0.13.1 and 0.14.1, measured |
+| 1 | metabolism_kidneys 0.1.2, eyes_ears 0.3.5 | 0.1.1 and 0.3.4 are **public** since 2026-12-26 03:43 | metabolism: export the rows of a277b88ad (16 kidney stone spots), README note, build. eyes: row 7 |
 | 2 | statin_response 0.3.6 | 0.3.5 **HELD** over one sentence at rs12975366 (`review_seven/VERDICT_statin_0.3.5.md`), fixed in 738affa52; tables, notes and version on main; lookups moved to `title_rebuild_backup/statin_response_1226/` | build as in row 3, page, recheck of that row, publish; tell Anton (655118672) |
 | 3 | sleep_rhythm_quirks 1.0.16, vo2max 3.0.6, cognitive_intelligence 3.0.3, skin_looks 0.4.10, gut_liver_teeth 0.3.9, brain_ageing 0.1.2 | tables, notes and versions are on main and compared with the rows; `resolution.csv` and `verification.json` are moved to `title_rebuild_backup/<name>_1226/`, and git shows them deleted: that is right | enrich strict (`use=unstated` where there is a `pgs.csv`), close, polygon, commit, page, review. brain_ageing's tables were staged after 73d44d20e |
 | 4 | big_five_personality_snps 3.2.15 | tables, notes and version on main, compared with the rows (a6159e5c4); lookups moved to `title_rebuild_backup/big_five_personality_snps_1226/` | as above; the model-reviewer wants a targeted recheck |

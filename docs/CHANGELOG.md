@@ -1,5 +1,7 @@
 ## 2026-12-26
 
+- **In production: metabolism_kidneys 0.1.1 (293ce938f5c3), its first public version, and eyes_ears 0.3.4 (e95f55039399).** Both digests
+  equal the reviewed builds; the same tables were compiled under format 0.13.1, 0.14.1 and 0.14.2 first and gave the same digests.
 - mood_mind_habits: the pilot is started. A note on its source, the 2025 pooled study of diagnosed alcohol use disorder, read
   from the main text; the module's vocabulary, with one section and its heritability; the curator holds the module. No row yet:
   the table of the study's independent variants could not be fetched that night.
