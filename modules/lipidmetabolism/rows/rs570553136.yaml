@@ -30,7 +30,7 @@ genotypes:
   phenotype: 'Less bad cholesterol: 2 G'
   conclusion: >-
     At this spot near the NRDC gene you carry two copies of the G version. In a large study of blood fats
-    (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with lower
+    (Graham 2021, up to 1.55 million people of five ancestry groups), each copy of the G version went with lower
     LDL cholesterol, the "bad" cholesterol (-0.1675 standard deviations per G copy). The G version was on about
     0.3 % of chromosomes in that study. Most people carry two copies of A; two copies of G are uncommon and go
     with a lower level. One spot moves the level only a little; food, weight, medicines and the many other spots
@@ -41,7 +41,7 @@ genotypes:
   phenotype: 'Less bad cholesterol: 1 G'
   conclusion: >-
     At this spot near the NRDC gene you carry one copy of the A version and one of the G version. In a large
-    study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G
+    study of blood fats (Graham 2021, up to 1.55 million people of five ancestry groups), each copy of the G
     version went with lower LDL cholesterol, the "bad" cholesterol (-0.1675 standard deviations per G copy). The G
     version was on about 0.3 % of chromosomes in that study. Most people carry two copies of A; one copy of G is
     less common and goes with a lower level. One spot moves the level only a little; food, weight, medicines and
@@ -52,7 +52,7 @@ genotypes:
   phenotype: 'Bad cholesterol: 0 G copies'
   conclusion: >-
     At this spot near the NRDC gene you carry two copies of the A version. In a large study of blood fats
-    (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with lower
+    (Graham 2021, up to 1.55 million people of five ancestry groups), each copy of the G version went with lower
     LDL cholesterol, the "bad" cholesterol (-0.1675 standard deviations per G copy). The G version was on about
     0.3 % of chromosomes in that study. Most people carry two copies of A, so yours is the usual result and not a
     warning. One spot moves the level only a little; food, weight, medicines and the many other spots count

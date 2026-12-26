@@ -1,5 +1,23 @@
 ## 2026-12-26
 
+- cognitive_intelligence, the hold of 3.0.4: the KIBRA section is named "Memory for events and the KIBRA gene", and its
+  heritability note no longer says that nobody has published how much of memory is inherited. Not built yet.
+- big_five_personality_snps, the hold of 3.2.16: common spots explain 4.2 to 8.1 % of loneliness, from the two large studies behind
+  the section, where one small early study's 14 to 27 % stood. Six spots say that most people carry two of the version they count;
+  the texts on mood, wellbeing, worry and loneliness say that the newest study did not measure those traits. Not built yet.
+- bones_joints_pain, the hold of 0.1.6: 69 migraine texts say that a later study of veterans also found a signal without printing its
+  direction, and three that it found the same. Back pain has a twin figure, 26 to 32 %, and pain in several places the nearest one,
+  36 %. rs429358 says that its other version goes with more broken hips. Fifteen spots for a weak grip and a broken hip say that
+  nobody has checked them in a separate group. Not built yet.
+- gut_liver_teeth, the hold of 0.3.10: seven gallstone rows say what a separate Finnish group found, four stool frequency rows what
+  100,640 East Asian people showed, and 42 hernia rows how the four follow-up groups pointed. Tooth development seen on X-rays has a
+  twin figure, 43 %. Not built yet.
+- eyes_ears: 213 air-puff spots say how the smaller re-test pointed, 187 the same way and 26 the other, where they said that the
+  result "did not hold up"; seven keratoconus spots say that a neighbouring spot held up; vertigo counts people with it in their
+  medical records, and the separate glaucoma group people who said that they have it. Not built yet.
+- lipidmetabolism: nine more spots count their rarer, lowering version, since the raising one is on 88 % or more of European
+  chromosomes; "up to 1.55 million people" where the texts said 1.65; two PCSK9 texts name what the study counted as heart disease.
+  Not built yet.
 - READMEs, not built yet: cognitive_intelligence no longer says that nobody has published how much of memory is inherited; eyes_ears says
   that its other effects are "smaller", not "small"; lipidmetabolism says that its 88 % line is counted in the study. The module notes hold
   candidate twin and family figures for most of the report sections that say "not yet found", read from abstracts only.

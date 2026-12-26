@@ -149,3 +149,6 @@ The curator's order of work for this module, and why that order.
   - Keratoconus, Hardcastle 2021 (corpus/pmid-33649486.md), 35 of 36 regions: 34 rows (6 A, 28 B) and SMAD3's rs12912010,
     which keeps its corneal thickness row and gains the study. Odds ratios computed as exp of the printed log odds.
     Many are B because the replication tested a neighbouring variant, not the final lead.
+- 2026-12-26, the review of 0.3.4 (the curator's holds1226/eyes.py): the air-puff re-test said as it pointed, 187 same and 26 opposite
+  (pmid-32716492 now quotes the group's size and the overall agreement); the neighbouring spots of seven keratoconus regions, from
+  Supplementary Data 2; vertigo's and glaucoma's case definitions.

@@ -18,3 +18,6 @@ The curator's order of work for this module, and why that order.
   row says Tier A in `method` and tier:B in `flags`. Rewrite as the GWAS rows are read.
 
 ## Done
+- 2026-12-26, the review of 3.0.12 (the curator's holds1226/lipid.py): a raising version is now turned when it is on 88 % or more of
+  chromosomes in the study or in 1000 Genomes Europeans, nine more spots; the most people at any one spot is 1,548,460; the PCSK9 texts'
+  outcome is heart attack, coronary death or an artery operation, as the paper defines it.

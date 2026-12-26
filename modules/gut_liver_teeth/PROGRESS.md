@@ -108,3 +108,6 @@ The curator's order of work for this module, and why that order.
   pmid-37492107#q3's, and they sum to the table's figure). rs2186797 no longer counts agreeing groups: its line's signs contradict its
   own odds ratio. The 19 hernia rows where a follow-up group printed no result say so. Gallstone headlines say "/copy". Units say
   "the study does not say whether this is per copy" and "steps in the usual spread". Vocabulary notes in plain words.
+- 2026-12-26, the hold of 0.3.10 (the curator's holds1226/gut.py): FinnGen's result in seven gallstone rows, Díaz-Muñoz 2026's East Asian
+  result in four stool rows, the follow-up groups in 42 hernia rows. rs12700026 points the other way in East Asia, where the review had it
+  pointing the same way. The twin figure for tooth development (pmid-9207765) is from its abstract.

@@ -223,3 +223,7 @@ The curator's order of work for this module, and why that order.
   (Turley 2018 Supplementary Table 14, A raises subjective well-being, the seed's allele confirmed). The strand caution of 11
   rows at sites with all four bases no longer says a non-palindromic pair "reads the same on either strand": it says the
   site also carries the other strand's pair.
+- 2026-12-26, the hold of 3.2.16 (the curator's holds1226/bigfive.py): loneliness's common-spot share from Day 2018 and Abdellaoui 2019;
+  rs1150752, rs62551639, rs72765272, rs2282040, rs12524535 and rs28510415 say how common the counted version is; the mood, wellbeing,
+  worry and loneliness texts no longer read the 2026 study's silence as evidence; its size per trait for extraversion and openness.
+  Left: worry's own share (a supplementary figure of Nagel 2018) and wellbeing's (Baselmans 2018, Okbay 2016).

@@ -114,3 +114,4 @@ The curator's order of work for this module, and why that order.
 - 2026-12-25, the review of 3.0.2 (the curator's sleep_review/cognitive.py): 42 headlines name the letter they count ("Thinking:
   1 C, -0.016 standard steps"); the one-copy texts of rs8056683, rs12150530 and rs56116382 say that most people carry two
   copies. rs8056683 is not turned: these rows carry no effect entry, and a headline may only count the study's own letter.
+- 2026-12-26, the hold of 3.0.4: the KIBRA section's name and its heritability note in `vocab.yaml`. The README table follows at the build.

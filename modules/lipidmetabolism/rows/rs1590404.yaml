@@ -28,7 +28,7 @@ genotypes:
   state: neutral
   phenotype: 'Blood fat: 0 A copies'
   conclusion: At this spot, about 385 thousand letters from the nearest gene (NFIB), you carry two copies of the C version.
-    In a large study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the
+    In a large study of blood fats (Graham 2021, up to 1.55 million people of five ancestry groups), each copy of the
     A version went with higher triglycerides, a blood fat (+0.0105 standard deviations per A copy). The A version
     was on about 45 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the
     many other spots count together. A routine blood test shows your actual level, and that number, not this result, is what
@@ -37,7 +37,7 @@ genotypes:
   state: risk
   phenotype: 'More blood fat: 1 A'
   conclusion: At this spot, about 385 thousand letters from the nearest gene (NFIB), you carry one copy of the A version and
-    one of the C version. In a large study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups),
+    one of the C version. In a large study of blood fats (Graham 2021, up to 1.55 million people of five ancestry groups),
     each copy of the A version went with higher triglycerides, a blood fat (+0.0105 standard deviations per A copy).
     The A version was on about 45 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines
     and the many other spots count together. A routine blood test shows your actual level, and that number, not this result,
@@ -46,7 +46,7 @@ genotypes:
   state: risk
   phenotype: 'More blood fat: 2 A'
   conclusion: At this spot, about 385 thousand letters from the nearest gene (NFIB), you carry two copies of the A version.
-    In a large study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the
+    In a large study of blood fats (Graham 2021, up to 1.55 million people of five ancestry groups), each copy of the
     A version went with higher triglycerides, a blood fat (+0.0105 standard deviations per A copy). The A version
     was on about 45 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the
     many other spots count together. A routine blood test shows your actual level, and that number, not this result, is what

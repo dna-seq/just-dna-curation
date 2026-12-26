@@ -552,3 +552,6 @@ loci. Note: corpus/pmid-38172110.md, 188 quotes. One section, `dupuytren_lead`.
 
 Nothing is left unwritten for this module. Hip fracture was the last planned trait, and falling was read and
 left out with its reason above.
+- 2026-12-26, the hold of 0.1.6 (the curator's holds1226/bones.py): the veterans' study named in 72 migraine texts; twin figures for back
+  pain (pmid-31243863, 24733726, 23335362) and any chronic pain (pmid-36363479), read as abstracts; rs429358's C and hip fracture; the weak
+  grip and hip fracture texts say that no separate group has checked them. Left: 38 spots whose second condition points the same way unsaid.

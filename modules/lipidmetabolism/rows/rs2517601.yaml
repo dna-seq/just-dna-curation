@@ -31,7 +31,7 @@ genotypes:
   phenotype: 'Less blood fat: 2 C'
   conclusion: >-
     At this spot near the TRIM31 gene you carry two copies of the C version. In a large study of blood fats
-    (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with lower
+    (Graham 2021, up to 1.55 million people of five ancestry groups), each copy of the C version went with lower
     triglycerides, a blood fat (-0.0229 standard deviations per C copy). The C version was on about 10 % of
     chromosomes in that study. Most people carry two copies of G; two copies of C are uncommon and go with a lower
     level. One spot moves the level only a little; food, weight, medicines and the many other spots count
@@ -42,7 +42,7 @@ genotypes:
   phenotype: 'Less blood fat: 1 C'
   conclusion: >-
     At this spot near the TRIM31 gene you carry one copy of the G version and one of the C version. In a large
-    study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C
+    study of blood fats (Graham 2021, up to 1.55 million people of five ancestry groups), each copy of the C
     version went with lower triglycerides, a blood fat (-0.0229 standard deviations per C copy). The C version was
     on about 10 % of chromosomes in that study. Most people carry two copies of G; one copy of C is less common
     and goes with a lower level. One spot moves the level only a little; food, weight, medicines and the many
@@ -53,7 +53,7 @@ genotypes:
   phenotype: 'Blood fat: 0 C copies'
   conclusion: >-
     At this spot near the TRIM31 gene you carry two copies of the G version. In a large study of blood fats
-    (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with lower
+    (Graham 2021, up to 1.55 million people of five ancestry groups), each copy of the C version went with lower
     triglycerides, a blood fat (-0.0229 standard deviations per C copy). The C version was on about 10 % of
     chromosomes in that study. Most people carry two copies of G, so yours is the usual result and not a warning.
     One spot moves the level only a little; food, weight, medicines and the many other spots count together. A

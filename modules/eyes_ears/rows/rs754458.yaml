@@ -31,34 +31,34 @@ genotypes:
   state: neutral
   phenotype: 'Lower glaucoma odds: 2 G (×0.94/copy)'
   conclusion: >-
-    At this spot near the LTBP2 gene you carry two copies of the G version. Open-angle glaucoma slowly damages
-    the nerve of the eye, often without early signs. In a study of 34,179 people with it and 349,321 without,
-    of European, Asian and African ancestry, each copy of the G version went with 0.94 times the odds of
-    glaucoma; above 1 means higher odds, below 1 lower. A separate group of 43,254 people with glaucoma showed
-    the same direction. The G version is the less common one in Europeans, on about 49 % of chromosomes. This
-    is not a diagnosis: age, family history and eye pressure count more than most single spots, and an eye
+    At this spot near the LTBP2 gene you carry two copies of the G version. Open-angle glaucoma slowly damages the
+    nerve of the eye, often without early signs. In a study of 34,179 people with it and 349,321 without, of
+    European, Asian and African ancestry, each copy of the G version went with 0.94 times the odds of glaucoma;
+    above 1 means higher odds, below 1 lower. A separate group of 43,254 people who said that they have glaucoma
+    showed the same direction. The G version is the less common one in Europeans, on about 49 % of chromosomes.
+    This is not a diagnosis: age, family history and eye pressure count more than most single spots, and an eye
     pressure and optic nerve check finds glaucoma early whatever your result.
 - genotype: A/G
   state: neutral
   phenotype: 'Lower glaucoma odds: 1 G (×0.94/copy)'
   conclusion: >-
     At this spot near the LTBP2 gene you carry one copy of the G version and one of the A version. Open-angle
-    glaucoma slowly damages the nerve of the eye, often without early signs. In a study of 34,179 people with
-    it and 349,321 without, of European, Asian and African ancestry, each copy of the G version went with 0.94
-    times the odds of glaucoma; above 1 means higher odds, below 1 lower. A separate group of 43,254 people
-    with glaucoma showed the same direction. The G version is the less common one in Europeans, on about 49 %
-    of chromosomes. This is not a diagnosis: age, family history and eye pressure count more than most single
+    glaucoma slowly damages the nerve of the eye, often without early signs. In a study of 34,179 people with it
+    and 349,321 without, of European, Asian and African ancestry, each copy of the G version went with 0.94 times
+    the odds of glaucoma; above 1 means higher odds, below 1 lower. A separate group of 43,254 people who said
+    that they have glaucoma showed the same direction. The G version is the less common one in Europeans, on about
+    49 % of chromosomes. This is not a diagnosis: age, family history and eye pressure count more than most single
     spots, and an eye pressure and optic nerve check finds glaucoma early whatever your result.
 - genotype: A/A
   state: neutral
   phenotype: 'Glaucoma odds: 0 G copies'
   conclusion: >-
-    At this spot near the LTBP2 gene you carry two copies of the A version. Open-angle glaucoma slowly damages
-    the nerve of the eye, often without early signs. In a study of 34,179 people with it and 349,321 without,
-    of European, Asian and African ancestry, each copy of the G version went with 0.94 times the odds of
-    glaucoma; above 1 means higher odds, below 1 lower. A separate group of 43,254 people with glaucoma showed
-    the same direction. The G version is the less common one in Europeans, on about 49 % of chromosomes. This
-    is not a diagnosis: age, family history and eye pressure count more than most single spots, and an eye
+    At this spot near the LTBP2 gene you carry two copies of the A version. Open-angle glaucoma slowly damages the
+    nerve of the eye, often without early signs. In a study of 34,179 people with it and 349,321 without, of
+    European, Asian and African ancestry, each copy of the G version went with 0.94 times the odds of glaucoma;
+    above 1 means higher odds, below 1 lower. A separate group of 43,254 people who said that they have glaucoma
+    showed the same direction. The G version is the less common one in Europeans, on about 49 % of chromosomes.
+    This is not a diagnosis: age, family history and eye pressure count more than most single spots, and an eye
     pressure and optic nerve check finds glaucoma early whatever your result.
 studies:
 - note: pmid-33627673
