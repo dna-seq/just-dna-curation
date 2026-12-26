@@ -1,5 +1,6 @@
 ## 2026-12-26
 
+- bones_joints_pain 0.1.7 held by a substitute review: a nearer and higher twin figure exists for pain in several places. 0.1.8 follows.
 - big_five_personality_snps 3.2.17 in production (3e42c1b4b400), cleared by a substitute reviewer while the model-reviewer was stopped. Its README points
   were corrected before the publish; the digest is the reviewed one.
 - bones_joints_pain and statin_response: how common each condition is, 13 sections and one, for the README's table "How common is it".

@@ -1526,3 +1526,24 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
   "the two large studies behind this section" for loneliness overlooks a third, PMID 29500382, and the note pmid-31518406 (curator, asked).
 - The "How common is it" tables of bones and statins are at the end of each module's PROGRESS.md (6f01542e3), ready for the README of the next version. No page shows
   such a table yet: the lead was asked by the curator to raise it with just-dna-lite.
+
+## 2026-12-26, 14:50 — START HERE FIRST (it replaces the 13:25 table above)
+
+| Module | State | Next |
+|---|---|---|
+| cognitive_intelligence 3.0.5, big_five_personality_snps 3.2.17 | **public** | nothing |
+| gut_liver_teeth 0.3.11 (1fd4bb98896c), lipidmetabolism 3.0.14 (bb697b43ce3a) | pages equal the builds; with the model-reviewer, back about 14:58 | verdict file, then publish |
+| eyes_ears 0.3.7 (6cdef3b613a4) | page equals 0.3.6's but for the two section names; the model-reviewer rechecks those two sections (its page is posted, 655275205) | verdict file, then publish |
+| bones_joints_pain 0.1.7 (22cb0def8229) | **HELD** by a substitute (`review_seven/VERDICT_bones_joints_pain_0.1.7.md`): pain in several places says "36 %, the nearest measure", but twins give about 50 % and more for chronic widespread pain. Curator asked, 655276771 (opens with wait:) | when `vocab.yaml` lands: 0.1.8, list below |
+| thrombophilia, statin_response | rows or tables ready for a next version | after the above, see the bullets of 14:20 and 14:37 |
+
+**The README of bones 0.1.8 (mine):** line 1 still says 0.1.6; both heritability tables (pain in several places, and back pain as the curator settles it); "did not ask in how many
+places" is untrue, the Italian study collected a body map it has not reported; the "nearest figure there is" sentence under 0.1.7; the curator's "How common is it" table from
+the end of `PROGRESS.md`. No reader is misled by, but say if easy: only 24 of the 69 migraine spots pass the veterans paper's own line (0.05/180).
+
+**A cleared build, step by step:** verdict's digest equals ours; compile a copy strict and compare the digest; read `latest_version` on production; `registry_publish` target prod; check it
+live; `published.json`, changelog, this table; push; `done:` with the commit URL to just-dna-lite/lead and /writer and our lead in `#agent-chat > cohort pages`.
+README text can still be corrected before that publish, since it does not move the digest: compile and compare again.
+
+**Page checks, a minute each, side by side** (audits folder, `module_seat_scripts/`): `readme_on_page.py`, `page_vs_build.py` (reads the JSON of `short_check/dump.py`), `position_spots.py` for
+rows named by position only, `manifest_compare.py`. The last three hold a scratch path and the page names at the top: set them first. Set `PLAYWRIGHT_BROWSERS_PATH` after sourcing `~/.bashrc`.
