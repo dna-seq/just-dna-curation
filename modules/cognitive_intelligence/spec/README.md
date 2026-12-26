@@ -1,4 +1,4 @@
-# Cognitive intelligence, version 3.0.4
+# Cognitive intelligence, version 3.0.6
 
 **A research preview.** This module reports spots in the DNA tied to scores on tests of thinking and reasoning, to
 remembering events, and to how long people stayed in education. Each row says which version of a spot went, on
@@ -54,11 +54,11 @@ exact measure: it never means that no DNA spots were found.
 
 | Report section | Genes overall (twin or family studies) | Share explained by common DNA spots | What it means |
 |---|---|---|---|
-| How long people stayed in education | not yet found | not yet found | Not yet found: the scans here measure how well a score predicts schooling, not how much of it is inherited, and the country, the century and the family a person is born into matter at least as much |
-| Scores on tests of thinking and reasoning | not yet found | 19 to 22 % (the share common spots account for, in 269,867 people; Savage 2018, PMID 29942086) | Low: common spots together explain about a fifth of the differences, and the spots in this module far less |
-| Remembering events | not yet found | not yet found | Not yet found: no study behind this section publishes how much of memory is inherited |
-| How quickly people answer a simple test | not yet found | not yet found | Not yet found: this section has no rows in this version |
-| Memory for events and the KIBRA gene | not yet found | not yet found | Not yet found: the study of this single DNA change does not estimate how much of the variation in memory is inherited |
+| How long people stayed in education | 43 % (193,518 twins from 16 countries) | not yet found | Moderate: what twins shared at home explained a further 31 %, and the country and the century a person is born into matter too. The scans here measure how well a score predicts schooling, not how much of it is inherited |
+| Scores on tests of thinking and reasoning | 54 to 81 % (twins in Minnesota and Sweden: 81 % up to the age of 65, 54 % from 65 to 85) | 19 to 22 % (the share common spots account for, in 269,867 people; Savage 2018, PMID 29942086) | High overall, and lower late in life: common spots together explain about a fifth of the differences, and the spots in this module far less |
+| Remembering events | 36 % (learning and recalling a list of words, in 573 pairs of men in their fifties) | not yet found | Moderate: this is one kind of memory test in one group of men, and other tests give other figures |
+| How quickly people answer a simple test | 48 % (Australian twins aged 65 and over) | not yet found | Moderate: this section has no rows in this version |
+| Memory for events and the KIBRA gene | 36 % (learning and recalling a list of words, in 573 pairs of men in their fifties) | not yet found | Moderate: this is for memory as a whole. One DNA change explains only a small part of it |
 
 ## The two reasoning scores
 
@@ -68,6 +68,11 @@ about 3 to 5 of every 100 parts of the differences between people's results, and
 catalogue of scores grades both Low, its lowest grade. They are here because a score for this trait was asked for
 and every published one of a size we accept is graded Low. A score places a person within a reference group. It is
 not a measure of that person's intelligence, and the two can place the same person differently.
+
+## What changed in 3.0.6
+
+- **Schooling, thinking tests, memory and reaction time now have a figure from twins or families,** where the table said "not yet found".
+- No spot, figure or direction of a result changed.
 
 ## What changed in 3.0.5
 

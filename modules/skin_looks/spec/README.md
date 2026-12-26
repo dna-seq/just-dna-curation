@@ -1,4 +1,4 @@
-# Skin and looks, version 0.4.11
+# Skin and looks, version 0.4.12
 
 A module about how skin, hair and eyes look, and about some common skin conditions. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **Most
@@ -53,6 +53,20 @@ trait.
   SLC45A2 rs16891982, TPCN2 rs72928978), hair colour (BNC2 rs12350739, ATXN7L1 rs2529369), skin colour in East Asians (OCA2
   rs74653330), melanoma (TP53 rs78378222) and acne (ERRFI1 rs80293268). Those rows carry the study of their own trait.
 
+## How common is it
+
+How many people have or get each condition, so that "higher odds" means something. Each figure is for the people named beside it, and it may
+differ where you live. "Have it now" and "get it in their lifetime" are different questions. Do not multiply a percentage here by the odds of a
+DNA spot: the answer would be wrong. A section with no line has no figure we could use, or measures something that everyone has.
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Melanoma | 6 in 100 white men and 4 to 5 in 100 white women are diagnosed in their lifetime | United States, 2018, the earliest stage included; by the authors' estimate half or more would never have caused harm | PMID 38242569 |
+| Hand eczema | about 15 in 100 have had it; 4 in 100 have it now | 66 studies of the general population | PMID 33548072 |
+| Acne | about 69 in 100 have had it by 16; after 25, 12 in 100 women and 3 in 100 men have it | pupils in Tirana, Albania; 749 adults examined | PMID 32259879, PMID 10495379 |
+| Atopic dermatitis (eczema) | 11 in 100 children and teenagers and 6 in 100 adults have it now | worldwide, 310 studies | PMID 39134072 |
+| Rough scaly patches from years of sun, which can turn into a skin cancer | 49 in 100 men and 28 in 100 women at an average age of 72 | Rotterdam, aged 45 and over | PMID 23510990 |
+
 ## How heritable is it
 
 One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
@@ -72,10 +86,16 @@ section holds rows of more than one trait, its row names each.
 | Tanning (European) | not yet found | about 45 % (ease of tanning, UK Biobank, as cited by Visconti 2018) | Moderate |
 | Eye colour | 74 % (502 twin families, from one stretch of chromosome 15 that holds the OCA2 gene, with a further 18 % from other spots, so almost all of it is inherited) | not yet found | High: 74 % from one stretch of chromosome 15 alone, and more with other spots; the often-quoted 53 % is what the lead spots explain, a different measure |
 | Red hair | about 73 % (twins, Dutch twin families, red versus non-red, narrow sense) | not yet found | High (genes overall; common spots not yet found) |
-| Skin colour (East Asian) | not yet found | 23 to 24 % (East Asian study) | Low to moderate |
+| Skin colour (East Asian) | 82 % (59 families in Mongolia, on skin that the sun never reaches) | 23 to 24 % (East Asian study) | High overall: common spots see about a quarter of the differences |
 | Skin colour (European) | not yet found | not yet found | Unknown, because it depends on the patch of skin: in one study of 134 twin pairs, genes mattered most on the upper arm, less on the forearm and not at all on the forehead, where sun made the difference |
 | Hand eczema | about 41 % (Danish twins, after allowing for atopic dermatitis) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Rough scaly patches from years of sun, which can turn into a skin cancer | not yet found | not yet found | Unknown: the study these rows come from measures no inherited share of its own, and its risk runs largely through skin colour and skin cancer. Of the skin cancers, this module reports only melanoma |
+
+## What changed in 0.4.12
+
+- **Skin colour in East Asian people now has a figure from twins or families,** where the table said "not yet found".
+- **A new table says how common each condition is,** with the people each figure comes from.
+- No spot, figure or direction of a result changed.
 
 ## What changed in 0.4.11
 

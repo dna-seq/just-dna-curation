@@ -111,5 +111,17 @@
     "content_signature": "sha256:84759752c4573c0c391810f5ecd25544c3739c3e35c046d67e98161b35a21748",
     "registry_url": "https://module-registry.just-dna.life",
     "published_at": "2026-12-25T15:50:43+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/bodybuilding@2.0.8",
+    "namespace": "test-just-dna-curation",
+    "name": "bodybuilding",
+    "version": "2.0.8",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:1db8f3117bfb149438a7631b96097d10b6c97dde49c18fc6555e1927779f4278",
+    "content_signature": "sha256:dbdfa445cf517773a04b6bb2de78bccc5b239972c9711fe434c156dd67d17183",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-26T14:30:56+00:00"
   }
 ]

@@ -1,4 +1,4 @@
-# Muscle and strength (bodybuilding, version 2.0.6)
+# Muscle and strength (bodybuilding, version 2.0.8)
 
 This module reads places in your DNA linked to lean mass in the arms and legs, to grip strength, and to being a power athlete.
 
@@ -31,9 +31,17 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Lean mass | not yet found | about 49 % (women; about 48 % in men) | Moderate |
+| Lean mass | 80.9 % (lean mass of arms and legs, women twins in the United Kingdom) | about 49 % (women; about 48 % in men) | High overall: common spots account for about half of the differences |
 | Grip strength | grip strength: about 56 % (many studies of relatives taken together; the true figure is likely between 46 % and 67 %, and it is lower at older ages) | grip strength relative to body weight: about 13 % | Low to moderate |
 | Power athletes (weak evidence) | about 66 % (British women twins; competed at county or national level in any sport, not power sports alone) | not yet found | High (genes overall; common spots not yet found) |
+
+## What changed in 2.0.8
+
+- **Lean mass now has a figure from twins or families,** where the table said "not yet found".
+- At rs1815739, in the ACTN3 gene, the figure in the headline, 1.28 times the odds per copy, now stands in the data as well.
+- No spot or direction of a result changed.
+
+Version 2.0.7 was made by the registry itself when its file format changed. It has the same content as 2.0.6.
 
 ## What changed in 2.0.6
 

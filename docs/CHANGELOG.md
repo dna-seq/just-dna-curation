@@ -1,5 +1,7 @@
 ## 2026-12-26
 
+- Six modules on the test registry with twin or family figures for thirteen report sections that said "not yet found": cognitive_intelligence 3.0.6, brain_ageing 0.1.4,
+  bodybuilding 2.0.8, gut_liver_teeth 0.3.12, skin_looks 0.4.12, eyes_ears 0.3.8. Four of them have a README table on how common each condition is. No result changed.
 - thrombophilia 3.0.10 on the test registry (0e3dd73bc89c): rs11224340 names ARHGAP42, a plainer section title, and a README table on how common clots are.
 - big_five_personality_snps: mood instability has a twin figure, 31 % (PMID 20695804). Worry still has none. Not built yet.
 - Twin and family figures for 13 report sections of six modules that said "not yet found": schooling, thinking tests, two on memory, reaction time,

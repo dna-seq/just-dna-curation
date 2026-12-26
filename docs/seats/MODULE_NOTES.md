@@ -1536,7 +1536,9 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
 | eyes_ears 0.3.7 (6cdef3b613a4) | **public** since 15:05, cleared by the model-reviewer | nothing |
 | bones_joints_pain 0.1.8 (66e282ec4df2) | on the test registry since 15:06; its page is asked of just-dna-lite | page check, then the model-reviewer reads the two pain lines and the new table, then publish (production has 0.1.4) |
 | thrombophilia 3.0.10 (0e3dd73bc89c) | on the test registry since 15:19; its page is asked | page check, review, publish (production has 3.0.9, the registry's own copy of 3.0.8) |
-| statin_response, then the modules below | tables ready | next builds |
+| cognitive_intelligence 3.0.6 (9f38ba6601e2), brain_ageing 0.1.4 (4e070046d408), bodybuilding 2.0.8 (1db8f3117bfb), skin_looks 0.4.12 (b23ed86a2876), gut_liver_teeth 0.3.12 (1fd4bb98896c), eyes_ears 0.3.8 (6cdef3b613a4) | on the test registry since 15:34, README texts and heritability only | the model-reviewer reads the new README lines; gut and eyes have the digests cleared today, so their results need no second look |
+| statin_response | one README line ready | waits for another change there: that line reaches no report |
+| big_five_personality_snps | mood instability has a twin figure (e43a55c14), loneliness wording fixed | next version, with the Openness introduction (mine) |
 
 **The README of bones 0.1.8 (mine):** line 1 still says 0.1.6; both heritability tables (pain in several places, and back pain as the curator settles it); "did not ask in how many
 places" is untrue, the Italian study collected a body map it has not reported; the "nearest figure there is" sentence under 0.1.7; the curator's "How common is it" table from
@@ -1559,3 +1561,5 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - `check indels` on thrombophilia is unknown for two rare changes without a public record (rs2468376955, rs2526594866); neither changed.
 - Thirteen sections in cognitive_intelligence, brain_ageing, bodybuilding, gut_liver_teeth, skin_looks and eyes_ears have a twin or family figure now (77b91c3a5). The README
   lines are at the end of each PROGRESS.md; until they are copied, `check rows` fails there on exactly those lines. Put them in with each module's "How common is it" table.
+- 15:36: lookups compared by spot with `module_seat_scripts/resolution_compare.py OLD NEW` (new): no difference in any of the six. Closing after a version change drops nine
+  checks, so every new version needs the enrichment, even when no table changed. `check indels` answers "nothing to check" for cognition, bodybuilding and skin: they hold none.

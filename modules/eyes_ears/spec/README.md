@@ -1,4 +1,4 @@
-# Eyes and ears (version 0.3.7)
+# Eyes and ears (version 0.3.8)
 
 This module reads places in your DNA linked to three eye conditions, to the thickness of the cornea (the clear front of the
 eye) and how it springs back under a puff of air, and to two ear and balance conditions: otosclerosis and vertigo.
@@ -93,6 +93,21 @@ All other effects are smaller. The spots listed here are not added up. The glauc
   large study and found again in a separate group. **B**: found in one large study, and either not tested in a separate
   group or not confirmed there; the row says which.
 
+## How common is it
+
+How many people have or get each condition, so that "higher odds" means something. Each figure is for the people named beside it, and it may
+differ where you live. "Have it now" and "get it in their lifetime" are different questions. Do not multiply a percentage here by the odds of a
+DNA spot: the answer would be wrong. A section with no line has no figure we could use, or measures something that everyone has.
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Fuchs corneal dystrophy | about 7 in 100 over 30 show signs on examination; 1 in 100 over 65 have the diagnosis | four studies worldwide; health records in the United States | PMID 35462618, PMID 37906001 |
+| Glaucoma (open-angle) | after age 70: 6 in 100 white, 16 in 100 black and 3 in 100 Asian people | 46 studies worldwide | PMID 17003413 |
+| Open-angle glaucoma in studies across several continents | after age 70: 6 in 100 white, 16 in 100 black and 3 in 100 Asian people | 46 studies worldwide | PMID 17003413 |
+| Keratoconus | about 5 in 1,000 at ages 20 to 29, the age with the most | worldwide; very uncertain, from 1 to 28 in 1,000 | PMID 40833011 |
+| Otosclerosis: a stiffened ear bone that dulls hearing | at least 10 in 1,000 women and 5 in 1,000 men at ages 50 to 59 | South Australia, 1984, counting only people who were operated on | PMID 6333941 |
+| Vertigo: the spinning feeling that comes from the balance organs | about 7 in 100 have had it | adults in Germany, by interview | PMID 16186531 |
+
 ## How heritable is it
 
 One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
@@ -112,8 +127,14 @@ section holds rows of more than one trait, its row names each.
 | Corneal thickness after accounting for a nearby DNA change | 68 to 95 % (twins, broad-sense) | about 43 % | Moderate |
 | Vertigo: the spinning feeling that comes from the balance organs | not yet found | 12 to 23 % (0.12 in Iceland and 0.23 in the UK, the two cohorts the study estimated it in) | Low to moderate |
 | Keratoconus | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for keratoconus |
-| Fuchs corneal dystrophy | not yet found | about 43 % (very uncertain: the true share could be far lower or higher; partly one gene, TCF4) | Uncertain |
+| Fuchs corneal dystrophy | 30 to 39 % (322 families picked for having it: 30 % for severe disease, 37 to 39 % for how far it has gone) | about 43 % (very uncertain: the true share could be far lower or higher; partly one gene, TCF4) | Moderate, and uncertain: the figure for common spots is higher than the one from families, and it could be far off |
 | Open-angle glaucoma in studies across several continents | 17 to 81 % (family studies, range across the studies in a systematic review; no pooled figure in its abstract) | not yet found | Uncertain: studies disagree |
+
+## What changed in 0.3.8
+
+- **Fuchs corneal dystrophy now has a figure from twins or families,** where the table said "not yet found".
+- **A new table says how common each condition is,** with the people each figure comes from.
+- No spot, figure or direction of a result changed.
 
 ## What changed in 0.3.7
 

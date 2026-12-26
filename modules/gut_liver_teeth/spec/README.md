@@ -1,4 +1,4 @@
-# Gut, liver and teeth (version 0.3.11)
+# Gut, liver and teeth (version 0.3.12)
 
 This module reads places in your DNA linked to fifteen traits of the gut, the gullet, the liver and the teeth: common
 complaints such as haemorrhoids and gallstones, measures such as liver fat, and a few conditions a doctor treats.
@@ -116,6 +116,25 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 
 No result here is added up with another. The one polygenic score, for gallstones, is a published one and stands apart.
 
+## How common is it
+
+How many people have or get each condition, so that "higher odds" means something. Each figure is for the people named beside it, and it may
+differ where you live. "Have it now" and "get it in their lifetime" are different questions. Do not multiply a percentage here by the odds of a
+DNA spot: the answer would be wrong. A section with no line has no figure we could use, or measures something that everyone has.
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Haemorrhoids | about 1 in 4 have had them | 150 studies worldwide; clinic patients and pregnant women are among them, so probably fewer in people at large | PMID 41450176 |
+| Diverticular disease | over 5 in 100 are in hospital with an inflamed pouch once in their lifetime | New Zealand, aged 30 and over; many more have pouches without knowing | PMID 31396759 |
+| Fatty liver | about 30 in 100 adults have it now; 37 in 100 men and 26 in 100 women over all ages | worldwide, not caused by alcohol | PMID 39094335 |
+| Gallstones | 8 in 100 women and 5 in 100 men have them now; at 60, 25 and 15 have or had them | worldwide; at 60, 556 people in Stockholm | PMID 38382725, PMID 8578175 |
+| Irritable bowel syndrome | 12 in 100 women and 9 in 100 men by one definition; 4 in 100 overall by a stricter, newer one | adults, more than 30 countries | PMID 32702295 |
+| Inguinal hernia | 27 to 43 in 100 men and 3 to 6 in 100 women have an operation for it in their lifetime | Oxford, England, 1976 to 1986, and one county in Minnesota, 1989 to 2008 | PMID 8921464, PMID 23388353 |
+| Primary biliary cholangitis | about 2 in 10,000 | 25 countries | PMID 40398833 |
+| Barrett's oesophagus or gullet cancer | about 1 in 100 without risk signs and 6 in 100 over 50 have Barrett's | worldwide, seen through a camera; the cancer is not counted here | PMID 31152737 |
+| Tooth decay | about 28 in 100 have untreated decay in their adult teeth now | worldwide, 2021, all ages | PMID 40024264 |
+| Eosinophilic oesophagitis | about 4 in 10,000 | 15 countries; found more often in recent years | PMID 37331411 |
+
 ## How heritable is it
 
 One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
@@ -129,7 +148,7 @@ section holds rows of more than one trait, its row names each.
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
 | Liver fat estimated from blood tests, lower confidence | not yet found | not yet found | Unknown: no figure for liver fat estimated from blood tests; the twin figure is for liver fat measured by MRI |
-| Haemorrhoids | not yet found | about 5 % | Low |
+| Haemorrhoids | 56 to 61 % (2,060 pairs of women twins in the United Kingdom) | about 5 % | Moderate to high overall: common spots see only a small part of it |
 | Gallstones | about 29 % (symptomatic gallstones, one family study) | not yet found | Low to moderate (genes overall; common spots not yet found) |
 | Inguinal hernia | not yet found | about 12 % (a share of the underlying risk; the paper's other two methods give lower values) | Low to moderate |
 | Diverticular disease | 36 to 46 % (family studies, from brothers and sisters; the best single figure is about 41 %) | about 11 % (European) | Low to moderate |
@@ -139,7 +158,7 @@ section holds rows of more than one trait, its row names each.
 | Fatty liver | about 52 % (twins, liver fat measured by MRI; the true figure could be from 31 to 73 %) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Barrett's oesophagus or gullet cancer | not yet found | Barrett's oesophagus: about 17 % (a share of the underlying risk, if 1.6 % of people get it in their lifetime). Gullet cancer: about 12 % | Low to moderate |
 | Liver iron | not yet found | about 7 % | Low |
-| Eosinophilic oesophagitis | not yet found | about 19 % | Low to moderate |
+| Eosinophilic oesophagitis | 14.5 % (63 affected twins and triplets) | about 19 % | Low: what the family shared explained 81 % in that small study, far more than genes |
 | Tooth decay | 49.1 % to 62.7 % (up to 41,678 Swedish twins aged 7 to 97, their decay read from dental records) | not yet found for decay alone, and the same twin study says the known spots account for under 2 % of it | High overall, and common spots see very little of it |
 | Irritable bowel syndrome | 0 to 57 % (twins, twin studies disagree widely) | about 6 % | Uncertain: studies disagree |
 | Alcohol-related cirrhosis | 50 % (15,924 twin pairs followed into their seventies; most of what is inherited is the liability to alcoholism itself rather than to the liver damage) | not yet found | Moderate |
@@ -148,8 +167,14 @@ section holds rows of more than one trait, its row names each.
 | Tooth development in children | about 43 % (58 pairs of twins, teeth read from X-rays; what the twins shared at home explained about half; one small study from 1997, read from its abstract) | not yet found | Uncertain: one small twin study |
 
 Where a share from common DNA spots is known, it is low: most of the differences between people come from something
-other than these spots. The family and twin figures are higher because they count all inherited influences. Bilirubin is
+other than these spots. Most family and twin figures are higher because they count all inherited influences. For eosinophilic oesophagitis the twin figure is lower: it comes from only 63 twins and triplets. Bilirubin is
 the exception: much of its inherited part sits at the one gene this module reads.
+
+## What changed in 0.3.12
+
+- **Haemorrhoids and eosinophilic oesophagitis now have a figure from twins or families,** where the table said "not yet found".
+- **A new table says how common each condition is,** with the people each figure comes from.
+- No spot, figure or direction of a result changed.
 
 ## What changed in 0.3.11
 
