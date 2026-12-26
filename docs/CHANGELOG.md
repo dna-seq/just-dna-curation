@@ -1,5 +1,11 @@
 ## 2026-12-26
 
+- dog_traits states its species (NCBI taxon 9615) and is titled "Dog traits"; it has a README. Rehearsed on the newest dog assembly,
+  ROS_Cfam_1.0: all ten changes carried over with their letters checked, two of them with reference and variant swapped, and the strict
+  compile passes. Not switched over yet, because `check alleles` and `check indels` read the rows on the published assembly
+  instead of their own. Not published.
+- `modules/QUEUE.md`: the state of eighteen modules, read from the publish receipts and the live registry; four still said that a
+  publish waited on Anton.
 - **vo2max 3.0.7 (f6792dbc118c) is in production,** cleared by the model-reviewer on that build.
 - bones_joints_pain 0.1.6: the page failed its check at three turned Dupuytren's spots whose two studies are in different units. The
   cause is the page's test for a turned-over figure, which rounded figures miss; the module stays as built, and the page is redrawn.

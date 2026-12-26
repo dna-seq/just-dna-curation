@@ -1351,8 +1351,13 @@ version, read `latest_version` on **both** registries and go one past the higher
 |---|---|---|---|
 | 1 | statin_response 0.3.7, sleep_rhythm_quirks 1.0.17, skin_looks 0.4.11, heart_vessels 0.1.4, brain_ageing 0.1.3, metabolism_kidneys 0.1.3, vo2max 3.0.7 | **public** since 2026-12-26 05:30 | nothing |
 | 2 | cognitive_intelligence 3.0.4 | **HELD** (655190333): the sentence "nobody has published how much of memory is inherited" and the section's name | the curator changes `vocab.yaml`, I the README; build 3.0.5, page, recheck |
-| 3 | big_five_personality_snps 3.2.16, bones_joints_pain 0.1.6, gut_liver_teeth 0.3.10 | on the test registry; pages of Big Five and gut are being made. Bones' page failed at rs74516628, rs28755830, rs71325072: the page's `_is_inverse` test wants 1e-6 and our figures are rounded (told the builder, 655191706); **no 0.1.7**, the same build is redrawn | publish each once it is cleared |
+| 3 | big_five_personality_snps 3.2.16, gut_liver_teeth 0.3.10 | substitute reviewers started 05:46 (the model-reviewer is out of quota until about 09:54); verdicts go to `cohort_pages_2100/review_seven/` | publish each once it is cleared |
+| 3b | bones_joints_pain 0.1.6 (d8b1596e3da4) | redrawn with the builder's fix, ready since 05:41 (`cohort_pages_2100/bones-0.1.6.html`); **no 0.1.7** | a substitute as soon as one of the two above ends, then publish |
 | 4 | lipidmetabolism 3.0.14, eyes_ears 0.3.6 | the curator has the points (655119701, 655125142), not landed at 04:05 | then README: "at least 88 %" to "in the study"; the raw `**` in the air-puff introduction, "small" to "smaller"; build |
+| 5 | dog_traits 0.1.0 | states its species; compiles on ROS_Cfam_1.0 in the worktree `.worktrees/dog-build` (0df61bcf, a copy under `/preview-artifacts/` on the data volume). The lead was asked (655194320) to make `check alleles` and `check indels` read `rows_genome_build` | then the curator adds `rows_genome_build: CanFam3.1` to vocab.yaml, I set `genome_build: ROS_Cfam_1.0`, export, close; no publish before a run on a real dog (reads are in just-pipelines, not aligned on 26 Dec) |
+
+The dog checks need `CURATION_ASSEMBLIES` set, or they answer unknown. The dog export takes over two minutes: run it in the background.
+The flag `key_finding` (the page's highlight for LILRB5) goes in no module until Anton has judged the picture in just-dna-lite's general chat.
 
 The lookups of each earlier build are in `title_rebuild_backup/<name>_1226/` and `_1226b/`; they can go once the build is public.
 
@@ -1370,8 +1375,6 @@ Ask every reviewer to compare each headline with its own text over the whole tab
 - vo2max 3.0.6: the curator's three points are in the rows (af6367f16). Do not mix them into 3.0.5, which is reviewed and waits only for its redraw.
 - `readme_on_page.py PAGE README` in `module_seat_scripts/` checks that a page shows every section text, heritability cell and the tier key, and its width at 390 px: use it for a redraw where only the README changed.
 - **Kit release v0.8.6 names this seat as the one that moves this clone's kit pin** (655093990): `bin/move-to-tag.py --take v0.8.6`, then the reload. Do it when no review runs, just before a reset.
-- **"The largest study" is claimed in four more descriptions**: thrombophilia, bones_joints_pain, heart_vessels, skin_looks (and in several
-  READMEs). It was false for sleep. Ask the scout to check each, or write "a large study".
 - **False sentences about studies in README introductions** were found in bones and sleep, by comparing them with `corpus/`. Ask every
   reviewer for that comparison; it has not been done for coronary, thrombophilia, vo2max, cognitive, drug_response.
 - vo2max 3.0.6: the curator's points are in (af6367f16); build after 3.0.5 is published.
