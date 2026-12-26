@@ -1,4 +1,4 @@
-# Muscle and strength (bodybuilding, version 2.0.8)
+# Muscle and strength (bodybuilding, version 2.0.9)
 
 This module reads places in your DNA linked to lean mass in the arms and legs, to grip strength, and to being a power athlete.
 
@@ -35,11 +35,16 @@ section holds rows of more than one trait, its row names each.
 | Grip strength | grip strength: about 56 % (many studies of relatives taken together; the true figure is likely between 46 % and 67 %, and it is lower at older ages) | grip strength relative to body weight: about 13 % | Low to moderate |
 | Power athletes (weak evidence) | about 66 % (British women twins; competed at county or national level in any sport, not power sports alone) | not yet found | High (genes overall; common spots not yet found) |
 
-## What changed in 2.0.8
+## What changed in 2.0.9
 
+- **One result for power athletes was wrong and is corrected.** At rs1815739, in the ACTN3 gene, earlier versions gave 1.28 times the odds
+  for each C copy. That figure compares how common the letter is among athletes and other people; it does not say what one copy does. By
+  the copies people carry, the same study found two C copies more often among power athletes, one copy no more often, and none less often.
+  The headlines and texts now say that.
 - **Lean mass now has a figure from twins or families,** where the table said "not yet found".
-- At rs1815739, in the ACTN3 gene, the figure in the headline, 1.28 times the odds per copy, now stands in the data as well.
-- No spot or direction of a result changed.
+- No spot was added or removed, and no other result changed.
+
+Version 2.0.8 was a test build and was never released.
 
 Version 2.0.7 was made by the registry itself when its file format changed. It has the same content as 2.0.6.
 
@@ -50,7 +55,7 @@ Version 2.0.7 was made by the registry itself when its file format changed. It h
   means; before, the headline gave them a direction or a count. People with one of each carry one copy either way.
 - **Grip headlines give the direction only.** Two spots printed a figure in "kg/kg/copy", which nobody can picture. The
   text now says what it means for someone who weighs 80 kg.
-- **ACTN3's odds are said to be per copy.** One copy and two copies had read alike.
+- **ACTN3's odds are said to be per copy.** One copy and two copies had read alike. That was wrong, and version 2.0.9 corrects it.
 - **P values left the results' text.** They stay in the module's study table, which the report does not print.
 - **The heritability notes are in plain words.** No figure moved.
 - No spot was added or removed.
