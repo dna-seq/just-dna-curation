@@ -1,4 +1,4 @@
-# Heart and vessels, version 0.1.2
+# Heart and vessels, version 0.1.3
 
 A module about blood pressure: the upper number of a reading, the lower number, and the gap between them. Each row
 says which version of a DNA spot went, on average, with a slightly higher or lower reading among the participants of
@@ -32,6 +32,9 @@ The study ran no separate replication of its own, so every row rests on that one
 of them as single-study findings. A spot that also moves one of the other two numbers is listed once, under the number
 it is most clearly linked to, and its row says which other number it touches.
 
+Everyone in that study was of European ancestry. The authors also compared their new spots in about 145,000 Japanese people and in
+83,890 people of African ancestry: 70 % and 66 % of them pointed the same way. They give no such result for each single spot.
+
 ## How heritable is it
 
 One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
@@ -42,12 +45,20 @@ that exact measure: it never means that no DNA spots were found.
 
 | Report section | Genes overall (twin or family studies) | Share explained by common DNA spots | What it means |
 |---|---|---|---|
-| Blood pressure: the upper number | 44 to 57 % (daytime readings worn on the arm, in 535 twins and 257 of their siblings) | not yet found | Moderate: about half of the differences between people in this number come from genes |
-| Blood pressure: the lower number | 46 to 63 % (the same twins and siblings) | not yet found | Moderate to high |
-| Blood pressure: the gap between the two numbers | 50 to 64 % (534 pairs of twins about fifteen years old; the study's summary says only that the figure lies between these two) | not yet found | Moderate to high, in young people |
+| Blood pressure: the upper number | 44 to 57 % (daytime readings worn on the arm, in 535 twins and 257 of their siblings) | 17.4 % (10,210 Dutch adults) | Moderate: about half of the differences between people in this number come from genes |
+| Blood pressure: the lower number | 46 to 63 % (the same twins and siblings) | 18.8 % (the same adults) | Moderate to high |
+| Blood pressure: the gap between the two numbers | 50 to 64 % (534 pairs of twins about fifteen years old; the study's summary says only that the figure lies between these two) | 16.1 % (the same adults) | Moderate to high, in young people |
 
-These figures are twin estimates of everything inherited, not the share these spots explain. The 113 spots of this module
-each move a reading by so little that together they still explain only a small part of it.
+The first column is about everything inherited, the second about all common spots together. Neither is the share that the 113 spots of
+this module explain: in the same 10,210 people that was less than a tenth of one percent for each number.
+
+## What changed in 0.1.3
+
+- **The share explained by common DNA spots has figures now,** between 16 and 19 %. Version 0.1.2 said that none had been found, and the
+  module's own source prints them.
+- **Every result says how the new spots compared in Japanese people and in people of African ancestry.**
+- The evidence letter is explained in plain words.
+- No spot was added or removed, and no figure or direction changed.
 
 ## What changed in 0.1.2
 
