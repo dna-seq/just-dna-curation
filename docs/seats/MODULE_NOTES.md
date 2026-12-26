@@ -1333,30 +1333,25 @@ texts of brain_ageing say "each copy"; rebuild brain_ageing when the curator com
   heart_vessels, lactose, metabolism_kidneys, statin and thrombophilia, whose texts or headlines state no direction it can read: unknown there.
 - The bones 0.1.3 page review runs in `cohort_pages_1630/review_bones/`, coronary 2.4.9 in `review_coronary/`; sleep 1.0.13 is next.
 
-## 2026-12-26, ~01:00 by the machine's clock — START HERE (what is owed, in order)
+## 2026-12-26, ~02:15 by the machine's clock — START HERE (what is owed, in order)
 
 **This seat publishes to production itself.** The rule is installed (desk-antonkulaga rule 1, 2026-12-26 00:05): `registry_publish` with target prod, one
 version at a time, when the model-reviewer or a substitute reviewer cleared that exact build's report page in writing and no seat holds it.
-My own check is not a review. No yank, delete, rename or readme amendment. Verdicts below are in the audits folder's `cohort_pages_2100/`.
+My own check is not a review. No yank, delete, rename or readme amendment. Verdicts are in the audits folder's `cohort_pages_2100/`.
 
-**Publishing waits for the plugin.** Both registries serve format 0.14 since 2026-12-26 00:03 and refuse the 0.13 plugin (409). just-module-creator
-v0.48.63 carries 0.14.1. The lead is asked to move the plugin pin and the library pins (655133381); then this session reloads its plugins.
-Check with `registry_health`: `contract_compatible` must be true. The polygon refuses too, so no build can be rehearsed before that.
+**What blocks everything below is this session's plugin.** The machine and main hold just-module-creator v0.48.63 (format 0.14), and the
+libraries are at 0.14.2. A session started before that still runs v0.48.57: it needs `/reload-plugins`. Check with
+`registry_health`: `contract_compatible` must be true. Do not enrich on the old plugin: the attestation would name 0.13.
 
 | Order | Module | State | Next |
 |---|---|---|---|
-| 1 | metabolism_kidneys 0.1.1 (293ce938f5c3) | **CLEARED** by the model-reviewer (655128482), not published: 502, then 409 | publish to prod once the plugin is on 0.14. Compiles to the same bytes under 0.13.1 and 0.14.1 (measured) |
-| 2 | eyes_ears 0.3.4 (e95f55039399) | **CLEARED** (`review_four/VERDICT_eyes.md`), not published | as above, same measurement. 0.3.5: the curator has the row points (655125142); mine: the raw `**` in the air-puff introduction, "small" to "smaller", the re-test limits |
-| 3 | statin_response 0.3.5 (bdaecae3ca0e) | on the polygon; the most urgent page, asked of just-dna-lite/report-ui-builder (655124554). Anton wants the LILRB5 muscle damage highlighted (655118672) and was told that it carries no risk mark | page `statin-0.3.5.html`; a substitute reads the changed rows and the README's opening against `review_final/VERDICT_statin.md`; publish |
-| 4 | skin_looks 0.4.10 | 0.4.9 **HELD** (`review_five/VERDICT_skin.md`). The three holds are fixed in the rows (e7ea57c65); README points are on main; the curator was still editing eight melanoma rows | when these land: the sun-patch introduction (77 spots: 35 held, 31 did not show, 1 pointed the other way, 9 a neighbour was tested, 1 could not be tested), "What changed in 0.4.10", build |
-| 5 | sleep_rhythm_quirks 1.0.16 | 1.0.15 is public. 23 turned spots are in the rows (61578c122) | build |
-| 6 | vo2max 3.0.6, cognitive_intelligence 3.0.3 | 3.0.5 and 3.0.2 are public. The curator's points are in the rows (6bacfba56) | build both |
-| 7 | bones_joints_pain 0.1.5 | 0.1.4 **HELD** (`review_five/VERDICT_bones.md`), curator asked (655129372); the four Finnish lines per the model-reviewer (655130067) | the README's letter B, veterans line, turned versions and largest effect are written ahead of the rows: check them against the rows when these land, write "What changed in 0.1.5" |
-| 8 | big_five_personality_snps 3.2.15 | 3.2.14 **HELD** by the model-reviewer (655133594): 14 Hill 2020 lines point against their headlines | the curator's rows, then the README's neuroticism share (8.3 %), build |
-| 9 | gut_liver_teeth 0.3.9 | 0.3.8 **HELD** by the model-reviewer (655129370): 33 Barrett's headlines cover two conditions | the curator's rows and section name; in the same step the README: introduction, heritability row with each figure under its condition |
-| 10 | brain_ageing 0.1.2 | 0.1.1 **HELD** (`review_four/VERDICT_brain.md`), curator asked (655131814): heritability figures exist | then the README's heritability table, build |
-| 11 | heart_vessels 0.1.3 | 0.1.2 **HELD** (`review_six/VERDICT_heart.md`), curator asked (655133246): common-spot shares 17.4, 18.8, 16.1 % exist | then the README table and the score notes, build. The evidence-letter text is fixed on main |
-| 12 | lipidmetabolism 3.0.13 | 3.0.12 is public | the curator's nine spots (655119701); README "at least 88 %" to "in the study" |
+| 1 | metabolism_kidneys 0.1.1 (293ce938f5c3), eyes_ears 0.3.4 (e95f55039399) | **CLEARED** (655128482; `review_four/VERDICT_eyes.md`), not published | publish to prod. Same bytes under 0.13.1 and 0.14.1, measured |
+| 2 | statin_response 0.3.5 (bdaecae3ca0e) | page `statin-0.3.5.html`; a substitute reads it since 01:50 (`review_seven/`) | publish when it writes CLEARED; tell Anton (655118672) |
+| 3 | sleep_rhythm_quirks 1.0.16, vo2max 3.0.6, cognitive_intelligence 3.0.3, skin_looks 0.4.10, gut_liver_teeth 0.3.9, brain_ageing 0.1.2 | tables, notes and versions are on main and compared with the rows; `resolution.csv` and `verification.json` are moved to `title_rebuild_backup/<name>_1226/`, and git shows them deleted: that is right | enrich strict (`use=unstated` where there is a `pgs.csv`), close, polygon, commit, page, review. brain_ageing's tables did not change |
+| 4 | big_five_personality_snps 3.2.15 | README and version on main (rows a6159e5c4); export running to `ex_big5.log` in the scratchpad | compare (`cmpx.py` in the scratchpad), stage, then as above; the model-reviewer wants a targeted recheck |
+| 5 | heart_vessels 0.1.3 | 0.1.2 **HELD** (`review_six/VERDICT_heart.md`); the curator was editing vocab.yaml and the note | then the README's heritability table (17.4, 18.8, 16.1 %) and the score notes, build |
+| 6 | bones_joints_pain 0.1.5 | 0.1.4 **HELD** (`review_five/VERDICT_bones.md`), curator asked (655129372) | the README is written ahead of the rows: check it against them, write "What changed in 0.1.5" |
+| 7 | lipidmetabolism 3.0.13, eyes_ears 0.3.5 | the curator has the points (655119701, 655125142) | README: "at least 88 %" to "in the study"; the raw `**` in the air-puff introduction, "small" to "smaller" |
 
 Public since 2026-12-25 evening: thrombophilia 3.0.8, vo2max 3.0.5, cognitive_intelligence 3.0.2, lipidmetabolism 3.0.12, coronary 2.4.11,
 sleep_rhythm_quirks 1.0.15. Coronary's leftovers are in `review_five/VERDICT_coronary_2.4.11.md`.

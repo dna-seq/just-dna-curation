@@ -66,7 +66,7 @@ section holds rows of more than one trait, its row names each.
 
 ## What changed in 3.2.15
 
-- **Fourteen neuroticism results now say that one of their studies disagrees.** The table of Hill 2020 points the opposite way to the main
+- **Fourteen results, 13 for neuroticism and one for worry, now say that one of their studies disagrees.** The table of Hill 2020 points the opposite way to the main
   study there, and it may name the two versions the other way round. Its lines no longer count as agreeing. The results keep the main
   study's direction.
 - At rs74338595 one study line no longer names a version, because its paper does not say which one it counted.
