@@ -7,7 +7,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | Priority | Module | Holder | State |
 |---|---|---|---|
 | 1 | coronary | | 2.4.12 in production (the registry's own copy of 2.4.11, misleads at rs527052); 2.4.13 on the test registry is held over rs527052 alone, the curator is asked to drop that spot |
-| 2 | big_five_personality_snps | | 3.2.8 in production (20 Dec; re-published by the registry up to 3.2.11); 3.2.16 on the test registry, held in review 26 Dec, the next version waits on the curator |
+| 2 | big_five_personality_snps | | 3.2.17 in production; 3.2.18 on the test registry is held (26 Dec): four X-chromosome results tell men "two copies", the curator is asked for the rows |
 | 3 | sleep_rhythm_quirks | | 1.0.17 in production (just-dna-seq, 26 Dec) |
 | 4 | skin_looks | curator | 0.4.12 in production (just-dna-seq, 26 Dec); no wrinkles section: the paper that could have reopened it reports perceived facial age (1bee3752) |
 | 5 | eyes_ears | curator | 0.3.9 in production, 642 spots (26 Dec); next: five air-puff spots on the X chromosome tell men that they carry two copies |
@@ -29,7 +29,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 21 | bodybuilding | | 2.0.9 in production, 244 variants (26 Dec) |
 | 22 | superhuman | | not assessed: just-dna-seq/superhuman 2.4.3 |
 | 23 | smell | | not assessed: antonkulaga/smell 0.1.3 |
-| 24 | statin_response | curator | 0.3.7 in production (just-dna-seq, 26 Dec) |
+| 24 | statin_response | curator | 0.3.8 in production (just-dna-seq, 26 Dec); next: the direction of the SLCO1B1 medicine rows |
 | 25 | drug_response | curator | 0.1.3 in production (25 Dec; re-published by the registry as 0.1.4), which repairs the missing CYP2C19 *2 result and adds *38; the other eleven panels are seeded and wait on vocab.yaml release_drugs |
 | 26 | dog_traits | curator | ten rows, never published; the spec states its species since 26 Dec. It compiles on ROS_Cfam_1.0 in a rehearsal; the switch waits for two checks to read the rows' own assembly, and a publish for the run on a real dog |
 

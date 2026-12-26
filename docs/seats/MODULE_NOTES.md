@@ -1543,8 +1543,8 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
 | brain_ageing 0.1.4 (4e070046d408), skin_looks 0.4.12 (b23ed86a2876) | **public** since 17:04 and 17:05, cleared by the model-reviewer | nothing |
 | eyes_ears 0.3.9 (329570eb69bd) | **public** since 19:41, cleared by a substitute reviewer | next version: the X-chromosome spots below |
 | bodybuilding 2.0.9 (96dfb598f8aa) | **public** since 19:42, cleared by a substitute reviewer | nothing |
-| statin_response 0.3.8 (4daaa81e800c) | on the test registry; its page is checked and right | review of the README's new parts, publish (production has 0.3.7) |
-| big_five_personality_snps 3.2.18 (3e42c1b4b400, the public digest) | on the test registry; its page is checked and right | review of the README's new parts, publish (production has 3.2.17) |
+| statin_response 0.3.8 (4daaa81e800c) | **public** since 20:17, cleared by the model-reviewer | nothing |
+| big_five_personality_snps 3.2.18 (3e42c1b4b400, the public digest) | **held** by the model-reviewer: four X-chromosome texts tell men "two copies" | the curator's rows, then 3.2.19, page, review |
 
 **The README of bones 0.1.8 (mine):** line 1 still says 0.1.6; both heritability tables (pain in several places, and back pain as the curator settles it); "did not ask in how many
 places" is untrue, the Italian study collected a body map it has not reported; the "nearest figure there is" sentence under 0.1.7; the curator's "How common is it" table from
@@ -1620,3 +1620,5 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   position is listed there when `actionability` is `actionable`, with its `conclusion_concise` as the step (655311509).
 - 19:50: 14 spots on the X chromosome tell men that they carry two copies: five in eyes_ears (above), rs12388118, rs3002416, rs4898406, rs6048 and rs6632109 in thrombophilia,
   rs151765, rs5937809, rs5985963 and rs6633421 in Big Five. The curator is asked for the rows; coronary, bones, gut and sleep already say it for men. Build thrombophilia first.
+- 20:20: **the curator is stopped at a safeguard menu since 17:24** (655302014) and has read none of my requests; a changed session file is only wakes queuing. Everything left waits for its
+  rows: coronary rs527052, the 14 X-chromosome texts. The lead is asked who may write them meanwhile; this seat never edits rows. The kit's pin is at v0.8.19 (the scout moved it).

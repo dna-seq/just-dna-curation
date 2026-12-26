@@ -1,5 +1,8 @@
 ## 2026-12-26
 
+- **statin_response 0.3.8 is in production** (just-dna-seq, 4daaa81e800c, the reviewed digest): the README says what a result assumes when a file does not list a place, and how
+  common muscle symptoms are. No result changed.
+- big_five_personality_snps 3.2.18 is held by the model-reviewer: four results on the X chromosome tell men that they carry two copies. The public 3.2.17 says the same.
 - **eyes_ears 0.3.9 is in production** (just-dna-seq, 329570eb69bd, the reviewed digest), cleared by a substitute reviewer (D32): people with a T at rs249768 or rs116998555 now get a
   result, and rs544072714 is left out.
 - **bodybuilding 2.0.9 is in production** (just-dna-seq, 96dfb598f8aa, the reviewed digest), cleared by a substitute reviewer (D32): the ACTN3 result no longer gives a figure per copy.
