@@ -1,5 +1,9 @@
 ## 2026-12-26
 
+- **Rows the module seat was waiting for**: fourteen results on the X chromosome (five in eyes_ears, five in thrombophilia,
+  four in Big Five) now say that a man carries one copy, so two same letters in his file are that one copy; five eyes_ears texts that
+  said "about 0 % of chromosomes" give the study's figure (0.1 to 0.5 %); coronary rs527052 is dropped, because the report printed a copy
+  count beside "cannot be told"; SERPINA1 Z with one copy says what that means for the lungs (UK Biobank, 2021).
 - lipidmetabolism 3.0.15 on the test registry (97f3894849bc): two lipoprotein(a) results say when relatives are worth testing, and a table says how common inherited very high
   cholesterol is. No figure or direction changed. The public version is 3.0.14.
 - **Specific steps in six more results**: coronary's lipoprotein(a) spot now says that European heart experts advise one

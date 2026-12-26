@@ -48,10 +48,12 @@ genotypes:
     are hard lumps that form in the gallbladder from bile; many cause no symptoms. In 28,627 people with
     gallstones and 348,373 without, of European ancestry, each copy of the T version went with 1.36 times the odds
     of gallstones; above 1 means higher odds, below 1 lower. A separate Finnish group of 15,012 people with
-    gallstones showed the same. The T version is the less common one, on about 2 % of chromosomes in Europeans. By
-    a Canadian guideline of 2025, once a test confirms this version, in one copy or two, parents, brothers,
-    sisters and children can be offered counselling and a test of their own. Weight, diet, age and sex matter far
-    more than one spot. This is not a diagnosis.
+    gallstones showed the same. The T version is the less common one, on about 2 % of chromosomes in Europeans.
+    This version is the Z form of alpha-1 antitrypsin. Two copies cause a deficiency that harms the lungs and
+    liver; one copy, as you have, is a carrier state: in UK Biobank, carriers who did not smoke had slightly
+    higher lung function, an advantage that smoking took away. By a Canadian guideline of 2025, once a test
+    confirms this version, in one copy or two, parents, brothers, sisters and children can be offered counselling
+    and a test of their own. Weight, diet, age and sex matter far more than one spot. This is not a diagnosis.
 - genotype: C/C
   state: neutral
   phenotype: 'Gallstone odds: 0 T copies'
@@ -124,6 +126,19 @@ studies:
   analysis_note: "first-degree relatives offered counselling and testing"
   statistical_test: >-
     The Canadian chest physicians guideline on alpha-1 antitrypsin deficiency, 2025
+  curator: claude-opus-5-5
+- note: pmid-33981765
+  quote: q3
+  role: other
+  trait: gallstones
+  population: >-
+    UK Biobank, carriers of one Z copy against non-carriers
+  ancestry:
+  - EUR
+  study_design: clinical_guideline
+  analysis_note: "higher lung function in non-smoking heterozygotes, lost with smoking"
+  statistical_test: >-
+    Comparison of carriers of one copy with non-carriers in UK Biobank
   curator: claude-opus-5-5
 flags:
 - token: locus_overlap:alcohol_cirrhosis

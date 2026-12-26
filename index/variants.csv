@@ -408,7 +408,7 @@ rs525106,big_five_personality_snps,no,,yes,added,B
 rs525767,lipidmetabolism,yes,B,yes,kept,B
 rs526904,sleep_rhythm_quirks,no,,yes,added,B
 rs526936,metabolism_kidneys,no,,yes,added,B
-rs527052,coronary,yes,B,yes,kept,B
+rs527052,coronary,yes,B,yes,dropped,B
 rs527528,big_five_personality_snps,yes,,yes,re-tiered,C
 rs529343,metabolism_kidneys,no,,yes,added,B
 rs529565,gut_liver_teeth,no,,yes,added,B
