@@ -35,7 +35,9 @@ genotypes:
     black (highest), the T version went with a score -0.074 standard deviations compared with the C version; a plus
     means darker hair, a minus lighter. The paper places red hair somewhere on that scale without saying where, so
     this result is not about red hair. A replication in 27,865 other Europeans found the same direction. Your own
-    hair colour tells you more than this spot does.
+    hair colour tells you more than this spot does. The same spot is also among the findings for melanoma, the most
+    serious kind of skin cancer: in a study of about 412,000 people, the T version went with 1.10 times the odds of
+    melanoma.
 - genotype: C/T
   state: neutral
   phenotype: 'Lighter hair: 1 T'
@@ -45,7 +47,9 @@ genotypes:
     from blond (lowest) to black (highest), the T version went with a score -0.074 standard deviations compared with
     the C version; a plus means darker hair, a minus lighter. The paper places red hair somewhere on that scale
     without saying where, so this result is not about red hair. A replication in 27,865 other Europeans found the
-    same direction. Your own hair colour tells you more than this spot does.
+    same direction. Your own hair colour tells you more than this spot does. The same spot is also among the
+    findings for melanoma, the most serious kind of skin cancer: in a study of about 412,000 people, the T version
+    went with 1.10 times the odds of melanoma.
 - genotype: C/C
   state: neutral
   phenotype: 'Hair colour: 0 T copies'
@@ -55,7 +59,9 @@ genotypes:
     black (highest), the T version went with a score -0.074 standard deviations compared with the C version; a plus
     means darker hair, a minus lighter. The paper places red hair somewhere on that scale without saying where, so
     this result is not about red hair. A replication in 27,865 other Europeans found the same direction. Your own
-    hair colour tells you more than this spot does.
+    hair colour tells you more than this spot does. The same spot is also among the findings for melanoma, the most
+    serious kind of skin cancer: in a study of about 412,000 people, the T version went with 1.10 times the odds of
+    melanoma.
 studies:
 - note: pmid-29662168
   quote: q13
