@@ -1,0 +1,86 @@
+# Mood, mind and habits: the module's own vocabulary (docs/FORMATS.md), written from REQUIREMENTS.md.
+#
+# Started 2026-12-26 with the pilot's one section, alcohol use disorder as doctors diagnose it. A trait is added here
+# in the commit of its first row. A screening questionnaire's score is not a diagnosis: a result that pools the two
+# (Zhou 2023's "problematic alcohol use") is no source for this section (REQUIREMENTS.md, order of curation, step 2).
+
+traits:
+  # A diagnosis of alcohol abuse or dependence. The EFO search (OLS4, 2026-12-26) returns no one current term for
+  # that: "alcohol dependence" (MONDO_0007079) and "alcohol abuse" (MONDO_0002046) each cover half of what the source
+  # counts as a case, "alcohol-related disorders" (MONDO_0021698) also covers what drinking does to the body, and
+  # "alcohol use disorder measurement" (EFO_0009458) is the questionnaire score this section leaves out. The source
+  # is not in the GWAS Catalog, so no deposit settles it. Null until a term fits.
+  alcohol_use_disorder: null
+
+tiers:
+  - name: A
+    priority: high
+    holds: >-
+      a lead of the source scan that replicated: in the paper's own independent replication sample, by its own
+      criterion with the number of tests counted, or genome-wide significant in a later scan of the same trait
+      whose sample is independent of the source's, same allele and direction
+  - name: B
+    priority: medium
+    holds: >-
+      a lead of the source scan, genome-wide significant there only
+  - name: C
+    priority: low
+    holds: >-
+      not genome-wide significant for the trait: a suggestive lead, a multi-trait or proxy signal, a small study's
+      finding. Kept in a research queue, not in a release
+  - name: D
+    priority: low
+    holds: >-
+      contradicted convincingly: the opposite direction, or a well-powered study that found nothing, in a larger
+      look at the same trait, after alleles, endpoint, ancestry and shared participants are aligned
+
+# No per-variant weights (REQUIREMENTS.md, "What each row carries", and its Decision 6): every result is neutral.
+neutral_tiers: [A, B, C, D]
+
+groups:
+  alcohol_use_disorder_lead:
+    method: gwas-lead
+    category: "Alcohol use disorder: drinking that a doctor has diagnosed as harmful or as dependence"
+    source: >-
+      Icick 2025 (PMID 40322774), Supplementary Table 2: the independent genome-wide significant variants of its
+      pooled analysis of diagnosed cases, by ancestry
+
+directions: [higher, lower, unknown]
+
+orientation: >-
+  the effect allele exactly as the source table prints it
+
+headline:
+  alcohol_use_disorder: {name: "Alcohol use disorder", higher: "Alcohol use disorder", lower: "Alcohol use disorder"}
+
+weight_scales:
+  none:
+    compute: none
+    groups: [alcohol_use_disorder_lead]
+
+significance:
+  significant: 5.0e-8
+  suggestive: 1.0e-5
+
+flags:
+  - "also_in:"
+  - "locus_overlap:"
+  - eur_only_evidence
+  - single_study
+  - strand_unconfirmed
+
+heritability:
+  - trait: "Alcohol use disorder"
+    kind: snp
+    value: "0.053–0.075"
+    cites: ["pmid-40322774#q10"]
+    groups: [alcohol_use_disorder_lead]
+    short: "Alcohol use disorder, from common spots"
+    note: "About 7.5 % of the differences between people in who is diagnosed, in people of European ancestry, and about 5 % in people of African ancestry: what common spots across the genome explain together, in the study these rows come from"
+  - trait: "Alcohol use disorder"
+    kind: twin
+    value: "0.50"
+    cites: ["pmid-40322774#q9"]
+    groups: [alcohol_use_disorder_lead]
+    short: "Alcohol use disorder, everything inherited"
+    note: "About 50 %, as the study's introduction gives it from an earlier twin study this module has not read itself"

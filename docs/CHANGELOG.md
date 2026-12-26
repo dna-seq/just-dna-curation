@@ -1,5 +1,8 @@
 ## 2026-12-26
 
+- mood_mind_habits: the pilot is started. A note on its source, the 2025 pooled study of diagnosed alcohol use disorder, read
+  from the main text; the module's vocabulary, with one section and its heritability; the curator holds the module. No row yet:
+  the table of the study's independent variants could not be fetched that night.
 - statin_response, the hold of 0.3.5: rs12975366's one-copy and no-copy texts no longer say that every figure compares two copies
   of T with the rest, since the trial's 1.23 compares the drug with the dummy pill among C carriers. The trial's figure for both
   pills together is Table 4's 1.17 (1.02 to 1.35), where the text printed the dummy-pill arm's 1.35; the pooled 1.34 is no longer
