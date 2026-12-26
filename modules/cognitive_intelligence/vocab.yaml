@@ -69,7 +69,7 @@ groups:
     source: "the genome-wide scans of reaction time this module cites"
   memory_candidate:
     method: candidate-gene
-    category: "Memory: one more spot, which explains half a percent of the differences between people"
+    category: "Memory for events and the KIBRA gene"
     source: "Milnik 2012, PMID 23065961, the pooled estimate over 17 samples"
 
 directions: [higher, lower, unknown]
@@ -116,6 +116,5 @@ heritability_unknown:
     Not yet found. This section has no rows at all: the two records that looked like reaction-time results
     turned out to be summary scores over several tests of thinking.
   memory_candidate: >-
-    Not yet found. Nobody has published how much of a person's memory is inherited. The studies behind
-    this section each measured one spot on its own and report how little of the differences between people
-    that one spot accounts for, which is a different question.
+    Not yet found. The study of this single DNA change does not estimate how much of the variation in memory
+    is inherited.

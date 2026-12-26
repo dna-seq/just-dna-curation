@@ -25,34 +25,34 @@ genotypes:
   phenotype: "Wellbeing: 0 T copies"
   conclusion: >-
     At this spot near the SATB1-AS1 gene you carry two copies of the G version. In an earlier study of about
-    469,000 people of Korean and European ancestry, the G version went with lower subjective wellbeing scores
-    than the T version, on average. In that study the T version made up about 33 % of the versions at this
-    spot and the G version the rest. The newest and largest personality study (about 1.1 million people) does
-    not count this spot among its main findings. Mood and wellbeing are shaped far more by life circumstances,
-    experience and chance than by any single DNA spot, and this result says nothing useful about you on its
-    own. Not a diagnosis or a psychological assessment.
+    469,000 people of Korean and European ancestry, the G version went with lower subjective wellbeing scores than
+    the T version, on average. In that study the T version made up about 33 % of the versions at this spot and the
+    G version the rest. The newest and largest personality study (about 1.1 million people) measured five
+    personality traits and not wellbeing, so it neither supports nor contradicts this result. Mood and wellbeing
+    are shaped far more by life circumstances, experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/T
   state: neutral
   phenotype: "Higher wellbeing: 1 T"
   conclusion: >-
     At this spot near the SATB1-AS1 gene you carry one copy of the T version and one of the G version. In an
-    earlier study of about 469,000 people of Korean and European ancestry, each T copy went with higher
-    subjective wellbeing scores than a G copy, on average. In that study the T version made up about 33 % of
-    the versions at this spot and the G version the rest. The newest and largest personality study (about 1.1
-    million people) does not count this spot among its main findings. Mood and wellbeing are shaped far more
-    by life circumstances, experience and chance than by any single DNA spot, and this result says nothing
-    useful about you on its own. Not a diagnosis or a psychological assessment.
+    earlier study of about 469,000 people of Korean and European ancestry, each T copy went with higher subjective
+    wellbeing scores than a G copy, on average. In that study the T version made up about 33 % of the versions at
+    this spot and the G version the rest. The newest and largest personality study (about 1.1 million people)
+    measured five personality traits and not wellbeing, so it neither supports nor contradicts this result. Mood
+    and wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA spot,
+    and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
   phenotype: "Higher wellbeing: 2 T"
   conclusion: >-
     At this spot near the SATB1-AS1 gene you carry two copies of the T version. In an earlier study of about
     469,000 people of Korean and European ancestry, the T version went with higher subjective wellbeing scores
-    than the G version, on average. In that study the T version made up about 33 % of the versions at this
-    spot and the G version the rest. The newest and largest personality study (about 1.1 million people) does
-    not count this spot among its main findings. Mood and wellbeing are shaped far more by life circumstances,
-    experience and chance than by any single DNA spot, and this result says nothing useful about you on its
-    own. Not a diagnosis or a psychological assessment.
+    than the G version, on average. In that study the T version made up about 33 % of the versions at this spot
+    and the G version the rest. The newest and largest personality study (about 1.1 million people) measured five
+    personality traits and not wellbeing, so it neither supports nor contradicts this result. Mood and wellbeing
+    are shaped far more by life circumstances, experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 flags:
 - token: legacy_affective
 studies:

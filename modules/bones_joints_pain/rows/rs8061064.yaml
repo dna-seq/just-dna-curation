@@ -38,45 +38,48 @@ genotypes:
   state: neutral
   phenotype: 'Weak grip: cannot be matched'
   conclusion: >-
-    At this spot in or beside the FTO gene your file reads two copies of A. A weak grip in later life means the hand
-    squeezes with less force than a set mark, under 30 kilograms for a man and under 20 for a woman. Doctors read it
-    as a sign that muscle has been lost with age, and it goes with poorer health later on. The study's result
-    cannot be lined up with your letters here. The two versions at this spot are A and T, which swap places when a
-    laboratory reads the other strand of the DNA, and both are common, so there is no way to tell whether the
-    study's A is the A in your file or the T. The study found one of the two versions going with 1.042 times the
-    odds of gripping weakly, and which of them you carry cannot be said, so no result is shown for you at this spot.
-    Everyone studied was of European ancestry and aged 60 or over, so the figure may read differently in younger
-    people or elsewhere. What you eat, how much you move, and illnesses of old age bear on this far more than any
-    one spot, and a grip can be measured in a minute with a hand gauge, which no DNA file can do.
+    At this spot in or beside the FTO gene your file reads two copies of A. A weak grip in later life means the
+    hand squeezes with less force than a set mark, under 30 kilograms for a man and under 20 for a woman. Doctors
+    read it as a sign that muscle has been lost with age, and it goes with poorer health later on. The study's
+    result cannot be lined up with your letters here. The two versions at this spot are A and T, which swap places
+    when a laboratory reads the other strand of the DNA, and both are common, so there is no way to tell whether
+    the study's A is the A in your file or the T. The study found one of the two versions going with 1.042 times
+    the odds of gripping weakly, and which of them you carry cannot be said, so no result is shown for you at this
+    spot. No separate group of people has been used to check this finding yet, so it is less certain. Everyone
+    studied was of European ancestry and aged 60 or over, so the figure may read differently in younger people or
+    elsewhere. What you eat, how much you move, and illnesses of old age bear on this far more than any one spot,
+    and a grip can be measured in a minute with a hand gauge, which no DNA file can do.
 - genotype: A/T
   state: risk
   phenotype: 'Weak grip: 1 copy (1.042× odds/copy)'
   conclusion: >-
     At this spot in or beside the FTO gene your file reads one copy of A and one of T. A weak grip in later life
-    means the hand squeezes with less force than a set mark, under 30 kilograms for a man and under 20 for a woman.
-    Doctors read it as a sign that muscle has been lost with age, and it goes with poorer health later on. The two
-    versions at this spot are A and T, which swap places when a laboratory reads the other strand of the DNA. That
-    does not matter for your own result: carrying one of each means you carry exactly one copy of the version the
-    study measured, whichever letter it wrote for it. In a pooled study of 256,523 people aged 60 and over, 48,596
-    of whom gripped weakly, each copy of A went with 1.042 times the odds of gripping weakly. That is about 4.2 %
-    higher odds per copy. A is on about 46 % of chromosomes in the study. Everyone studied was of European ancestry
-    and aged 60 or over, so the figure may read differently in younger people or elsewhere. What you eat, how much
-    you move, and illnesses of old age bear on this far more than any one spot, and a grip can be measured in a
-    minute with a hand gauge, which no DNA file can do.
+    means the hand squeezes with less force than a set mark, under 30 kilograms for a man and under 20 for a
+    woman. Doctors read it as a sign that muscle has been lost with age, and it goes with poorer health later on.
+    The two versions at this spot are A and T, which swap places when a laboratory reads the other strand of the
+    DNA. That does not matter for your own result: carrying one of each means you carry exactly one copy of the
+    version the study measured, whichever letter it wrote for it. In a pooled study of 256,523 people aged 60 and
+    over, 48,596 of whom gripped weakly, each copy of A went with 1.042 times the odds of gripping weakly. That is
+    about 4.2 % higher odds per copy. A is on about 46 % of chromosomes in the study. No separate group of people
+    has been used to check this finding yet, so it is less certain. Everyone studied was of European ancestry and
+    aged 60 or over, so the figure may read differently in younger people or elsewhere. What you eat, how much you
+    move, and illnesses of old age bear on this far more than any one spot, and a grip can be measured in a minute
+    with a hand gauge, which no DNA file can do.
 - genotype: T/T
   state: neutral
   phenotype: 'Weak grip: cannot be matched'
   conclusion: >-
-    At this spot in or beside the FTO gene your file reads two copies of T. A weak grip in later life means the hand
-    squeezes with less force than a set mark, under 30 kilograms for a man and under 20 for a woman. Doctors read it
-    as a sign that muscle has been lost with age, and it goes with poorer health later on. The study's result
-    cannot be lined up with your letters here. The two versions at this spot are A and T, which swap places when a
-    laboratory reads the other strand of the DNA, and both are common, so there is no way to tell whether the
-    study's A is the A in your file or the T. The study found one of the two versions going with 1.042 times the
-    odds of gripping weakly, and which of them you carry cannot be said, so no result is shown for you at this spot.
-    Everyone studied was of European ancestry and aged 60 or over, so the figure may read differently in younger
-    people or elsewhere. What you eat, how much you move, and illnesses of old age bear on this far more than any
-    one spot, and a grip can be measured in a minute with a hand gauge, which no DNA file can do.
+    At this spot in or beside the FTO gene your file reads two copies of T. A weak grip in later life means the
+    hand squeezes with less force than a set mark, under 30 kilograms for a man and under 20 for a woman. Doctors
+    read it as a sign that muscle has been lost with age, and it goes with poorer health later on. The study's
+    result cannot be lined up with your letters here. The two versions at this spot are A and T, which swap places
+    when a laboratory reads the other strand of the DNA, and both are common, so there is no way to tell whether
+    the study's A is the A in your file or the T. The study found one of the two versions going with 1.042 times
+    the odds of gripping weakly, and which of them you carry cannot be said, so no result is shown for you at this
+    spot. No separate group of people has been used to check this finding yet, so it is less certain. Everyone
+    studied was of European ancestry and aged 60 or over, so the figure may read differently in younger people or
+    elsewhere. What you eat, how much you move, and illnesses of old age bear on this far more than any one spot,
+    and a grip can be measured in a minute with a hand gauge, which no DNA file can do.
 studies:
 - note: pmid-33510174
   quote: q22

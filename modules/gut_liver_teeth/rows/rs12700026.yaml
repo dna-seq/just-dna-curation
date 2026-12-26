@@ -4,10 +4,12 @@ group: stool_lead
 trait: stool_frequency
 verdict: added
 verdict_reason: >-
-  A lead of Bonfiglio 2021 for stool frequency, Table 1 (pmid-34957435#q9): A against C, EAF 0.89, beta -0.029, P 1.40e-10,
-  167,875 people of European descent (pmid-34957435#q3); trait inverse-normal transformed, so beta in SD (pmid-34957435#q2);
-  positive beta, more frequent (pmid-34957435#q5); written here for the less common C, +0.029. No independent replication
-  of this variant: tier B. No weight. Gene: the paper's nearest gene, a label.
+  A lead of Bonfiglio 2021 for stool frequency, Table 1 (pmid-34957435#q9): A against C, EAF 0.89, beta -0.029, P
+  1.40e-10, 167,875 people of European descent (pmid-34957435#q3); trait inverse-normal transformed, so beta in SD
+  (pmid-34957435#q2); positive beta, more frequent (pmid-34957435#q5); written here for the less common C, +0.029.
+  No independent replication of this variant: tier B. No weight. Gene: the paper's nearest gene, a label. In the
+  East Asian part of Díaz-Muñoz 2026, 100,640 people outside this study, the spot is not significant: beta -0.026
+  for C, SE 0.025, P 0.3 (pmid-41558814#q4).
 tier:
   value: B
   cites:
@@ -31,33 +33,35 @@ genotypes:
   state: neutral
   phenotype: 'More bowel movements: 2 C'
   conclusion: >-
-    At this spot near the LFNG gene you carry two copies of the C version. In 167,875 people of European
-    ancestry who reported how often they open their bowels, the C version went with 0.029 standard deviations
-    more bowel movements a day. The study does not state how two copies compare with one. The effect is very
-    small. It has not been confirmed in a separate group of people, so it is less certain. The C version is
-    the less common one, on about 11 % of chromosomes in these groups. Diet, fibre, fluids, activity and
-    medicines matter far more than one spot. A lasting change in bowel habit is a reason to see a doctor.
+    At this spot near the LFNG gene you carry two copies of the C version. In 167,875 people of European ancestry
+    who reported how often they open their bowels, the C version went with 0.029 standard deviations more bowel
+    movements a day. The study does not state how two copies compare with one. The effect is very small. A later
+    study looked at the same spot in 100,640 East Asian people. The result pointed the other way there, too weakly
+    to tell from chance, so it is less certain. The C version is the less common one, on about 11 % of chromosomes
+    in these groups. Diet, fibre, fluids, activity and medicines matter far more than one spot. A lasting change
+    in bowel habit is a reason to see a doctor.
 - genotype: A/C
   state: neutral
   phenotype: 'More bowel movements: 1 C'
   conclusion: >-
     At this spot near the LFNG gene you carry one copy of the C version and one of the A version. In 167,875
     people of European ancestry who reported how often they open their bowels, the C version went with 0.029
-    standard deviations more bowel movements a day. The study does not state how two copies compare with one.
-    The effect is very small. It has not been confirmed in a separate group of people, so it is less certain.
-    The C version is the less common one, on about 11 % of chromosomes in these groups. Diet, fibre, fluids,
-    activity and medicines matter far more than one spot. A lasting change in bowel habit is a reason to see a
-    doctor.
+    standard deviations more bowel movements a day. The study does not state how two copies compare with one. The
+    effect is very small. A later study looked at the same spot in 100,640 East Asian people. The result pointed
+    the other way there, too weakly to tell from chance, so it is less certain. The C version is the less common
+    one, on about 11 % of chromosomes in these groups. Diet, fibre, fluids, activity and medicines matter far more
+    than one spot. A lasting change in bowel habit is a reason to see a doctor.
 - genotype: A/A
   state: neutral
   phenotype: 'Stool frequency: 0 C copies'
   conclusion: >-
-    At this spot near the LFNG gene you carry two copies of the A version. In 167,875 people of European
-    ancestry who reported how often they open their bowels, the C version went with 0.029 standard deviations
-    more bowel movements a day. The study does not state how two copies compare with one. The effect is very
-    small. It has not been confirmed in a separate group of people, so it is less certain. The C version is
-    the less common one, on about 11 % of chromosomes in these groups. Diet, fibre, fluids, activity and
-    medicines matter far more than one spot. A lasting change in bowel habit is a reason to see a doctor.
+    At this spot near the LFNG gene you carry two copies of the A version. In 167,875 people of European ancestry
+    who reported how often they open their bowels, the C version went with 0.029 standard deviations more bowel
+    movements a day. The study does not state how two copies compare with one. The effect is very small. A later
+    study looked at the same spot in 100,640 East Asian people. The result pointed the other way there, too weakly
+    to tell from chance, so it is less certain. The C version is the less common one, on about 11 % of chromosomes
+    in these groups. Diet, fibre, fluids, activity and medicines matter far more than one spot. A lasting change
+    in bowel habit is a reason to see a doctor.
 studies:
 - note: pmid-34957435
   quote: q9
@@ -85,3 +89,27 @@ studies:
   sample_size: 167875
   sample_unit: individuals
   curator: claude-opus-5-5
+- note: pmid-41558814
+  quote: q4
+  role: other
+  trait: stool_frequency
+  population: >-
+    East Asian biobank of Díaz-Muñoz 2026: 100,640 people
+  ancestry:
+  - EAS
+  p_value: '3.0e-01'
+  p_value_num: 0.3
+  stat_significance: not_significant
+  effect_allele: C
+  effect_size: -0.026
+  effect_measure: beta
+  effect_unit: >-
+    steps in the usual spread between people, in how often they open their bowels, for the effect allele; the
+    study does not say whether this is per copy
+  study_design: gwas
+  analysis_note: "East Asian GWAS column of the multiancestry meta-analysis; Table 1"
+  statistical_test: >-
+    The East Asian part of a larger study of several ancestries
+  sample_size: 100640
+  sample_unit: individuals
+  curator: claude-opus-5-6

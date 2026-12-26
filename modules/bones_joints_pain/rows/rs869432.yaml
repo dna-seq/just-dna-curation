@@ -65,18 +65,18 @@ genotypes:
   phenotype: 'Migraine: 0 A copies'
   conclusion: >-
     At this spot in or beside the RBM20 gene you carry two copies of C, and none of the A version this study
-    measured. Migraine is a headache disorder, not a single headache: attacks of moderate to severe, usually one-
-    sided throbbing pain, often with nausea and with a dislike of light and sound. About one person in six has
-    migraine at some point, and it is about three times as common in women as in men. In a meta-analysis of 873,341
-    people of European ancestry, 102,084 of whom had migraine, each copy of A went with 1.03 times the odds of
-    migraine. That is about 3.0 % higher odds per copy. You carry none of that version, so nothing is added or taken
-    away here. A is on about 58 % of chromosomes in the study. A later study of more than 433,000 United States
-    veterans read this spot again and did not confirm it: its result there was too weak to tell from chance.
-    Everyone studied was of European ancestry, and in four of the five collections migraine was self-reported rather
-    than diagnosed in a clinic, so the figure may read differently elsewhere. The difference is small, and every one
-    of this study's 123 findings is small. This is an average difference between large groups, and it cannot tell
-    you whether you will have migraine attacks: sleep, stress, hormones and many other spots like this one each add
-    a little.
+    measured. Migraine is a headache disorder, not a single headache: attacks of moderate to severe, usually
+    one-sided throbbing pain, often with nausea and with a dislike of light and sound. About one person in six has
+    migraine at some point, and it is about three times as common in women as in men. In a meta-analysis of
+    873,341 people of European ancestry, 102,084 of whom had migraine, each copy of A went with 1.03 times the
+    odds of migraine. That is about 3.0 % higher odds per copy. You carry none of that version, so nothing is
+    added or taken away here. A is on about 58 % of chromosomes in the study. A later study of more than 433,000
+    United States veterans read this spot again and did not confirm it: its result there was too weak to tell from
+    chance. Everyone studied was of European ancestry, and in four of the five collections migraine was
+    self-reported rather than diagnosed in a clinic, so the figure may read differently elsewhere. The difference
+    is small, and every one of this study's 123 findings is small. This is an average difference between large
+    groups, and it cannot tell you whether you will have migraine attacks: sleep, stress, hormones and many other
+    spots like this one each add a little.
 studies:
 - note: pmid-35115687
   quote: q85

@@ -25,43 +25,44 @@ genotypes:
   state: neutral
   phenotype: 'Worry: cannot be matched'
   conclusion: >-
-    At this spot near the HLA-DQB2 gene your genome file shows C/C. The two versions here are mirror letters
-    on the two strands of DNA and both are common, so which of them the study counted cannot be matched to
-    your file with certainty. This result therefore says nothing about your own personality. For reference
-    only: in an earlier study of about 372,000 people, the C version went with a lower chance of answering yes
-    to the questionnaire item on being a worrier than the G version, on average. The study reports the
-    direction and how strong the statistical evidence is, not how large the difference is on a personality
-    scale. The newest and largest study (about 1.1 million people) does not count this spot among its main
-    findings. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
-    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    At this spot near the HLA-DQB2 gene your genome file shows C/C. The two versions here are mirror letters on
+    the two strands of DNA and both are common, so which of them the study counted cannot be matched to your file
+    with certainty. This result therefore says nothing about your own personality. For reference only: in an
+    earlier study of about 372,000 people, the C version went with a lower chance of answering yes to the
+    questionnaire item on being a worrier than the G version, on average. The study reports the direction and how
+    strong the statistical evidence is, not how large the difference is on a personality scale. The newest and
+    largest personality study (about 1.1 million people) measured five personality traits and not worry on its
+    own, so it neither supports nor contradicts this result. Personality is shaped far more by upbringing, life
+    experience and chance than by any single DNA spot, and this result says nothing useful about you on its own.
+    Not a diagnosis or a psychological assessment.
 - genotype: C/G
   state: neutral
   phenotype: "Lower worry: 1 C"
   conclusion: >-
-    At this spot near the HLA-DQB2 gene your genome file shows C/G. The two versions here are mirror letters
-    on the two strands of DNA, so files can show either letter for the same version. You have one of each, so
-    you carry one copy of the version the study counted, whichever way your file is written. In an earlier
-    study of about 372,000 people, each C copy went with a lower chance of answering yes to the questionnaire
-    item on being a worrier than a G copy, on average. The study reports the direction and how strong the
-    statistical evidence is, not how large the difference is on a personality scale. The newest and largest
-    study (about 1.1 million people) does not count this spot among its main findings. Personality is shaped
-    far more by upbringing, life experience and chance than by any single DNA spot, and this result says
-    nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the HLA-DQB2 gene your genome file shows C/G. The two versions here are mirror letters on
+    the two strands of DNA, so files can show either letter for the same version. You have one of each, so you
+    carry one copy of the version the study counted, whichever way your file is written. In an earlier study of
+    about 372,000 people, each C copy went with a lower chance of answering yes to the questionnaire item on being
+    a worrier than a G copy, on average. The study reports the direction and how strong the statistical evidence
+    is, not how large the difference is on a personality scale. The newest and largest personality study (about
+    1.1 million people) measured five personality traits and not worry on its own, so it neither supports nor
+    contradicts this result. Personality is shaped far more by upbringing, life experience and chance than by any
+    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 - genotype: G/G
   state: neutral
   phenotype: 'Worry: cannot be matched'
   conclusion: >-
-    At this spot near the HLA-DQB2 gene your genome file shows G/G. The two versions here are mirror letters
-    on the two strands of DNA and both are common, so which of them the study counted cannot be matched to
-    your file with certainty. This result therefore says nothing about your own personality. For reference
-    only: in an earlier study of about 372,000 people, the G version went with a higher chance of answering
-    yes to the questionnaire item on being a worrier than the C version, on average. The study reports the
-    direction and how strong the statistical evidence is, not how large the difference is on a personality
-    scale. The newest and largest study (about 1.1 million people) does not count this spot among its main
-    findings. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
-    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    At this spot near the HLA-DQB2 gene your genome file shows G/G. The two versions here are mirror letters on
+    the two strands of DNA and both are common, so which of them the study counted cannot be matched to your file
+    with certainty. This result therefore says nothing about your own personality. For reference only: in an
+    earlier study of about 372,000 people, the G version went with a higher chance of answering yes to the
+    questionnaire item on being a worrier than the C version, on average. The study reports the direction and how
+    strong the statistical evidence is, not how large the difference is on a personality scale. The newest and
+    largest personality study (about 1.1 million people) measured five personality traits and not worry on its
+    own, so it neither supports nor contradicts this result. Personality is shaped far more by upbringing, life
+    experience and chance than by any single DNA spot, and this result says nothing useful about you on its own.
+    Not a diagnosis or a psychological assessment.
 flags:
 - token: legacy_affective
 - token: strand_unconfirmed
