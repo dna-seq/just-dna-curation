@@ -19,6 +19,16 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - **Gout (Major 2024, PMID 39406924) is not readable yet, and that is unknown, not closed** (still so at 03:40 CET, 26 Dec): Europe PMC holds the
   abstract alone and no PMC copy; nature.com and its static host answered 503 to every request, a file known to exist
   included. Retry both, then the browser step, before anyone is asked.
+- **2026-12-26, 13:15 CET: six modules' review points are in, all by `curator-scripts/holds1226/`** (`lib.py` edits one block scalar
+  in place and checks the parsed row). c16f64962: cognition, Big Five, bones, gut; 9f15f0cca: eyes and ears, cholesterol. Waiting on
+  the module seat's builds; on those four `check rows` fails on the README heritability rows alone until it does.
+- **Waiting on the lead for the dogs:** once `check alleles` and `check indels` read `rows_genome_build` (655194320), add
+  `rows_genome_build: CanFam3.1` to dog_traits' `vocab.yaml`; not before, both checks fail on it now.
+- **Left over, none holds a release:** the twin figures in the module notes' table (most "not yet found" sections have one, abstracts
+  only); Big Five's worry and wellbeing shares; bones' 38 spots with a silent second condition.
+- **A review's side remark is checked like any claim**: rs12700026 was said to point the same way in East Asia and points the other.
+- **Checks side by side**: `check rows` is about 100 s a module on a busy node; five at once under `xargs -P 5` cost no more.
+- **An `rm` on a shell variable is stopped by the client's safety check, and the whole command with it**: write logs over, never delete.
 - **mood_mind_habits is held by this seat since 2026-12-26; its pilot waits on one table.** Written and pushed (ae411a8ad): the
   note on Icick 2025 (pmid-40322774, main text only), `vocab.yaml` (one section, trait id null, heritability from q9 and q10),
   PROGRESS with the order of work. **Not written: any row.** Supplementary Table 2 (the independent variants by ancestry) was
