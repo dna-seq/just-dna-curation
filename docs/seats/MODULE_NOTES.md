@@ -1538,7 +1538,7 @@ just-dna-lite/writer and the lead. The lookups before these builds are in `title
 | thrombophilia 3.0.10 (0e3dd73bc89c) | on the test registry since 15:19; its page is asked | page check, review, publish (production has 3.0.9, the registry's own copy of 3.0.8) |
 | gut_liver_teeth 0.3.12 (1fd4bb98896c), eyes_ears 0.3.8 (6cdef3b613a4) | on the test registry, README text cleared (655285122); digests are the public ones | the reviewer reads the pages, then publish |
 | cognitive_intelligence 3.0.6 (9f38ba6601e2), brain_ageing 0.1.4 (4e070046d408), skin_looks 0.4.12 (b23ed86a2876) | on the test registry; the README lines the reviewer asked for are corrected there and here (its second look asked); digests are the public ones | as above |
-| bodybuilding 2.0.9 (b68fb25ccb7d, to be replaced) | ACTN3 corrected; the reviewer asks for "no clear difference" for one C copy (655287695). README done, the row is the curator's | when the row lands: export, delete 2.0.9 from the test registry, enrich, close, publish 2.0.9 again, give report-ui-builder the new digest (its page is on hold) |
+| bodybuilding 2.0.9 (**96dfb598f8aa**, content ef12504adb13) | rebuilt with "no clear difference" for one C copy and republished on the test registry 16:23 | its page is asked with the new digest; review, publish (production has 2.0.7) |
 | statin_response 0.3.8 (4daaa81e800c) | on the test registry; its page is asked | page check, review of the README's new parts, publish (production has 0.3.7) |
 | big_five_personality_snps 3.2.18 (3e42c1b4b400, the public digest) | on the test registry; its page is asked | review of the README's new parts, publish (production has 3.2.17) |
 
@@ -1576,3 +1576,9 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - **Muscle and strength 2.0.9:** its README already says "no clear difference". Its row is not reworded yet: `rows/rs1815739.yaml` still says "1 C, no difference". The lookups before
   2.0.9 are in `title_rebuild_backup/bodybuilding_1226d/`. After the export, remove `verification.json` and `resolution.csv`, enrich strict with `use=unstated`, compare, close.
 - A build's row, reader, quote and score checks and its export run side by side in under two minutes: start each with `nice -n 15` in one command.
+- 16:25: **Muscle and strength 2.0.9 is rebuilt** on the curator's bbffb64e3 (this replaces the "row not reworded yet" line above). Lookups equal by spot.
+- **The registry compiles with 0.14.2 since this afternoon, the plugin here with 0.14.1: the digest of one content differs between them.** Compare `content_signature`, which
+  is equal, and never call a differing digest a changed build before comparing the two manifests. A build reviewed under its 0.14.1 digest may get another digest in
+  production; the verdict stands when the content signature is the same.
+- **Coronary: the next version is 2.4.13.** 2.4.12 on both registries is the registry's own recompile of 2.4.11. Before choosing any version number, read both registries.
+- Make the backup folder of lookups with plain `mkdir` (it fails when the folder exists), never `mkdir -p` with `cp -n`, and never send the enrichment in the same step as the clearing.
