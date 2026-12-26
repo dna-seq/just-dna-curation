@@ -6,7 +6,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 
 | Priority | Module | Holder | State |
 |---|---|---|---|
-| 1 | coronary | | 2.4.11 in production (just-dna-seq, 26 Dec); the registry re-published it as 2.4.12 for format 0.14, same content |
+| 1 | coronary | | 2.4.12 in production (the registry's own copy of 2.4.11, misleads at rs527052); 2.4.13 corrects it, on the test registry 26 Dec, waits for its page and review |
 | 2 | big_five_personality_snps | | 3.2.8 in production (20 Dec; re-published by the registry up to 3.2.11); 3.2.16 on the test registry, held in review 26 Dec, the next version waits on the curator |
 | 3 | sleep_rhythm_quirks | | 1.0.17 in production (just-dna-seq, 26 Dec) |
 | 4 | skin_looks | curator | 0.4.11 in production (just-dna-seq, 26 Dec); no wrinkles section: the paper that could have reopened it reports perceived facial age (1bee3752) |

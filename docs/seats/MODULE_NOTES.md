@@ -1598,3 +1598,5 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   statins 0.3.8, Big Five 3.2.18, muscle and strength 2.0.9, coronary 2.4.13 (pages, then reviews).
 - Before a production publish, read an untracked `logs/trace/*.jsonl` in the spec folder: it goes public with the module. They hold only hashes of edited rows so far.
 - In `check alleles`, a spot named by position is always unknown (exit 4); `check indels` covers those that are insertions or deletions.
+- **One page check does it all, in about 20 seconds:** `module_seat_scripts/page_check.sh PAGE.html MODULE` (audits folder). "norow" lines are spots named by position; `spots.py`, run by it, covers them.
+- 17:00: the page of brain_ageing 0.1.4 equals its build; the model-reviewer has it (655296761). The two dental units are on just-dna-lite's main, and gut 0.3.12 is queued again.
