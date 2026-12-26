@@ -9,9 +9,9 @@ dependencies = [
     # so a client left on 0.12 is now the mismatched one and gets HTTP 409 on publish, download, import and
     # both registry checks. The cap stays one minor wide for the same reason it was added: an upgrade across
     # a minor must be deliberate, because it fails as a partial outage that reads like a registry fault (D31).
-    "just-dna-compiler>=0.13.0,<0.14",
-    "just-dna-enricher>=0.13.0,<0.14",
-    "just-dna-format>=0.13.0,<0.14",
+    "just-dna-compiler>=0.14.1,<0.15",
+    "just-dna-enricher>=0.14.1,<0.15",
+    "just-dna-format>=0.14.1,<0.15",
     "pyliftover>=0.4.1",
     "pyyaml>=6.0.3",
     "typer>=0.27.3",
