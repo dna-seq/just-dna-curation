@@ -1648,3 +1648,7 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - 00:14: **coronary 2.4.14 is in production** (517f4391c76a, content 6704043f693d, read back live). For its next version, the curator's: rs55730499 C/T and T/T end in an empty comparison and round
   1.37 to "about 35 %"; position-named spots could say "shorter version" instead of "no copy of G"; rs5742904 "it is common" beside "1 in 1,000"; rs12468870 and 9-120964471 say
   `independent_of_anchor: true` against their own reason. Mine, README: the history still says "now covers 342" and "rs2457480 → rs527052"; rs10857147 pointed the same way in the second study.
+- 00:55: **the curator still hears nothing**, by its session's log: each wake since 22:57 was held and dropped, so 655362142 (Gut), 655362267 (Bones) and 655363752 (Clots) are unread. My "settled" was
+  wrong. On the desk as https://github.com/longevity-genie/desk/issues/271 with Anton's one step; the kept post `curator-inbox` is ⛔ again. Never type into that pane for Anton. When rows arrive: Clots 3.0.12
+  first, then Gut 0.3.14; then withdraw or close the desk question and turn the kept post to ✅, only after the log shows a wake that was read.
+- The kit's v0.8.20: `move-to-tag.py --take v0.8.20` was run and is held until the batch of 27 December, 20:11; the watchdog tells this seat then.
