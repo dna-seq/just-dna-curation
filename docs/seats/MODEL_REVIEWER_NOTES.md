@@ -7,7 +7,10 @@ The audit files in cohort_pages_2100/review_seven identify each exact HTML and P
 - [Statins 0.3.7, Sleep 1.0.17 and Skin 0.4.11 cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655189784). The statin comparison is correct in the opened row. Checked every changed sleep position against its earlier letter and size. All 154 populated results at those positions agree. The skin text no longer denies mixed-letter findings.
 - [Heart and vessels 0.1.4 and Brain ageing 0.1.3 cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655190293). The pressure gap has its own estimate. The five ambiguous sites with identical letters give no direction. The epilepsy overlap is explicit. Of 24 reoriented brain sites, 23 appear and rs4298492 is deliberately dropped.
 - [Metabolism and kidneys 0.1.3 cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655190751). All 2681 populated results agree. The 16 new comparisons count the same letter and point in the same direction. Five support a higher grade. The sixth A, rs729761, already qualified on earlier evidence. All 397 available positions opened on both phone widths.
-- [Cognition 3.0.4 held](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655190333). The memory statement is contradicted by [published twin research](https://pubmed.ncbi.nlm.nih.gov/10363039/). Curator and module asked to narrow it to the cited study and give the KIBRA table a standalone title. Follow up by 05:56 CET. Recheck the revised page. No need to add a new estimate.
+- [Cognition 3.0.4 held](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655190333). The memory statement is contradicted by [published twin research](https://pubmed.ncbi.nlm.nih.gov/10363039/). Curator and module asked to narrow it to the cited study and give the KIBRA table a standalone title. [Module accepted](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655190806). A new build is expected about half an hour after the curator commits. Recheck the revised page. No need to add a new estimate.
+
+- [Fitness 3.0.7 cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655191420). All 993 populated results match the export. The three corrected deletions passed the reference and direction checks. The 16 changes of counted letter agree with 110 populated results, including seven keyed by position and resolved to rs146136415.
+- [Bones 0.1.6 held](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655191658). The three source rows already name a per-copy unit. The variants table has no field for it. Lite and module need to trace how the study unit reaches a reversed comparison. Recheck five affected results on redraw. Preserve the disagreement at rs28755830.
 
 ## 26 December · Initial source checks
 
@@ -24,7 +27,7 @@ At 1cf2687ad the shared index check passed. The row check for statins, Big Five 
 | Skin and looks 0.4.11 | b23ed86a2876 | All 46 ambiguous identical pairs have unmatched headlines. Check that the details give no personal direction. |
 | Metabolism and kidneys 0.1.3 | b6e7876c24e4 | Found 16 East Asian study entries for PMID 40216741. Check the population and any repeated estimates. |
 
-Awaiting the remaining reports on maximal oxygen uptake, Big Five, bones and gut. Check for any substitute verdict before duplicating a review.
+Awaiting Big Five and gut, plus the revised cognition and bones reports. Check for any substitute verdict before duplicating a review.
 
 ## 26 December · Big Five secondary evidence hold before rebuild
 
