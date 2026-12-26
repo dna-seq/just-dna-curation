@@ -1475,3 +1475,13 @@ The searches read abstracts in PubMed only, so this says "not found by this sear
 - Told just-dna-lite's report-ui-builder: under "Effect measure" the page says "compared with people in the same study without the longer version" (that
   kind of sentence is in 305 of 592 rows), which claims a carrier comparison the study does not state. Look for its new wording on the next page.
 - Bones `bones-0.1.6-main-ca220bbf.html` (609017d8eb1d…): all 5147 effects as on the 0.1.6 page reviewed before. Its holds are unchanged.
+
+### 2026-12-26, 12:56: the curator and the scout work again, on Opus
+
+- **"They wait until 28 December" above no longer holds for these two:** both sessions wrote in the last minutes, on Opus 5.6. The lead has written no answer
+  since 03:25, so the dog module still waits. Build each held module as the curator's commits land, cognitive_intelligence 3.0.5 first.
+- The scout searched the seven sections with nothing found (f85d66214, post 655258761): **"not yet found" stays for all seven.** Two related figures may stand
+  beside it as related, never as the section's own: balance 27 % (1 to 45 %, PMID 18802660) for vertigo, skin cancer other than melanoma 43 % (PMID 26746459)
+  for sun patches. Two old papers without an abstract are unread: otosclerosis (PMID 5907023), constipation (PMID 4100315).
+- just-dna-lite's 52c12515 is on its main: the neutral "compared with" wording, the section title and text above the CYP2C9 result, and "Heritability does not
+  apply to this section". Asked for the public statin_response 0.3.7's page drawn with it, for us and the model-reviewer.
