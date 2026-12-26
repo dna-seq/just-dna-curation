@@ -41,19 +41,25 @@ genotypes:
   state: risk
   phenotype: 'Higher odds: carrier, 7.00×'
   conclusion: >-
-    Rare change, larger effect (research grade): You carry one copy of the APOB R3527Q change, which causes familial defective
-    apolipoprotein B-100. In a Danish study, carriers had cholesterol about 100 mg/dl (2.6 mmol/l) higher than non-carriers
-    and were several times more common among people with heart disease than in the general population. The study was small,
-    so the exact size of the risk is uncertain, but the cholesterol effect is large. A standard blood cholesterol test shows
-    your actual LDL level, and a doctor can tell you what it means for you; about 1 in 1,000 people carry this change.
+    Rare change, larger effect (research grade): You carry one copy of the APOB R3527Q change, which causes
+    familial defective apolipoprotein B-100. In a Danish study, carriers had cholesterol about 100 mg/dl (2.6
+    mmol/l) higher than non-carriers and were several times more common among people with heart disease than in
+    the general population. The study was small, so the exact size of the risk is uncertain, but the cholesterol
+    effect is large. A standard blood cholesterol test shows your actual LDL level, and a doctor can tell you what
+    it means for you; about 1 in 1,000 people carry this change. An international expert panel recommends genetic
+    testing for close relatives of people with this inherited high cholesterol, because it is common, treatable
+    and often missed.
 - genotype: T/T
   state: neutral
   phenotype: 'Coronary disease: two copies, effect unknown'
   conclusion: >-
-    Effect unknown (research grade): You carry two copies of the APOB R3527Q change, which causes familial defective apolipoprotein
-    B-100. Two copies are very rare, and the study behind this result saw none, so it could not estimate their effect. In
-    that study, people with one copy had strongly raised cholesterol and were several times more common among people with
-    heart disease. A standard blood cholesterol test shows your actual LDL level; please discuss this result with a doctor.
+    Effect unknown (research grade): You carry two copies of the APOB R3527Q change, which causes familial
+    defective apolipoprotein B-100. Two copies are very rare, and the study behind this result saw none, so it
+    could not estimate their effect. In that study, people with one copy had strongly raised cholesterol and were
+    several times more common among people with heart disease. A standard blood cholesterol test shows your actual
+    LDL level; please discuss this result with a doctor. An international expert panel recommends genetic testing
+    for close relatives of people with this inherited high cholesterol, because it is common, treatable and often
+    missed.
 flags: []
 studies:
 - note: pmid-9603795
@@ -98,4 +104,28 @@ studies:
     reports a strong link with calcium in each sample
   sample_size: 1018
   sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-30071997
+  quote: q1
+  role: other
+  population: >-
+    International expert panel on familial hypercholesterolaemia, 2018
+  ancestry:
+  - EUR
+  study_design: clinical_guideline
+  analysis_note: "common, treatable and underdiagnosed"
+  statistical_test: >-
+    The expert panel of the Familial Hypercholesterolemia Foundation, 2018
+  curator: claude-opus-5-5
+- note: pmid-30071997
+  quote: q2
+  role: other
+  population: >-
+    International expert panel on familial hypercholesterolaemia, 2018
+  ancestry:
+  - EUR
+  study_design: clinical_guideline
+  analysis_note: "genetic testing for patients and at-risk relatives"
+  statistical_test: >-
+    The expert panel of the Familial Hypercholesterolemia Foundation, 2018
   curator: claude-opus-5-5

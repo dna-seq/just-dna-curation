@@ -1,5 +1,11 @@
 ## 2026-12-26
 
+- **Specific steps from guidelines in six results** (Anton's request for advice beyond "live healthy", scout's table
+  `scout/leads/guideline-steps.tsv`): HFE C282Y with two copies names the two iron blood tests that diagnose haemochromatosis, says that
+  early treatment prevents its harm and that relatives can be tested (EASL 2022); H63D no longer reads as a cause of haemochromatosis,
+  which the same guideline dropped; SERPINA1 Z says that relatives of a confirmed carrier can be offered a test (Canadian 2025); APOB
+  R3527Q says that relatives are tested (expert panel 2018); factor V Leiden and the prothrombin change name the contraceptive
+  methods rated unsafe and those that remain open (US guidance 2024). Five corpus notes, each quote checked. Not built yet.
 - **statin_response 0.3.8 is in production** (just-dna-seq, 4daaa81e800c, the reviewed digest): the README says what a result assumes when a file does not list a place, and how
   common muscle symptoms are. No result changed.
 - big_five_personality_snps 3.2.18 is held by the model-reviewer: four results on the X chromosome tell men that they carry two copies. The public 3.2.17 says the same.
