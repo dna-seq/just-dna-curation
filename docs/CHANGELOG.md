@@ -1,5 +1,8 @@
 ## 2026-12-26
 
+- bones_joints_pain and statin_response: how common each condition is, 13 sections and one, for the README's table "How common is it".
+  Fourteen papers noted, seven of them from the abstract only; the tables stand in each module's PROGRESS.md. just-dna-lite does not read
+  such a table yet.
 - thrombophilia: rs11224340 is named by ARHGAP42, the gene beside it on chromosome 11. The study prints ARHGAP4, which is on
   chromosome X; the row says so. The result does not change. Not built yet.
 - eyes_ears 0.3.7 on the test registry (6cdef3b613a4) in place of 0.3.6, which the review held for two section names a reader had to decode.

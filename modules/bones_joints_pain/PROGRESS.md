@@ -555,3 +555,24 @@ left out with its reason above.
 - 2026-12-26, the hold of 0.1.6 (the curator's holds1226/bones.py): the veterans' study named in 72 migraine texts; twin figures for back
   pain (pmid-31243863, 24733726, 23335362) and any chronic pain (pmid-36363479), read as abstracts; rs429358's C and hip fracture; the weak
   grip and hip fracture texts say that no separate group has checked them. Left: 38 spots whose second condition points the same way unsaid.
+
+## For the README: how common is it (written 2026-12-26, for the module seat)
+
+Every figure is quoted in its paper's note in `corpus/`. "How many health problems add up with age" gets no row: everyone has a score, so there is no share of people who have it. Several of these are not rare, so nothing may multiply a percentage by an odds ratio
+(docs/ROADMAP.md, the item on this table).
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Osteoarthritis in any joint: joint wear that brings pain and stiffness | about 29 in 100 have it now | adults in Spain, a doctor's diagnosis; neck and lower back count too | PMID 34625149 |
+| Osteoarthritis of the hip: joint wear that brings pain and stiffness | about 25 in 100 get it by age 85 | people who live to 85, one county in North Carolina | PMID 20713163 |
+| Osteoarthritis of the knee: joint wear that brings pain and stiffness | about 23 in 100 have it now | people aged 40 and over, 88 studies worldwide | PMID 34505846 |
+| Long-lasting back pain | about 4 to 20 in 100 have it now | adults, nine studies that define it differently; about 25 in 100 at 60 and over in one Brazilian study | PMID 26487293 |
+| Migraine headaches | 43 in 100 women and 18 in 100 men get it in their lifetime | households in the United States, by survey | PMID 18644028 |
+| Carpal tunnel syndrome: a squeezed nerve at the wrist | about 4 in 100 have it now | people aged 25 to 74, southern Sweden | PMID 10411196 |
+| Breaking a bone | 53 in 100 women and 21 in 100 men, from age 50 on | England and Wales, 1988 to 1998 | PMID 11728921 |
+| Pain in several places at once | about 11 in 100 have it now | adults, 25 studies; for widespread pain, the nearest measure and not the same one | PMID 26270591 |
+| Breaking a bone in the forearm | 22 in 100 women and 5 in 100 men, from age 45 on | Malmö, Sweden | PMID 11095169 |
+| Breaking a hip | 12 in 100 women and 5 in 100 men, from age 50 on | Canada, 2007 to 2008; about twice that in Malmö, Sweden | PMID 21557096, PMID 11095169 |
+| A weak grip in later life | almost half of people at age 80 | Great Britain, twelve studies; a mark close to the one this section uses (32 kg for men, 19 kg for women) | PMID 25474696 |
+| A finger that catches or locks | about 2 in 100 have been diagnosed with it | patients of health systems in the United States, 2015 to 2023 | PMID 42357875 |
+| Dupuytren's disease: fingers that slowly curl into the palm | 12 in 100 at age 55, 21 at 65 and 29 at 75 | Western countries, ten studies, early signs included | PMID 24263394 |

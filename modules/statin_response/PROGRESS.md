@@ -137,3 +137,12 @@ The curator's order of work for this module, and why that order.
 - 2026-12-26, the hold of 0.3.5 (the curator's statin_fix1226/fix.py): rs12975366 again. The trial's figure for both arms is
   Table 4's main effects 1.17, the 1.35 being the placebo arm's; the pooled 1.34 includes the trial's placebo half; the C/T and
   C/C texts say which figure compares what, and name the pooled study with no clear difference.
+
+## For the README: how common is it (written 2026-12-26, for the module seat)
+
+Every figure is quoted in its paper's note in `corpus/`. The other sections get no row: a blood level, a fall in cholesterol and a pair of gene versions are not things a share of people has. Several of these are not rare, so nothing may multiply a percentage by an odds ratio
+(docs/ROADMAP.md, the item on this table).
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Muscle symptoms on a statin | 27 in 100 on a statin and 27 in 100 on a dummy pill reported them over about 4 years | 19 trials, 123,940 people, mean age 63; so most such pain is not caused by the statin | PMID 36049498 |
