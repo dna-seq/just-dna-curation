@@ -1,4 +1,4 @@
-# Brain ageing, version 0.1.1
+# Brain ageing, version 0.1.2
 
 A module about four conditions of the brain: dementia, stroke, epilepsy and Parkinson's disease. Each row says which
 version of a DNA spot was, on average, a little more or a little less common among people with the condition. **None of
@@ -75,18 +75,25 @@ spots can be read. The other sections have no score yet.
 One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
 comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can see. Both figures
 describe differences across a population: neither says how much one spot, or this module, tells about one person. "Not yet
-found" means that no published figure has been read yet: it never means that genes play no part.
+found" means that no figure that can be read as a share for people in general has been found yet: it never means that genes play no part.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Dementia: common spots, not counting the APOE gene | not yet found | not yet found | Unknown: the study behind these spots measured no inherited share, and no figure from another study has been read yet. This does not mean that genes play no part |
-| Stroke: a blood clot or a bleed that cuts the brain's blood supply | not yet found | not yet found | Unknown: the study behind these spots measured no inherited share, and no figure from another study has been read yet. This does not mean that genes play no part |
-| Stroke from a furred-up large artery: a clot on a narrowed vessel in the neck or head | not yet found | not yet found | Unknown: the study behind these spots measured no inherited share, and no figure from another study has been read yet. This does not mean that genes play no part |
-| Stroke from a clot that travelled from the heart, which an irregular heartbeat can throw | not yet found | not yet found | Unknown: the study behind these spots measured no inherited share, and no figure from another study has been read yet. This does not mean that genes play no part |
-| Stroke in one of the brain's smallest vessels, which leaves a small deep scar | not yet found | not yet found | Unknown: the study behind these spots measured no inherited share, and no figure from another study has been read yet. This does not mean that genes play no part |
-| Epilepsy of any kind: repeated seizures a doctor diagnoses | not yet found | not yet found | Unknown: the study behind these spots measured no inherited share, and no figure from another study has been read yet. This does not mean that genes play no part |
-| Generalised epilepsy: seizures that take in the whole brain from the start | not yet found | not yet found | Unknown: the study behind these spots measured no inherited share, and no figure from another study has been read yet. This does not mean that genes play no part |
+| Dementia: common spots, not counting the APOE gene | not yet found | not yet found | Unknown: the study behind these spots gives a figure only on a scale that depends on how many patients it included, so it is no share for people in general. This does not mean that genes play no part |
+| Stroke: a blood clot or a bleed that cuts the brain's blood supply | not yet found | not yet found | Unknown: the study behind these spots gives a figure only on a scale that depends on how many patients it included, so it is no share for people in general. This does not mean that genes play no part |
+| Stroke from a furred-up large artery: a clot on a narrowed vessel in the neck or head | not yet found | not yet found | Unknown: the study behind these spots gives a figure only on a scale that depends on how many patients it included, so it is no share for people in general. This does not mean that genes play no part |
+| Stroke from a clot that travelled from the heart, which an irregular heartbeat can throw | not yet found | not yet found | Unknown: the study behind these spots gives a figure only on a scale that depends on how many patients it included, so it is no share for people in general. This does not mean that genes play no part |
+| Stroke in one of the brain's smallest vessels, which leaves a small deep scar | not yet found | not yet found | Unknown: the study behind these spots gives a figure only on a scale that depends on how many patients it included, so it is no share for people in general. This does not mean that genes play no part |
+| Epilepsy of any kind: repeated seizures a doctor diagnoses | not yet found | about 17.7 % (15.5 to 19.9 %) | Low to moderate; this is what common spots explain together, and the spots here explain only a part of it |
+| Generalised epilepsy: seizures that take in the whole brain from the start | not yet found | about 39.6 % (34.3 to 44.6 %) | Moderate; this is what common spots explain together, and the spots here explain only a part of it |
 | Parkinson's disease: common spots | not yet found | about 22 % (18 to 26 %, in patients examined by a clinician) | Low to moderate; the 47 spots here explain only a part of it |
+
+## What changed in 0.1.2
+
+- **How inherited epilepsy is has figures now.** Version 0.1.1 said that the study behind the spots had measured no inherited share, and it had:
+  about 17.7 % for epilepsy of any kind and 39.6 % for generalised epilepsy, from common spots.
+- For dementia and stroke the page gives the true reason why no figure is shown.
+- No spot, result or figure in the results changed.
 
 ## What changed in 0.1.1
 

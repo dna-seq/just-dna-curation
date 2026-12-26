@@ -1,4 +1,4 @@
-# Skin and looks, version 0.4.9
+# Skin and looks, version 0.4.10
 
 A module about how skin, hair and eyes look, and about some common skin conditions. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **Most
@@ -46,7 +46,8 @@ trait.
   cancer. The rows come from a 2026 study of 166,553 people with the diagnosis and 1,179,021 without it. Sun exposure and
   light skin matter far more than any spot here, and a doctor looks at a patch that bleeds, grows or will not heal.
   An evidence grade of A means the spot was tested again in people who took no part in finding it, and the link held;
-  B means it could not be confirmed that way.
+  B means it was not confirmed that way. Of the 77 spots, 35 held. At 31 the link did not show up, and at one it pointed the other way.
+  At nine a neighbouring spot was tested instead, and one could not be tested. The text of each result says which.
   Twelve of the study's places are shown under another trait of this module instead and are not repeated here: tanning
   (IRF4 rs12203592, the strongest; AHR rs117132860; RALY rs6059655), eye colour (TYR rs1126809, SLC24A5 rs1426654,
   SLC45A2 rs16891982, TPCN2 rs72928978), hair colour (BNC2 rs12350739, ATXN7L1 rs2529369), skin colour in East Asians (OCA2
@@ -75,6 +76,17 @@ section holds rows of more than one trait, its row names each.
 | Skin colour (European) | not yet found | not yet found | Unknown, because it depends on the patch of skin: in one study of 134 twin pairs, genes mattered most on the upper arm, less on the forearm and not at all on the forehead, where sun made the difference |
 | Hand eczema | about 41 % (Danish twins, after allowing for atopic dermatitis) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Rough scaly patches from years of sun, which can turn into a skin cancer | not yet found | not yet found | Unknown: the study these rows come from measures no inherited share of its own, and its risk runs largely through skin colour and skin cancer. Of the skin cancers, this module reports only melanoma |
+
+## What changed in 0.4.10
+
+- **Sixteen results no longer contradict themselves.** Their headline gave a direction, and their text said that none is given.
+- **Each result for sun patches says what the repeat test found.** At 32 of the 77 spots the link did not show up again or pointed the other
+  way, and the texts did not say so.
+- **Three sun-patch spots count their less common version now** (rs17879961, rs117744081, rs11571833), so that the usual result no
+  longer reads as "more patches" or "fewer patches".
+- The eight pigment spots that the melanoma introduction points to now say what was found for melanoma.
+- The introductions to red hair and hand eczema are more exact, and some study cells are in plainer words.
+- No spot was added or removed.
 
 ## What changed in 0.4.9
 

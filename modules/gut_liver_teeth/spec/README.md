@@ -1,4 +1,4 @@
-# Gut, liver and teeth (version 0.3.8)
+# Gut, liver and teeth (version 0.3.9)
 
 This module reads places in your DNA linked to fifteen traits of the gut, the gullet, the liver and the teeth: common
 complaints such as haemorrhoids and gallstones, measures such as liver fat, and a few conditions a doctor treats.
@@ -15,7 +15,7 @@ more than any spot here. A doctor or a dentist finds these conditions by examina
 | Gut | Inguinal hernia | 71 | A 29, B 42 | Fadista 2022 (PMID 35680855) |
 | Gut | Stool frequency | 12 | A 1, B 11 | Bonfiglio 2021 (PMID 34957435) |
 | Gut | Irritable bowel syndrome | 5 | A 5 | Eijsbouts 2021 (PMID 34741163) |
-| Gullet | Barrett's oesophagus | 17 | B 17 | Schröder 2023 (PMID 35882562) |
+| Gullet | Barrett's oesophagus or gullet cancer | 17 | B 17 | Schröder 2023 (PMID 35882562) |
 | Gullet | Eosinophilic oesophagitis | 10 | B 10 | Chang 2022 (PMID 34506852) |
 | Liver | Gallstones | 56 | S 1, A 28, B 27 | Fairfield 2022 (PMID 34651315) |
 | Liver | Primary biliary cholangitis | 38 | A 8, B 30 | Cordell 2021 (PMID 34033851) |
@@ -55,8 +55,9 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 
 **Gullet**
 
-- **Barrett's oesophagus:** the lining of the lower gullet changes after years of acid reflux. The study took
-  11,208 people with it together with 5,582 people who had gullet cancer, and compared them with 32,476 people who had neither. It slightly raises the chance of gullet cancer, so doctors may
+- **Barrett's oesophagus or gullet cancer:** in Barrett's oesophagus the lining of the lower gullet changes after years of acid reflux. The study took
+  11,208 people with it together with 5,582 people who had gullet cancer, and compared them with 32,476 people who had neither. So every figure here is for having either
+  condition, never for one of them alone. Barrett's oesophagus slightly raises the chance of gullet cancer, so doctors may
   watch it with repeat camera tests.
 - **Eosinophilic oesophagitis:** an allergic inflammation of the gullet that makes swallowing hard, often in children and
   young adults. The study compared 1,930 diagnosed people with 13,634 without; it is small, and its findings are not yet
@@ -136,7 +137,7 @@ section holds rows of more than one trait, its row names each.
 | Primary biliary cholangitis | not yet found, though among identical twins both are affected in 63 % of pairs, so what is inherited is far larger than what common spots see | 21 % (a share of the underlying risk, from common spots in a Japanese sample; this module's rows come from European studies) | Moderate |
 | Tooth decay or dentures (self-reported), lower confidence | not yet found | about 9 % (decayed or filled tooth surfaces combined with denture use) | Low |
 | Fatty liver | about 52 % (twins, liver fat measured by MRI; the true figure could be from 31 to 73 %) | not yet found | Moderate (genes overall; common spots not yet found) |
-| Barrett's oesophagus | not yet found | about 17 % (a share of the underlying risk, if 1.6 % of people get it in their lifetime; about 12 % for gullet cancer) | Low to moderate |
+| Barrett's oesophagus or gullet cancer | not yet found | Barrett's oesophagus: about 17 % (a share of the underlying risk, if 1.6 % of people get it in their lifetime). Gullet cancer: about 12 % | Low to moderate |
 | Liver iron | not yet found | about 7 % | Low |
 | Eosinophilic oesophagitis | not yet found | about 19 % | Low to moderate |
 | Tooth decay | 49.1 % to 62.7 % (up to 41,678 Swedish twins aged 7 to 97, their decay read from dental records) | not yet found for decay alone, and the same twin study says the known spots account for under 2 % of it | High overall, and common spots see very little of it |
@@ -149,6 +150,12 @@ section holds rows of more than one trait, its row names each.
 Where a share from common DNA spots is known, it is low: most of the differences between people come from something
 other than these spots. The family and twin figures are higher because they count all inherited influences. Bilirubin is
 the exception: much of its inherited part sits at the one gene this module reads.
+
+## What changed in 0.3.9
+
+- **The Barrett's section says that it covers two conditions.** Its study counted people with Barrett's oesophagus and people with gullet
+  cancer together, so the section and its headlines now say "either condition". Earlier headlines named only Barrett's.
+- No figure or direction changed.
 
 ## What changed in 0.3.8
 
