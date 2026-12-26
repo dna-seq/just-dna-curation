@@ -1,4 +1,4 @@
-# Skin and looks, version 0.4.10
+# Skin and looks, version 0.4.11
 
 A module about how skin, hair and eyes look, and about some common skin conditions. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **Most
@@ -77,7 +77,7 @@ section holds rows of more than one trait, its row names each.
 | Hand eczema | about 41 % (Danish twins, after allowing for atopic dermatitis) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Rough scaly patches from years of sun, which can turn into a skin cancer | not yet found | not yet found | Unknown: the study these rows come from measures no inherited share of its own, and its risk runs largely through skin colour and skin cancer. Of the skin cancers, this module reports only melanoma |
 
-## What changed in 0.4.10
+## What changed in 0.4.11
 
 - **Sixteen results no longer contradict themselves.** Their headline gave a direction, and their text said that none is given.
 - **Each result for sun patches says what the repeat test found.** At 32 of the 77 spots the link did not show up again or pointed the other
@@ -88,6 +88,8 @@ section holds rows of more than one trait, its row names each.
 - The tanning headlines say what the odds are of, for example "Lower poor-tanning odds" where they said "Tans better".
 - The introductions to red hair and hand eczema are more exact, and some study cells are in plainer words.
 - No spot was added or removed.
+
+Version 0.4.10 was made by the registry itself when its file format changed. It has the same content as 0.4.9.
 
 ## What changed in 0.4.9
 

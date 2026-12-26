@@ -9,5 +9,5 @@ module:
   icon: brain
   color: '#00b5ad'
   icon_set: fomantic
-  version: 0.1.2
+  version: 0.1.3
 genome_build: GRCh38

@@ -1,4 +1,4 @@
-# Cognitive intelligence, version 3.0.3
+# Cognitive intelligence, version 3.0.4
 
 **A research preview.** This module reports spots in the DNA tied to scores on tests of thinking and reasoning, to
 remembering events, and to how long people stayed in education. Each row says which version of a spot went, on
@@ -69,12 +69,14 @@ catalogue of scores grades both Low, its lowest grade. They are here because a s
 and every published one of a size we accept is graded Low. A score places a person within a reference group. It is
 not a measure of that person's intelligence, and the two can place the same person differently.
 
-## What changed in 3.0.3
+## What changed in 3.0.4
 
 - **Headlines name the version they count**, for example "2 A" instead of "2 copies".
 - At rs8056683, rs12150530 and rs56116382 the text for one copy says that most people carry two copies of the counted version.
 - Six memory results say more exactly whom the study covered.
 - No spot, figure or direction changed.
+
+Version 3.0.3 was made by the registry itself when its file format changed. It has the same content as 3.0.2.
 
 ## What changed in 3.0.2
 

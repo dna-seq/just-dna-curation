@@ -1341,15 +1341,19 @@ My own check is not a review. No yank, delete, rename or readme amendment. Verdi
 
 **The plugin block is over:** this session runs v0.48.63 (format 0.14) since 03:40, and both registries accept it. Builds are running.
 
+**The registries take version numbers themselves.** At a change of the format's minor both registries re-publish every module's newest version under the
+next patch number ("Automated upgrade of X", same bytes when the older build was recent). It happened on 2026-12-26 just after midnight. So before writing a
+version, read `latest_version` on **both** registries and go one past the higher. A change of the version line after `enrich` drops its checks: enrich again, then close.
+
 | Order | Module | State | Next |
 |---|---|---|---|
-| 1 | metabolism_kidneys 0.1.2, eyes_ears 0.3.5 | 0.1.1 and 0.3.4 are **public** since 2026-12-26 03:43 | metabolism: export the rows of a277b88ad (16 kidney stone spots), README note, build. eyes: row 7 |
-| 2 | statin_response 0.3.6 | 0.3.5 **HELD** over one sentence at rs12975366 (`review_seven/VERDICT_statin_0.3.5.md`), fixed in 738affa52; tables, notes and version on main; lookups moved to `title_rebuild_backup/statin_response_1226/` | build as in row 3, page, recheck of that row, publish; tell Anton (655118672) |
-| 3 | sleep_rhythm_quirks 1.0.16, vo2max 3.0.6, cognitive_intelligence 3.0.3, skin_looks 0.4.10, gut_liver_teeth 0.3.9, brain_ageing 0.1.2 | tables, notes and versions are on main and compared with the rows; `resolution.csv` and `verification.json` are moved to `title_rebuild_backup/<name>_1226/`, and git shows them deleted: that is right | enrich strict (`use=unstated` where there is a `pgs.csv`), close, polygon, commit, page, review. brain_ageing's tables were staged after 73d44d20e |
-| 4 | big_five_personality_snps 3.2.15 | tables, notes and version on main, compared with the rows (a6159e5c4); lookups moved to `title_rebuild_backup/big_five_personality_snps_1226/` | as above; the model-reviewer wants a targeted recheck |
-| 5 | heart_vessels 0.1.3 | tables, notes and version on main; lookups moved to `title_rebuild_backup/heart_vessels_1226/` | as in row 3; `use=unstated`, it has scores |
-| 6 | bones_joints_pain 0.1.5 | tables, notes and version on main, the 0.83 fix in (cdc3b6149); lookups moved to `title_rebuild_backup/bones_joints_pain_1226/` | as in row 3 |
-| 7 | lipidmetabolism 3.0.13, eyes_ears 0.3.5 | the curator has the points (655119701, 655125142) | README: "at least 88 %" to "in the study"; the raw `**` in the air-puff introduction, "small" to "smaller" |
+| 1 | metabolism_kidneys 0.1.3, eyes_ears 0.3.6 | 0.1.1 and 0.3.4 are **public** since 2026-12-26 03:43 | metabolism: export the rows of a277b88ad (16 kidney stone spots), README note, build. eyes: row 7 |
+| 2 | statin_response 0.3.7 | 0.3.5 **HELD** over one sentence at rs12975366 (`review_seven/VERDICT_statin_0.3.5.md`), fixed in 738affa52; tables, notes and version on main; lookups moved to `title_rebuild_backup/statin_response_1226/` | build as in row 3, page, recheck of that row, publish; tell Anton (655118672) |
+| 3 | sleep_rhythm_quirks 1.0.17, vo2max 3.0.7, cognitive_intelligence 3.0.4, skin_looks 0.4.11, gut_liver_teeth 0.3.10, brain_ageing 0.1.3 | tables, notes and versions are on main and compared with the rows; `resolution.csv` and `verification.json` are moved to `title_rebuild_backup/<name>_1226/`, and git shows them deleted: that is right | enrich strict (`use=unstated` where there is a `pgs.csv`), close, polygon, commit, page, review. brain_ageing's tables were staged after 73d44d20e |
+| 4 | big_five_personality_snps 3.2.16 | tables, notes and version on main, compared with the rows (a6159e5c4); lookups moved to `title_rebuild_backup/big_five_personality_snps_1226/` | as above; the model-reviewer wants a targeted recheck |
+| 5 | heart_vessels 0.1.4 | tables, notes and version on main; lookups moved to `title_rebuild_backup/heart_vessels_1226/` | as in row 3; `use=unstated`, it has scores |
+| 6 | bones_joints_pain 0.1.6 | tables, notes and version on main, the 0.83 fix in (cdc3b6149); lookups moved to `title_rebuild_backup/bones_joints_pain_1226/` | as in row 3 |
+| 7 | lipidmetabolism 3.0.14, eyes_ears 0.3.6 | the curator has the points (655119701, 655125142) | README: "at least 88 %" to "in the study"; the raw `**` in the air-puff introduction, "small" to "smaller" |
 
 Public since 2026-12-25 evening: thrombophilia 3.0.8, vo2max 3.0.5, cognitive_intelligence 3.0.2, lipidmetabolism 3.0.12, coronary 2.4.11,
 sleep_rhythm_quirks 1.0.15. Coronary's leftovers are in `review_five/VERDICT_coronary_2.4.11.md`.

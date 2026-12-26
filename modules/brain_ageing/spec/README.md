@@ -1,4 +1,4 @@
-# Brain ageing, version 0.1.2
+# Brain ageing, version 0.1.3
 
 A module about four conditions of the brain: dementia, stroke, epilepsy and Parkinson's disease. Each row says which
 version of a DNA spot was, on average, a little more or a little less common among people with the condition. **None of
@@ -88,7 +88,7 @@ found" means that no figure that can be read as a share for people in general ha
 | Generalised epilepsy: seizures that take in the whole brain from the start | not yet found | about 39.6 % (34.3 to 44.6 %) | Moderate; this is what common spots explain together, and the spots here explain only a part of it |
 | Parkinson's disease: common spots | not yet found | about 22 % (18 to 26 %, in patients examined by a clinician) | Low to moderate; the 47 spots here explain only a part of it |
 
-## What changed in 0.1.2
+## What changed in 0.1.3
 
 - **How inherited epilepsy is has figures now.** Version 0.1.1 said that the study behind the spots had measured no inherited share, and it had:
   about 17.7 % for epilepsy of any kind and 39.6 % for generalised epilepsy, from common spots.
@@ -97,6 +97,8 @@ found" means that no figure that can be read as a share for people in general ha
   Eleven spots for one kind of stroke say that the repeat counted stroke in general, which is a weaker test of that kind.
 - The 24 epilepsy results warn that some Finnish patients may be in both the main study and the Finnish repeat.
 - No spot was added or removed, and no figure or direction changed.
+
+Version 0.1.2 was made by the registry itself when its file format changed. It has the same content as 0.1.1.
 
 ## What changed in 0.1.1
 

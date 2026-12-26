@@ -1,5 +1,10 @@
 ## 2026-12-26
 
+- **On the test registry, rebuilt on format 0.14: statin_response 0.3.7 (875a0f199f28), cognitive_intelligence 3.0.4 (c2bf2fabdd1b),
+  heart_vessels 0.1.4 (f9c447f91055), brain_ageing 0.1.3 (4e070046d408), sleep_rhythm_quirks 1.0.17 (74a0e0d1026e) and skin_looks
+  0.4.11 (b23ed86a2876).** They hold the rows written below as "not built yet". What each changes is in its README. No review yet.
+- One version number is skipped in each: shortly after midnight both registries re-published every module's newest version under the next
+  patch number, recompiled by themselves for format 0.14 with the same content. Our numbers go one past the higher of the two registries.
 - **In production: metabolism_kidneys 0.1.1 (293ce938f5c3), its first public version, and eyes_ears 0.3.4 (e95f55039399).** Both digests
   equal the reviewed builds; the same tables were compiled under format 0.13.1, 0.14.1 and 0.14.2 first and gave the same digests.
 - mood_mind_habits: the pilot is started. A note on its source, the 2025 pooled study of diagnosed alcohol use disorder, read
