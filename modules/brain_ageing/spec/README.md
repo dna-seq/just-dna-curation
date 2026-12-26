@@ -93,8 +93,8 @@ found" means that no figure that can be read as a share for people in general ha
 - **How inherited epilepsy is has figures now.** Version 0.1.1 said that the study behind the spots had measured no inherited share, and it had:
   about 17.7 % for epilepsy of any kind and 39.6 % for generalised epilepsy, from common spots.
 - For dementia and stroke the page gives the true reason why no figure is shown.
-- **Every stroke result says what the separate repeat test found.** The 15 spots for one kind of stroke say that the repeat counted
-  stroke in general, which is a weaker test of that kind.
+- **Every stroke result says what the separate repeat test found.** Four of the 52 were not seen again.
+  Eleven spots for one kind of stroke say that the repeat counted stroke in general, which is a weaker test of that kind.
 - The 24 epilepsy results warn that some Finnish patients may be in both the main study and the Finnish repeat.
 - No spot was added or removed, and no figure or direction changed.
 
