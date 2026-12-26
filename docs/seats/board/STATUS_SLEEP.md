@@ -1,5 +1,5 @@
-✅ **#1 Coronary artery disease — 2.4.9 in production since 25 Dec**
-🚀 [The module in the catalog](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/coronary). The headlines that contradicted their own result are corrected. A substitute reviewer cleared 2.4.8's report page; 2.4.9 adds small wording points and a key to the evidence letters, and its own page is not reviewed yet.
+✅ **#1 Coronary artery disease — 2.4.12 in production**
+🚀 [The module in the catalog](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/coronary), version 2.4.12, read off the registry on 26 Dec. Since 2.4.9 of 25 Dec, patches took out a false sentence about one study (at rs2943634) and corrected the key to the evidence letters; the review of 2.4.9 found no wrong direction, count or figure.
 📊 **Coverage:** 342 variants on one trait, coronary artery disease.
 📄 **Assess, you and Livia:** [both reports for 2.4.2, 20 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653141094).
 

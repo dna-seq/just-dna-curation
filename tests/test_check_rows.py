@@ -1003,6 +1003,11 @@ def test_each_copy_may_rest_on_a_database_record_the_tier_cites(tmp_path: Path) 
     shutil.copytree(REPO / "corpus", tmp_path / "corpus")
     path = row_path(tmp_path, rsid, module)
     row = read(path)
+    # the row's own text says "each copy" since 2026-12-25; the test starts from the wording without it
+    plain = row["genotypes"][0]["conclusion"].replace("each copy of the A version went with", "the A version went with")
+    assert "each copy" not in plain
+    row["genotypes"][0]["conclusion"] = plain
+    write(path, row)
     assert "effect" not in row and any(c.startswith("db-finngen-r12#") for c in row["tier"]["cites"])
     record = next(c for c in row["tier"]["cites"] if c.startswith("db-"))
 

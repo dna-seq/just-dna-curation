@@ -130,7 +130,7 @@ verdicts only.
 ## 4. Build, run, test
 
 - `uv sync`: the environment (Python 3.13, uv; never `uv pip install`). It carries `just-dna-compiler`,
-  `just-dna-enricher` and `just-dna-format` at the version `pyproject.toml` pins, 0.13.1 as this line is written.
+  `just-dna-enricher` and `just-dna-format` at the version `pyproject.toml` pins, the 0.14 series as this line is written.
   **No message, document or changelog line names that version from memory**: `export.format_version()` reads what
   is installed, and anything a person sees says that. A literal 0.11 outlived the pin by a week and misled a seat
   that was chasing a toolchain question.
