@@ -387,5 +387,22 @@ a warfarin row would be keyed on before anything is written.
 - **The module seat also owes** the ten `*1` reference letters of CYP2C9 (listed in the block above), which
   `curate export` accepts only once a CYP2C9 medicine is released.
 
-Next: phenytoin, whose advice CPIC keys on HLA-B and CYP2C9 together, and warfarin, where the plan must first say
-what a row can honestly be without the dosing calculation. Each gets its own plan to the model-reviewer.
+## CYP2C9: phenytoin, sources read, plan sent (2026-12-27)
+
+- **Source:** CPIC's 2020 guideline, corpus/pmid-32779747.md, full text read whole, 65 quotes
+  (`curator-scripts/phen/notes.py`, keys in `phen/q.json`); its supplement is not read. CPIC's database, eighth
+  reading, q171 to q202 of corpus/db-cpic-2026-12-27.md (`phen/db8.py`; keys in `drugs2d6/db_q.json` as
+  `phenytoin|<population>|<HLA-B>|<score>`, the population `PHT naive` or `PHT use >3mos`, HLA-B `No Result`,
+  `*15:02 negative` or `*15:02 positive`).
+- **The advice is keyed on HLA-B first, then CYP2C9.** The database has lines for no HLA-B result, which carry the
+  CYP2C9 advice alone with the grade of the HLA-B negative line: the case of this panel. Grades by score: 2 strong,
+  1.5 moderate, 1 moderate, 0.5 and 0 strong.
+- **The panel's `*1/*2` line is wrong here too, in both contexts**: it carries the advice of a score of 1 (about a
+  quarter less than the usual maintenance dose) where the guideline and the database give 1.5 no change.
+- **The seed's two contexts are not in `vocab.yaml`**: `PHT naive` and `PHT use >3mos` need a key each under
+  `clinical_contexts` before a row.
+- **Plan** sent to the model-reviewer in 655504173 with five questions (two contexts or one; HLA-B in every text;
+  the fractions; `*3` and the severe skin reaction; headlines and states). No row before its answer.
+
+Next after phenytoin: warfarin, where the plan must first say what a row can honestly be without the dosing
+calculation.
