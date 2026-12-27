@@ -637,3 +637,11 @@ machine and this project that reading the code does not reveal.
   a few words, because a report shows it as a tab; a state such as research preview goes in the description, never
   the title; every module carries an icon (`spec/logo.png`), drawn at its next build where it lacks one. Showing
   the icon in the report is just-dna-lite's template.
+
+- Anton, 2026-12-27, on writing to the authors of a paper where we found a discrepancy (D47): "Maybe in case of the
+  contacting authors of the papers with mistakes and other papers mistakes we can move communication to this topic"
+  (`#just-dna-curation > papers mistakes`), and "we should be more specific, if they wrote the paper like 4 years ago
+  they barely remember, meaning we give doi url, we give exact quote with mistake or exact link to supplementary".
+  So every such letter is drafted in that topic, asks a question and never announces an error, names
+  https://github.com/dna-seq/just-dna-lite openly, and carries the DOI link, the section or table, and the exact
+  quote beside the one it disagrees with. Nothing is sent without his word. The file is `docs/PAPER_DISCREPANCIES.md`.
