@@ -30,11 +30,11 @@ genotypes:
   state: neutral
   phenotype: "Higher hernia odds: A/A (×1.08)"
   conclusion: >-
-    This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that
-    one copy. At this spot about 663 thousand letters from the nearest gene, KDM6A, you carry two copies of the A
-    version. An inguinal hernia is a bulge in the groin where tissue pushes through a weak spot in the belly wall;
-    it is far more common in men, and a doctor assesses it. In about 370,000 UK Biobank participants and four
-    groups from Finland, Estonia and Denmark with almost 24,000 more people with inguinal hernia, all of European
+    At this spot about 663 thousand letters from the nearest gene, KDM6A, your file shows A and A. This spot is on
+    the X chromosome: with two X chromosomes that is two copies of A; with one X, as most men have, it is one
+    copy. An inguinal hernia is a bulge in the groin where tissue pushes through a weak spot in the belly wall; it
+    is far more common in men, and a doctor assesses it. In about 370,000 UK Biobank participants and four groups
+    from Finland, Estonia and Denmark with almost 24,000 more people with inguinal hernia, all of European
     ancestry, the A version went with 1.08 times the odds of inguinal hernia against the C version; above 1 means
     higher odds, below 1 lower. The study does not state how two copies compare with one. It was found in UK
     Biobank and confirmed in the three other groups that had a result for this spot, taken together. The A version
@@ -58,11 +58,11 @@ genotypes:
   state: neutral
   phenotype: 'Hernia odds: 0 A copies'
   conclusion: >-
-    This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that
-    one copy. At this spot about 663 thousand letters from the nearest gene, KDM6A, you carry two copies of the C
-    version. An inguinal hernia is a bulge in the groin where tissue pushes through a weak spot in the belly wall;
-    it is far more common in men, and a doctor assesses it. In about 370,000 UK Biobank participants and four
-    groups from Finland, Estonia and Denmark with almost 24,000 more people with inguinal hernia, all of European
+    At this spot about 663 thousand letters from the nearest gene, KDM6A, your file shows C and C. This spot is on
+    the X chromosome: with two X chromosomes that is two copies of C; with one X, as most men have, it is one
+    copy. An inguinal hernia is a bulge in the groin where tissue pushes through a weak spot in the belly wall; it
+    is far more common in men, and a doctor assesses it. In about 370,000 UK Biobank participants and four groups
+    from Finland, Estonia and Denmark with almost 24,000 more people with inguinal hernia, all of European
     ancestry, the A version went with 1.08 times the odds of inguinal hernia against the C version; above 1 means
     higher odds, below 1 lower. The study does not state how two copies compare with one. It was found in UK
     Biobank and confirmed in the three other groups that had a result for this spot, taken together. The A version

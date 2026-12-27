@@ -29,8 +29,8 @@ genotypes:
   state: neutral
   phenotype: "Higher hernia odds: C/C (×1.04)"
   conclusion: >-
-    This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that
-    one copy. At this spot near the FAM9B gene you carry two copies of the C version. An inguinal hernia is a
+    At this spot near the FAM9B gene your file shows C and C. This spot is on the X chromosome: with two X
+    chromosomes that is two copies of C; with one X, as most men have, it is one copy. An inguinal hernia is a
     bulge in the groin where tissue pushes through a weak spot in the belly wall; it is far more common in men,
     and a doctor assesses it. In about 370,000 UK Biobank participants and four groups from Finland, Estonia and
     Denmark with almost 24,000 more people with inguinal hernia, all of European ancestry, the C version went with
@@ -57,8 +57,8 @@ genotypes:
   state: neutral
   phenotype: 'Hernia odds: 0 C copies'
   conclusion: >-
-    This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that
-    one copy. At this spot near the FAM9B gene you carry two copies of the T version. An inguinal hernia is a
+    At this spot near the FAM9B gene your file shows T and T. This spot is on the X chromosome: with two X
+    chromosomes that is two copies of T; with one X, as most men have, it is one copy. An inguinal hernia is a
     bulge in the groin where tissue pushes through a weak spot in the belly wall; it is far more common in men,
     and a doctor assesses it. In about 370,000 UK Biobank participants and four groups from Finland, Estonia and
     Denmark with almost 24,000 more people with inguinal hernia, all of European ancestry, the C version went with

@@ -117,12 +117,6 @@ studies:
   trait: bilirubin
   population: >-
     UK guideline on UGT1A1 testing before irinotecan, 2026
-  ancestry:
-  - AFR
-  - AMR
-  - EAS
-  - EUR
-  - SAS
   study_design: clinical_guideline
   analysis_note: "offer UGT1A1 testing before irinotecan"
   statistical_test: >-
