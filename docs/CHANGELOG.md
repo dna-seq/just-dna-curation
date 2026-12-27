@@ -1,5 +1,8 @@
 ## 2026-12-27
 
+- **Two coronary results on the X chromosome say that their size is less certain** (rs5929743, rs5975828): the study's printed
+  uncertainty does not fit its printed probability. Its own test found no disagreement between the pooled groups, and the text says
+  that too; the module seat read the heterogeneity column against the wrong threshold, which the supplement states as 0.0007.
 - **Clopidogrel's results read like the new drugs' in the comparison table**: the guideline's own sentence ("reduced clopidogrel
   active metabolite formation; increased on-treatment platelet reactivity") is no longer carried into the reader's table, which now
   shows the plain headline. The sentence stays in the article note. Asked by the module seat (655418391).

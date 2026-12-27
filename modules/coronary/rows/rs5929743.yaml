@@ -35,8 +35,11 @@ genotypes:
     people with coronary disease and 582,775 without, of European ancestry, that pooled US veterans with UK
     Biobank and other groups (Tcheandjieu et al. 2022), each copy of the A version went with 1.024 times the odds
     of coronary disease; above 1 means higher odds, below 1 lower. The A version is on about 45 % of chromosomes
-    in that study. It was found in this one study, so it is less certain. Each such spot has only a small effect:
-    blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
+    in that study. It was found in this one study, so it is less certain. The study's printed uncertainty for this
+    spot does not fit its printed probability, so how large the effect is, is less certain than the figure alone
+    suggests; the study's own test found no disagreement between the groups it pooled. Each such spot has only a
+    small effect: blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a
+    diagnosis.
 - genotype: A/G
   state: risk
   phenotype: "Higher odds: 1 A (1.024× odds/copy)"
@@ -47,9 +50,11 @@ genotypes:
     attack. In a study of 190,493 people with coronary disease and 582,775 without, of European ancestry, that
     pooled US veterans with UK Biobank and other groups (Tcheandjieu et al. 2022), each copy of the A version went
     with 1.024 times the odds of coronary disease; above 1 means higher odds, below 1 lower. The A version is on
-    about 45 % of chromosomes in that study. It was found in this one study, so it is less certain. Each such spot
-    has only a small effect: blood pressure, cholesterol, smoking, diabetes and family history matter far more.
-    This is not a diagnosis.
+    about 45 % of chromosomes in that study. It was found in this one study, so it is less certain. The study's
+    printed uncertainty for this spot does not fit its printed probability, so how large the effect is, is less
+    certain than the figure alone suggests; the study's own test found no disagreement between the groups it
+    pooled. Each such spot has only a small effect: blood pressure, cholesterol, smoking, diabetes and family
+    history matter far more. This is not a diagnosis.
 - genotype: G/G
   state: neutral
   phenotype: "Coronary disease: 0 A copies"
@@ -60,9 +65,11 @@ genotypes:
     heart attack. In a study of 190,493 people with coronary disease and 582,775 without, of European ancestry,
     that pooled US veterans with UK Biobank and other groups (Tcheandjieu et al. 2022), each copy of the A version
     went with 1.024 times the odds of coronary disease; above 1 means higher odds, below 1 lower. The A version is
-    on about 45 % of chromosomes in that study. It was found in this one study, so it is less certain. Each such
-    spot has only a small effect: blood pressure, cholesterol, smoking, diabetes and family history matter far
-    more. This is not a diagnosis.
+    on about 45 % of chromosomes in that study. It was found in this one study, so it is less certain. The study's
+    printed uncertainty for this spot does not fit its printed probability, so how large the effect is, is less
+    certain than the figure alone suggests; the study's own test found no disagreement between the groups it
+    pooled. Each such spot has only a small effect: blood pressure, cholesterol, smoking, diabetes and family
+    history matter far more. This is not a diagnosis.
 flags: []
 studies:
 - note: pmid-35915156
