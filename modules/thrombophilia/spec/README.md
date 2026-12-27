@@ -1,4 +1,4 @@
-# Thrombophilia: inherited blood-clotting risk (version 3.0.11)
+# Thrombophilia: inherited blood-clotting risk (version 3.0.12)
 
 This module reads the places in your DNA that change the odds of a blood clot in a vein (venous
 thromboembolism: deep vein thrombosis or a clot in the lungs). It covers the classic inherited
@@ -10,13 +10,19 @@ Most common spots change the odds by a few percent each. A result here is not a 
 weight, surgery, long immobility, cancer, pregnancy and hormone medicines matter far more, and a clotting
 blood test, not a DNA file, confirms a deficiency.
 
-## What changed in 3.0.11
+## What changed in 3.0.12
 
-- **Five results at spots on the X chromosome now say what they mean for men.** Men carry one X chromosome, so they have one copy there, where the
-  texts said two. The spots are rs12388118, rs3002416, rs4898406, rs6048 and rs6632109.
+- **Five results at spots on the X chromosome no longer count copies wrongly for men.** Two equal letters in a person's file mean two copies with two X chromosomes and one copy with
+  one X, as most men have. Earlier versions told everyone "two copies". The spots are
+  rs12388118, rs3002416, rs4898406, rs6048 and rs6632109.
 - **Factor V Leiden and prothrombin G20210A now name the contraceptives that matter.** United States guidance of 2024 rates the combined pill, patch and
-  ring as an unacceptable risk with these changes. The coils, the implant and the progestogen-only pill remain open.
-- No spot, figure or direction of a result changed.
+  ring as an unacceptable risk with these changes, and the injection as usually not recommended. The coils, the implant and the progestogen-only pill
+  remain open.
+- **At rs3002416 the figure from the second group of people is now given for the same version as the main figure,** about 1.08 for C. It was printed for T, as 0.93,
+  and read as the opposite result.
+- No spot, main figure or direction of a result changed.
+
+Version 3.0.11 was a test build and was never released.
 
 ## What changed in 3.0.10
 
