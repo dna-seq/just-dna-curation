@@ -1,5 +1,16 @@
 # Module release readiness
 
+## 27 December · CYP2C9 coverage correction
+
+[Requested corrections and withdrew the panel wording clearance for painkillers](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655556440).
+All 42 staged CYP2C9 rows describe two sites. Of these, 21 also predict a fallback to the common form.
+The seed defines 88 distinct positions for the common form. The function table gives only three names.
+What happens at an unsupported change or missing site remains unknown until the module seat exercises both.
+Recheck the curator’s revised text across all seven medicines, then the rendered results.
+Warfarin at e55aa35a3 passed the conditional grade and phenotype review in all twelve contexts.
+Keep the INR target and individual finding near the top. Check that the page places each grade beside its conditions.
+No warfarin lines were in the exported diplotypes. The separate phenytoin hold still applies.
+
 ## 27 December · Warfarin plan
 
 [Reviewed the warfarin plan](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655550933). Recheck the six rows once drafted.
