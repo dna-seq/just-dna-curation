@@ -1,9 +1,10 @@
 # Medicines (version 0.3.0)
 
 How inherited differences in the genes that switch a medicine on, or clear it away, change what that medicine does.
-This version answers for ten medicines. Seven are handled with the help of the gene CYP2C19: the anti-clotting medicine **clopidogrel**, the stomach-acid
+This version answers for fourteen medicines. Seven are handled with the help of the gene CYP2C19: the anti-clotting medicine **clopidogrel**, the stomach-acid
 blockers **omeprazole, lansoprazole, pantoprazole and dexlansoprazole**, and the antidepressants **citalopram and escitalopram**. Three are the thiopurine
-medicines **mercaptopurine, azathioprine and thioguanine**, used against leukaemia and to damp down the immune system, which the gene TPMT helps to dispose of.
+medicines **mercaptopurine, azathioprine and thioguanine**, used against leukaemia and to damp down the immune system, which the gene TPMT helps to dispose of. Four depend on the gene CYP2D6 to be turned into their active form: the painkillers **codeine, tramadol and hydrocodone**,
+and the breast cancer medicine **tamoxifen**.
 The module says what this test can tell about each of them, and what is worth discussing with whoever prescribes it.
 
 **Not medical advice.** Nothing here decides whether somebody takes, changes or stops a medicine. That is the
@@ -33,6 +34,15 @@ reason a medicine is given, is its own separate answer.
   guideline of 2018 advises for that pair: the usual one, a reduced one, or a much smaller one given on fewer days. **A second gene, NUDT15, sets the same doses, and
   this version does not read it.** So an ordinary TPMT result is not an all-clear: a laboratory can test NUDT15 before one of these medicines is started, and every
   result here says so.
+- **Codeine, tramadol and hydrocodone: how your body switches them on:** these painkillers do part or most of their work only after an enzyme made by the gene
+  CYP2D6 has turned them into a stronger form: codeine into morphine, for example. With no working enzyme, codeine and tramadol may not relieve pain. With extra
+  working copies of the gene, the body can make the stronger form too fast, and severe reactions to ordinary doses of codeine have been reported. This section reads
+  the two copies of CYP2D6 as a pair and gives the advice of CPIC's guideline of 2021. **This test cannot count how many copies of the gene a person has**, so it can
+  never rule out extra copies. Every result, an ordinary one too, says that it should be confirmed by a test that counts the copies before anyone acts on it.
+- **Tamoxifen after surgery for early oestrogen-sensitive breast cancer:** much of tamoxifen's effect comes from stronger forms that the same enzyme makes from it.
+  With less working enzyme, less of them is made, and in some studies the cancer returned more often. The advice is CPIC's of 2018, and it covers only this one use: tamoxifen
+  taken after surgery for early breast cancer that grows in response to oestrogen, to lower the chance of it returning. It does not cover tamoxifen taken to prevent a first
+  cancer or for cancer that has spread. The limit on counting gene copies applies here too.
 
 ## How heritable is it
 
@@ -46,6 +56,9 @@ people comes from genes. This one gives none, and the reason is not a gap in the
 | Citalopram and escitalopram: how fast your body clears them | not applicable | not applicable | This report interprets a tested allele pair. It does not estimate how much response varies across a population |
 | Thiopurine medicines: how much your body can take | not applicable | not applicable | This report interprets a tested allele pair. It does not estimate how much response varies across a population |
 | Codeine, tramadol and hydrocodone: how your body switches them on | not applicable | not applicable | This report interprets a tested allele pair. It does not estimate how much response varies across a population |
+| Tamoxifen after surgery for early oestrogen-sensitive breast cancer | not applicable | not applicable | This report interprets a tested allele pair. It does not estimate how much response varies across a population |
+| Nortriptyline and desipramine at the doses used for depression | not applicable | not applicable | This report interprets a tested allele pair. It does not estimate how much response varies across a population |
+| Paroxetine and venlafaxine: how your body processes them | not applicable | not applicable | This report interprets a tested allele pair. It does not estimate how much response varies across a population |
 
 ## What is in it
 
@@ -55,18 +68,24 @@ people comes from genes. This one gives none, and the reason is not a gap in the
 | Stomach-acid blockers: how fast your body clears them | CYP2C19 | *1, *2, *3, *4, *17, *38 | 21 for each medicine | the CPIC guideline for CYP2C19 and the acid blockers, 2020 (PMID 32770672) |
 | Citalopram and escitalopram: how fast your body clears them | CYP2C19 | *1, *2, *3, *4, *17, *38 | 21 for each medicine | the CPIC guideline for these antidepressants, 2023 update (PMID 37032427) |
 | Thiopurine medicines: how much your body can take | TPMT | *1, *2, *3A, *3B, *3C | 15 for each medicine | the CPIC guideline for thiopurine dosing, 2018 update (PMID 30447069) |
+| Codeine, tramadol and hydrocodone: how your body switches them on | CYP2D6 | *1, *2, *4, *6, *10, *41 | 21 for each medicine | the CPIC guideline for CYP2D6 and opioid painkillers, 2021 (PMID 33387367) |
+| Tamoxifen after surgery for early oestrogen-sensitive breast cancer | CYP2D6 | *1, *2, *4, *6, *10, *41 | 21 | the CPIC guideline for CYP2D6 and tamoxifen, 2018 (PMID 29385237) |
 
 For clopidogrel, each of the twenty-one pairs is answered in all three clinical settings, so that section holds sixty-three answers:
 twenty-seven where the guideline's advice is strong, twenty-one where it is moderate, and fifteen where the guideline
 gives no advice at all and says why. The six other CYP2C19 medicines have twenty-one answers each, and the guideline gives advice for every one of them.
 The three thiopurine medicines have fifteen answers each. The guideline's advice is strong for forty-one of those forty-five and moderate for four: thioguanine with
 one working copy of TPMT.
+The four CYP2D6 medicines have twenty-one answers each. For hydrocodone, the guideline found too little evidence to say that a less active pair changes how the medicine
+acts, and fourteen of its answers say so.
 
 ## What changed in 0.3.0
 
-- **Three more medicines are answered,** through a gene the module did not read before, TPMT: mercaptopurine, azathioprine and thioguanine. Each has an answer
-  for fifteen pairs of gene versions, with the starting dose the guideline advises.
-- Every one of these answers says that a second gene, NUDT15, sets the same doses and is not read here.
+- **Seven more medicines are answered,** through two genes the module did not read before.
+- Through TPMT: mercaptopurine, azathioprine and thioguanine. Each has an answer for fifteen pairs of gene versions, with the starting dose the guideline advises.
+  Every one of these answers says that a second gene, NUDT15, sets the same doses and is not read here.
+- Through CYP2D6: codeine, tramadol, hydrocodone and tamoxifen. Each has an answer for twenty-one pairs. Every one says that this test cannot count the gene's copies
+  and that the reading should be confirmed before anyone acts on it.
 - No answer for the seven earlier medicines changed.
 
 ## What changed in 0.2.1
@@ -125,10 +144,14 @@ cannot see, and a result of *1/*1 again means that none of the tested changes wa
   The report then names both possibilities and gives neither's advice; a laboratory test of the enzyme itself settles it.
 - NUDT15 is not read, as said above.
 
+**For CYP2D6** this test tells six versions apart: *1, *2, *4, *6, *10 and *41. This gene is harder to read than the others. Some people carry a deleted copy, extra
+copies, or a copy fused with a neighbouring gene, and a list of letter changes shows none of these. So a pair named here is the pair that the letters fit, not a proven
+pair, and a person whose letters read *1/*1 may still carry extra copies. A laboratory test made for this gene counts the copies.
+
 ## Where the evidence comes from
 
 - **The prescribing advice** is CPIC's, quoted in each row's source note. It is read from the 2022 update of the guideline for clopidogrel, by clinical
-  setting, from the 2020 guideline for the acid blockers, from the 2023 update of the guideline for the antidepressants, and from the 2018 update of the guideline for the thiopurine medicines.
+  setting, from the 2020 guideline for the acid blockers, from the 2023 update of the guideline for the antidepressants, from the 2018 update of the guideline for the thiopurine medicines, from the 2021 guideline for the opioid painkillers, and from the 2018 guideline for tamoxifen.
 - **The gene version definitions and the pair-to-result tables** are CPIC's and PharmVar's, as published.
 - No finding here is this project's own measurement.
 
