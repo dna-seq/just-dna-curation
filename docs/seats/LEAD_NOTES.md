@@ -96,7 +96,7 @@ Three things for whoever builds the next rung (RM47):
 ## Where it stands, 2026-12-27 15:30 CET — start here (the sections below are older)
 
 - **Branch `lead/checks`, worktree `.worktrees/lead-checks`, is the day's work and may not be on main yet.** Its suite
-  is array job 7052646 (`suite-7052646-*.out` in the suite's run folder, 20 parts, slow because other users hold the
+  is array job 7052731 (`suite-7052731-*.out` in the suite's run folder, 20 parts, slow because other users hold the
   account's cores). When every part passes: `git fetch`, rebase on `origin/main`, `git push origin HEAD:main`. Then
   tell the module seat under 655194320 and 655337565, and the curator under 655478662, with the commit. It holds:
   1. `check alleles` and `check indels` read `rows_genome_build` from the vocabulary first (`rows_build()` in
@@ -109,11 +109,12 @@ Three things for whoever builds the next rung (RM47):
   4. Five export tests that had failed on main since 26 Dec (rows named by position, a dropped row) are corrected.
   5. The plan: the phenytoin hold (new item), the colour model item rewritten to what is left, D47.
   6. The score check's rules, script and tests (below).
-- **Owed to the curator, not started (655481422):** `check alleles` reads an insertion as it reads a deletion. Five
-  frozen `*1` lines of CYP2D6 write the stretch that repeats (rs72549346, rs72549354, rs763609904, rs765776661,
-  rs72549356) where the record writes it with its neighbouring letters; a panel stretch passes where the record's
-  reference ends with it and a longer spelling adds whole copies of it. See `filled_ref_findings` and
-  `haplotype_findings` in `alleles.py` and `tests/test_check_alleles_panel.py`. Drug response 0.3.0 waits on it.
+- **Done on the same branch for the curator (655481422):** `check alleles` reads an insertion as it reads a deletion
+  (`_repeated_sequences` in `alleles.py`), which clears five frozen `*1` lines of CYP2D6. Tell the curator and the
+  module seat with the commit once it is on main: Drug response 0.3.0 waited on it.
+- **Seven export and diplotype tests had been failing on main since 26 Dec**, each outgrown by real rows (rows named
+  by position, a dropped row, rows of new genes, an added row that no longer sorts last). All corrected on the branch.
+  The lesson: tests on the repository's real rows break when the rows grow, and nobody ran the suite for a day.
 - **The intelligence score check, promised for 28 Dec.** Rules: `docs/SCORES_VALIDATION.md`, amended once before
   anything was summed. Script: `scripts/score_check/read.py` (steps `people`, `coverage`, `read`), its tests beside it
   (`uv run --no-project --python 3.13 --with numpy --with pytest pytest scripts/score_check/test_read.py`). Run folder:
@@ -126,8 +127,8 @@ Three things for whoever builds the next rung (RM47):
   Anton told in `#just-dna-curation > general chat` in words first. just-dna-lite's lead wants the place of the
   filled files (655161300): tell it the run folder once the filling is done, by direct message, since it is a path.
 - **D47, Anton, 27 Dec:** every mistake found in a published paper goes into `docs/PAPER_DISCREPANCIES.md`. The
-  scout builds it, the curator adds, the model-reviewer checks each entry; just-dna-lite's writer is told
-  (655483252) and waits for my word that a first checked version is on main. Nothing is sent to an author before
+  scout committed a first version (fd7c68179) and told just-dna-lite's writer itself; the model-reviewer checks each
+  entry a second time. Nothing is sent to an author before
   Anton has seen the list.
 - **The phenytoin hold** (the compiler team's warning, 655477538): twelve CPIC-drafted phenytoin lines stand in
   drug_response's frozen seed and its CYP2C9 panel, none released. It lifts at just-dna-compiler 0.15.1.
