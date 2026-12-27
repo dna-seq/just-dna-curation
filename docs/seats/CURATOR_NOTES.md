@@ -21,6 +21,14 @@ waits on me.**
   place of "reduced enzyme work". No further cut before the cohort page is read.
 - **Keratoconus note corrected** (bef466a9a): region 33's −0.219 is the South Asian estimate; lesson: read the
   column header of a supplement before naming the group a figure belongs to.
+- **`waiting_drugs` is on main** (the lead, a94b5ab90): the seven waiting medicines are listed in drug_response's
+  `vocab.yaml`. At a release I move the medicine from that line to `release_drugs`.
+- **Eyes and ears, one row added** (ef4b52f11): keratoconus `rs76747345`, tier B, on the scout's ask (655566371);
+  facts in that module's PROGRESS.md. Told to the scout, the reviewer and the module seat (655570389). The joint
+  index was stale after it; `curate index` was regenerating at 22:35 UTC and took over nine minutes. If
+  `git status index/` shows changes, check them and commit "Joint index: ..." alone.
+- **Blood clot note** (13f4d495e): the paper's own workbook names ARHGAP42 in two cells of the row and ARHGAP4 in two
+  others; the supplement is in the cache now.
 - Phenytoin stays held (the roadmap's first item). The older blocks below still give the scripts and the facts.
 
 ## State (2026-12-27, 20:45 UTC, before a reset; superseded by the block above)
