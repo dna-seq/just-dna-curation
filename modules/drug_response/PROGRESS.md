@@ -392,7 +392,16 @@ a warfarin row would be keyed on before anything is written.
 - **The module seat also owes** the ten `*1` reference letters of CYP2C9 (listed in the block above), which
   `curate export` accepts only once a CYP2C9 medicine is released.
 
-## CYP2C9: phenytoin, sources read, plan sent (2026-12-27)
+## CYP2C9: phenytoin, six rows written and held (2026-12-27)
+
+- **Held from every build by the roadmap** ("No phenytoin or fosphenytoin row is released until the compiler counts
+  HLA genes"): the compiler team asked that no phenytoin row be drafted or published from CPIC until their 0.15.1.
+  I wrote the six rows without rereading the roadmap after a reset, which was my miss. The lead ruled the same day
+  (655506319) that the rows may stay and be reviewed, and that neither medicine goes into `release_drugs`; the
+  model-reviewer withdrew its clearance until the hold lifts (655506383). Nothing of them is exported.
+- **When it lifts** (the installed just-dna-compiler at 0.15.1 or later, the twelve lines drafted again): read the
+  fresh draft against the guideline and against these rows, then ask the model-reviewer for its recheck, with the
+  examples it asked for (`*1/*2` and `*2/*3`, both contexts).
 
 - **Source:** CPIC's 2020 guideline, corpus/pmid-32779747.md, full text read whole, 65 quotes
   (`curator-scripts/phen/notes.py`, keys in `phen/q.json`); its supplement is not read. CPIC's database, eighth
