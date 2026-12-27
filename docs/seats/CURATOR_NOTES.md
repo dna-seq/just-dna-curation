@@ -2,7 +2,27 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
-## State (2026-12-27, 18:40 UTC, before a reset)
+## State (2026-12-27, 21:20 UTC)
+
+**The plan for warfarin is with the model-reviewer (655549863); no row is written. Everything else is as the block
+below says.**
+
+- **Read and noted:** CPIC's 2017 guideline, corpus/pmid-28198005.md, 52 quotes (`curator-scripts/warf/notes.py`,
+  keys in `warf/q.json`). No hold on warfarin in the roadmap. Facts: PROGRESS.md, block "Warfarin: source read, plan
+  sent".
+- **Settled:** the VKORC1 panel's 15 lines are a copy of production pharmgkb 1.0.3 and are not curated here; pharmgkb
+  holds no CYP2C9 row, so CYP2C9 rows for warfarin repeat nothing.
+- **Proposed:** six rows on the CYP2C9 pair, verdict `added`, two contexts by stated ancestry (not African: one input
+  of a dose calculation, strong; African: CPIC advises dosing without this result). No dose and no percentage.
+- **Open with the reviewer:** whether a row without the calculation is honest; the grade of the African-ancestry
+  context (I proposed `moderate`); `*2/*2` as intermediate from the 2020 CYP2C9 guidelines.
+- **When it answers:** the rows need two new contexts in `vocab.yaml` (the module seat's file: ask it), a script
+  `curator-scripts/warf/rows.py` after `phen/rows.py`, and the test suite before the push, since `added` rows on a
+  pair are a new kind here.
+- The plugin's registry download is refused (its format library is one minor behind the registry's); production's
+  files were fetched directly from the registry's own download listing and the digest compared.
+
+## State (2026-12-27, 18:40 UTC, before a reset; superseded by the block above)
 
 **Nothing of mine is half done; everything is pushed (4ed96ae50). Next: the plan for warfarin, nothing started.**
 
