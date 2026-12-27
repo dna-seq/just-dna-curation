@@ -1,5 +1,8 @@
 ## 2026-12-27
 
+- The module-creator plugin's pin moves from v0.48.63 to v0.48.64, the tag whose version this machine's project
+  record and marketplace clone hold since the module seat's update of this morning (read 27 Dec: both say 0.48.64).
+  The pin follows what runs; what produced an artifact is still read from `spec/verification.json`.
 - **`check alleles` reads an insertion as it reads a deletion.** At a place where a rare version repeats a short
   stretch, a panel's reference line writes the stretch and the genome record writes it with its neighbouring letters.
   Five frozen `*1` lines of CYP2D6 failed for that alone. A stretch now passes where the record's reference ends with
