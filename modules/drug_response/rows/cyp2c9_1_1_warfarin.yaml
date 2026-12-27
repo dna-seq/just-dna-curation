@@ -60,22 +60,23 @@ contexts:
     applies only if you are an adult about to start warfarin with the usual clotting-time target (an INR of 2 to 3),
     you do not identify as being of African ancestry, and you also have a VKORC1 result. Only you can say whether that
     describes you; this report does not work out ancestry. CPIC, the body that writes these prescribing guidelines,
-    does not give warfarin advice for a CYP2C9 result on its own. It advises a prescriber to work out a likely
-    starting dose with a published calculation, and the dose is then set by regular blood tests of clotting time (the
-    INR). That calculation needs things this section does not hold: a result for a second gene, VKORC1, which sets how
-    sensitive a person is to warfarin; and age, height, weight, other medicines and the reason for treatment. Your
-    CYP2C9 result is one input among these. For such a person the 2017 guideline grades the calculation strong, the
-    highest of its three grades. The grade belongs to the calculation with both results; it is not a grade of this
-    CYP2C9 result alone. Where no VKORC1 result is available, the guideline's chart leads to dosing without genetic
-    results, and prints no grade there. Whatever the genes show, the guideline says the regular blood tests of
-    clotting time stay exactly as they are. The guideline expects the benefit of gene results before warfarin is
-    started or in its first days. For a person who has taken warfarin for many weeks or months at a dose set by
-    careful blood tests, it expects little benefit. If you already take warfarin, nothing here is a reason to change
-    your dose. The guideline also says the trials disagree on whether choosing the dose with gene results leads to
-    fewer bleeds or clots than choosing it without them. Other medicines change how much warfarin a person needs,
-    whatever the genes show; the calculations take account of several, among them amiodarone, statins, some
-    antibiotics and antifungal medicines. The guideline has a separate chart for children. Any change to what you take
-    is your prescriber's to make; nothing here is a reason to change or stop a blood thinner on your own.
+    does not give warfarin advice for a CYP2C9 result on its own. It advises using a published calculation: at the
+    start of treatment, a prescriber can estimate the daily dose you may eventually need. Regular blood tests of
+    clotting time (the INR) guide adjustments. That calculation needs things this section does not hold: a result for
+    a second gene, VKORC1, which sets how sensitive a person is to warfarin; and age, height, weight, other medicines
+    and the reason for treatment. Your CYP2C9 result is one input among these. For such a person the 2017 guideline
+    grades the calculation strong, the highest of its three grades. The grade belongs to the calculation with both
+    results; it is not a grade of this CYP2C9 result alone. Where no VKORC1 result is available, the guideline's chart
+    leads to dosing without genetic results, and prints no grade there. Whatever the genes show, the guideline says
+    the regular blood tests of clotting time stay exactly as they are. The guideline expects the benefit of gene
+    results before warfarin is started or in its first days. For a person who has taken warfarin for many weeks or
+    months at a dose set by careful blood tests, it expects little benefit. If you already take warfarin, nothing here
+    is a reason to change your dose. The guideline also says the trials disagree on whether choosing the dose with
+    gene results leads to fewer bleeds or clots than choosing it without them. Other medicines change how much
+    warfarin a person needs, whatever the genes show; the calculations take account of several, among them amiodarone,
+    statins, some antibiotics and antifungal medicines. The guideline has a separate chart for children. Any change to
+    what you take is your prescriber's to make; nothing here is a reason to change or stop a blood thinner on your
+    own.
 - clinical_context: warfarin_start_african_ancestry_full_test
   recommendation_strength: moderate
   state: neutral
@@ -93,26 +94,26 @@ contexts:
     applies only if you are an adult about to start warfarin with the usual clotting-time target (an INR of 2 to 3),
     you identify as being of African ancestry, and your test also read VKORC1 and four further CYP2C9 versions (*5,
     *6, *8 and *11). Only you can say whether that describes you; this report does not work out ancestry. This report
-    does not read those four versions, so it cannot supply that testing. CPIC, the body that writes these prescribing
-    guidelines, does not give warfarin advice for a CYP2C9 result on its own. It advises a prescriber to work out a
-    likely starting dose with a published calculation, and the dose is then set by regular blood tests of clotting
-    time (the INR). That calculation needs things this section does not hold: a result for a second gene, VKORC1,
-    which sets how sensitive a person is to warfarin; and age, height, weight, other medicines and the reason for
-    treatment. Your CYP2C9 result is one input among these. For people of African ancestry the 2017 guideline says
-    those four versions are important for warfarin dosing, and that where they were not tested warfarin should be
-    dosed without genetic results. The reason is a trial in which a calculation using only *2, *3 and VKORC1 predicted
-    the dose less well for Black participants than one using no genes at all. Where the four versions were tested as
-    well, it grades the calculation moderate, the middle of its three grades. The grade belongs to the calculation
-    with that complete testing; it is not a grade of this CYP2C9 result alone. Whatever the genes show, the guideline
-    says the regular blood tests of clotting time stay exactly as they are. The guideline expects the benefit of gene
-    results before warfarin is started or in its first days. For a person who has taken warfarin for many weeks or
-    months at a dose set by careful blood tests, it expects little benefit. If you already take warfarin, nothing here
-    is a reason to change your dose. The guideline also says the trials disagree on whether choosing the dose with
-    gene results leads to fewer bleeds or clots than choosing it without them. Other medicines change how much
-    warfarin a person needs, whatever the genes show; the calculations take account of several, among them amiodarone,
-    statins, some antibiotics and antifungal medicines. The guideline has a separate chart for children. Any change to
-    what you take is your prescriber's to make; nothing here is a reason to change or stop a blood thinner on your
-    own.
+    cannot tell you whether you carry those four versions. A separate test is needed for that. CPIC, the body that
+    writes these prescribing guidelines, does not give warfarin advice for a CYP2C9 result on its own. It advises
+    using a published calculation: at the start of treatment, a prescriber can estimate the daily dose you may
+    eventually need. Regular blood tests of clotting time (the INR) guide adjustments. That calculation needs things
+    this section does not hold: a result for a second gene, VKORC1, which sets how sensitive a person is to warfarin;
+    and age, height, weight, other medicines and the reason for treatment. Your CYP2C9 result is one input among
+    these. For people of African ancestry the 2017 guideline says those four versions are important for warfarin
+    dosing, and that where they were not tested warfarin should be dosed without genetic results. The reason is a
+    trial in which a calculation using only *2, *3 and VKORC1 predicted the dose less well for Black participants than
+    one using no genes at all. Where the four versions were tested as well, it grades the calculation moderate, the
+    middle of its three grades. The grade belongs to the calculation with that complete testing; it is not a grade of
+    this CYP2C9 result alone. Whatever the genes show, the guideline says the regular blood tests of clotting time
+    stay exactly as they are. The guideline expects the benefit of gene results before warfarin is started or in its
+    first days. For a person who has taken warfarin for many weeks or months at a dose set by careful blood tests, it
+    expects little benefit. If you already take warfarin, nothing here is a reason to change your dose. The guideline
+    also says the trials disagree on whether choosing the dose with gene results leads to fewer bleeds or clots than
+    choosing it without them. Other medicines change how much warfarin a person needs, whatever the genes show; the
+    calculations take account of several, among them amiodarone, statins, some antibiotics and antifungal medicines.
+    The guideline has a separate chart for children. Any change to what you take is your prescriber's to make; nothing
+    here is a reason to change or stop a blood thinner on your own.
 studies:
 - note: pmid-28198005
   quote: q28
