@@ -16,6 +16,8 @@ The scout writes the single file docs/PAPER_DISCREPANCIES.md. The [writer acknow
 
 ## 27 December · Drug response follow-up
 
+[Medicines 0.3.0 rehearsal](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655499429) awaits the cohort page. Verified the exported diplotypes at df7d92bc4 cover 19 named medicines without metoprolol. Check whether each new gene yields results and how missing calls appear. The reference fills for NUDT15 and revised CYP2D6 *6 spelling landed later at 0fd2fd346. Require a separate page for the build containing those fixes and metoprolol.
+
 [Metoprolol source review passed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655499386) at 3d8b51df6. All 21 pairs retain the checked grades and phenotypes. The three poor results separate CPIC and Dutch advice and include the stable treatment conditions. Check the rendered cohort report when available.
 
 [Atomoxetine source review passed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655489614). Verified both ages for all 21 pairs, the *41/*41 scoring explanation and current CPIC citations, and the README section. The row check exited zero with nine unverified warnings. Check the rendered report once available.
