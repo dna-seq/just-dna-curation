@@ -1,0 +1,550 @@
+diplotype:
+  gene: CYP2C9
+  haplotype_a: '*1'
+  haplotype_b: '*3'
+gene: CYP2C9
+drug: phenytoin
+group: phenytoin_cpic
+verdict: kept
+verdict_reason: >-
+  Kept from the panel: CPIC's 2020 guideline gives this advice for phenytoin and grades it moderate
+  (pmid-32779747#q64), as the panel's own diplotypes.csv lines do in both contexts. The guideline keys its advice on
+  HLA-B first (pmid-32779747#q20), which this panel does not read. The advice kept is that of CPIC's database for no
+  HLA-B result, in both contexts (db-cpic-2026-12-27#q177; db-cpic-2026-12-27#q192), the same in text and grade as the
+  HLA-B negative line of the guideline's Table 3 (pmid-32779747#q64); each text states first what CPIC advises a
+  carrier of HLA-B*15:02 in its own context (pmid-32779747#q58; pmid-32779747#q60). The phenotype is the guideline's
+  own for this score (pmid-32779747#q9; pmid-32779747#q56). The panel reads two sites of the gene and reports *1 where
+  neither is changed; the guideline says not all versions may be tested and that this affects the dose prediction
+  (pmid-32779747#q6). Compared against production just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it
+  names no CYP2C9 row at all, so this answer repeats nothing in production.
+tier:
+  value: A
+  cites:
+  - pmid-32779747#q64
+  - db-cpic-2026-12-27#q177
+  - db-cpic-2026-12-27#q192
+flags:
+- token: limited_panel
+  cites:
+  - pmid-32779747#q6
+phenotype_call:
+  phenotype: Intermediate Metabolizer
+  cites:
+  - pmid-32779747#q9
+  - pmid-32779747#q56
+  - db-cpic-2026-12-27#q168
+  - db-cpic-2026-12-27#q170
+contexts:
+- clinical_context: never_taken_phenytoin
+  recommendation_strength: moderate
+  state: risk
+  phenotype: Phenytoin, reduced CYP2C9 activity
+  conclusion: >-
+    This part applies if you have never taken phenytoin. Phenytoin is a medicine that prevents seizures. Fosphenytoin
+    is a form of it given by injection, and the same advice covers both. This test does not check HLA-B*15:02, a
+    version of a different gene, so whether you carry it is unknown. CPIC, the body that writes these prescribing
+    guidelines, looks at that gene first. People who carry HLA-B*15:02 have a higher risk of a severe skin reaction
+    that can be life-threatening (its two forms are called Stevens-Johnson syndrome and toxic epidermal necrolysis)
+    when they take phenytoin. For a person who carries it and has never taken phenytoin, CPIC advises against using
+    phenytoin, whatever CYP2C9 shows, and against two related seizure medicines, carbamazepine and oxcarbazepine. It
+    grades that advice strong, the highest of its three grades; that grade is separate from the grade of the CYP2C9
+    advice below. Only a separate HLA-B test can show whether you carry it; ancestry cannot settle that. The version
+    is most common in people of East Asian and of Central or South Asian ancestry and is rare in people of European
+    ancestry. The guideline notes that it may occur in other populations not yet studied, and that people may not know
+    of Asian ancestry in their family. It also says a negative HLA-B test does not rule the reaction out. What this
+    test does read is CYP2C9, the gene for the enzyme that breaks phenytoin down. When that enzyme does less work, the
+    level of phenytoin in the blood is higher, and the guideline says a higher level makes side effects more likely.
+    The markers in your file fit one copy of the common form (*1) and one copy of a version (*3) that is counted as
+    making no working enzyme. This test reads two places in the gene and can detect only the versions *2 and *3. Other
+    less active versions exist. The test does not read them, and a copy that carries one would be reported as the
+    common form. The guideline says versions missed in this way matter most for people of Asian or African ancestry.
+    CPIC gives each CYP2C9 version a value and adds the two. This pair scores 1 out of 2, which it calls an
+    intermediate metabolizer with reduced enzyme work. So phenytoin is expected to reach a higher level in the blood,
+    which makes side effects more likely. Side effects that come with a higher level include drowsiness, unsteadiness,
+    dizziness, nausea and trouble thinking clearly. For a person who does not carry HLA-B*15:02, or whose HLA-B result
+    is not known, the 2020 CPIC guideline has advice for the prescriber who is choosing the first regular dose. The
+    first dose, or loading dose, is the usual one. The regular dose that follows is about a quarter lower than the
+    usual one. Later doses are adjusted by the level measured in the blood, by how well the medicine works and by side
+    effects. It grades this advice moderate, the middle of its three grades. CPIC calls this advice conservative. It
+    says the evidence does not show clearly how large a reduction is needed to prevent side effects. The guideline
+    also reports that several studies linked the *3 version to the severe skin reaction described above. It says
+    carrying *3 is not enough to predict that reaction. So this result is a possibility to mention to a prescriber,
+    not a measure of that risk, and it cannot stand in for an HLA-B test. Some other medicines block this enzyme and
+    can raise the phenytoin level whatever the gene result. The guideline names fluconazole and amiodarone among them,
+    and says a gene result must be read together with a person's other medicines. It also says CYP2C9 does not explain
+    all of the differences between people in how phenytoin is cleared, and that everyone on phenytoin should be
+    monitored in the usual way. For children, CPIC gives the same advice, with monitoring of the level in the blood.
+    It carries that advice over from studies of adults. It calls a gene result only one of several things a prescriber
+    weighs. Any change to what you take is your prescriber's to make; nothing here is a reason to change or stop a
+    seizure medicine on your own.
+- clinical_context: phenytoin_over_three_months
+  recommendation_strength: moderate
+  state: risk
+  phenotype: Phenytoin, reduced CYP2C9 activity
+  conclusion: >-
+    This part applies only if you have taken phenytoin without a break for more than three months and had no skin
+    reaction. It does not apply after shorter or interrupted use, where the history is uncertain, or after an earlier
+    rash. This report has no advice for those cases; they are for a prescriber to judge. Phenytoin is a medicine that
+    prevents seizures. Fosphenytoin is a form of it given by injection, and the same advice covers both. This test
+    does not check HLA-B*15:02, a version of a different gene, so whether you carry it is unknown. CPIC, the body that
+    writes these prescribing guidelines, looks at that gene first. People who carry HLA-B*15:02 have a higher risk of
+    a severe skin reaction that can be life-threatening (its two forms are called Stevens-Johnson syndrome and toxic
+    epidermal necrolysis) when they take phenytoin. The reaction usually begins within the first 4 to 28 days of
+    treatment. So the guideline counts a person who has taken phenytoin continuously for more than three months with
+    no skin reaction as at low risk of it in future, whatever their HLA-B result. For such a person who does carry
+    HLA-B*15:02, CPIC says phenytoin may be cautiously considered in future. It grades that advice optional, the
+    lowest of its three grades; that grade is separate from the grade of the CYP2C9 advice below. It adds that having
+    tolerated phenytoin does not show that related seizure medicines would be tolerated. A negative HLA-B test does
+    not rule the reaction out either. Only a separate HLA-B test can show whether you carry it; ancestry cannot settle
+    that. The version is most common in people of East Asian and of Central or South Asian ancestry and is rare in
+    people of European ancestry. The guideline notes that it may occur in other populations not yet studied, and that
+    people may not know of Asian ancestry in their family. What this test does read is CYP2C9, the gene for the enzyme
+    that breaks phenytoin down. When that enzyme does less work, the level of phenytoin in the blood is higher, and
+    the guideline says a higher level makes side effects more likely. The markers in your file fit one copy of the
+    common form (*1) and one copy of a version (*3) that is counted as making no working enzyme. This test reads two
+    places in the gene and can detect only the versions *2 and *3. Other less active versions exist. The test does not
+    read them, and a copy that carries one would be reported as the common form. The guideline says versions missed in
+    this way matter most for people of Asian or African ancestry. If you already take phenytoin at a settled dose,
+    nothing here is an instruction to lower it. Your dose has been set by the level measured in your blood, by how
+    well the medicine works and by side effects, and those come first. The guideline says a gene result that arrives
+    after months of treatment is less informative for that reason, and that choosing a dose by this result fits best
+    when regular treatment is started. CPIC gives each CYP2C9 version a value and adds the two. This pair scores 1 out
+    of 2, which it calls an intermediate metabolizer with reduced enzyme work. So phenytoin is expected to reach a
+    higher level in the blood, which makes side effects more likely. Side effects that come with a higher level
+    include drowsiness, unsteadiness, dizziness, nausea and trouble thinking clearly. For a person who does not carry
+    HLA-B*15:02, or whose HLA-B result is not known, the 2020 CPIC guideline has advice written for a prescriber who
+    is choosing a first regular dose, not for changing a settled one. The first dose, or loading dose, is the usual
+    one. The regular dose that follows is about a quarter lower than the usual one. Later doses are adjusted by the
+    level measured in the blood, by how well the medicine works and by side effects. It grades this advice moderate,
+    the middle of its three grades. CPIC calls this advice conservative. It says the evidence does not show clearly
+    how large a reduction is needed to prevent side effects. The guideline also reports that several studies linked
+    the *3 version to the severe skin reaction described above. It says carrying *3 is not enough to predict that
+    reaction. So this result is a possibility to mention to a prescriber, not a measure of that risk, and it cannot
+    stand in for an HLA-B test. Some other medicines block this enzyme and can raise the phenytoin level whatever the
+    gene result. The guideline names fluconazole and amiodarone among them, and says a gene result must be read
+    together with a person's other medicines. It also says CYP2C9 does not explain all of the differences between
+    people in how phenytoin is cleared, and that everyone on phenytoin should be monitored in the usual way. For
+    children, CPIC gives the same advice, with monitoring of the level in the blood. It carries that advice over from
+    studies of adults. It calls a gene result only one of several things a prescriber weighs. Any change to what you
+    take is your prescriber's to make; nothing here is a reason to change or stop a seizure medicine on your own.
+studies:
+- note: pmid-32779747
+  quote: q64
+  role: anchor
+  population: >-
+    People given phenytoin in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation for a person without HLA-B*15:02, Table 3, 2020"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for phenytoin, as it stood in 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q9
+  role: other
+  population: >-
+    People whose pair of CYP2C9 versions gives this activity score
+  study_design: clinical_guideline
+  analysis_note: "CPIC's assignment of a phenotype to each activity score, 2020"
+  statistical_test: >-
+    The guideline's assignment of a phenotype to an activity score
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q56
+  role: other
+  population: >-
+    People whose pair of CYP2C9 versions gives this phenotype
+  study_design: clinical_guideline
+  analysis_note: "CPIC's definition of the phenotype, Table 2, 2020"
+  statistical_test: >-
+    The guideline's definition of the phenotype, with an example pair
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q8
+  role: other
+  population: >-
+    People tested for CYP2C9 versions
+  study_design: clinical_guideline
+  analysis_note: "CPIC's values for each version, 2020"
+  statistical_test: >-
+    The guideline's scoring of a pair from its two versions
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q1
+  role: other
+  population: >-
+    People tested for CYP2C9 versions
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on the two most common less active versions, 2020"
+  statistical_test: >-
+    The guideline's naming of *2 and *3, the two versions this panel reads
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q6
+  role: other
+  population: >-
+    People tested for CYP2C9 versions
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on versions a test does not include, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on tests that read some versions only, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q7
+  role: other
+  population: >-
+    People of Asian or African ancestry who carry a less active version other than *2 or *3
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on who is misclassified by a limited test, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on tests that read some versions only, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q13
+  role: other
+  population: >-
+    People given phenytoin or fosphenytoin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's description of the two medicines, 2020"
+  statistical_test: >-
+    The prescribing guideline's description of the drug, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q14
+  role: other
+  population: >-
+    People given phenytoin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of what phenytoin is used for, 2020"
+  statistical_test: >-
+    The prescribing guideline's description of the drug, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q20
+  role: other
+  population: >-
+    People whose HLA-B and CYP2C9 results are both known
+  study_design: clinical_guideline
+  analysis_note: "CPIC's order of the two genes, 2020"
+  statistical_test: >-
+    The prescribing guideline's rule that HLA-B is considered first, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q67
+  role: other
+  population: >-
+    People given phenytoin who carry HLA-B*15:02
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of the link between HLA-B*15:02 and the two severe skin reactions, 2020"
+  statistical_test: >-
+    The prescribing guideline's summary of the evidence, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q66
+  role: other
+  population: >-
+    People given phenytoin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on how severe phenytoin's rashes can be, 2020"
+  statistical_test: >-
+    The prescribing guideline's description of the drug's reactions, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q58
+  role: other
+  population: >-
+    People who carry HLA-B*15:02 and have never taken phenytoin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation for carriers of HLA-B*15:02, Table 3, 2020"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for a gene this panel does not read, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q38
+  role: other
+  population: >-
+    People who carry HLA-B*15:02
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that the HLA-B advice holds whatever the CYP2C9 result, 2020"
+  statistical_test: >-
+    The prescribing guideline's scope for its HLA-B advice, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q23
+  role: other
+  population: >-
+    People who developed the severe skin reaction on phenytoin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of when the reaction usually begins, 2020"
+  statistical_test: >-
+    Days from the start of treatment to the reaction, as the guideline reports them from the studies it cites
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q24
+  role: other
+  population: >-
+    People who took phenytoin continuously for more than three months with no skin reaction
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on risk after three months of continuous use, 2020"
+  statistical_test: >-
+    The prescribing guideline's reasoning for its second context, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q60
+  role: other
+  population: >-
+    People who carry HLA-B*15:02 and took phenytoin continuously for more than three months with no skin reaction
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation for carriers after three months of use, Table 3, 2020"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for a gene this panel does not read, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q61
+  role: other
+  population: >-
+    People who tolerated phenytoin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's consideration on related seizure medicines, Table 3, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q2
+  role: other
+  population: >-
+    People tested for HLA-B*15:02
+  study_design: clinical_guideline
+  analysis_note: "CPIC's reading of an HLA-B*15:02 test, 2020"
+  statistical_test: >-
+    How the guideline reads a test this panel does not include
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q4
+  role: other
+  population: >-
+    People of East Asian and Central or South Asian ancestry
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of where HLA-B*15:02 is most common, 2020"
+  statistical_test: >-
+    Share of gene copies that are HLA-B*15:02, by population, as the guideline reports it
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q5
+  role: other
+  population: >-
+    People of European and of sub-Saharan African ancestry
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of where HLA-B*15:02 is rare, 2020"
+  statistical_test: >-
+    Share of gene copies that are HLA-B*15:02, by population, as the guideline reports it
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q26
+  role: other
+  population: >-
+    People of populations not yet studied
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that ancestry does not settle carrier status, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on ancestry, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q28
+  role: other
+  population: >-
+    People who test negative for HLA-B*15:02
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that a negative test does not remove the risk, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on a negative HLA-B test, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q17
+  role: other
+  population: >-
+    People given phenytoin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that a higher level makes toxicity more likely, 2020"
+  statistical_test: >-
+    The prescribing guideline's reasoning, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q15
+  role: other
+  population: >-
+    People given phenytoin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's list of the side effects that depend on the dose, 2020"
+  statistical_test: >-
+    The prescribing guideline's description of the drug, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q35
+  role: other
+  population: >-
+    People with this CYP2C9 result starting phenytoin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's advice in its text for this result, 2020"
+  statistical_test: >-
+    The prescribing guideline's advice in its text, which says at least this reduction may be considered, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q31
+  role: other
+  population: >-
+    People with a CYP2C9 result scoring 1 or below
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that the size of the reduction needed is not clear, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on its own advice, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q34
+  role: other
+  population: >-
+    People given phenytoin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that its recommendations are conservative, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on its own advice, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q32
+  role: other
+  population: >-
+    People with a poor CYP2C9 result, and people who carry *3
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on side effects in poor metabolizers and on *3 and the severe skin reaction, 2020"
+  statistical_test: >-
+    Case studies and association studies as the guideline reports them; no figure is given
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q33
+  role: other
+  population: >-
+    People who carry CYP2C9 *3
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that *3 does not predict the severe skin reaction, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on the *3 finding, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q12
+  role: other
+  population: >-
+    People who carry CYP2C9 *3
+  study_design: clinical_guideline
+  analysis_note: "CPIC's assignment of no function to *3, 2020"
+  statistical_test: >-
+    The guideline's function for *3
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q36
+  role: other
+  population: >-
+    People on phenytoin maintenance treatment
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that later doses follow drug-level monitoring and response, 2020"
+  statistical_test: >-
+    The prescribing guideline's advice in its text, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q51
+  role: other
+  population: >-
+    People starting phenytoin maintenance treatment
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of when dosing by genotype fits best, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on the use of the test, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q52
+  role: other
+  population: >-
+    People tested after months of phenytoin treatment
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that a late result is less informative, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on the use of the test, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q43
+  role: other
+  population: >-
+    People who take a medicine that blocks CYP2C9 with phenytoin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on medicines that block the enzyme, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on other medicines, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q44
+  role: other
+  population: >-
+    People who take a medicine that blocks CYP2C9 with phenytoin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's examples of medicines that block the enzyme, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on other medicines, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q45
+  role: other
+  population: >-
+    People tested for CYP2C9 who take other medicines
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that the result is read with the other medicines, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on other medicines, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q46
+  role: other
+  population: >-
+    People given phenytoin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that the gene does not explain all the variation, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on what the gene explains, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q50
+  role: other
+  population: >-
+    People given phenytoin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that all patients are monitored by standard practice, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q39
+  role: other
+  population: >-
+    Children with an intermediate or poor CYP2C9 result
+  study_design: clinical_guideline
+  analysis_note: "CPIC's advice for children, 2020"
+  statistical_test: >-
+    The prescribing guideline's advice for children, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q41
+  role: other
+  population: >-
+    Children given phenytoin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that the advice for children comes from adult data, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on its advice for children, 2020
+  curator: claude-fable-5-2
+- note: pmid-32779747
+  quote: q53
+  role: other
+  population: >-
+    People prescribed phenytoin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that a genetic test is one piece of information among several, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on what else bears on prescribing, 2020
+  curator: claude-fable-5-2

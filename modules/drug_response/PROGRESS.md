@@ -384,6 +384,11 @@ a warfarin row would be keyed on before anything is written.
 - **Checks:** `check quotes` locates all 509; `check reader` passes; `check rows` fails on 31 lines, all the module
   seat's to clear: the five medicines are not in `release_drugs` (30), and the README's heritability table has no
   row for "Anti-inflammatory painkillers: how fast your body clears them" (1).
+- **The model-reviewer's first reading (655504245), done in 5f357bef4:** the five `*1/*2` texts say nothing about
+  safety over a range of doses; the four ibuprofen rows that advise a lower start open with the ask to check with a
+  pharmacist or prescriber; in every row the prescriber is the one who raises a dose.
+- **Deferred to the next editing pass, by the model-reviewer, not holding a build:** move the repeated study methods
+  and the lists of other medicines out of the main result (the longest text, ibuprofen `*2/*3`, is 820 words).
 - **The module seat also owes** the ten `*1` reference letters of CYP2C9 (listed in the block above), which
   `curate export` accepts only once a CYP2C9 medicine is released.
 
@@ -399,10 +404,23 @@ a warfarin row would be keyed on before anything is written.
   1.5 moderate, 1 moderate, 0.5 and 0 strong.
 - **The panel's `*1/*2` line is wrong here too, in both contexts**: it carries the advice of a score of 1 (about a
   quarter less than the usual maintenance dose) where the guideline and the database give 1.5 no change.
-- **The seed's two contexts are not in `vocab.yaml`**: `PHT naive` and `PHT use >3mos` need a key each under
-  `clinical_contexts` before a row.
-- **Plan** sent to the model-reviewer in 655504173 with five questions (two contexts or one; HLA-B in every text;
-  the fractions; `*3` and the severe skin reaction; headlines and states). No row before its answer.
+- **Plan** sent to the model-reviewer in 655504173 and approved in 655504529: six pairs, both contexts, the `*1/*2`
+  correction, the four headline levels and their states.
+- **6 rows, two contexts each, written** by `curator-scripts/phen/rows.py` (`--write` rewrites all six), group
+  `phenytoin_cpic`. The contexts are `never_taken_phenytoin` and `phenytoin_over_three_months` in `vocab.yaml`;
+  they export as words ("never took phenytoin", "took phenytoin over 3 months, no skin reaction") and not as the
+  panel's codes, so a reader is never shown `PHT naive`. Each row's strength is that of CPIC's line for no HLA-B
+  result.
+- **The reviewer's conditions, each held by an assertion or a fixed sentence in the script:** "This test does not
+  check HLA-B*15:02" stands before any dose advice, with what CPIC advises a carrier in that context and its grade
+  kept apart from the CYP2C9 grade; ancestry is said not to settle carrier status; the three-month context opens by
+  saying it does not cover shorter or interrupted use, an uncertain history or an earlier rash; at a score of 1 or
+  below that context says nothing in it is an instruction to lower a settled dose, with blood level, response and
+  side effects first; the fractions are a prescriber's step for the first regular dose; `*3` and the severe skin
+  reaction is a possibility on the three rows whose pair holds `*3`, which cannot predict it or stand in for an
+  HLA-B test.
+- **Checks:** `check quotes` locates all 608; `check reader` passes; `check rows` fails only on `release_drugs`
+  (the module seat's: phenytoin, and the five anti-inflammatory medicines).
 
 Next after phenytoin: warfarin, where the plan must first say what a row can honestly be without the dosing
 calculation.

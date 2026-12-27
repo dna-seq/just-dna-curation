@@ -7564,6 +7564,7 @@ cyp2c9_1_1_flurbiprofen,drug_response,no,,yes,kept,S
 cyp2c9_1_1_fluvastatin,statin_response,no,,yes,kept,G
 cyp2c9_1_1_ibuprofen,drug_response,no,,yes,kept,S
 cyp2c9_1_1_meloxicam,drug_response,no,,yes,kept,S
+cyp2c9_1_1_phenytoin,drug_response,no,,yes,kept,S
 cyp2c9_1_1_piroxicam,drug_response,no,,yes,kept,S
 cyp2c9_1_23_fluvastatin,statin_response,no,,yes,kept,G
 cyp2c9_1_24_fluvastatin,statin_response,no,,yes,kept,G
@@ -7576,6 +7577,7 @@ cyp2c9_1_2_flurbiprofen,drug_response,no,,yes,kept,A
 cyp2c9_1_2_fluvastatin,statin_response,no,,yes,kept,G
 cyp2c9_1_2_ibuprofen,drug_response,no,,yes,kept,A
 cyp2c9_1_2_meloxicam,drug_response,no,,yes,kept,A
+cyp2c9_1_2_phenytoin,drug_response,no,,yes,kept,A
 cyp2c9_1_2_piroxicam,drug_response,no,,yes,kept,A
 cyp2c9_1_30_fluvastatin,statin_response,no,,yes,kept,G
 cyp2c9_1_31_fluvastatin,statin_response,no,,yes,kept,G
@@ -7589,6 +7591,7 @@ cyp2c9_1_3_flurbiprofen,drug_response,no,,yes,kept,A
 cyp2c9_1_3_fluvastatin,statin_response,no,,yes,kept,G
 cyp2c9_1_3_ibuprofen,drug_response,no,,yes,kept,A
 cyp2c9_1_3_meloxicam,drug_response,no,,yes,kept,A
+cyp2c9_1_3_phenytoin,drug_response,no,,yes,kept,A
 cyp2c9_1_3_piroxicam,drug_response,no,,yes,kept,A
 cyp2c9_1_42_fluvastatin,statin_response,no,,yes,kept,G
 cyp2c9_1_43_fluvastatin,statin_response,no,,yes,kept,G
@@ -7768,6 +7771,7 @@ cyp2c9_2_2_flurbiprofen,drug_response,no,,yes,kept,A
 cyp2c9_2_2_fluvastatin,statin_response,no,,yes,kept,G
 cyp2c9_2_2_ibuprofen,drug_response,no,,yes,kept,A
 cyp2c9_2_2_meloxicam,drug_response,no,,yes,kept,A
+cyp2c9_2_2_phenytoin,drug_response,no,,yes,kept,A
 cyp2c9_2_2_piroxicam,drug_response,no,,yes,kept,A
 cyp2c9_2_30_fluvastatin,statin_response,no,,yes,kept,G
 cyp2c9_2_31_fluvastatin,statin_response,no,,yes,kept,G
@@ -7781,6 +7785,7 @@ cyp2c9_2_3_flurbiprofen,drug_response,no,,yes,kept,A
 cyp2c9_2_3_fluvastatin,statin_response,no,,yes,kept,G
 cyp2c9_2_3_ibuprofen,drug_response,no,,yes,kept,A
 cyp2c9_2_3_meloxicam,drug_response,no,,yes,kept,A
+cyp2c9_2_3_phenytoin,drug_response,no,,yes,kept,S
 cyp2c9_2_3_piroxicam,drug_response,no,,yes,kept,A
 cyp2c9_2_42_fluvastatin,statin_response,no,,yes,kept,G
 cyp2c9_2_43_fluvastatin,statin_response,no,,yes,kept,G
@@ -7934,6 +7939,7 @@ cyp2c9_3_3_flurbiprofen,drug_response,no,,yes,kept,A
 cyp2c9_3_3_fluvastatin,statin_response,no,,yes,kept,G
 cyp2c9_3_3_ibuprofen,drug_response,no,,yes,kept,A
 cyp2c9_3_3_meloxicam,drug_response,no,,yes,kept,A
+cyp2c9_3_3_phenytoin,drug_response,no,,yes,kept,S
 cyp2c9_3_3_piroxicam,drug_response,no,,yes,kept,A
 cyp2c9_3_42_fluvastatin,statin_response,no,,yes,kept,G
 cyp2c9_3_43_fluvastatin,statin_response,no,,yes,kept,G
