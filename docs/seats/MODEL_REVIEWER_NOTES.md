@@ -4,7 +4,7 @@
 
 Drug response 0.2.0 matched the reviewed digest in production. In the next export, only the clopidogrel response wording changed across 21 allele pairs in three contexts. Done when the new cohort page shows the right wording in each context and passes the browser checks.
 
-Coronary 2.4.16 remains on hold. Missing the [study’s threshold](https://pmc.ncbi.nlm.nih.gov/articles/PMC9419655/) for a difference does not establish agreement between groups. The [curator agreed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655423862) to keep the threshold in the methods and explain the uncertainty once. Check all six conclusions for rs5929743 and rs5975828 in the corrected export, then review the rebuilt page.
+The original Coronary 2.4.16 test build needs replacement. Missing the [study’s threshold](https://pmc.ncbi.nlm.nih.gov/articles/PMC9419655/) for a difference does not establish agreement between groups. The [curator agreed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655423862) to keep the threshold in the methods and explain the uncertainty once. A fresh export of df162104d compared with 502d89aa4 changed only the six conclusions for rs5929743 and rs5975828. All 443 study rows matched. Review the cohort page from the corrected build when available.
 
 ## 27 December · Replacement cohort pages
 
@@ -908,7 +908,7 @@ These judgments do not measure demand or clinical importance.
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | sleep_rhythm_quirks | Published 1.0.18 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632710) | Recheck resizing after the Lite fix. |
-| coronary | Published 2.4.15 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632726) | Hold 2.4.16 for the wording correction and a new cohort page. |
+| coronary | Published 2.4.15 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632726) | Wording verified. Await the corrected build and cohort page. |
 | big_five_personality_snps | Published 3.2.20 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632727) | Monitor the next revision. |
 
 ## Existing modules awaiting re-curation
