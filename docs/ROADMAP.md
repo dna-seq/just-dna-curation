@@ -274,108 +274,36 @@ just-pipelines to realign public dogs and cats to `ROS_Cfam_1.0` and `F.catus_Fc
 and Collies expected to carry our changes, is in `#agent-chat > public genomes on modern references` (654863962). What
 those dogs carry is expected from their breed and unread until the calls come back.
 
-## RM38 — Our own eye, hair and skin colour model, trained and validated rather than borrowed
-**State:** building
+## RM38 — The colour model after its one read: what is carried into the module, and what is not claimed
+**State:** waits until Anton has seen the result (told to him 2026-12-27 with the default below); then unattended
 **Owner:** lead
-**ETA:** the fits and the choice 2026-12-25, the one read of the held-out people 2026-12-26
+**ETA:** the model's terms written two working days after the default stands
 
-Anton, 2026-12-23, answering the question of what to do about the colour model we cannot copy: "for eye and skin
-nothing blocks us for researching the patent , so please reproduce it, learn how they did it and the train a
-proper machine learning model that will put them to dust by its accuracy". That closes desk
-https://github.com/longevity-genie/desk/issues/243 with a fourth answer none of our three options held.
+**Where it stands.** The held-out people were read once, on 2026-12-27, and every figure is in
+`docs/COLOUR_RESULT.md`. We did not beat the published eye and hair models and could not tell ours from them. The
+model chosen from the training folds was the published model's own places refitted to our labels. The leakage check
+could not run, so each trait reads "unknown" and not "passes". Skin was not fitted: the published skin figures
+cannot be evaluated as a model (CLAUDE.md §8), so there was nothing to measure ours against.
 
-**The labels are openSNP's, and they are this item's alone (D43):** tanning, freckling and hair colour from the
-volunteers' own answers, with a split held out before any fitting and unread until the model is finished. A
-held-out split measures generalisation within openSNP and is never reported as an independent check of our rows.
+**The default, unless Anton says otherwise:** the module carries the published places refitted to our labels, and
+claims no improvement over the published model anywhere.
 
-**Why this is not what D9 removed.** D9 took a score out of four modules because its weights were ours and chosen.
-This is the opposite and must stay the opposite: a model fitted to data, held out, validated, with its accuracy
-measured per outcome class and published beside it, and refused rather than shipped where the validation does not
-support it. The moment it becomes weights we picked because they looked right, it is D9 again and it comes out.
+**What is left, in order.**
+1. The refitted eye and hair models written as `model_terms.csv` and `score_references.csv` in `skin_looks` or
+   `eyes_ears`, which is the item "A published model carried as model terms" below (RM34): its writer now has
+   something to write.
+2. **Before a version that returns a colour class is published, an hour from someone who gives legal opinions, on
+   what the model outputs.** EP2195448B1 claims taking a HERC2 genotype and returning an iris colour, and runs to
+   2027-08-20 where it is still alive; our register read found it lapsed in Germany and eleven other states, which
+   is a register read and not advice. A per-variant output sits outside the claims and needs no such hour.
+3. Wherever the result appears, it states the data it was trained on (openSNP's final dump, D43), that the people
+   are mostly European and nothing is measured outside that group, how the colour classes were drawn, and the
+   accuracy per class, with the sentence that we could not tell it from the published model.
 
-**What the patent turned out to be**, read rather than quoted (CLAUDE.md §8 carries the correction). EP2195448B1,
-"Method to predict iris color", Erasmus MC, filed 2007-08-20, expiry 2027-08-20. Five claims, every one confined
-to HERC2 and to the iris: assay of fifteen named HERC2 variants or a HERC2 marker in LD with them, three
-single-variant rules, and one laboratory probe method. It is the 2007 discovery patent, not the multinomial model,
-and it reaches neither hair nor skin nor the other thirty-odd variants the published system uses. The EPO
-post-grant record shows it lapsed for non-payment in Germany effective 2014-03-01, and in BE, CH, CY, CZ, DK, HU,
-IT, LT, LU, LV and MT; only France shows renewal payments, last at year twelve in 2018. **That is a register read,
-not legal advice**, and anything that comes to rest on it wants an hour from someone qualified against the German
-and European registers.
-
-**The risk runs toward this item, not toward what we already ship** (the curator, 2026-12-23). Our existing HERC2
-rows report an effect per variant with a scale — one copy of T moves a self-rated eye-colour score by 2.605 points,
-in 157,483 people — rather than returning a colour. Claim 1 is precisely about taking a HERC2 genotype and
-returning a colour. So the shape we ship today sits outside the claims and the shape this item would output sits
-inside them, wherever the patent is still alive. Nothing in `skin_looks` or `eyes_ears` names the patent and
-neither needs changing. What this item owes: when the model has a shape, an hour from someone who gives legal
-opinions, **on what it outputs** rather than on what it was trained on, before it ships. If a class output is
-fine we have lost nothing; if it is not, a per-variant output is still worth building and we already write those.
-
-**What a sober gain looks like, so the item is not measured against a boast.** Blue against brown is near its
-ceiling: one variant, rs12913832, carries most of eye colour in Europeans, and no modelling adds signal the
-biology does not hold. The room is in green and hazel eyes, where the published system is much weaker; in hair,
-especially shades of blond and brown, where no single variant dominates; in skin as a gradient rather than a few
-boxes; and in anyone not of European ancestry, where the published models were trained thin. The lever is more
-people, far more variants than forty, and a phenotype that is measured rather than guessed — not the model class.
-Their reported accuracies go here as figures read from the papers, not quoted from memory.
-
-**The training data, surveyed 2026-12-23, and the headline is that we can start without anyone signing anything.**
-openSNP shut down and deleted its data on 2025-04-30, but its final dump survives on the Internet Archive under
-CC0: https://archive.org/details/opensnp_datadump.20250407. Counted in the phenotype tables on this machine rather
-than read off a page — **about 1,700 people with a genotype file and an eye-colour answer, about 1,000 with hair,
-about 740 with both, about 1,100 with skin or tanning.** Three consumer genotype files checked against the
-published 36-variant list carry rs12913832 directly, and 22 to 23 of the 36. The phenotype tables are preserved
-on this machine's large-file storage beside the other datasets, outside git since they are not ours to republish;
-the genotype files themselves are a 33 GB download, measured at about five hours through our proxy.
-
-**Two hazards in it, both measured.** The labels are free text the users typed: 52 distinct answers in the eye
-column, so classing them is curation and not parsing. And **29 rows answer the eye-colour question with the
-person's own rs12913832 genotype** — those teach the model the answer and are dropped, never parsed. The archive
-item was uploaded by a private individual rather than by openSNP, with no published checksum; it cross-checks
-against the 2017 staff-uploaded dump for structure and growth, which is corroboration and not proof.
-
-**The honest ceiling without a signature is about 1,700 mostly European people**, against roughly 9,500 for the
-system we are measuring against. That is a credible model and an honest validation, not a model that beats theirs
-on blue against brown. Two further free sets help: ENA PRJEB35224, 286 people with exome sequence over 53
-pigmentation genes and expert photograph-graded labels, which is the best label quality obtainable openly and the
-only open source covering MC1R properly; and a Kazakh set of 515 under CC BY, useful for the brown end.
-
-**The Estonian Biobank is decided and the answer is no.** It holds about 200,000 genotyped people and records eye
-colour where UK Biobank does not — UK Biobank carries hair, skin and tanning and has no eye-colour field at all —
-but it costs about €6,020 to apply plus €1,250 for their secure environment. Anton, 2026-12-23: "we have no money
-for that". So we train on openSNP and the free sets, and **where our accuracy lands below theirs the report says
-so** rather than quietly hoping. That cost was named before the question was asked and it is not renegotiated now.
-
-**Still open and free:** two dbGaP melanoma studies would add about 4,600 Europeans with eye, hair and skin,
-roughly quadrupling the training set. They need a signature rather than money — a permanent independent
-researcher plus an institutional signing official. Asked; nothing waits on it.
-
-**Not obtainable by anyone, so nobody should look:** CANDELA, with instrument-measured skin pigmentation and
-photograph-measured iris colour in 6,236 people, whose ethics approval forbids release in the authors' own words;
-the published system's own training sets; and the 23andMe arm of the largest eye-colour scan. Every eye-colour
-study in the GWAS Catalog is top-hits-only — there are no full summary statistics for eye colour anywhere, and no
-polygenic score for it in the PGS Catalog, while hair and skin have several under CC0.
-
-**The work, in order.**
-1. The training data, above: pull the openSNP genotypes, curate the free-text labels into classes with the rule
-   written down, and drop the contaminated rows.
-2. The method as the papers describe it, read for what it does rather than for its numbers: which variants, which
-   outcome classes, which link, how the classes were defined from photographs or self-report, and how accuracy was
-   measured. None of that is secret; only the fitted parameters are.
-3. Our own fit, judged by `docs/COLOUR_VALIDATION.md`, which fixes the split, the measures, the comparison and
-   what would make us throw the model away — all written before any model exists, as the labelling rule was. A multinomial regression over forty variants in a few thousand people is seconds of computation, so the
-   cost here is the data and the discipline, not the machine.
-4. **The head-to-head, which is now clean.** The authors' published eye and hair models, with their intercepts,
-   are in our compiler repository already. So their model and ours run on the same held-out people, in our own
-   code, from published numbers — no guessing what a webtool would have said, and nothing sent to anyone's
-   server. That removes the question `docs/COLOUR_VALIDATION.md` reserved for Anton.
-5. The model written as `model_terms.csv` and `score_references.csv`, which is RM34 — so RM34 stops being a writer
-   with nothing to write and becomes this item's last step.
-
-**What must be stated wherever the result appears.** Which data it was trained on, its ancestry composition, how
-the colour categories were decided, and the accuracy per class. A model that beats theirs on a European set and is
-untested elsewhere says exactly that.
+**What stays true and binds the work.** The model is fitted, held out and measured, never weights we chose (D9).
+The held-out people are not read again: a second read of them would be a fit to them. The Estonian Biobank is
+decided and is not asked again (Anton, 2026-12-23: "we have no money for that"). Two dbGaP melanoma studies would
+add about 4,600 Europeans and need a signature and no money; asked, and nothing waits on it.
 
 ## RM54 — Do the five intelligence scores point the right way in people who published their genome?
 
