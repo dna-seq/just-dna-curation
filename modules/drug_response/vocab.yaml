@@ -39,7 +39,7 @@ groups:
     source: "the CPIC guideline for CYP2D6, OPRM1 and COMT and opioid therapy, 2021 (pmid-33387367)"
   tamoxifen_cpic:
     method: clinical-guideline
-    category: "Tamoxifen: how well your body switches it on"
+    category: "Tamoxifen after surgery for early oestrogen-sensitive breast cancer"
     source: "the CPIC guideline for CYP2D6 and tamoxifen therapy, 2018 (pmid-29385237)"
 
 directions: [higher, lower, unknown]

@@ -182,3 +182,6 @@ venlafaxine (pmid-37032427, in the corpus), nortriptyline and desipramine (pmid-
   ordinary result's headline says "copies not counted".
 - `check rows` fails on the README alone until the module seat adds the heritability line for "Tamoxifen: how well your
   body switches it on".
+- **The tamoxifen section is named by its scope** (the model-reviewer, 655478675): "Tamoxifen after surgery for early
+  oestrogen-sensitive breast cancer", so the use the guideline covers stands above the comparison. The README's
+  heritability line takes this name, not the earlier "Tamoxifen: how well your body switches it on".
