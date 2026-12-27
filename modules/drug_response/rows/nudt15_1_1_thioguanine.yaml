@@ -37,11 +37,11 @@ contexts:
 - clinical_context: any_use
   recommendation_strength: strong
   state: neutral
-  phenotype: NUDT15 clears thioguanine as usual
+  phenotype: Thioguanine, usual NUDT15 activity
   conclusion: >-
-    Thioguanine is a thiopurine, used mainly against leukaemia. The enzyme the gene NUDT15 makes clears away the
-    active form of the drug inside the cell, so the less of that enzyme you have, the more of it stays and acts. At
-    the places this test reads, both your copies of NUDT15 are the common version, which the guideline counts as a
+    Thioguanine is a thiopurine, used mainly against leukaemia. The enzyme the gene NUDT15 makes inactivates the
+    active form of the drug inside the cell, so the less active the enzyme is, the more of that form stays and acts.
+    At the places this test reads, both your copies of NUDT15 are the common version, which the guideline counts as a
     normal metabolizer. On this result alone, the risk of the blood counts falling too low on these medicines is the
     usual one. The 2025 CPIC guideline's advice for thioguanine covers its use against cancers. The guideline sets the
     starting dose by this result and by a second gene, TPMT, together. This section shows your TPMT result where this

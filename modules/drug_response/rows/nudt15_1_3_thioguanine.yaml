@@ -39,15 +39,15 @@ contexts:
 - clinical_context: any_use
   recommendation_strength: moderate
   state: risk
-  phenotype: NUDT15 clears thioguanine less
+  phenotype: Thioguanine, reduced NUDT15 activity
   conclusion: >-
-    Thioguanine is a thiopurine, used mainly against leukaemia. The enzyme the gene NUDT15 makes clears away the
-    active form of the drug inside the cell, so the less of that enzyme you have, the more of it stays and acts. Your
-    two copies of NUDT15 are *1 and *3: one working copy and one non-working copy, which the guideline counts as an
-    intermediate metabolizer. This result raises the risk of the blood counts falling too low on these medicines. The
-    2025 CPIC guideline's advice for thioguanine covers its use against cancers. The guideline sets the starting dose
-    by this result and by a second gene, TPMT, together. This section shows your TPMT result where this test could
-    read it, at three places in that gene. If your TPMT result is missing or uncertain, it must not be taken as
+    Thioguanine is a thiopurine, used mainly against leukaemia. The enzyme the gene NUDT15 makes inactivates the
+    active form of the drug inside the cell, so the less active the enzyme is, the more of that form stays and acts.
+    Your two copies of NUDT15 are *1 and *3: one working copy and one non-working copy, which the guideline counts as
+    an intermediate metabolizer. This result raises the risk of the blood counts falling too low on these medicines.
+    The 2025 CPIC guideline's advice for thioguanine covers its use against cancers. The guideline sets the starting
+    dose by this result and by a second gene, TPMT, together. This section shows your TPMT result where this test
+    could read it, at three places in that gene. If your TPMT result is missing or uncertain, it must not be taken as
     ordinary. The guideline then lets the prescriber act on the NUDT15 result alone, a start at 30 to 80 per cent of
     the standard starting dose, with the caution that the missing TPMT result may matter: it says up to 10 to 15 per
     cent of patients have a result that changes the advice in the gene not tested. If your TPMT result is ordinary,

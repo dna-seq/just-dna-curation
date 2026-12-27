@@ -23,7 +23,14 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   spec. `check alleles dog_traits` is unknown from my shell: `CURATION_ASSEMBLIES` is not set there.
 - **The scout has my answer on results left out over a contradiction** (655492722): one more that fits (rs141749679,
   the 2026 Alzheimer meta-analysis, tier against its own printed probability) and a near case (rs527052, coronary).
-- **Open with the reviewer:** its recheck of atomoxetine `*41/*41` (655489365), and the thiopurine recheck above.
+- **The reviewer passed the dosing advice on all 54 rows (655492825) and asked one wording fix, done:** headlines are
+  "<Medicine>, usual / reduced / little or no <gene> activity", and the text says "the less active the enzyme is"
+  with "inactivates" for what each enzyme does. Its focused check of that wording is asked.
+- **Open, mine to decide: brain_ageing rs141749679.** The scout found (655493109) that Supplementary Table 3 of
+  pmid-42237039 gives it P 1.131e-09 in the sensitivity analysis without the allele-count filter; the 6.299e-08 is
+  the main analysis. So the paper does not contradict itself. Read that table and its comment, then either bring the
+  row back on that figure, saying which analysis it is, or correct the verdict reason to say why it stays out.
+- **Open with the reviewer:** its recheck of atomoxetine `*41/*41` (655489365).
 - **Next rows:** metoprolol (pmid-38951961), then CYP2C9 with VKORC1. Compare the seed with CPIC's database by score
   first and send the plan to the model-reviewer.
 - A text read with the browser goes into the cache as `<key>.txt` with a `<key>.source.json` (`via: headless Chromium`),

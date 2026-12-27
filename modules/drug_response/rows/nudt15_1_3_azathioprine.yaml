@@ -39,29 +39,29 @@ contexts:
 - clinical_context: any_use
   recommendation_strength: strong
   state: risk
-  phenotype: NUDT15 clears azathioprine less
+  phenotype: Azathioprine, reduced NUDT15 activity
   conclusion: >-
     Azathioprine is a thiopurine: it damps down the immune system, in autoimmune disease and after a transplant, and
-    the body turns it into mercaptopurine. The enzyme the gene NUDT15 makes clears away the active form of the drug
-    inside the cell, so the less of that enzyme you have, the more of it stays and acts. Your two copies of NUDT15 are
-    *1 and *3: one working copy and one non-working copy, which the guideline counts as an intermediate metabolizer.
-    This result raises the risk of the blood counts falling too low on these medicines. The 2025 CPIC guideline's
-    advice for azathioprine covers conditions that are not cancers. The guideline sets the starting dose by this
-    result and by a second gene, TPMT, together. This section shows your TPMT result where this test could read it, at
-    three places in that gene. If your TPMT result is missing or uncertain, it must not be taken as ordinary. The
-    guideline then lets the prescriber act on the NUDT15 result alone, a start at 30 to 80 per cent of the standard
-    starting dose, with the caution that the missing TPMT result may matter: it says up to 10 to 15 per cent of
-    patients have a result that changes the advice in the gene not tested. If your TPMT result is ordinary, the advice
-    is the same 30 to 80 per cent. If TPMT also has one non-working copy, it is 20 to 50 per cent, because the two
-    effects add up. If TPMT has two non-working copies, that result decides: a medicine of another kind is to be
-    considered instead. These ranges are for a planned starting dose at or above the standard one the guideline names;
-    below it, the guideline says a reduction might not be necessary. The guideline allows at least two to four weeks
-    after each change of dose before judging it. It grades this advice strong, the highest of its three grades, where
-    your TPMT result is ordinary or missing or shows two non-working copies, and moderate, the middle grade, where it
-    shows one non-working copy. The grade shown with this result, strong, is the one for your NUDT15 result taken
-    alone. This test reads one place in NUDT15 and can tell apart two versions of it; others exist that it cannot see.
-    A laboratory can test both genes more fully before a thiopurine is started. Any change to what you take is your
-    prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+    the body turns it into mercaptopurine. The enzyme the gene NUDT15 makes inactivates the active form of the drug
+    inside the cell, so the less active the enzyme is, the more of that form stays and acts. Your two copies of NUDT15
+    are *1 and *3: one working copy and one non-working copy, which the guideline counts as an intermediate
+    metabolizer. This result raises the risk of the blood counts falling too low on these medicines. The 2025 CPIC
+    guideline's advice for azathioprine covers conditions that are not cancers. The guideline sets the starting dose
+    by this result and by a second gene, TPMT, together. This section shows your TPMT result where this test could
+    read it, at three places in that gene. If your TPMT result is missing or uncertain, it must not be taken as
+    ordinary. The guideline then lets the prescriber act on the NUDT15 result alone, a start at 30 to 80 per cent of
+    the standard starting dose, with the caution that the missing TPMT result may matter: it says up to 10 to 15 per
+    cent of patients have a result that changes the advice in the gene not tested. If your TPMT result is ordinary,
+    the advice is the same 30 to 80 per cent. If TPMT also has one non-working copy, it is 20 to 50 per cent, because
+    the two effects add up. If TPMT has two non-working copies, that result decides: a medicine of another kind is to
+    be considered instead. These ranges are for a planned starting dose at or above the standard one the guideline
+    names; below it, the guideline says a reduction might not be necessary. The guideline allows at least two to four
+    weeks after each change of dose before judging it. It grades this advice strong, the highest of its three grades,
+    where your TPMT result is ordinary or missing or shows two non-working copies, and moderate, the middle grade,
+    where it shows one non-working copy. The grade shown with this result, strong, is the one for your NUDT15 result
+    taken alone. This test reads one place in NUDT15 and can tell apart two versions of it; others exist that it
+    cannot see. A laboratory can test both genes more fully before a thiopurine is started. Any change to what you
+    take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-41618934
   quote: q38

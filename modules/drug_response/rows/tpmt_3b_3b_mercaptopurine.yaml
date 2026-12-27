@@ -34,23 +34,23 @@ contexts:
 - clinical_context: any_use
   recommendation_strength: strong
   state: risk
-  phenotype: TPMT breaks down mercaptopurine much less
+  phenotype: Mercaptopurine, little or no TPMT activity
   conclusion: >-
     Mercaptopurine is a thiopurine: it treats leukaemia and some other conditions by slowing cells that divide fast,
-    the blood-forming cells among them. The enzyme the gene TPMT makes disposes of part of the drug, so the less of
-    that enzyme you have, the more of the active form builds up inside your cells. Both your copies of TPMT are *3B, a
-    non-working version, which the guideline counts as a poor metabolizer. This result raises the risk of the blood
-    counts falling dangerously low on these medicines; without a much smaller dose, that can be life-threatening. The
-    2025 CPIC guideline's advice for mercaptopurine covers cancers and other conditions. Two non-working copies of
-    TPMT decide the advice whatever your NUDT15 result shows, and also where that result is missing: for a cancer it
-    advises cutting the daily dose to a tenth and giving it three days a week instead of every day, allowing at least
-    four to six weeks after each change before judging it; for a condition that is not a cancer it advises considering
-    a medicine of another kind altogether. Where NUDT15 has a non-working copy as well, the guideline asks for extreme
-    caution, with a reduction at least as large. It grades this advice strong, the highest of its three grades. This
-    section shows your NUDT15 result where this test could read it, at one place in that gene. This test reads three
-    places in TPMT and can tell apart five versions of it; others exist that it cannot see. A laboratory can test both
-    genes more fully before a thiopurine is started. Any change to what you take is your prescriber's to make; nothing
-    here is a reason to change or stop a medicine on your own.
+    the blood-forming cells among them. The enzyme the gene TPMT makes inactivates part of what the body turns the
+    drug into, so the less active the enzyme is, the more of the active form builds up inside your cells. Both your
+    copies of TPMT are *3B, a non-working version, which the guideline counts as a poor metabolizer. This result
+    raises the risk of the blood counts falling dangerously low on these medicines; without a much smaller dose, that
+    can be life-threatening. The 2025 CPIC guideline's advice for mercaptopurine covers cancers and other conditions.
+    Two non-working copies of TPMT decide the advice whatever your NUDT15 result shows, and also where that result is
+    missing: for a cancer it advises cutting the daily dose to a tenth and giving it three days a week instead of
+    every day, allowing at least four to six weeks after each change before judging it; for a condition that is not a
+    cancer it advises considering a medicine of another kind altogether. Where NUDT15 has a non-working copy as well,
+    the guideline asks for extreme caution, with a reduction at least as large. It grades this advice strong, the
+    highest of its three grades. This section shows your NUDT15 result where this test could read it, at one place in
+    that gene. This test reads three places in TPMT and can tell apart five versions of it; others exist that it
+    cannot see. A laboratory can test both genes more fully before a thiopurine is started. Any change to what you
+    take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-41618934
   quote: q25

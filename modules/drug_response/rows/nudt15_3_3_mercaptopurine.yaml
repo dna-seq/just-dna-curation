@@ -36,13 +36,13 @@ contexts:
 - clinical_context: any_use
   recommendation_strength: strong
   state: risk
-  phenotype: NUDT15 clears mercaptopurine much less
+  phenotype: Mercaptopurine, little or no NUDT15 activity
   conclusion: >-
     Mercaptopurine is a thiopurine: it treats leukaemia and some other conditions by slowing cells that divide fast,
-    the blood-forming cells among them. The enzyme the gene NUDT15 makes clears away the active form of the drug
-    inside the cell, so the less of that enzyme you have, the more of it stays and acts. Both your copies of NUDT15
-    are *3, a non-working version, which the guideline counts as a poor metabolizer. This result raises the risk of
-    the blood counts falling dangerously low on these medicines; without a much smaller dose, that can be
+    the blood-forming cells among them. The enzyme the gene NUDT15 makes inactivates the active form of the drug
+    inside the cell, so the less active the enzyme is, the more of that form stays and acts. Both your copies of
+    NUDT15 are *3, a non-working version, which the guideline counts as a poor metabolizer. This result raises the
+    risk of the blood counts falling dangerously low on these medicines; without a much smaller dose, that can be
     life-threatening. The 2025 CPIC guideline's advice for mercaptopurine covers cancers and other conditions. Two
     non-working copies of NUDT15 decide the advice whatever your TPMT result shows, and also where that result is
     missing: for a cancer it advises cutting the daily dose to a tenth and giving it three days a week instead of
