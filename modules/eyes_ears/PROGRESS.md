@@ -63,8 +63,11 @@ The curator's order of work for this module, and why that order.
 - Research queue, corneal thickness' conditional signals (Supplementary Data 5): six whose random-effects P is not under 5e-8, results differing between ancestry groups (COL5A1 rs3124932, TTC41P rs117789382 and rs117995094, CERS3 rs58671886, ZNF469 rs28687756, COL6A2 rs386819406); two deletions whose letters differ from Ensembl's (rs398052472: TG/T printed, TT/T in Ensembl; rs201319128: TA/T printed, A/- in Ensembl, no European frequency).
 - Held: glaucoma's four X-chromosome loci (rs12846405, rs66819623, rs17146835, rs12013156), until a man's single copy can be shown (men were coded 0 or 2).
 - Held: two glaucoma indels, rs200621439 (study frequency 0.32, Ensembl 0.125: maybe another variant) and rs59101260 (a run of 18 A with 17 recorded lengths, often misread).
-- Held: keratoconus region 33 (20q13.31): Table 1 prints a chromosome 21 rs number for it, Supplementary
-  Data 4 gives 20:55336460 (GRCh37); a row once its rs number and effect are sure. **Tried 2026-12-20 and
+- Held: keratoconus region 33: Table 1 prints the band 20q13.31 beside a chromosome 21 variant (rs76747345, its
+  position, effect and error), Supplementary Data 4 gives 20:55336460 (GRCh37). **Read again 2026-12-27: the band
+  is the odd cell of Table 1, not the rs number** (the printed effect fits rs76747345's own two results pooled;
+  corpus/pmid-33649486.md, the correction). Which place the authors meant is still theirs to say, and the chromosome
+  21 variant did not replicate, so no row either way. **Tried 2026-12-20 and
   it does not resolve**, so the hold is not for want of looking: Ensembl's assembly mapping puts GRCh37
   20:55336460 at GRCh38 20:56761404, where nothing is recorded, and the eleven variants within ten bases
   either way are intronic and either novel-numbered or repeat-length records, none a plausible
