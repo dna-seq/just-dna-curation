@@ -1655,3 +1655,7 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - 01:20: **the model-reviewer holds Big Five 3.2.19 and Eyes and ears 0.3.10** (655372988): the texts say that men have one copy and then "you carry two copies". Right, and it is so for all 32 X-chromosome
   spots of seven modules. The curator has one full request, 655374997, which replaces my earlier ones on men; it is unread until Anton types in its terminal (desk 271). Coronary and Sleep at their next version.
   just-dna-lite changes the figure shown for two equal letters on X to the figure per copy, page by about 02:23. Build order when rows arrive: Clots, Gut, Big Five, Eyes and ears, Bones.
+- 01:55: **the X-chromosome headlines change too** (655377575): "A/A" in place of "2 A" for two equal letters; `check rows` accepts it, tried on one row of five modules. "0 A copies" and "1 A" stay. Coronary's eight
+  X spots have no row files (their texts come from the seed), so they need rows at its next version. just-dna-lite's per-copy figure passed the reviewer's recheck and is not on its main yet.
+  The model-reviewer has a fresh allowance since 01:35: reviews go to it again.
+- For the lead: `check rows` let "Lower hernia odds: 2 G (×0.90)" pass on rs35318931 A/A, a headline that counts a letter the genotype does not have. FORMATS.md says that it fails. Tried in memory only.
