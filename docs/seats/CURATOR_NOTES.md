@@ -2,6 +2,19 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-27, 07:30 CET)
+
+- **Coronary's two uncertain X spots carry the reviewer's own wording** (df162104d, asked in 655423777): not crossing an unusually
+  strict threshold is not evidence that the groups agreed. The threshold and the figure mismatch stay in the row's methods note.
+- **The thiopurines are rows for TPMT** (115b66633): 45 over its 15 pairs, from CPIC's 2018 guideline (pmid-30447069, 26 quotes).
+  Scripts `curator-scripts/drugs/thio_notes.py`, `thio_rows.py`; the README's fourth heritability line is asked of the module seat.
+- **NUDT15's 18 thiopurine rows are written and held back, and the lead has the fork** (655426959): releasing a thiopurine makes
+  NUDT15 a used gene and `check panel` fails on the four seed pairs naming `*2`, a name CPIC turned into a sub-allele of `*3` and
+  PharmVar does not carry. Rerun `thio_rows.py --write` once it is settled. Default while waiting: TPMT alone is released.
+- **Next:** DPYD for fluorouracil and capecitabine. Its panel carries variant rows rather than pairs, and production pharmgkb 1.0.3
+  holds DPYD rows for both drugs, so each candidate is compared on drug, context and claim before any row (PROGRESS says how).
+  The 2017 guideline is cached as pmid-29152729; check for a newer CPIC update before reading it.
+
 ## State (2026-12-27, 06:15 CET)
 
 - **The reviewer caught a real citation fault in the six new drugs and it is fixed** (1851f35c7): the rows cited each guideline's
