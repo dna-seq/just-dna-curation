@@ -53,7 +53,11 @@ So this target is read and reported, and it is never the reason for a verdict th
 
 ## The scores
 
-- Each score's file is the PGS Catalog's harmonised file on GRCh38, fetched once and kept with the run.
+- Each score's file is the PGS Catalog's harmonised file on GRCh37, fetched once and kept with the run. GRCh37 is
+  the assembly the prepared genotype files and the reference panel stand on. (This line first said GRCh38; corrected
+  the same day, before any file was fetched.)
+- A place counts for a score only where the effect allele and the other allele of the score's file are the two
+  alleles the filled data hold there. A place where they are not is left out and counted, never turned.
 - Places a person's file does not hold are filled in from the reference panel by the colour model's own step
   (`scripts/colour_model/fill.py`), over the whole genome, keeping the places of these scores. A filled place counts
   where the estimated accuracy of the filling is 0.3 or more in that person's group of files; below it the place is
