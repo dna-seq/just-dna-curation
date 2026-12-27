@@ -10,10 +10,10 @@ verdict_reason: >-
   Kept from the panel: CPIC's 2020 guideline gives this advice for flurbiprofen and grades it moderate
   (pmid-32189324#q41), as the panel's own diplotypes.csv line does, and CPIC's database, read 2026-12-27, carries the
   same advice and grade at this pair's activity score (db-cpic-2026-12-27#q146). The phenotype is the guideline's own
-  for this score (pmid-32189324#q3; pmid-32189324#q36). The panel reads two sites of the gene and reports *1 where
-  neither is changed, which the guideline warns can hide a rarer version (pmid-32189324#q32). Compared against
-  production just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it names no CYP2C9 row at all, so this
-  answer repeats nothing in production.
+  for this score (pmid-32189324#q3; pmid-32189324#q36). The panel distinguishes *2 and *3 and cannot reliably identify
+  other reduced-function versions, so a *1 call does not prove usual activity; the guideline warns that a limited test
+  can hide a rarer version (pmid-32189324#q32). Compared against production just-dna-seq/pharmgkb 1.0.3 on drug,
+  clinical context and claim: it names no CYP2C9 row at all, so this answer repeats nothing in production.
 tier:
   value: A
   cites:
@@ -39,10 +39,9 @@ contexts:
     Flurbiprofen is an anti-inflammatory painkiller. The enzyme the gene CYP2C9 makes breaks flurbiprofen down. When
     that enzyme does less work, the medicine leaves the body more slowly and reaches a higher level in the blood. The
     markers in your file fit one copy of the common form (*1) and one copy of a version (*3) that is counted as making
-    no working enzyme. This test reads two places in the gene and can detect only the versions *2 and *3. Other less
-    active versions exist. The test does not read them, and a copy that carries one would be reported as the common
-    form. CPIC, the body that writes these prescribing guidelines, gives each version a value and adds the two. This
-    pair scores 1 out of 2, which it calls an intermediate metabolizer with moderately reduced enzyme work. So
+    no working enzyme. This report distinguishes *2 and *3. It cannot reliably identify other reduced-function
+    versions. CPIC, the body that writes these prescribing guidelines, gives each version a value and adds the two.
+    This pair scores 1 out of 2, which it calls an intermediate metabolizer with moderately reduced enzyme work. So
     flurbiprofen is expected to leave the body more slowly and to reach a higher level in the blood, which may make
     side effects more likely. For flurbiprofen there were too few studies to pool, so the advice rests on the single
     studies, each weighed on its own. The 2020 CPIC guideline advises starting at the lowest recommended starting

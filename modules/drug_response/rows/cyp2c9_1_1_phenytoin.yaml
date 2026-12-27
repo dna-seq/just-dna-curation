@@ -13,10 +13,11 @@ verdict_reason: >-
   in both contexts (db-cpic-2026-12-27#q171; db-cpic-2026-12-27#q186), the same in text and grade as the HLA-B
   negative line of the guideline's Table 3 (pmid-32779747#q62); each text states first what CPIC advises a carrier of
   HLA-B*15:02 in its own context (pmid-32779747#q58; pmid-32779747#q60). The phenotype is the guideline's own for this
-  score (pmid-32779747#q9; pmid-32779747#q55). The panel reads two sites of the gene and reports *1 where neither is
-  changed; the guideline says not all versions may be tested and that this affects the dose prediction
-  (pmid-32779747#q6). Compared against production just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it
-  names no CYP2C9 row at all, so this answer repeats nothing in production.
+  score (pmid-32779747#q9; pmid-32779747#q55). The panel distinguishes *2 and *3 and cannot reliably identify other
+  reduced-function versions, so a *1 call does not prove usual activity; the guideline says not all versions may be
+  tested and that this affects the dose prediction (pmid-32779747#q6). Compared against production
+  just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it names no CYP2C9 row at all, so this answer
+  repeats nothing in production.
 tier:
   value: S
   cites:
@@ -54,21 +55,20 @@ contexts:
     of Asian ancestry in their family. It also says a negative HLA-B test does not rule the reaction out. What this
     test does read is CYP2C9, the gene for the enzyme that breaks phenytoin down. When that enzyme does less work, the
     level of phenytoin in the blood is higher, and the guideline says a higher level makes side effects more likely.
-    At the two places this test reads in CYP2C9, the markers in your file show neither of the two less active versions
-    it can detect (*2 and *3). So both copies are reported as the common form (*1). Other less active versions exist.
-    The test does not read them, and a copy that carries one would be reported as the common form. The guideline says
-    versions missed in this way matter most for people of Asian or African ancestry. So this result does not prove
-    that both of your copies work at the usual rate. CPIC counts this pair as a normal metabolizer, so your body is
-    expected to clear phenytoin at the usual rate. For a person who does not carry HLA-B*15:02, or whose HLA-B result
-    is not known, the 2020 CPIC guideline advises no change from the usual way of dosing phenytoin. Later doses are
-    adjusted by the level measured in the blood, by how well the medicine works and by side effects. It grades this
-    advice strong, the highest of its three grades. Some other medicines block this enzyme and can raise the phenytoin
-    level whatever the gene result. The guideline names fluconazole and amiodarone among them, and says a gene result
-    must be read together with a person's other medicines. It also says CYP2C9 does not explain all of the differences
-    between people in how phenytoin is cleared, and that everyone on phenytoin should be monitored in the usual way.
-    For children, CPIC gives the same advice, with monitoring of the level in the blood. It carries that advice over
-    from studies of adults. It calls a gene result only one of several things a prescriber weighs. Any change to what
-    you take is your prescriber's to make; nothing here is a reason to change or stop a seizure medicine on your own.
+    The markers in your file show neither *2 nor *3, so both copies are reported as the common form (*1). This report
+    distinguishes *2 and *3. It cannot reliably identify other reduced-function versions. Finding neither does not
+    prove usual enzyme activity. The guideline says versions missed in this way matter most for people of Asian or
+    African ancestry. CPIC counts this pair as a normal metabolizer, so your body is expected to clear phenytoin at
+    the usual rate. For a person who does not carry HLA-B*15:02, or whose HLA-B result is not known, the 2020 CPIC
+    guideline advises no change from the usual way of dosing phenytoin. Later doses are adjusted by the level measured
+    in the blood, by how well the medicine works and by side effects. It grades this advice strong, the highest of its
+    three grades. Some other medicines block this enzyme and can raise the phenytoin level whatever the gene result.
+    The guideline names fluconazole and amiodarone among them, and says a gene result must be read together with a
+    person's other medicines. It also says CYP2C9 does not explain all of the differences between people in how
+    phenytoin is cleared, and that everyone on phenytoin should be monitored in the usual way. For children, CPIC
+    gives the same advice, with monitoring of the level in the blood. It carries that advice over from studies of
+    adults. It calls a gene result only one of several things a prescriber weighs. Any change to what you take is your
+    prescriber's to make; nothing here is a reason to change or stop a seizure medicine on your own.
 - clinical_context: phenytoin_over_three_months
   recommendation_strength: strong
   state: neutral
@@ -92,25 +92,23 @@ contexts:
     people of European ancestry. The guideline notes that it may occur in other populations not yet studied, and that
     people may not know of Asian ancestry in their family. What this test does read is CYP2C9, the gene for the enzyme
     that breaks phenytoin down. When that enzyme does less work, the level of phenytoin in the blood is higher, and
-    the guideline says a higher level makes side effects more likely. At the two places this test reads in CYP2C9, the
-    markers in your file show neither of the two less active versions it can detect (*2 and *3). So both copies are
-    reported as the common form (*1). Other less active versions exist. The test does not read them, and a copy that
-    carries one would be reported as the common form. The guideline says versions missed in this way matter most for
-    people of Asian or African ancestry. So this result does not prove that both of your copies work at the usual
-    rate. If you already take phenytoin at a settled dose, that dose has been set by the level measured in your blood,
-    by how well the medicine works and by side effects, and those come first. The guideline says a gene result that
-    arrives after months of treatment is less informative for that reason. CPIC counts this pair as a normal
-    metabolizer, so your body is expected to clear phenytoin at the usual rate. For a person who does not carry
-    HLA-B*15:02, or whose HLA-B result is not known, the 2020 CPIC guideline advises no change from the usual way of
-    dosing phenytoin. Later doses are adjusted by the level measured in the blood, by how well the medicine works and
-    by side effects. It grades this advice strong, the highest of its three grades. Some other medicines block this
-    enzyme and can raise the phenytoin level whatever the gene result. The guideline names fluconazole and amiodarone
-    among them, and says a gene result must be read together with a person's other medicines. It also says CYP2C9 does
-    not explain all of the differences between people in how phenytoin is cleared, and that everyone on phenytoin
-    should be monitored in the usual way. For children, CPIC gives the same advice, with monitoring of the level in
-    the blood. It carries that advice over from studies of adults. It calls a gene result only one of several things a
-    prescriber weighs. Any change to what you take is your prescriber's to make; nothing here is a reason to change or
-    stop a seizure medicine on your own.
+    the guideline says a higher level makes side effects more likely. The markers in your file show neither *2 nor *3,
+    so both copies are reported as the common form (*1). This report distinguishes *2 and *3. It cannot reliably
+    identify other reduced-function versions. Finding neither does not prove usual enzyme activity. The guideline says
+    versions missed in this way matter most for people of Asian or African ancestry. If you already take phenytoin at
+    a settled dose, that dose has been set by the level measured in your blood, by how well the medicine works and by
+    side effects, and those come first. The guideline says a gene result that arrives after months of treatment is
+    less informative for that reason. CPIC counts this pair as a normal metabolizer, so your body is expected to clear
+    phenytoin at the usual rate. For a person who does not carry HLA-B*15:02, or whose HLA-B result is not known, the
+    2020 CPIC guideline advises no change from the usual way of dosing phenytoin. Later doses are adjusted by the
+    level measured in the blood, by how well the medicine works and by side effects. It grades this advice strong, the
+    highest of its three grades. Some other medicines block this enzyme and can raise the phenytoin level whatever the
+    gene result. The guideline names fluconazole and amiodarone among them, and says a gene result must be read
+    together with a person's other medicines. It also says CYP2C9 does not explain all of the differences between
+    people in how phenytoin is cleared, and that everyone on phenytoin should be monitored in the usual way. For
+    children, CPIC gives the same advice, with monitoring of the level in the blood. It carries that advice over from
+    studies of adults. It calls a gene result only one of several things a prescriber weighs. Any change to what you
+    take is your prescriber's to make; nothing here is a reason to change or stop a seizure medicine on your own.
 studies:
 - note: pmid-32779747
   quote: q62

@@ -10,10 +10,10 @@ verdict_reason: >-
   Kept from the panel: CPIC's 2020 guideline gives this advice for piroxicam and grades it moderate
   (pmid-32189324#q51), as the panel's own diplotypes.csv line does, and CPIC's database, read 2026-12-27, carries the
   same advice and grade at this pair's activity score (db-cpic-2026-12-27#q163). The phenotype is the guideline's own
-  for this score (pmid-32189324#q3; pmid-32189324#q37). The panel reads two sites of the gene and reports *1 where
-  neither is changed, which the guideline warns can hide a rarer version (pmid-32189324#q32). Compared against
-  production just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it names no CYP2C9 row at all, so this
-  answer repeats nothing in production.
+  for this score (pmid-32189324#q3; pmid-32189324#q37). The panel distinguishes *2 and *3 and cannot reliably identify
+  other reduced-function versions, so a *1 call does not prove usual activity; the guideline warns that a limited test
+  can hide a rarer version (pmid-32189324#q32). Compared against production just-dna-seq/pharmgkb 1.0.3 on drug,
+  clinical context and claim: it names no CYP2C9 row at all, so this answer repeats nothing in production.
 tier:
   value: A
   cites:
@@ -39,32 +39,32 @@ contexts:
     Piroxicam is an anti-inflammatory painkiller. The enzyme the gene CYP2C9 makes breaks piroxicam down. When that
     enzyme does less work, the medicine leaves the body more slowly and reaches a higher level in the blood. The
     markers in your file fit one copy of a version (*2) that works less well than the common one and one copy of a
-    version (*3) that is counted as making no working enzyme. This test reads two places in the gene and can detect
-    only the versions *2 and *3. Other less active versions exist, and the test does not read them. CPIC, the body
-    that writes these prescribing guidelines, gives each version a value and adds the two. This pair scores 0.5 out of
-    2, which it calls a poor metabolizer. So piroxicam is expected to be broken down much more slowly and to stay in
-    the body much longer. The higher level in the blood may make side effects more likely, more severe, or both.
-    Piroxicam normally takes days to leave the body. The guideline says this adds to the possible risk when the enzyme
-    does less work, and that too little is known to adjust its dose step by step. The 2020 CPIC guideline advises
-    choosing another medicine instead of piroxicam: a medicine that CYP2C9 does not break down, or one whose level
-    these gene versions do not change much, or an anti-inflammatory painkiller that CYP2C9 does break down but that
-    leaves the body faster. It gives no reduced dose for this result. It calls this advice moderate, the middle of its
-    three grades. As examples of painkillers not mainly broken down by CYP2C9, the guideline names aspirin, ketorolac,
-    naproxen and sulindac. These medicines are not interchangeable. The guideline says the choice depends on what the
-    treatment is for and on the person's own risks of side effects, so it is one to make with a prescriber or
-    pharmacist. CPIC states the limits of this advice. For most of these painkillers, it graded the evidence that
-    these gene versions raise the level of the medicine in the blood as moderate to high. It graded the evidence that
-    they lead to more side effects as weak in most cases. The advice rests on the reasoning that most side effects of
-    these painkillers grow with the dose, so a higher level is assumed to mean a higher risk. The guideline says there
-    is little evidence so far that choosing a painkiller or its dose by this result improves how patients fare. The
-    guideline says this advice can be applied whatever the length of treatment. For people with an intermediate or
-    poor result, the guideline recommends avoiding these painkillers together with warfarin or a similar blood
-    thinner. It reports a higher risk of major bleeding with that combination than for people with a normal result.
-    Whatever the gene result, the guideline says these painkillers should be avoided by people with poor kidney
-    function or heart failure, and by people at high risk of side effects on the heart, circulation, stomach or gut.
-    It calls the gene result just one of the things a prescriber weighs. The guideline says it may be appropriate to
-    apply this advice to adolescents, and possibly to younger children, with close monitoring. Any change to what you
-    take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+    version (*3) that is counted as making no working enzyme. This report distinguishes *2 and *3. It cannot reliably
+    identify other reduced-function versions. CPIC, the body that writes these prescribing guidelines, gives each
+    version a value and adds the two. This pair scores 0.5 out of 2, which it calls a poor metabolizer. So piroxicam
+    is expected to be broken down much more slowly and to stay in the body much longer. The higher level in the blood
+    may make side effects more likely, more severe, or both. Piroxicam normally takes days to leave the body. The
+    guideline says this adds to the possible risk when the enzyme does less work, and that too little is known to
+    adjust its dose step by step. The 2020 CPIC guideline advises choosing another medicine instead of piroxicam: a
+    medicine that CYP2C9 does not break down, or one whose level these gene versions do not change much, or an
+    anti-inflammatory painkiller that CYP2C9 does break down but that leaves the body faster. It gives no reduced dose
+    for this result. It calls this advice moderate, the middle of its three grades. As examples of painkillers not
+    mainly broken down by CYP2C9, the guideline names aspirin, ketorolac, naproxen and sulindac. These medicines are
+    not interchangeable. The guideline says the choice depends on what the treatment is for and on the person's own
+    risks of side effects, so it is one to make with a prescriber or pharmacist. CPIC states the limits of this
+    advice. For most of these painkillers, it graded the evidence that these gene versions raise the level of the
+    medicine in the blood as moderate to high. It graded the evidence that they lead to more side effects as weak in
+    most cases. The advice rests on the reasoning that most side effects of these painkillers grow with the dose, so a
+    higher level is assumed to mean a higher risk. The guideline says there is little evidence so far that choosing a
+    painkiller or its dose by this result improves how patients fare. The guideline says this advice can be applied
+    whatever the length of treatment. For people with an intermediate or poor result, the guideline recommends
+    avoiding these painkillers together with warfarin or a similar blood thinner. It reports a higher risk of major
+    bleeding with that combination than for people with a normal result. Whatever the gene result, the guideline says
+    these painkillers should be avoided by people with poor kidney function or heart failure, and by people at high
+    risk of side effects on the heart, circulation, stomach or gut. It calls the gene result just one of the things a
+    prescriber weighs. The guideline says it may be appropriate to apply this advice to adolescents, and possibly to
+    younger children, with close monitoring. Any change to what you take is your prescriber's to make; nothing here is
+    a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-32189324
   quote: q51
