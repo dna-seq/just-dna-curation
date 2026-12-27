@@ -138,7 +138,7 @@ studies:
   role: other
   trait: fracture
   population: >-
-    53,184 people in the UK Biobank who had broken a bone and 373,661 who had not, all of White British ancestry
+    53,184 people in the UK Biobank who had broken a bone and 373,611 who had not, all of White British ancestry
   ancestry:
   - EUR
   p_value: '1e-12'

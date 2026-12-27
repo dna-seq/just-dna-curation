@@ -6,7 +6,7 @@ verdict: added
 verdict_reason: >-
   A genome-wide significant variant of Morris 2019 for breaking a bone, Supplementary Table 4 (pmid-30598549#q18):
   the table prints T as the effect allele against C, at frequency 0.9544, odds ratio 0.9119 with an interval of
-  0.8847 to 0.9400 and P 2.48882e-09, in 53,184 fracture cases and 373,661 controls of the UK Biobank. The pair
+  0.8847 to 0.9400 and P 2.48882e-09, in 53,184 fracture cases and 373,611 controls of the UK Biobank. The pair
   reported here comes from the conditional analysis of the FGFRL1 locus, because this is the locus's second signal
   and its p-value in the scan itself, 7.8e-08, does not meet the threshold of 6.6e-09 the authors set for this
   dataset. It is the second signal at the FGFRL1 locus and is reported from the conditional joint analysis, which is
@@ -43,7 +43,7 @@ genotypes:
     one here. A fracture is a broken bone. In this study someone counted as a case either because a hospital
     recorded a fracture or because they said they had broken a bone in the past five years; breaks of the skull,
     face, hands and feet were left out. In a study of 53,184 people in the UK Biobank who had broken a bone and
-    373,661 who had not, all of White British ancestry, each copy of C went with 1.097 times the odds of a fracture
+    373,611 who had not, all of White British ancestry, each copy of C went with 1.097 times the odds of a fracture
     — about 9.7 % higher odds per copy. That is a small difference. You carry none of that version, so nothing is
     added or taken away here. C is the less common version here: T is on about 95.4 % of chromosomes in the study.
     Most people carry two copies of T, as you do. The study gave its figure for T, 0.912 times the odds per copy;
@@ -57,7 +57,7 @@ genotypes:
     At this spot in or beside the FGFRL1 gene you carry one copy of C and one of T. A fracture is a broken bone. In
     this study someone counted as a case either because a hospital recorded a fracture or because they said they had
     broken a bone in the past five years; breaks of the skull, face, hands and feet were left out. In a study of
-    53,184 people in the UK Biobank who had broken a bone and 373,661 who had not, all of White British ancestry,
+    53,184 people in the UK Biobank who had broken a bone and 373,611 who had not, all of White British ancestry,
     each copy of C went with 1.097 times the odds of a fracture — about 9.7 % higher odds per copy. That is a small
     difference. C is the less common version here: T is on about 95.4 % of chromosomes in the study. Most people
     carry two copies of T, so one copy of C is less common. The study gave its figure for T, 0.912 times the odds
@@ -71,7 +71,7 @@ genotypes:
     At this spot in or beside the FGFRL1 gene you carry two copies of C. A fracture is a broken bone. In this study
     someone counted as a case either because a hospital recorded a fracture or because they said they had broken a
     bone in the past five years; breaks of the skull, face, hands and feet were left out. In a study of 53,184
-    people in the UK Biobank who had broken a bone and 373,661 who had not, all of White British ancestry, each copy
+    people in the UK Biobank who had broken a bone and 373,611 who had not, all of White British ancestry, each copy
     of C went with 1.097 times the odds of a fracture — about 9.7 % higher odds per copy. That is a small
     difference. C is the less common version here: T is on about 95.4 % of chromosomes in the study. Most people
     carry two copies of T, so two copies of C are uncommon. The study gave its figure for T, 0.912 times the odds
@@ -88,7 +88,7 @@ studies:
   role: anchor
   trait: fracture
   population: >-
-    53,184 people in the UK Biobank who had broken a bone and 373,661 who had not, all of White British ancestry
+    53,184 people in the UK Biobank who had broken a bone and 373,611 who had not, all of White British ancestry
   ancestry:
   - EUR
   p_value: '2.48882e-09'

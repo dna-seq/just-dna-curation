@@ -6,7 +6,7 @@ verdict: added
 verdict_reason: >-
   A genome-wide significant variant of Morris 2019 for breaking a bone, Supplementary Table 4
   (pmid-30598549#q27): the table prints G as the effect allele against C, at frequency 0.6178, odds ratio 1.0539
-  with an interval of 1.0399 to 1.0681 and P 2.3e-14, in 53,184 fracture cases and 373,661 controls of the UK
+  with an interval of 1.0399 to 1.0681 and P 2.3e-14, in 53,184 fracture cases and 373,611 controls of the UK
   Biobank. The pair reported here comes from the genome-wide scan itself. Tier A: the variant was tested in
   23andMe, a cohort independent of the UK Biobank, where the same allele moved the odds the same way, with an
   odds ratio of 1.0391 and P 8.6e-29 in 367,900 cases and 363,919 controls (pmid-30598549#q27). No weight. Gene:
@@ -55,7 +55,7 @@ genotypes:
     and feet were left out. The two versions at this spot are G and C, which swap places when a laboratory reads the
     other strand of the DNA. That does not matter for your own result: carrying one of each means you carry exactly
     one copy of the version the study measured, whichever letter it wrote for it. In a study of 53,184 people in the
-    UK Biobank who had broken a bone and 373,661 who had not, all of White British ancestry, each copy of G went
+    UK Biobank who had broken a bone and 373,611 who had not, all of White British ancestry, each copy of G went
     with 1.054 times the odds of a fracture — about 5.4 % higher odds per copy. That is a small difference. G is the
     more common version here, on about 61.8 % of chromosomes in the study. Everyone studied was of White British
     ancestry, so the figure may read differently elsewhere. Falls, age, bone strength, what you weigh and what you
@@ -84,7 +84,7 @@ studies:
   role: anchor
   trait: fracture
   population: >-
-    53,184 people in the UK Biobank who had broken a bone and 373,661 who had not, all of White British ancestry
+    53,184 people in the UK Biobank who had broken a bone and 373,611 who had not, all of White British ancestry
   ancestry:
   - EUR
   p_value: '2.3e-14'

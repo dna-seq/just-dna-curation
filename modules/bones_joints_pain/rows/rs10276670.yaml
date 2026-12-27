@@ -6,7 +6,7 @@ verdict: added
 verdict_reason: >-
   A genome-wide significant variant of Morris 2019 for breaking a bone, Supplementary Table 4
   (pmid-30598549#q21): the table prints A as the effect allele against G, at frequency 0.7650, odds ratio 0.9548
-  with an interval of 0.9405 to 0.9693 and P 1.5e-09, in 53,184 fracture cases and 373,661 controls of the UK
+  with an interval of 0.9405 to 0.9693 and P 1.5e-09, in 53,184 fracture cases and 373,611 controls of the UK
   Biobank. The pair reported here comes from the genome-wide scan itself. Tier A: the variant was tested in
   23andMe, a cohort independent of the UK Biobank, where the same allele moved the odds the same way, with an
   odds ratio of 0.9432 and P 8.42e-48 in 367,900 cases and 363,919 controls (pmid-30598549#q21). No weight. Gene:
@@ -35,7 +35,7 @@ genotypes:
     At this spot in or beside the AQP1 gene you carry two copies of A. A fracture is a broken bone. In this study
     someone counted as a case either because a hospital recorded a fracture or because they said they had broken a
     bone in the past five years; breaks of the skull, face, hands and feet were left out. In a study of 53,184
-    people in the UK Biobank who had broken a bone and 373,661 who had not, all of White British ancestry, each copy
+    people in the UK Biobank who had broken a bone and 373,611 who had not, all of White British ancestry, each copy
     of A went with 0.955 times the odds of a fracture — about 4.5 % lower odds per copy. That is a small difference.
     A is the more common version here, on about 76.5 % of chromosomes in the study. Everyone studied was of White
     British ancestry, so the figure may read differently elsewhere. Falls, age, bone strength, what you weigh and
@@ -48,7 +48,7 @@ genotypes:
     At this spot in or beside the AQP1 gene you carry one copy of A and one of G. A fracture is a broken bone. In
     this study someone counted as a case either because a hospital recorded a fracture or because they said they had
     broken a bone in the past five years; breaks of the skull, face, hands and feet were left out. In a study of
-    53,184 people in the UK Biobank who had broken a bone and 373,661 who had not, all of White British ancestry,
+    53,184 people in the UK Biobank who had broken a bone and 373,611 who had not, all of White British ancestry,
     each copy of A went with 0.955 times the odds of a fracture — about 4.5 % lower odds per copy. That is a small
     difference. A is the more common version here, on about 76.5 % of chromosomes in the study. Everyone studied was
     of White British ancestry, so the figure may read differently elsewhere. Falls, age, bone strength, what you
@@ -62,7 +62,7 @@ genotypes:
     measured. A fracture is a broken bone. In this study someone counted as a case either because a hospital
     recorded a fracture or because they said they had broken a bone in the past five years; breaks of the skull,
     face, hands and feet were left out. In a study of 53,184 people in the UK Biobank who had broken a bone and
-    373,661 who had not, all of White British ancestry, each copy of A went with 0.955 times the odds of a fracture
+    373,611 who had not, all of White British ancestry, each copy of A went with 0.955 times the odds of a fracture
     — about 4.5 % lower odds per copy. That is a small difference. You carry none of that version, so nothing is
     added or taken away here. A is the more common version here, on about 76.5 % of chromosomes in the study.
     Everyone studied was of White British ancestry, so the figure may read differently elsewhere. Falls, age, bone
@@ -74,7 +74,7 @@ studies:
   role: anchor
   trait: fracture
   population: >-
-    53,184 people in the UK Biobank who had broken a bone and 373,661 who had not, all of White British ancestry
+    53,184 people in the UK Biobank who had broken a bone and 373,611 who had not, all of White British ancestry
   ancestry:
   - EUR
   p_value: '1.5e-09'
