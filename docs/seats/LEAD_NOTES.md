@@ -95,6 +95,21 @@ Three things for whoever builds the next rung (RM47):
 
 ## Where it stands, 2026-12-27 16:20 CET by the machine's clock — start here (the sections below are older)
 
+**Added 2026-12-27 at 23:55 CET by the machine's clock, after a clear: read this block first, then the next.**
+- **Production serves format 0.15.0 since tonight** (read 23:40 CET, the polygon too), so both registries refuse our
+  0.14 libraries and the pins move now. Branch `lead/format-015` (worktree `.worktrees/lead-ins`) has main merged and
+  enricher at 0.15.1; **its suite is array job 7056803** (`f015-7056803-*.out` in the suite's run folder). The earlier
+  run's fourteen failures were all one malformed note heading, fixed by the curator at 21:33 CET; none was the libraries'.
+  When it passes: changelog line, plugin pin to v0.48.67 in `.claude/settings.json`, fast-forward main, refresh the
+  marketplace clone and read what it holds, then ask the module seat for `uv sync` in the shared clone (dry run first)
+  and its plugin reload. Said to both seats in 655595112.
+- **Medicines 0.3.1 is not released** (the module seat, 655593060): no result for TPMT, NUDT15 or CYP2D6 on the seven
+  cohort genomes. NUDT15's two reference letters are the curator's; the rest waits on just-dna-lite.
+- **The phenytoin hold:** the fix is out as enricher 0.15.1; the roadmap item says what still holds. Phenytoin stays in
+  `waiting_drugs` until the twelve seed lines are drafted again and read against the guideline.
+- The shared clone's `main` is one commit ahead and three behind `origin/main` (the module seat's f37e1cdae, unpushed
+  when read at 23:30 CET). Not touched by me.
+
 **Added 2026-12-27 at 23:30 CET by the machine's clock: read this block first.**
 - **Anton's order tonight: a cat module, and the dog module far wider than ten places** (655579118, 655580416; my
   answer 655593623, the seats' orders 655593651). `modules/cat_traits` exists with its requirements; the curator
