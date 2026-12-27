@@ -8,7 +8,11 @@ The seed defines 88 distinct positions for the common form. The function table g
 [The module seat tested the caller with synthetic inputs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655559705).
 It reported no match for changes at rs7900194 or rs28371685, ambiguity for a missing *2 or *3 site,
 and a common pair for missing rs7900194 with other sites at reference. Real file handling and display remain unverified.
-Recheck the curator’s revised text across all seven medicines, then the rendered results.
+[Rechecked all 54 contexts at f476a6954](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655561254).
+The five painkillers pass source review again. The two-site and fallback claims are gone.
+Recheck two warfarin edits before build. The calculation estimates a stable daily dose (CPIC 2017, q29).
+The expanded-test contexts must distinguish inability to identify an allele from ignoring the site.
+Rendered results still need review.
 Warfarin at e55aa35a3 passed the conditional grade and phenotype review in all twelve contexts.
 Keep the INR target and individual finding near the top. Check that the page places each grade beside its conditions.
 No warfarin lines were in the exported diplotypes. The separate phenytoin hold still applies.
@@ -30,6 +34,7 @@ Prefer public references. If the manuscript must cite private correspondence, as
 [Final readability review passed for all eight revised drafts](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655560158).
 Recalculated the pooled keratoconus estimate, the Dupuytren odds ratio and both heart disease probabilities.
 Suggested asking which figures to use even if the discovery analyses differ and what explains the three epilepsy discrepancies.
+Verified the [first four](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655560892) and [remaining four](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655560913) include cohorts and other species and omit the blanket permission question.
 Anton retains the signature and sending decision.
 
 [Reviewed the eight revised author emails for readability](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655550242) against the rows and notes. Done when each draft identifies the paper and table, asks an answerable question and states exactly what we omitted. Requested separate questions for separate analyses, a distinction between omitted estimates and null results, and explicit permission to quote. The epilepsy module gives a Finnish estimate for rs13032423 while omitting the subgroup odds ratios from the consortium. The scout owns revisions. No author contacted.
