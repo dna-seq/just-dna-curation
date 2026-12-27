@@ -1662,3 +1662,5 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - 02:15: **do not build from 0e3462f91 alone.** It fixes the headlines of the 24 X rows and gives Gut and Bones the sentence for men, but every same-letter text still says "you carry two copies", and Clots'
   ancestry codes stand. One held wake was approved in the curator's terminal at 01:50, so it saw 655379402 only; 655363752 and 655374997 are pointed to again in 655383944. Before building, run a search
   for "you carry two copies" over the X rows: it must find none.
+- 04:00: the curator is at work on Coronary's X rows; nothing is ready to build. The kit's v0.8.21 is held until 20:11 like v0.8.20. Scripts of this night (`d5.py`, `anc2.py`, `xrows.py`, `checks_five.sh`) are kept
+  beside `page_check.sh`. This session resets here, its handoff given to the seat.
