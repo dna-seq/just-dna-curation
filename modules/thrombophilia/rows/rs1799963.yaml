@@ -41,7 +41,7 @@ genotypes:
     pregnancy or starting oestrogen-containing medicine. United States contraception guidance of 2024 rates the
     combined pill, patch and ring, which hold oestrogen, as an unacceptable risk with an inherited clotting change
     like this one; the copper or hormonal coil, the implant and the progestogen-only pill remain open, and the
-    injection is rated less safe. Not a diagnosis.
+    injection is usually not recommended. Not a diagnosis.
 - genotype: A/A
   state: risk
   effect_size: 6.74
@@ -55,7 +55,7 @@ genotypes:
     pregnancy or starting oestrogen-containing medicine.
     United States contraception guidance of 2024 rates the combined pill, patch and ring, which hold oestrogen, as
     an unacceptable risk with an inherited clotting change like this one; the copper or hormonal coil, the implant
-    and the progestogen-only pill remain open, and the injection is rated less safe. Not a diagnosis.'
+    and the progestogen-only pill remain open, and the injection is usually not recommended. Not a diagnosis.'
 studies:
 - note: pmid-23900608
   quote: q2
@@ -120,12 +120,6 @@ studies:
   role: other
   population: >-
     United States Medical Eligibility Criteria for Contraceptive Use, 2024
-  ancestry:
-  - AFR
-  - AMR
-  - EAS
-  - EUR
-  - SAS
   study_design: clinical_guideline
   analysis_note: "the thrombophilia row of the summary table"
   statistical_test: >-
@@ -136,12 +130,6 @@ studies:
   role: other
   population: >-
     United States Medical Eligibility Criteria for Contraceptive Use, 2024
-  ancestry:
-  - AFR
-  - AMR
-  - EAS
-  - EUR
-  - SAS
   study_design: clinical_guideline
   analysis_note: "the order of the methods in that table"
   statistical_test: >-
@@ -152,12 +140,6 @@ studies:
   role: other
   population: >-
     United States Medical Eligibility Criteria for Contraceptive Use, 2024
-  ancestry:
-  - AFR
-  - AMR
-  - EAS
-  - EUR
-  - SAS
   study_design: clinical_guideline
   analysis_note: "what category 4 means"
   statistical_test: >-
@@ -168,12 +150,6 @@ studies:
   role: other
   population: >-
     United States Medical Eligibility Criteria for Contraceptive Use, 2024
-  ancestry:
-  - AFR
-  - AMR
-  - EAS
-  - EUR
-  - SAS
   study_design: clinical_guideline
   analysis_note: "what combined methods are"
   statistical_test: >-

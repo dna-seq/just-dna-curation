@@ -1,5 +1,10 @@
 ## 2026-12-27
 
+- **thrombophilia: the reviewer's four holds are fixed.** Its five X-chromosome spots say for two equal letters what the file shows and
+  what it means with two X chromosomes and with one, and nothing after that counts two copies; the contraception guidance entries
+  of rs6025 and rs1799963 carry no ancestry, which the guidance does not state; rs3002416's replication is given for the C version
+  (about 1.08) rather than the T version's 0.93; and the injection is "usually not recommended", which is what category 3 means.
+
 - **coronary's eight spots on the X chromosome are rows** (Tcheandjieu 2022, Supplementary Tables 2 and 3): their texts tell men
   about their one copy and give the odds per copy in place of the seed's "slightly lower"; tier B, as seeded.
 - **Every curated result on the X chromosome counts copies a man can have**: the 24 rows in six modules write two equal letters
