@@ -23,6 +23,10 @@ Hold export if the distinction cannot be preserved. No release clearance.
 
 ## 27 December · Author outreach
 
+[Revised the proposed closing after Anton’s feedback](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655560768).
+Describe individual and cohort use across species. Omit the blanket request to quote replies.
+Prefer public references. If the manuscript must cite private correspondence, ask that author to confirm the exact statement and permit its use.
+
 [Final readability review passed for all eight revised drafts](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655560158).
 Recalculated the pooled keratoconus estimate, the Dupuytren odds ratio and both heart disease probabilities.
 Suggested asking which figures to use even if the discovery analyses differ and what explains the three epilepsy discrepancies.
