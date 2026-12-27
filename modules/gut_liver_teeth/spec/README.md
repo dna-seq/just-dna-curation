@@ -48,7 +48,7 @@ Each entry says what the trait is, what the study measured, and the main limit. 
   used UK Biobank and groups in Finland, Estonia and Denmark. A doctor assesses a hernia.
 - **Stool frequency:** how many times a day a person opens their bowels, as they reported it themselves. Each spot shifts this
   by a tiny fraction; diet, fluids and medicines matter far more.
-- **Irritable bowel syndrome (IBS):** a long-lasting bowel complaint, belly pain with diarrhoea, constipation or both, with no
+- **Irritable bowel syndrome:** IBS for short, a long-lasting bowel complaint, belly pain with diarrhoea, constipation or both, with no
   visible damage. The study compared 53,400 people with IBS, by symptom questionnaire, their own report of a diagnosis or
   health records, with 433,201 without.
   Its causes are not well understood, and twin studies disagree on how much genes matter.
@@ -182,6 +182,7 @@ the exception: much of its inherited part sits at the one gene this module reads
 - **Six hernia results at spots on the X chromosome no longer count copies wrongly for men.** Two equal letters in a person's file mean two copies with two X chromosomes and one copy with
   one X, as most men have. Earlier versions told everyone "two copies". The spots are
   rs35318931, rs56976399, rs5905042, rs5934505, rs6608476 and rs7890102.
+- **The section on irritable bowel syndrome now opens with what the condition is.** The report left that text out.
 - No spot, figure or direction of a result changed.
 
 Version 0.3.13 was a test build and was never released.
