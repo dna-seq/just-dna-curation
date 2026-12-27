@@ -9,11 +9,11 @@ the just-dna-seq paper (Anton, 2026-12-27; D47).
 | What | How many |
 |---|---|
 | Papers | 22 |
-| Entries | 32 |
+| Entries | 33 |
 | Checked a second time against the paper | 19 |
-| Candidates, waiting for that second check or for the authors' explanation | 10 |
+| Candidates, waiting for that second check or for the authors' explanation | 11 |
 | Withdrawn, no mistake shown | 3 |
-| Change a result: checked, and candidates | 6, and 8 |
+| Change a result: checked, and candidates | 6, and 9 |
 | Sent | 0 |
 | Confirmed by the authors | 0 |
 
@@ -65,6 +65,7 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 | 29 | [Rayat 2022](https://pubmed.ncbi.nlm.nih.gov/35768776/) | The two versions of rs17465637 may be swapped | would change a result | candidate |
 | 30 | [Hill 2020](https://pubmed.ncbi.nlm.nih.gov/30867560/) | The two letter columns may be exchanged | would change a result | candidate |
 | 31 | [Epilepsy consortium (ILAE) 2023](https://pubmed.ncbi.nlm.nih.gov/37653029/) | The printed frequency of one epilepsy variant is far from reference data | would change a result | candidate |
+| 33 | [Tcheandjieu 2022](https://pubmed.ncbi.nlm.nih.gov/35915156/) | The odds ratio and the logarithm do not match at three variants | would change a result | candidate |
 | 19 | [Riesmeijer 2024](https://pubmed.ncbi.nlm.nih.gov/38172110/) | Two variants carry a letter from the opposite strand | minor | withdrawn |
 | 25 | [Patel 2022](https://pubmed.ncbi.nlm.nih.gov/36043126/) | The number of patients may be counted two ways | minor | withdrawn |
 | 32 | [Aragam 2022](https://pubmed.ncbi.nlm.nih.gov/36474045/) | Reference panels disagree on how common one heart disease variant is | minor | withdrawn |
@@ -140,7 +141,7 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Where:** Table 1, region 33
 - **Printed:** Band 20q13.31 beside chromosome 21, position 25357226, rs76747345
 - **Probably should say:** Probably a band on chromosome 21; the paper's own text says 21q2.
-- **How we know:** Ensembl places the variant on chromosome 21. The printed effect, −0.545 with error 0.080, is close to what this variant's own two results give together (−0.556 with 0.080). Supplementary Data 4 lists another place, 20:55336460, so the authors must say which was meant.
+- **How we know:** Ensembl places the variant on chromosome 21. The printed effect, −0.545 with error 0.080, is what this variant's own three results give together (−0.543 with 0.080: the discovery stage, the European replication and the South Asian group). The text also places it at chr21q2. Supplementary Data 4 lists another place, 20:55336460, so the authors must say which was meant.
 - **Our results it touches:** none: we wrote no row because of this
 - **Class:** changes a result
 - **Second check:** the model-reviewer, 2026-12-27 (the mismatch, not our explanation)
@@ -224,7 +225,7 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Where:** Table 1, results and discussion, rs11224340
 - **Printed:** ARHGAP4, "46 kb away"
 - **Probably should say:** Most likely ARHGAP42
-- **How we know:** Ensembl places ARHGAP4 on chromosome X and the variant on chromosome 11. ARHGAP42 starts about 49 kb from the variant.
+- **How we know:** Ensembl places ARHGAP4 on chromosome X and the variant on chromosome 11. ARHGAP42 starts about 49 kb from the variant. The blood pressure study that the paper cites for the gene (Kato 2015, PMID 26390057) names ARHGAP42.
 - **Our results it touches:** rs11224340 in Clots (thrombophilia)
 - **Class:** changes a result
 - **Second check:** the model-reviewer, 2026-12-27 (the gene and chromosome as printed; that ARHGAP42 was meant is our reading)
@@ -446,6 +447,18 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Our results it touches:** none: we wrote no row, because it was unclear which version the result counts
 - **Class:** would change a result
 - **Second check:** the model-reviewer, 2026-12-27, confirms what is printed; the explanation is open
+- **State:** candidate
+
+### 33. The odds ratio and the logarithm do not match at three variants
+
+- **Paper:** Tcheandjieu 2022, Nature Medicine, PMID 35915156, DOI 10.1038/s41591-022-01891-3
+- **Where:** Supplementary Table 2, rs1867073, rs1223583 and rs7177107
+- **Printed:** Odds ratios 0.97, 1.02 and 1.03 beside logarithms of 0.0239, 0.0392 and 0.0561
+- **Probably should say:** Unknown. The authors must say which column is right.
+- **How we know:** The logarithms give odds ratios of about 1.02, 1.04 and 1.06. At rs1867073 the two columns point in opposite directions.
+- **Our results it touches:** rs7177107 in Coronary, carried from the older version of the module
+- **Class:** would change a result
+- **Second check:** not yet
 - **State:** candidate
 
 ## Withdrawn: looked at, and no mistake shown
