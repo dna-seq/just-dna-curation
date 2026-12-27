@@ -714,7 +714,10 @@ look more credible."
 result (which result is reported, its direction, its size or how it is read) qualifies for a letter to the authors.
 One that leaves all of those unchanged (a count, a label, a misspelled name) stays in the list and in the paper's
 supplement, and no letter is written for it. Where the effect of an entry is unclear, no letter goes until it is
-checked. The model-reviewer checks each class against the rows; the scout applies the split to the list and the
+checked. A finding that we left out of a module because the paper contradicts itself counts as changing a result
+and goes into the letter, since the authors' answer is what lets us put it in (Anton, the same hour: "if we omitted
+some findings because of conflicts they should be included in correspondence, as with clarification from authors we
+can fix stuff"). The model-reviewer checks each class against the rows; the scout applies the split to the list and the
 drafts. A letter says that the tool was developed with support from [ROGEN](https://rogen.umfcd.ro/), which is the
 wording of the manuscript's funding statement. D47's rule stands: nothing is sent without Anton's word.
 
