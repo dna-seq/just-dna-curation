@@ -185,3 +185,24 @@ venlafaxine (pmid-37032427, in the corpus), nortriptyline and desipramine (pmid-
 - **The tamoxifen section is named by its scope** (the model-reviewer, 655478675): "Tamoxifen after surgery for early
   oestrogen-sensitive breast cancer", so the use the guideline covers stands above the comparison. The README's
   heritability line takes this name, not the earlier "Tamoxifen: how well your body switches it on".
+
+## CYP2D6: nortriptyline and desipramine (2026-12-27)
+
+- **42 rows over the panel's 21 pairs**, from CPIC's 2016 tricyclic guideline (corpus/pmid-27997040.md, 20 quotes, full
+  text) and CPIC's database (corpus/db-cpic-2026-12-27.md). Scripts `curator-scripts/drugs2d6/tca_notes.py`,
+  `tca_rows.py`. Plan sent to the model-reviewer before the rows (655479490).
+- **Every text opens with the scope**: the guideline's table applies where the drug is started at the higher doses used
+  for conditions such as depression (its footnote b, quoted). The section is named "Nortriptyline and desipramine at
+  the doses used for depression".
+- **The 2016 paper used the older scoring**, in which a score of 1.0 and a pair of two reduced versions were normal
+  metabolizers. Phenotypes here follow today's scoring, as the panel's do, and the grade follows CPIC's database by
+  score. For nortriptyline at 1.0 (`*1/*4`, `*1/*6`, `*2/*4`, `*2/*6`) that is optional where the frozen seed says
+  moderate; the text says the pair was counted as normal in 2016. Desipramine's lines agree with the seed: optional for
+  every reduced result, because the advice is carried over from amitriptyline and nortriptyline.
+- An ordinary result's text says extra working copies, which the test cannot see, would clear the drug faster, and
+  that the guideline then prefers another medicine.
+- `check rows` fails on the README alone until the module seat adds the heritability line for the new section.
+
+Next for this gene: paroxetine and venlafaxine (pmid-37032427), atomoxetine (pmid-30801677, two populations),
+metoprolol (pmid-38951961).
+

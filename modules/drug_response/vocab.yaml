@@ -41,6 +41,10 @@ groups:
     method: clinical-guideline
     category: "Tamoxifen after surgery for early oestrogen-sensitive breast cancer"
     source: "the CPIC guideline for CYP2D6 and tamoxifen therapy, 2018 (pmid-29385237)"
+  tricyclic_cpic:
+    method: clinical-guideline
+    category: "Nortriptyline and desipramine at the doses used for depression"
+    source: "the CPIC guideline for CYP2D6 and CYP2C19 and tricyclic antidepressants, 2016 update (pmid-27997040)"
 
 directions: [higher, lower, unknown]
 orientation: "the allele pair written as the panel's own diplotypes.csv writes it, which orders the two as text and
@@ -49,7 +53,7 @@ orientation: "the allele pair written as the panel's own diplotypes.csv writes i
 weight_scales:
   none:
     compute: none
-    groups: [clopidogrel_cpic, acid_blocker_cpic, citalopram_cpic, thiopurine_cpic, opioid_cpic, tamoxifen_cpic]
+    groups: [clopidogrel_cpic, acid_blocker_cpic, citalopram_cpic, thiopurine_cpic, opioid_cpic, tamoxifen_cpic, tricyclic_cpic]
 
 significance:
   significant: 5.0e-8
@@ -97,7 +101,7 @@ recommendation_strengths: [strong, moderate, optional, none]
 # 653155453). A curated row for a drug not named here is refused, so nothing is dropped in silence.
 # Each later gene adds one line here rather than a re-seed. REQUIREMENTS decision 1 sets the first
 # release at clopidogrel and CYP2C19 alone.
-release_drugs: [mercaptopurine, azathioprine, thioguanine, clopidogrel, omeprazole, lansoprazole, pantoprazole, dexlansoprazole, citalopram, escitalopram, codeine, tramadol, hydrocodone, tamoxifen]
+release_drugs: [mercaptopurine, azathioprine, thioguanine, clopidogrel, omeprazole, lansoprazole, pantoprazole, dexlansoprazole, citalopram, escitalopram, codeine, tramadol, hydrocodone, tamoxifen, nortriptyline, desipramine]
 
 heritability:
 heritability_unknown:
@@ -117,5 +121,8 @@ heritability_unknown:
     carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
     which is what a heritability figure measures."
   tamoxifen_cpic: "a share for a population does not apply here. This section reads the two gene versions you
+    carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
+    which is what a heritability figure measures."
+  tricyclic_cpic: "a share for a population does not apply here. This section reads the two gene versions you
     carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
     which is what a heritability figure measures."

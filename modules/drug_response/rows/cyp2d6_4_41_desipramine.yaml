@@ -1,0 +1,141 @@
+diplotype:
+  gene: CYP2D6
+  haplotype_a: '*4'
+  haplotype_b: '*41'
+gene: CYP2D6
+drug: desipramine
+group: tricyclic_cpic
+verdict: kept
+verdict_reason: >-
+  CPIC's 2016 tricyclic guideline gives this advice for a intermediate metabolizer (pmid-27997040#q16), and CPIC's
+  database, which keys the advice on the activity score under today's values, grades it optional for desipramine at
+  this pair's score (db-cpic-2026-12-27#q24). The panel's own diplotypes.csv line carries the same grade. The grade is
+  optional because the guideline carries the advice over from amitriptyline and nortriptyline (pmid-27997040#q19). The
+  phenotype follows the current scoring (pmid-33387367#q14). The guideline's table applies only where the drug is
+  started at the higher doses used for conditions such as depression (pmid-27997040#q18), and the text opens with that
+  limit; the context key stays the panel's general one, because the vocabulary allows one key per exported context.
+  The panel cannot count the gene's copies, which the guideline says many laboratories report (pmid-27997040#q3).
+  Compared against production just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it names no CYP2D6 row
+  at all, so this answer repeats nothing in production.
+tier:
+  value: A
+  cites:
+  - pmid-27997040#q16
+  - db-cpic-2026-12-27#q24
+flags:
+- token: limited_panel
+  cites:
+  - pmid-27997040#q3
+phenotype_call:
+  phenotype: Intermediate Metabolizer
+  cites:
+  - pmid-33387367#q14
+  - db-cpic-2026-12-27#q3
+  - db-cpic-2026-12-27#q6
+contexts:
+- clinical_context: any_use
+  recommendation_strength: optional
+  state: risk
+  phenotype: Desipramine may cause more side effects
+  conclusion: >-
+    This advice applies where desipramine is started at the higher doses used for conditions such as depression. For
+    the lower doses used for conditions such as nerve pain the guideline gives separate advice, which this text does
+    not cover. Desipramine is one of the older antidepressants called tricyclics, a group of medicines used for
+    depression, nerve pain and to prevent migraine. The enzyme the gene CYP2D6 makes breaks it down into less active
+    forms, so how much work the enzyme does sets how much of the drug stays in the blood. The markers in your file fit
+    these two versions: a version (*4) that makes no working enzyme, and a version (*41) that works less well than the
+    common one. This test cannot count gene copies or detect all rearranged versions of the gene. So this reading
+    should be confirmed by a test that counts the gene's copies before anyone acts on it. CPIC, the body that writes
+    these prescribing guidelines, counts this pair as an intermediate metabolizer: the enzyme does less work than
+    usual. So desipramine is expected to be cleared more slowly and to reach a higher level in the blood than the same
+    dose gives most people, which makes side effects more likely. The 2016 CPIC guideline suggests the prescriber
+    consider a starting dose a quarter lower than the recommended one, then adjust it by how you respond, with blood
+    tests of the drug level to guide the dose. It calls this advice optional, the lowest of its three grades, because
+    it is carried over from studies of two related medicines, amitriptyline and nortriptyline; fewer studies looked at
+    desipramine itself. What the guideline counts as well shown is the link between this gene and the level of the
+    drug in the blood; it says the link with how well treatment goes is less well shown. A result like this is most
+    useful when the medicine is being started: after months on it the dose has often been adjusted already. Some other
+    medicines block this enzyme strongly; the guideline notes a suggestion to treat a person taking one of those as a
+    poor metabolizer whatever their genes say. Any change to what you take is your prescriber's to make; nothing here
+    is a reason to change or stop a medicine on your own.
+studies:
+- note: pmid-27997040
+  quote: q16
+  role: anchor
+  population: >-
+    People given a tricyclic antidepressant in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 2, 2016"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for tricyclic antidepressants, as it stood in 2016
+  curator: claude-fable-5-2
+- note: pmid-33387367
+  quote: q14
+  role: other
+  population: >-
+    People whose pair of CYP2D6 versions gives this activity score
+  study_design: clinical_guideline
+  analysis_note: "CPIC's assignment of a phenotype to each activity score, Table 1 of its 2021 opioid guideline"
+  statistical_test: >-
+    The guideline body's current assignment of a phenotype to an activity score
+  curator: claude-fable-5-2
+- note: pmid-27997040
+  quote: q3
+  role: other
+  population: >-
+    People tested for CYP2D6 versions
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that laboratories report the gene's copy number, 2016"
+  statistical_test: >-
+    The prescribing guideline's statement on missing and extra copies of this gene, 2016
+  curator: claude-fable-5-2
+- note: pmid-27997040
+  quote: q18
+  role: other
+  population: >-
+    People started on a tricyclic at the higher doses used for conditions such as depression
+  study_design: clinical_guideline
+  analysis_note: "CPIC's footnote on the doses its table covers, Table 2, 2016"
+  statistical_test: >-
+    The prescribing guideline's statement of its scope, 2016
+  curator: claude-fable-5-2
+- note: pmid-27997040
+  quote: q4
+  role: other
+  population: >-
+    People given a tricyclic antidepressant in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's summary of what is better and less well shown, 2016"
+  statistical_test: >-
+    The prescribing guideline's summary of the evidence, 2016
+  curator: claude-fable-5-2
+- note: pmid-27997040
+  quote: q12
+  role: other
+  population: >-
+    People tested before or after starting a tricyclic
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on when a result is most useful, 2016"
+  statistical_test: >-
+    The prescribing guideline's caveat on the timing of a test, 2016
+  curator: claude-fable-5-2
+- note: pmid-27997040
+  quote: q11
+  role: other
+  population: >-
+    People taking a medicine that strongly blocks CYP2D6
+  study_design: clinical_guideline
+  analysis_note: "CPIC's note on medicines that block the enzyme, 2016"
+  statistical_test: >-
+    The prescribing guideline's note on other medicines, 2016
+  curator: claude-fable-5-2
+- note: pmid-27997040
+  quote: q19
+  role: other
+  population: >-
+    People given a tricyclic other than amitriptyline or nortriptyline
+  study_design: clinical_guideline
+  analysis_note: "CPIC's footnote on the other tricyclics, Table 2, 2016"
+  statistical_test: >-
+    The prescribing guideline's reasoning for its grade for the other tricyclics, 2016
+  curator: claude-fable-5-2
