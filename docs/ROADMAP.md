@@ -5,7 +5,7 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 `blocked: desk #N`).
 
 ## RM55 — No phenytoin or fosphenytoin row is released until the compiler counts HLA genes (hold, 2026-12-27)
-**State:** after just-dna-compiler 0.15.1 is installed here
+**State:** parked, until v0.15.1 (just-dna-compiler's, installed here)
 **Owner:** lead
 **ETA:** none: it waits on the compiler team's release
 
@@ -278,7 +278,7 @@ and Collies expected to carry our changes, is in `#agent-chat > public genomes o
 those dogs carry is expected from their breed and unread until the calls come back.
 
 ## RM38 — The colour model after its one read: what is carried into the module, and what is not claimed
-**State:** waits until Anton has seen the result (told to him 2026-12-27 with the default below); then unattended
+**State:** unattended (the result was told to Anton on 2026-12-27 with the default below, which stands)
 **Owner:** lead
 **ETA:** the model's terms written two working days after the default stands
 
