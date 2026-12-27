@@ -2,6 +2,20 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-27, 05:30 CET)
+
+- **The module seat's last corrections are all in (655401852), seven commits, one per module**: Clots c1a387eef (X texts,
+  no ancestry on the contraception guidance, rs3002416 for C about 1.08, injection "usually not recommended"), Gut eb20a6ff9,
+  Big Five fdb3924be, Eyes and ears 48ab1685d, Coronary ba2789bbd, Bones b84753a30, Sleep 356f9412f. An X spot with two equal
+  letters now says "your file shows T and T" and then what that means with two X chromosomes or one; nothing after counts two
+  copies. Script `curator-scripts/drugs/xfix.py`. Heterozygous X texts keep the older sentence for men.
+- **drug_response: six more drugs are rows** (b32075f5e): four acid blockers and citalopram/escitalopram, 126 rows over all 21
+  CYP2C19 pairs (scripts `curator-scripts/drugs/notes.py`, `rows.py`). **Export refuses until the module seat adds two
+  heritability lines to the README** (sent 655403952). Cohort count told to Anton (655404088): 1 of 7 two non-working copies,
+  4 one, 2 one faster copy; the cohort files lack rs28399504 and rs3758581, so it is a first look.
+- **Next for Anton's request:** DPYD (fluorouracil, capecitabine) and TPMT with NUDT15 (thiopurines), each compared first with
+  pharmgkb 1.0.3's rows on the same drug and gene; then the scout's open items (APOE before lecanemab, MYOC relatives, MITF E318K).
+
 ## State (2026-12-26, 03:30 CET)
 
 - **Nothing of mine is half done; the five items open at 01:40 are written, pushed and answered.** Bones, joints and pain's hold
