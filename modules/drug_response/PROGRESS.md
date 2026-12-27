@@ -329,6 +329,32 @@ Next for CYP2D6: metoprolol (pmid-38951961).
 - CPIC's record names PMID 32189324 for the anti-inflammatory medicines and 25099164 and 32779747 for phenytoin;
   none is read or title-checked yet.
 
+## CYP2C9 anti-inflammatory medicines: plan approved, source read (2026-12-27)
+
+- **Plan** sent in 655501129 and approved by the model-reviewer in 655501304: the five medicines of the panel
+  (celecoxib, flurbiprofen, ibuprofen, meloxicam, piroxicam), six pairs each, one context, 30 rows. Lornoxicam and
+  tenoxicam are deferred.
+- **Source:** CPIC's 2020 guideline, corpus/pmid-32189324.md, full text read whole, 51 quotes; its supplement is not
+  read. CPIC's database agrees with its Tables 2 to 4 at every score (read 2026-12-27; not yet a reading in the
+  `db-` note). The rows cite the score's own line.
+- **The reviewer's rules for the texts:** four headline levels (usual, mildly reduced at 1.5, reduced at 1, little or
+  no at 0.5 and 0); the test described as limited to the versions it can detect; ibuprofen names use without a
+  prescription, and for a reduced start or another medicine asks the reader to check with a pharmacist or prescriber
+  before taking it, with no milligrams, no tablet splitting and no instruction to raise the dose themselves; CYP2C8
+  is a possibility, never a measured result; the lowest effective dose for the shortest suitable time stays in view;
+  where CPIC asks for monitoring, blood pressure and kidney function are named; the wait before an increase is the
+  medicine's own and holds only if treatment continues (poor result: at least eight days for celecoxib, five for
+  ibuprofen and flurbiprofen; a score of 1 on meloxicam: at least seven), never a minimum course.
+- **Owed to the reviewer:** examples spanning those cases and the piroxicam alternative; CPIC's current record
+  checked before export.
+- **Ten `*1` lines of CYP2C9 have neither an rs number nor a reference letter**, the gap that stopped TPMT and
+  NUDT15. They cannot go into `panel_additions/fills/haplotypes.csv` yet: `curate export` refuses a fill for a gene
+  that no medicine of `release_drugs` uses ("fills no line of haplotypes.csv", tried 2026-12-27). When a CYP2C9
+  medicine is released, add them with a section in SOURCES.md. CPIC's `*1` record (allele definition 777668,
+  version 190) holds, on chromosome 10: 94938719 T, 94938788 C, 94942018 T, 94942226 G, 94947907 A, 94949129 A,
+  94949163 T (a one-letter deletion, `g.94949163del`), 94972123 C, 94972183 A, 94981199 G; the panel's `allele`
+  cell agrees on all ten. Read them again from CPIC on the day they are filled.
+
 Next: CYP2C9 with VKORC1. The frozen seed holds no warfarin line keyed on a CYP2C9 pair (its CYP2C9 lines are five
 anti-inflammatory medicines and phenytoin, six pairs each), and VKORC1 is a variant-only panel: the plan must say what
 a warfarin row would be keyed on before anything is written.
