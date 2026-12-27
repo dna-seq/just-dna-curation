@@ -3,6 +3,8 @@
     python scripts/colour_model/ancestry.py RUN_FOLDER places      RUN/ancestry/places-chr<N>.txt, the places to read
     (ancestry.sbatch then reads the panel's own people at those places into RUN/ancestry/panel-chr<N>.tsv)
     python scripts/colour_model/ancestry.py RUN_FOLDER assign      RUN/ancestry.csv: user, group, places used
+    python scripts/colour_model/ancestry.py RUN_FOLDER components  RUN/ancestry/components.npz: users, T (people x ten);
+                                                                   the same placing as assign, and ancestry.csv untouched
 
 Follows docs/COLOUR_VALIDATION.md: the five continental groups of the panel, the first ten components of the panel's
 own people, a person placed on them by least squares over the places their file holds, and given the group whose
@@ -36,7 +38,7 @@ def places():
     print(f"{total} places most files share, one per 50,000 letters")
 
 
-def assign():
+def assign(components=False):
     with np.load(RUN / "calls.npz") as z:
         users, G, chrom, pos, ref, alt = z["users"], z["G"], z["chrom"], z["pos"], z["ref"], z["alt"]
     at = {(int(c), int(p)): j for j, (c, p) in enumerate(zip(chrom, pos, strict=True))}
@@ -72,7 +74,7 @@ def assign():
     back = np.array([groups[k] for k in ((T[:, None] - centre[None]) ** 2).sum(2).argmin(1)])
     right = np.mean(back == np.array([group_of[n] for n in names]))
     print(f"{len(cols)} places, {len(names)} people of the panel; {right:.3f} of them fall nearest their own group's centre")
-    out, few = [], 0
+    out, few, placed = [], 0, {}
     for i, u in enumerate(users.tolist()):
         g = G[i, cols]
         have = g >= 0
@@ -82,6 +84,13 @@ def assign():
             continue
         t = np.linalg.lstsq(V[have], (g[have] - mean[have]) / sd[have], rcond=None)[0]
         out.append((u, groups[int(((centre - t) ** 2).sum(1).argmin())], int(have.sum())))
+        placed[u] = t
+    if components:
+        names = sorted(placed, key=int)
+        np.savez_compressed(RUN / "ancestry" / "components.npz", users=np.array(names),
+                            T=np.array([placed[u] for u in names], dtype=np.float64))
+        print(f"{len(names)} people's ten components written; {few} hold under {LEAST} of the places and have none")
+        return
     with (RUN / "ancestry.csv").open("w", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(["user", "group", "places"])
@@ -91,4 +100,4 @@ def assign():
 
 
 if __name__ == "__main__":
-    {"places": places, "assign": assign}[sys.argv[2]]()
+    {"places": places, "assign": assign, "components": lambda: assign(components=True)}[sys.argv[2]]()
