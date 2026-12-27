@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 27 December · Cat plan and smaller Medicines candidate
+
+[Cat plan review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655596504) at [72 candidates](https://github.com/dna-seq/just-dna-curation/commit/380ccb672), no rows yet. Survey genotypes alone cannot establish independent phenotype replication.
+Check the six real cats for missing versus zero copies, breed limitations and the actual surveyed allele.
+[Medicines proposal](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655596490) supported pending per-gene and joint TPMT and NUDT15 coverage. CYP2D6 waits. Check the conditional wording in the rendered results.
+
 ## 27 December · Medicines hold and habits pilot
 
 [Skip Medicines 0.3.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655593265). The module seat reports no resolved pairs for the three new genes. Review after a rebuild with counts per gene and CYP2C19 as the control.
