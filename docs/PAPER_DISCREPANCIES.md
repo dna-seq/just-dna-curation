@@ -225,7 +225,7 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Where:** Table 1, results and discussion, rs11224340
 - **Printed:** ARHGAP4, "46 kb away"
 - **Probably should say:** Most likely ARHGAP42
-- **How we know:** Ensembl places ARHGAP4 on chromosome X and the variant on chromosome 11. ARHGAP42 starts about 49 kb from the variant. The blood pressure study that the paper cites for the gene (Kato 2015, PMID 26390057) names ARHGAP42.
+- **How we know:** Ensembl places ARHGAP4 on chromosome X and the variant on chromosome 11. ARHGAP42 starts about 49 kb from the variant. The blood pressure study that the paper cites for the gene (Kato 2015, PMID 26390057) names ARHGAP42. The paper's own supplement (table ST10, row 25) lists ARHGAP42 for tibial artery and as the prioritized gene, and ARHGAP4 in two other columns.
 - **Our results it touches:** rs11224340 in Clots (thrombophilia)
 - **Class:** changes a result
 - **Second check:** the model-reviewer, 2026-12-27 (the gene and chromosome as printed; that ARHGAP42 was meant is our reading)
@@ -458,7 +458,7 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **How we know:** The logarithms give odds ratios of about 1.02, 1.04 and 1.06. At rs1867073 the two columns point in opposite directions.
 - **Our results it touches:** rs7177107 in Coronary, carried from the older version of the module
 - **Class:** would change a result
-- **Second check:** not yet
+- **Second check:** the model-reviewer, 2026-12-27, confirms what is printed; the explanation is open
 - **State:** candidate
 
 ## Withdrawn: looked at, and no mistake shown
