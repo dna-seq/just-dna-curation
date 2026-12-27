@@ -11,8 +11,8 @@
   no step fails `check rows`, because the report would list it with nothing to do. Where a module's seed has no
   `conclusion_concise` column, the export adds it at the end of the header and counts that; a module whose rows write
   neither field is exported byte for byte as before.
-- Three tests of the export had been failing on main since coronary gained rows named by position (26 Dec): each
-  expected every exported line to carry an rs number. The code was right and the tests are corrected.
+- Five tests of the export had been failing on main since coronary gained rows named by position and a dropped row
+  (26 Dec): each expected every exported line to carry an rs number, or every block to stand at its old line. The code was right and the tests are corrected.
 - **A declared gap that the panel defines fails `check panel`.** `panel_additions/UNDEFINABLE.csv` already lets an
   allele be declared beyond any definition (a deletion, or a name its source retired, as CPIC retired NUDT15 `*2`).
   One declared there and also defined by a haplotype line now fails, because the two files then contradict each other.

@@ -93,38 +93,57 @@ Three things for whoever builds the next rung (RM47):
 - **The ladder's rungs are now: Europe PMC's archive, the publisher's own host, the browser, a person.** The
   browser rung is still there and still needed for a publisher whose files are not numbered on a static host.
 
-## Where it stands, 2026-12-27 13:10 CET — start here (the sections below are older)
+## Where it stands, 2026-12-27 15:30 CET — start here (the sections below are older)
 
-- **This seat sat stopped from about 04:00 CET on 26 Dec to 12:25 CET on 27 Dec** (a clear that was never typed, the session
-  never idle). Everything the other seats sent in that time was shown at once; three code requests waited a day. Tell
-  Anton plainly if he asks why the lead was silent.
-- **Three code items, promised today, in this order** (each with a test that fails on the old code, then the suite as a
-  batch job, then `git push origin HEAD:main` from the worktree `lead-colour-model`):
-  1. The allele and indel checks read the assembly the rows stand on: `module_build()` in `alleles.py` reads only the spec;
-     it must read `rows_genome_build` from the vocabulary first, as `_rows_build()` in `export.py` does. The dog rows are
-     the test (module seat, 655194320). Then the curator adds the vocabulary line and the module seat switches the spec.
-  2. The export writes `actionability` from the row to the variant lines; read just-dna-format's field first (module
-     seat, 655337565). just-dna-lite's list of results to confirm with a doctor reads it.
-  3. A star-allele pair may be declared unmatchable (NUDT15 `*2`, retired by CPIC): a file beside the panel, reason and
-     source per line; `check panel` reports it and does not fail; the export writes no answer for it; a declaration whose
-     allele a haplotype line defines fails (curator, 655426959). Ask first what is still held: the thiopurine rows may
-     have gone out another way since.
-- **The colour model is read, once, 27 Dec.** We could not tell our model from the published one (eyes +0.001, hair +0.014
-  in mean AUC, both intervals hold zero); the choice was the published places refitted. Each trait reads "unknown" because
-  the leakage check could not run. `docs/COLOUR_RESULT.md`; told to Anton in 655477840 with my default: carry the refitted
-  published places as the module's model and claim no improvement. **Not done:** the roadmap item still says building;
-  rewrite it to what is left (the model's terms into the module, the item after it) and say the read is done.
-- **Owed and late:** the check of the five intelligence scores against openSNP's self-typed IQ and schooling, promised for
-  28 Dec, with the genome-wide filled-in chip files that just-dna-lite's lead wants (655161300). Nothing of it is started;
-  its judging rules are written first. The other publishers' supplement routes: the plan watcher says two nights passed
-  with nothing built, so give it a state (it waits until the three code items and the score check are done).
-- **Anton asked on 26 Dec for specific advice in the reports** in place of generic lines (655298484). The curator, the
-  scout and the model-reviewer took it; the module seat publishes by itself and many versions went public. The board
-  posts are a day stale again: read each module's version off the registry and bring the posts up to date.
-- **Libraries:** 0.14.4 of the three is on the package index (27 Dec); the lock holds 0.14.2 and the pin admits it. Move
-  the lock only if a seat needs something in it.
-- **The kit** moved to v0.8.19 by the machine's batch; this session ran v0.8.8. A desk question of mine (the OMIA reuse
-  letter, https://github.com/longevity-genie/desk/issues/244) wants its daily still-holds line.
+- **Branch `lead/checks`, worktree `.worktrees/lead-checks`, is the day's work and may not be on main yet.** Its suite
+  is array job 7052646 (`suite-7052646-*.out` in the suite's run folder, 20 parts, slow because other users hold the
+  account's cores). When every part passes: `git fetch`, rebase on `origin/main`, `git push origin HEAD:main`. Then
+  tell the module seat under 655194320 and 655337565, and the curator under 655478662, with the commit. It holds:
+  1. `check alleles` and `check indels` read `rows_genome_build` from the vocabulary first (`rows_build()` in
+     `alleles.py`). Next: the curator adds the vocabulary line to dog_traits, the module seat switches the spec.
+  2. A genotype's `actionability` and `conclusion_concise` go to its variant line; a seed header without
+     `conclusion_concise` gains it at its end. `docs/FORMATS.md` says how to mark a genotype.
+  3. `check panel`: a declared gap that the panel also defines fails. **The declaration file itself existed already**
+     (`panel_additions/UNDEFINABLE.csv`, from the statin work), which I had not checked before promising to write it;
+     the curator is told and declares NUDT15 `*2` there.
+  4. Five export tests that had failed on main since 26 Dec (rows named by position, a dropped row) are corrected.
+  5. The plan: the phenytoin hold (new item), the colour model item rewritten to what is left, D47.
+  6. The score check's rules, script and tests (below).
+- **Owed to the curator, not started (655481422):** `check alleles` reads an insertion as it reads a deletion. Five
+  frozen `*1` lines of CYP2D6 write the stretch that repeats (rs72549346, rs72549354, rs763609904, rs765776661,
+  rs72549356) where the record writes it with its neighbouring letters; a panel stretch passes where the record's
+  reference ends with it and a longer spelling adds whole copies of it. See `filled_ref_findings` and
+  `haplotype_findings` in `alleles.py` and `tests/test_check_alleles_panel.py`. Drug response 0.3.0 waits on it.
+- **The intelligence score check, promised for 28 Dec.** Rules: `docs/SCORES_VALIDATION.md`, amended once before
+  anything was summed. Script: `scripts/score_check/read.py` (steps `people`, `coverage`, `read`), its tests beside it
+  (`uv run --no-project --python 3.13 --with numpy --with pytest pytest scripts/score_check/test_read.py`). Run folder:
+  `score-check` beside `colour-model`. **Running:** the filling, array job 7052650 (22 chromosomes, 4 cores each,
+  about 12 job-hours in all, behind the core limit), and the components, job 7052652 (writes
+  `ancestry/components.npz` into the colour run). Counted already, with no genotype read: 175 European people with a
+  schooling class, 70 with a typed IQ, 744 with a height. **Then:** `read.py ... coverage` (no answer is read; each
+  score must reach one half of its lines), then `read.py ... read` **once** as a batch job (it writes
+  `read.started` and refuses a second run), then `docs/SCORES_RESULT.md` from `result.md`, the roadmap item closed,
+  Anton told in `#just-dna-curation > general chat` in words first. just-dna-lite's lead wants the place of the
+  filled files (655161300): tell it the run folder once the filling is done, by direct message, since it is a path.
+- **D47, Anton, 27 Dec:** every mistake found in a published paper goes into `docs/PAPER_DISCREPANCIES.md`. The
+  scout builds it, the curator adds, the model-reviewer checks each entry; just-dna-lite's writer is told
+  (655483252) and waits for my word that a first checked version is on main. Nothing is sent to an author before
+  Anton has seen the list.
+- **The phenytoin hold** (the compiler team's warning, 655477538): twelve CPIC-drafted phenytoin lines stand in
+  drug_response's frozen seed and its CYP2C9 panel, none released. It lifts at just-dna-compiler 0.15.1.
+- **The board** was brought to the registry's versions on 27 Dec (eighteen posts). Not checked: which cohort report
+  is the latest shared for heart and vessels and brain ageing; what longevity 3.0.4 changed. Posts for superhuman
+  (2.4.6 on the registry) and lactose tolerance (2.0.4) were not touched.
+- **The plugin:** the module seat's server restarted on 0.48.57 this morning and it updated the project's record
+  to 0.48.64, one past the pin v0.48.63 in `.claude/settings.json`. Move the pin to the tag that runs, after
+  reading what the machine holds.
+- **This seat sat stopped from about 04:00 CET on 26 Dec to 12:25 CET on 27 Dec.** Tell Anton plainly if he asks.
+- **Seats, read at 12:35 CET:** all four lit; `who` shows a last-activity age only for the model-reviewer (minutes).
+  The curator, module seat and scout all posted within the hour.
+- The colour model's result was told to Anton in 655477840 with the default: carry the refitted published places,
+  claim no improvement. No answer yet.
+- Desk question https://github.com/longevity-genie/desk/issues/244 got its still-holds line on 27 Dec.
+- No retro was run: ask `retro-due` at this reset.
 
 ## Where it stood, 2026-12-26 03:40 CET
 
