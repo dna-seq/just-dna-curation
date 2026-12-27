@@ -2,6 +2,21 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-27, 13:15 CET)
+
+- **CYP2D6 stands at 84 rows: three opioids and tamoxifen** (e0a316d06), all with the model-reviewer's wording (655476269):
+  markers first, then the copy-count limit and the need to confirm, then the guideline; identical pairs read conditionally;
+  no "missing copy means less enzyme". Shared text lives in `curator-scripts/drugs2d6/common.py` (`alleles`, `CONFIRM`,
+  `counts`, `row`, `study`): use it for every later CYP2D6 drug. Recheck asked of the reviewer in the post after 655476269.
+- **CPIC keys tamoxifen and the tricyclics on the activity score, the seed on the phenotype's name**: at 1.0 the grade is
+  optional, the seed says moderate for tamoxifen and nortriptyline (four pairs each). `corpus/db-cpic-2026-12-27.md` holds
+  the database lines, `drugs2d6/db_q.json` their quote numbers (nortriptyline and desipramine included already). Told to the
+  lead and module seat. **Before each next drug, compare the seed with CPIC's database by score** (the audit loop is in this
+  session's history: `api.cpicpgx.org/v1/recommendation_view?drugname=eq.<drug>`); atomoxetine has two populations.
+- **A `db-` note is cited from a tier or a phenotype call, never as a study**; a headline holds six words and no colon.
+- **Next:** nortriptyline and desipramine (pmid-27997040, fetched), paroxetine and venlafaxine (pmid-37032427), atomoxetine,
+  metoprolol; README heritability line for tamoxifen is the module seat's.
+
 ## State (2026-12-27, 10:45 CET)
 
 - **CYP2D6 has begun: codeine, tramadol and hydrocodone are rows** (d26333f80), 63 over the panel's 21 pairs, from CPIC's 2021
