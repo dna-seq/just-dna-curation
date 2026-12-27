@@ -233,6 +233,8 @@ verdicts only.
   and no haplotype line defines fails — **unless no drug of `vocab.yaml`'s `release_drugs` uses its gene**, when it is a
   warning: the export leaves that gene out, so the gap holds up nothing until a drug of it is released, and a module may
   carry a panel it has not published yet (drug_response's NUDT15 and UGT1A1 blocked every export for a day, 2026-12-25).
+  **A row may wait for its release, said aloud**: a drug named in `vocab.yaml`'s `waiting_drugs` has its rows checked and
+  left out of the export, counted by drug; a drug in neither list still fails, so a mistyped name is not a waiting one.
 - `uv run curate check phenotypes MODULE`: a module's rows against what people who published their genome say about
   themselves (RM39), openSNP's final dump read from the folder `$CURATION_OPENSNP` names (set on the machine, never
   written here). The module's `phenotypes.yaml` classes the answers, and is committed before any genotype is read

@@ -7,6 +7,7 @@ from __future__ import annotations
 import csv
 import io
 import shutil
+from collections import Counter
 from pathlib import Path
 
 import pytest
@@ -93,7 +94,8 @@ def test_export_replaces_each_curated_pair_and_drug_and_keeps_every_other_seed_l
 
     def key(d: dict) -> tuple[str, ...]:
         return (d["gene"], *sorted((d["haplotype_a"], d["haplotype_b"])), d["drug"])
-    curated = {key({**r["diplotype"], "drug": r["drug"]}): r for r in rows_of(tree).values()}
+    waiting = set(vocab.get("waiting_drugs") or [])  # rows that wait for a later release reach no exported line
+    curated = {key({**r["diplotype"], "drug": r["drug"]}): r for r in rows_of(tree).values() if r["drug"] not in waiting}
     release = vocab.get("release_drugs")
     genes = {d["gene"] for d in seed if release is None or d["drug"] in release}
     seed = [d for d in seed if release is None or d["drug"] in release or (not d["drug"] and d["gene"] in genes)]
@@ -210,6 +212,7 @@ def merged_tree(tree: Path, release: list[str] | None, *, rows_of_release_only: 
     seed_module(m)
     vocab = yaml.safe_load((m / "vocab.yaml").read_text())
     vocab.pop("release_drugs", None)
+    vocab.pop("waiting_drugs", None)  # the real module's waiting list belongs to its real release list
     if release is not None:
         vocab["release_drugs"] = release
     (m / "vocab.yaml").write_text(yaml.safe_dump(vocab, sort_keys=False, allow_unicode=True))
@@ -236,6 +239,46 @@ def test_a_release_writes_only_its_drugs_and_their_genes(tree: Path) -> None:
         carried = table(out.carried[t].decode())
         whole = table((tree / "modules" / MODULE / "seed" / t).read_text())
         assert carried == [d for d in whole if d["gene"] == "CYP2C19"] and len(carried) < len(whole)
+
+
+def _set_vocab(tree: Path, **keys) -> dict:
+    path = tree / "modules" / MODULE / "vocab.yaml"
+    vocab = yaml.safe_load(path.read_text())
+    vocab.update(keys)
+    path.write_text(yaml.safe_dump(vocab, sort_keys=False, allow_unicode=True))
+    return vocab
+
+
+def test_a_row_of_a_waiting_drug_is_checked_and_left_out_of_the_export_aloud(tree: Path) -> None:
+    """The real module: its rows of drugs that wait for a later release pass the check and reach no exported line."""
+    vocab = yaml.safe_load((tree / "modules" / MODULE / "vocab.yaml").read_text())
+    waiting = set(vocab["waiting_drugs"])
+    rows = [r for r in rows_of(tree).values() if r.get("verdict") != "dropped"]
+    held = [r for r in rows if r["drug"] in waiting]
+    assert held and len(held) < len(rows) and not waiting & set(vocab["release_drugs"])
+    assert not [x for x in failing(tree) if x[1] == "drug"]
+    out = export_module(tree, MODULE)
+    assert not {d["drug"] for d in table(out.diplotypes)} & waiting
+    said = Counter()
+    for (g, drug), n in out.gaps.items():
+        if g.name == "WAITING":
+            said[drug] += n
+    assert said == Counter(r["drug"] for r in held)
+
+
+def test_a_waiting_drug_taken_off_the_list_fails_and_is_refused_again(tree: Path) -> None:
+    vocab = yaml.safe_load((tree / "modules" / MODULE / "vocab.yaml").read_text())
+    gone, *stay = vocab["waiting_drugs"]
+    _set_vocab(tree, waiting_drugs=stay)
+    assert any(w == "drug" and gone in x for _, w, x in failing(tree))
+    with pytest.raises(Refused):
+        export_module(tree, MODULE)
+
+
+def test_a_drug_cannot_be_released_and_waiting_at_once(tree: Path) -> None:
+    vocab = yaml.safe_load((tree / "modules" / MODULE / "vocab.yaml").read_text())
+    _set_vocab(tree, waiting_drugs=[*vocab["waiting_drugs"], vocab["release_drugs"][0]])
+    assert any("waiting_drugs" in w and "release_drugs too" in x for _, w, x in failing(tree))
 
 
 def test_without_a_release_list_every_seed_line_is_written(tree: Path) -> None:
@@ -471,6 +514,7 @@ def _second_gene(tree: Path) -> int:
 
 def _name_the_gene(tree: Path, v: dict) -> None:
     v.pop("release_drugs", None)  # a release list keeps only the genes its drugs use; here every seed line is written
+    v.pop("waiting_drugs", None)  # and a waiting list stands only beside a release list
     for entry in v["phenotypes"].values():
         if "conclusion" in entry:
             entry["conclusion"] = "Your two CYP2C19 copies. " + entry["conclusion"]

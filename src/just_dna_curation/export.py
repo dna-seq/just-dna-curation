@@ -105,6 +105,7 @@ class Gap(StrEnum):
     """What the export could not write as the row holds it, by reason; counted, never a failure."""
 
     NOT_RELEASED = "seed line of a drug, or of a gene no released drug uses, that vocab.yaml release_drugs leaves out"
+    WAITING = "curated row of a drug that vocab.yaml waiting_drugs holds for a later release"
     PANEL_FILL = "cell the panel left empty, filled from panel_additions/fills/ and checked by the enricher after"
     PANEL_ADDITION = "line appended from panel_additions/: a definition the pulled panel never carried"
     PHENOTYPE_TEXT = "drug-less seed line given the reader's words for its phenotype from vocab.yaml (the panel's own text stays in conclusion)"
@@ -1087,6 +1088,9 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
         release = release_drugs(folder)
         genes = None
         if release is not None:
+            waiting = waiting_drugs(folder)
+            for stem in sorted(s for s, (_, r) in drows.items() if r["verdict"] != "dropped" and str(r["drug"]) in waiting):
+                out.gap(Gap.WAITING, f"{drows.pop(stem)[1]['drug']}")
             d_seed, genes = released_lines(d_header, d_seed, drows, release, out)
         out.diplotypes = diplotypes_table(d_header, d_seed, drows, ctx, out)
         errors = _validate_table(out.diplotypes, "diplotypes.csv", DiplotypeRow, build)
@@ -1256,6 +1260,15 @@ def release_drugs(folder: Path) -> list[str] | None:
     return None if rd is None else sorted({str(x).strip().lower() for x in rd})
 
 
+def waiting_drugs(folder: Path) -> set[str]:
+    """vocab.yaml's waiting_drugs: drugs whose rows are checked and left out of this release, said in the counts."""
+    path = folder / "vocab.yaml"
+    if not path.is_file():
+        return set()
+    wd = (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("waiting_drugs")
+    return {str(x).strip().lower() for x in wd or []}
+
+
 READER_COLUMNS = ("phenotype", "conclusion", "conclusion_lay", "conclusion_concise")
 # A report prints these cells as plain text, so Markdown in one reaches a reader as literal marks: "**The study's
 # result cannot be lined up**" stood in 62 bones lines and 3 statin lines on 2026-12-23 until a review saw it.
@@ -1281,7 +1294,8 @@ def released_lines(header: list[str], seed: list[list[str]], drows: dict[str, tu
                    out: Export) -> tuple[list[list[str]], set[str]]:
     """The seed's diplotypes.csv lines a release writes: each line of a listed drug, and each drug-less (phenotype)
     line of a gene a listed drug uses; the genes those are. Each line left out is counted by drug, or by gene for a
-    phenotype line. A curated row of an unlisted drug is refused: `curate check rows` already fails it."""
+    phenotype line. A curated row of a drug in neither list is refused: `curate check rows` already fails
+    it. A row of a waiting drug never reaches here: the caller left it out and counted it."""
     stray = sorted(stem for stem, (_, r) in drows.items() if r["verdict"] != "dropped" and str(r["drug"]) not in release)
     if stray:
         raise Refused([f"{s}: its drug is not in vocab.yaml release_drugs ({', '.join(release)})" for s in stray])
