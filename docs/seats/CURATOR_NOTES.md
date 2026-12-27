@@ -2,7 +2,32 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
-## State (2026-12-27, 23:20 CET, before a reset)
+## State (2026-12-27, 13:50 UTC)
+
+**Metoprolol is done and pushed; its examples are with the model-reviewer (655497815). Next is CYP2C9 with VKORC1, not
+started.**
+
+- **Metoprolol: 21 rows** (12e513292, index a96c3bf45, then a wording commit for the 7 normal rows). Facts are in
+  `modules/drug_response/PROGRESS.md`, last block. Scripts `curator-scripts/met/` (`notes.py`, `db5.py`, `nl_note.py`,
+  `rows.py`; `rows.py --write` rewrites all 21 from the script, so a later edit goes into the script). The reviewer
+  approved the plan (655496152) and has not yet answered the examples; a wording ask from it is the next thing to do.
+- **The module seat owes the README heritability line** for "Metoprolol, a beta-blocker for the heart and blood
+  pressure"; `check rows drug_response` fails on that alone. Told in 655497815.
+- **Settled today by the reviewer:** rs141749679 stays out of brain_ageing for this release (655495241): revisit only on
+  an independent study of diagnosed cases and controls, or a common rule for sensitivity analyses across all leads.
+- **Still open with the reviewer:** its recheck of atomoxetine `*41/*41` (655489365); nothing waits on it.
+- **CYP2C9 with VKORC1, what I saw before starting:** the frozen seed has no warfarin line keyed on a CYP2C9 pair. Its
+  CYP2C9 lines are celecoxib, flurbiprofen, ibuprofen, meloxicam, piroxicam and phenytoin (two contexts), six pairs
+  each; VKORC1 is a variant-only panel. So the plan must first say what a warfarin row is keyed on, and it goes to
+  the model-reviewer before any row. VKORC1's 15 lines are in `modules/drug_response/panels/vkorc1/pharm_variants.csv`, not
+  in `seed/`: one site, rs9923231, three genotypes, five ClinPGx claims about warfarin (dose, over-anticoagulation,
+  bleeding, time in range, time to a stable dose). REQUIREMENTS decision 2 gives the default for a variant-only
+  panel: curated here only where a row says something production pharmgkb does not. CPIC's database: `api.cpicpgx.org/v1/recommendation_view?drugname=eq.<drug>`,
+  `pair_view`; a new reading is appended as `met/db5.py` does (the note stands at q137).
+- `check rows drug_response` and `curate index` each take over a minute now: run them in the background.
+- `holds1226/lib.py`'s `note()` writes `title_checked: 2026-12-26` into a new note: correct the date after it runs.
+
+## State (2026-12-27, 23:20 CET, before a reset; superseded by the block above)
 
 **Nothing of mine is half done; everything is pushed.** Next is metoprolol; nothing of it is started.
 
