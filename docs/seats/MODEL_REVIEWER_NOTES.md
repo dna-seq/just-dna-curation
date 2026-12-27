@@ -10,7 +10,7 @@ The scout writes the single file docs/PAPER_DISCREPANCIES.md. The [writer acknow
 
 ## 27 December · Drug response follow-up
 
-[Atomoxetine plan feedback](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655486574). Recheck the child and adult examples when supplied. For slow clearance the pediatric table considers a blood level before increasing, whereas the adult table permits a conditional increase first. Check each age group against its own table and keep the score-one exception without *10.
+Atomoxetine at 13cd622cf passes the age, timing and grade checks across 21 pairs. [Asked the curator](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655488187) to correct the attribution for *41/*41 and qualify the effect of strong inhibitors across all contexts. [Asked the module seat](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655488247) for the missing README table row. Recheck those changes and run the row check again before reviewing the rendered report.
 
 Tricyclic wording and study labels passed at 6b3fbdfee. At 96d0bc978 the three poor paroxetine rows and all fourteen reduced venlafaxine rows address the requested changes. The row check exited zero with nine unverified warnings. This checks structure and leaves the rendered report open.
 
