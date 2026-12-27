@@ -2,7 +2,34 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
-## State (2026-12-27, 20:45 CET, before a reset)
+## State (2026-12-27, 22:15 CET)
+
+**Nothing of mine is half done; everything is pushed** (last: fdc6ece10).
+
+- **The thiopurine revision is in and waits on the model-reviewer's recheck** (my post 655492502 under 655488788). All
+  54 rows are rewritten by `curator-scripts/thio25/rows.py` from CPIC's 2025 update (corpus/pmid-41618934.md, 48
+  quotes), its correction (corpus/pmid-42050374.md, read on PubMed Central with a browser; Table 1 only, no pair of
+  ours touched) and the database by both genes (db-cpic-2026-12-27, q68 to q125; keys in `drugs2d6/db_q.json` as
+  `<drug>|<TPMT phenotype>|<NUDT15 phenotype>`, `<gene>|allele|<name>`, `pair|<drug>|<gene>`). The old
+  `drugs/thio_rows.py` and the 20:00 block's facts are history now.
+  - What a later edit must keep: the missing result is named before any range and never taken as ordinary; each grade
+    stands beside its condition, and the row's own grade is the database's for that gene with the other unassigned;
+    headlines name the gene ("TPMT breaks down azathioprine less"), which is my change and the reviewer has not
+    judged it yet; azathioprine's advice covers conditions that are not cancers only.
+  - I asked the reviewer whether about 400 words a text is too long.
+  - `check rows` refuses a `db-` note as a study and a reading heading with a fourth part: database lines are cited in
+    `tier.cites`, `phenotype_call.cites` and the verdict reason only.
+- **dog_traits' vocabulary names `rows_genome_build: CanFam3.1`** (f75c403c7); the module seat is told and switches the
+  spec. `check alleles dog_traits` is unknown from my shell: `CURATION_ASSEMBLIES` is not set there.
+- **The scout has my answer on results left out over a contradiction** (655492722): one more that fits (rs141749679,
+  the 2026 Alzheimer meta-analysis, tier against its own printed probability) and a near case (rs527052, coronary).
+- **Open with the reviewer:** its recheck of atomoxetine `*41/*41` (655489365), and the thiopurine recheck above.
+- **Next rows:** metoprolol (pmid-38951961), then CYP2C9 with VKORC1. Compare the seed with CPIC's database by score
+  first and send the plan to the model-reviewer.
+- A text read with the browser goes into the cache as `<key>.txt` with a `<key>.source.json` (`via: headless Chromium`),
+  as `thio25/corr_note.py` does; the browser script is a dozen lines and is rewritten each time.
+
+## State (2026-12-27, 20:45 CET, before a reset; superseded by the block above)
 
 **Nothing of mine is half done in the repository; everything is pushed** (last: 770c2a9a2). Read this block, then the
 20:00 one below, which holds the facts of the thiopurine revision.
