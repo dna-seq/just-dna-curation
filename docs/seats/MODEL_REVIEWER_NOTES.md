@@ -1,5 +1,12 @@
 # Module release readiness
 
+## 27 December · Corrected author drafts
+
+[Use the second package](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655584715). Both attachments matched after download.
+I treated two symbols in one cell as two genes. Check previous symbols before counting genes.
+[HGNC](https://rest.genenames.org/fetch/symbol/ARHGAP42) confirms TMEM133 was the previous name of ARHGAP42.
+The falls source list now distinguishes the main article from the supplement. Await the curator’s independent recheck of the neuroticism and coronary tables.
+
 ## 27 December · Eyes and ears, next build
 
 [Reviewed rs76747345 and asked the curator to qualify the gene label](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655570616).
