@@ -1,0 +1,385 @@
+# Mistakes found in published papers
+
+While curating our modules we read the papers' own tables, and some of them contradict themselves or the genome. This file
+lists each case, so that it can be checked, sent to the authors, and counted honestly. It is meant to become a supplement of
+the just-dna-seq paper (Anton, 2026-12-27; D47).
+
+**Nothing here has been sent to an author or a journal.** Nothing is sent before Anton has seen this list.
+
+| What | How many |
+|---|---|
+| Papers | 19 |
+| Entries | 25 |
+| Checked a second time against the paper | 10 |
+| Candidates, waiting for that second check or for the authors' explanation | 15 |
+| Sent | 0 |
+| Confirmed by the authors | 0 |
+
+**How to read an entry.** "Checked" means that a second reader confirmed that the paper prints the contradiction. It does not mean
+that the authors agree, nor that our suggested value is right. Only entries that are "checked" may be counted in a paper. A state is
+one of: candidate, checked, sent, confirmed by the authors, withdrawn.
+
+**What is left out:** our own copying mistakes, disagreements between two guidelines, rounding differences, positions on an older genome
+version, and mistakes the journal has already corrected.
+
+**Where a correction goes.** First a question to the corresponding author, whose address is on the article's page. Then, if the
+mistake stands, a request to the journal with the DOI, the table, our evidence and the proposed correction.
+Nature journals describe this in their [correction policy](https://www.nature.com/nature-portfolio/editorial-policies/correction-and-retraction-policy).
+
+## All entries
+
+| No. | Paper | What is wrong | State |
+|---|---|---|---|
+| 1 | [Patel 2022](https://pubmed.ncbi.nlm.nih.gov/36043126/) | Two tables disagree on which way the Finnish result for rs4244811 points | checked |
+| 2 | [Smith 2023](https://pubmed.ncbi.nlm.nih.gov/37945700/) | The table and the text disagree on which APOE version raises the risk of falling | checked |
+| 3 | [Patel 2022](https://pubmed.ncbi.nlm.nih.gov/36043126/) | An odds ratio lies outside its own interval | checked |
+| 4 | [Hardcastle 2021](https://pubmed.ncbi.nlm.nih.gov/33649486/) | One region is placed on two chromosomes | checked |
+| 5 | [Johnston 2019](https://pubmed.ncbi.nlm.nih.gov/31194737/) | Eighteen of 39 positions are rounded to the nearest million | checked |
+| 6 | [Johnston 2019](https://pubmed.ncbi.nlm.nih.gov/31194737/) | The frequency column is not what its footnote says | checked |
+| 7 | [Hill 2020](https://pubmed.ncbi.nlm.nih.gov/30867560/) | Effects are labelled as odds ratios | checked |
+| 8 | [Morris 2019](https://pubmed.ncbi.nlm.nih.gov/30598549/) | The number of people in the fracture scan is given two ways | checked |
+| 9 | [Nethander 2023](https://pubmed.ncbi.nlm.nih.gov/37919453/) | The number of controls is given two ways | checked |
+| 10 | [Stanaway 2025](https://pubmed.ncbi.nlm.nih.gov/39934103/) | The number of new places differs by one | checked |
+| 11 | [Wolford 2025](https://pubmed.ncbi.nlm.nih.gov/40554366/) | The gene named for a new blood clot finding is on another chromosome | candidate |
+| 12 | [Epilepsy consortium (ILAE) 2023](https://pubmed.ncbi.nlm.nih.gov/37653029/) | A supplement calls the opposite version the risk version at three places | candidate |
+| 13 | [Piryaei 2015](https://pubmed.ncbi.nlm.nih.gov/26629484/) | The two versions of rs6725887 are swapped | candidate |
+| 14 | [Donner 2023](https://pubmed.ncbi.nlm.nih.gov/36848397/) | A dog blindness test may be placed one letter off | candidate |
+| 15 | [Riesmeijer 2024](https://pubmed.ncbi.nlm.nih.gov/38172110/) | An odds ratio cannot go with its own probability | candidate |
+| 16 | [Mishra 2022](https://pubmed.ncbi.nlm.nih.gov/36180795/) | An rs number has lost its last digit | candidate |
+| 17 | [Kim 2024](https://pubmed.ncbi.nlm.nih.gov/38155330/) | One frequency belongs to the other version | candidate |
+| 18 | [Jones 2017](https://pubmed.ncbi.nlm.nih.gov/28199695/) | A variant is given the wrong chromosome | candidate |
+| 19 | [Riesmeijer 2024](https://pubmed.ncbi.nlm.nih.gov/38172110/) | Two variants carry a letter from the opposite strand | candidate |
+| 20 | [Hardcastle 2021](https://pubmed.ncbi.nlm.nih.gov/33649486/) | The legend calls logarithms odds ratios | candidate |
+| 21 | [Tcheandjieu 2022](https://pubmed.ncbi.nlm.nih.gov/35915156/) | Two probabilities do not follow from the printed effects | candidate |
+| 22 | [Schunkert 2008](https://pubmed.ncbi.nlm.nih.gov/18362232/) | A probability does not follow from the printed interval | candidate |
+| 23 | [Stanaway 2025](https://pubmed.ncbi.nlm.nih.gov/39934103/) | The shares of men and women do not match the counts | candidate |
+| 24 | [Landi 2020](https://pubmed.ncbi.nlm.nih.gov/32341527/) | Two gene names are misspelled | candidate |
+| 25 | [Patel 2022](https://pubmed.ncbi.nlm.nih.gov/36043126/) | The number of patients may be counted two ways | candidate |
+
+## Where each would be sent
+
+| Paper | Journal | Ask first | Then the journal | Corrections already published |
+|---|---|---|---|---|
+| [Patel 2022](https://doi.org/10.1016/S2665-9913(22)00180-1) | The Lancet Rheumatology | Dominic Furniss | The Lancet Rheumatology editorial office | none listed in PubMed |
+| [Smith 2023](https://doi.org/10.1038/s41598-023-44566-w) | Scientific Reports | Jessica Tyrrell | Scientific Reports editorial office | none listed in PubMed |
+| [Hardcastle 2021](https://doi.org/10.1038/s42003-021-01784-0) | Communications Biology | Alison Hardcastle, Stephen Tuft, Pirro Hysi | [Communications Biology](https://www.nature.com/commsbio/contact) | none listed in PubMed |
+| [Johnston 2019](https://doi.org/10.1371/journal.pgen.1008164) | PLOS Genetics | Keira Johnston | PLOS Genetics editorial office | none listed in PubMed |
+| [Hill 2020](https://doi.org/10.1038/s41380-019-0387-3) | Molecular Psychiatry | W. David Hill | [Molecular Psychiatry](https://www.nature.com/mp/contact) | none listed in PubMed |
+| [Morris 2019](https://doi.org/10.1038/s41588-018-0302-x) | Nature Genetics | Brent Richards, David Evans | [Nature Genetics](https://www.nature.com/ng/contact) | one (PMID 30988516), about a figure, not this |
+| [Nethander 2023](https://doi.org/10.1038/s41588-023-01527-3) | Nature Genetics | Claes Ohlsson | [Nature Genetics](https://www.nature.com/ng/contact) | none listed in PubMed |
+| [Stanaway 2025](https://doi.org/10.1038/s41467-024-55326-3) | Nature Communications | Marianna Gasperi | [Nature Communications](https://www.nature.com/ncomms/contact) | one (PMID 40032882), about an author name, not this |
+| [Wolford 2025](https://doi.org/10.1182/bloodadvances.2024015790) | Blood Advances | Ida Surakka | [Blood Advances errata](https://ashpublications.org/bloodadvances/pages/errata) | none listed in PubMed |
+| [Epilepsy consortium (ILAE) 2023](https://doi.org/10.1038/s41588-023-01485-w) | Nature Genetics | Samuel Berkovic, Gianpiero Cavalleri, Bobby Koeleman | [Nature Genetics](https://www.nature.com/ng/contact) | none listed in PubMed |
+| [Piryaei 2015](https://pubmed.ncbi.nlm.nih.gov/26629484/) | International Journal of Molecular and Cellular Medicine | Sayyed Mohammad Hossein Ghaderian | editorial office, address not verified yet | none listed in PubMed |
+| [Donner 2023](https://doi.org/10.1371/journal.pgen.1010651) | PLOS Genetics | Jonas Donner | PLOS Genetics editorial office | none listed in PubMed |
+| [Riesmeijer 2024](https://doi.org/10.1038/s41467-023-44451-0) | Nature Communications | Sophie Riesmeijer | [Nature Communications](https://www.nature.com/ncomms/contact) | none listed in PubMed |
+| [Mishra 2022](https://doi.org/10.1038/s41586-022-05165-3) | Nature | Martin Dichgans, Stéphanie Debette | [Nature](https://www.nature.com/nature/about/contact) | one (PMID 36376532), about a consortium name and Supplementary Table 55, not this |
+| [Kim 2024](https://doi.org/10.1038/s41588-023-01584-8) | Nature Genetics | Jonggeol Jeffrey Kim and co-correspondents | [Nature Genetics](https://www.nature.com/ng/contact) | none listed in PubMed |
+| [Jones 2017](https://doi.org/10.1093/hmg/ddx036) | Human Molecular Genetics | Serena Scollen | [Human Molecular Genetics](https://academic.oup.com/hmg/pages/author-guidelines) | none listed in PubMed |
+| [Tcheandjieu 2022](https://doi.org/10.1038/s41591-022-01891-3) | Nature Medicine | Themistocles Assimes, Catherine Tcheandjieu | [Nature Medicine](https://www.nature.com/nm/contact) | none listed in PubMed |
+| [Schunkert 2008](https://doi.org/10.1161/CIRCULATIONAHA.107.730614) | Circulation | Heribert Schunkert | Circulation editorial office, address not verified yet | none listed in PubMed |
+| [Landi 2020](https://doi.org/10.1038/s41588-020-0611-8) | Nature Genetics | Mark Iles, Matthew Law, Maria Teresa Landi | [Nature Genetics](https://www.nature.com/ng/contact) | none listed in PubMed |
+
+## Checked a second time
+
+### 1. Two tables disagree on which way the Finnish result for rs4244811 points
+
+- **Paper:** Patel 2022, The Lancet Rheumatology, PMID 36043126, DOI 10.1016/S2665-9913(22)00180-1
+- **Where:** Appendix Tables 4 and 5
+- **Printed:** Table 4 gives the Finnish odds ratio for G as 0.90 (0.82 to 0.98), against 1.17 in the main scan. Table 5 marks both studies as "++" and its legend says that all five places agree.
+- **Should say:** Probably about 1.11, the inverse of 0.90. For the authors to confirm.
+- **How we know:** The combined score in Table 5 is 6.29. From the printed probabilities we get 6.2 if the two studies agree and 3.5 if they do not, so the combined result fits agreement.
+- **Our results it touches:** rs4244811 in Bones, joints and pain
+- **Kind:** changes a result: which version of a gene matters, or which gene
+- **Second check:** the model-reviewer, 2026-12-27 (the contradiction, not our explanation)
+- **State:** checked
+
+### 2. The table and the text disagree on which APOE version raises the risk of falling
+
+- **Paper:** Smith 2023, Scientific Reports, PMID 37945700, DOI 10.1038/s41598-023-44566-w
+- **Where:** Table 4 and the text beside it, rs429358
+- **Printed:** The table lists C/T, frequency 0.85 and an effect of −0.085. The text says that C raises the chance of falling.
+- **Should say:** Either the letters or the sign and the frequency belong to the other version.
+- **How we know:** C sits on about 15 % of European chromosomes (Ensembl), so 0.85 is the frequency of T. A negative effect for T fits the text.
+- **Our results it touches:** none: we wrote no row because of this
+- **Kind:** changes a result: which version of a gene matters, or which gene
+- **Second check:** the model-reviewer, 2026-12-27
+- **State:** checked
+
+### 3. An odds ratio lies outside its own interval
+
+- **Paper:** Patel 2022, The Lancet Rheumatology, PMID 36043126, DOI 10.1016/S2665-9913(22)00180-1
+- **Where:** Appendix Table 4, rs2087927
+- **Printed:** 1.20 (0.78 to 0.88)
+- **Should say:** Probably 0.83. The main table gives 0.84 (0.79 to 0.89) with the same probability.
+- **How we know:** An estimate must lie inside its interval. The inverse of 1.20 is 0.83.
+- **Our results it touches:** rs2087927 in Bones, joints and pain, written from the main table
+- **Kind:** wrong identifier, position or figure in a table
+- **Second check:** the model-reviewer, 2026-12-27 (the contradiction, not our value)
+- **State:** checked
+
+### 4. One region is placed on two chromosomes
+
+- **Paper:** Hardcastle 2021, Communications Biology, PMID 33649486, DOI 10.1038/s42003-021-01784-0
+- **Where:** Table 1, region 33
+- **Printed:** Band 20q13.31 beside chromosome 21, position 25357226, rs76747345
+- **Should say:** Probably a band on chromosome 21; the paper's own text says 21q2.
+- **How we know:** Ensembl places the variant on chromosome 21. The printed effect, −0.545 with error 0.080, is close to what this variant's own two results give together (−0.556 with 0.080). Supplementary Data 4 lists another place, 20:55336460, so the authors must say which was meant.
+- **Our results it touches:** none: we wrote no row because of this
+- **Kind:** wrong identifier, position or figure in a table
+- **Second check:** the model-reviewer, 2026-12-27 (the mismatch, not our explanation)
+- **State:** checked
+
+### 5. Eighteen of 39 positions are rounded to the nearest million
+
+- **Paper:** Johnston 2019, PLOS Genetics, PMID 31194737, DOI 10.1371/journal.pgen.1008164
+- **Where:** Table 1
+- **Printed:** For example rs197422 at 1:112000000
+- **Should say:** 1:112317512
+- **How we know:** The authors' own deposited results give the full position.
+- **Our results it touches:** 39 rows in Bones, joints and pain, all named by rs number
+- **Kind:** wrong identifier, position or figure in a table
+- **Second check:** the model-reviewer, 2026-12-27
+- **State:** checked
+
+### 6. The frequency column is not what its footnote says
+
+- **Paper:** Johnston 2019, PLOS Genetics, PMID 31194737, DOI 10.1371/journal.pgen.1008164
+- **Where:** Table 1 footnote
+- **Printed:** The frequency is that of the effect version, A1.
+- **Should say:** It is the frequency of the less common version.
+- **How we know:** The deposited results show that the effect version is the common one on 27 of 38 lines. For rs197422 the table gives 0.3794 and the deposit 0.620.
+- **Our results it touches:** 39 rows in Bones, joints and pain; none states this frequency
+- **Kind:** wrong identifier, position or figure in a table
+- **Second check:** the model-reviewer, 2026-12-27
+- **State:** checked
+
+### 7. Effects are labelled as odds ratios
+
+- **Paper:** Hill 2020, Molecular Psychiatry, PMID 30867560, DOI 10.1038/s41380-019-0387-3
+- **Where:** Supplementary Tables 3 and 9
+- **Printed:** Column "Odds ratio of tagged SNP", with values such as −0.013869
+- **Should say:** Most likely regression coefficients (beta)
+- **How we know:** An odds ratio cannot be negative.
+- **Our results it touches:** 14 rows in Big Five, reported as coefficients
+- **Kind:** wrong identifier, position or figure in a table
+- **Second check:** the model-reviewer, 2026-12-27 (the label, not which measure was meant)
+- **State:** checked
+
+### 8. The number of people in the fracture scan is given two ways
+
+- **Paper:** Morris 2019, Nature Genetics, PMID 30598549, DOI 10.1038/s41588-018-0302-x
+- **Where:** Results, methods and Supplementary Table 4
+- **Printed:** 416,795 in the results and 426,795 in the methods. Controls: 373,611 in the text and 373,661 in Supplementary Table 4.
+- **Should say:** 426,795 people with 373,611 controls
+- **How we know:** 53,184 cases and 373,611 controls make 426,795. With 373,661 controls the sum is 426,845.
+- **Our results it touches:** 14 rows in Bones, joints and pain, which carry the table's count
+- **Kind:** counts, labels and names
+- **Second check:** the model-reviewer, 2026-12-27 (the different counts)
+- **State:** checked
+
+### 9. The number of controls is given two ways
+
+- **Paper:** Nethander 2023, Nature Genetics, PMID 37919453, DOI 10.1038/s41588-023-01527-3
+- **Where:** Results text against Table 1 and the methods
+- **Printed:** 970,623 in the text
+- **Should say:** 969,623
+- **How we know:** Table 1 adds 620,360 more controls and gives 1,589,983 in all. Only 969,623 makes that sum.
+- **Our results it touches:** 50 rows in Bones, joints and pain, which carry the right count
+- **Kind:** counts, labels and names
+- **Second check:** the model-reviewer, 2026-12-27
+- **State:** checked
+
+### 10. The number of new places differs by one
+
+- **Paper:** Stanaway 2025, Nature Communications, PMID 39934103, DOI 10.1038/s41467-024-55326-3
+- **Where:** Title, abstract and text against Supplementary Data 13
+- **Printed:** 67 new in the text, 66 in the table
+- **Should say:** For the authors to say
+- **How we know:** We counted 66 "Novel" and 21 "Known". The entry for rs2298526 still holds an author's own question about the earlier report.
+- **Our results it touches:** rs2298526 in Bones, joints and pain, called neither new nor known
+- **Kind:** counts, labels and names
+- **Second check:** the model-reviewer, 2026-12-27
+- **State:** checked
+
+## Candidates
+
+### 11. The gene named for a new blood clot finding is on another chromosome
+
+- **Paper:** Wolford 2025, Blood Advances, PMID 40554366, DOI 10.1182/bloodadvances.2024015790
+- **Where:** Table 1, results and discussion, rs11224340
+- **Printed:** ARHGAP4, "46 kb away"
+- **Should say:** Most likely ARHGAP42
+- **How we know:** Ensembl places ARHGAP4 on chromosome X and the variant on chromosome 11. ARHGAP42 starts about 49 kb from the variant.
+- **Our results it touches:** rs11224340 in Clots (thrombophilia)
+- **Kind:** changes a result: which version of a gene matters, or which gene
+- **Second check:** not yet
+- **State:** candidate
+
+### 12. A supplement calls the opposite version the risk version at three places
+
+- **Paper:** Epilepsy consortium (ILAE) 2023, Nature Genetics, PMID 37653029, DOI 10.1038/s41588-023-01485-w
+- **Where:** Supplementary Table 5 against Table 1
+- **Printed:** The supplement names G as the "risk allele" at rs13032423, rs4744696 and rs3740422, with odds ratios of 0.85, 0.93 and 1.15.
+- **Should say:** Probably the other letter at each place, if Table 1 counts its first letter.
+- **How we know:** At all three, the sign in Table 1 for its first letter gives G the opposite effect. An odds ratio below 1 also cannot belong to a risk version.
+- **Our results it touches:** rs13032423, rs4744696 and rs3740422 in Brain ageing; neither figure was used
+- **Kind:** changes a result: which version of a gene matters, or which gene
+- **Second check:** not yet
+- **State:** candidate
+
+### 13. The two versions of rs6725887 are swapped
+
+- **Paper:** Piryaei 2015, International Journal of Molecular and Cellular Medicine, PMID 26629484
+- **Where:** Results text and Table 2
+- **Printed:** C on about 90 % of chromosomes, T on about 10 %
+- **Should say:** T is the common version.
+- **How we know:** Ensembl gives T at 87 to 91 % in Europeans and Middle Eastern people. The text writes C>T and the table T>C.
+- **Our results it touches:** rs6725887 in Coronary, kept as a study without a finding
+- **Kind:** changes a result: which version of a gene matters, or which gene
+- **Second check:** not yet
+- **State:** candidate
+
+### 14. A dog blindness test may be placed one letter off
+
+- **Paper:** Donner 2023, PLOS Genetics, PMID 36848397, DOI 10.1371/journal.pgen.1010651
+- **Where:** Supplementary Table 1, PDE6B, Irish Setter
+- **Printed:** chr3:91747713 C>T
+- **Should say:** Possibly chr3:91747714, the change described in the 1993 paper (PMID 8387203)
+- **How we know:** The first paper writes TGG to TAG. The printed position gives TGA, a different stop. The authors must say which one their test reads.
+- **Our results it touches:** 3-91747714-C-T in Dog traits, which uses no figure from this paper
+- **Kind:** changes a result: which version of a gene matters, or which gene
+- **Second check:** raised again by the model-reviewer; needs a check of the test itself
+- **State:** candidate
+
+### 15. An odds ratio cannot go with its own probability
+
+- **Paper:** Riesmeijer 2024, Nature Communications, PMID 38172110, DOI 10.1038/s41467-023-44451-0
+- **Where:** Supplementary Data 3, rs11126214
+- **Printed:** 1.1 (1.04 to 1.17), frequency 0.05, probability 3.16e-18
+- **Should say:** About 1.33 with frequency 0.086, from Supplementary Data 5
+- **How we know:** Supplementary Data 5 gives an effect of 0.2838 with the same probability. That is an odds ratio of 1.33.
+- **Our results it touches:** none: we wrote no row because of this
+- **Kind:** wrong identifier, position or figure in a table
+- **Second check:** not yet
+- **State:** candidate
+
+### 16. An rs number has lost its last digit
+
+- **Paper:** Mishra 2022, Nature, PMID 36180795, DOI 10.1038/s41586-022-05165-3
+- **Where:** Supplementary Table 4A, ZFHX3, 16:73053022
+- **Printed:** rs235917
+- **Should say:** rs2359171
+- **How we know:** rs235917 is on chromosome 1. Supplementary Table 14 gives rs2359171 for the same position and letters.
+- **Our results it touches:** rs2359171 in Brain ageing, written with the right number
+- **Kind:** wrong identifier, position or figure in a table
+- **Second check:** not yet
+- **State:** candidate
+
+### 17. One frequency belongs to the other version
+
+- **Paper:** Kim 2024, Nature Genetics, PMID 38155330, DOI 10.1038/s41588-023-01584-8
+- **Where:** Table 2, rs10775809, European column
+- **Printed:** 10.1 %
+- **Should say:** 89.9 %
+- **How we know:** gnomAD gives A 89.9 % and T 10.1 % in Europeans. The other three populations in that row fit A.
+- **Our results it touches:** rs10775809 in Brain ageing
+- **Kind:** wrong identifier, position or figure in a table
+- **Second check:** not yet
+- **State:** candidate
+
+### 18. A variant is given the wrong chromosome
+
+- **Paper:** Jones 2017, Human Molecular Genetics, PMID 28199695, DOI 10.1093/hmg/ddx036
+- **Where:** Table 3, itch intensity, rs5756391
+- **Printed:** Chromosome 2, beside band 22q12.3
+- **Should say:** Chromosome 22
+- **How we know:** Ensembl places the variant on chromosome 22. Only the chromosome cell is wrong.
+- **Our results it touches:** none
+- **Kind:** wrong identifier, position or figure in a table
+- **Second check:** not yet
+- **State:** candidate
+
+### 19. Two variants carry a letter from the opposite strand
+
+- **Paper:** Riesmeijer 2024, Nature Communications, PMID 38172110, DOI 10.1038/s41467-023-44451-0
+- **Where:** Supplementary Data 3 against Supplementary Data 5
+- **Printed:** rs12881869 as A and rs17791680 as T
+- **Should say:** T and A, as in Supplementary Data 5
+- **How we know:** Frequency and effect are the same in both tables. The genome's forward strand has C/T and G/A.
+- **Our results it touches:** rs12881869 and rs17791680 in Bones, joints and pain, written from Supplementary Data 5
+- **Kind:** wrong identifier, position or figure in a table
+- **Second check:** not yet
+- **State:** candidate
+
+### 20. The legend calls logarithms odds ratios
+
+- **Paper:** Hardcastle 2021, Communications Biology, PMID 33649486, DOI 10.1038/s42003-021-01784-0
+- **Where:** Table 1 legend
+- **Printed:** Effect sizes "as Odds Ratios, OR", with values such as −0.191
+- **Should say:** Logarithms of odds ratios
+- **How we know:** An odds ratio cannot be negative. Supplementary Data 2 says "log of the Odds Ratios".
+- **Our results it touches:** the keratoconus rows in Eyes and ears, converted by us
+- **Kind:** wrong identifier, position or figure in a table
+- **Second check:** not yet
+- **State:** candidate
+
+### 21. Two probabilities do not follow from the printed effects
+
+- **Paper:** Tcheandjieu 2022, Nature Medicine, PMID 35915156, DOI 10.1038/s41591-022-01891-3
+- **Where:** Supplementary Table 2, rs5929743 and rs5975828
+- **Printed:** 4.91e-9 and 9.40e-9
+- **Should say:** Unknown. The authors may have used another test.
+- **How we know:** The printed effects and errors give 0.021 and 0.0014 in a standard two-sided test.
+- **Our results it touches:** rs5929743 and rs5975828 in Coronary, whose texts say that the size is uncertain
+- **Kind:** wrong identifier, position or figure in a table
+- **Second check:** raised by the model-reviewer; needs a check by someone else
+- **State:** candidate
+
+### 22. A probability does not follow from the printed interval
+
+- **Paper:** Schunkert 2008, Circulation, PMID 18362232, DOI 10.1161/CIRCULATIONAHA.107.730614
+- **Where:** Abstract, rs1333049
+- **Printed:** Odds ratio 1.24 (1.20 to 1.29), probability 6.04e-10
+- **Should say:** Unknown. The authors may have used another model for the probability.
+- **How we know:** The interval would give a probability near 1e-31. We read the abstract only.
+- **Our results it touches:** rs1333049 in Coronary
+- **Kind:** wrong identifier, position or figure in a table
+- **Second check:** not yet
+- **State:** candidate
+
+### 23. The shares of men and women do not match the counts
+
+- **Paper:** Stanaway 2025, Nature Communications, PMID 39934103, DOI 10.1038/s41467-024-55326-3
+- **Where:** Table 1
+- **Printed:** 504,527 men (47.4 %) and 49,074 women (5.8 %)
+- **Should say:** 91.1 % and 8.9 %
+- **How we know:** The study has 553,601 people.
+- **Our results it touches:** 87 back pain leads in Bones, joints and pain; the texts use the counts
+- **Kind:** counts, labels and names
+- **Second check:** not yet
+- **State:** candidate
+
+### 24. Two gene names are misspelled
+
+- **Paper:** Landi 2020, Nature Genetics, PMID 32341527, DOI 10.1038/s41588-020-0611-8
+- **Where:** Table 2, in the free copy at PubMed Central
+- **Printed:** FNM1 (rs117648907) and RETL1 (rs143190905)
+- **Should say:** FMN1 and RTEL1
+- **How we know:** Ensembl has no gene under the printed names. FMN1 and RTEL1 lie at those places, and the paper's text writes RTEL1. The journal's own page has not been compared.
+- **Our results it touches:** rs117648907 and rs143190905 in Skin and looks
+- **Kind:** counts, labels and names
+- **Second check:** not yet
+- **State:** candidate
+
+### 25. The number of patients may be counted two ways
+
+- **Paper:** Patel 2022, The Lancet Rheumatology, PMID 36043126, DOI 10.1016/S2665-9913(22)00180-1
+- **Where:** Text against Appendix Table 2
+- **Printed:** 2,908 patients in the text. The table lists 2,326 with trigger finger and 887 with both conditions, 3,213 together.
+- **Should say:** Unknown. The table may count people before exclusions.
+- **How we know:** Addition only. A question for the authors, not a mistake we can show.
+- **Our results it touches:** 5 rows in Bones, joints and pain
+- **Kind:** counts, labels and names
+- **Second check:** not yet
+- **State:** candidate
