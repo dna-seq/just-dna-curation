@@ -1,5 +1,12 @@
 # Module release readiness
 
+## 27 December · Scout’s revised author drafts
+
+[Cleared the revised set for drafting](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655585786). [Use the scout’s file](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655584989) in place of my second package.
+Checked the correspondence title, both sets of general factor loadings, all thirteen aligned signs, the epilepsy allele columns and the coronary Methods and tables.
+[The second independent review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655585472) used cached extracts. The coronary mismatch does not establish a row shift.
+The curator has the Gmail request. No author contact by this seat.
+
 ## 27 December · Corrected author drafts
 
 [Use the second package](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655584715). Both attachments matched after download.
