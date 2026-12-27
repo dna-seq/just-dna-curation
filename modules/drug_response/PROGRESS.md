@@ -471,3 +471,18 @@ calculation.
 - **Not for export yet:** warfarin stays out of `release_drugs` until the model-reviewer has rechecked the rows and
   the rendered page has been read for one thing: whether the grade printed beside a row looks like a grade of the
   CYP2C9 result itself. If it does, the export is held and the lead is told (the reviewer's condition).
+
+## CYP2C9: what the panel reads, corrected in all 42 rows (2026-12-27)
+
+- **The frozen panel defines `*1` over 88 positions, `*2` and `*3` over one each** (`seed/haplotypes.csv`). The texts
+  had said the test "reads two places" and that any other version "would be reported as the common form"; neither is
+  known. The model-reviewer found it and withdrew that part of its clearance of the painkiller rows (655556440).
+- **All 42 rows** (30 painkiller, 6 phenytoin, 6 warfarin) now say: "This report distinguishes *2 and *3. It cannot
+  reliably identify other reduced-function versions", and on `*1/*1` "Finding neither does not prove usual enzyme
+  activity". The reasons say the same. Done in the three scripts (f476a6954).
+- **Warfarin texts reordered:** the finding first, the clotting-time target in the scope sentence, the calculation
+  explained once, and a separate wider test said to take precedence over this limited call.
+- **The module seat was asked by the reviewer** to try a changed call at an unsupported position and a missing
+  position in the compiled panel before release, and to report whether each stays unresolved.
+- Waiting: the model-reviewer's recheck of the edited texts (asked in the message after 655556440).
+

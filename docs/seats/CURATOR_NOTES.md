@@ -7,6 +7,9 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 **The six warfarin rows are written and pushed (e55aa35a3) and are with the model-reviewer for its recheck
 (655555915). Nothing of mine is half done.**
 
+- **20:25 UTC: the panel wording is corrected in all 42 CYP2C9 rows (f476a6954)** at the reviewer's ask (655556440):
+  the panel defines `*1` over 88 positions, so no text says "reads two places" or promises a fallback to `*1`. The
+  warfarin texts were reordered (finding first). Sent back for recheck; PROGRESS.md's last block has the facts.
 - **Facts:** PROGRESS.md, blocks "Warfarin: source read, plan sent" and "Warfarin: six rows written". Script
   `curator-scripts/warf/rows.py` (`--write`, `--show`); note script `warf/notes.py` (52 quotes, keys in `warf/q.json`;
   Figure 2 is described in the note's body, read from CPIC's PDF). A correction goes into the script, then `--write`.
