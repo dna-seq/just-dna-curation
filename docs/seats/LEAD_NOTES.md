@@ -95,7 +95,7 @@ Three things for whoever builds the next rung (RM47):
 
 ## Where it stands, 2026-12-27 16:20 CET by the machine's clock — start here (the sections below are older)
 
-**Added 2026-12-27 about 16:20 CET by the machine's clock (Anton away since about 13:45).**
+**Added 2026-12-27 at 15:50 CET by the machine's clock (the heading above carries the earlier, faster clock; Anton away about two hours).**
 - The colour models are written as model terms, `modules/skin_looks/colour_model/model_terms.csv` (8726a6bed), outside
   `spec/` on purpose. Left of that item: the legal reading before a version returns a colour class, then the module
   seat moves the table into `spec/` and compiles it. Only my three new tests were run after it, not the whole suite.
