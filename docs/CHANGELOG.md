@@ -1,5 +1,9 @@
 ## 2026-12-27
 
+- `vocab.yaml` takes `waiting_drugs`: medicines whose rows are written and wait for a later release. `curate check
+  rows` reads their rows and `curate export` leaves them out, counting each by drug. Until now a row had to be
+  released the day it was written or the export refused the whole module, which kept 18 tests red while 42 rows of
+  seven medicines waited for review or for the phenytoin hold. A drug in neither list is still refused.
 - **The two reasoning scores were read once on people who published their genome, and we could not tell whether
   either points the right way** (`docs/SCORES_RESULT.md`). 175 European people of openSNP stated their schooling; the
   height score on the same people points the right way, so the method sees a score that works. The roadmap item is

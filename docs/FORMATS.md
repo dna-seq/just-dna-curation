@@ -65,6 +65,11 @@ evidence. The shape:
   (phenotype) lines and the `haplotypes.csv` and `allele_function.csv` lines of the genes they use, and counts each
   line it leaves out (`NOT_RELEASED`); a diplotype row for a drug the list lacks fails `curate check rows` and is
   refused by the export. The seed holds every panel, frozen once; a later gene is a line added here, never a re-seed.
+- `waiting_drugs`: only beside `release_drugs`, optional. The drugs whose rows are written and wait for a later
+  release, lower-cased: a medicine under review, or one a roadmap hold keeps back. `curate check rows` reads their
+  rows as any row, and `curate export` leaves them out and counts each by drug (`WAITING`), so a row that waits is
+  said aloud and never dropped quietly. A drug in both lists fails; a row of a drug in neither still fails and is
+  refused, which is what catches a mistyped name.
 - `directions`: the values a row's `direction` takes, and `orientation`, the allele a row's effect is written for
   (`risk-raising`, `fitness-raising`, `as anchor`), from the requirements.
 - `weight_scales`: a map from each scale's name to how a genotype's weight follows from the row's effect:

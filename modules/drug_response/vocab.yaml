@@ -147,6 +147,10 @@ recommendation_strengths: [strong, moderate, optional, none]
 # Each later gene adds one line here rather than a re-seed. REQUIREMENTS decision 1 sets the first
 # release at clopidogrel and CYP2C19 alone.
 release_drugs: [mercaptopurine, azathioprine, thioguanine, clopidogrel, omeprazole, lansoprazole, pantoprazole, dexlansoprazole, citalopram, escitalopram, codeine, tramadol, hydrocodone, tamoxifen, nortriptyline, desipramine, paroxetine, venlafaxine, atomoxetine, metoprolol]
+# Rows written and not yet released: `check rows` reads them and the export leaves them out, counting each. The five
+# anti-inflammatory medicines move up after 0.3.1; phenytoin waits on the roadmap's hold (the compiler must count
+# HLA genes first); warfarin waits on the model-reviewer's recheck.
+waiting_drugs: [celecoxib, flurbiprofen, ibuprofen, meloxicam, piroxicam, phenytoin, warfarin]
 
 heritability:
 heritability_unknown:
