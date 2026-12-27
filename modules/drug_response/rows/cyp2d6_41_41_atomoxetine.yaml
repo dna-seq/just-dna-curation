@@ -49,15 +49,15 @@ contexts:
     to be cleared more slowly and to reach a higher level in the blood. The guideline says that may make side effects
     more likely, and that people who clear the medicine slowly may also improve more and need a lower final dose. It
     adds that people with this result may stop the medicine more often than poor metabolizers, people with no working
-    copy. The 2019 CPIC guideline advises a slower start for adults: begin at the usual starting dose and stay on it
-    for two weeks; the dose is raised after that only if the medicine is not working and causes no side effects. If it
-    still is not working two weeks after that, the prescriber can check the amount of the medicine in the blood and,
-    if that amount is low, consider raising the dose in proportion. If side effects become unacceptable at any time,
-    it advises considering a lower dose. It calls this advice moderate, the middle of its three grades. The guideline
-    adds that some other medicines strongly block this enzyme, bupropion, fluoxetine and paroxetine among them: a
-    person taking one clears atomoxetine as slowly as someone with no working copy, even with an ordinary result here.
-    It also says the gene result is one of several things a prescriber weighs. Any change to what you take is your
-    prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+    copy. Using today's score for this pair, CPIC advises a slower start for adults: begin at the usual starting dose
+    and stay on it for two weeks; the dose is raised after that only if the medicine is not working and causes no side
+    effects. If it still is not working two weeks after that, the prescriber can check the amount of the medicine in
+    the blood and, if that amount is low, consider raising the dose in proportion. If side effects become unacceptable
+    at any time, it advises considering a lower dose. It calls this advice moderate, the middle of its three grades.
+    The guideline adds that some other medicines strongly block this enzyme, bupropion, fluoxetine and paroxetine
+    among them. These medicines can slow the breakdown of atomoxetine, even if your genetic result suggests ordinary
+    enzyme activity. It also says the gene result is one of several things a prescriber weighs. Any change to what you
+    take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 - clinical_context: children
   recommendation_strength: moderate
   state: risk
@@ -73,15 +73,15 @@ contexts:
     to be cleared more slowly and to reach a higher level in the blood. The guideline says that may make side effects
     more likely, and that people who clear the medicine slowly may also improve more and need a lower final dose. It
     adds that people with this result may stop the medicine more often than poor metabolizers, people with no working
-    copy. The 2019 CPIC guideline advises a slower start for children: begin at the usual starting dose for the
-    child's weight and stay on it. If the medicine is not working after two weeks and causes no side effects, the
-    prescriber can check the amount of the medicine in the blood and, if that amount is low, consider raising the dose
-    in proportion; the level is checked before any increase. If side effects become unacceptable at any time, it
-    advises considering a lower dose. It calls this advice moderate, the middle of its three grades. The guideline
-    adds that some other medicines strongly block this enzyme, bupropion, fluoxetine and paroxetine among them: a
-    person taking one clears atomoxetine as slowly as someone with no working copy, even with an ordinary result here.
-    It also says the gene result is one of several things a prescriber weighs. Any change to what you take is your
-    prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+    copy. Using today's score for this pair, CPIC advises a slower start for children: begin at the usual starting
+    dose for the child's weight and stay on it. If the medicine is not working after two weeks and causes no side
+    effects, the prescriber can check the amount of the medicine in the blood and, if that amount is low, consider
+    raising the dose in proportion; the level is checked before any increase. If side effects become unacceptable at
+    any time, it advises considering a lower dose. It calls this advice moderate, the middle of its three grades. The
+    guideline adds that some other medicines strongly block this enzyme, bupropion, fluoxetine and paroxetine among
+    them. These medicines can slow the breakdown of atomoxetine, even if your genetic result suggests ordinary enzyme
+    activity. It also says the gene result is one of several things a prescriber weighs. Any change to what you take
+    is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-30801677
   quote: q27
@@ -89,7 +89,7 @@ studies:
   population: >-
     People given atomoxetine in the studies the guideline reviews, children
   study_design: clinical_guideline
-  analysis_note: "CPIC's graded recommendation for an activity score of 0.5, Table 2 (children), 2019"
+  analysis_note: "CPIC's graded recommendation for an activity score of 0.5, Table 2 (children), 2019; the pair scored 1.0 in 2019 and scores 0.5 in CPIC's record today, which gives it these steps"
   statistical_test: >-
     The prescribing guideline's own graded advice for children, as it stood in 2019
   curator: claude-fable-5-2
@@ -99,7 +99,7 @@ studies:
   population: >-
     People given atomoxetine in the studies the guideline reviews, adults
   study_design: clinical_guideline
-  analysis_note: "CPIC's graded recommendation for an activity score of 0.5, Table 3 (adults), 2019"
+  analysis_note: "CPIC's graded recommendation for an activity score of 0.5, Table 3 (adults), 2019; the pair scored 1.0 in 2019 and scores 0.5 in CPIC's record today, which gives it these steps"
   statistical_test: >-
     The prescribing guideline's own graded advice for adults, as it stood in 2019
   curator: claude-fable-5-2

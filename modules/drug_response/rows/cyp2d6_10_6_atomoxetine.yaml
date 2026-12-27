@@ -53,9 +53,9 @@ contexts:
     is not working two weeks after that, the prescriber can check the amount of the medicine in the blood and, if that
     amount is low, consider raising the dose in proportion. If side effects become unacceptable at any time, it
     advises considering a lower dose. It calls this advice moderate, the middle of its three grades. The guideline
-    adds that some other medicines strongly block this enzyme, bupropion, fluoxetine and paroxetine among them: a
-    person taking one clears atomoxetine as slowly as someone with no working copy, even with an ordinary result here.
-    It also says the gene result is one of several things a prescriber weighs. Any change to what you take is your
+    adds that some other medicines strongly block this enzyme, bupropion, fluoxetine and paroxetine among them. These
+    medicines can slow the breakdown of atomoxetine, even if your genetic result suggests ordinary enzyme activity. It
+    also says the gene result is one of several things a prescriber weighs. Any change to what you take is your
     prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 - clinical_context: children
   recommendation_strength: moderate
@@ -77,8 +77,8 @@ contexts:
     can check the amount of the medicine in the blood and, if that amount is low, consider raising the dose in
     proportion; the level is checked before any increase. If side effects become unacceptable at any time, it advises
     considering a lower dose. It calls this advice moderate, the middle of its three grades. The guideline adds that
-    some other medicines strongly block this enzyme, bupropion, fluoxetine and paroxetine among them: a person taking
-    one clears atomoxetine as slowly as someone with no working copy, even with an ordinary result here. It also says
+    some other medicines strongly block this enzyme, bupropion, fluoxetine and paroxetine among them. These medicines
+    can slow the breakdown of atomoxetine, even if your genetic result suggests ordinary enzyme activity. It also says
     the gene result is one of several things a prescriber weighs. Any change to what you take is your prescriber's to
     make; nothing here is a reason to change or stop a medicine on your own.
 studies:
