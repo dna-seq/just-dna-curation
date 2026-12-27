@@ -57,6 +57,10 @@ groups:
     method: clinical-guideline
     category: "Metoprolol, a beta-blocker for the heart and blood pressure"
     source: "the CPIC guideline for CYP2D6 and other genes and beta-blocker therapy, 2024 (pmid-38951961)"
+  anti_inflammatory_cpic:
+    method: clinical-guideline
+    category: "Anti-inflammatory painkillers: how fast your body clears them"
+    source: "the CPIC guideline for CYP2C9 and nonsteroidal anti-inflammatory drugs, 2020 (pmid-32189324)"
 
 directions: [higher, lower, unknown]
 orientation: "the allele pair written as the panel's own diplotypes.csv writes it, which orders the two as text and
@@ -65,7 +69,7 @@ orientation: "the allele pair written as the panel's own diplotypes.csv writes i
 weight_scales:
   none:
     compute: none
-    groups: [clopidogrel_cpic, acid_blocker_cpic, citalopram_cpic, thiopurine_cpic, opioid_cpic, tamoxifen_cpic, tricyclic_cpic, paroxetine_venlafaxine_cpic, atomoxetine_cpic, metoprolol_cpic]
+    groups: [clopidogrel_cpic, acid_blocker_cpic, citalopram_cpic, thiopurine_cpic, opioid_cpic, tamoxifen_cpic, tricyclic_cpic, paroxetine_venlafaxine_cpic, atomoxetine_cpic, metoprolol_cpic, anti_inflammatory_cpic]
 
 significance:
   significant: 5.0e-8
@@ -151,5 +155,8 @@ heritability_unknown:
     carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
     which is what a heritability figure measures."
   metoprolol_cpic: "a share for a population does not apply here. This section reads the two gene versions you
+    carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
+    which is what a heritability figure measures."
+  anti_inflammatory_cpic: "a share for a population does not apply here. This section reads the two gene versions you
     carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
     which is what a heritability figure measures."

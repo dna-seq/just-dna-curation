@@ -358,3 +358,34 @@ Next for CYP2D6: metoprolol (pmid-38951961).
 Next: CYP2C9 with VKORC1. The frozen seed holds no warfarin line keyed on a CYP2C9 pair (its CYP2C9 lines are five
 anti-inflammatory medicines and phenytoin, six pairs each), and VKORC1 is a variant-only panel: the plan must say what
 a warfarin row would be keyed on before anything is written.
+
+## CYP2C9: the five anti-inflammatory medicines are rows (2026-12-27)
+
+- **30 rows, six pairs for each of celecoxib, flurbiprofen, ibuprofen, meloxicam and piroxicam, one context**, group
+  `anti_inflammatory_cpic`, written by `curator-scripts/nsaid/rows.py` (`--write` rewrites all 30, so a later edit
+  goes into the script). Every row is `kept` in grade and phenotype. The five `*1/*2` rows carry the corrected
+  advice, the usual starting dose of a score of 1.5, and their verdict reason says what the frozen line holds instead.
+- **Four headline levels**: usual (a score of 2), mildly reduced (1.5), reduced (1), little or no (0.5 and 0)
+  CYP2C9 activity. The first two are `neutral`, the last two `risk`.
+- **What each text holds, by the model-reviewer's rules (655501304):** the test reads two places and detects only
+  `*2` and `*3`; no milligrams; the wait before an increase is the medicine's own and is said to be a wait, not a
+  minimum course (eight days for celecoxib and five for ibuprofen and flurbiprofen at a poor result, seven for
+  meloxicam at a score of 1); blood pressure and kidney function wherever CPIC asks for monitoring; for ibuprofen,
+  use without a prescription, and at a score of 1 or below the ask to check with a pharmacist or prescriber first;
+  CYP2C8 as a possibility this test does not read, on every ibuprofen row whose pair holds `*2`.
+- **A pooled figure stands only on the row of the pair it was measured in**: `*1/*2` for celecoxib and ibuprofen,
+  `*1/*3` for celecoxib, ibuprofen and meloxicam, `*3/*3` for celecoxib. No `*2/*2` or `*2/*3` row carries one.
+- **The line on a higher risk at an intermediate result is written only where CPIC's database carries it** for that
+  medicine and score: every score of 1.5, and a score of 1 for all but piroxicam, whose advice there is another
+  medicine.
+- **CPIC's record was read again before the rows** (seventh reading, q168 to q170 of corpus/db-cpic-2026-12-27.md):
+  the function and value of `*1`, `*2` and `*3`, and all 25 advice lines fetched again and found unchanged since the
+  sixth reading. CPIC's guideline list names one guideline for CYP2C9 and these medicines.
+- **Checks:** `check quotes` locates all 509; `check reader` passes; `check rows` fails on 31 lines, all the module
+  seat's to clear: the five medicines are not in `release_drugs` (30), and the README's heritability table has no
+  row for "Anti-inflammatory painkillers: how fast your body clears them" (1).
+- **The module seat also owes** the ten `*1` reference letters of CYP2C9 (listed in the block above), which
+  `curate export` accepts only once a CYP2C9 medicine is released.
+
+Next: phenytoin, whose advice CPIC keys on HLA-B and CYP2C9 together, and warfarin, where the plan must first say
+what a row can honestly be without the dosing calculation. Each gets its own plan to the model-reviewer.

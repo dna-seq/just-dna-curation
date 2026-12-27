@@ -1,0 +1,270 @@
+diplotype:
+  gene: CYP2C9
+  haplotype_a: '*2'
+  haplotype_b: '*2'
+gene: CYP2C9
+drug: piroxicam
+group: anti_inflammatory_cpic
+verdict: kept
+verdict_reason: >-
+  Kept from the panel: CPIC's 2020 guideline gives this advice for piroxicam and grades it moderate
+  (pmid-32189324#q50), as the panel's own diplotypes.csv line does, and CPIC's database, read 2026-12-27, carries the
+  same advice and grade at this pair's activity score (db-cpic-2026-12-27#q164). The phenotype is the guideline's own
+  for this score (pmid-32189324#q3; pmid-32189324#q36). The panel reads two sites of the gene and reports *1 where
+  neither is changed, which the guideline warns can hide a rarer version (pmid-32189324#q32). Compared against
+  production just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it names no CYP2C9 row at all, so this
+  answer repeats nothing in production.
+tier:
+  value: A
+  cites:
+  - pmid-32189324#q50
+  - db-cpic-2026-12-27#q164
+flags:
+- token: limited_panel
+  cites:
+  - pmid-32189324#q32
+phenotype_call:
+  phenotype: Intermediate Metabolizer
+  cites:
+  - pmid-32189324#q3
+  - pmid-32189324#q36
+  - db-cpic-2026-12-27#q169
+  - db-cpic-2026-12-27#q169
+contexts:
+- clinical_context: any_use
+  recommendation_strength: moderate
+  state: risk
+  phenotype: Piroxicam, reduced CYP2C9 activity
+  conclusion: >-
+    Piroxicam is an anti-inflammatory painkiller. The enzyme the gene CYP2C9 makes breaks piroxicam down. When that
+    enzyme does less work, the medicine leaves the body more slowly and reaches a higher level in the blood. The
+    markers in your file match two copies of a version (*2) that works less well than the common one, one from each
+    parent. This test reads two places in the gene and can detect only the versions *2 and *3. Other less active
+    versions exist, and the test does not read them. CPIC, the body that writes these prescribing guidelines, gives
+    each version a value and adds the two. This pair scores 1 out of 2, which it calls an intermediate metabolizer
+    with moderately reduced enzyme work. So piroxicam is expected to leave the body more slowly and to reach a higher
+    level in the blood, which may make side effects more likely. Piroxicam normally takes days to leave the body. The
+    guideline says this adds to the possible risk when the enzyme does less work, and that too little is known to
+    adjust its dose step by step. The 2020 CPIC guideline advises choosing another medicine instead of piroxicam: a
+    medicine that CYP2C9 does not break down, or one whose level these gene versions do not change much, or an
+    anti-inflammatory painkiller that CYP2C9 does break down but that leaves the body faster. It gives no reduced dose
+    for this result. It calls this advice moderate, the middle of its three grades. As examples of painkillers not
+    mainly broken down by CYP2C9, the guideline names aspirin, ketorolac, naproxen and sulindac. These medicines are
+    not interchangeable. The guideline says the choice depends on what the treatment is for and on the person's own
+    risks of side effects, so it is one to make with a prescriber or pharmacist. CPIC states the limits of this
+    advice. For most of these painkillers, it graded the evidence that these gene versions raise the level of the
+    medicine in the blood as moderate to high. It graded the evidence that they lead to more side effects as weak in
+    most cases. The advice rests on the reasoning that most side effects of these painkillers grow with the dose, so a
+    higher level is assumed to mean a higher risk. The guideline says there is little evidence so far that choosing a
+    painkiller or its dose by this result improves how patients fare. The guideline says this advice can be applied
+    whatever the length of treatment. For people with an intermediate or poor result, the guideline recommends
+    avoiding these painkillers together with warfarin or a similar blood thinner. It reports a higher risk of major
+    bleeding with that combination than for people with a normal result. Whatever the gene result, the guideline says
+    these painkillers should be avoided by people with poor kidney function or heart failure, and by people at high
+    risk of side effects on the heart, circulation, stomach or gut. It calls the gene result just one of the things a
+    prescriber weighs. The guideline says it may be appropriate to apply this advice to adolescents, and possibly to
+    younger children, with close monitoring. Any change to what you take is your prescriber's to make; nothing here is
+    a reason to change or stop a medicine on your own.
+studies:
+- note: pmid-32189324
+  quote: q50
+  role: anchor
+  population: >-
+    People given an anti-inflammatory painkiller in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 4, 2020"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for piroxicam, as it stood in 2020
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q3
+  role: other
+  population: >-
+    People whose pair of CYP2C9 versions gives this activity score
+  study_design: clinical_guideline
+  analysis_note: "CPIC's assignment of a phenotype to each activity score, 2020"
+  statistical_test: >-
+    The guideline's assignment of a phenotype to an activity score
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q36
+  role: other
+  population: >-
+    People whose pair of CYP2C9 versions gives this phenotype
+  study_design: clinical_guideline
+  analysis_note: "CPIC's definition of the phenotype, Table 1, 2020"
+  statistical_test: >-
+    The guideline's definition of the phenotype, with an example pair
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q2
+  role: other
+  population: >-
+    People tested for CYP2C9 versions
+  study_design: clinical_guideline
+  analysis_note: "CPIC's values for each version, 2020"
+  statistical_test: >-
+    The guideline's scoring of a pair from its two versions
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q1
+  role: other
+  population: >-
+    People tested for CYP2C9 versions
+  study_design: clinical_guideline
+  analysis_note: "CPIC's grouping of the versions by function, 2020"
+  statistical_test: >-
+    The guideline's list of normal, decreased and no function versions, most of which this panel does not read
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q32
+  role: other
+  population: >-
+    People tested for CYP2C9 versions
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on versions a test does not include, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on a default *1 result, 2020
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q4
+  role: other
+  population: >-
+    People with the *2/*2 pair
+  study_design: clinical_guideline
+  analysis_note: "CPIC's move of *2/*2 to the intermediate group, 2020"
+  statistical_test: >-
+    The guideline's change of the phenotype for this pair, 2020
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q27
+  role: other
+  population: >-
+    People given piroxicam or tenoxicam
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on how long piroxicam stays in the body, 2020"
+  statistical_test: >-
+    The prescribing guideline's reasoning, 2020
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q22
+  role: other
+  population: >-
+    People for whom another anti-inflammatory painkiller is considered
+  study_design: clinical_guideline
+  analysis_note: "CPIC's list of other medicines, 2020"
+  statistical_test: >-
+    The prescribing guideline's examples of medicines not mainly broken down by CYP2C9, or not affected by its
+    versions, 2020
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q23
+  role: other
+  population: >-
+    People for whom another anti-inflammatory painkiller is considered
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that these medicines are not interchangeable, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on choosing another medicine, 2020
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q8
+  role: other
+  population: >-
+    People given an anti-inflammatory painkiller in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's grading of the evidence on drug levels, 2020"
+  statistical_test: >-
+    The prescribing guideline's grading of its own evidence, 2020
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q9
+  role: other
+  population: >-
+    People given an anti-inflammatory painkiller in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's grading of the evidence on response and side effects, 2020"
+  statistical_test: >-
+    The prescribing guideline's grading of its own evidence, 2020
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q11
+  role: other
+  population: >-
+    People given an anti-inflammatory painkiller in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of the assumption its advice rests on, 2020"
+  statistical_test: >-
+    The prescribing guideline's reasoning, 2020
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q31
+  role: other
+  population: >-
+    People given an anti-inflammatory painkiller in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on evidence that prescribing by genotype improves outcomes, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on its own advice, 2020
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q12
+  role: other
+  population: >-
+    People given an anti-inflammatory painkiller in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that the advice holds whatever the length of treatment, 2020"
+  statistical_test: >-
+    The prescribing guideline's statement of its scope, 2020
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q29
+  role: other
+  population: >-
+    People with a less active CYP2C9 version who take warfarin or a similar blood thinner with an anti-inflammatory
+    painkiller
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on the combination with warfarin, 2020"
+  statistical_test: >-
+    The prescribing guideline's summary of the studies it cites, 2020
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q30
+  role: other
+  population: >-
+    People with an intermediate or poor CYP2C9 result
+  study_design: clinical_guideline
+  analysis_note: "CPIC's advice on the combination with warfarin, 2020"
+  statistical_test: >-
+    The prescribing guideline's advice, given in its text and not graded, 2020
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q34
+  role: other
+  population: >-
+    People with kidney disease or heart failure, or at high risk of side effects
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on who should avoid these medicines whatever the genotype, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on what else bears on prescribing, 2020
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q33
+  role: other
+  population: >-
+    People prescribed an anti-inflammatory painkiller
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that the genotype is one factor among several, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on what else bears on prescribing, 2020
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q28
+  role: other
+  population: >-
+    Adolescents and younger children given an anti-inflammatory painkiller
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on children, 2020"
+  statistical_test: >-
+    The prescribing guideline's caveat on applying its advice to children, 2020
+  curator: claude-fable-5-2
