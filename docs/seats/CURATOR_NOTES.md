@@ -2,6 +2,37 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-27, 20:00 CET)
+
+- **Atomoxetine is 21 rows with two contexts each, pushed** (13cd622cf, index 24f1bd126); examples are with the
+  model-reviewer (655487964), whose plan answer was 655486574. Its headline at a score of 1.0 has six words where the
+  reviewer's has seven (`check rows` refuses seven). The module seat owes the README heritability line. Not read: the
+  Dutch working group's advice on atomoxetine.
+- **In hand, not started in the rows: the thiopurine revision the model-reviewer asked for (655485420).** Plan sent in
+  655488453; read it there before writing. What is known:
+  - CPIC's 2025 update is **pmid-41618934**, full text in the cache, read whole; **no corpus note yet**. Its Tables 2, 3
+    and 4 (mercaptopurine, thioguanine, azathioprine) give the advice by both genes together.
+  - CPIC's database lines for the three drugs are in the session scratchpad only (`cpic_<drug>.json`, 35 lines each,
+    keyed on TPMT and NUDT15 phenotype, `Indeterminate` for a gene not called): fetch again with
+    `api.cpicpgx.org/v1/recommendation_view?drugname=eq.<drug>` and `pair_view`. They agree with the tables.
+  - The single-gene lines ("Based on TPMT, ...") carry these grades: mercaptopurine strong throughout; azathioprine
+    strong, and moderate when both genes are intermediate; thioguanine moderate for an intermediate result, strong for
+    normal and poor. Ranges: 30 to 80 per cent for one intermediate gene, 20 to 50 for both, each only where the
+    starting dose is at or above the standard one. Two non-working copies in either gene decide: a tenth of the dose
+    three days a week (mercaptopurine for a cancer, thioguanine), another kind of medicine (azathioprine, and
+    mercaptopurine outside cancer).
+  - The texts must say: the usual dose only if the other gene is ordinary too; "has its own result in this section
+    where this test could read it"; the guideline's rule for a missing second gene (advice from one gene may be used,
+    10 to 15 per cent of patients have an actionable result in the gene not tested).
+  - **A correction to the guideline exists (PMID 42050374) and nobody has read it**: PubMed Central holds no body.
+    Next rungs: the literature tools, then a headless browser on DOI 10.1002/cpt.70298. Until then the note says its
+    content is unknown.
+  - Build: copy `curator-scripts/drugs/thio_rows.py` (it writes all 54 rows, 2018 texts) to a 2025 version with a new
+    note script for pmid-41618934 and a fourth database reading (`db_q.json` keys, note at q67 now); keep the NUDT15
+    `*2` exclusions of 7f34c0da7 (`panel_additions/UNDEFINABLE.csv`; only nine NUDT15 rows exist). **Never run the old
+    `thio_rows.py --write`.**
+- Then metoprolol (pmid-38951961), then CYP2C9 with VKORC1.
+
 ## State (2026-12-27, 18:00 CET)
 
 - **The scout has my answer on mistakes found in papers** (reply 655485794 under 655484535), so the "owed to the scout"
