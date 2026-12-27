@@ -107,6 +107,12 @@ Three things for whoever builds the next rung (RM47):
   cohort genomes. NUDT15's two reference letters are the curator's; the rest waits on just-dna-lite.
 - **The phenytoin hold:** the fix is out as enricher 0.15.1; the roadmap item says what still holds. Phenytoin stays in
   `waiting_drugs` until the twelve seed lines are drafted again and read against the guideline.
+- **The pharm-variant table, read on format 0.15.0 before any code** (`just_dna_format.meta.PharmVariantRow`): `drug` and
+  `conclusion` are required; optional are `conclusion_lay`, `conclusion_concise`, `rsid`, `chrom`, `start`, `ref`, `alts`,
+  `gene`, `requires_callable`, `genotype`, `variant_key`, `authored_ident`, `phenotype_category`, `annotation_id`,
+  `response`, `evidence_level`, `pmid`, `doi`, `trait_efo_id`. No direction, strength or context column. The pulled DPYD
+  panel has 30 lines over rs3918290 (12), rs55886062 (9) and rs67376798 (9), two medicines, genotype spelled `A/C`,
+  and leaves `chrom`, `start`, `ref` empty. Not started beyond this; `docs/FORMATS.md`'s diplotype section is the model.
 - The shared clone's `main` is one commit ahead and three behind `origin/main` (the module seat's f37e1cdae, unpushed
   when read at 23:30 CET). Not touched by me.
 
