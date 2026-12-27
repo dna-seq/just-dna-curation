@@ -325,7 +325,7 @@ def check_alleles(root: Path, modules: list[str] | None, cache: Path, get: Calla
         if not d.is_dir():
             findings.append(Finding(Kind.NO_MODULE, name, d, "", "no such module"))
             continue
-        build = module_build(d)
+        build = rows_build(d)
         if build is not None and build not in HUMAN_BUILDS:
             # a human record says nothing about a dog's position, so the question is asked of the assembly instead
             findings += non_human_findings(d, name, build, root_assemblies, cache, get)
@@ -374,6 +374,23 @@ def module_build(module_dir: Path) -> str | None:
         return None
     build = loaded.get("genome_build")
     return str(build) if build else None
+
+
+def rows_build(module_dir: Path) -> str | None:
+    """The assembly a module's rows stand on: its vocabulary's `rows_genome_build` where it names one, else the
+    assembly its spec publishes on (D44). A row keeps the position its paper states, so a row is held against this
+    one; held against the assembly the spec publishes on, every row of a module that publishes elsewhere reads
+    the wrong base, or none."""
+    vocab = module_dir / "vocab.yaml"
+    if vocab.is_file():
+        try:
+            loaded = yaml.safe_load(vocab.read_text(encoding="utf-8")) or {}
+        except yaml.YAMLError:
+            loaded = {}
+        value = loaded.get("rows_genome_build") if isinstance(loaded, dict) else None
+        if value:
+            return str(value)
+    return module_build(module_dir)
 
 
 def reference_findings(ref: str, found: str | None, where: str, module: str, path: Path) -> list[Finding]:
@@ -684,7 +701,7 @@ def indel_findings(root: Path, modules: list[str] | None, cache: Path | None = N
         if not folder.is_dir():
             out.append(Finding(Kind.NO_MODULE, name, folder, "", "no such module"))
             continue
-        build = module_build(folder) or "GRCh38"
+        build = rows_build(folder) or "GRCh38"
         rows = []
         for path in sorted((folder / "rows").glob("*.yaml")):
             m = SITE.match(path.stem)

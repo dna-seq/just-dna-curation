@@ -1,5 +1,9 @@
 ## 2026-12-27
 
+- **`check alleles` and `check indels` hold a row against the assembly it stands on.** Both read the spec's
+  `genome_build` alone, so a module that publishes on a newer assembly than its rows are written on (D44) had every
+  row read on the wrong one: a wrong base, or "not held on this machine". They now read `rows_genome_build` from the
+  module's `vocab.yaml` first, as the export already did, and the spec's build where the vocabulary names none.
 - **RM38: the held-out people were read, once, and we did not beat the published colour model.** The difference in mean AUC
   is +0.001 for eyes (interval -0.011 to +0.013, 497 people) and +0.014 for hair (-0.023 to +0.051, 272 people): we could
   not tell the two apart. The leakage check could not run, because the kinship band it uses held almost every held-out

@@ -182,6 +182,8 @@ verdicts only.
   Where the newest assembly itself carries the change, or runs the other way there, the change and ten letters either
   side are compared whole and the letters rewritten in every cell that names one; a reader's sentence naming a letter
   that is different there refuses the export.
+  `check alleles` and `check indels` read the same line, so a row is held against the assembly it stands on and
+  never against the one the spec publishes on.
   The rows do not move — they keep the position their paper states, which is what a reviewer follows back to a
   table — so a reader can always see which number a person read and which an arithmetic produced. The check is
   the point rather than the carrying: a lift returns a clean single mapping with no warning into the wrong

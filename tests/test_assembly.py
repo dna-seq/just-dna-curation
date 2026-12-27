@@ -14,7 +14,7 @@ from pathlib import Path
 import pytest
 import yaml
 
-from just_dna_curation.alleles import check_alleles, module_build, non_human_findings
+from just_dna_curation.alleles import check_alleles, indel_findings, module_build, non_human_findings, rows_build
 from just_dna_curation.assembly import assemblies_root, bases_at, builds, contig_accession
 from just_dna_curation.check import Kind
 
@@ -169,6 +169,44 @@ def test_a_human_module_still_takes_the_human_route(tmp_path: Path, assemblies: 
     found = check_alleles(tmp_path, ["human"], tmp_path / "cache", get)
     assert asked, "a human module must still be asked of the human record"
     assert [f.kind for f in found] == [Kind.NO_RECORD]
+
+
+def _publishes_elsewhere(root: Path, stems: list[str]) -> Path:
+    """A module whose spec publishes on an assembly this machine does not hold, its rows standing on the fixture's."""
+    d = _module(root, "dog", "NewerAsm2.0", stems)
+    (d / "vocab.yaml").write_text(yaml.safe_dump({"rows_genome_build": "FixtureAsm1.0"}))
+    return d
+
+
+def test_the_rows_stand_on_the_vocabularys_build_where_it_names_one(tmp_path: Path) -> None:
+    d = _publishes_elsewhere(tmp_path, [])
+    assert (module_build(d), rows_build(d)) == ("NewerAsm2.0", "FixtureAsm1.0")
+    plain = _module(tmp_path, "cat", "FixtureAsm1.0", [])
+    assert rows_build(plain) == module_build(plain) == "FixtureAsm1.0"
+    assert rows_build(tmp_path / "modules" / "nothing") is None
+
+
+def test_a_row_is_held_against_the_build_it_stands_on_not_the_one_the_spec_publishes_on(
+        tmp_path: Path, assemblies: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("CURATION_ASSEMBLIES", str(assemblies))
+    right, other = 137, 150
+    wrong = "A" if SEQ3[other - 1] != "A" else "C"
+    _publishes_elsewhere(tmp_path, [f"3-{right}-{SEQ3[right - 1]}-T", f"3-{other}-{wrong}-T"])
+    found = _check(tmp_path, "dog")
+    # read on the fixture: the right base passes and the wrong one fails; "no such build" would be the old answer
+    assert Kind.NO_REFERENCE not in [f.kind for f in found]
+    assert [f.path.stem.split("-")[1] for f in found if f.kind is Kind.RULE] == [str(other)]
+
+
+def test_an_indel_row_is_held_against_the_build_it_stands_on(tmp_path: Path, assemblies: Path,
+                                                             monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("CURATION_ASSEMBLIES", str(assemblies))
+    pos = 137
+    _publishes_elsewhere(tmp_path, [f"3-{pos}-{SEQ3[pos - 1:pos + 1]}-{SEQ3[pos - 1]}"])
+    found = [f for f in indel_findings(tmp_path, ["dog"], None, None) if f.kind is not Kind.ROW]
+    # whatever it says of the spelling, it read the fixture: "NewerAsm2.0 is not held" would be the old answer
+    assert not [f for f in found if "NewerAsm2.0" in f.detail]
+    assert Kind.NO_REFERENCE not in [f.kind for f in found]
 
 
 def test_the_build_is_read_from_the_spec(tmp_path: Path) -> None:
