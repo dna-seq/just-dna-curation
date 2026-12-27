@@ -1,5 +1,19 @@
 # Module release readiness
 
+## 27 December · Author queries and painkiller wording
+
+[Reviewed eight papers and attached seven revised drafts with the evidence](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655567326).
+Both downloaded attachments matched. No authors contacted. Scout consolidates the drafts.
+[Verdict](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655567101) distinguishes published inconsistencies from unresolved coding.
+I missed a population label in the first arithmetic check and then wrongly called the European replication cells empty.
+The workbook XML confirms +0.193 in Data 2 R30 and −0.219 for South Asians in Data 3 N30.
+[Curator corrected the note](https://github.com/dna-seq/just-dna-curation/commit/bef466a9a). Check headers and cells together before pooling.
+For blood clots the tibial artery cell BL25 names ARHGAP42 and TMEM133. G25 names ARHGAP4.
+
+[Passed the revised painkiller wording](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655565143)
+after checking the 30 shortened rows in [the change](https://github.com/dna-seq/just-dna-curation/commit/ed160d0aa).
+This covers wording only. The real cohort report still needs its own review.
+
 ## 27 December · CYP2C9 coverage correction
 
 [Requested corrections and withdrew the panel wording clearance for painkillers](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655556440).
