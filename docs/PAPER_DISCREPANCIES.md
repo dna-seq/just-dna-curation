@@ -13,7 +13,7 @@ the just-dna-seq paper (Anton, 2026-12-27; D47).
 | Checked a second time against the paper | 19 |
 | Candidates, waiting for that second check or for the authors' explanation | 11 |
 | Withdrawn, no mistake shown | 3 |
-| Change a result: checked, and candidates | 6, and 9 |
+| Change a result: checked, and candidates | 5, and 9 |
 | Sent | 0 |
 | Confirmed by the authors | 0 |
 
@@ -39,7 +39,7 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 | 1 | [Patel 2022](https://pubmed.ncbi.nlm.nih.gov/36043126/) | Two tables disagree on which way the Finnish result for rs4244811 points | changes a result | checked |
 | 2 | [Smith 2023](https://pubmed.ncbi.nlm.nih.gov/37945700/) | The table and the text disagree on which APOE version raises the risk of falling | changes a result | checked |
 | 3 | [Patel 2022](https://pubmed.ncbi.nlm.nih.gov/36043126/) | An odds ratio lies outside its own interval | changes a result | checked |
-| 4 | [Hardcastle 2021](https://pubmed.ncbi.nlm.nih.gov/33649486/) | One region is placed on two chromosomes | changes a result | checked |
+| 4 | [Hardcastle 2021](https://pubmed.ncbi.nlm.nih.gov/33649486/) | One region is placed on two chromosomes | minor | checked |
 | 5 | [Johnston 2019](https://pubmed.ncbi.nlm.nih.gov/31194737/) | Eighteen of 39 positions are rounded to the nearest million | minor | checked |
 | 6 | [Johnston 2019](https://pubmed.ncbi.nlm.nih.gov/31194737/) | The frequency column is not what its footnote says | minor | checked |
 | 7 | [Hill 2020](https://pubmed.ncbi.nlm.nih.gov/30867560/) | Effects are labelled as odds ratios | minor | checked |
@@ -142,8 +142,8 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Printed:** Band 20q13.31 beside chromosome 21, position 25357226, rs76747345
 - **Probably should say:** Probably a band on chromosome 21; the paper's own text says 21q2.
 - **How we know:** Ensembl places the variant on chromosome 21. The printed effect, −0.545 with error 0.080, is what this variant's own three results give together (−0.543 with 0.080: the discovery stage, the European replication and the South Asian group). The text also places it at chr21q2. Supplementary Data 4 lists another place, 20:55336460, so the authors must say which was meant.
-- **Our results it touches:** none: we wrote no row because of this
-- **Class:** changes a result
+- **Our results it touches:** rs76747345 in Eyes and ears, a row since 2026-12-27; the wrong band changes nothing in it
+- **Class:** minor
 - **Second check:** the model-reviewer, 2026-12-27 (the mismatch, not our explanation)
 - **State:** checked
 
