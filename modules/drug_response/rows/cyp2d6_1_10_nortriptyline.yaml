@@ -44,14 +44,14 @@ contexts:
     much of the drug stays in the blood. The markers in your file fit these two versions: the common form (*1), and a
     version (*10) that works less well than the common one. This test cannot count gene copies or detect all
     rearranged versions of the gene. So this reading should be confirmed by a test that counts the gene's copies
-    before anyone acts on it. If a test that counts copies showed extra working copies, the enzyme would clear the
-    drug faster than usual and it might not work; for that confirmed result the guideline prefers another medicine.
-    CPIC, the body that writes these prescribing guidelines, counts this pair as a normal metabolizer, so your body is
-    expected to clear nortriptyline at the usual rate. The 2016 CPIC guideline advises starting at the recommended
-    dose. It calls this advice strong, the highest of its three grades. Some other medicines block this enzyme
-    strongly; the guideline notes a suggestion to treat a person taking one of those as a poor metabolizer whatever
-    their genes say. Any change to what you take is your prescriber's to make; nothing here is a reason to change or
-    stop a medicine on your own.
+    before anyone acts on it. Extra copies can matter, depending on which version you carry. If a more complete test
+    predicts that your body clears this medicine unusually fast, the guideline favours a different medicine because
+    this one may not work well enough. CPIC, the body that writes these prescribing guidelines, counts this pair as a
+    normal metabolizer, so your body is expected to clear nortriptyline at the usual rate. The 2016 CPIC guideline
+    advises starting at the recommended dose. It calls this advice strong, the highest of its three grades. Some other
+    medicines block this enzyme strongly; the guideline notes a suggestion to treat a person taking one of those as a
+    poor metabolizer whatever their genes say. Any change to what you take is your prescriber's to make; nothing here
+    is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-27997040
   quote: q15
@@ -107,9 +107,10 @@ studies:
   quote: q14
   role: other
   population: >-
-    People with extra working copies of CYP2D6
+    People whose CYP2D6 result predicts ultrarapid metabolism, the enzyme working unusually fast
   study_design: clinical_guideline
   analysis_note: "CPIC's graded recommendation for ultrarapid metabolizers, Table 2, 2016"
   statistical_test: >-
-    The prescribing guideline's own graded advice for people with extra working copies, 2016
+    The prescribing guideline's own graded advice for ultrarapid metabolizers, people whose enzyme works unusually
+    fast, 2016
   curator: claude-fable-5-2
