@@ -92,6 +92,15 @@ quoted and carry those claims; the definitions are cited by `phenotype_call` alo
 eighteen dosing cells with their grades). The panel names no drug for TPMT or NUDT15, so every answer is `added` and
 written from the guideline. Script `curator-scripts/drugs/thio_notes.py` and `thio_rows.py`.
 
+**NUDT15 is released beside TPMT (2026-12-27, afternoon).** The retired name `*2` is declared in
+`panel_additions/UNDEFINABLE.csv` (`source_defines_none`: CPIC's definition record for it carries no defining place,
+and `*3` now covers its insertion; read from CPIC's interface the same day). `check rows` fails without that line
+and passes with it. Nine rows stand: `*1/*1`, `*1/*3`, `*3/*3` for the three drugs. The nine for pairs naming `*2`
+were not kept, since no genome can be matched to them; a person carrying what was `*2` reads here as `*3`, which has
+the same function. Each gene's text now names the other's result in the same section (`curator-scripts/drugs/
+nudt_release.py`). **`thio_rows.py --write` is not safe to rerun for TPMT**: it rewrites the 45 TPMT rows without
+their later sentences; restore them from git if it is run. What follows is the state before that.
+
 **NUDT15's 18 rows are written and held back.** Releasing a thiopurine makes NUDT15 a used gene, and `check panel`
 then fails on the four seed pairs naming `*2`, which no authority defines any more (it became a sub-allele of `*3`;
 panel_additions/SOURCES.md). Rerun `thio_rows.py --write` once that is settled; the rows pass every other check.

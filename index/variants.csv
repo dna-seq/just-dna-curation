@@ -8192,6 +8192,15 @@ cyp2d6_6_6_paroxetine,drug_response,no,,yes,kept,A
 cyp2d6_6_6_tamoxifen,drug_response,no,,yes,kept,S
 cyp2d6_6_6_tramadol,drug_response,no,,yes,kept,S
 cyp2d6_6_6_venlafaxine,drug_response,no,,yes,kept,A
+nudt15_1_1_azathioprine,drug_response,no,,yes,added,S
+nudt15_1_1_mercaptopurine,drug_response,no,,yes,added,S
+nudt15_1_1_thioguanine,drug_response,no,,yes,added,S
+nudt15_1_3_azathioprine,drug_response,no,,yes,added,S
+nudt15_1_3_mercaptopurine,drug_response,no,,yes,added,S
+nudt15_1_3_thioguanine,drug_response,no,,yes,added,A
+nudt15_3_3_azathioprine,drug_response,no,,yes,added,S
+nudt15_3_3_mercaptopurine,drug_response,no,,yes,added,S
+nudt15_3_3_thioguanine,drug_response,no,,yes,added,S
 tpmt_1_1_azathioprine,drug_response,no,,yes,added,S
 tpmt_1_1_mercaptopurine,drug_response,no,,yes,added,S
 tpmt_1_1_thioguanine,drug_response,no,,yes,added,S

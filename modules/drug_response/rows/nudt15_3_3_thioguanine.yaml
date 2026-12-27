@@ -1,0 +1,76 @@
+diplotype:
+  gene: NUDT15
+  haplotype_a: '*3'
+  haplotype_b: '*3'
+gene: NUDT15
+drug: thioguanine
+group: thiopurine_cpic
+verdict: added
+verdict_reason: >-
+  The panel's diplotypes.csv states this pair's phenotype and names no drug, so the whole thiopurine answer is written
+  from CPIC's 2018 guideline: it assigns this pair a poor metabolizer (pmid-30447069#q6) and gives that phenotype's
+  advice for thioguanine, graded strong (pmid-30447069#q26). Compared against production just-dna-seq/pharmgkb 1.0.3
+  on drug, clinical context and claim: it holds NUDT15 rows for azathioprine and mercaptopurine, but each reads one
+  site on its own; this row reads the pair of gene versions together and gives the guideline's dose for that pair,
+  which a per-site row cannot state.
+tier:
+  value: S
+  cites:
+  - pmid-30447069#q26
+flags:
+- token: limited_panel
+  cites:
+  - pmid-30447069#q6
+phenotype_call:
+  phenotype: Poor Metabolizer
+  cites:
+  - pmid-30447069#q6
+contexts:
+- clinical_context: any_use
+  recommendation_strength: strong
+  state: risk
+  phenotype: Thioguanine broken down much less
+  conclusion: >-
+    Thioguanine is a thiopurine, used mainly against leukaemia. The enzyme the gene NUDT15 makes clears away the
+    active form of the drug inside the cell, so the less of that enzyme you have, the more of it stays and acts.
+    Your two copies of NUDT15 are *3 and *3, which the guideline counts as a poor metabolizer. Your pair raises
+    the risk of the blood counts falling dangerously low on these medicines; without a much smaller dose, that can
+    be life-threatening. A second gene, TPMT, sets these same doses and has its own result in this section:
+    whatever your NUDT15 result, two non-working copies of TPMT call for a far smaller dose, and one such copy for
+    a reduced one. A laboratory can test both genes more fully before a thiopurine is started. The 2018 CPIC
+    guideline advises the prescriber to cut the dose to a quarter of the usual one, allowing four to six weeks
+    after each change before judging it. For a condition that is not a cancer it advises considering a medicine of
+    another kind altogether. It calls this advice strong, the highest of its three grades. This test reads one
+    place in NUDT15 and can tell apart two versions of it; others exist that it cannot see. Any change to what you
+    take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+studies:
+- note: pmid-30447069
+  quote: q26
+  role: anchor
+  population: >-
+    People given mercaptopurine, azathioprine or thioguanine, adults and children, in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 3, 2018 update"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for the thiopurines, as it stood in 2018
+  curator: claude-opus-5
+- note: pmid-30447069
+  quote: q6
+  role: other
+  population: >-
+    People carrying this pair of NUDT15 versions
+  study_design: clinical_guideline
+  analysis_note: "CPIC's assignment of a phenotype to each allele pair, Table 1, 2018 update"
+  statistical_test: >-
+    The prescribing guideline's own assignment of a phenotype to this pair, 2018 update
+  curator: claude-opus-5
+- note: pmid-30447069
+  quote: q15
+  role: other
+  population: >-
+    People given a thiopurine who carry two no-function copies of TPMT
+  study_design: clinical_guideline
+  analysis_note: "CPIC's dosing recommendation by TPMT phenotype, Table 2, 2018 update"
+  statistical_test: >-
+    The prescribing guideline's own graded advice by TPMT phenotype, 2018 update
+  curator: claude-fable-5-2

@@ -33,14 +33,14 @@ contexts:
     Thioguanine is a thiopurine, used mainly against leukaemia. The enzyme the gene TPMT makes disposes of part of
     the drug, so the less of that enzyme you have, the more of the active form builds up inside your cells. Your
     two copies of TPMT are *1 and *3B, which the guideline counts as an intermediate metabolizer. Your pair raises
-    the risk of the blood counts falling too low on these medicines. A second gene, NUDT15, sets these same doses,
-    and this result reads TPMT alone: whatever your TPMT result, two non-working copies of NUDT15 call for a far
-    smaller dose, and one such copy for a reduced one. A laboratory can test NUDT15 before a thiopurine is
-    started. The 2018 CPIC guideline advises the prescriber to start at 50 to 80 per cent of the usual dose, and
-    to allow two to four weeks after each change before judging it. It calls this advice moderate, the middle of
-    its three grades. This test reads three places in TPMT and can tell apart five versions of it; others exist
-    that it cannot see. Any change to what you take is your prescriber's to make; nothing here is a reason to
-    change or stop a medicine on your own.
+    the risk of the blood counts falling too low on these medicines. A second gene, NUDT15, sets these same doses
+    and has its own result in this section, read at one place in that gene: whatever your TPMT result, two
+    non-working copies of NUDT15 call for a far smaller dose, and one such copy for a reduced one. A laboratory
+    can test both genes more fully before a thiopurine is started. The 2018 CPIC guideline advises the prescriber
+    to start at 50 to 80 per cent of the usual dose, and to allow two to four weeks after each change before
+    judging it. It calls this advice moderate, the middle of its three grades. This test reads three places in
+    TPMT and can tell apart five versions of it; others exist that it cannot see. Any change to what you take is
+    your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-30447069
   quote: q14

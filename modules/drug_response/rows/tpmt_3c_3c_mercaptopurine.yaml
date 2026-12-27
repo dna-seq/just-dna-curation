@@ -35,14 +35,15 @@ contexts:
     less of that enzyme you have, the more of the active form builds up inside your cells. Your two copies of TPMT
     are *3C and *3C, which the guideline counts as a poor metabolizer. Your pair raises the risk of the blood
     counts falling dangerously low on these medicines; without a much smaller dose, that can be life-threatening.
-    A second gene, NUDT15, sets these same doses, and this result reads TPMT alone: whatever your TPMT result, two
-    non-working copies of NUDT15 call for a far smaller dose, and one such copy for a reduced one. A laboratory
-    can test NUDT15 before a thiopurine is started. For a cancer the 2018 CPIC guideline advises the prescriber to
-    cut the daily dose to a tenth and give it three days a week instead of every day, allowing four to six weeks
-    after each change before judging it. For a condition that is not a cancer it advises considering a medicine of
-    another kind altogether. It calls this advice strong, the highest of its three grades. This test reads three
-    places in TPMT and can tell apart five versions of it; others exist that it cannot see. Any change to what you
-    take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+    A second gene, NUDT15, sets these same doses and has its own result in this section, read at one place in that
+    gene: whatever your TPMT result, two non-working copies of NUDT15 call for a far smaller dose, and one such
+    copy for a reduced one. A laboratory can test both genes more fully before a thiopurine is started. For a
+    cancer the 2018 CPIC guideline advises the prescriber to cut the daily dose to a tenth and give it three days
+    a week instead of every day, allowing four to six weeks after each change before judging it. For a condition
+    that is not a cancer it advises considering a medicine of another kind altogether. It calls this advice
+    strong, the highest of its three grades. This test reads three places in TPMT and can tell apart five versions
+    of it; others exist that it cannot see. Any change to what you take is your prescriber's to make; nothing here
+    is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-30447069
   quote: q15
