@@ -308,6 +308,26 @@ Next for CYP2D6: metoprolol (pmid-38951961).
 - New in `vocab.yaml`: the group `metoprolol_cpic`, the drug in `release_drugs`.
 - `check rows` fails on the README alone until the module seat adds the heritability line for the section
   "Metoprolol, a beta-blocker for the heart and blood pressure".
+- **Passed the model-reviewer's source review** (655498025, then the focused check 655499386). Its corrections are in:
+  in a poor result's text CPIC's two limits stand before the Dutch paragraph and open "CPIC does not specify a fixed
+  dose reduction"; the stability conditions name the dose, other medicines, health and way of life; every text says
+  "The Dutch working group, as summarised by NCBI (the US National Center for Biotechnology Information)". The
+  rendered cohort report is a separate check.
+
+## CYP2C9: what the panel holds, before a plan (2026-12-27)
+
+- **The panel's `*1/*2` line is wrong for all five anti-inflammatory medicines** (celecoxib, flurbiprofen, ibuprofen,
+  meloxicam, piroxicam). CPIC's database keys the advice on the activity score and gives a score of 1.5 the usual
+  starting dose; the frozen seed gives `*1/*2` the advice of a score of 1.0 (for meloxicam, half the lowest starting
+  dose). The other five pairs agree in text, and all six agree in grade and phenotype, for every medicine. Compared
+  line by line on 2026-12-27; told to the module seat and the lead (655499461). The rows will follow the database.
+- **Phenytoin's advice is keyed on HLA-B and CYP2C9 together** in the database (40 lines, two contexts), and the panel
+  cannot read HLA-B: its texts need the conditional shape the thiopurine rows have.
+- **Warfarin has no advice-by-result line in CPIC's database** (the query returns none): the advice is a dosing
+  calculation over CYP2C9, VKORC1, CYP4F2 and more. CPIC's record of the pairs names PMIDs 21900891 and 28198005 for
+  it; neither is read or title-checked yet.
+- CPIC's record names PMID 32189324 for the anti-inflammatory medicines and 25099164 and 32779747 for phenytoin;
+  none is read or title-checked yet.
 
 Next: CYP2C9 with VKORC1. The frozen seed holds no warfarin line keyed on a CYP2C9 pair (its CYP2C9 lines are five
 anti-inflammatory medicines and phenytoin, six pairs each), and VKORC1 is a variant-only panel: the plan must say what

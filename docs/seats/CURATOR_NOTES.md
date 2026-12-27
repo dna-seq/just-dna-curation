@@ -4,19 +4,28 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 
 ## State (2026-12-27, 13:50 UTC)
 
-**Metoprolol is done and pushed; its examples are with the model-reviewer (655497815). Next is CYP2C9 with VKORC1, not
-started.**
+**Metoprolol is done, pushed and passed the model-reviewer's source review (655499386). Next is the plan for CYP2C9
+with VKORC1: facts gathered, no source read, nothing sent.**
 
 - **Metoprolol: 21 rows** (12e513292, index a96c3bf45, then a wording commit for the 7 normal rows). Facts are in
   `modules/drug_response/PROGRESS.md`, last block. Scripts `curator-scripts/met/` (`notes.py`, `db5.py`, `nl_note.py`,
   `rows.py`; `rows.py --write` rewrites all 21 from the script, so a later edit goes into the script). The reviewer
-  approved the plan (655496152) and has not yet answered the examples; a wording ask from it is the next thing to do.
+  approved the plan (655496152), corrected the poor rows (655498025) and passed them (655499386). Module seat and
+  lead are told it is ready to build (655499461).
 - **The module seat owes the README heritability line** for "Metoprolol, a beta-blocker for the heart and blood
   pressure"; `check rows drug_response` fails on that alone. Told in 655497815.
 - **Settled today by the reviewer:** rs141749679 stays out of brain_ageing for this release (655495241): revisit only on
   an independent study of diagnosed cases and controls, or a common rule for sensitivity analyses across all leads.
 - **Still open with the reviewer:** its recheck of atomoxetine `*41/*41` (655489365); nothing waits on it.
-- **CYP2C9 with VKORC1, what I saw before starting:** the frozen seed has no warfarin line keyed on a CYP2C9 pair. Its
+- **CYP2C9, found and reported (655499461):** the panel's `*1/*2` line carries the advice of a score of 1.0 for all
+  five anti-inflammatory medicines, where CPIC's database gives 1.5 the usual start. PROGRESS.md has the block
+  "CYP2C9: what the panel holds". Phenytoin is keyed on HLA-B and CYP2C9 together (the thiopurine shape). Warfarin has
+  no line in `recommendation_view` at all. **Next step:** take each PMID from a literature search (CPIC's pair record
+  names 32189324 for the anti-inflammatory medicines, 25099164 and 32779747 for phenytoin, 21900891 and 28198005 for
+  warfarin; none title-checked), fetch, read whole, then send the plan to the model-reviewer. My suggestion for the
+  plan: the five anti-inflammatory medicines first (30 rows, one context), phenytoin second, and warfarin put to the
+  reviewer as a question of what a row can honestly be without the dosing calculation.
+- **CYP2C9 with VKORC1, what the seed holds:** the frozen seed has no warfarin line keyed on a CYP2C9 pair. Its
   CYP2C9 lines are celecoxib, flurbiprofen, ibuprofen, meloxicam, piroxicam and phenytoin (two contexts), six pairs
   each; VKORC1 is a variant-only panel. So the plan must first say what a warfarin row is keyed on, and it goes to
   the model-reviewer before any row. VKORC1's 15 lines are in `modules/drug_response/panels/vkorc1/pharm_variants.csv`, not
