@@ -187,3 +187,34 @@ neither an rs number nor a reference base, so no lookup can place them, and the 
   panel's: `*4` at 42126625 and 42126627, two lines each, both `A`, from the same CPIC records.
 - **Not run by the curator:** `curate export` refuses while the README lacks the tamoxifen heritability line, so the
   export with these fills is the module seat's to run. A refusal there is a finding, not a cell to correct.
+
+## Reference bases for two NUDT15 lines with no rs number (2026-12-27)
+
+The module seat's rehearsal build of 0.3.0 found the same gap in NUDT15 as in TPMT (655499439): two `*1` lines
+carry neither an rs number nor a reference base, so the enricher cannot place `*3` beside them.
+
+- **What is filled:** `ref` on two lines of `fills/haplotypes.csv` and nothing else: chromosome 13 at 48037749
+  (`G`) and at 48037849 (`A`). Both target cells of the seed were verified empty.
+- **Where each value comes from:** CPIC's database, read 2026-12-27 through its public interface. Its `*1` record
+  for NUDT15 (allele definition 779064, version 189) is marked as matching the reference sequence and holds `G` at
+  location 779046 and `A` at location 779053. CPIC's own genomic names for the two changes state the same letter
+  first: `g.48037749G>C` and `g.48037849A>G`. Neither location has an rs number in CPIC's record either. The
+  panel's `allele` cell on each line agrees, 2 of 2.
+- **Why this is two sources and not one:** CPIC states the base; the enricher checks the filled column against the
+  genome. Nothing here was read from the genome.
+
+## CYP2D6 `*6` is now spelled in letters, as a caller writes it (2026-12-27)
+
+The line read `<DEL:1>` at 42,129,083 with `ref` `C`. It reads `CA` to `C` at the same position now. The event,
+the position and the source are unchanged; only the spelling is.
+
+- **Why:** the decision of 2026-12-23 (`docs/DECISIONS.md`, D35) says an allele definition we add is spelled as
+  an ordinary variant record, the anchor base followed by the event, and that a symbolic spelling is not used for
+  an allele we expect a genome file to confirm. This line was written the day before that decision and was never
+  brought in line with it. The installed just-dna-format says the same of its own grammar: a symbolic allele is
+  matched as written and a deletion at a known position is spelled out in bases. The enricher suggested the
+  respelling at the 0.3.0 rehearsal build (655499439).
+- **The letters are PharmVar's own**, already quoted in this allele's section above: `chr22  42129083  rs5030655
+  CA  C`. The module's `spec/resolution.csv` holds the same spelling for rs5030655 from Ensembl, which is a second
+  record and not a copy of the first.
+- **What this does not claim:** that anyone's file is matched. That is read from the cohort page.
