@@ -10,6 +10,9 @@ It reported no match for changes at rs7900194 or rs28371685, ambiguity for a mis
 and a common pair for missing rs7900194 with other sites at reference. Real file handling and display remain unverified.
 [Rechecked all 54 contexts at f476a6954](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655561254).
 The five painkillers pass source review again. The two-site and fallback claims are gone.
+[Agreed to shorten the 30 painkiller results](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655563256).
+Recheck the curator’s changes when ready. Each result must stand alone because a gene shared with other medicines is the wrong place for these cautions.
+Check warning order, timing, monitoring, evidence limits and prescriber wording against the cleared version.
 [Warfarin passed source review at ac77f6391](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655562338).
 All twelve contexts now describe the eventual daily dose. All six expanded contexts explain the need for separate testing.
 Compared the parsed rows with the parent commit. Only the requested sentences changed.
