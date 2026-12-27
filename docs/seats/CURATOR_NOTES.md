@@ -2,7 +2,30 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
-## State (2026-12-27, 15:50 UTC, before a reset)
+## State (2026-12-27, 16:50 UTC)
+
+**The 30 CYP2C9 rows for the five anti-inflammatory medicines are written, pushed (f94d12c71) and sent to the
+model-reviewer and the module seat (655504000). Waiting on the reviewer's reading of the texts. Next: phenytoin's plan.**
+
+- **Facts are in `modules/drug_response/PROGRESS.md`, block "CYP2C9: the five anti-inflammatory medicines are rows".**
+  The script is `curator-scripts/nsaid/rows.py`: `--write` rewrites all 30, `--show` prints ten example texts, so a
+  correction from the reviewer goes into the script. `nsaid/db7.py` was the seventh database reading (q168 to q170,
+  keys `CYP2C9|allele|*1` in `drugs2d6/db_q.json`); it also checks the 25 advice lines against the sixth reading.
+- **Four choices I put to the reviewer:** a pooled figure only on the row of the pair it was measured in; CPIC's four
+  example medicines named wherever another medicine is advised; the CYP2C8 caution on every ibuprofen row with `*2`,
+  the poor `*2/*3` included; the warfarin combination on every row below a score of 2.
+- **The module seat owes:** the five medicines in `release_drugs`, the README heritability row for the new section,
+  and the ten CYP2C9 `*1` reference letters. `check rows drug_response` fails on 31 lines for the first two alone.
+- **Phenytoin, nothing started:** 2020 guideline (pmid-32779747) is full text in the cache, its predecessor (25099164)
+  an abstract only. The advice is keyed on HLA-B and CYP2C9 together (40 database lines, two contexts), and the panel
+  cannot read HLA-B: the texts need the conditional shape the thiopurine rows have (`curator-scripts/thio25/rows.py`).
+  Order: note from the full text (as `nsaid/notes.py`), database reading, plan to the model-reviewer, then rows.
+- **Warfarin after that:** 2017 guideline (pmid-28198005) full text in the cache; no advice-by-result line in the
+  database; the plan must say what a row can honestly be without the dosing calculation.
+- `check rows drug_response` takes about three minutes and `curate index` over a minute: run them with `nohup` in
+  the background and poll the log; a foreground call hits the two-minute limit.
+
+## State (2026-12-27, 15:50 UTC, before a reset; superseded by the block above)
 
 **Nothing of mine is half done in the repository; everything is pushed. Next: write the 30 CYP2C9 rows for the five
 anti-inflammatory medicines. The plan is approved; no row exists yet.**
