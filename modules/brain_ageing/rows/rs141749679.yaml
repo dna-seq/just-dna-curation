@@ -5,16 +5,18 @@ trait: alzheimers_disease
 verdict: dropped
 verdict_reason: >-
   An index variant of the European Alzheimer and Dementia Biobank's 2026 meta-analysis, Supplementary Table 2
-  (pmid-42237039#q16). **Tier C, and the one row of this scan that does not reach the line it is filed under.** The
-  paper defines its tier 1 as a probability of 5e-8 or smaller (pmid-42237039#q2), and lists this locus among them,
-  but the probability printed on this variant's own line is 6.299e-08, which is above that line. Of the 91 tier 1
-  rows of the main analysis it is the only one where the two disagree. The locus may well have been assigned its
-  tier on another figure, a conditional or a locus-level one, which this reading did not find in the table. Until
-  that is read, this module's own rule holds: not genome-wide significant for the trait is tier C, and a tier C row
-  waits in the research queue rather than shipping in the first release. The table prints C as the effect allele
-  against T, frequency 0.0073, odds ratio 1.29 with an interval of 1.18-1.41. The study pools people with a
-  diagnosis and people reporting a parent or sibling with dementia (pmid-42237039#q1). No weight. Gene: SORT1, the
-  nearest label the paper gives, never a claim about cause.
+  (pmid-42237039#q16). **Tier C, on the main analysis.** The paper defines its tier 1 as a probability of 5e-8 or
+  smaller (pmid-42237039#q2) and lists this locus there. In the main analysis, which every other row of this scan
+  takes its figure from, the variant's own line prints 6.299e-08, above that line. The paper's tier rests on
+  another figure: Supplementary Table 3 gives 1.32 (1.2-1.44) at 1.131e-09 from the sensitivity analysis that does
+  not filter each study's variants on effective allele count, and says so in its comment (pmid-42237039#q97; found
+  by the scout, 2026-12-27). So the paper is consistent, and an earlier wording here that called this a
+  disagreement was wrong. The variant is rare, 0.7 % of chromosomes, which is where such a filter matters most, so
+  the row keeps the main analysis and this module's rule: not genome-wide significant for the trait is tier C, and
+  a tier C row waits in the research queue rather than shipping in the first release. The table prints C as the
+  effect allele against T, frequency 0.0073, odds ratio 1.29 with an interval of 1.18-1.41. The study pools people
+  with a diagnosis and people reporting a parent or sibling with dementia (pmid-42237039#q1). No weight. Gene:
+  SORT1, the nearest label the paper gives, never a claim about cause.
 tier:
   value: C
   cites:
