@@ -8,7 +8,7 @@
 ✅ **Replaced in production on 19 Dec**
 • lipidmetabolism went from 1.1.3 to 3.0.3 — 📄 [reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651967745)
 • coronary went from 1.1.3 to 2.4.1 — 📄 [reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651945745)
-• lactose_tolerance moved to just-dna-seq at 2.0.1 — 📄 [reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651945811). Its headlines give the share of the study's people who tested intolerant.
+• lactose_tolerance moved to just-dna-seq at 2.0.1 and now stands at 2.0.4 with the same rows; the registry recompiled it three times for newer tooling — 📄 [reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651945811). Its headlines give the share of the study's people who tested intolerant.
 
 ✅ **Replaced in production on 16 Dec**
 • big_five_personality_snps moved to just-dna-seq at 3.2.6. The old copy is withdrawn once you run the command in message 650560870 with your key.
@@ -23,7 +23,7 @@
 ⚪ **Not assessed yet.** We check each against the shared standard and then queue it. This order is the default, and you can tell the lead to change it.
 • antonkulaga/risk_impulsivity_snps 2.0.4, with 474 variants
 • antonkulaga/aggression_anger_snps 2.0.4, with 28
-• just-dna-seq/superhuman 2.4.3, which needs its sources reviewed
+• just-dna-seq/superhuman 2.4.6 (the rows of 2.4.3, recompiled by the registry), which needs its sources reviewed
 • antonkulaga/smell 0.1.3
 • winternewt/adhd_gwas_loci 1.0.3, with 27
 • ksuha-dna/placebo_response_claude 1.0.4 and placebo_response_research 2.0.4, with 3 each
