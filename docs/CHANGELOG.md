@@ -1,5 +1,6 @@
 ## 2026-12-27
 
+- **coronary 2.4.17 is in production** (just-dna-seq, ba5f56b39a43, the reviewed digest), cleared by the model-reviewer on the redrawn page: rs5929743 and rs5975828 say that the size of their effect is uncertain. 2.4.16 was never released.
 - **The scout's last three specific steps are in the rows.** The APOE result in cognitive_intelligence says that the US
   recommendations of 2023 advise reading the APOE type before a first dose of lecanemab, and that it asks nothing of a well
   person. The MYOC result in eyes_ears gives the reason for booking an eye examination with no symptoms: of 177 carriers in UK

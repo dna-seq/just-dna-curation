@@ -1683,3 +1683,8 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   the thiopurine medicines to drug_response, so 0.2.1's `spec/` must be released before anything is exported into it again.
 - 06:55: **drug_response 0.2.1 is in production** (469dfd79eb9d). **Do not build the thiopurine rows (115b66633) yet**: none of the 45 TPMT texts names NUDT15, the second gene for the same medicines, so "the usual risk" may reassure falsely;
   asked of the curator and the lead. When they are built, the README needs the curator's heritability line for "Thiopurine medicines: how much your body can take" (655426969).
+- 07:40: **coronary 2.4.17 is in production** (ba5f56b39a43, read back live), cleared in 655431855 on the page `coronary-2.4.17-main-64602f93.html`. **The hold on the thiopurine rows is lifted** by 34c370eda: all 45 TPMT texts
+  name NUDT15. drug_response 0.3.0 is half prepared: the README has the heritability line (uncommitted, with the export's two csv files), and an export to the scratch folder passes (87 new lines). Still to write: the README's
+  section text, counts and version notes, the description in `module_spec.yaml`. TPMT's haplotype lines carry no `requires_callable`, as pulled; `call_tpmt.py` (beside `page_check.sh`, made-up genotypes) shows what just-dna-lite's
+  caller does with them: the three deciding places unread gives no result, and one changed letter at both places of `*3A` gives "ambiguous" between `*1/*3A` and `*3B/*3C`, which is honest. The curator asks for DPYD's
+  `pharm_variants.csv` in the spec (655430040), not yet answered. Phenytoin (just-dna-compiler's warning): 12 CPIC-drafted lines stand in drug_response's frozen seed and `panels/cyp2c9`, none in any spec or release.
