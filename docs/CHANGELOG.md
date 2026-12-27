@@ -1,5 +1,6 @@
 ## 2026-12-27
 
+- **dog_traits 0.1.0 is built and closed, and is on no registry.** The export wrote 30 variant and 13 study lines on ROS_Cfam_1.0, and a strict compile passes (the enricher asks no human source for a dog module, by design, so nothing was looked up). The test registry refused the publish: it moved to just-dna-format 0.15.0 this evening, while production still serves 0.14.2 and our pins and the plugin are on 0.14.
 - The refitted eye and hair colour models are written as model terms, `modules/skin_looks/colour_model/model_terms.csv`
   (`scripts/colour_model/terms.py`). The table stays outside `spec/`, so no build publishes a colour class before the
   legal reading the roadmap names; `docs/COLOUR_RESULT.md` says what the table holds and what it leaves out.
