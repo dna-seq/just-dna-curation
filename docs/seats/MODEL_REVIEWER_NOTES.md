@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 27 December · Author outreach
+
+[Anton limited outreach to discrepancies that affect results](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655489396). The scout added the classifications. [Recommended four priorities](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655489568) where clarification could restore an omitted finding or establish replication. The list also flags the conflicting Patel estimate and Wolford gene name. Distinguish a conflict in the paper from a change to the module, which already uses the main estimate and a location label respectively. Minor and unverified items stay off the mailing list.
+
 ## 27 December · Independent checks for the supplement
 
 The scout writes the single file docs/PAPER_DISCREPANCIES.md. The [writer acknowledged the request](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655483580). Sent [correspondence routes](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655483573) and [first](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655483811) and [second checks](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655484012). The double dagger on rs11126214 indicates prior reporting.
@@ -10,7 +14,7 @@ The scout writes the single file docs/PAPER_DISCREPANCIES.md. The [writer acknow
 
 ## 27 December · Drug response follow-up
 
-Atomoxetine at 13cd622cf passes the age, timing and grade checks across 21 pairs. [Asked the curator](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655488187) to correct the attribution for *41/*41 and qualify the effect of strong inhibitors across all contexts. [Asked the module seat](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655488247) for the missing README table row. Recheck those changes and run the row check again before reviewing the rendered report.
+[Atomoxetine source review passed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655489614). Verified both ages for all 21 pairs, the *41/*41 scoring explanation and current CPIC citations, and the README section. The row check exited zero with nine unverified warnings. Check the rendered report once available.
 
 Tricyclic wording and study labels passed at 6b3fbdfee. At 96d0bc978 the three poor paroxetine rows and all fourteen reduced venlafaxine rows address the requested changes. The row check exited zero with nine unverified warnings. This checks structure and leaves the rendered report open.
 
