@@ -1659,3 +1659,6 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   X spots have no row files (their texts come from the seed), so they need rows at its next version. just-dna-lite's per-copy figure passed the reviewer's recheck and is not on its main yet.
   The model-reviewer has a fresh allowance since 01:35: reviews go to it again.
 - For the lead: `check rows` let "Lower hernia odds: 2 G (×0.90)" pass on rs35318931 A/A, a headline that counts a letter the genotype does not have. FORMATS.md says that it fails. Tried in memory only.
+- 02:15: **do not build from 0e3462f91 alone.** It fixes the headlines of the 24 X rows and gives Gut and Bones the sentence for men, but every same-letter text still says "you carry two copies", and Clots'
+  ancestry codes stand. One held wake was approved in the curator's terminal at 01:50, so it saw 655379402 only; 655363752 and 655374997 are pointed to again in 655383944. Before building, run a search
+  for "you carry two copies" over the X rows: it must find none.
