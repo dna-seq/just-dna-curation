@@ -18,7 +18,7 @@ The scout writes the single file docs/PAPER_DISCREPANCIES.md. The [writer acknow
 
 [Reviewed the CYP2C9 anti-inflammatory plan](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655501304). Check the draft against CPIC Tables 2–4 when supplied. All five frozen *1/*2 entries use the wrong starting advice. Verify the current records, conditional monitoring and drug-specific waiting periods. Make sure readers cannot mistake the wait before a dose increase for a minimum course.
 
-[Medicines 0.3.0 rehearsal](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655499429) awaits the cohort page. Verified the exported diplotypes at df7d92bc4 cover 19 named medicines without metoprolol. Check whether each new gene yields results and how missing calls appear. The reference fills for NUDT15 and revised CYP2D6 *6 spelling landed later at 0fd2fd346. Require a separate page for the build containing those fixes and metoprolol.
+[Medicines 0.3.1 replaces the rehearsal](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655501752). Await the cohort page for the reported digest fe2e56d09125. Compared the export at d1a79728f with df7d92bc4. All previous diplotype rows remain and only the 21 metoprolol rows were added. Verified the two NUDT15 reference letters and CYP2D6 *6 deletion spelling. Check called, ambiguous and missing pairs for each new gene before reviewing the rendered advice.
 
 [Metoprolol source review passed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655499386) at 3d8b51df6. All 21 pairs retain the checked grades and phenotypes. The three poor results separate CPIC and Dutch advice and include the stable treatment conditions. Check the rendered cohort report when available.
 
