@@ -1,4 +1,4 @@
-# Medicines (version 0.2.0)
+# Medicines (version 0.2.1)
 
 How inherited differences in the genes that switch a medicine on, or clear it away, change what that medicine does.
 This version answers for seven medicines that one gene, CYP2C19, helps to handle: the anti-clotting medicine **clopidogrel**, the stomach-acid
@@ -49,6 +49,11 @@ people comes from genes. This one gives none, and the reason is not a gap in the
 For clopidogrel, each of the twenty-one pairs is answered in all three clinical settings, so that section holds sixty-three answers:
 twenty-seven where the guideline's advice is strong, twenty-one where it is moderate, and fifteen where the guideline
 gives no advice at all and says why. The six other medicines have twenty-one answers each, and the guideline gives advice for every one of them.
+
+## What changed in 0.2.1
+
+- **Clopidogrel's results are in plain words in the comparison table,** for example "Clopidogrel switched on much less". The table used to show the guideline's own technical sentence.
+- No answer and no advice changed.
 
 ## What changed in 0.2.0
 

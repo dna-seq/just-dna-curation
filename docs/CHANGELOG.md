@@ -1,5 +1,7 @@
 ## 2026-12-27
 
+- **drug_response 0.2.1 and coronary 2.4.16 are on the test registry** (469dfd79eb9d, f40e21f14e4e): clopidogrel's results stand in plain words in the comparison table, and rs5929743 and rs5975828
+  say that their size is less certain. Only those cells changed (63 and 6); both wait for a page and a review.
 - **Seven corrected modules are in production** (just-dna-seq), each with the digest that the model-reviewer cleared: gut_liver_teeth 0.3.14 (7b639a9bd7a7), big_five_personality_snps 3.2.20
   (59436ec95205), eyes_ears 0.3.11 (011527871efc), coronary 2.4.15 (43546a0e4e77), bones_joints_pain 0.1.9 (d41062c72516), sleep_rhythm_quirks 1.0.18 (f79a59707263) and drug_response 0.2.0
   (2b0a209dd755). The first six no longer tell men that they carry two copies at a spot on the X chromosome; drug_response answers six more medicines.
