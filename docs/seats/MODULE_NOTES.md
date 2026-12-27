@@ -1670,5 +1670,5 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - 04:45: **the curator corrected all seven modules' X texts within minutes (c1a387eef … 356f9412f), and seven builds are on the test registry**: thrombophilia 3.0.12, gut_liver_teeth 0.3.14, big_five_personality_snps 3.2.20,
   eyes_ears 0.3.11, drug_response 0.2.0 (six more CYP2C19 medicines, b32075f5e), coronary 2.4.15, bones_joints_pain 0.1.9. Lookups equal by spot in all; only the intended results changed; `xrows.py` finds no "you carry two
   copies"; `anc2.py` finds no ancestry code that a guideline line adds. Next for each: the page from just-dna-lite/report-ui-builder (asked in 655405738, Clots by about 05:08, then in the order above), `page_check.sh`, the model-reviewer,
-  a scratch compile, production. Sleep's X text waits for its build (1.0.18), trial export running;
+  a scratch compile, production. Sleep 1.0.18 (two X spots) is there too since 04:46;
   its export takes over two minutes, so run it in the background.
