@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 27 December · Eyes and ears, next build
+
+[Reviewed rs76747345 and asked the curator to qualify the gene label](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655570616).
+[The Results section](https://pmc.ncbi.nlm.nih.gov/articles/PMC7921564/#Sec3) names the variant on chr21q2. The G conversion and replication caveat agree with the evidence.
+At the next Eyes and ears build check the rendered row, including the distinction between nearest gene and nearest protein-coding gene.
+
 ## 27 December · Author queries and painkiller wording
 
 [Reviewed eight papers and attached seven revised drafts with the evidence](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655567326).
