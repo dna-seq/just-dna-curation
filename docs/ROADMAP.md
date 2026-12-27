@@ -310,29 +310,6 @@ The held-out people are not read again: a second read of them would be a fit to 
 decided and is not asked again (Anton, 2026-12-23: "we have no money for that"). Two dbGaP melanoma studies would
 add about 4,600 Europeans and need a signature and no money; asked, and nothing waits on it.
 
-## RM54 — Do the five intelligence scores point the right way in people who published their genome?
-
-**State:** building: the judging rules are written (`docs/SCORES_VALIDATION.md`, 2026-12-27); the filling is next
-**Owner:** lead
-**ETA:** 2026-12-28 if the account's shared core limit lets the 22 filling jobs run; they wait behind other users
-
-Anton, 2026-12-25: "are there public genomes with IQ to actually validate some
-of the scores on real?"
-
-**What we hold.** openSNP's final dump: 106 people typed an IQ as a plain number (137 in any words), and 364 typed an
-academic degree or their highest education. Counted 2026-12-25 from the phenotype table; how many of them have a usable
-genotype file is not counted yet. The IQ answers are skewed (median 138), so schooling is the better target.
-
-**What it can show.** Whether each of the five published scores of `cognitive_intelligence` points the right way, and
-perhaps which do not. It cannot rank scores that each explain a few percent, and no figure of it enters a module's text
-(D43).
-
-**How.** The way it is judged is written before any score is computed, as `docs/COLOUR_VALIDATION.md` was: the classes
-of schooling, the test, what counts as "points the right way", and what is said when it cannot tell. Then the missing
-places are filled in genome-wide with RM38's pipeline (22 batch jobs over the same people), each score is summed, and
-the one read is made. just-dna-lite's correspondence seat is looking for other public sets; a second set would be a
-second read, not a pooled one.
-
 ## RM47 — The other publishers' supplement routes, measured rather than guessed
 **State:** unattended
 **Owner:** lead
