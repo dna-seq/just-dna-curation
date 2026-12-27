@@ -448,7 +448,26 @@ calculation.
   category and sentence (compared line by line, 2026-12-27; the artifact's digest matched the registry's). pharmgkb
   also answers warfarin at CYP4F2 rs2108622, at rs12777823 and at six more VKORC1 places.
 - **A CYP2C9 row for warfarin repeats nothing**: pharmgkb 1.0.3 holds no CYP2C9 row at all.
-- **The plan**, sent to the model-reviewer before any row: six rows keyed on the CYP2C9 pair, verdict `added` (the
-  seed holds no warfarin line), two contexts by the ancestry a person states, as the guideline keys its advice; no
-  dose, no percentage; the result named as one input of a calculation that also needs VKORC1 and the person's age,
-  size and other medicines.
+- **The plan** went to the model-reviewer in 655549863 and came back in 655550933 with one change: a grade stands
+  only on a context that names the complete testing its branch of the guideline's chart needs, since the chart's
+  "Dose clinically" box, where a CYP2C9 result alone ends, carries no grade. The chart was read from CPIC's own PDF
+  and is described in the note.
+
+## Warfarin: six rows written, waiting for the reviewer's recheck (2026-12-27)
+
+- **6 rows, two contexts each**, group `warfarin_cpic`, verdict `added`, written by `curator-scripts/warf/rows.py`
+  (`--write` rewrites all six, `--show` prints four texts). The contexts are in `vocab.yaml`:
+  `warfarin_start_with_vkorc1` (not of African ancestry, VKORC1 also tested; strong) and
+  `warfarin_start_african_ancestry_full_test` (VKORC1 and CYP2C9 `*5`, `*6`, `*8`, `*11` also tested; moderate).
+- **What every text holds, each by an assertion in the script:** it opens "This report alone cannot tell you what
+  dose to take"; no milligrams and no percentage; the missing inputs are named before the advice; the grade is said
+  to belong to the calculation with complete testing and not to this result alone; ancestry is the reader's to state.
+- **Three headline levels:** no tested change (`*1/*1`, neutral); slower clearance (`*1/*2`, `*1/*3`, `*2/*2`, risk);
+  much slower clearance (`*2/*3`, `*3/*3`, risk). The phenotype is CPIC's 2020 call (pmid-32189324), since the 2017
+  guideline scores no pair; `*2/*2` is intermediate and does not carry the sentence on another blood thinner, which
+  stands only on the two poor pairs, as a prescriber's consideration.
+- **Checks:** `check quotes` locates all 660; `check reader` passes; `check rows` fails only on what is the module
+  seat's: `release_drugs`, and the README's heritability table, which has no row for the new section.
+- **Not for export yet:** warfarin stays out of `release_drugs` until the model-reviewer has rechecked the rows and
+  the rendered page has been read for one thing: whether the grade printed beside a row looks like a grade of the
+  CYP2C9 result itself. If it does, the export is held and the lead is told (the reviewer's condition).

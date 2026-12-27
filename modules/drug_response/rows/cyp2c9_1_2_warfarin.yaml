@@ -1,0 +1,518 @@
+diplotype:
+  gene: CYP2C9
+  haplotype_a: '*1'
+  haplotype_b: '*2'
+gene: CYP2C9
+drug: warfarin
+group: warfarin_cpic
+verdict: added
+verdict_reason: >-
+  Added: the frozen panel holds no warfarin line for any CYP2C9 pair, and CPIC's database holds no advice-by-result
+  line for warfarin (asked 2026-12-27, none returned). The row is written from CPIC's 2017 warfarin guideline, read
+  whole. That guideline advises a dose calculation from VKORC1, CYP2C9 *2 and *3 and clinical facts
+  (pmid-28198005#q28; pmid-28198005#q31), so no dose and no percentage is stated here, and each text opens by saying
+  the report alone cannot give a dose. The two grades are those of the guideline's Figure 2, read from CPIC's own PDF
+  (described in the note): strong for the calculation in people of non-African ancestry with VKORC1 and CYP2C9 results
+  (pmid-28198005#q33), moderate for the calculation in people of African ancestry whose test also read *5, *6, *8 and
+  *11 (pmid-28198005#q37); without those the guideline advises dosing without genetic results (pmid-28198005#q36;
+  pmid-28198005#q50), a box that carries no grade. Each context therefore names the complete testing its grade needs,
+  and each text says the grade is not one of this result alone (the model-reviewer, 655550933). What the row says of
+  the pair itself rests on the guideline's sentences on *2 and *3 (pmid-28198005#q10; pmid-28198005#q11). The
+  phenotype is CPIC's 2020 call for the pair, since the 2017 guideline scores no pair: an activity score of 1.5 is an
+  intermediate metabolizer (pmid-32189324#q3; pmid-32189324#q36). The panel reads two sites of the gene and reports *1
+  where neither is changed; the guideline says most tests include only *2 and *3 and that a person with an untested
+  version is counted as unchanged by default (pmid-28198005#q18; pmid-28198005#q43). Compared against production
+  just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it answers warfarin at VKORC1 rs9923231 and six
+  more VKORC1 places, at CYP4F2 rs2108622 and at rs12777823, each as a one-place association, and names no CYP2C9 row
+  at all, so this answer repeats nothing in production. The panel's own VKORC1 lines are the same 15 as production's
+  and are not curated here.
+tier:
+  value: S
+  cites:
+  - pmid-28198005#q33
+  - pmid-28198005#q31
+flags:
+- token: limited_panel
+  cites:
+  - pmid-28198005#q18
+phenotype_call:
+  phenotype: Intermediate Metabolizer
+  cites:
+  - pmid-32189324#q3
+  - pmid-32189324#q36
+  - db-cpic-2026-12-27#q168
+  - db-cpic-2026-12-27#q169
+contexts:
+- clinical_context: warfarin_start_with_vkorc1
+  recommendation_strength: strong
+  state: risk
+  phenotype: Warfarin, slower clearance by CYP2C9
+  conclusion: >-
+    This report alone cannot tell you what dose to take. This part applies only if you are an adult about to start
+    warfarin, you do not identify as being of African ancestry, and you also have a VKORC1 result. Only you can say
+    whether that describes you; this report does not work out ancestry. Warfarin is a medicine that slows blood
+    clotting. Its dose differs widely from person to person and is found by regular blood tests of clotting time (the
+    INR). CPIC, the body that writes these prescribing guidelines, does not give warfarin advice for a CYP2C9 result
+    on its own. It advises a prescriber to work out a likely dose with a published calculation. That calculation needs
+    things this section does not hold: a result for a second gene, VKORC1, which sets how sensitive a person is to
+    warfarin; and age, height, weight, other medicines and the reason for treatment. Your CYP2C9 result is one input
+    among these. For such a person the 2017 CPIC guideline advises that the prescriber calculate the dose with one of
+    the published calculations, using the VKORC1 result and the CYP2C9 result together. It grades that advice strong,
+    the highest of its three grades. The grade belongs to the calculation with both results; it is not a grade of this
+    CYP2C9 result alone. Where no VKORC1 result is available, the guideline's chart leads to dosing without genetic
+    results, and prints no grade there. What this test does read is CYP2C9, the gene for the enzyme that clears the
+    more active part of warfarin from the body. The markers in your file fit one copy of the common form (*1) and one
+    copy of a version (*2) that works less well than the common one. This test reads two places in the gene and can
+    detect only the versions *2 and *3. Other less active versions exist, among them *5, *6, *8 and *11. The guideline
+    says they are found most often in people of African ancestry, where together they are more common than *2 and *3,
+    and that they can occur in people who do not know of African ancestry in their family. The test does not read
+    them, and a copy that carries one would be reported as the common form. The guideline reports that *2 slows the
+    clearing of the more active part of warfarin by roughly a third, and *3 by most of it. Compared with people who
+    have two copies of the common form, people with one or two copies of *2 or *3 had a greater risk of bleeding
+    during warfarin treatment, needed lower doses, and took longer to reach a steady clotting-time result. How much
+    lower a dose is what the calculation is for; this report gives no figure, and the dose is then set by the blood
+    tests. Whatever the genes show, the guideline says the regular blood tests of clotting time stay exactly as they
+    are. The guideline expects the benefit of gene results before warfarin is started or in its first days. For a
+    person who has taken warfarin for many weeks or months at a dose set by careful blood tests, it expects little
+    benefit. If you already take warfarin, nothing here is a reason to change your dose. The guideline also says the
+    trials disagree on whether choosing the dose with gene results leads to fewer bleeds or clots than choosing it
+    without them. Other medicines change how much warfarin a person needs, whatever the genes show; the calculations
+    take account of several, among them amiodarone, statins, some antibiotics and antifungal medicines. This advice is
+    for adults whose treatment aims at the usual clotting-time range (an INR of 2 to 3). The guideline has a separate
+    chart for children. Any change to what you take is your prescriber's to make; nothing here is a reason to change
+    or stop a blood thinner on your own.
+- clinical_context: warfarin_start_african_ancestry_full_test
+  recommendation_strength: moderate
+  state: risk
+  phenotype: Warfarin, slower clearance by CYP2C9
+  conclusion: >-
+    This report alone cannot tell you what dose to take. This part applies only if you are an adult about to start
+    warfarin, you identify as being of African ancestry, and your test also read VKORC1 and four further CYP2C9
+    versions (*5, *6, *8 and *11). Only you can say whether that describes you; this report does not work out
+    ancestry. This report does not read those four versions, so it cannot supply that testing. Warfarin is a medicine
+    that slows blood clotting. Its dose differs widely from person to person and is found by regular blood tests of
+    clotting time (the INR). CPIC, the body that writes these prescribing guidelines, does not give warfarin advice
+    for a CYP2C9 result on its own. It advises a prescriber to work out a likely dose with a published calculation.
+    That calculation needs things this section does not hold: a result for a second gene, VKORC1, which sets how
+    sensitive a person is to warfarin; and age, height, weight, other medicines and the reason for treatment. Your
+    CYP2C9 result is one input among these. For people of African ancestry the 2017 CPIC guideline says those four
+    versions are important for warfarin dosing, and that where they were not tested warfarin should be dosed without
+    genetic results. The reason is a trial in which a calculation using only *2, *3 and VKORC1 predicted the dose less
+    well for Black participants than one using no genes at all. Where the four versions were tested as well, it
+    advises that the prescriber calculate the dose from all the results. It grades that advice moderate, the middle of
+    its three grades. The grade belongs to the calculation with that complete testing; it is not a grade of this
+    CYP2C9 result alone. What this test does read is CYP2C9, the gene for the enzyme that clears the more active part
+    of warfarin from the body. The markers in your file fit one copy of the common form (*1) and one copy of a version
+    (*2) that works less well than the common one. This test reads two places in the gene and can detect only the
+    versions *2 and *3. Other less active versions exist, among them *5, *6, *8 and *11. The guideline says they are
+    found most often in people of African ancestry, where together they are more common than *2 and *3, and that they
+    can occur in people who do not know of African ancestry in their family. The test does not read them, and a copy
+    that carries one would be reported as the common form. The guideline reports that *2 slows the clearing of the
+    more active part of warfarin by roughly a third, and *3 by most of it. Compared with people who have two copies of
+    the common form, people with one or two copies of *2 or *3 had a greater risk of bleeding during warfarin
+    treatment, needed lower doses, and took longer to reach a steady clotting-time result. How much lower a dose is
+    what the calculation is for; this report gives no figure, and the dose is then set by the blood tests. Whatever
+    the genes show, the guideline says the regular blood tests of clotting time stay exactly as they are. The
+    guideline expects the benefit of gene results before warfarin is started or in its first days. For a person who
+    has taken warfarin for many weeks or months at a dose set by careful blood tests, it expects little benefit. If
+    you already take warfarin, nothing here is a reason to change your dose. The guideline also says the trials
+    disagree on whether choosing the dose with gene results leads to fewer bleeds or clots than choosing it without
+    them. Other medicines change how much warfarin a person needs, whatever the genes show; the calculations take
+    account of several, among them amiodarone, statins, some antibiotics and antifungal medicines. This advice is for
+    adults whose treatment aims at the usual clotting-time range (an INR of 2 to 3). The guideline has a separate
+    chart for children. Any change to what you take is your prescriber's to make; nothing here is a reason to change
+    or stop a blood thinner on your own.
+studies:
+- note: pmid-28198005
+  quote: q28
+  role: anchor
+  population: >-
+    People given warfarin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's recommendation of a dose calculation, 2017"
+  statistical_test: >-
+    The prescribing guideline's own advice for warfarin, as it stood in 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q31
+  role: other
+  population: >-
+    People who identify as of non-African ancestry starting warfarin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's recommendation for non-African ancestry, 2017"
+  statistical_test: >-
+    The prescribing guideline's advice in its text, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q33
+  role: other
+  population: >-
+    People of non-African ancestry starting warfarin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's grade for the non-African ancestry recommendation, 2017"
+  statistical_test: >-
+    The prescribing guideline's grade of its own advice, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q35
+  role: other
+  population: >-
+    People of African ancestry starting warfarin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on the four further CYP2C9 versions, 2017"
+  statistical_test: >-
+    The prescribing guideline's advice in its text, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q36
+  role: other
+  population: >-
+    People of African ancestry whose test did not read CYP2C9 *5, *6, *8 and *11
+  study_design: clinical_guideline
+  analysis_note: "CPIC's advice to dose without genotype where those versions are not tested, 2017"
+  statistical_test: >-
+    The prescribing guideline's advice in its text, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q50
+  role: other
+  population: >-
+    People of African ancestry whose test did not read CYP2C9 *5, *6, *8 and *11
+  study_design: clinical_guideline
+  analysis_note: "Footnote c of the guideline's Figure 2, 2017"
+  statistical_test: >-
+    The prescribing guideline's advice in its chart, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q49
+  role: other
+  population: >-
+    People given warfarin
+  study_design: clinical_guideline
+  analysis_note: "Footnote a of the guideline's Figure 2, 2017"
+  statistical_test: >-
+    The prescribing guideline's definition of dosing clinically, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q37
+  role: other
+  population: >-
+    People of African ancestry whose test read VKORC1 and CYP2C9 *2, *3, *5, *6, *8 and *11
+  study_design: clinical_guideline
+  analysis_note: "CPIC's grade for the African ancestry recommendation, 2017"
+  statistical_test: >-
+    The prescribing guideline's grade of its own advice, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q25
+  role: other
+  population: >-
+    Black participants of the COAG trial, as the guideline reports it
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement against dosing by *2 and *3 alone in Black patients, 2017"
+  statistical_test: >-
+    The prescribing guideline's conclusion from the trial, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q23
+  role: other
+  population: >-
+    Black participants of the COAG trial
+  study_design: clinical_guideline
+  analysis_note: "The share whose stable dose was within 1 mg a day of the predicted dose, by calculation, as the guideline reports it"
+  statistical_test: >-
+    Share of participants within 1 mg a day of the predicted dose: 38 % with the gene-based calculation, 48 % with the
+    clinical one
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q24
+  role: other
+  population: >-
+    Black participants of the COAG trial
+  study_design: clinical_guideline
+  analysis_note: "CPIC's explanation of the trial's result, 2017"
+  statistical_test: >-
+    The prescribing guideline's reasoning, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q29
+  role: other
+  population: >-
+    People given warfarin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's description of what the calculation gives, 2017"
+  statistical_test: >-
+    The prescribing guideline's description of the calculation, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q19
+  role: other
+  population: >-
+    People of European ancestry on a stable warfarin dose
+  study_design: clinical_guideline
+  analysis_note: "The share of dose variation each gene explains, as the guideline reports it"
+  statistical_test: >-
+    Share of the variation in stable dose explained: up to 18 % by CYP2C9, 30 % by VKORC1 and 11 % by CYP4F2
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q14
+  role: other
+  population: >-
+    People given warfarin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's description of VKORC1, 2017"
+  statistical_test: >-
+    The prescribing guideline's description of the gene this panel does not read, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q15
+  role: other
+  population: >-
+    People given warfarin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on the common VKORC1 version, 2017"
+  statistical_test: >-
+    The prescribing guideline's summary of the evidence, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q5
+  role: other
+  population: >-
+    People given warfarin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's description of warfarin dosing, 2017"
+  statistical_test: >-
+    The prescribing guideline's description of the drug, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q6
+  role: other
+  population: >-
+    People given warfarin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's description of how warfarin is usually dosed, 2017"
+  statistical_test: >-
+    The prescribing guideline's description of the drug, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q8
+  role: other
+  population: >-
+    People given warfarin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's description of what CYP2C9 does to warfarin, 2017"
+  statistical_test: >-
+    The prescribing guideline's description of the gene, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q9
+  role: other
+  population: >-
+    People of European ancestry tested for CYP2C9 versions
+  study_design: clinical_guideline
+  analysis_note: "CPIC's naming of the two most common less active versions, 2017"
+  statistical_test: >-
+    The guideline's naming of *2 and *3, the two versions this panel reads
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q18
+  role: other
+  population: >-
+    People tested for CYP2C9 versions
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that most tests include only *2 and *3, 2017"
+  statistical_test: >-
+    The prescribing guideline's caveat on tests that read some versions only, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q12
+  role: other
+  population: >-
+    People who carry CYP2C9 *5, *6, *8 or *11
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on further less active versions, 2017"
+  statistical_test: >-
+    The prescribing guideline's summary of the evidence, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q13
+  role: other
+  population: >-
+    People of African ancestry
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of where the further versions are most common, 2017"
+  statistical_test: >-
+    The prescribing guideline's summary of the frequencies, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q34
+  role: other
+  population: >-
+    People who do not identify as of African ancestry
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that the further versions occur outside known African ancestry, 2017"
+  statistical_test: >-
+    The prescribing guideline's caveat on ancestry, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q43
+  role: other
+  population: >-
+    People who carry a rare or untested version
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on untested versions counted as unchanged, 2017"
+  statistical_test: >-
+    The prescribing guideline's caveat on tests that read some versions only, 2017
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q3
+  role: other
+  population: >-
+    People whose pair of CYP2C9 versions gives this activity score
+  study_design: clinical_guideline
+  analysis_note: "CPIC's assignment of a phenotype to each activity score, 2020"
+  statistical_test: >-
+    The 2020 guideline's assignment of a phenotype to an activity score
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q36
+  role: other
+  population: >-
+    People whose pair of CYP2C9 versions gives this phenotype
+  study_design: clinical_guideline
+  analysis_note: "CPIC's definition of the phenotype, Table 1 of its 2020 guideline"
+  statistical_test: >-
+    The 2020 guideline's definition of the phenotype, with an example pair
+  curator: claude-fable-5-2
+- note: pmid-32189324
+  quote: q2
+  role: other
+  population: >-
+    People tested for CYP2C9 versions
+  study_design: clinical_guideline
+  analysis_note: "CPIC's values for each version, 2020"
+  statistical_test: >-
+    The 2020 guideline's scoring of a pair from its two versions
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q10
+  role: other
+  population: >-
+    People who carry CYP2C9 *2 or *3
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of how much each version slows warfarin's clearing, 2017"
+  statistical_test: >-
+    Reduction in the clearing of S-warfarin: about 30 to 40 % for *2 and 80 to 90 % for *3, from laboratory and human
+    studies the guideline cites
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q11
+  role: other
+  population: >-
+    People on warfarin with one or two copies of CYP2C9 *2 or *3, compared with *1/*1
+  study_design: clinical_guideline
+  analysis_note: "CPIC's summary of bleeding, dose and time to a stable result, 2017"
+  statistical_test: >-
+    Comparison with people who have two copies of the common form, as the guideline sums up the studies; no figure is
+    given
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q40
+  role: other
+  population: >-
+    People on warfarin who carry a less active CYP2C9 version
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on the time warfarin takes to act and to wear off, 2017"
+  statistical_test: >-
+    The prescribing guideline's consideration, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q45
+  role: other
+  population: >-
+    People given warfarin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that monitoring is unchanged, 2017"
+  statistical_test: >-
+    The prescribing guideline's caveat on the use of the test, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q47
+  role: other
+  population: >-
+    People starting warfarin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of when the benefit is greatest, 2017"
+  statistical_test: >-
+    The prescribing guideline's caveat on the use of the test, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q48
+  role: other
+  population: >-
+    People on warfarin for many weeks to months
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that a late test brings little benefit, 2017"
+  statistical_test: >-
+    The prescribing guideline's caveat on the use of the test, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q46
+  role: other
+  population: >-
+    People long stable on warfarin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of who gains little from testing, 2017"
+  statistical_test: >-
+    The prescribing guideline's caveat on the use of the test, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q27
+  role: other
+  population: >-
+    Participants of the prospective studies and randomized trials the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that trials disagree on clinical outcomes, 2017"
+  statistical_test: >-
+    The prescribing guideline's summary of the trials, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q44
+  role: other
+  population: >-
+    People given warfarin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of the target the calculations were built for, 2017"
+  statistical_test: >-
+    The prescribing guideline's caveat on the calculations, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q52
+  role: other
+  population: >-
+    People on warfarin who take another medicine
+  study_design: clinical_guideline
+  analysis_note: "The guideline's text box of what the calculations use, 2017"
+  statistical_test: >-
+    A list of medicines the calculations take account of
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q39
+  role: other
+  population: >-
+    Children of European ancestry given warfarin
+  study_design: clinical_guideline
+  analysis_note: "CPIC's advice for children, 2017"
+  statistical_test: >-
+    The prescribing guideline's advice for children, 2017
+  curator: claude-fable-5-2
+- note: pmid-28198005
+  quote: q3
+  role: other
+  population: >-
+    The populations the guideline draws on
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of where its evidence comes from, 2017"
+  statistical_test: >-
+    The prescribing guideline's caveat on its evidence, 2017
+  curator: claude-fable-5-2

@@ -65,6 +65,10 @@ groups:
     method: clinical-guideline
     category: "Phenytoin for seizures: how fast your body clears it"
     source: "the CPIC guideline for CYP2C9 and HLA-B genotypes and phenytoin dosing, 2020 update (pmid-32779747)"
+  warfarin_cpic:
+    method: clinical-guideline
+    category: "Warfarin, a blood thinner: how fast your body clears it"
+    source: "the CPIC guideline for pharmacogenetics-guided warfarin dosing, 2017 update (pmid-28198005)"
 
 directions: [higher, lower, unknown]
 orientation: "the allele pair written as the panel's own diplotypes.csv writes it, which orders the two as text and
@@ -73,7 +77,7 @@ orientation: "the allele pair written as the panel's own diplotypes.csv writes i
 weight_scales:
   none:
     compute: none
-    groups: [clopidogrel_cpic, acid_blocker_cpic, citalopram_cpic, thiopurine_cpic, opioid_cpic, tamoxifen_cpic, tricyclic_cpic, paroxetine_venlafaxine_cpic, atomoxetine_cpic, metoprolol_cpic, anti_inflammatory_cpic, phenytoin_cpic]
+    groups: [clopidogrel_cpic, acid_blocker_cpic, citalopram_cpic, thiopurine_cpic, opioid_cpic, tamoxifen_cpic, tricyclic_cpic, paroxetine_venlafaxine_cpic, atomoxetine_cpic, metoprolol_cpic, anti_inflammatory_cpic, phenytoin_cpic, warfarin_cpic]
 
 significance:
   significant: 5.0e-8
@@ -122,6 +126,15 @@ clinical_contexts:
   phenytoin_over_three_months:
     exports: "took phenytoin over 3 months, no skin reaction"   # the panel's and CPIC's code: "PHT use >3mos"
     says: "a person who has taken phenytoin without a break for more than three months and had no skin reaction; shorter or interrupted use, an uncertain history or an earlier rash is not this case"
+  # Warfarin's advice is a dose calculation, and each grade of CPIC's chart belongs to a branch that needs complete
+  # testing. So each context names the testing its grade needs; a CYP2C9 result alone has no grade (the
+  # model-reviewer, 655550933). The reader states the ancestry; nothing infers it.
+  warfarin_start_with_vkorc1:
+    exports: "starting warfarin, not of African ancestry, VKORC1 also tested"
+    says: "an adult about to start warfarin who does not identify as of African ancestry and who also holds a VKORC1 result; without the VKORC1 result the guideline's chart gives no advice by genes"
+  warfarin_start_african_ancestry_full_test:
+    exports: "starting warfarin, African ancestry, VKORC1 and four more CYP2C9 versions also tested"
+    says: "an adult about to start warfarin who identifies as of African ancestry and whose test also read VKORC1 and the CYP2C9 versions *5, *6, *8 and *11; without those the guideline advises dosing without genetic results"
 
 # CPIC's own strengths, and `none` for a pair and context the guideline declines to advise on. `none`
 # is a finding of its own: the guideline declined, which a row says in those words.
@@ -171,5 +184,8 @@ heritability_unknown:
     carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
     which is what a heritability figure measures."
   phenytoin_cpic: "a share for a population does not apply here. This section reads the two gene versions you
+    carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
+    which is what a heritability figure measures."
+  warfarin_cpic: "a share for a population does not apply here. This section reads the two gene versions you
     carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
     which is what a heritability figure measures."
