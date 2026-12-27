@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 27 December · CYP2D6 plan
+
+[Proceed with the three opioids](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655475307). Each has 21 pairs in the seed. Compare first examples with CPIC tables 2–4 and the [structural variant guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC10840842/). Check that mixed calls do not imply deletion of a detected version, that apparent identical copies are qualified, that ordinary results give no safety assurance and missing calls stay unknown. Keep hydrocodone advice conditional on inadequate relief. Done with the plan review when those examples pass. The cohort page still needs release review.
+
 ## 27 December · Drug response and Coronary
 
 Drug response 0.2.0 matched the reviewed digest in production. In the next export, only the clopidogrel response wording changed across 21 allele pairs in three contexts. [Cleared 0.2.1](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655426985) on page 47f5642f5f5c5ee0, module 469dfd79eb9d. Compared with the previous page, all three contexts retain their distinctions and explanations. Chromium opened 23 disclosures and clicked 321 links with navigation intercepted at each of five widths. External availability remains unknown. Returning to phone width after widening required no sideways scrolling on this page. Production manifest verified against the reviewed digest.
