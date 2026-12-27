@@ -1,5 +1,9 @@
 ## 2026-12-27
 
+- **RM38: the held-out people were read, once, and we did not beat the published colour model.** The difference in mean AUC
+  is +0.001 for eyes (interval -0.011 to +0.013, 497 people) and +0.014 for hair (-0.023 to +0.051, 272 people): we could
+  not tell the two apart. The leakage check could not run, because the kinship band it uses held almost every held-out
+  person, so each trait reads "unknown" and not "passes". Every figure is in `docs/COLOUR_RESULT.md`.
 - RM38: all ten fits are in, and the choice from the training folds is candidate 1 for eyes and for hair: the published
   model's own places refitted to our labels (mean log loss 0.660 and 0.750). No candidate with added places, published
   scores, whole neighbourhoods or trees came within one error of it; the trees came nearest for eyes. The protocol names
