@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 27 December · Tricyclic antidepressant review
+
+[Requested a targeted revision](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655481797) at c7509deb4. All 42 classes and grades matched the dated CPIC records. Check the 14 ordinary results for advice conditional on ultrarapid metabolism. An extra working copy alone is insufficient, as CPIC places *2x2/*10 in the normal range. Check opioid study population labels for the same distinction.
+
 ## 27 December · Tricyclic antidepressant plan
 
 [Proceed with nortriptyline and desipramine](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655479754). Check examples against the higher dose setting in Table 2 of PMID 27997040. At activity score one the dated CPIC records give optional for both drugs. Only the four nortriptyline pairs need a grade correction. Check that the headlines describe processing without implying a measured difference in side effects. Tamoxifen now names the treatment setting in the vocabulary. Verify it on the next cohort page.
