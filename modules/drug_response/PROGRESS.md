@@ -499,3 +499,18 @@ calculation.
 - **`waiting_drugs`** (the lead, 655562063): `vocab.yaml` takes a second list, of medicines whose rows are checked
   as any row and left out of the export. The lead puts the seven waiting medicines on it; a medicine moves from that
   line to `release_drugs` when it is released. Not on main yet as this is written: the lead pushes after the suite.
+
+## Painkiller rows shortened, waiting for the reviewer's one recheck (2026-12-27)
+
+- **All 30 rows rewritten by `curator-scripts/nsaid/rows.py`** on the model-reviewer's order (655563256); the text
+  before is `nsaid/rows.before-shortening.py`. The longest text fell from 804 words to 657, a usual-activity text from
+  243 to 206; a row that advises no other medicine is 345 to 460 words.
+- **Order now:** the pharmacist warning first where it stands; the medicine and the finding; what the report cannot
+  identify; the measured figure where one exists; the warfarin caution before the advice; the advice with its grade
+  directly after its first sentence; waits and monitoring; other medicines only on a row that advises one; one short
+  statement of uncertainty; "Other cautions for this medicine" (kidney, heart, gut, children) in two sentences.
+- **Cut:** the score arithmetic, the second description of the enzyme, the reasoning that side effects grow with the
+  dose, "whatever the length of treatment", "just one of the things a prescriber weighs". The study lines for the
+  three cut statements went with them. The script asserts each cut and the order.
+- **Checks:** `check quotes` locates 660, `check reader` passes, `check rows` fails only on the 42 lines naming a
+  medicine outside `release_drugs`. Warfarin and phenytoin are untouched.

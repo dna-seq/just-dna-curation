@@ -15,8 +15,9 @@ waits on me.**
   main at 21:40; its suite is array job 7056041.
 - **The suite I started (7055735):** 24 of 27 test files passed. `test_diplotype_rows.py` fails as known (medicines
   outside the released list); `test_export.py` and `test_index.py` were still running at 21:40.
-- **`scout/queue.md` holds nothing for drug_response.** The deferred editing pass on the painkiller rows is free to
-  start now that the reviewer's recheck is over; it changes cleared text, so its plan goes to the reviewer first.
+- **`scout/queue.md` holds nothing for drug_response.**
+- **The 30 painkiller rows are shortened** on the reviewer's order (655563256) and wait for its one recheck of the
+  diff. Facts: PROGRESS.md, last block. A correction goes into `nsaid/rows.py`, then `--write` and the three checks.
 - Phenytoin stays held (the roadmap's first item). The older blocks below still give the scripts and the facts.
 
 ## State (2026-12-27, 20:45 UTC, before a reset; superseded by the block above)

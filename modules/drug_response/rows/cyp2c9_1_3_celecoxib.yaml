@@ -36,34 +36,28 @@ contexts:
   state: risk
   phenotype: Celecoxib, reduced CYP2C9 activity
   conclusion: >-
-    Celecoxib is an anti-inflammatory painkiller. The enzyme the gene CYP2C9 makes breaks celecoxib down. When that
-    enzyme does less work, the medicine leaves the body more slowly and reaches a higher level in the blood. The
-    markers in your file fit one copy of the common form (*1) and one copy of a version (*3) that is counted as making
-    no working enzyme. This report distinguishes *2 and *3. It cannot reliably identify other reduced-function
-    versions. CPIC, the body that writes these prescribing guidelines, gives each version a value and adds the two.
-    This pair scores 1 out of 2, which it calls an intermediate metabolizer with moderately reduced enzyme work. So
-    celecoxib is expected to leave the body more slowly and to reach a higher level in the blood, which may make side
-    effects more likely. In a pooled analysis of seven small studies, the level of celecoxib was about 60% higher with
-    this pair than with two common copies. The 2020 CPIC guideline advises starting at the lowest recommended starting
-    dose. The prescriber then raises the dose with caution, until the medicine works or the highest recommended dose
-    is reached. As for everyone, it says to use the lowest dose that works, for the shortest time that fits the aim of
-    treatment. It also asks for careful watching for side effects during treatment, and names blood pressure and
-    kidney function. It calls this advice moderate, the middle of its three grades. The guideline adds that people
-    with an intermediate result might have a higher than usual risk of side effects, especially when something else
-    slows the clearing of these medicines, such as liver disease or older age. CPIC states the limits of this advice.
-    For most of these painkillers, it graded the evidence that these gene versions raise the level of the medicine in
-    the blood as moderate to high. It graded the evidence that they lead to more side effects as weak in most cases.
-    The advice rests on the reasoning that most side effects of these painkillers grow with the dose, so a higher
-    level is assumed to mean a higher risk. The guideline says there is little evidence so far that choosing a
-    painkiller or its dose by this result improves how patients fare. The guideline says this advice can be applied
-    whatever the length of treatment. For people with an intermediate or poor result, the guideline recommends
-    avoiding these painkillers together with warfarin or a similar blood thinner. It reports a higher risk of major
-    bleeding with that combination than for people with a normal result. Whatever the gene result, the guideline says
-    these painkillers should be avoided by people with poor kidney function or heart failure, and by people at high
-    risk of side effects on the heart, circulation, stomach or gut. It calls the gene result just one of the things a
-    prescriber weighs. The guideline says it may be appropriate to apply this advice to adolescents, and possibly to
-    younger children, with close monitoring. Any change to what you take is your prescriber's to make; nothing here is
-    a reason to change or stop a medicine on your own.
+    Celecoxib is an anti-inflammatory painkiller. The enzyme made by the gene CYP2C9 breaks it down. The markers in
+    your file fit one copy of the common form (*1) and one copy of a version (*3) that is counted as making no working
+    enzyme. This report distinguishes *2 and *3. It cannot reliably identify other reduced-function versions. CPIC,
+    the body that writes these prescribing guidelines, calls this pair an intermediate metabolizer with moderately
+    reduced enzyme work. So celecoxib is expected to leave the body more slowly and to reach a higher level in the
+    blood, which may make side effects more likely. In a pooled analysis of seven small studies, the level of
+    celecoxib was about 60% higher with this pair than with two common copies. For people with an intermediate or poor
+    result, the guideline recommends avoiding these painkillers together with warfarin or a similar blood thinner. It
+    reports a higher risk of major bleeding with that combination than for people with a normal result. The 2020 CPIC
+    guideline advises starting at the lowest recommended starting dose. It calls this advice moderate, the middle of
+    its three grades. The prescriber then raises the dose with caution, until the medicine works or the highest
+    recommended dose is reached. As for everyone, it says to use the lowest dose that works, for the shortest time
+    that fits the aim of treatment. It also asks for careful watching for side effects during treatment, and names
+    blood pressure and kidney function. The guideline adds that people with an intermediate result might have a higher
+    than usual risk of side effects, especially when something else slows the clearing of these medicines, such as
+    liver disease or older age. The evidence is clearer for how much of the medicine stays in the body than for who
+    will have side effects. Little is known so far about whether choosing a painkiller or its dose by this result
+    improves how patients fare. Other cautions for this medicine: whatever the gene result, the guideline says people
+    with poor kidney function or heart failure, or at high risk of side effects on the heart, circulation, stomach or
+    gut, should avoid these painkillers. It says its advice may be appropriate for adolescents, and possibly younger
+    children, with close monitoring. Any change to what you take is your prescriber's to make; nothing here is a
+    reason to change or stop a medicine on your own.
 studies:
 - note: pmid-32189324
   quote: q41
@@ -166,16 +160,6 @@ studies:
     The prescribing guideline's grading of its own evidence, 2020
   curator: claude-fable-5-2
 - note: pmid-32189324
-  quote: q11
-  role: other
-  population: >-
-    People given an anti-inflammatory painkiller in the studies the guideline reviews
-  study_design: clinical_guideline
-  analysis_note: "CPIC's statement of the assumption its advice rests on, 2020"
-  statistical_test: >-
-    The prescribing guideline's reasoning, 2020
-  curator: claude-fable-5-2
-- note: pmid-32189324
   quote: q31
   role: other
   population: >-
@@ -184,16 +168,6 @@ studies:
   analysis_note: "CPIC's statement on evidence that prescribing by genotype improves outcomes, 2020"
   statistical_test: >-
     The prescribing guideline's caveat on its own advice, 2020
-  curator: claude-fable-5-2
-- note: pmid-32189324
-  quote: q12
-  role: other
-  population: >-
-    People given an anti-inflammatory painkiller in the studies the guideline reviews
-  study_design: clinical_guideline
-  analysis_note: "CPIC's statement that the advice holds whatever the length of treatment, 2020"
-  statistical_test: >-
-    The prescribing guideline's statement of its scope, 2020
   curator: claude-fable-5-2
 - note: pmid-32189324
   quote: q29
@@ -223,16 +197,6 @@ studies:
     People with kidney disease or heart failure, or at high risk of side effects
   study_design: clinical_guideline
   analysis_note: "CPIC's statement on who should avoid these medicines whatever the genotype, 2020"
-  statistical_test: >-
-    The prescribing guideline's caveat on what else bears on prescribing, 2020
-  curator: claude-fable-5-2
-- note: pmid-32189324
-  quote: q33
-  role: other
-  population: >-
-    People prescribed an anti-inflammatory painkiller
-  study_design: clinical_guideline
-  analysis_note: "CPIC's statement that the genotype is one factor among several, 2020"
   statistical_test: >-
     The prescribing guideline's caveat on what else bears on prescribing, 2020
   curator: claude-fable-5-2
