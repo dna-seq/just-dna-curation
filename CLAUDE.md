@@ -655,4 +655,7 @@ machine and this project that reading the code does not reveal.
 - Anton, 2026-12-27 (D48): "I think we should classify the mistakes as those that change results and those that are
   minor and we email only when it affects results". A paper's mistake that changes no result stays in
   `docs/PAPER_DISCREPANCIES.md` and gets no letter; a letter names ROGEN as the project that supported the tool.
-
+- Anton, 2026-12-27, on how a letter to a paper's authors opens: "I am thinking if we phrase it in a way that we want
+  to use what they did in our genetic modules and ambiguity blocks us, maybe they will be more motivated to answer,
+  as usually it implies potential citations". A letter opens with what we want to use from the paper and what the
+  unclear point stops us from doing; it promises no citation in an article of ours, which is his to decide.

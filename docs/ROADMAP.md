@@ -371,6 +371,10 @@ converter. So Springer Nature is the next route, and it is worth one build rathe
   likelier reading is that the address our requests leave from is the one refused. That is a reading and not a
   measurement: it is settled by one request for the same article from another network, asked of the seats that
   run elsewhere. Until that answer, Springer's file pattern is unknown here, never "no route".
+- **The answer, 2026-12-27 18:27 UTC: a home machine outside the university got 503 too**, to one plain `curl` of the
+  same article (opportunity-tracker's seat, 655548514). So it is not our address alone. What remains is an outage
+  of several days or a refusal of scripted clients everywhere, and a headless browser here was refused as well.
+  Still unknown, and the next read is the article opened in an ordinary browser by a person or a seat that drives one.
 
 **The rules RM40 earned, and they carry over.** A path is built from the publisher's own identifier for the
 article, never invented from a DOI. A miss in the numbering is a gap and never the end of it. A file's name says
