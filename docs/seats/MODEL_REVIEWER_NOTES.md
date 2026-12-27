@@ -1,5 +1,13 @@
 # Module release readiness
 
+## 27 December · Warfarin plan
+
+[Reviewed the warfarin plan](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655550933). Recheck the six rows once drafted.
+Done when readers see the limitations first and can tell which tests each grade requires.
+In CPIC 2017, Figure 2 on page 25, both incomplete tests lead to clinical dosing without a printed grade.
+The moderate grade applies only after expanded testing. Export maps none to no recommendation.
+Hold export if the distinction cannot be preserved. No release clearance.
+
 ## 27 December · Author outreach
 
 [Reviewed the eight revised author emails for readability](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655550242) against the rows and notes. Done when each draft identifies the paper and table, asks an answerable question and states exactly what we omitted. Requested separate questions for separate analyses, a distinction between omitted estimates and null results, and explicit permission to quote. The epilepsy module gives a Finnish estimate for rs13032423 while omitting the subgroup odds ratios from the consortium. The scout owns revisions. No author contacted.
