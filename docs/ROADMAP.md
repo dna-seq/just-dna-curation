@@ -364,6 +364,11 @@ converter. So Springer Nature is the next route, and it is worth one build rathe
   from `nature.com` and `link.springer.com` too, which is their whole estate and so says nothing about the file
   pattern. **Retry before concluding anything**; a route declared impossible from an outage is the worst finding
   this item could produce.
+- **Retried 2026-12-27, two days later: still 503 from all three hosts**, the same 8.7 kB page each time, to a plain
+  request that names an ordinary client. An outage of two days across a publisher's whole estate is unlikely, so the
+  likelier reading is that the address our requests leave from is the one refused. That is a reading and not a
+  measurement: it is settled by one request for the same article from another network, asked of the seats that
+  run elsewhere. Until that answer, Springer's file pattern is unknown here, never "no route".
 
 **The rules RM40 earned, and they carry over.** A path is built from the publisher's own identifier for the
 article, never invented from a DOI. A miss in the numbering is a gap and never the end of it. A file's name says
