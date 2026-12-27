@@ -32,7 +32,7 @@ groups:
   thiopurine_cpic:
     method: clinical-guideline
     category: "Thiopurine medicines: how much your body can take"
-    source: "the CPIC guideline for thiopurine dosing by TPMT and NUDT15, 2018 update (pmid-30447069)"
+    source: "the CPIC guideline for thiopurine dosing by TPMT and NUDT15, 2025 update (pmid-41618934), with its 2026 correction (pmid-42050374)"
   opioid_cpic:
     method: clinical-guideline
     category: "Codeine, tramadol and hydrocodone: how your body switches them on"

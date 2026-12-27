@@ -8,68 +8,126 @@ group: thiopurine_cpic
 verdict: added
 verdict_reason: >-
   The panel's diplotypes.csv states this pair's phenotype and names no drug, so the whole thiopurine answer is written
-  from CPIC's 2018 guideline: it assigns this pair a intermediate metabolizer (pmid-30447069#q2) and gives that
-  phenotype's advice for azathioprine, graded strong (pmid-30447069#q13). Compared against production
-  just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it names no TPMT row at all, so this answer repeats
-  nothing in production.
+  from CPIC's guideline as updated in 2025, which gives its advice by TPMT and NUDT15 together and no longer gene by
+  gene (pmid-41618934#q5). The pair is an intermediate metabolizer by the corrected Table 1 (pmid-42050374#q7), both
+  its versions' functions being CPIC's own (db-cpic-2026-12-27#q68, db-cpic-2026-12-27#q69). The advice for
+  azathioprine is the table's (pmid-41618934#q38); the grade the row carries, strong, is CPIC's database line for this
+  result with NUDT15 unassigned (db-cpic-2026-12-27#q112), and the text gives the advice and grade for each result
+  NUDT15 can have. The grades beside each NUDT15 result are the database lines for an ordinary one
+  (db-cpic-2026-12-27#q109), an intermediate one (db-cpic-2026-12-27#q110) and a poor one (db-cpic-2026-12-27#q111).
+  The row was first written from the 2018 guideline, gene by gene, and rewritten on 2026-12-27 after the
+  model-reviewer held it. Compared against production just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim:
+  it names no TPMT row at all, so this answer repeats nothing in production.
 tier:
   value: S
   cites:
-  - pmid-30447069#q13
+  - pmid-41618934#q38
+  - db-cpic-2026-12-27#q112
 flags:
 - token: limited_panel
   cites:
-  - pmid-30447069#q2
+  - pmid-42050374#q7
 phenotype_call:
   phenotype: Intermediate Metabolizer
   cites:
-  - pmid-30447069#q2
+  - pmid-42050374#q7
+  - db-cpic-2026-12-27#q68
+  - db-cpic-2026-12-27#q69
 contexts:
 - clinical_context: any_use
   recommendation_strength: strong
   state: risk
-  phenotype: Azathioprine broken down less than usual
+  phenotype: TPMT breaks down azathioprine less
   conclusion: >-
-    Azathioprine is a thiopurine: it damps down the immune system, in autoimmune disease and after a transplant,
-    and the body turns it into mercaptopurine. The enzyme the gene TPMT makes disposes of part of the drug, so the
-    less of that enzyme you have, the more of the active form builds up inside your cells. Your two copies of TPMT
-    are *1 and *2, which the guideline counts as an intermediate metabolizer. Your pair raises the risk of the
-    blood counts falling too low on these medicines. A second gene, NUDT15, sets these same doses and has its own
-    result in this section, read at one place in that gene: whatever your TPMT result, two non-working copies of
-    NUDT15 call for a far smaller dose, and one such copy for a reduced one. A laboratory can test both genes more
-    fully before a thiopurine is started. The 2018 CPIC guideline advises the prescriber to start at 30 to 80 per
-    cent of the usual dose, and to allow two to four weeks after each change before judging it. It calls this
-    advice strong, the highest of its three grades. This test reads three places in TPMT and can tell apart five
-    versions of it; others exist that it cannot see. Any change to what you take is your prescriber's to make;
-    nothing here is a reason to change or stop a medicine on your own.
+    Azathioprine is a thiopurine: it damps down the immune system, in autoimmune disease and after a transplant, and
+    the body turns it into mercaptopurine. The enzyme the gene TPMT makes disposes of part of the drug, so the less of
+    that enzyme you have, the more of the active form builds up inside your cells. Your two copies of TPMT are *1 and
+    *2: one working copy and one non-working copy, which the guideline counts as an intermediate metabolizer. This
+    result raises the risk of the blood counts falling too low on these medicines. The 2025 CPIC guideline's advice
+    for azathioprine covers conditions that are not cancers. The guideline sets the starting dose by this result and
+    by a second gene, NUDT15, together. This section shows your NUDT15 result where this test could read it, at one
+    place in that gene. If your NUDT15 result is missing or uncertain, it must not be taken as ordinary. The guideline
+    then lets the prescriber act on the TPMT result alone, a start at 30 to 80 per cent of the standard starting dose,
+    with the caution that the missing NUDT15 result may matter: it says up to 10 to 15 per cent of patients have a
+    result that changes the advice in the gene not tested. If your NUDT15 result is ordinary, the advice is the same
+    30 to 80 per cent. If NUDT15 also has one non-working copy, it is 20 to 50 per cent, because the two effects add
+    up. If NUDT15 has two non-working copies, that result decides: a medicine of another kind is to be considered
+    instead. These ranges are for a planned starting dose at or above the standard one the guideline names; below it,
+    the guideline says a reduction might not be necessary. The guideline allows at least two to four weeks after each
+    change of dose before judging it. It grades this advice strong, the highest of its three grades, where your NUDT15
+    result is ordinary or missing or shows two non-working copies, and moderate, the middle grade, where it shows one
+    non-working copy. The grade shown with this result, strong, is the one for your TPMT result taken alone. This test
+    reads three places in TPMT and can tell apart five versions of it; others exist that it cannot see. A laboratory
+    can test both genes more fully before a thiopurine is started. Any change to what you take is your prescriber's to
+    make; nothing here is a reason to change or stop a medicine on your own.
 studies:
-- note: pmid-30447069
-  quote: q13
+- note: pmid-41618934
+  quote: q38
   role: anchor
   population: >-
-    People given mercaptopurine, azathioprine or thioguanine, adults and children, in the studies the guideline reviews
+    People given azathioprine in the studies the guideline reviews, adults and children
   study_design: clinical_guideline
-  analysis_note: "CPIC's graded recommendation, Table 2, 2018 update"
+  analysis_note: "CPIC's recommendation for a intermediate metabolizer, Table 4, 2025 update"
   statistical_test: >-
-    The prescribing guideline's own graded advice for the thiopurines, as it stood in 2018
-  curator: claude-opus-5
-- note: pmid-30447069
-  quote: q2
+    The prescribing guideline's own advice for azathioprine, as updated in 2025
+  curator: claude-fable-5-2
+- note: pmid-41618934
+  quote: q42
+  role: other
+  population: >-
+    People with two non-working copies of either gene
+  study_design: clinical_guideline
+  analysis_note: "CPIC's recommendation for a poor metabolizer of either gene, Table 4, 2025 update"
+  statistical_test: >-
+    The prescribing guideline's own advice where the other gene has two non-working copies, 2025
+  curator: claude-fable-5-2
+- note: pmid-41618934
+  quote: q40
+  role: other
+  population: >-
+    People with one non-working copy in each of the two genes
+  study_design: clinical_guideline
+  analysis_note: "CPIC's recommendation where both genes are intermediate, Table 4, 2025 update"
+  statistical_test: >-
+    The prescribing guideline's own advice for the two results together, 2025
+  curator: claude-fable-5-2
+- note: pmid-41618934
+  quote: q39
+  role: other
+  population: >-
+    People whose planned starting dose is below the standard one
+  study_design: clinical_guideline
+  analysis_note: "CPIC's condition on its dose ranges, Table 4, 2025 update"
+  statistical_test: >-
+    The prescribing guideline's condition on when a reduction applies, 2025
+  curator: claude-fable-5-2
+- note: pmid-41618934
+  quote: q17
+  role: other
+  population: >-
+    People tested for one of the two genes only
+  study_design: clinical_guideline
+  analysis_note: "CPIC's rule where one gene's result is missing, 2025 update"
+  statistical_test: >-
+    The prescribing guideline's rule for a missing second result, 2025
+  curator: claude-fable-5-2
+- note: pmid-41618934
+  quote: q36
+  role: other
+  population: >-
+    People given azathioprine for the conditions the table covers
+  study_design: clinical_guideline
+  analysis_note: "The title of CPIC's Table 4, which states the conditions it covers, 2025 update"
+  statistical_test: >-
+    The prescribing guideline's statement of what its advice covers, 2025
+  curator: claude-fable-5-2
+- note: pmid-42050374
+  quote: q7
   role: other
   population: >-
     People carrying this pair of TPMT versions
   study_design: clinical_guideline
-  analysis_note: "CPIC's assignment of a phenotype to each allele pair, Table 1, 2018 update"
+  analysis_note: "CPIC's assignment of a phenotype to each pair, Table 1 as corrected in 2026"
   statistical_test: >-
-    The prescribing guideline's own assignment of a phenotype to this pair, 2018 update
-  curator: claude-opus-5
-- note: pmid-30447069
-  quote: q24
-  role: other
-  population: >-
-    People given a thiopurine who carry two no-function copies of NUDT15
-  study_design: clinical_guideline
-  analysis_note: "CPIC's dosing recommendation by NUDT15 phenotype, Table 3, 2018 update"
-  statistical_test: >-
-    The prescribing guideline's own graded advice by NUDT15 phenotype, 2018 update
-  curator: claude-opus-5
+    The prescribing guideline's own assignment of a phenotype to this pair, corrected table
+  curator: claude-fable-5-2
