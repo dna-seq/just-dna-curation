@@ -2,6 +2,26 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-27, 14:15 CET, before a reset)
+
+**Nothing of mine is half done; everything is pushed.** Read this block, then the 13:15 one below.
+
+- **Opioid wording passed the model-reviewer** (655477586). **Tamoxifen waits on its recheck of the scope sentence** (my reply
+  655478433): every text opens with the one use the guideline covers (after surgery, early oestrogen-sensitive breast cancer),
+  cited as pmid-29385237#q15. A specific context key cannot be used: the vocabulary refuses two keys exporting "general"; said
+  to the lead as an export matter.
+- **Fills for the module seat are in** (answer 655477924): `panel_additions/fills/haplotypes.csv`, `ref` for 7 TPMT and 10 CYP2D6
+  `*1` lines with no rs number, from CPIC's database; four own `*4` addition lines carry `ref` directly. **I could not run the
+  export** (README lacks the tamoxifen heritability line, the module seat's); if the enricher refuses TPMT 18149104 (`AAGT`,
+  the deleted stretch, no anchor stated by CPIC), that comes back as a finding.
+- **The module seat's default:** it builds thiopurines and the CYP2D6 medicines together once the reviewer has passed them.
+- **Pushing from the shared clone with others' files dirty:** `git fetch && git rebase --autostash origin/main && git push`
+  worked twice today; check `git status` says no rebase in progress afterwards.
+- **Do not draft phenytoin or fosphenytoin rows from CPIC** until the compiler's fix (relayed 655477538); matters at CYP2C9.
+- **Next, in order:** nortriptyline and desipramine (pmid-27997040 fetched; database lines already in db-cpic-2026-12-27, quote
+  numbers in `drugs2d6/db_q.json`; nortriptyline's four pairs at score 1.0 are optional, the seed says moderate), paroxetine and
+  venlafaxine (pmid-37032427), atomoxetine (two populations), metoprolol; then CYP2C9 with VKORC1 for warfarin.
+
 ## State (2026-12-27, 13:15 CET)
 
 - **CYP2D6 stands at 84 rows: three opioids and tamoxifen** (e0a316d06), all with the model-reviewer's wording (655476269):
