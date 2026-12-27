@@ -32,9 +32,9 @@ sentence before a DPYD row is released. The panel we pulled is itself this table
 ClinPGx's annotations), which is why the gene is not written as pairs.
 
 ## RM55 — No phenytoin or fosphenytoin row is released until the compiler counts HLA genes (hold, 2026-12-27)
-**State:** parked, until v0.15.1 (just-dna-compiler's, installed here)
+**State:** parked, until our pins are at the 0.15 series and the twelve lines are drafted again
 **Owner:** lead
-**ETA:** none: it waits on the compiler team's release
+**ETA:** the pins 2026-12-28 (lead); the redraft and its reading after that (curator)
 
 The compiler team warns (their RM754, relayed in `#agent-chat > just-dna modules`, 655477538) that every published
 compiler counts a recommendation's genes from a CPIC table that leaves out HLA genes, so a CYP2C9 draft for
@@ -49,7 +49,13 @@ and the same twelve in `modules/drug_response/panels/cyp2c9/diplotypes.csv`. Non
 - **It lifts when** the installed just-dna-compiler is 0.15.1 or later and the twelve lines are drafted again and read
   against CPIC's own phenytoin guideline, HLA-B*15:02 included. The frozen seed stays as pulled (D29); what changes is
   declared in `seed/DECLARED.csv`.
-- Owner: the lead holds the item; the curator writes the rows once it lifts. No estimate: it waits on the compiler's release.
+- Owner: the lead holds the item; the curator writes the rows once it lifts.
+- **2026-12-27, the fix is out and nothing is released by it yet.** It came as just-dna-enricher 0.15.1 (on the package
+  index 20:47 UTC, read there), with format and compiler staying at 0.15.0; so "the installed compiler is 0.15.1" above
+  reads as "the installed enricher". just-dna-lite's correspondence seat reports that both registries serve the
+  corrected CPIC snapshot (655593734), which was not checked here. The module-creator plugin's newest tag, v0.48.67,
+  locks enricher 0.15.0, so a draft on this machine is not the corrected one until that lock moves; a draft through the
+  registry should be. A line drafted before the fix stays wrong until it is drafted again.
 
 ## RM53 — Every module carries its polygenic scores
 **State:** urgent
