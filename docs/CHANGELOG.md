@@ -1,6 +1,7 @@
 ## 2026-12-27
 
 - **dog_traits' spec names the assembly it publishes on, ROS_Cfam_1.0** (D44); its rows stay on CanFam3.1, which the vocabulary names. A scratch export carries all ten positions across with the reference base confirmed where each lands. At two of them the newer assembly reads differently from the older (5:63922309, where it carries the other letter, and the deletion at 16:57082945, three letters along), and the export rewrites the letters there; `check alleles` says unknown for those two, because it looks for no record where a plain lift does not match. Nothing is built yet.
+- D48: a letter to a paper's authors is written only where the mistake changes a result; the rest stay in the list.
 - Four more tests that the repository's real rows had outgrown are corrected; the code was right in each. Two of the
   export's tests took a line with no rs number for a seed line, where it is a curated row named by position. One
   looked a row's study lines up by article alone, where one article now gives a row two; and it expected a number of

@@ -652,3 +652,7 @@ machine and this project that reading the code does not reveal.
   they piled up and hid whether anything real was broken. A seat that adds a new kind of row runs the suite before
   it pushes (as a batch array; it is too long for the login node), and a test that reads the real rows states which
   lines it means (a seed line, a curated line, a line with an rs number) instead of assuming every line is of one kind.
+- Anton, 2026-12-27 (D48): "I think we should classify the mistakes as those that change results and those that are
+  minor and we email only when it affects results". A paper's mistake that changes no result stays in
+  `docs/PAPER_DISCREPANCIES.md` and gets no letter; a letter names ROGEN as the project that supported the tool.
+

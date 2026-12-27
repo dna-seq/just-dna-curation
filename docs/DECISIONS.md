@@ -702,3 +702,25 @@ or send one.
 **The alternative it rejected:** leaving each discrepancy in its row or note, and gathering them only when the
 manuscript asks. That is where they stood, and no correction request had ever been sent from there.
 
+## D48 — We write to a paper's authors only where the mistake changes a result; amends D47 (2026-12-27)
+
+Anton, 2026-12-27, in `#just-dna-curation > papers mistakes`: "I think we should classify the mistakes as those
+that change results and those that are minor and we email only when it affects results", after asking "do those
+mistakes change anything in our modules or it is just a typo of number of people". The same hour, on the letter
+itself: "Maybe we should also reference that the tool is used in ROGEN project and give a link to it so it will
+look more credible."
+
+**What was decided.** Every entry of `docs/PAPER_DISCREPANCIES.md` is put in one of two classes. One that changes a
+result (which result is reported, its direction, its size or how it is read) qualifies for a letter to the authors.
+One that leaves all of those unchanged (a count, a label, a misspelled name) stays in the list and in the paper's
+supplement, and no letter is written for it. Where the effect of an entry is unclear, no letter goes until it is
+checked. The model-reviewer checks each class against the rows; the scout applies the split to the list and the
+drafts. A letter says that the tool was developed with support from [ROGEN](https://rogen.umfcd.ro/), which is the
+wording of the manuscript's funding statement. D47's rule stands: nothing is sent without Anton's word.
+
+**Why.** An author asked about a typing slip in a count has little reason to answer, and a list of thirty letters
+hides the few that matter.
+
+**The alternative it rejected:** a question to the authors for every checked entry, which is what D47's "where a
+correction would be sent" column was heading towards.
+
