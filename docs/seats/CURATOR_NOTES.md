@@ -40,6 +40,10 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   MC1R (no guideline). Still open from the scout's table: APOE before lecanemab, MYOC relatives, MITF E318K, ABCG2 and allopurinol
   (research only). Next is (2): CYP2C19 for acid blockers and citalopram from the panels we hold, then DPYD and TPMT. The format's
   `actionability` field exists on a variant row and nothing writes or reads it yet (module seat, 655300367).
+  **2026-12-27 night:** the module seat's waiting rows are all in: 6c2f5b06f (X texts, eyes frequencies, coronary rs527052 dropped,
+  SERPINA1 one copy), 0e3462f91 (X headlines "A/A", gut and bones X rows), 8321a0853 (coronary's eight X spots as rows,
+  `curator-scripts/actionable/xcoronary.py`). Every curated X row in seven modules now says one copy for men. Other sessions' direct
+  messages reach this seat again since Anton's fix (desk #272); desk #273 withdrawn. Next: CYP2C19 for acid blockers and citalopram.
 - **The gene a variant acts on (roadmap, 30 Dec): start here** (`curator-scripts/effector_genes/genes.py`, 2026-12-26). The osteoarthritis study scored
   8,785 genes itself on 24 lines of evidence: Supplementary Table 13 of `manual/pmid-40205036/files/41586_2025_8771_MOESM3_ESM.xlsx`, effector gene = score 3
   or more. Of 291 rows, 277 placed: our gene is the only or the clear best one in 73, one other gene in 36, several in 126 (ours among them in 59),
