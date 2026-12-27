@@ -162,3 +162,28 @@ without deciding how to write it. Both are reported to the lead rather than gues
   reference letter; rs3758581 is the one among the sites this panel reads that tells it from `*1`.
 - **`ref` is left empty**, as on the panel's own lines at that site, and `requires_callable` is True, so a file that did not read
   rs3758581 proves nothing about `*38`.
+
+## Reference bases for 17 lines with no rs number, filled into `fills/haplotypes.csv` (2026-12-27)
+
+The module seat's build of the thiopurines stopped at the lookup step (655476715): seven of TPMT's `*1` lines carry
+neither an rs number nor a reference base, so no lookup can place them, and the enricher then cannot place `*2`,
+`*3A`, `*3B` or `*3C`. Ten `*1` lines of CYP2D6 have the same gap.
+
+- **What is filled:** `ref` on those 17 lines and nothing else: TPMT at 18132163, 18143597, 18143613, 18143643,
+  18147856, 18149004 and 18149104 on chromosome 6; CYP2D6 at 42126625, 42126627, 42126634, 42126681, 42126697,
+  42127899, 42128272, 42128796, 42129740 and 42130729 on chromosome 22. Each target cell was verified empty.
+- **Where each value comes from:** CPIC's database, read 2026-12-27 through its public interface (tables
+  `sequence_location`, `allele_definition`, `allele_location_value`). CPIC marks `*1` of both genes as matching the
+  reference sequence, and gives the letter `*1` holds at each of these positions; its own genomic name for each
+  change states the same letter first (`g.18132163C>T`, `g.42126625A>G`). The panel's `allele` cell on each line
+  agrees with it, 17 of 17.
+- **The one site that is not a single letter:** TPMT 18149104 holds `AAGT`. CPIC names the change
+  `g.18149104_18149107del`, so the four letters are the stretch a deletion removes, sitting at the position where
+  it starts; no anchor base before it is stated anywhere, and none is invented here. CYP2D6 42128796 and 42130729
+  are single-letter deletions (`g.42128796del`, `g.42130729del`) and carry the letter that is removed.
+- **Why this is two sources and not one:** CPIC states the base; the enricher checks the filled column against the
+  genome. Nothing here was read from the genome.
+- **Four of our own addition lines had the same gap** and now carry `ref` directly, since they are ours and not the
+  panel's: `*4` at 42126625 and 42126627, two lines each, both `A`, from the same CPIC records.
+- **Not run by the curator:** `curate export` refuses while the README lacks the tamoxifen heritability line, so the
+  export with these fills is the module seat's to run. A refusal there is a finding, not a cell to correct.
