@@ -1,5 +1,6 @@
 ## 2026-12-27
 
+- **dog_traits' spec names the assembly it publishes on, ROS_Cfam_1.0** (D44); its rows stay on CanFam3.1, which the vocabulary names. A scratch export carries all ten positions across with the reference base confirmed where each lands. At two of them the newer assembly reads differently from the older (5:63922309, where it carries the other letter, and the deletion at 16:57082945, three letters along), and the export rewrites the letters there; `check alleles` says unknown for those two, because it looks for no record where a plain lift does not match. Nothing is built yet.
 - The module-creator plugin's pin moves from v0.48.63 to v0.48.64, the tag whose version this machine's project
   record and marketplace clone hold since the module seat's update of this morning (read 27 Dec: both say 0.48.64).
   The pin follows what runs; what produced an artifact is still read from `spec/verification.json`.
