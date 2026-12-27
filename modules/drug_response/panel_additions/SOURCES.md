@@ -218,3 +218,47 @@ the position and the source are unchanged; only the spelling is.
   CA  C`. The module's `spec/resolution.csv` holds the same spelling for rs5030655 from Ensembl, which is a second
   record and not a copy of the first.
 - **What this does not claim:** that anyone's file is matched. That is read from the cohort page.
+
+## CYP2C9 `*36` taken out: it was never this module's (2026-12-27)
+
+Two lines appended on 2026-12-24 defined CYP2C9 `*36` at rs28371686 with either C or G. They are removed.
+
+- **Why they were wrong here:** the sweep of that day found `*36` in statin_response's panel, as its own table above
+  says, and statin_response carries the two lines in its own additions. This module's frozen panel names `*1`, `*2`
+  and `*3` of CYP2C9 and no `*36`: no pair of `seed/diplotypes.csv` names it and `seed/allele_function.csv` gives it
+  no function. So the lines defined a version nothing here could report. The table of 58 lines above counts them;
+  the count for this module is 56.
+- **Found by** the module seat's trial of the compiled panel (655559705).
+- **What CPIC says of `*36`**, read 2026-12-27: uncertain function, no activity value. Nothing here reports it.
+
+## Reference bases for ten CYP2C9 `*1` lines, ready and not yet filled (2026-12-27)
+
+Ten `*1` lines of CYP2C9 carry neither an rs number nor a reference base, the gap TPMT, CYP2D6 and NUDT15 had, so
+the enricher cannot place `*2` and `*3` beside them (the module seat, 655559705).
+
+- **Why they are not in `fills/haplotypes.csv` yet:** `curate export` refuses a fill for a gene that no released
+  medicine uses, and no CYP2C9 medicine is released. The ten lines below go into that file in the same commit that
+  adds the first CYP2C9 medicine to `release_drugs`.
+- **Where each value comes from:** CPIC's database, read 2026-12-27 through its public interface. Its `*1` record
+  for CYP2C9 (allele definition 777668, version 190) is marked as matching the reference sequence and holds these
+  letters; its own genomic name for each change states the same letter first (`g.94938719T>G`, `g.94938788C>T`,
+  `g.94942018T>C`, `g.94942226G>T`, `g.94947907A>C`, `g.94949129A>G`, `g.94972123C>G`, `g.94972183A>T`,
+  `g.94981199G>T`). None of the ten has an rs number in CPIC's record either. The panel's `allele` cell on each
+  line agrees, 10 of 10. All ten target cells of the seed are empty.
+- **The one site that is not a letter change:** 94949163 is a single-letter deletion (`g.94949163del`) and carries
+  the letter that is removed, as the two CYP2D6 deletions above do.
+- **Why this is two sources and not one:** CPIC states the base; the enricher checks the filled column against the
+  genome. Nothing here was read from the genome.
+
+```
+*1,,10,94938719,CYP2C9,T
+*1,,10,94938788,CYP2C9,C
+*1,,10,94942018,CYP2C9,T
+*1,,10,94942226,CYP2C9,G
+*1,,10,94947907,CYP2C9,A
+*1,,10,94949129,CYP2C9,A
+*1,,10,94949163,CYP2C9,T
+*1,,10,94972123,CYP2C9,C
+*1,,10,94972183,CYP2C9,A
+*1,,10,94981199,CYP2C9,G
+```
