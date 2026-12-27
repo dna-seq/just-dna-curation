@@ -235,5 +235,17 @@
     "content_signature": "sha256:1dda95a21946782da8c0623a28d564c3638a83167590133a7b44477331901be8",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-27T03:34:33+00:00"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/gut_liver_teeth@0.3.14",
+    "namespace": "just-dna-seq",
+    "name": "gut_liver_teeth",
+    "version": "0.3.14",
+    "owner": "just-dna-seq",
+    "artifact_digest": "sha256:7b639a9bd7a70160d6b22122f7f213c4d90336ad4bf78080a8f279712e74f6ca",
+    "content_signature": "sha256:1dda95a21946782da8c0623a28d564c3638a83167590133a7b44477331901be8",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-27T04:54:29+00:00"
   }
 ]

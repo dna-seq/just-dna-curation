@@ -1,5 +1,10 @@
 ## 2026-12-27
 
+- **Seven corrected modules are in production** (just-dna-seq), each with the digest that the model-reviewer cleared: gut_liver_teeth 0.3.14 (7b639a9bd7a7), big_five_personality_snps 3.2.20
+  (59436ec95205), eyes_ears 0.3.11 (011527871efc), coronary 2.4.15 (43546a0e4e77), bones_joints_pain 0.1.9 (d41062c72516), sleep_rhythm_quirks 1.0.18 (f79a59707263) and drug_response 0.2.0
+  (2b0a209dd755). The first six no longer tell men that they carry two copies at a spot on the X chromosome; drug_response answers six more medicines.
+- **Two false lines of mine were public for minutes and are corrected in the readmes**: Gut's said that the report had left out what irritable bowel syndrome is (it had not), and Coronary's said that
+  the study's groups differed more at rs5929743 and rs5975828 (the study found no such difference; what does not fit is its printed uncertainty against its printed probability).
 - **Two coronary results on the X chromosome say that their size is less certain** (rs5929743, rs5975828): the study's printed
   uncertainty does not fit its printed probability. Its own test found no disagreement between the pooled groups, and the text says
   that too; the module seat read the heterogeneity column against the wrong threshold, which the supplement states as 0.0007.
@@ -10,8 +15,7 @@
   table for the advice and its grade; the dosing rows of Table 2 and Table 3a are now quoted and cited for those claims, and the
   definitions stay where they belong, on the phenotype. Found by the model-reviewer (655418887).
 - **thrombophilia 3.0.12 is in production** (just-dna-seq, 4886b7335a03, the reviewed digest), cleared by the model-reviewer: five X-chromosome results no longer tell men that they carry two
-  copies, factor V Leiden and prothrombin G20210A name the contraceptives that matter, and rs3002416's second figure is for the C version. The other corrected modules (gut_liver_teeth 0.3.14,
-  big_five_personality_snps 3.2.20, eyes_ears 0.3.11, drug_response 0.2.0, coronary 2.4.15, bones_joints_pain 0.1.9, sleep_rhythm_quirks 1.0.18) are on the test registry and wait for their pages and a review.
+  copies, factor V Leiden and prothrombin G20210A name the contraceptives that matter, and rs3002416's second figure is for the C version.
 - **drug_response answers four stomach-acid blockers and two antidepressants**: omeprazole, lansoprazole, pantoprazole and
   dexlansoprazole from CPIC's 2020 guideline, citalopram and escitalopram from its 2023 one, for all 21 CYP2C19 pairs the test
   reads. Each text gives the guideline's step for that result (twice the starting dose, halving a long-term dose once it works, a

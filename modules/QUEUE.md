@@ -6,13 +6,13 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 
 | Priority | Module | Holder | State |
 |---|---|---|---|
-| 1 | coronary | | 2.4.14 in production, 351 spots (27 Dec) |
-| 2 | big_five_personality_snps | | 3.2.17 in production; 3.2.19 on the test registry is held (27 Dec): four X-chromosome texts still say "you carry two copies" after explaining a man's one copy; waits for the curator's rows |
-| 3 | sleep_rhythm_quirks | | 1.0.17 in production (just-dna-seq, 26 Dec) |
+| 1 | coronary | | 2.4.15 in production, 351 spots (27 Dec); two texts reworded since, for 2.4.16 |
+| 2 | big_five_personality_snps | | 3.2.20 in production (27 Dec) |
+| 3 | sleep_rhythm_quirks | | 1.0.18 in production (just-dna-seq, 27 Dec) |
 | 4 | skin_looks | curator | 0.4.12 in production (just-dna-seq, 26 Dec); no wrinkles section: the paper that could have reopened it reports perceived facial age (1bee3752) |
-| 5 | eyes_ears | curator | 0.3.9 in production, 642 spots; 0.3.10 on the test registry is held (27 Dec) for the same words in five X-chromosome texts; waits for the curator's rows |
-| 6 | gut_liver_teeth | curator | 0.3.12 in production; 0.3.13 on the test registry has guideline steps in five results but goes no further: six hernia results on the X chromosome say nothing of men's one copy; 0.3.14 waits for the curator's rows |
-| 7 | bones_joints_pain | curator | 0.1.8 in production (26 Dec) |
+| 5 | eyes_ears | curator | 0.3.11 in production, 642 spots (27 Dec) |
+| 6 | gut_liver_teeth | curator | 0.3.14 in production (27 Dec) |
+| 7 | bones_joints_pain | curator | 0.1.9 in production (27 Dec) |
 | 8 | heart_vessels | curator | 0.1.4 in production, its first public version (just-dna-seq, 26 Dec): blood pressure only; the other traits follow |
 | 9 | brain_ageing | curator | 0.1.4 in production (26 Dec) |
 | 10 | mood_mind_habits | curator | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
@@ -30,7 +30,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 22 | superhuman | | not assessed: just-dna-seq/superhuman 2.4.3 |
 | 23 | smell | | not assessed: antonkulaga/smell 0.1.3 |
 | 24 | statin_response | curator | 0.3.8 in production (just-dna-seq, 26 Dec); next: the direction of the SLCO1B1 medicine rows |
-| 25 | drug_response | curator | 0.1.3 in production (25 Dec; re-published by the registry as 0.1.4), which repairs the missing CYP2C19 *2 result and adds *38; the other eleven panels are seeded and wait on vocab.yaml release_drugs |
+| 25 | drug_response | curator | 0.2.0 in production (27 Dec): seven medicines through CYP2C19; 0.2.1 will give clopidogrel's table a plain line; the other eleven panels are seeded and wait on vocab.yaml release_drugs |
 | 26 | dog_traits | curator | ten rows, never published; the spec states its species since 26 Dec. It compiles on ROS_Cfam_1.0 in a rehearsal; the switch waits for two checks to read the rows' own assembly, and a publish for the run on a real dog |
 
 States: `waits for REQUIREMENTS.md`, `ready`, `curating`, `blocked: <why>`, `done <version>`.

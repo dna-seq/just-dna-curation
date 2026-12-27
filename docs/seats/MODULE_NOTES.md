@@ -1674,3 +1674,7 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   its export takes over two minutes, so run it in the background.
 - 05:10: **thrombophilia 3.0.12 is in production** (4886b7335a03), cleared by the model-reviewer in 655411079. Seven pages are to come from report-ui-builder, waiting for cluster cores; for each: `page_check.sh`, a review request in the module's
   topic, `compile_module` to a scratch folder (compare `content_signature`), then `registry_publish` to prod. `curate index --check` is current (exit 0; over two minutes, so in the background).
+- 06:10: **all seven are in production**, each at the digest the model-reviewer cleared (gut 0.3.14, Big Five 3.2.20, eyes 0.3.11, coronary 2.4.15, bones 0.1.9, sleep 1.0.18, drug_response 0.2.0). Next builds, both small: drug_response 0.2.1
+  (677ba6e50: clopidogrel's `response` cells are empty, 63 lines) and coronary 2.4.16 (f0f3ad382: rs5929743 and rs5975828 say their size is less certain). The new citations of drug_response (1851f35c7) reach no published file: compared by an export.
+  Two lessons: `readme_on_page.py` cut a section's text at the next bullet only, so the last section of a group read "intro False"; fixed, and a "missing text" is searched on the page by eye before a readme says so. A study's
+  heterogeneity column is read against the threshold the study states (Tcheandjieu: 0.0007), never 0.05. Just-dna-lite is fixing tables that stay wide when a phone view is widened.

@@ -182,7 +182,6 @@ the exception: much of its inherited part sits at the one gene this module reads
 - **Six hernia results at spots on the X chromosome no longer count copies wrongly for men.** Two equal letters in a person's file mean two copies with two X chromosomes and one copy with
   one X, as most men have. Earlier versions told everyone "two copies". The spots are
   rs35318931, rs56976399, rs5905042, rs5934505, rs6608476 and rs7890102.
-- **The section on irritable bowel syndrome now opens with what the condition is.** The report left that text out.
 - No spot, figure or direction of a result changed.
 
 Version 0.3.13 was a test build and was never released.

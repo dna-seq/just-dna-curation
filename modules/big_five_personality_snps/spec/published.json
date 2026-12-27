@@ -289,5 +289,17 @@
     "content_signature": "sha256:deecd5c0bf07e076b4f1e583c0fb066507d6a7b89379df514746b0aea7f1963e",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-27T03:38:11+00:00"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/big_five_personality_snps@3.2.20",
+    "namespace": "just-dna-seq",
+    "name": "big_five_personality_snps",
+    "version": "3.2.20",
+    "owner": "just-dna-seq",
+    "artifact_digest": "sha256:59436ec9520500b8f1f04881cb08a210e8ce92576c7ec290ef6865f693a89139",
+    "content_signature": "sha256:deecd5c0bf07e076b4f1e583c0fb066507d6a7b89379df514746b0aea7f1963e",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-27T04:55:30+00:00"
   }
 ]

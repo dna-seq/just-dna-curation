@@ -45,8 +45,8 @@ differ where you live. Do not multiply a percentage here by the odds of a DNA sp
   one X, as most men have. Earlier versions told everyone "two copies". The spots are
   rs1410127, rs147967693, rs2342572, rs398484, rs5929743, rs5934659, rs5975828 and rs7884019.
 - **These eight results now give the measured odds per copy,** where the text said "slightly lower" or "slightly higher".
-- **Two figures are corrected to the study's own table:** rs5929743 from 1.031 to 1.024 times the odds per copy, and rs5975828 from 1.042 to 1.029. The study's
-  groups differed more at these two spots than elsewhere, so their figures are less certain. Two others are more exact: rs5934659 is 0.964 (it was 0.96) and rs7884019 is
+- **Two figures are corrected to the study's own table:** rs5929743 from 1.031 to 1.024 times the odds per copy, and rs5975828 from 1.042 to 1.029. The uncertainty
+  the study prints for these two spots does not fit the probability it prints, so their size is less certain. Two others are more exact: rs5934659 is 0.964 (it was 0.96) and rs7884019 is
   0.972 (it was 0.97).
 - The nearest gene to rs7884019 is named TDGF1P3, as the study names it.
 - No spot or direction of a result changed.
