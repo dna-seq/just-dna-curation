@@ -96,6 +96,16 @@ written from the guideline. Script `curator-scripts/drugs/thio_notes.py` and `th
 then fails on the four seed pairs naming `*2`, which no authority defines any more (it became a sub-allele of `*3`;
 panel_additions/SOURCES.md). Rerun `thio_rows.py --write` once that is settled; the rows pass every other check.
 
+## DPYD, read 2026-12-27 and not written: the module has no variant table
+
+DPYD is answered per place in the gene, and `spec/` holds only the three panel tables, so `seed/` has nothing for a
+variant row to export against: the spec must gain `pharm_variants.csv` and the seed grow with `curate seed --add`,
+which is the module seat's (asked 2026-12-27). What our rows would add over production pharmgkb 1.0.3, which holds
+all three places for both fluorouracil and capecitabine at evidence level 1A from the same annotations, is the dose
+step alone: pharmgkb says "increased risk and increased severity of drug toxicity", CPIC's 2017 guideline (cached as
+pmid-29152729; no newer update exists, searched 2026-12-27) says half the starting dose for one changed copy and
+avoid the drug for two.
+
 Next by what each adds: DPYD (fluorouracil, capecitabine) and TPMT with NUDT15 (thiopurines), each first compared
 with pharmgkb 1.0.3's rows on the same drug and gene; then CYP2D6, CYP2C9 with VKORC1, CYP3A5.
 
