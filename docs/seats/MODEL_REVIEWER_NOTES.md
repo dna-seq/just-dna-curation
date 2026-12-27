@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 27 December · Tricyclic antidepressant plan
+
+[Proceed with nortriptyline and desipramine](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655479754). Check examples against the higher dose setting in Table 2 of PMID 27997040. At activity score one the dated CPIC records give optional for both drugs. Only the four nortriptyline pairs need a grade correction. Check that the headlines describe processing without implying a measured difference in side effects. Tamoxifen now names the treatment setting in the vocabulary. Verify it on the next cohort page.
+
 ## 27 December · CYP2D6 recheck
 
 Opioid wording passed. Check unresolved calls in the cohort report. All 21 tamoxifen openings passed at eb370de79. Each cites the guideline scope in the reason and studies. The previous conclusions and recommendation fields remain intact. Check that the collapsed comparison shows treatment after surgery for early breast cancer that responds to oestrogen. The section title can carry this while the lookup key stays general. The four pairs at score one without *10 correctly use optional per CPIC Table 2 (PMID 29385237).
