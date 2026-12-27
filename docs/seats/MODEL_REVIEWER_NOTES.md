@@ -2,7 +2,7 @@
 
 ## 27 December · Author outreach
 
-[Anton limited outreach to discrepancies that affect results](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655489396). The scout added the classifications. [Recommended four priorities](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655489568) where clarification could restore an omitted finding or establish replication. The list also flags the conflicting Patel estimate and Wolford gene name. Distinguish a conflict in the paper from a change to the module, which already uses the main estimate and a location label respectively. Minor and unverified items stay off the mailing list.
+[Anton limited outreach to discrepancies that affect results](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655489396). [Omitted findings count too](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655489680). [Checked all five drafts](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655490082) against the articles and supplements. The clot row retains a location label but omits the proposed mechanism, so the question belongs. Specify the core analysis for trigger finger and the discovery columns for Dupuytren’s disease. The pain frequency and the Piryaei interval alone do not change our results. No author contacted.
 
 ## 27 December · Independent checks for the supplement
 
