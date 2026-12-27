@@ -4,14 +4,19 @@ group: anchor_lead
 verdict: dropped
 verdict_reason: >-
   The seed's line, now a row, because its text misled most readers. The anchor puts G on about 10 % of chromosomes
-  (A 0.9019, pmid-36474045#q68), and its odds ratio and P stand. Sequenced genomes almost never show G here: 0.05
-  % in gnomAD's non-Finnish Europeans (db-ensembl-116#q345). So a file from sequencing reads A/A for nearly
-  everyone, whatever the study would have called them, and the seed's 'about 19 in 100 carry the other version'
-  does not hold for such a file. The A/A result no longer says which version the reader carries; the other two
-  keep their direction with a word of caution. Dropped 2026-12-26: the report counts copies wherever a line
-  has an effect size and an allele, so the A/A line still printed "carries no copy of G" beside "cannot be told",
-  and our export cannot empty the allele for one genotype (module seat, substitute review of 2.4.13). Of the module's 264 spots that the anchor's tables list, this is
-  the only one whose two frequencies disagree this far. Tier B, as seeded.
+  (A 0.9019, pmid-36474045#q68), and its odds ratio and P stand. Reference panels disagree about G here, and the
+  disagreement is not resolved: gnomAD's sequenced genomes show it on 0.05 % of non-Finnish European chromosomes
+  (db-ensembl-116#q345) and under 0.1 % overall (db-ensembl-116#q350), TOPMed on about 10.5 %
+  (db-ensembl-116#q349), close to the anchor's figure, and the site lies in a stretch of repeated letters. So
+  whether a reader's file shows G depends on how it was called, and the seed's 'about 19 in 100 carry the other
+  version' cannot be promised for any one file. The A/A result no longer says which version the reader carries;
+  the other two keep their direction with a word of caution. Dropped 2026-12-26: the report counts copies wherever
+  a line has an effect size and an allele, so the A/A line still printed "carries no copy of G" beside "cannot be
+  told", and our export cannot empty the allele for one genotype (module seat, substitute review of 2.4.13). Of
+  the module's 264 spots that the anchor's tables list, this is the only one where the anchor and gnomAD disagree
+  this far. The exclusion stays until the site can be matched reliably between a reader's file and the study (the
+  model-reviewer, 2026-12-27); an earlier wording here said sequenced genomes almost never show G, which holds for
+  gnomAD and not for TOPMed. Tier B, as seeded.
 tier:
   value: B
   cites:

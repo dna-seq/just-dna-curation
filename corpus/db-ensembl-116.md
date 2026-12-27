@@ -874,3 +874,18 @@ European frequencies of three spots whose second letter had been written wrongly
 > [q347] rest variation/human/rs116998555?pops=1, gnomADg:nfe: C 0.9987, T 0.001264
 
 > [q348] rest variation/human/rs544072714?pops=1, gnomADg:nfe: C 0.9986, T 0.001397
+
+## Reading 2026-12-27, record, coronary
+
+The record of rs527052 read again after the model-reviewer found that the panels in it disagree with each other
+(655493352). TOPMed puts G on about 10.5 per cent of chromosomes, close to the 9.8 per cent Aragam 2022's table
+implies, where gnomAD's genomes show it on under 0.1 per cent overall and 0.05 per cent in non-Finnish Europeans
+(q345); the ALFA panel's European group sits between, at 4.3 per cent. The site lies in a stretch of repeated letters.
+So the disagreement is between datasets and is not settled: neither "the paper's frequency is wrong" nor "sequenced
+genomes never show G" follows from this record.
+
+> [q349] rest variation/human/rs527052?pops=1, TOPMed: G 0.105361239
+
+> [q350] rest variation/human/rs527052?pops=1, gnomADg:ALL: G 0.0009599
+
+> [q351] rest variation/human/rs527052?pops=1, ALFA:SAMN10492695: G 0.04334
