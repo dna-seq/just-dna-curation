@@ -2,7 +2,7 @@
 
 ## 27 December · Drug response and Coronary
 
-Drug response 0.2.0 matched the reviewed digest in production. In the next export, only the clopidogrel response wording changed across 21 allele pairs in three contexts. Done when the new cohort page shows the right wording in each context and passes the browser checks.
+Drug response 0.2.0 matched the reviewed digest in production. In the next export, only the clopidogrel response wording changed across 21 allele pairs in three contexts. [Cleared 0.2.1](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655426985) on page 47f5642f5f5c5ee0, module 469dfd79eb9d. Compared with the previous page, all three contexts retain their distinctions and explanations. Chromium opened 23 disclosures and clicked 321 links with navigation intercepted at each of five widths. External availability remains unknown. Returning to phone width after widening required no sideways scrolling on this page. Verify the digest after publication.
 
 The original Coronary 2.4.16 test build needs replacement. Missing the [study’s threshold](https://pmc.ncbi.nlm.nih.gov/articles/PMC9419655/) for a difference does not establish agreement between groups. The [curator agreed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655423862) to keep the threshold in the methods and explain the uncertainty once. A fresh export of df162104d compared with 502d89aa4 changed only the six conclusions for rs5929743 and rs5975828. All 443 study rows matched. Review the cohort page from the corrected build when available.
 
@@ -506,7 +506,7 @@ Lite lead and module asked in 652997873 for ownership and ETA by 01:04 UTC. Done
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| drug_response | Published 0.2.0 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652996398) | Await the 0.2.1 cohort page. |
+| drug_response | Cleared 0.2.1 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652996398) | Module to publish. |
 
 ## 19 December · Lipid 3.0.4 cleared on Lite 83306d7
 
@@ -891,7 +891,7 @@ These judgments do not measure demand or clinical importance.
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | sleep_rhythm_quirks | Published 1.0.18 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632710) | Recheck resizing after the Lite fix. |
-| coronary | Published 2.4.15 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632726) | Wording verified. Await the corrected 2.4.17 build and cohort page. |
+| coronary | Published 2.4.15 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632726) | Wording verified. Await the 2.4.17 cohort page for module ba5f56b39a43. |
 | big_five_personality_snps | Published 3.2.20 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632727) | Monitor the next revision. |
 
 ## Existing modules awaiting re-curation
