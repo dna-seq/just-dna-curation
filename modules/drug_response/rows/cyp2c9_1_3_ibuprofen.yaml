@@ -36,38 +36,39 @@ contexts:
   state: risk
   phenotype: Ibuprofen, reduced CYP2C9 activity
   conclusion: >-
-    Ibuprofen is an anti-inflammatory painkiller. The enzyme the gene CYP2C9 makes breaks ibuprofen down. When that
-    enzyme does less work, the medicine leaves the body more slowly and reaches a higher level in the blood. The
-    markers in your file fit one copy of the common form (*1) and one copy of a version (*3) that is counted as making
-    no working enzyme. This test reads two places in the gene and can detect only the versions *2 and *3. Other less
-    active versions exist. The test does not read them, and a copy that carries one would be reported as the common
-    form. CPIC, the body that writes these prescribing guidelines, gives each version a value and adds the two. This
-    pair scores 1 out of 2, which it calls an intermediate metabolizer with moderately reduced enzyme work. So
-    ibuprofen is expected to leave the body more slowly and to reach a higher level in the blood, which may make side
-    effects more likely. In an analysis of four studies, the level of ibuprofen was about 40% higher with this pair
-    than with two common copies. The 2020 CPIC guideline advises starting at the lowest recommended starting dose. The
-    dose is then raised with caution, until the medicine works or the highest recommended dose is reached. As for
-    everyone, it says to use the lowest dose that works, for the shortest time that fits the aim of treatment. It also
-    asks for careful watching for side effects during treatment, and names blood pressure and kidney function. It
-    calls this advice moderate, the middle of its three grades. The guideline adds that people with an intermediate
-    result might have a higher than usual risk of side effects, especially when something else slows the clearing of
-    these medicines, such as liver disease or older age. In some countries ibuprofen can be bought without a
-    prescription, and the guideline says its advice applies to that use too. If you buy ibuprofen yourself, check with
-    a pharmacist or prescriber before taking it. They can say what a suitable start is for you, or whether another
-    painkiller fits better. Do not work out a reduced dose yourself, and do not raise a dose on your own. CPIC states
-    the limits of this advice. For most of these painkillers, it graded the evidence that these gene versions raise
-    the level of the medicine in the blood as moderate to high. It graded the evidence that they lead to more side
-    effects as weak in most cases. The advice rests on the reasoning that most side effects of these painkillers grow
-    with the dose, so a higher level is assumed to mean a higher risk. The guideline says there is little evidence so
-    far that choosing a painkiller or its dose by this result improves how patients fare. The guideline says this
-    advice can be applied whatever the length of treatment. For people with an intermediate or poor result, the
-    guideline recommends avoiding these painkillers together with warfarin or a similar blood thinner. It reports a
-    higher risk of major bleeding with that combination than for people with a normal result. Whatever the gene
-    result, the guideline says these painkillers should be avoided by people with poor kidney function or heart
-    failure, and by people at high risk of side effects on the heart, circulation, stomach or gut. It calls the gene
-    result just one of the things a prescriber weighs. The guideline says it may be appropriate to apply this advice
-    to adolescents, and possibly to younger children, with close monitoring. Any change to what you take is your
-    prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+    If you buy ibuprofen yourself, check with a pharmacist or prescriber before taking it. Do not work out a reduced
+    dose yourself. Ibuprofen is an anti-inflammatory painkiller. The enzyme the gene CYP2C9 makes breaks ibuprofen
+    down. When that enzyme does less work, the medicine leaves the body more slowly and reaches a higher level in the
+    blood. The markers in your file fit one copy of the common form (*1) and one copy of a version (*3) that is
+    counted as making no working enzyme. This test reads two places in the gene and can detect only the versions *2
+    and *3. Other less active versions exist. The test does not read them, and a copy that carries one would be
+    reported as the common form. CPIC, the body that writes these prescribing guidelines, gives each version a value
+    and adds the two. This pair scores 1 out of 2, which it calls an intermediate metabolizer with moderately reduced
+    enzyme work. So ibuprofen is expected to leave the body more slowly and to reach a higher level in the blood,
+    which may make side effects more likely. In an analysis of four studies, the level of ibuprofen was about 40%
+    higher with this pair than with two common copies. The 2020 CPIC guideline advises starting at the lowest
+    recommended starting dose. The prescriber then raises the dose with caution, until the medicine works or the
+    highest recommended dose is reached. As for everyone, it says to use the lowest dose that works, for the shortest
+    time that fits the aim of treatment. It also asks for careful watching for side effects during treatment, and
+    names blood pressure and kidney function. It calls this advice moderate, the middle of its three grades. The
+    guideline adds that people with an intermediate result might have a higher than usual risk of side effects,
+    especially when something else slows the clearing of these medicines, such as liver disease or older age. In some
+    countries ibuprofen can be bought without a prescription, and the guideline says its advice applies to that use
+    too. A pharmacist or prescriber can say what a suitable start is for you, or whether another painkiller fits
+    better. Any increase in the dose is for the prescriber to decide. CPIC states the limits of this advice. For most
+    of these painkillers, it graded the evidence that these gene versions raise the level of the medicine in the blood
+    as moderate to high. It graded the evidence that they lead to more side effects as weak in most cases. The advice
+    rests on the reasoning that most side effects of these painkillers grow with the dose, so a higher level is
+    assumed to mean a higher risk. The guideline says there is little evidence so far that choosing a painkiller or
+    its dose by this result improves how patients fare. The guideline says this advice can be applied whatever the
+    length of treatment. For people with an intermediate or poor result, the guideline recommends avoiding these
+    painkillers together with warfarin or a similar blood thinner. It reports a higher risk of major bleeding with
+    that combination than for people with a normal result. Whatever the gene result, the guideline says these
+    painkillers should be avoided by people with poor kidney function or heart failure, and by people at high risk of
+    side effects on the heart, circulation, stomach or gut. It calls the gene result just one of the things a
+    prescriber weighs. The guideline says it may be appropriate to apply this advice to adolescents, and possibly to
+    younger children, with close monitoring. Any change to what you take is your prescriber's to make; nothing here is
+    a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-32189324
   quote: q41
