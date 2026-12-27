@@ -2,7 +2,7 @@
 
 ## 27 December · CYP2D6 recheck
 
-Opioid wording passed. Check unresolved calls in the cohort report. All 21 tamoxifen rows need the treatment context in the comparison and conclusions. Limit advice to treatment after surgery for early breast cancer that responds to oestrogen. The four pairs at score one without *10 correctly use optional per CPIC Table 2 (PMID 29385237).
+Opioid wording passed. Check unresolved calls in the cohort report. All 21 tamoxifen openings passed at eb370de79. Each cites the guideline scope in the reason and studies. The previous conclusions and recommendation fields remain intact. Check that the collapsed comparison shows treatment after surgery for early breast cancer that responds to oestrogen. The section title can carry this while the lookup key stays general. The four pairs at score one without *10 correctly use optional per CPIC Table 2 (PMID 29385237).
 
 ## 27 December · CYP2D6 opioid rows
 
