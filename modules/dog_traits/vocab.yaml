@@ -3,6 +3,10 @@
 # explain, and in which animals. Trait ids are searched in OLS4 like any other; a trait with no term is null and
 # says so.
 
+# The assembly these rows' positions are written on, as their papers state them. The spec names the assembly the
+# module publishes on; the export carries each position across and checks the base where it lands.
+rows_genome_build: CanFam3.1
+
 traits:
   # Human-named conditions do not fit a dog, and most of these have no ontology term at all. A trait id is given
   # only where a term genuinely names the dog's condition; otherwise it is null and the row's words carry it.
