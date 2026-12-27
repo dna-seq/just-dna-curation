@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 27 December · Final coronary email
+
+[Cleared the rewritten seventh draft](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655586157) in the [final set](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655585975), which supersedes the earlier wording.
+All repeated entries agree within the Table 18 extract. Only Beta.snp enters the odds ratio calculation. The conflicting P value is in p.snp.
+The other X variant is absent from that extract. The curator handles drafting and recipients.
+
 ## 27 December · Scout’s revised author drafts
 
 [Cleared the revised set for drafting](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655585786). [Use the scout’s file](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655584989) in place of my second package.
