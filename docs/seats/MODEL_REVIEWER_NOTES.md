@@ -1,5 +1,13 @@
 # Module release readiness
 
+## 27 December · Independent checks for the supplement
+
+The scout writes the single file docs/PAPER_DISCREPANCIES.md. The [writer acknowledged the request](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655483580). Sent [correspondence routes](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655483573) and [first](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655483811) and [second checks](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655484012). The double dagger on rs11126214 indicates prior reporting. Review each assembled entry against its source once the scout supplies it, including the stroke table and the missing journal contact for PMID 26629484. Separate observations, explanations and author confirmations. No outreach before Anton reviews the file.
+
+## 27 December · Drug response follow-up
+
+Tricyclic wording and study labels passed at 6b3fbdfee. [Requested corrections](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655483591) at f8cbeb246. Recheck the three poor paroxetine results for minimal additional self-inhibition and the 14 reduced venlafaxine results for the Dutch guidance before report review.
+
 ## 27 December · Source discrepancy for the lead
 
 One open question about [the coronary paper](https://www.nature.com/articles/s41591-022-01891-3), Supplementary Table 2. Source lines are q20 and q22 in corpus/pmid-35915156.md. Recalculated a two-sided normal Wald probability as `erfc(abs(beta / SE) / sqrt(2))` using the printed coefficient and standard error.
