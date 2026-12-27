@@ -8028,6 +8028,7 @@ cyp2d6_10_10_atomoxetine,drug_response,no,,yes,kept,A
 cyp2d6_10_10_codeine,drug_response,no,,yes,kept,A
 cyp2d6_10_10_desipramine,drug_response,no,,yes,kept,A
 cyp2d6_10_10_hydrocodone,drug_response,no,,yes,kept,A
+cyp2d6_10_10_metoprolol,drug_response,no,,yes,kept,A
 cyp2d6_10_10_nortriptyline,drug_response,no,,yes,kept,A
 cyp2d6_10_10_paroxetine,drug_response,no,,yes,kept,A
 cyp2d6_10_10_tamoxifen,drug_response,no,,yes,kept,A
@@ -8037,6 +8038,7 @@ cyp2d6_10_2_atomoxetine,drug_response,no,,yes,kept,A
 cyp2d6_10_2_codeine,drug_response,no,,yes,kept,S
 cyp2d6_10_2_desipramine,drug_response,no,,yes,kept,S
 cyp2d6_10_2_hydrocodone,drug_response,no,,yes,kept,S
+cyp2d6_10_2_metoprolol,drug_response,no,,yes,kept,S
 cyp2d6_10_2_nortriptyline,drug_response,no,,yes,kept,S
 cyp2d6_10_2_paroxetine,drug_response,no,,yes,kept,S
 cyp2d6_10_2_tamoxifen,drug_response,no,,yes,kept,S
@@ -8046,6 +8048,7 @@ cyp2d6_10_41_atomoxetine,drug_response,no,,yes,kept,A
 cyp2d6_10_41_codeine,drug_response,no,,yes,kept,A
 cyp2d6_10_41_desipramine,drug_response,no,,yes,kept,A
 cyp2d6_10_41_hydrocodone,drug_response,no,,yes,kept,A
+cyp2d6_10_41_metoprolol,drug_response,no,,yes,kept,A
 cyp2d6_10_41_nortriptyline,drug_response,no,,yes,kept,A
 cyp2d6_10_41_paroxetine,drug_response,no,,yes,kept,A
 cyp2d6_10_41_tamoxifen,drug_response,no,,yes,kept,A
@@ -8055,6 +8058,7 @@ cyp2d6_10_4_atomoxetine,drug_response,no,,yes,kept,A
 cyp2d6_10_4_codeine,drug_response,no,,yes,kept,A
 cyp2d6_10_4_desipramine,drug_response,no,,yes,kept,A
 cyp2d6_10_4_hydrocodone,drug_response,no,,yes,kept,A
+cyp2d6_10_4_metoprolol,drug_response,no,,yes,kept,A
 cyp2d6_10_4_nortriptyline,drug_response,no,,yes,kept,A
 cyp2d6_10_4_paroxetine,drug_response,no,,yes,kept,A
 cyp2d6_10_4_tamoxifen,drug_response,no,,yes,kept,A
@@ -8064,6 +8068,7 @@ cyp2d6_10_6_atomoxetine,drug_response,no,,yes,kept,A
 cyp2d6_10_6_codeine,drug_response,no,,yes,kept,A
 cyp2d6_10_6_desipramine,drug_response,no,,yes,kept,A
 cyp2d6_10_6_hydrocodone,drug_response,no,,yes,kept,A
+cyp2d6_10_6_metoprolol,drug_response,no,,yes,kept,A
 cyp2d6_10_6_nortriptyline,drug_response,no,,yes,kept,A
 cyp2d6_10_6_paroxetine,drug_response,no,,yes,kept,A
 cyp2d6_10_6_tamoxifen,drug_response,no,,yes,kept,A
@@ -8073,6 +8078,7 @@ cyp2d6_1_10_atomoxetine,drug_response,no,,yes,kept,A
 cyp2d6_1_10_codeine,drug_response,no,,yes,kept,S
 cyp2d6_1_10_desipramine,drug_response,no,,yes,kept,S
 cyp2d6_1_10_hydrocodone,drug_response,no,,yes,kept,S
+cyp2d6_1_10_metoprolol,drug_response,no,,yes,kept,S
 cyp2d6_1_10_nortriptyline,drug_response,no,,yes,kept,S
 cyp2d6_1_10_paroxetine,drug_response,no,,yes,kept,S
 cyp2d6_1_10_tamoxifen,drug_response,no,,yes,kept,S
@@ -8082,6 +8088,7 @@ cyp2d6_1_1_atomoxetine,drug_response,no,,yes,kept,A
 cyp2d6_1_1_codeine,drug_response,no,,yes,kept,S
 cyp2d6_1_1_desipramine,drug_response,no,,yes,kept,S
 cyp2d6_1_1_hydrocodone,drug_response,no,,yes,kept,S
+cyp2d6_1_1_metoprolol,drug_response,no,,yes,kept,S
 cyp2d6_1_1_nortriptyline,drug_response,no,,yes,kept,S
 cyp2d6_1_1_paroxetine,drug_response,no,,yes,kept,S
 cyp2d6_1_1_tamoxifen,drug_response,no,,yes,kept,S
@@ -8091,6 +8098,7 @@ cyp2d6_1_2_atomoxetine,drug_response,no,,yes,kept,A
 cyp2d6_1_2_codeine,drug_response,no,,yes,kept,S
 cyp2d6_1_2_desipramine,drug_response,no,,yes,kept,S
 cyp2d6_1_2_hydrocodone,drug_response,no,,yes,kept,S
+cyp2d6_1_2_metoprolol,drug_response,no,,yes,kept,S
 cyp2d6_1_2_nortriptyline,drug_response,no,,yes,kept,S
 cyp2d6_1_2_paroxetine,drug_response,no,,yes,kept,S
 cyp2d6_1_2_tamoxifen,drug_response,no,,yes,kept,S
@@ -8100,6 +8108,7 @@ cyp2d6_1_41_atomoxetine,drug_response,no,,yes,kept,A
 cyp2d6_1_41_codeine,drug_response,no,,yes,kept,S
 cyp2d6_1_41_desipramine,drug_response,no,,yes,kept,S
 cyp2d6_1_41_hydrocodone,drug_response,no,,yes,kept,S
+cyp2d6_1_41_metoprolol,drug_response,no,,yes,kept,S
 cyp2d6_1_41_nortriptyline,drug_response,no,,yes,kept,S
 cyp2d6_1_41_paroxetine,drug_response,no,,yes,kept,S
 cyp2d6_1_41_tamoxifen,drug_response,no,,yes,kept,S
@@ -8109,6 +8118,7 @@ cyp2d6_1_4_atomoxetine,drug_response,no,,yes,kept,A
 cyp2d6_1_4_codeine,drug_response,no,,yes,kept,A
 cyp2d6_1_4_desipramine,drug_response,no,,yes,kept,A
 cyp2d6_1_4_hydrocodone,drug_response,no,,yes,kept,A
+cyp2d6_1_4_metoprolol,drug_response,no,,yes,kept,A
 cyp2d6_1_4_nortriptyline,drug_response,no,,yes,kept,A
 cyp2d6_1_4_paroxetine,drug_response,no,,yes,kept,A
 cyp2d6_1_4_tamoxifen,drug_response,no,,yes,kept,A
@@ -8118,6 +8128,7 @@ cyp2d6_1_6_atomoxetine,drug_response,no,,yes,kept,A
 cyp2d6_1_6_codeine,drug_response,no,,yes,kept,A
 cyp2d6_1_6_desipramine,drug_response,no,,yes,kept,A
 cyp2d6_1_6_hydrocodone,drug_response,no,,yes,kept,A
+cyp2d6_1_6_metoprolol,drug_response,no,,yes,kept,A
 cyp2d6_1_6_nortriptyline,drug_response,no,,yes,kept,A
 cyp2d6_1_6_paroxetine,drug_response,no,,yes,kept,A
 cyp2d6_1_6_tamoxifen,drug_response,no,,yes,kept,A
@@ -8127,6 +8138,7 @@ cyp2d6_2_2_atomoxetine,drug_response,no,,yes,kept,A
 cyp2d6_2_2_codeine,drug_response,no,,yes,kept,S
 cyp2d6_2_2_desipramine,drug_response,no,,yes,kept,S
 cyp2d6_2_2_hydrocodone,drug_response,no,,yes,kept,S
+cyp2d6_2_2_metoprolol,drug_response,no,,yes,kept,S
 cyp2d6_2_2_nortriptyline,drug_response,no,,yes,kept,S
 cyp2d6_2_2_paroxetine,drug_response,no,,yes,kept,S
 cyp2d6_2_2_tamoxifen,drug_response,no,,yes,kept,S
@@ -8136,6 +8148,7 @@ cyp2d6_2_41_atomoxetine,drug_response,no,,yes,kept,A
 cyp2d6_2_41_codeine,drug_response,no,,yes,kept,S
 cyp2d6_2_41_desipramine,drug_response,no,,yes,kept,S
 cyp2d6_2_41_hydrocodone,drug_response,no,,yes,kept,S
+cyp2d6_2_41_metoprolol,drug_response,no,,yes,kept,S
 cyp2d6_2_41_nortriptyline,drug_response,no,,yes,kept,S
 cyp2d6_2_41_paroxetine,drug_response,no,,yes,kept,S
 cyp2d6_2_41_tamoxifen,drug_response,no,,yes,kept,S
@@ -8145,6 +8158,7 @@ cyp2d6_2_4_atomoxetine,drug_response,no,,yes,kept,A
 cyp2d6_2_4_codeine,drug_response,no,,yes,kept,A
 cyp2d6_2_4_desipramine,drug_response,no,,yes,kept,A
 cyp2d6_2_4_hydrocodone,drug_response,no,,yes,kept,A
+cyp2d6_2_4_metoprolol,drug_response,no,,yes,kept,A
 cyp2d6_2_4_nortriptyline,drug_response,no,,yes,kept,A
 cyp2d6_2_4_paroxetine,drug_response,no,,yes,kept,A
 cyp2d6_2_4_tamoxifen,drug_response,no,,yes,kept,A
@@ -8154,6 +8168,7 @@ cyp2d6_2_6_atomoxetine,drug_response,no,,yes,kept,A
 cyp2d6_2_6_codeine,drug_response,no,,yes,kept,A
 cyp2d6_2_6_desipramine,drug_response,no,,yes,kept,A
 cyp2d6_2_6_hydrocodone,drug_response,no,,yes,kept,A
+cyp2d6_2_6_metoprolol,drug_response,no,,yes,kept,A
 cyp2d6_2_6_nortriptyline,drug_response,no,,yes,kept,A
 cyp2d6_2_6_paroxetine,drug_response,no,,yes,kept,A
 cyp2d6_2_6_tamoxifen,drug_response,no,,yes,kept,A
@@ -8163,6 +8178,7 @@ cyp2d6_41_41_atomoxetine,drug_response,no,,yes,kept,A
 cyp2d6_41_41_codeine,drug_response,no,,yes,kept,A
 cyp2d6_41_41_desipramine,drug_response,no,,yes,kept,A
 cyp2d6_41_41_hydrocodone,drug_response,no,,yes,kept,A
+cyp2d6_41_41_metoprolol,drug_response,no,,yes,kept,A
 cyp2d6_41_41_nortriptyline,drug_response,no,,yes,kept,A
 cyp2d6_41_41_paroxetine,drug_response,no,,yes,kept,A
 cyp2d6_41_41_tamoxifen,drug_response,no,,yes,kept,A
@@ -8172,6 +8188,7 @@ cyp2d6_41_6_atomoxetine,drug_response,no,,yes,kept,A
 cyp2d6_41_6_codeine,drug_response,no,,yes,kept,A
 cyp2d6_41_6_desipramine,drug_response,no,,yes,kept,A
 cyp2d6_41_6_hydrocodone,drug_response,no,,yes,kept,A
+cyp2d6_41_6_metoprolol,drug_response,no,,yes,kept,A
 cyp2d6_41_6_nortriptyline,drug_response,no,,yes,kept,A
 cyp2d6_41_6_paroxetine,drug_response,no,,yes,kept,A
 cyp2d6_41_6_tamoxifen,drug_response,no,,yes,kept,A
@@ -8181,6 +8198,7 @@ cyp2d6_4_41_atomoxetine,drug_response,no,,yes,kept,A
 cyp2d6_4_41_codeine,drug_response,no,,yes,kept,A
 cyp2d6_4_41_desipramine,drug_response,no,,yes,kept,A
 cyp2d6_4_41_hydrocodone,drug_response,no,,yes,kept,A
+cyp2d6_4_41_metoprolol,drug_response,no,,yes,kept,A
 cyp2d6_4_41_nortriptyline,drug_response,no,,yes,kept,A
 cyp2d6_4_41_paroxetine,drug_response,no,,yes,kept,A
 cyp2d6_4_41_tamoxifen,drug_response,no,,yes,kept,A
@@ -8190,6 +8208,7 @@ cyp2d6_4_4_atomoxetine,drug_response,no,,yes,kept,S
 cyp2d6_4_4_codeine,drug_response,no,,yes,kept,S
 cyp2d6_4_4_desipramine,drug_response,no,,yes,kept,A
 cyp2d6_4_4_hydrocodone,drug_response,no,,yes,kept,A
+cyp2d6_4_4_metoprolol,drug_response,no,,yes,kept,A
 cyp2d6_4_4_nortriptyline,drug_response,no,,yes,kept,S
 cyp2d6_4_4_paroxetine,drug_response,no,,yes,kept,A
 cyp2d6_4_4_tamoxifen,drug_response,no,,yes,kept,S
@@ -8199,6 +8218,7 @@ cyp2d6_4_6_atomoxetine,drug_response,no,,yes,kept,S
 cyp2d6_4_6_codeine,drug_response,no,,yes,kept,S
 cyp2d6_4_6_desipramine,drug_response,no,,yes,kept,A
 cyp2d6_4_6_hydrocodone,drug_response,no,,yes,kept,A
+cyp2d6_4_6_metoprolol,drug_response,no,,yes,kept,A
 cyp2d6_4_6_nortriptyline,drug_response,no,,yes,kept,S
 cyp2d6_4_6_paroxetine,drug_response,no,,yes,kept,A
 cyp2d6_4_6_tamoxifen,drug_response,no,,yes,kept,S
@@ -8208,6 +8228,7 @@ cyp2d6_6_6_atomoxetine,drug_response,no,,yes,kept,S
 cyp2d6_6_6_codeine,drug_response,no,,yes,kept,S
 cyp2d6_6_6_desipramine,drug_response,no,,yes,kept,A
 cyp2d6_6_6_hydrocodone,drug_response,no,,yes,kept,A
+cyp2d6_6_6_metoprolol,drug_response,no,,yes,kept,A
 cyp2d6_6_6_nortriptyline,drug_response,no,,yes,kept,S
 cyp2d6_6_6_paroxetine,drug_response,no,,yes,kept,A
 cyp2d6_6_6_tamoxifen,drug_response,no,,yes,kept,S
