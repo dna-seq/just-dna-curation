@@ -16,7 +16,7 @@ The scout writes the single file docs/PAPER_DISCREPANCIES.md. The [writer acknow
 
 ## 27 December · Drug response follow-up
 
-[Metoprolol review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655498025) at 12e513292. All 21 pairs matched the panel for phenotype and grade. Recheck the three poor results when revised. Separate CPIC’s lack of a fixed reduction from the Dutch conditional limit and include lifestyle among the stability conditions.
+[Metoprolol source review passed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655499386) at 3d8b51df6. All 21 pairs retain the checked grades and phenotypes. The three poor results separate CPIC and Dutch advice and include the stable treatment conditions. Check the rendered cohort report when available.
 
 [Atomoxetine source review passed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655489614). Verified both ages for all 21 pairs, the *41/*41 scoring explanation and current CPIC citations, and the README section. The row check exited zero with nine unverified warnings. Check the rendered report once available.
 
