@@ -104,16 +104,23 @@ def test_rows_replace_their_rsid_in_place_and_leave_every_other_seed_line(tree: 
     result = export_module(tree, MODULE)
     curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
     out, before = table(result.variants), seed(tree)
-    assert [r for r in out if r["rsid"] not in curated] == [r for r in before if r["rsid"] not in curated]
+    assert [r for r in out if r["rsid"] and r["rsid"] not in curated] == [r for r in before if r["rsid"] and r["rsid"] not in curated]
     # each curated rsid's block stands where its seed block stood
     first = lambda rows, r: next(i for i, x in enumerate(rows) if x["rsid"] == r)  # noqa: E731
-    for r in curated:
-        assert first(out, r) == first(before, r)
-    for r in curated:
+    # a dropped row takes its seed lines out, so every later block moves up by them: compare without those lines
+    dropped = {p.stem for p in (folder(tree) / "rows").glob("*.yaml") if read_yaml(p)["verdict"] == "dropped"}
+    stood = [x for x in before if x["rsid"] not in dropped]
+    kept_in_seed = [r for r in curated - dropped if any(x["rsid"] == r for x in before)]
+    assert kept_in_seed
+    placed = [x for x in out if x["rsid"]]  # a row named by position has no seed block to stand in
+    for r in kept_in_seed:
+        before_it = lambda rows: {x["rsid"] for x in rows[:first(rows, r)]} - curated  # noqa: E731
+        assert before_it(placed) == before_it(stood)
+    for r in curated & {x["rsid"] for x in out}:
         genotypes = [x["genotype"] for x in out if x["rsid"] == r]
         assert genotypes == sorted(genotypes)
     s_out, s_before = table(result.studies), seed(tree, "studies.csv")
-    assert [r for r in s_out if r["rsid"] not in curated] == [r for r in s_before if r["rsid"] not in curated]
+    assert [r for r in s_out if r["rsid"] and r["rsid"] not in curated] == [r for r in s_before if r["rsid"] not in curated]
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -211,7 +218,7 @@ def test_a_dropped_row_removes_its_rsid_and_its_studies(tree: Path) -> None:
     assert [r for r in table(result.variants)] == [r for r in table(export_module(tree, MODULE).variants)]
     curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}  # every curated rsid, read at run time
     others = [r for r in seed(tree) if r["rsid"] not in curated]
-    assert [r for r in table(result.variants) if r["rsid"] not in curated] == others
+    assert [r for r in table(result.variants) if r["rsid"] and r["rsid"] not in curated] == others
 
 
 def test_a_row_not_in_the_seed_is_added_after_the_seed(tree: Path) -> None:
@@ -467,7 +474,7 @@ def test_a_weightless_vocabulary_blanks_the_seed_lines_weights_too(tree: Path) -
     assert any(r["weight"] for r in seeded)  # the fixture's seed carries hand weights to blank
     assert [r["weight"] for r in kept] == [""] * len(kept)
     assert [{**r, "weight": ""} for r in seeded] == kept
-    assert [r for r in before if r["rsid"] not in curated] == seeded  # a weighted vocabulary keeps them
+    assert [r for r in before if r["rsid"] and r["rsid"] not in curated] == seeded  # a weighted vocabulary keeps them
 
 
 def test_a_trait_with_no_ontology_id_writes_trait_efo_id_empty(tree: Path) -> None:
@@ -545,7 +552,7 @@ def test_a_seed_text_fix_rewrites_the_kept_seed_lines_only(tree: Path) -> None:
     curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
     mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None)))  # the module's own fixes off: the baseline is the seed and seed_values
     before = table(export_module(tree, MODULE).variants)
-    kept = [r for r in before if r["rsid"] not in curated]
+    kept = [r for r in before if r["rsid"] and r["rsid"] not in curated]
     words = next(w for r in kept for w in [" ".join(r["conclusion"].split()[:3])] if w)  # a phrase a seed line holds
     mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[
         {"field": "conclusion", "from": words, "to": "REPLACED", "reason": "test"},
@@ -570,7 +577,7 @@ def test_a_scoped_seed_text_fix_touches_only_its_rsids(tree: Path) -> None:
     curated = sorted(p.stem for p in (folder(tree) / "rows").glob("*.yaml"))
     mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None)))  # the module's own fixes off: the baseline is the seed and seed_values
     before = table(export_module(tree, MODULE).variants)
-    kept = [r for r in before if r["rsid"] not in curated]
+    kept = [r for r in before if r["rsid"] and r["rsid"] not in curated]
     # a phrase two kept rsids both carry, so leaving one out of the scope shows the scope holds
     words, mine, other = next((w, a, b) for a in kept for w in [" ".join(a["conclusion"].split()[:3])] if w
                               for b in kept if b["rsid"] != a["rsid"] and w in b["conclusion"])
