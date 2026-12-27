@@ -107,5 +107,17 @@
     "content_signature": "sha256:78fd39e97fea4b44fd1ef09482888ca0cfd3d080e0dce09c0ca6be475e24367b",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-27T05:17:57+00:00"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/drug_response@0.2.1",
+    "namespace": "just-dna-seq",
+    "name": "drug_response",
+    "version": "0.2.1",
+    "owner": "just-dna-seq",
+    "artifact_digest": "sha256:469dfd79eb9d8114737c74ba2812ee33ae94f2b718acb66fd20234db628daaba",
+    "content_signature": "sha256:78fd39e97fea4b44fd1ef09482888ca0cfd3d080e0dce09c0ca6be475e24367b",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-27T05:49:39+00:00"
   }
 ]

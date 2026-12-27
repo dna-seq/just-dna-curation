@@ -1,5 +1,6 @@
 ## 2026-12-27
 
+- **drug_response 0.2.1 is in production** (just-dna-seq, 469dfd79eb9d, the reviewed digest), cleared by the model-reviewer: clopidogrel's results stand in plain words in the comparison table.
 - **drug_response answers the thiopurine medicines for TPMT** (mercaptopurine, azathioprine, thioguanine): 45 rows over the 15 pairs
   the test reads, from CPIC's 2018 guideline. Each text gives the dose step for that pair — the usual start, 30 to 80 per cent of it,
   or a tenth of it given three days a week, with another kind of medicine considered where the illness is not a cancer.

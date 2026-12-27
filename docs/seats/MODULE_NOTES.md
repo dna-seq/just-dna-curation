@@ -1681,3 +1681,5 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - 06:20: **drug_response 0.2.1 (469dfd79eb9d, content 78fd39e97fea) and coronary 2.4.16 (f40e21f14e4e, content 55af3a725873) are on the test registry**, pages asked of just-dna-lite/report-ui-builder. Then the usual: `page_check.sh`, review, scratch compile, production.
 - 06:35: **coronary 2.4.17 (ba5f56b39a43, content c84aaa71ce4e) replaces 2.4.16**, stopped in 655423777; its page is asked for in 655426157's thread. Just-dna-lite's wide-table fault is fixed (b9600ae3 there). The curator is adding
   the thiopurine medicines to drug_response, so 0.2.1's `spec/` must be released before anything is exported into it again.
+- 06:55: **drug_response 0.2.1 is in production** (469dfd79eb9d). **Do not build the thiopurine rows (115b66633) yet**: none of the 45 TPMT texts names NUDT15, the second gene for the same medicines, so "the usual risk" may reassure falsely;
+  asked of the curator and the lead. When they are built, the README needs the curator's heritability line for "Thiopurine medicines: how much your body can take" (655426969).
