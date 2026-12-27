@@ -2,7 +2,24 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
-## State (2026-12-27, 20:45 UTC, before a reset)
+## State (2026-12-27, 21:40 UTC, after the reset)
+
+**Nothing of mine is half done. All 42 CYP2C9 rows have passed the model-reviewer's source review; nothing of mine
+waits on me.**
+
+- **Warfarin passed source review** (655562338, at ac77f6391); the painkillers had passed in 655561254. Next is the
+  module seat's test build, then the reviewer's reading of the cohort page for where a grade is printed beside a
+  warfarin row. If it looks like a grade of the CYP2C9 result itself: hold the export, tell the lead.
+- **`waiting_drugs`** (the lead, 655562063): a second list in `vocab.yaml` for medicines whose rows exist and are not
+  released. The lead adds the seven; when a medicine is released it moves from that line to `release_drugs`. Not on
+  main at 21:40; its suite is array job 7056041.
+- **The suite I started (7055735):** 24 of 27 test files passed. `test_diplotype_rows.py` fails as known (medicines
+  outside the released list); `test_export.py` and `test_index.py` were still running at 21:40.
+- **`scout/queue.md` holds nothing for drug_response.** The deferred editing pass on the painkiller rows is free to
+  start now that the reviewer's recheck is over; it changes cleared text, so its plan goes to the reviewer first.
+- Phenytoin stays held (the roadmap's first item). The older blocks below still give the scripts and the facts.
+
+## State (2026-12-27, 20:45 UTC, before a reset; superseded by the block above)
 
 **Nothing of mine is half done; everything is pushed (2586345f1). Waiting: the model-reviewer's recheck of the 42
 CYP2C9 texts (asked in 655560943).**

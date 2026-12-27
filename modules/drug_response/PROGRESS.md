@@ -486,3 +486,16 @@ calculation.
   position in the compiled panel before release, and to report whether each stays unresolved.
 - Waiting: the model-reviewer's recheck of the edited texts (asked in the message after 655556440).
 
+
+## Warfarin: source review passed, the cohort page is next (2026-12-27)
+
+- **The model-reviewer passed the six warfarin rows at source** (655562338, at ac77f6391): the eventual daily dose
+  wording in all twelve contexts, the separate-test wording in the six wider-test contexts. All 42 CYP2C9 rows are
+  now reread on the corrected panel wording: the five painkillers passed in 655561254.
+- **Ready for a test build once the panel is ready** (the module seat's: the ten `*1` letters, `release_drugs`, the
+  README's heritability row). Production still waits on the reviewer's reading of the cohort page: whether a reader
+  sees each grade beside the testing conditions it belongs to. If the grade looks like one of the CYP2C9 result
+  itself, the export is held and the lead told.
+- **`waiting_drugs`** (the lead, 655562063): `vocab.yaml` takes a second list, of medicines whose rows are checked
+  as any row and left out of the export. The lead puts the seven waiting medicines on it; a medicine moves from that
+  line to `release_drugs` when it is released. Not on main yet as this is written: the lead pushes after the suite.
