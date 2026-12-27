@@ -59,6 +59,7 @@ people comes from genes. This one gives none, and the reason is not a gap in the
 | Tamoxifen after surgery for early oestrogen-sensitive breast cancer | not applicable | not applicable | This report interprets a tested allele pair. It does not estimate how much response varies across a population |
 | Nortriptyline and desipramine at the doses used for depression | not applicable | not applicable | This report interprets a tested allele pair. It does not estimate how much response varies across a population |
 | Paroxetine and venlafaxine: how your body processes them | not applicable | not applicable | This report interprets a tested allele pair. It does not estimate how much response varies across a population |
+| Atomoxetine for ADHD: how fast your body clears it | not applicable | not applicable | This report interprets a tested allele pair. It does not estimate how much response varies across a population |
 
 ## What is in it
 
