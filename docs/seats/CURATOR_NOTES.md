@@ -2,6 +2,28 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-27, 15:40 CET)
+
+- **Nortriptyline and desipramine are 42 rows** (7573f0451, wording c7509deb4), from CPIC's 2016 tricyclic guideline
+  (corpus/pmid-27997040.md, 20 quotes) and the database by score. Scripts `drugs2d6/tca_notes.py`, `tca_rows.py`. The
+  model-reviewer passed the plan (655479754) and gave the headlines; the examples wait on its read (655481442). The
+  README heritability line for the new section is the module seat's.
+- **What the reviewer wants in every later CYP2D6 drug that the enzyme breaks down**: a headline says what the body does
+  with the drug ("may leave your body slowly", "may accumulate in your body", "clearance uncertain without copy
+  count"), never a likelihood of side effects; an alternative for extra copies is conditional on a confirmed result;
+  monitoring is "the prescriber can check the amount of the medicine in your blood"; the paper and CPIC's later record
+  are named apart.
+- **The 2016 paper scores differently**: 1.0 and two reduced versions were normal then. Phenotype and grade follow the
+  database by score; the reason of each such row says so.
+- **Five frozen `*1` lines of CYP2D6 fail `check alleles` and are right** (answer 655481422): the panel writes the
+  stretch a rare version repeats, the record writes it with its neighbours. Neither a fill nor a declaration fits; the
+  check needs an insertion reading like its deletion one, asked of the lead. Unknown: whether the compiler needs those
+  letters to call `*1`.
+- **Drug response 0.3.0 is built and on no registry yet** (the module seat, 655480834): its plugin server had restarted
+  on old libraries.
+- **Next:** paroxetine and venlafaxine (pmid-37032427, already a note: add a reading with the plain heading), then
+  atomoxetine (two populations), metoprolol; compare the seed with CPIC's database by score first.
+
 ## State (2026-12-27, 14:15 CET, before a reset)
 
 **Nothing of mine is half done; everything is pushed.** Read this block, then the 13:15 one below.
