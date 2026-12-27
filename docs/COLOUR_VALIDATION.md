@@ -264,7 +264,11 @@ started. A run that stops after that mark is not repeated without a dated line h
 had been seen. The commit named below is the last one that changed `scripts/colour_model` or the leads table of
 `skin_looks`; the fits record the table they were made on, and the read refuses another.
 
-**The commit of the one read** is `10ba839b3`, which replaces `b12f74be7` the same day: the second run of the build was
+**The commit of the one read** is `f5c9ab90c`, which replaces `10ba839b3` on 2026-12-27, before the read: a build of the skin module
+rewrote 34 lines of the leads table after the fits of candidates 2, 3 and 5 had read it. The 166 leads the models read
+(their sections, counted letters, sizes and measures) are identical at both commits, compared line by line, so no fit is
+repeated; no script changed. By then the choice was known (candidate 1 for eyes and for hair, from training folds only)
+and no held-out person had been read. Before that it was `10ba839b3`, which replaces `b12f74be7` the same day: the second run of the build was
 stopped after two hours with no table written, because it unpacked a whole array for every place; only its reading
 changed, and the split came out identical to the first run's. Before that it was `b12f74be7`, named 2026-12-25 before any model was fitted on real people. It replaces
 `9e36cb20f` the same day: the build stopped on its first real run, after writing the split and before any table, because

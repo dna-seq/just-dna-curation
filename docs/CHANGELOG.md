@@ -1,3 +1,9 @@
+## 2026-12-27
+
+- RM38: all ten fits are in, and the choice from the training folds is candidate 1 for eyes and for hair: the published
+  model's own places refitted to our labels (mean log loss 0.660 and 0.750). No candidate with added places, published
+  scores, whole neighbourhoods or trees came within one error of it; the trees came nearest for eyes. The protocol names
+  the commit of the read again, because a module build rewrote the leads table; what the models read from it is unchanged.
 ## 2026-12-26
 
 - mood_mind_habits: the pilot is started. A note on its source, the 2025 pooled study of diagnosed alcohol use disorder, read
