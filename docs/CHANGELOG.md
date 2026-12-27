@@ -1,5 +1,9 @@
 ## 2026-12-27
 
+- **drug_response answers four stomach-acid blockers and two antidepressants**: omeprazole, lansoprazole, pantoprazole and
+  dexlansoprazole from CPIC's 2020 guideline, citalopram and escitalopram from its 2023 one, for all 21 CYP2C19 pairs the test
+  reads. Each text gives the guideline's step for that result (twice the starting dose, halving a long-term dose once it works, a
+  slower start or another antidepressant) and its grade. The export waits for two heritability lines in the module's README.
 - **sleep_rhythm_quirks: its 2 X-chromosome spots** say for two equal letters what the file shows and what it means with two X
   chromosomes and with one, and nothing after that counts two copies for the reader.
 - **bones_joints_pain: its 2 X-chromosome spots** say for two equal letters what the file shows and what it means with two X

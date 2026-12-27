@@ -69,6 +69,20 @@ No overlap of any kind: CYP1A2, CYP2C9, CYP2D6, UGT1A1 (pharmgkb names UGT1A1 bu
 six CES1 ones above: a different gene and a different claim. So the clopidogrel–CYP2C19 rows repeat nothing in
 production, and each row's reason says so in those terms.
 
+## Acid blockers and the two antidepressants are rows (2026-12-27)
+
+For Anton's request for specific advice (655298484): 126 rows, the 21 CYP2C19 pairs for each of omeprazole,
+lansoprazole, pantoprazole, dexlansoprazole, citalopram and escitalopram, one clinical setting each (`any_use`,
+exported as the panel's `general`), since both guidelines give one recommendation per phenotype. The 90 pairs the
+panel holds are `kept`: its phenotypes and strengths match CPIC's Table 2 (2020, pmid-32770672) and Table 3a (2023,
+pmid-37032427) line for line. The 36 pairs with *38 are `added`, as clopidogrel's are. `release_drugs` names all
+seven drugs; the phenotypes' `says` lines now name the enzyme's work, which holds both for a drug it switches on and
+for one it breaks down. The two new sections need their heritability lines in the README, which is the module seat's
+(asked 2026-12-27); until then `curate export` refuses. A trial export with those two lines wrote 126 new lines.
+
+Next by what each adds: DPYD (fluorouracil, capecitabine) and TPMT with NUDT15 (thiopurines), each first compared
+with pharmgkb 1.0.3's rows on the same drug and gene; then CYP2D6, CYP2C9 with VKORC1, CYP3A5.
+
 ## The format landed; the fifteen clopidogrel rows are written
 
 The blocker recorded here on 2026-12-20 is gone. The lead landed the diplotype row on main (1d5b5c8f, 7936acca):

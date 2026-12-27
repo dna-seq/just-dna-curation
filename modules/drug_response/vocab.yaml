@@ -5,8 +5,7 @@
 # whose rows are all variant rows needs none of the three.
 
 # The first release is clopidogrel alone (REQUIREMENTS decision 1); the seed holds every panel, and a later drug is
-# added here (docs/FORMATS.md, release_drugs).
-release_drugs: [clopidogrel]
+# added to the list below (docs/FORMATS.md, release_drugs).
 
 trait_efo_id: EFO_0000513   # drug response (EFO); OLS4 searched 2026-12-20
 
@@ -22,6 +21,14 @@ groups:
     method: clinical-guideline
     category: "Clopidogrel: how well your body switches it on"
     source: "the CPIC guideline for CYP2C19 genotype and clopidogrel therapy, 2022 update (pmid-35034351)"
+  acid_blocker_cpic:
+    method: clinical-guideline
+    category: "Stomach-acid blockers: how fast your body clears them"
+    source: "the CPIC guideline for CYP2C19 and proton pump inhibitor dosing, 2020 (pmid-32770672)"
+  citalopram_cpic:
+    method: clinical-guideline
+    category: "Citalopram and escitalopram: how fast your body clears them"
+    source: "the CPIC guideline for serotonin reuptake inhibitor antidepressants, 2023 update (pmid-37032427)"
 
 directions: [higher, lower, unknown]
 orientation: "the allele pair written as the panel's own diplotypes.csv writes it, which orders the two as text and
@@ -30,7 +37,7 @@ orientation: "the allele pair written as the panel's own diplotypes.csv writes i
 weight_scales:
   none:
     compute: none
-    groups: [clopidogrel_cpic]
+    groups: [clopidogrel_cpic, acid_blocker_cpic, citalopram_cpic]
 
 significance:
   significant: 5.0e-8
@@ -44,11 +51,13 @@ flags:
 # is what the export writes to `phenotype`; `says` is what the reader is told it means, and no row
 # may say more than that.
 phenotypes:
-  Normal Metabolizer:        {says: "switches this drug on at the usual rate"}
-  Rapid Metabolizer:         {says: "switches this drug on at least as fast as usual"}
-  Ultrarapid Metabolizer:    {says: "switches this drug on faster than usual"}
-  Intermediate Metabolizer:  {says: "switches this drug on less than usual"}
-  Poor Metabolizer:          {says: "switches this drug on much less than usual"}
+# The enzyme switches clopidogrel on and breaks the acid blockers and citalopram down, so `says` names how much
+# work the enzyme does, which holds for both; each row says what that work does to its own drug.
+  Normal Metabolizer:        {says: "the enzyme works on this drug at the usual rate"}
+  Rapid Metabolizer:         {says: "the enzyme works on this drug at least as fast as usual"}
+  Ultrarapid Metabolizer:    {says: "the enzyme works on this drug faster than usual"}
+  Intermediate Metabolizer:  {says: "the enzyme works on this drug less than usual"}
+  Poor Metabolizer:          {says: "the enzyme works on this drug much less than usual"}
 
 # Why the guideline is being read. A recommendation belongs to one of these and is never carried to
 # another (REQUIREMENTS, "What counts as evidence").
@@ -62,6 +71,9 @@ clinical_contexts:
   stroke_or_neurovascular:
     exports: "NVI"
     says: "a stroke or mini-stroke, or a procedure on the arteries of the brain or neck"
+  any_use:
+    exports: "general"
+    says: "any reason the drug is prescribed: the guideline gives one piece of advice for all of them"
 
 # CPIC's own strengths, and `none` for a pair and context the guideline declines to advise on. `none`
 # is a finding of its own: the guideline declined, which a row says in those words.
@@ -73,10 +85,16 @@ recommendation_strengths: [strong, moderate, optional, none]
 # 653155453). A curated row for a drug not named here is refused, so nothing is dropped in silence.
 # Each later gene adds one line here rather than a re-seed. REQUIREMENTS decision 1 sets the first
 # release at clopidogrel and CYP2C19 alone.
-release_drugs: [clopidogrel]
+release_drugs: [clopidogrel, omeprazole, lansoprazole, pantoprazole, dexlansoprazole, citalopram, escitalopram]
 
 heritability:
 heritability_unknown:
   clopidogrel_cpic: "a share for a population does not apply here. This section reads the two gene versions you
     carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
     which is what a heritability figure measures."   # the model-reviewer, 653180380: the earlier line read as a binary either/or
+  acid_blocker_cpic: "a share for a population does not apply here. This section reads the two gene versions you
+    carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
+    which is what a heritability figure measures."
+  citalopram_cpic: "a share for a population does not apply here. This section reads the two gene versions you
+    carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
+    which is what a heritability figure measures."
