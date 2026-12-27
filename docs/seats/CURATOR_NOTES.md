@@ -2,6 +2,32 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-27, 17:10 CET, before a reset)
+
+**Nothing of mine is half done; everything is pushed** (last: 96d0bc978).
+
+- **drug_response now holds, for CYP2D6:** opioids, tamoxifen, nortriptyline and desipramine (wording passed, 655482912),
+  paroxetine and venlafaxine (42 rows, f8cbeb246 and 96d0bc978; **the reviewer's recheck of my reply 655484786 is open**).
+  Venlafaxine states the Dutch guideline (pmid-38956296, abstract only) beside CPIC's; the row's grade stays CPIC's.
+- **NUDT15 is released beside TPMT** (7f34c0da7): `*2` declared in `panel_additions/UNDEFINABLE.csv`, nine rows kept, the
+  nine for `*2` pairs not kept; the TPMT texts now name NUDT15's result. Told to the lead and module seat under 655481846.
+  **`drugs/thio_rows.py --write` rewrites the 45 TPMT rows to an older text**: restore them from git after any run.
+- **The module seat cannot build yet** (its plugin server is on old libraries, 655483076); it builds all passed CYP2D6 and
+  TPMT work in one version. The README has every heritability line; `check rows` passes whole.
+- **Rules from the reviewer today, for every later CYP2D6 drug:** ultrarapid metabolism is never called "extra working
+  copies" (`*2x2/*10` is normal); an alternative is tied to what a fuller test predicts; headlines say what the body
+  does with the drug; where another guideline body disagrees with CPIC, the text says "The guidelines disagree" and keeps
+  CPIC's grade; "no recommendation" is guidance being absent, never "no action" alone.
+- **Owed to the scout, not started:** what my rows and notes hold of mistakes found in published papers, for
+  `docs/PAPER_DISCREPANCIES.md` (the lead, 655483279; decided today). Candidates I know of: the coronary X supplement whose
+  printed uncertainty does not fit its printed probability (rs5929743, rs5975828); CPIC's allele text for SLCO1B1 `*49`
+  that opens with the `*48` name (a database, perhaps out of scope); the `*41` activity value differing between CPIC
+  papers' examples and its tables. Search corpus notes and verdict reasons for "misprint", "does not fit", "slip",
+  "prints" before answering. Guideline-against-guideline disagreements are left out by the lead's rule.
+- **Next rows:** atomoxetine (pmid-30801677, two populations in CPIC's record), metoprolol (pmid-38951961); then CYP2C9
+  with VKORC1 for warfarin. Compare the seed with CPIC's database by score first; send the plan to the model-reviewer.
+- A script that writes a json index must name its full path: `dpwg_q.json` once landed in the repository root.
+
 ## State (2026-12-27, 15:40 CET)
 
 - **Nortriptyline and desipramine are 42 rows** (7573f0451, wording c7509deb4), from CPIC's 2016 tricyclic guideline
