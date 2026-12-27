@@ -1,5 +1,9 @@
 ## 2026-12-27
 
+- **How the intelligence scores will be checked is written down before any score is summed**
+  (`docs/SCORES_VALIDATION.md`): the classes of schooling, what counts as a typed IQ, the measure, the three
+  verdicts, and a height score read the same way first, so that "we could not tell" is known to come from a method
+  that can see a score that works.
 - **A genotype may say whether a reader can act on it, and the export writes it.** A row's genotype takes
   `actionability`, one of the words the installed just-dna-format lists (read from the library, never copied), and
   `conclusion_concise`, the step to take. Both go to that genotype's line of `variants.csv` and to no other; the list

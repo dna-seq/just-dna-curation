@@ -307,9 +307,9 @@ add about 4,600 Europeans and need a signature and no money; asked, and nothing 
 
 ## RM54 — Do the five intelligence scores point the right way in people who published their genome?
 
-**State:** after RM38's fits; unattended
+**State:** building: the judging rules are written (`docs/SCORES_VALIDATION.md`, 2026-12-27); the filling is next
 **Owner:** lead
-**ETA:** 2026-12-28
+**ETA:** 2026-12-28 if the account's shared core limit lets the 22 filling jobs run; they wait behind other users
 
 Anton, 2026-12-25: "are there public genomes with IQ to actually validate some
 of the scores on real?"
