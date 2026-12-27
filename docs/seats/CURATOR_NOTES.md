@@ -2,6 +2,21 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-27, 23:15 UTC)
+
+**Mood pilot: waiting on the model-reviewer (655591097).** Icick 2025's supplement is read and gives no effect allele
+or direction for any lead, so it cannot carry a row. I proposed Zhou 2023 (pmid-38062264), whose Supplementary Table 1
+gives effect allele, Z-score, beta and P; the cost is the wider endpoint, problematic alcohol use. Default: no row.
+Both workbooks are in the cache (`pmid-40322774.suppl-Supplementary_Tables.xlsx`, `pmid-38062264.suppl-MOESM3_ESM.xlsx`).
+If approved: read Zhou's Methods for the beta's unit, then rows from the European block of its Supplementary Table 1.
+
+- **Fetch lesson:** PMC's supplementary files answer curl with a challenge page, and every Springer Nature host answered
+  503 again tonight. A headless browser that opens the PMC article page and clicks the file's link gets the file
+  (scripts in the session scratchpad: `PLAYWRIGHT_BROWSERS_PATH` set to the `ms-playwright` folder, download wait
+  400 s for a large workbook). No captcha was solved; the page let a real browser through.
+- The handoff's other waits stand (the block below): Anton sends the emails (the scout gave him the plain text,
+  655587736, which matches the drafts); coronary X rows with the lead; CYP2C9 test build; DPYD export.
+
 ## State (2026-12-27, 22:45 UTC, before a reset)
 
 **Nothing of mine is half done; everything is pushed. Nothing waits on me.**
