@@ -1,6 +1,6 @@
 variant_key,rsid,chrom,start,ref,alts,genome_build,locus_index,vrs_id,vrs_spec,caid,source,authority,status,rsid_alternates,rsid_current,rsid_status,placement_witness,placement_verdict,left_aligned,authored_event,judged_coordinate,fetched_at,source_release,source_loci
-13:48037749,rs941255227,13,48037749,,,GRCh38,0,,,,cache,ensembl,resolved,,,live,,,,,,,ensembl-variation-2026_07_13-vep116.0,
-13:48037849,,13,48037849,,,GRCh38,0,,,,authored,,resolved,,,,,,,,,,,
+13:48037749:G,rs941255227,13,48037749,G,,GRCh38,0,,,,cache,ensembl,resolved,,,live,,,,,,,ensembl-variation-2026_07_13-vep116.0,
+13:48037849:A,,13,48037849,A,,GRCh38,0,,,,authored,,resolved,,,,,,,,,,,
 22:42126625:A,rs1135839,22,42126625,A,,GRCh38,0,,,,cache,ensembl,resolved,,,live,,,,,,,ensembl-variation-2026_07_13-vep116.0,
 22:42126627:A,rs1135838,22,42126627,A,,GRCh38,0,,,,cache,ensembl,resolved,,,live,,,,,,,ensembl-variation-2026_07_13-vep116.0,
 22:42126634:A,rs1930945471,22,42126634,A,,GRCh38,0,,,,cache,ensembl,resolved,,,live,,,,,,,ensembl-variation-2026_07_13-vep116.0,

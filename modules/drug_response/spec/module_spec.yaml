@@ -7,13 +7,13 @@ module:
     guidelines (CPIC). It covers clopidogrel, four stomach-acid blockers, citalopram and escitalopram
     through the gene CYP2C19; the thiopurine medicines mercaptopurine, azathioprine and thioguanine through
     the genes TPMT and NUDT15; and codeine, tramadol, hydrocodone, tamoxifen, nortriptyline, desipramine,
-    paroxetine, venlafaxine and atomoxetine through the gene CYP2D6, whose number of copies this test cannot count. Each
+    paroxetine, venlafaxine, atomoxetine and metoprolol through the gene CYP2D6, whose number of copies this test cannot count. Each
     medicine is its own answer; nothing here tells anyone to start, stop or change a medicine.'
   report_title: Medicines
   icon: pills
   color: '#6435c9'
   icon_set: fomantic
-  version: 0.3.0
+  version: 0.3.1
 defaults:
   curator: just-dna-seq
   method: clinical-guideline
