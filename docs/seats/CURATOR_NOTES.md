@@ -18,6 +18,10 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - **Pushing from the shared clone with others' files dirty:** `git fetch && git rebase --autostash origin/main && git push`
   worked twice today; check `git status` says no rebase in progress afterwards.
 - **Do not draft phenytoin or fosphenytoin rows from CPIC** until the compiler's fix (relayed 655477538); matters at CYP2C9.
+- **NUDT15 is unblocked in principle** (the lead, 655477908): a pair may be declared unmatchable in a file beside the panel, with
+  reason and source; the lead writes the check and posts the commit in the drug_response topic. Then: declare the four seed
+  pairs naming NUDT15 `*2`, run `drugs/thio_rows.py --write` for the 18 rows, and revisit the TPMT texts' "NUDT15 is not read
+  here" sentence (my answer 655478611 or the reply under 655477908).
 - **Next, in order:** nortriptyline and desipramine (pmid-27997040 fetched; database lines already in db-cpic-2026-12-27, quote
   numbers in `drugs2d6/db_q.json`; nortriptyline's four pairs at score 1.0 are optional, the seed says moderate), paroxetine and
   venlafaxine (pmid-37032427), atomoxetine (two populations), metoprolol; then CYP2C9 with VKORC1 for warfarin.
