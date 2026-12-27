@@ -2,6 +2,21 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-27, 06:15 CET)
+
+- **The reviewer caught a real citation fault in the six new drugs and it is fixed** (1851f35c7): the rows cited each guideline's
+  phenotype **definitions** table for the advice and its grade, because `rows.py` took the first table line starting with the
+  phenotype's name. The dosing rows of Table 2 and Table 3a are now quoted (q13 to q17 of pmid-32770672, q10 to q14 of
+  pmid-37032427) and carry those claims; the definitions stay on `phenotype_call`. Script `curator-scripts/drugs/fixq.py`.
+  **A second reading of a note on the same day needs the plain heading** `## Reading <date>, <depth>, <module>`: anything in
+  brackets makes `check rows` and `check quotes` call every citing row malformed.
+- **Clopidogrel's 21 rows lost their `response` field** (677ba6e50), so the comparison table shows the plain headline, as the new
+  drugs' do. That changes the artifact: the reviewer wants a focused recheck on the next build (told in 655421591).
+- **Two coronary X spots say their size is less certain** (f0f3ad382). The module seat read the heterogeneity column as the groups
+  disagreeing; the supplement sets the threshold at 0.0007 (0.05 over 67 spots) and says no lead spot showed heterogeneity, so
+  rs5929743 (0.0017) and rs5975828 (0.0131) do not. What is real is that the printed uncertainty does not fit the printed
+  probability, and both texts now say so.
+
 ## State (2026-12-27, 05:30 CET)
 
 - **The module seat's last corrections are all in (655401852), seven commits, one per module**: Clots c1a387eef (X texts,
