@@ -1,5 +1,39 @@
 # Module release readiness
 
+## 27 December · Replacement cohort pages
+
+Clots 3.0.12 is live with the reviewed digest. The first five replacements below also matched the production registry when checked. I compared the manifest rows to the previous pages and the export, opened the reports in Chromium at 360, 390, 1366, 1500 and 1920 px, expanded the results and exercised navigation, sorting and filters. External links were clicked with navigation intercepted. This checks link construction only.
+
+| Decision | Source | Artifact digest | What changed |
+|---|---|---|---|
+| [Gut 0.3.14](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655418654) | 45c678b6c and f12e09c26 | 7b639a9bd7a7 | Six hernia sites and the irinotecan guidance corrected. Verified the bowel introduction on readme2 with unchanged manifest rows. |
+| [Big Five 3.2.20](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655419191) | 8a958c091 | 59436ec95205 | Four X sites describe repeated letters. The per-copy effect is no longer doubled. |
+| [Eyes and ears 0.3.11](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655419629) | 8a958c091 | 011527871efc | The five X explanations changed. All 4,293 populated results agree. |
+| [Coronary 2.4.15 cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655419914) | 39d94f959 and f12e09c26 | 43546a0e4e77 | Reproduced the odds by reversing the study coefficients at rs5929743 and rs5975828. The curator should investigate why the published errors and coefficients imply different probabilities from those printed in Table 2 of PMID 35915156. The module uses the reported probabilities and flags limited evidence. |
+| [Bones 0.1.9 cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655420589) | 39d94f959 | d41062c72516 | Both migraine sites corrected. All 5,147 populated results agree. |
+| [Sleep 1.0.18 cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655420778) | f589b8d3d | f79a59707263 | Both beat-keeping sites corrected. All 2,545 populated results agree. |
+
+[Reported a resize issue to Lite](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655420527). Opening Bones or Sleep on a phone and widening the window to desktop leaves wide tables. Fresh loads at each width fit. Check that the grids replace the cards on resizing after Lite's fix.
+
+Drug response 0.2.0 at 9544197cb, digest 2b0a209dd755, page ending in main-979a382c. The seven medicines appear in the comparison. The uncertain calls are separated. Exercised the folds, link targets and return to top across five widths. [The original citations supported phenotype definitions only](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655418887). The corrected citations at 1851f35c7 now point to the actual recommendations. Independently checked all 126 added pairs and strengths against CPIC Table 2 (PMID 32770672) and Table 3a (PMID 37032427). [Cleared for production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655420994) after rechecking the committed corrections, unchanged spec and test registry digest. Check the production receipts for Sleep and Drug response when available. The subsequent clopidogrel wording at 677ba6e50 needs a focused recheck if included in a rebuild. The reviewed package contains no citation fields in the diplotypes table. Its sources table describes licensing.
+
+## 27 December · Replacement cohort pages
+
+Clots 3.0.12 is live with the reviewed digest. The first five replacements below also matched the production registry when checked. I compared the manifest rows to the previous pages and the export, opened the reports in Chromium at 360, 390, 1366, 1500 and 1920 px, expanded the results and exercised navigation, sorting and filters. External links were clicked with navigation intercepted. This checks link construction only.
+
+| Decision | Source | Artifact digest | What changed |
+|---|---|---|---|
+| [Gut 0.3.14](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655418654) | 45c678b6c and f12e09c26 | 7b639a9bd7a7 | Six hernia sites and the irinotecan guidance corrected. Verified the bowel introduction on readme2 with unchanged manifest rows. |
+| [Big Five 3.2.20](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655419191) | 8a958c091 | 59436ec95205 | Four X sites describe repeated letters. The per-copy effect is no longer doubled. |
+| [Eyes and ears 0.3.11](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655419629) | 8a958c091 | 011527871efc | The five X explanations changed. All 4,293 populated results agree. |
+| [Coronary 2.4.15 cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655419914) | 39d94f959 and f12e09c26 | 43546a0e4e77 | Reproduced the odds by reversing the study coefficients at rs5929743 and rs5975828. The curator should investigate why the published errors and coefficients imply different probabilities from those printed in Table 2 of PMID 35915156. The module uses the reported probabilities and flags limited evidence. |
+| [Bones 0.1.9 cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655420589) | 39d94f959 | d41062c72516 | Both migraine sites corrected. All 5,147 populated results agree. |
+| [Sleep 1.0.18 cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655420778) | f589b8d3d | f79a59707263 | Both beat-keeping sites corrected. All 2,545 populated results agree. |
+
+[Reported a resize issue to Lite](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655420527). Opening Bones or Sleep on a phone and widening the window to desktop leaves wide tables. Fresh loads at each width fit. Check that the grids replace the cards on resizing after Lite's fix.
+
+Drug response 0.2.0 at 9544197cb, digest 2b0a209dd755, page ending in main-979a382c. The seven medicines appear in the comparison. The uncertain calls are separated. Exercised the folds, link targets and return to top across five widths. [The original citations supported phenotype definitions only](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655418887). The corrected citations at 1851f35c7 now point to the actual recommendations. Independently checked all 126 added pairs and strengths against CPIC Table 2 (PMID 32770672) and Table 3a (PMID 37032427). [Cleared for production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655420994) after rechecking the committed corrections, unchanged spec and test registry digest. Check the production receipts for Sleep and Drug response when available. The subsequent clopidogrel wording at 677ba6e50 needs a focused recheck if included in a rebuild. The reviewed package contains no citation fields in the diplotypes table. Its sources table describes licensing.
+
 ## 27 December · Clots cleared
 
 [Cleared Clots 3.0.12](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655411079) at 4662c8ff6, artifact sha256:4886b7335a0328b6819022a4241280a1d39f882f431804d12f2dc2e995189b7b, page sha256:04f2d14051d01465a88bb1df62e04c9e0aaf7dc7816295f29646f5d74c59359b. All 1,366 populated results and explanations match. Only the expected X headlines and the evidence and ancestry fields at the two guidance sites changed in the manifest results. The C replication estimate agrees with the reciprocal of the T estimate in Thibord table 1. The injection wording agrees with [CDC table A1](https://www.cdc.gov/contraception/hcp/usspr/classifications-mec-contraception.html). Checked all seven section titles, expanded rows, filters, sorting, deferred navigation and return to top. Five widths fit. External destinations were intercepted.
@@ -483,7 +517,7 @@ Lite lead and module asked in 652997873 for ownership and ETA by 01:04 UTC. Done
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| drug_response | High for users of covered drugs, behind Statin in readiness | [Plan](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652996398). Twelve test panels, [draft requirements reviewed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653037410) at e9156267. Distinguish guideline advice from association evidence. Use separate controls for the three test cases and review both genomes as observed. Verified all five revisions at 2052d244. [Indication correction](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653038221) verified at e61a1f05. [Count clarification](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653038904) verified in 1e57c696. The ten entries span two indications that also have 20 other rows with recommendations. Check acute coronary syndrome without intervention and elective intervention without acute coronary syndrome against [CPIC Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC9287492/). Ten imported rows say no recommendation, eight other cardiovascular and two neurovascular. The [CYP2C19 rehearsal](https://module-polygon.just-dna.life/ui/#/m/test-sheep/test_clawbio_pgx_cyp2c19) uses four ClawBio scope markers and five distinct sites in both haplotypes.csv and resolution.csv. The additional rs3758581 G occurs in *1, *3, *4 and *17 definitions. The draft includes *2 too, giving 15 of 666 diplotypes in its snapshot. [Coverage correction](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653046163) verified in both documents at 83b7febe. Test missing rs3758581 with the other four sites called when the resolver controls are available. User yield unknown. | All 12 source panels imported under modules/drug_response/panels. Six genes listed by both (CYP2B6, DPYD, MTHFR, NUDT15, UGT1A1, VKORC1). Verified 42072e85 by CSV parsing. Four panels each are diplotype-only, variant-only and mixed. CYP2B6, CYP2C9, NUDT15 and TPMT are mixed. [Inventory correction requested](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653019459) and the four-way split verified in 02b8d756. Check duplicates by drug, clinical context and claim. Clopidogrel first, 15 allele pairs across three contexts, 45 source rows. Check complete allele definitions, three clinical contexts and conflicting claims. Review one resolved case, incomplete coverage, ambiguous phase and both genome reports. Defer the other panels. |
+| drug_response | Cleared 0.2.0 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652996398) | Module to publish. |
 
 ## 19 December · Lipid 3.0.4 cleared on Lite 83306d7
 
@@ -867,9 +901,9 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | Sleep 1.0.7 reviewed | All 734 findings match. [Reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649892943) verified after download. | Production decision pending. |
-| coronary | 2.4.14 published | Substitute review and production receipt | Follow up the remaining wording in the next patch. |
-| big_five_personality_snps | 3.2.19 held · exploratory | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632727) | Recheck the four X sites and the effect display. |
+| sleep_rhythm_quirks | Cleared 1.0.18 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632710) | Module to publish. |
+| coronary | Published 2.4.15 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632726) | Monitor the next revision. |
+| big_five_personality_snps | Published 3.2.20 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632727) | Monitor the next revision. |
 
 ## Existing modules awaiting re-curation
 
@@ -880,7 +914,7 @@ set the vocabulary and review retained seed lines as well as edited rows.
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | lipidmetabolism | Next · clearest measured traits | 1,062 seed variants. Seven scout entries including one shared with coronary. | Start with LDL, triglycerides and Lp(a). Recheck rs676210 genotype wording and allele direction. Separate measured traits from disease endpoints and omit duplicate monogenic claims. |
-| thrombophilia | 3.0.12 cleared · high priority | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632731) | Module to publish. |
+| thrombophilia | Published 3.0.12 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632731) | Monitor the next revision. |
 | vo2max | Narrow · useful curiosity report | 152 seed variants. Fifteen scout entries. Earlier export flagged four indels. | Separate baseline fitness from response to training. Triage disputed candidate genes against newer evidence, fix allele matching and omit unsupported performance predictions. |
 
 ## Proposed modules
@@ -895,9 +929,9 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | skin_looks | 0.4.9 held | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632737) | Review corrected build. |
-| eyes_ears | 0.3.10 held · focused patch | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632744) | Recheck the five X sites. |
-| gut_liver_teeth | 0.3.13 held | Six hernia results need X wording | Recheck these and the ancestry label at rs6742078. |
-| bones_joints_pain | 0.1.4 held | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632746) | Review replication wording after rebuild. |
+| eyes_ears | Published 0.3.11 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632744) | Monitor the next revision. |
+| gut_liver_teeth | Published 0.3.14 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632745) | Monitor the next revision. |
+| bones_joints_pain | Published 0.1.9 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632746) | Monitor the next revision. |
 | heart_vessels | Pressure rows cleared, source correction before staging | [Review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632748). Both indexes pass. | Verify Snieder Table 3 in the revised export and both reports. |
 | brain_ageing | Narrow · high interpretation burden | Ischemic stroke pilot adopted. [Intracranial volume](https://pubmed.ncbi.nlm.nih.gov/36415660/) cannot show rate of ageing. [White matter hyperintensity volume](https://www.nature.com/articles/s41467-020-19111-2) is an imaging endpoint. | Curator to pilot ischemic stroke alone. Separate [GBMI](https://pubmed.ncbi.nlm.nih.gov/37601974/) from its combined analysis with MegaStroke, check ancestry and sex differences, and show study odds without a personal forecast. Review both reports before adding dementia or imaging. |
 | mood_mind_habits | Narrow · promising if diagnosis evidence holds | Revised plan selects diagnosed alcohol use disorder. [Zhou](https://www.nature.com/articles/s41591-023-02653-5) combines diagnoses and questionnaire scores. Combined leads alone cannot support a disorder claim. | Curator to verify [AUD study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12048032/) case definitions and Supplementary Table 2. Check independent signals, ancestry and cohort overlap. Test both reports for blame, individual prediction and false reassurance before widening scope. |
