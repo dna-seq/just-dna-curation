@@ -433,3 +433,22 @@ a warfarin row would be keyed on before anything is written.
 
 Next after phenytoin: warfarin, where the plan must first say what a row can honestly be without the dosing
 calculation.
+
+## Warfarin: source read, plan sent (2026-12-27)
+
+- **No hold on it** in the roadmap (read 2026-12-27; the phenytoin hold names HLA genes, and warfarin's advice has none).
+- **Source:** CPIC's 2017 guideline, corpus/pmid-28198005.md, full text read whole, 52 quotes
+  (`curator-scripts/warf/notes.py`, keys in `warf/q.json`). Its supplement, which holds the two dosing calculations, is
+  not read; Figure 2 is a flow chart whose footnotes alone are in the cached text. Its predecessor (21900891) is an
+  abstract only and is not used. Both titles checked against PubMed.
+- **CPIC's database has no advice-by-result line for warfarin** (asked again 2026-12-27, an empty answer), and its
+  guideline record says why: "Warfarin recommendation does not follow simple diplotype to phenotype translation."
+- **The VKORC1 panel is a copy of production and is not curated here** (REQUIREMENTS decision 2). All 15 lines of
+  `panels/vkorc1/pharm_variants.csv` stand in production pharmgkb 1.0.3 with the same annotation number, grade,
+  category and sentence (compared line by line, 2026-12-27; the artifact's digest matched the registry's). pharmgkb
+  also answers warfarin at CYP4F2 rs2108622, at rs12777823 and at six more VKORC1 places.
+- **A CYP2C9 row for warfarin repeats nothing**: pharmgkb 1.0.3 holds no CYP2C9 row at all.
+- **The plan**, sent to the model-reviewer before any row: six rows keyed on the CYP2C9 pair, verdict `added` (the
+  seed holds no warfarin line), two contexts by the ancestry a person states, as the guideline keys its advice; no
+  dose, no percentage; the result named as one input of a calculation that also needs VKORC1 and the person's age,
+  size and other medicines.
