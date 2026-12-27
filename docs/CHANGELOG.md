@@ -7,9 +7,10 @@
   (2b0a209dd755). The first six no longer tell men that they carry two copies at a spot on the X chromosome; drug_response answers six more medicines.
 - **Two false lines of mine were public for minutes and are corrected in the readmes**: Gut's said that the report had left out what irritable bowel syndrome is (it had not), and Coronary's said that
   the study's groups differed more at rs5929743 and rs5975828 (the study found no such difference; what does not fit is its printed uncertainty against its printed probability).
-- **Two coronary results on the X chromosome say that their size is less certain** (rs5929743, rs5975828): the study's printed
-  uncertainty does not fit its printed probability. Its own test found no disagreement between the pooled groups, and the text says
-  that too; the module seat read the heterogeneity column against the wrong threshold, which the supplement states as 0.0007.
+- **Two coronary results on the X chromosome say that their size is uncertain** (rs5929743, rs5975828): "Only one study reported
+  this link. Two figures in its table do not agree, so the size of the effect is uncertain." An earlier wording said that the study
+  found no disagreement between its pooled groups, which the reviewer read as a claim of agreement: the study's threshold for that
+  test is unusually strict (0.0007), so not crossing it leaves smaller differences possible. That stays in the row's methods note.
 - **Clopidogrel's results read like the new drugs' in the comparison table**: the guideline's own sentence ("reduced clopidogrel
   active metabolite formation; increased on-treatment platelet reactivity") is no longer carried into the reader's table, which now
   shows the plain headline. The sentence stays in the article note. Asked by the module seat (655418391).

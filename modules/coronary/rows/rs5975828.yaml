@@ -35,11 +35,9 @@ genotypes:
     heart attack. In a study of 190,493 people with coronary disease and 582,775 without, of European ancestry,
     that pooled US veterans with UK Biobank and other groups (Tcheandjieu et al. 2022), each copy of the T version
     went with 1.029 times the odds of coronary disease; above 1 means higher odds, below 1 lower. The T version is
-    on about 27 % of chromosomes in that study. It was found in this one study, so it is less certain. The study's
-    printed uncertainty for this spot does not fit its printed probability, so how large the effect is, is less
-    certain than the figure alone suggests; the study's own test found no disagreement between the groups it
-    pooled. Each such spot has only a small effect: blood pressure, cholesterol, smoking, diabetes and family
-    history matter far more. This is not a diagnosis.
+    on about 27 % of chromosomes in that study. Only one study reported this link. Two figures in its table do not
+    agree, so the size of the effect is uncertain. Each such spot has only a small effect: blood pressure,
+    cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
 - genotype: C/T
   state: risk
   phenotype: "Higher odds: 1 T (1.029× odds/copy)"
@@ -50,11 +48,9 @@ genotypes:
     attack. In a study of 190,493 people with coronary disease and 582,775 without, of European ancestry, that
     pooled US veterans with UK Biobank and other groups (Tcheandjieu et al. 2022), each copy of the T version went
     with 1.029 times the odds of coronary disease; above 1 means higher odds, below 1 lower. The T version is on
-    about 27 % of chromosomes in that study. It was found in this one study, so it is less certain. The study's
-    printed uncertainty for this spot does not fit its printed probability, so how large the effect is, is less
-    certain than the figure alone suggests; the study's own test found no disagreement between the groups it
-    pooled. Each such spot has only a small effect: blood pressure, cholesterol, smoking, diabetes and family
-    history matter far more. This is not a diagnosis.
+    about 27 % of chromosomes in that study. Only one study reported this link. Two figures in its table do not
+    agree, so the size of the effect is uncertain. Each such spot has only a small effect: blood pressure,
+    cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
 - genotype: T/T
   state: risk
   phenotype: "Higher odds: T/T (1.029× odds/copy)"
@@ -65,11 +61,9 @@ genotypes:
     people with coronary disease and 582,775 without, of European ancestry, that pooled US veterans with UK
     Biobank and other groups (Tcheandjieu et al. 2022), each copy of the T version went with 1.029 times the odds
     of coronary disease; above 1 means higher odds, below 1 lower. The T version is on about 27 % of chromosomes
-    in that study. It was found in this one study, so it is less certain. The study's printed uncertainty for this
-    spot does not fit its printed probability, so how large the effect is, is less certain than the figure alone
-    suggests; the study's own test found no disagreement between the groups it pooled. Each such spot has only a
-    small effect: blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a
-    diagnosis.
+    in that study. Only one study reported this link. Two figures in its table do not agree, so the size of the
+    effect is uncertain. Each such spot has only a small effect: blood pressure, cholesterol, smoking, diabetes
+    and family history matter far more. This is not a diagnosis.
 flags: []
 studies:
 - note: pmid-35915156
@@ -89,7 +83,7 @@ studies:
   effect_unit: >-
     log odds of coronary disease per copy of the effect allele
   study_design: gwas_meta_analysis
-  analysis_note: "Supplementary Table 2, beta as printed (natural log odds); additive model (pmid-35915156#q7)"
+  analysis_note: "Supplementary Table 2, beta as printed (natural log odds); additive model (pmid-35915156#q7); the table's printed error does not fit its printed probability for this spot, and its test for differences between the pooled groups (threshold 0.0007, that is 0.05 over 67 spots) was not crossed, which leaves smaller differences possible"
   statistical_test: >-
     Groups of European ancestry pooled, each copy counted
   curator: claude-opus-5-5
