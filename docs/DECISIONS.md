@@ -680,3 +680,25 @@ and nothing else.
 
 **The alternatives rejected:** all five, since three read about a million variants, which he does not trust; one
 alone, since it hides the disagreement; and dropping the rule on Low scores for every module.
+
+## D47 — Every mistake we find in a published paper goes into one file, which becomes a supplement of the just-dna-seq paper (2026-12-27)
+
+Anton, 2026-12-27, in `#just-dna-curation > general chat`: "I am curious if we track all the mistakes we found in
+papers to submit correction requests to their journals or authors and brag about it in the paper?", then "please
+make one large file and also investigate where to submit it (journal or first author) and the file will eventually
+rechecked and be added as supplementary to just-dna-seq paper", and "can you also inform just-dna-lite/writer about
+it, so it can put it as supplement to the paper".
+
+**What was decided.** One file, `docs/PAPER_DISCREPANCIES.md`, one entry per paper and issue: what is printed and
+where, what it should say, how we know, who checked it a second time, where a correction would be sent, and what came
+of it. The scout builds it from the notes and rows where the mistakes now stand, the curator adds what the rows hold,
+and the model-reviewer checks each entry independently against the paper before it counts. Found, sent and confirmed
+are three separate counts. Our own transcription mistakes and disagreements between two guidelines are not entries
+(the model-reviewer, the same hour). Nothing is sent to an author or a journal before Anton has seen the list.
+
+**Why.** The mistakes were noted beside the results they touch, spread over many files, so nobody could count them
+or send one.
+
+**The alternative it rejected:** leaving each discrepancy in its row or note, and gathering them only when the
+manuscript asks. That is where they stood, and no correction request had ever been sent from there.
+
