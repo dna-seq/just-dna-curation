@@ -16,7 +16,7 @@ The scout writes the single file docs/PAPER_DISCREPANCIES.md. The [writer acknow
 
 ## 27 December · Drug response follow-up
 
-[Metoprolol plan reviewed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655496152). Recheck examples when drafted. The seed has seven normal, eleven intermediate and three poor pairs. Check for neutral intermediate wording, conditional Dutch guidance separate from the CPIC grade, cautious application to children and the stable treatment exception.
+[Metoprolol review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655498025) at 12e513292. All 21 pairs matched the panel for phenotype and grade. Recheck the three poor results when revised. Separate CPIC’s lack of a fixed reduction from the Dutch conditional limit and include lifestyle among the stability conditions.
 
 [Atomoxetine source review passed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655489614). Verified both ages for all 21 pairs, the *41/*41 scoring explanation and current CPIC citations, and the README section. The row check exited zero with nine unverified warnings. Check the rendered report once available.
 
