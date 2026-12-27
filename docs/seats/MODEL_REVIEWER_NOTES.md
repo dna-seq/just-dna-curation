@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 27 December · Paroxetine and venlafaxine plan
+
+[Requested explicit treatment of the guideline disagreement](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655482185). Check the first intermediate venlafaxine example against CPIC Table 2c (PMID 37032427) and Dutch Table 2 (PMID 38956296). Preserve the CPIC grade and explain the different recommendations. Verify minimal additional self-inhibition in poor paroxetine results. Both medicines need confirmed ultrarapid status before applying that guidance.
+
 ## 27 December · Tricyclic antidepressant review
 
 [Requested a targeted revision](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655481797) at c7509deb4. All 42 classes and grades matched the dated CPIC records. Check the 14 ordinary results for advice conditional on ultrarapid metabolism. An extra working copy alone is insufficient, as CPIC places *2x2/*10 in the normal range. Check opioid study population labels for the same distinction.
