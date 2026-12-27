@@ -4,6 +4,9 @@
 
 [Reviewed eight papers and attached seven revised drafts with the evidence](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655567326).
 Both downloaded attachments matched. No authors contacted. Scout consolidates the drafts.
+[Cross-check package for Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655568279) separates the seven drafts, source links and verdicts.
+All three attachments matched on download. The Luciano, Nagel and coronary workbook links remain unverified.
+The trigger finger archive timed out on retry. I used the cached appendix.
 [Verdict](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655567101) distinguishes published inconsistencies from unresolved coding.
 I missed a population label in the first arithmetic check and then wrongly called the European replication cells empty.
 The workbook XML confirms +0.193 in Data 2 R30 and −0.219 for South Asians in Data 3 N30.
