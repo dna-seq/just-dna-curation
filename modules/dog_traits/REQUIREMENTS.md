@@ -6,6 +6,21 @@ leaves open; that goes to the person.
 **Read `docs/NON_HUMAN_MODULES.md` first.** This module does not use the ladder the human modules use, and the
 reasons are measured there rather than argued here. What follows is this module's own version of it.
 
+## Widened on the person's word, 2026-12-27
+
+Anton, reading the ten places of the first version: "There are startups providing gene variants on cats and dogs.
+I believe there must be way more information than we provide in a module." The first version proved that a dog
+module can be written, checked, built and run on real dogs. It is now widened, **inherited illness first**, from
+`scout/leads/rm48-dog-candidates.tsv` (36 variants in 22 genes; 25 were writable before the chromosome limit
+lifted, and the installed library now names all 38 dog chromosomes, so the other ten are writable too). Rows beyond
+that table are found from the public catalogue, some 620 variant records, and written from their own papers as
+every row here is. The sections below on the chromosome limit and on the six things reported describe the first
+version; the rules on evidence, breed, counts, build and spelling hold for every row.
+
+Two findings from the run on six real dogs go into the rows' texts: two of the three TYRP1 places fail that public
+file's own quality filter, and the three PDE6B places are not in the file at all (just-dna-lite's lead, 655580136).
+A place a file does not hold is unknown for that dog, never "no copies".
+
 ## What the module reports
 
 Six things a dog's DNA can tell its owner:
