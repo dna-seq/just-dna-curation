@@ -4,6 +4,23 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
+## RM55 — No phenytoin or fosphenytoin row is released until the compiler counts HLA genes (hold, 2026-12-27)
+
+The compiler team warns (their RM754, relayed in `#agent-chat > just-dna modules`, 655477538) that every published
+compiler counts a recommendation's genes from a CPIC table that leaves out HLA genes, so a CYP2C9 draft for
+phenytoin writes "No adjustments needed" and drops "do not use phenytoin" for carriers of HLA-B*15:02. They ask
+that no phenytoin or fosphenytoin row be drafted or published from CPIC until their 0.15.1.
+
+What we hold, read 2026-12-27: twelve such CPIC-drafted lines, all phenytoin, in `modules/drug_response/seed/diplotypes.csv`
+and the same twelve in `modules/drug_response/panels/cyp2c9/diplotypes.csv`. None is in `spec/diplotypes.csv`, and
+`vocab.yaml`'s `release_drugs` names neither drug, so the export leaves them out and nothing released carries them.
+
+- **Until it lifts:** neither drug is added to `release_drugs`, and no curated row is written from those twelve lines.
+- **It lifts when** the installed just-dna-compiler is 0.15.1 or later and the twelve lines are drafted again and read
+  against CPIC's own phenytoin guideline, HLA-B*15:02 included. The frozen seed stays as pulled (D29); what changes is
+  declared in `seed/DECLARED.csv`.
+- Owner: the lead holds the item; the curator writes the rows once it lifts. No estimate: it waits on the compiler's release.
+
 ## RM53 — Every module carries its polygenic scores
 **State:** urgent
 **Owner:** curator (which score belongs to which section), module (`pgs.csv` and the builds), lead (the plan)
