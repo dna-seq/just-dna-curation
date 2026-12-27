@@ -33,6 +33,10 @@ groups:
     method: clinical-guideline
     category: "Thiopurine medicines: how much your body can take"
     source: "the CPIC guideline for thiopurine dosing by TPMT and NUDT15, 2018 update (pmid-30447069)"
+  opioid_cpic:
+    method: clinical-guideline
+    category: "Codeine, tramadol and hydrocodone: how your body switches them on"
+    source: "the CPIC guideline for CYP2D6, OPRM1 and COMT and opioid therapy, 2021 (pmid-33387367)"
 
 directions: [higher, lower, unknown]
 orientation: "the allele pair written as the panel's own diplotypes.csv writes it, which orders the two as text and
@@ -41,7 +45,7 @@ orientation: "the allele pair written as the panel's own diplotypes.csv writes i
 weight_scales:
   none:
     compute: none
-    groups: [clopidogrel_cpic, acid_blocker_cpic, citalopram_cpic, thiopurine_cpic]
+    groups: [clopidogrel_cpic, acid_blocker_cpic, citalopram_cpic, thiopurine_cpic, opioid_cpic]
 
 significance:
   significant: 5.0e-8
@@ -89,7 +93,7 @@ recommendation_strengths: [strong, moderate, optional, none]
 # 653155453). A curated row for a drug not named here is refused, so nothing is dropped in silence.
 # Each later gene adds one line here rather than a re-seed. REQUIREMENTS decision 1 sets the first
 # release at clopidogrel and CYP2C19 alone.
-release_drugs: [mercaptopurine, azathioprine, thioguanine, clopidogrel, omeprazole, lansoprazole, pantoprazole, dexlansoprazole, citalopram, escitalopram]
+release_drugs: [mercaptopurine, azathioprine, thioguanine, clopidogrel, omeprazole, lansoprazole, pantoprazole, dexlansoprazole, citalopram, escitalopram, codeine, tramadol, hydrocodone]
 
 heritability:
 heritability_unknown:
@@ -103,5 +107,8 @@ heritability_unknown:
     carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
     which is what a heritability figure measures."
   thiopurine_cpic: "a share for a population does not apply here. This section reads the two gene versions you
+    carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
+    which is what a heritability figure measures."
+  opioid_cpic: "a share for a population does not apply here. This section reads the two gene versions you
     carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
     which is what a heritability figure measures."

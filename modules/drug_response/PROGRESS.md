@@ -147,3 +147,21 @@ run here. The rows are checked but not exported.
   so it is ready for whatever row shape lands.
 - 2026-12-20: the format gap found and filed to the lead — the rows cannot be written until the row format can key on
   an allele pair.
+
+## CYP2D6: the three opioids are rows (2026-12-27)
+
+Codeine, tramadol and hydrocodone, 63 rows over the panel's 21 pairs, from CPIC's 2021 opioid guideline
+(corpus/pmid-33387367.md, 27 quotes, full text). Every strength matches the panel's own line; the plan went to the
+model-reviewer first (655475007). Scripts `curator-scripts/drugs2d6/opioid_notes.py`, `opioid_rows.py`.
+
+- **The panel cannot count the gene's copies**, so no ordinary result is an all-clear: the codeine and tramadol
+  texts for a normal result say that extra working copies are not seen, and that the guideline tells such people to
+  avoid the drug. Every text names the limit.
+- **The `*41` version's activity value differs between this guideline's examples and CPIC's later tables**; for every
+  pair the panel reads the phenotype is the same under either (asserted in `opioid_rows.py`), so rows state no score.
+- `check rows` fails on the README alone until the module seat adds the heritability line for the section
+  "Codeine, tramadol and hydrocodone: how your body switches them on".
+
+Next for this gene, each from its own guideline, all fetched as full text: tamoxifen (pmid-29385237), paroxetine and
+venlafaxine (pmid-37032427, in the corpus), nortriptyline and desipramine (pmid-27997040), atomoxetine
+(pmid-30801677), metoprolol (pmid-38951961).
