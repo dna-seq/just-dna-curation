@@ -1,5 +1,7 @@
 ## 2026-12-27
 
+- **big_five_personality_snps: its 4 X-chromosome spots** say for two equal letters what the file shows and what it means with two X
+  chromosomes and with one, and nothing after that counts two copies for the reader.
 - **gut_liver_teeth: the six hernia spots on the X chromosome** say for two equal letters what the file shows and what it means with
   two X chromosomes and with one; the UK guideline entry of rs6742078 carries no ancestry, which the guideline does not state.
 - **thrombophilia: the reviewer's four holds are fixed.** Its five X-chromosome spots say for two equal letters what the file shows and
