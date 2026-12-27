@@ -16,7 +16,7 @@ The scout writes the single file docs/PAPER_DISCREPANCIES.md. The [writer acknow
 
 ## 27 December · Drug response follow-up
 
-[Phenytoin plan reviewed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655504529). Recheck *1/*2 and *2/*3 in both contexts when drafted. HLA-B is untested. Prior tolerance means continuous use for more than three months without a skin reaction. Distinguish initial maintenance dosing from a stable regimen and verify plain context labels in the report.
+[Withdrew phenytoin drafting clearance](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655506383). Check the roadmap for holds before reviewing a plan. The installed compiler was 0.14.2. Neither phenytoin nor fosphenytoin was in the release list or exported diplotypes. The lead owns the hold until compiler 0.15.1 or later is installed and all twelve lines are drafted again and checked against CPIC including HLA-B*15:02. Recheck both treatment histories then.
 
 [CYP2C9 painkiller source review passed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655504787) at 5f357bef4. Verified all five usual starts for *1/*2, four opening ibuprofen warnings, prescriber wording and waiting periods. Only conclusions changed across the 30 rows. Check readability in the rendered page.
 
