@@ -2,7 +2,43 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
-## State (2026-12-27, 13:50 UTC)
+## State (2026-12-27, 15:50 UTC, before a reset)
+
+**Nothing of mine is half done in the repository; everything is pushed. Next: write the 30 CYP2C9 rows for the five
+anti-inflammatory medicines. The plan is approved; no row exists yet.**
+
+- **Read `modules/drug_response/PROGRESS.md`, block "CYP2C9 anti-inflammatory medicines: plan approved"** first: the
+  scope, the model-reviewer's rules for the texts (655501304) and what I owe it (examples spanning a poor result on
+  celecoxib and on ibuprofen or flurbiprofen, a score of 1 on meloxicam, and the piroxicam alternative; CPIC's
+  current record checked before export).
+- **Sources in the corpus:** `corpus/pmid-32189324.md`, 51 quotes, written by `curator-scripts/nsaid/notes.py`; its
+  keys are in `nsaid/q.json` (`t2|nm`, `t2|im15`, `t2|im1`, `t2|pm` for celecoxib, flurbiprofen and ibuprofen; `t3|...`
+  meloxicam; `t4|...` piroxicam; `t2|im15|other`, `t2|pm|other`; `def_nm`, `def_im`, `def_pm`; `values`, `phenotypes`,
+  `change22`, `star3`, `c2c8`, `ibu_c2c8`, `ev_pk`, `ev_weak`, `ev_scarce`, `assume`, `duration`, `otc`, `as15_exposure`,
+  `as15_meta`, `as15_noreduction`, `as1_meta`, `pm_meta`, `pm_wait`, `alternatives`, `not_equivalent`, `mel_halflife`,
+  `mel_as1_meta`, `mel_wait`, `pir_halflife`, `children`, `with_warfarin`, `with_warfarin_avoid`, `sparse`, `rare`,
+  `factors`, `avoid_anyway`). The database reading is q138 to q167 of `db-cpic-2026-12-27` (`nsaid/db6.py`); keys in
+  `drugs2d6/db_q.json` as `<drug>|<score>` (`ibuprofen|1.5`) and `pair|<drug>|CYP2C9`.
+- **Still to read from the database before the rows:** CPIC's function records for CYP2C9 `*1`, `*2` and `*3`
+  (`allele?genesymbol=eq.CYP2C9`), as a seventh reading, for `phenotype_call.cites` (keys `CYP2C9|allele|*1`).
+- **The rows script is not started.** Build it from `curator-scripts/met/rows.py` and `drugs2d6/common.py`; `row()`
+  there writes `gene: CYP2D6` and the CYP2D6 wording about copy counts, so CYP2C9 needs its own. Scores: `*1` 1, `*2`
+  0.5, `*3` 0. The seed's context is `general`, written as `any_use`. Files `rows/cyp2c9_<a>_<b>_<drug>.yaml`. The
+  `*1/*2` rows are `kept` with a reason naming the corrected advice (the grade and phenotype stand; the seed's text
+  is the advice of a score of 1). `vocab.yaml` needs a group for them (with its line under `weight_scales` and
+  `heritability_unknown`); the module seat then owes the README line and `release_drugs`.
+- **Done this session for the 0.3.0 rehearsal (the module seat's 655499439), 0fd2fd346, answered in 655500760:** the
+  two NUDT15 `*1` reference letters are in `panel_additions/fills/haplotypes.csv`, and CYP2D6 `*6` reads CA to C
+  instead of `<DEL:1>` (D35). I asked the module seat to reword one README sentence (what the report shows for
+  `*1/*3A` against `*3B/*3C` is not from my rows) and to move the NUDT15 bullet out of TPMT's list.
+- **Two things about `curate export` learnt by running it:** `--out DIR` still rewrites `heritability.csv` and
+  `quote_sources.csv` in the module folder (restore them after a trial), and a fill for a gene no released medicine
+  uses is refused, so the ten CYP2C9 letters wait in PROGRESS.md. It takes about five minutes: run it in the background.
+- **Fetched, not read:** phenytoin 2020 (pmid-32779747) and warfarin 2017 (pmid-28198005) are full text in the cache;
+  their predecessors (25099164, 21900891) arrived as abstracts only. All five titles were checked by a search.
+- The module seat edits `spec/README.md` and `spec/module_spec.yaml` in this clone: they show as modified and are not mine.
+
+## State (2026-12-27, 13:50 UTC; superseded by the block above)
 
 **Metoprolol is done, pushed and passed the model-reviewer's source review (655499386). Next is the plan for CYP2C9
 with VKORC1: facts gathered, no source read, nothing sent.**
