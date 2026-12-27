@@ -33,6 +33,11 @@ with VKORC1: facts gathered, no source read, nothing sent.**
   bleeding, time in range, time to a stable dose). REQUIREMENTS decision 2 gives the default for a variant-only
   panel: curated here only where a row says something production pharmgkb does not. CPIC's database: `api.cpicpgx.org/v1/recommendation_view?drugname=eq.<drug>`,
   `pair_view`; a new reading is appended as `met/db5.py` does (the note stands at q137).
+- **For the 0.3.0 rehearsal (the module seat's 655499439), done in 0fd2fd346, answered in 655500760:** the two
+  NUDT15 `*1` reference letters are in `panel_additions/fills/haplotypes.csv`, and CYP2D6 `*6` reads CA to C instead
+  of `<DEL:1>` (D35). The README's sentence on what the report shows for `*1/*3A` against `*3B/*3C` is not from my
+  rows; the module seat is asked to reword it. `curate export --out DIR` still rewrites `heritability.csv` and
+  `quote_sources.csv` in the module folder: restore them after a trial export.
 - `check rows drug_response` and `curate index` each take over a minute now: run them in the background.
 - `holds1226/lib.py`'s `note()` writes `title_checked: 2026-12-26` into a new note: correct the date after it runs.
 
