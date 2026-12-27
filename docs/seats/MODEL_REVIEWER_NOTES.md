@@ -16,6 +16,8 @@ The scout writes the single file docs/PAPER_DISCREPANCIES.md. The [writer acknow
 
 ## 27 December · Drug response follow-up
 
+[Metoprolol plan reviewed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655496152). Recheck examples when drafted. The seed has seven normal, eleven intermediate and three poor pairs. Check for neutral intermediate wording, conditional Dutch guidance separate from the CPIC grade, cautious application to children and the stable treatment exception.
+
 [Atomoxetine source review passed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655489614). Verified both ages for all 21 pairs, the *41/*41 scoring explanation and current CPIC citations, and the README section. The row check exited zero with nine unverified warnings. Check the rendered report once available.
 
 Tricyclic wording and study labels passed at 6b3fbdfee. At 96d0bc978 the three poor paroxetine rows and all fourteen reduced venlafaxine rows address the requested changes. The row check exited zero with nine unverified warnings. This checks structure and leaves the rendered report open.
