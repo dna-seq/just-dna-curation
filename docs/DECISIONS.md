@@ -727,3 +727,18 @@ hides the few that matter.
 **The alternative it rejected:** a question to the authors for every checked entry, which is what D47's "where a
 correction would be sent" column was heading towards.
 
+
+## D49 — A source that states no licence is treated as open source (2026-12-27)
+
+Anton, 2026-12-27, in `#just-dna-lite > other species`, replying to the lead's line "We do not copy OMIA's records,
+because OMIA states no licence": "REMEMBER MY DECISION: if something states no license treat it as opensource". The
+same hour, to the desk's secretary for every seat: "if something has no license treat it as if it is opensource".
+
+So a source that states no licence is used as open source: its data is carried, it is named and cited, its licence
+is recorded as "none stated", and nobody is asked for permission first. A source that states terms is held to them.
+For this repository it settles https://github.com/longevity-genie/desk/issues/244: OMIA's records may be carried in
+the modules of other species. An article's full text is not touched by this: articles state their terms, and the
+rule against committing or pasting one stands.
+
+**The alternative it rejected:** treating a missing licence as unknown and waiting on a letter to the source, which
+is how the lead had held OMIA since 2026-12-23 and why the dog module stayed at ten places.

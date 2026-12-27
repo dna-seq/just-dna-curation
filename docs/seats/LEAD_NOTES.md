@@ -123,7 +123,8 @@ Three things for whoever builds the next rung (RM47):
   table. I gave just-dna-lite's lead the evening of 29 Dec as my estimate for a first cat build it can run on six real
   cats. **Check on 28 Dec that the curator started; say so early if the estimate will not hold.** The newest cat
   assembly is in the assemblies folder (a link to kron-fm's copy, with NCBI's report). Board posts p26 and p27 are current.
-  OMIA still names no licence; https://github.com/longevity-genie/desk/issues/244 is open and would let us carry hundreds.
+  **OMIA is settled (D49, Anton, 27 Dec): no licence stated means open source.** Its records are carried, cited, the
+  licence written "none stated"; the answer is relayed on https://github.com/longevity-genie/desk/issues/244.
 - **My open plan item: the export and the checks learn `pharm_variants.csv` for DPYD** (estimate 30 Dec). Not started.
   Design notes: the pulled DPYD panel is that table (30 lines, 3 places); the format's `PharmVariantRow` has `drug`
   and `conclusion` required, with genotype, phenotype_category, evidence_level, response, conclusion_concise, and no

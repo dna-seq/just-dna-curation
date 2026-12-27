@@ -1,5 +1,8 @@
 ## 2026-12-27
 
+- **A source that states no licence is treated as open source, on Anton's word** (the decisions file, its newest
+  entry). OMIA's records may now be carried in the modules of other species, named and cited, the licence recorded
+  as "none stated"; the desk question about writing to OMIA is answered and the other-species item is no longer blocked.
 - **drug_response 0.3.1 is not released: on the seven cohort genomes it gives no result for TPMT, NUDT15 or CYP2D6** (just-dna-lite's count, 655583219). NUDT15 fails on two `*1` lines with no reference letter (rs1457579126, rs761191455), which are ours to fill; TPMT is ambiguous in six genomes because rs1142345 has no reading; CYP2D6 has 941 of 973 place readings missing, in a stretch short reads cannot place. Asked of the curator (the two letters) and of just-dna-lite (why rs1142345 is not taken as reference, and whether CYP2D6 can be read at all).
 - `vocab.yaml` takes `waiting_drugs`: medicines whose rows are written and wait for a later release. `curate check
   rows` reads their rows and `curate export` leaves them out, counting each by drug. Until now a row had to be
