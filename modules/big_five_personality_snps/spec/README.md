@@ -1,4 +1,4 @@
-# Big Five Personality SNPs, version 3.2.19
+# Big Five Personality SNPs, version 3.2.20
 
 Common DNA variants associated with the five broad personality traits (extraversion, agreeableness,
 conscientiousness, neuroticism, openness to experience). Each row says whether a person's version of a spot was
@@ -74,13 +74,14 @@ a score on a questionnaire is something that everyone has.
 |---|---|---|---|
 | Loneliness | about 3 in 100 adults under 60 in northern Europe and 8 to 10 in eastern Europe; from age 60 about 5 and 21 | national surveys in Europe, one question on loneliness | PMID 35140066 |
 
-## What changed in 3.2.19
+## What changed in 3.2.20
 
-- **Four results at spots on the X chromosome now say what they mean for men.** Men carry one X chromosome, so they have one copy there, where the
-  texts said two. The spots are rs151765, rs5937809, rs5985963 and rs6633421.
+- **Four results at spots on the X chromosome no longer count copies wrongly for men.** Two equal letters in a person's file mean two copies with two X chromosomes and one copy with
+  one X, as most men have. Earlier versions told everyone "two copies". The spots are
+  rs151765, rs5937809, rs5985963 and rs6633421.
 - No spot, figure or direction of a result changed.
 
-Version 3.2.18 was a test build and was never released.
+Versions 3.2.18 and 3.2.19 were test builds and were never released.
 
 ## What changed in 3.2.18
 
