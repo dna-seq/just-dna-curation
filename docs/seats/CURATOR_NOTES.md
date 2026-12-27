@@ -35,6 +35,9 @@ waits on me.**
   `## Reading YYYY-MM-DD, <depth>, <module>`, and the note's `depth` line follows its deepest reading.
 - **DPYD waits on the lead** (the module seat, 655573963): the export does not know the `pharm_variants` table; the
   lead chooses between teaching it that table and a plain variants table. No DPYD row before that.
+- **Kit v0.8.25:** the watchdog named me this clone's pin mover. `move-to-tag.py --take v0.8.25` ran and held the
+  move for the daily Claude batch, due 2026-12-28 20:12 CET; the watchdog says when, and the same command of the
+  newest release then takes it. The Codex plugin moved to v0.8.25 at once.
 - Phenytoin stays held (the roadmap's first item). The older blocks below still give the scripts and the facts.
 
 ## State (2026-12-27, 20:45 UTC, before a reset; superseded by the block above)
