@@ -95,6 +95,18 @@ Three things for whoever builds the next rung (RM47):
 
 ## Where it stands, 2026-12-27 16:20 CET by the machine's clock — start here (the sections below are older)
 
+**Added 2026-12-27 at 21:10 CET by the machine's clock.**
+- **The intelligence score check is done and told to Anton** (655566621): we could not tell; `docs/SCORES_RESULT.md`. The
+  read is made (`read.started` exists) and is never run again. just-dna-lite's lead has the files' place (655563471).
+  Every older bullet below about the filling and the promise for 28 Dec is finished.
+- **`waiting_drugs`** is in `vocab.yaml`, `check rows` and the export: rows of a waiting medicine are checked and left
+  out of the export, counted. drug_response lists seven; the curator moves a medicine to `release_drugs` at its release.
+- **The test registry is on format 0.15 and refuses our 0.14 client; production stays on 0.14.2 until just-dna-lite
+  0.3.28 is out or 5 January** (the desk's secretary, 655567636). Decided: main keeps the 0.14 pins until production
+  moves or Medicines 0.3.1 is in production, whichever is first; then the pins and the plugin pin move to 0.15. Not
+  done yet: the move prepared in a worktree with the suite run on 0.15. Rehearsals wait, the dog module's build too.
+- Springer: a home machine got 503 as well (655548514), so it is not our address alone; next read is an ordinary browser.
+
 **Added 2026-12-27 at 15:50 CET by the machine's clock (the heading above carries the earlier, faster clock; Anton away about two hours).**
 - The colour models are written as model terms, `modules/skin_looks/colour_model/model_terms.csv` (8726a6bed), outside
   `spec/` on purpose. Left of that item: the legal reading before a version returns a colour class, then the module
