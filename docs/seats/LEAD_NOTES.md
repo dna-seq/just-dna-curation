@@ -93,34 +93,40 @@ Three things for whoever builds the next rung (RM47):
 - **The ladder's rungs are now: Europe PMC's archive, the publisher's own host, the browser, a person.** The
   browser rung is still there and still needed for a publisher whose files are not numbered on a static host.
 
-## Where it stands, 2026-12-27 15:30 CET — start here (the sections below are older)
+## Where it stands, 2026-12-27 16:10 CET — start here (the sections below are older)
 
-- **Branch `lead/checks`, worktree `.worktrees/lead-checks`, is the day's work and may not be on main yet.** Its suite
-  is array job 7052731 (`suite-7052731-*.out` in the suite's run folder, 20 parts, slow because other users hold the
-  account's cores). When every part passes: `git fetch`, rebase on `origin/main`, `git push origin HEAD:main`. Then
-  tell the module seat under 655194320 and 655337565, and the curator under 655478662, with the commit. It holds:
-  1. `check alleles` and `check indels` read `rows_genome_build` from the vocabulary first (`rows_build()` in
-     `alleles.py`). Next: the curator adds the vocabulary line to dog_traits, the module seat switches the spec.
-  2. A genotype's `actionability` and `conclusion_concise` go to its variant line; a seed header without
-     `conclusion_concise` gains it at its end. `docs/FORMATS.md` says how to mark a genotype.
-  3. `check panel`: a declared gap that the panel also defines fails. **The declaration file itself existed already**
-     (`panel_additions/UNDEFINABLE.csv`, from the statin work), which I had not checked before promising to write it;
-     the curator is told and declares NUDT15 `*2` there.
-  4. Five export tests that had failed on main since 26 Dec (rows named by position, a dropped row) are corrected.
-  5. The plan: the phenytoin hold (new item), the colour model item rewritten to what is left, D47.
-  6. The score check's rules, script and tests (below).
-- **Done on the same branch for the curator (655481422):** `check alleles` reads an insertion as it reads a deletion
-  (`_repeated_sequences` in `alleles.py`), which clears five frozen `*1` lines of CYP2D6. Tell the curator and the
-  module seat with the commit once it is on main: Drug response 0.3.0 waited on it.
-- **Seven export and diplotype tests had been failing on main since 26 Dec**, each outgrown by real rows (rows named
-  by position, a dropped row, rows of new genes, an added row that no longer sorts last). All corrected on the branch.
-  The lesson: tests on the repository's real rows break when the rows grow, and nobody ran the suite for a day.
+- **The day's branch is on main** (ee206a934, pushed 16:00 CET; told in `#just-dna-curation > drug_response`,
+  655487976): the assembly a row stands on in `check alleles` and `check indels`, `actionability` and
+  `conclusion_concise` from a genotype to its variant line, the declared-and-defined guard in `check panel`, the
+  insertion reading in `check alleles`, D47, the plugin pin at v0.48.64, the score check's rules and script. The
+  worktree `.worktrees/lead-checks` (branch `lead/checks`) equals main and has its own `.venv`; `.worktrees/lead-ins`
+  is merged and can go (`git worktree remove`, `git branch -d lead/ins`).
+- **First thing: four tests still fail on main, and I told both seats I am on them next.** Suite 7052731, all other
+  569 pass. Each runs on the real rows and the rows outgrew it; none is a fault in a row or in the export:
+  1. `tests/test_diplotype_rows.py::test_a_release_writes_only_its_drugs_and_their_genes`: the test sets
+     `release_drugs` to clopidogrel alone, and `check rows` now refuses the rows of every other drug
+     ("citalopram is not in vocab.yaml release_drugs"). The fixture must drop or mark the rows of other drugs.
+  2. `tests/test_export.py::test_a_seed_text_fix_rewrites_the_kept_seed_lines_only` (line 566): a kept seed line's
+     conclusion no longer opens with the text the test replaces ("Well established..." against "REPLACED eff...").
+  3. `tests/test_export.py::test_seed_values_write_each_kept_seed_line_headline_and_sentence_from_its_own_effect`
+     (line 639): a kept line's sentence opens " About 55 in 100 people..." where the test expects " In the study,
+     each copy of TA went with ".
+  4. `tests/test_export.py::test_study_cells_carry_the_note_and_its_quote` (line 286): rs5742904 has four study
+     lines and three distinct pmids, so a map keyed by pmid loses one.
+  Seven of the same kind were corrected today. Run a single test on the login node with
+  `nice -n 15 timeout 110 uv run pytest FILE::TEST -q --tb=short` from the worktree; the whole suite goes as a batch
+  array (`lead-checks.sbatch` in the suite's run folder, `--array=0-19`, 2 cores each, `--nice=50`), and other users
+  hold most of the account's cores, so it takes about forty minutes. **Count failures with `grep -h '^FAILED'`**, never
+  by counting lines that say "passed in": "1 failed, 30 passed in" matches that too, and I misread 19 passes from it.
+  The lesson to write into CLAUDE.md with the fix: tests on the repository's real rows break when the rows grow, and
+  nobody ran the suite for a day; ask the curator and the module seat to run the suite, or have a nightly run.
 - **The intelligence score check, promised for 28 Dec.** Rules: `docs/SCORES_VALIDATION.md`, amended once before
   anything was summed. Script: `scripts/score_check/read.py` (steps `people`, `coverage`, `read`), its tests beside it
   (`uv run --no-project --python 3.13 --with numpy --with pytest pytest scripts/score_check/test_read.py`). Run folder:
   `score-check` beside `colour-model`. **Running:** the filling, array job 7052650 (22 chromosomes, 4 cores each,
-  about 12 job-hours in all, behind the core limit), and the components, job 7052652 (writes
-  `ancestry/components.npz` into the colour run). Counted already, with no genotype read: 175 European people with a
+  about 12 job-hours in all, behind the core limit; one chromosome was running at 16:05 CET), and the components,
+  job 7052652, which completed (read its `.out` in the run folder and check that `ancestry/components.npz` holds about
+  1,700 people before trusting it). Counted already, with no genotype read: 175 European people with a
   schooling class, 70 with a typed IQ, 744 with a height. **Then:** `read.py ... coverage` (no answer is read; each
   score must reach one half of its lines), then `read.py ... read` **once** as a batch job (it writes
   `read.started` and refuses a second run), then `docs/SCORES_RESULT.md` from `result.md`, the roadmap item closed,
