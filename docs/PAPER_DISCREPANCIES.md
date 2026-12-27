@@ -11,9 +11,9 @@ the just-dna-seq paper (Anton, 2026-12-27; D47).
 | Papers | 22 |
 | Entries | 32 |
 | Checked a second time against the paper | 19 |
-| Candidates, waiting for that second check or for the authors' explanation | 11 |
-| Withdrawn, no mistake shown | 2 |
-| Change a result: checked, and candidates | 6, and 9 |
+| Candidates, waiting for that second check or for the authors' explanation | 10 |
+| Withdrawn, no mistake shown | 3 |
+| Change a result: checked, and candidates | 6, and 8 |
 | Sent | 0 |
 | Confirmed by the authors | 0 |
 
@@ -65,9 +65,9 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 | 29 | [Rayat 2022](https://pubmed.ncbi.nlm.nih.gov/35768776/) | The two versions of rs17465637 may be swapped | would change a result | candidate |
 | 30 | [Hill 2020](https://pubmed.ncbi.nlm.nih.gov/30867560/) | The two letter columns may be exchanged | would change a result | candidate |
 | 31 | [Epilepsy consortium (ILAE) 2023](https://pubmed.ncbi.nlm.nih.gov/37653029/) | The printed frequency of one epilepsy variant is far from reference data | would change a result | candidate |
-| 32 | [Aragam 2022](https://pubmed.ncbi.nlm.nih.gov/36474045/) | A heart disease variant is common in the study and almost absent in sequenced genomes | would change a result | candidate |
 | 19 | [Riesmeijer 2024](https://pubmed.ncbi.nlm.nih.gov/38172110/) | Two variants carry a letter from the opposite strand | minor | withdrawn |
 | 25 | [Patel 2022](https://pubmed.ncbi.nlm.nih.gov/36043126/) | The number of patients may be counted two ways | minor | withdrawn |
+| 32 | [Aragam 2022](https://pubmed.ncbi.nlm.nih.gov/36474045/) | Reference panels disagree on how common one heart disease variant is | minor | withdrawn |
 
 ## Where each would be sent
 
@@ -448,18 +448,6 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Second check:** the model-reviewer, 2026-12-27, confirms what is printed; the explanation is open
 - **State:** candidate
 
-### 32. A heart disease variant is common in the study and almost absent in sequenced genomes
-
-- **Paper:** Aragam 2022, Nature Genetics, PMID 36474045, DOI 10.1038/s41588-022-01233-6
-- **Where:** Supplementary Table 10, rs527052, 10:44740010 A/G
-- **Printed:** A at 90.2 %, so G at 9.8 %
-- **Probably should say:** Unknown. The measured change may be another one close by.
-- **How we know:** gnomAD has G on 0.05 % of European chromosomes and on 0.7 % at most in the groups we looked at. The place lies in a stretch of repeated letters, where changes are easily confused.
-- **Our results it touches:** rs527052 in Coronary, a row we dropped because of this
-- **Class:** would change a result
-- **Second check:** found by the curator, repeated by the scout, 2026-12-27; waits for the model-reviewer
-- **State:** candidate
-
 ## Withdrawn: looked at, and no mistake shown
 
 ### 19. Two variants carry a letter from the opposite strand
@@ -484,4 +472,16 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Our results it touches:** 5 rows in Bones, joints and pain
 - **Class:** minor
 - **Second check:** the model-reviewer, 2026-12-27: the two counts may rest on different exclusions, so no mistake is shown
+- **State:** withdrawn
+
+### 32. Reference panels disagree on how common one heart disease variant is
+
+- **Paper:** Aragam 2022, Nature Genetics, PMID 36474045, DOI 10.1038/s41588-022-01233-6
+- **Where:** Supplementary Table 10, rs527052, 10:44740010 A/G
+- **Printed:** A at 90.2 %, so G at 9.8 %
+- **Probably should say:** Nothing to correct in the paper.
+- **How we know:** TOPMed, which also sequences whole genomes, has G at 10.5 %, close to the paper. gnomAD has it at 0.1 %. So the panels disagree with each other, and the paper is not shown to be wrong. The place lies in a stretch of repeated letters.
+- **Our results it touches:** rs527052 in Coronary, a row we dropped because of the gnomAD figure
+- **Class:** minor
+- **Second check:** the model-reviewer, 2026-12-27: the paper agrees with one panel, so no mistake is shown
 - **State:** withdrawn
