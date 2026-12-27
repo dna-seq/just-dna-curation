@@ -1,4 +1,4 @@
-# Gut, liver and teeth (version 0.3.13)
+# Gut, liver and teeth (version 0.3.14)
 
 This module reads places in your DNA linked to fifteen traits of the gut, the gullet, the liver and the teeth: common
 complaints such as haemorrhoids and gallstones, measures such as liver fat, and a few conditions a doctor treats.
@@ -170,7 +170,7 @@ Where a share from common DNA spots is known, it is low: most of the differences
 other than these spots. Most family and twin figures are higher because they count all inherited influences. For eosinophilic oesophagitis the twin figure is lower: it comes from only 63 twins and triplets. Bilirubin is
 the exception: much of its inherited part sits at the one gene this module reads.
 
-## What changed in 0.3.13
+## What changed in 0.3.14
 
 - **One statement was out of date and is corrected.** At rs1799945 (H63D), earlier versions said that this HFE version helps to cause inherited iron overload.
   The European liver guideline of 2022 no longer counts it as a cause on its own.
@@ -179,7 +179,12 @@ the exception: much of its inherited part sits at the one gene this module reads
   - rs28929474 (the Z version of alpha-1 antitrypsin): what one copy and two copies mean, and that relatives can be offered a test once a test confirms the version.
   - rs6742078 (UGT1A1): a proper gene test should be offered before the cancer medicine irinotecan, and this marker cannot take its place.
   - rs738408 (PNPLA3): the European guideline does not yet use this gene to decide anyone's care.
+- **Six hernia results at spots on the X chromosome no longer count copies wrongly for men.** Two equal letters in a person's file mean two copies with two X chromosomes and one copy with
+  one X, as most men have. Earlier versions told everyone "two copies". The spots are
+  rs35318931, rs56976399, rs5905042, rs5934505, rs6608476 and rs7890102.
 - No spot, figure or direction of a result changed.
+
+Version 0.3.13 was a test build and was never released.
 
 ## What changed in 0.3.12
 
