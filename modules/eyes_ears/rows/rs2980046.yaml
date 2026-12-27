@@ -32,9 +32,9 @@ genotypes:
   state: neutral
   phenotype: "Corneal cushioning: G/G (+0.0707 mmHg/copy)"
   conclusion: >-
-    This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that
-    one copy. At this spot near the BGN gene you carry two copies of the G version. The cornea is the clear front
-    of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis,
+    At this spot near the BGN gene your file shows G and G. This spot is on the X chromosome: with two X
+    chromosomes that is two copies of G; with one X, as most men have, it is one copy. The cornea is the clear
+    front of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis,
     called cushioning above, is how much of that energy it soaks up. In UK Biobank each copy of the G version went
     with +0.0707 millimetres of mercury (mmHg) of corneal hysteresis — the same unit as an eye pressure; in this
     study these readings averaged about 11. It was not among the spots re-tested in the other two groups of
@@ -64,9 +64,9 @@ genotypes:
   state: neutral
   phenotype: 'Corneal cushioning: 0 G copies'
   conclusion: >-
-    This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that
-    one copy. At this spot near the BGN gene you carry two copies of the A version. The cornea is the clear front
-    of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis,
+    At this spot near the BGN gene your file shows A and A. This spot is on the X chromosome: with two X
+    chromosomes that is two copies of A; with one X, as most men have, it is one copy. The cornea is the clear
+    front of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis,
     called cushioning above, is how much of that energy it soaks up. In UK Biobank each copy of the G version went
     with +0.0707 millimetres of mercury (mmHg) of corneal hysteresis — the same unit as an eye pressure; in this
     study these readings averaged about 11. It was not among the spots re-tested in the other two groups of

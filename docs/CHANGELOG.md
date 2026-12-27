@@ -1,5 +1,7 @@
 ## 2026-12-27
 
+- **eyes_ears: its 5 X-chromosome spots** say for two equal letters what the file shows and what it means with two X
+  chromosomes and with one, and nothing after that counts two copies for the reader.
 - **big_five_personality_snps: its 4 X-chromosome spots** say for two equal letters what the file shows and what it means with two X
   chromosomes and with one, and nothing after that counts two copies for the reader.
 - **gut_liver_teeth: the six hernia spots on the X chromosome** say for two equal letters what the file shows and what it means with
