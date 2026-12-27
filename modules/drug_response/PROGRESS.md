@@ -165,3 +165,20 @@ model-reviewer first (655475007). Scripts `curator-scripts/drugs2d6/opioid_notes
 Next for this gene, each from its own guideline, all fetched as full text: tamoxifen (pmid-29385237), paroxetine and
 venlafaxine (pmid-37032427, in the corpus), nortriptyline and desipramine (pmid-27997040), atomoxetine
 (pmid-30801677), metoprolol (pmid-38951961).
+
+## CYP2D6: tamoxifen, and the reviewer's wording for every CYP2D6 text (2026-12-27)
+
+- **Tamoxifen is 21 rows**, from CPIC's 2018 guideline (corpus/pmid-29385237.md, 14 quotes) and CPIC's database read the
+  same day (corpus/db-cpic-2026-12-27.md). Scripts `curator-scripts/drugs2d6/tam_notes.py`, `tam_rows.py`, `cpic_db.py`,
+  `common.py`.
+- **Four of the panel's tamoxifen lines carry the wrong grade, and four of its nortriptyline lines do too.** CPIC keys
+  these two drugs on the activity score, not on the phenotype's name: at a score of 1.0 (`*1/*4`, `*1/*6`, `*2/*4`,
+  `*2/*6`) the grade is optional in the paper's Table 2 and in CPIC's database, and the frozen seed says moderate. The
+  rows follow the guideline; the tier is A under either grade. The other eight CYP2D6 drugs of the panel were compared
+  line by line with CPIC's database and agree. Told to the lead and the module seat for the upstream drafter.
+- **The model-reviewer's wording (655476269) is in all 84 CYP2D6 rows**: the text says what the markers match or fit,
+  then that the test cannot count copies or see all rearranged versions and needs confirming, before any dose language;
+  a pair of two identical versions is read conditionally; no text says that a missing copy means less enzyme. An
+  ordinary result's headline says "copies not counted".
+- `check rows` fails on the README alone until the module seat adds the heritability line for "Tamoxifen: how well your
+  body switches it on".

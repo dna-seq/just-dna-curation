@@ -29,20 +29,21 @@ contexts:
 - clinical_context: any_use
   recommendation_strength: strong
   state: neutral
-  phenotype: Codeine expected to work as usual
+  phenotype: Codeine likely usual, copies not counted
   conclusion: >-
     Codeine is a painkiller and cough medicine that does little by itself: the enzyme the gene CYP2D6 makes turns part
-    of it into morphine, and the morphine does the work. Both your copies of the gene carry a version (*2) that works
-    as the common one does. The guideline counts this pair as a normal metabolizer, so your body is expected to make
-    the usual amount of morphine from codeine. The 2021 CPIC guideline advises the usual dose of codeine for your age
-    or weight, as its label gives it. It calls this advice strong, the highest of its three grades. This is not an
-    all-clear. This test reads single letters of the gene and cannot count its copies. Some people carry extra working
-    copies and make morphine from codeine too fast; severe and life-threatening reactions to standard doses have been
-    reported in them, and the guideline advises them to avoid codeine. Nothing here shows whether you are one of them.
-    A missing copy, which this test cannot see either, would mean less working enzyme than stated here. Some other
-    medicines block this enzyme strongly; while a person takes one of those, the guideline counts them as a poor
-    metabolizer whatever their genes say. Any change to what you take is your prescriber's to make; nothing here is a
-    reason to change or stop a medicine on your own.
+    of it into morphine, and the morphine does the work. The markers in your file match a version (*2) that works as
+    the common one does. This test cannot tell how many copies of the gene you have, nor detect all rearranged
+    versions of it. So this reading should be confirmed by a test that counts the gene's copies before anyone acts on
+    it. That matters here: some people carry extra working copies and make morphine from codeine too fast; severe and
+    life-threatening reactions to standard doses have been reported in them, and the guideline advises them to avoid
+    codeine. Nothing in this result shows whether you are one of them. If you carry two copies of that version, one
+    from each parent, the guideline counts the pair as a normal metabolizer, so your body is expected to make the
+    usual amount of morphine from codeine. The 2021 CPIC guideline advises the usual dose of codeine for your age or
+    weight, as its label gives it. It calls this advice strong, the highest of its three grades. Some other medicines
+    block this enzyme strongly; while a person takes one of those, the guideline counts them as a poor metabolizer
+    whatever their genes say. Any change to what you take is your prescriber's to make; nothing here is a reason to
+    change or stop a medicine on your own.
 studies:
 - note: pmid-33387367
   quote: q17

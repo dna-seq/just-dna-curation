@@ -1,0 +1,116 @@
+diplotype:
+  gene: CYP2D6
+  haplotype_a: '*2'
+  haplotype_b: '*6'
+gene: CYP2D6
+drug: tamoxifen
+group: tamoxifen_cpic
+verdict: kept
+verdict_reason: >-
+  CPIC's 2018 tamoxifen guideline grades its advice optional for this pair's activity score (pmid-29385237#q10), and
+  CPIC's database, which keys the advice on the score under today's values, gives the same grade
+  (db-cpic-2026-12-27#q11). The panel's own diplotypes.csv line says moderate: it keys the advice on the phenotype's
+  name, and the guideline grades a score of 1.0 without a *10 version lower, because that advice is carried over from
+  studies of people with *10 (pmid-29385237#q14). The row follows the guideline and the database; the tier is the same
+  under either grade. The phenotype follows the current scoring (pmid-33387367#q14). The panel cannot count the gene's
+  copies, which the guideline says a test should include (pmid-29385237#q6). Compared against production
+  just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it names no CYP2D6 row at all, so this answer
+  repeats nothing in production.
+tier:
+  value: A
+  cites:
+  - pmid-29385237#q10
+  - db-cpic-2026-12-27#q11
+flags:
+- token: limited_panel
+  cites:
+  - pmid-29385237#q6
+phenotype_call:
+  phenotype: Intermediate Metabolizer
+  cites:
+  - pmid-33387367#q14
+  - db-cpic-2026-12-27#q2
+  - db-cpic-2026-12-27#q4
+contexts:
+- clinical_context: any_use
+  recommendation_strength: optional
+  state: risk
+  phenotype: Tamoxifen may work less well
+  conclusion: >-
+    Tamoxifen is a medicine for breast cancers that grow in response to the hormone oestrogen. Much of its effect
+    comes from stronger forms of it, endoxifen above all, which the enzyme the gene CYP2D6 makes produces from it. The
+    markers in your file fit these two versions: a version (*2) that works as the common one does, and a version (*6)
+    that makes no working enzyme. This test cannot count gene copies or detect all rearranged versions of the gene. So
+    this reading should be confirmed by a test that counts the gene's copies before anyone acts on it. The guideline
+    counts this pair as an intermediate metabolizer: the enzyme does less work than usual. So your body is expected to
+    make less endoxifen, and in some studies women with such results had a higher chance of the cancer returning on
+    tamoxifen. The 2018 CPIC guideline suggests the prescriber consider another hormone treatment instead: an
+    aromatase inhibitor, a medicine that lowers oestrogen, for women after the menopause, or an aromatase inhibitor
+    together with treatment that switches off the ovaries for women before it. It notes that these treatments do
+    better than tamoxifen whatever the genes say. If an aromatase inhibitor cannot be used, it suggests considering a
+    higher approved dose of tamoxifen. It also advises avoiding other medicines that block this enzyme, weak ones
+    included. It calls this advice optional, the lowest of its three grades, because for a pair like yours, one
+    working copy beside one that makes no enzyme, it is carried over from studies of people with other versions. Any
+    change to what you take is your prescriber's to make; nothing here is a reason to change or stop a medicine on
+    your own.
+studies:
+- note: pmid-29385237
+  quote: q10
+  role: anchor
+  population: >-
+    Women given tamoxifen for breast cancer in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 2, 2018"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for tamoxifen, as it stood in 2018
+  curator: claude-fable-5-2
+- note: pmid-33387367
+  quote: q14
+  role: other
+  population: >-
+    People whose pair of CYP2D6 versions gives this activity score
+  study_design: clinical_guideline
+  analysis_note: "CPIC's assignment of a phenotype to each activity score, Table 1 of its 2021 opioid guideline"
+  statistical_test: >-
+    The guideline body's current assignment of a phenotype to an activity score
+  curator: claude-fable-5-2
+- note: pmid-29385237
+  quote: q6
+  role: other
+  population: >-
+    People tested for CYP2D6 versions
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on rare versions and copy number in a test, 2018"
+  statistical_test: >-
+    The prescribing guideline's statement of what a genetic test of this gene should include, 2018
+  curator: claude-fable-5-2
+- note: pmid-29385237
+  quote: q2
+  role: other
+  population: >-
+    Women given tamoxifen after surgery for early breast cancer
+  study_design: clinical_guideline
+  analysis_note: "CPIC's summary: the link with the cancer returning is seen in some studies, 2018"
+  statistical_test: >-
+    The prescribing guideline's summary of the evidence, 2018
+  curator: claude-fable-5-2
+- note: pmid-29385237
+  quote: q3
+  role: other
+  population: >-
+    Women with a reduced or poor CYP2D6 result offered another hormone treatment
+  study_design: clinical_guideline
+  analysis_note: "CPIC's reason for counting a switch as low risk, 2018"
+  statistical_test: >-
+    The prescribing guideline's reasoning for its advice, 2018
+  curator: claude-fable-5-2
+- note: pmid-29385237
+  quote: q14
+  role: other
+  population: >-
+    People with an activity score of 1.0, with and without a *10 version
+  study_design: clinical_guideline
+  analysis_note: "CPIC's footnote on why the grade differs at this score, Table 2, 2018"
+  statistical_test: >-
+    The prescribing guideline's reasoning for its grade at this score, 2018
+  curator: claude-fable-5-2

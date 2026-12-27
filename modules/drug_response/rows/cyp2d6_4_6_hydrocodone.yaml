@@ -29,19 +29,19 @@ contexts:
 - clinical_context: any_use
   recommendation_strength: optional
   state: risk
-  phenotype: Less of hydrocodone's stronger form
+  phenotype: Hydrocodone pain relief effect uncertain
   conclusion: >-
     Hydrocodone is an opioid painkiller. The enzyme the gene CYP2D6 makes turns a small part of it into a stronger
-    form, hydromorphone. One of your two copies of the gene carries a version (*4) that makes no working enzyme; the
-    other carries a version (*6) that makes no working enzyme. The guideline counts this pair as a poor metabolizer:
-    neither copy makes working enzyme. Your body then makes less hydromorphone, but the guideline found too little
-    evidence to say whether that means less pain relief or different side effects. The 2021 CPIC guideline advises the
-    usual dose of hydrocodone for your age or weight, as its label gives it. If it does not relieve the pain and an
-    opioid is needed, it suggests the prescriber consider one other than codeine or tramadol, which rely on the same
-    enzyme. Whether a higher dose of hydrocodone would help instead is not known. It calls this advice optional, the
-    lowest of its three grades. This test reads single letters of the gene and can tell apart six versions of it;
-    others exist that it cannot see, and it cannot count the gene's copies. Any change to what you take is your
-    prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+    form, hydromorphone. The markers in your file fit these two versions: a version (*4) that makes no working enzyme,
+    and a version (*6) that makes no working enzyme. This test cannot count gene copies or detect all rearranged
+    versions of the gene. So this reading should be confirmed by a test that counts the gene's copies before anyone
+    acts on it. The guideline counts this pair as a poor metabolizer: neither copy makes working enzyme. Your body
+    then makes less hydromorphone, but the guideline found too little evidence to say whether that means less pain
+    relief or different side effects. The 2021 CPIC guideline advises the usual dose of hydrocodone for your age or
+    weight, as its label gives it. If it does not relieve the pain and an opioid is needed, it suggests the prescriber
+    consider one other than codeine or tramadol, which rely on the same enzyme. Whether a higher dose of hydrocodone
+    would help instead is not known. It calls this advice optional, the lowest of its three grades. Any change to what
+    you take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-33387367
   quote: q27

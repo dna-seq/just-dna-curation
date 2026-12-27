@@ -32,18 +32,17 @@ contexts:
   phenotype: Codeine may relieve pain less
   conclusion: >-
     Codeine is a painkiller and cough medicine that does little by itself: the enzyme the gene CYP2D6 makes turns part
-    of it into morphine, and the morphine does the work. One of your two copies of the gene carries a version (*10)
-    that works less well than the common one; the other carries a version (*41) that works less well than the common
-    one. The guideline counts this pair as an intermediate metabolizer: the enzyme does less work than usual. So your
-    body is expected to make less morphine from codeine than usual, and the drug may relieve pain less well. The 2021
-    CPIC guideline advises the usual dose of codeine for your age or weight, as its label gives it. If it does not
-    relieve the pain and an opioid is needed, it suggests the prescriber consider one other than tramadol, which
-    relies on the same enzyme. It calls this advice moderate, the middle of its three grades. This test reads single
-    letters of the gene, can tell apart six versions of it and cannot count its copies: a missing copy would mean less
-    working enzyme than stated here, and extra working copies would mean more. Some other medicines block this enzyme
-    strongly; while a person takes one of those, the guideline counts them as a poor metabolizer whatever their genes
-    say. Any change to what you take is your prescriber's to make; nothing here is a reason to change or stop a
-    medicine on your own.
+    of it into morphine, and the morphine does the work. The markers in your file fit these two versions: a version
+    (*10) that works less well than the common one, and a version (*41) that works less well than the common one. This
+    test cannot count gene copies or detect all rearranged versions of the gene. So this reading should be confirmed
+    by a test that counts the gene's copies before anyone acts on it. The guideline counts this pair as an
+    intermediate metabolizer: the enzyme does less work than usual. So your body is expected to make less morphine
+    from codeine than usual, and the drug may relieve pain less well. The 2021 CPIC guideline advises the usual dose
+    of codeine for your age or weight, as its label gives it. If it does not relieve the pain and an opioid is needed,
+    it suggests the prescriber consider one other than tramadol, which relies on the same enzyme. It calls this advice
+    moderate, the middle of its three grades. Some other medicines block this enzyme strongly; while a person takes
+    one of those, the guideline counts them as a poor metabolizer whatever their genes say. Any change to what you
+    take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-33387367
   quote: q18

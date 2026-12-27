@@ -32,15 +32,16 @@ contexts:
   phenotype: Codeine unlikely to relieve pain
   conclusion: >-
     Codeine is a painkiller and cough medicine that does little by itself: the enzyme the gene CYP2D6 makes turns part
-    of it into morphine, and the morphine does the work. Both your copies of the gene carry a version (*6) that makes
-    no working enzyme. The guideline counts this pair as a poor metabolizer: neither copy makes working enzyme. So
-    your body is expected to make very little morphine from codeine, and the drug is unlikely to relieve pain well.
-    The 2021 CPIC guideline advises avoiding codeine, because it may not relieve pain. If an opioid is needed, it
-    suggests one other than tramadol, which relies on the same enzyme. It does not advise a higher dose instead:
-    evidence for that is lacking, and some side effects are as common with this result as without it. It calls this
-    advice strong, the highest of its three grades. This test reads single letters of the gene and can tell apart six
-    versions of it; others exist that it cannot see, and it cannot count the gene's copies. Any change to what you
-    take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+    of it into morphine, and the morphine does the work. The markers in your file match a version (*6) that makes no
+    working enzyme. This test cannot tell how many copies of the gene you have, nor detect all rearranged versions of
+    it. So this reading should be confirmed by a test that counts the gene's copies before anyone acts on it. If you
+    carry two copies of that version, one from each parent, the guideline counts the pair as a poor metabolizer:
+    neither copy makes working enzyme. So your body is expected to make very little morphine from codeine, and the
+    drug is unlikely to relieve pain well. The 2021 CPIC guideline advises avoiding codeine, because it may not
+    relieve pain. If an opioid is needed, it suggests one other than tramadol, which relies on the same enzyme. It
+    does not advise a higher dose instead: evidence for that is lacking, and some side effects are as common with this
+    result as without it. It calls this advice strong, the highest of its three grades. Any change to what you take is
+    your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-33387367
   quote: q19
