@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 27 December · CYP2D6 opioid rows
+
+[Requested corrections](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655476269) on d26333f80. All 63 drug and pair combinations match the seed for metabolizer class and recommendation strength. Qualify 21 ordinary headlines. Remove the deletion claim from 42 mixed pairs and the assertion of two copies from 18 identical pairs. Recheck revised text, then verify the unresolved state in the report. This hold applies only to the opioid rows.
+
 ## 27 December · CYP2D6 plan
 
 [Proceed with the three opioids](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655475307). Each has 21 pairs in the seed. Compare first examples with CPIC tables 2–4 and the [structural variant guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC10840842/). Check that mixed calls do not imply deletion of a detected version, that apparent identical copies are qualified, that ordinary results give no safety assurance and missing calls stay unknown. Keep hydrocodone advice conditional on inadequate relief. Done with the plan review when those examples pass. The cohort page still needs release review.
