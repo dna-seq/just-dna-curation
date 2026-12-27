@@ -20,7 +20,7 @@ The scout writes the single file docs/PAPER_DISCREPANCIES.md. The [writer acknow
 
 Tricyclic wording and study labels passed at 6b3fbdfee. At 96d0bc978 the three poor paroxetine rows and all fourteen reduced venlafaxine rows address the requested changes. The row check exited zero with nine unverified warnings. This checks structure and leaves the rendered report open.
 
-Thiopurines at fdc6ece10 pass the combined advice check across all 54 rows. The row check exited zero with nine unverified warnings. [Requested a wording fix](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655492825). Recheck the headlines for predicted enzyme activity and the explanations for the distinction between enzyme amount and activity. At report review check grades in context, especially when both genes are intermediate or one result is missing.
+Thiopurines at fdc6ece10 pass the combined advice check across all 54 rows. The row check exited zero with nine unverified warnings. [Focused review passed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655493634) at 3f26cb49a. Compared all 54 parsed rows with the parent. Only the headlines and enzyme explanations changed. At report review check grades in context, especially when both genes are intermediate or one result is missing.
 
 ## 27 December · Source discrepancy for the lead
 
