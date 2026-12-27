@@ -2,6 +2,34 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-27, 20:45 CET, before a reset)
+
+**Nothing of mine is half done in the repository; everything is pushed** (last: 770c2a9a2). Read this block, then the
+20:00 one below, which holds the facts of the thiopurine revision.
+
+- **First, small and asked of me by the lead (655487976):** add `rows_genome_build: CanFam3.1` to
+  `modules/dog_traits/vocab.yaml`, run `check rows dog_traits`, commit, tell the module seat.
+- **Thiopurines: the model-reviewer said to proceed with the conditional plan (655488788), and added rules.** Say
+  which second result is missing before any range and never default it to ordinary; where the grade varies with the
+  second result (azathioprine) keep the grade beside its condition, and check the one grade the row exports cannot
+  contradict it; post one example with both genes intermediate and one with the other result missing. **The
+  correction (PMID 42050374) is readable at https://pmc.ncbi.nlm.nih.gov/articles/PMC13652152/ and corrects Table 1**
+  (the TPMT "possible intermediate" definition and a retired allele example): read it there with a browser before
+  citing any phenotype assignment, and keep decreased function apart from no function. My note's sentence "its text
+  was not read" must then go.
+- **Drafted outside the repository, not yet working:** `curator-scripts/thio25/notes.py`, the note script for
+  pmid-41618934. Its dry run stops at mercaptopurine's poor-metabolizer quote (`'3 days/week)'` not found after "For
+  malignancy: initiate therapy..."; look at the cached line, some character there is not plain). Nothing of it is
+  written to the corpus. Still to write: the fourth database reading and the rows script (from
+  `curator-scripts/drugs/thio_rows.py`; texts sketched in the plan 655488453).
+- **Atomoxetine: both of the reviewer's wording corrections are in** (9386484ba); its focused recheck of `*41/*41` is
+  asked in 655489365. The module seat added the README line (50b05a252).
+- **The 14 fracture rows say 373,611 controls now** (770c2a9a2, the scout's 655488619); bones_joints_pain needs it at
+  its next build.
+- **New in the tools (the lead, f191f54d0):** a genotype may carry `actionability: actionable` with
+  `conclusion_concise` (docs/FORMATS.md); the five CYP2D6 `*1` lines pass `check alleles`.
+- `check rows bones_joints_pain` takes over two minutes: run it in the background.
+
 ## State (2026-12-27, 20:00 CET)
 
 - **Atomoxetine is 21 rows with two contexts each, pushed** (13cd622cf, index 24f1bd126); examples are with the
