@@ -4,6 +4,8 @@
 
 [Anton limited outreach to discrepancies that affect results](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655489396). [Omitted findings count too](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655489680). [Checked all five drafts](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655490082) against the articles and supplements. The clot row retains a location label but omits the proposed mechanism, so the question belongs. Specify the core analysis for trigger finger and the discovery columns for Dupuytren’s disease. The pain frequency and the Piryaei interval alone do not change our results. No author contacted.
 
+[Reviewed three further drafts](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655490578). For epilepsy, the supplement gives a reference frequency, leaving the cohort frequency unknown. For coronary disease, remove the claim that other probabilities agree with a normal Wald test. For neuroticism, identify the comparison studies and score definitions. Await revised drafts or author clarification before changing evidence.
+
 ## 27 December · Independent checks for the supplement
 
 The scout writes the single file docs/PAPER_DISCREPANCIES.md. The [writer acknowledged the request](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655483580). Sent [correspondence routes](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655483573) and [first](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655483811) and [second checks](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655484012). The double dagger on rs11126214 indicates prior reporting.
