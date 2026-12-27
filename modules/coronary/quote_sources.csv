@@ -11,6 +11,7 @@ rsid,pmid,note,quote,depth,result,file
 rs383830,17554300,pmid-17554300,q4,full_text,located,pmid-17554300.txt
 rs383830,21378990,pmid-21378990,q23,supplement,located,pmid-21378990.supp-41588_2011_BFng784_MOESM10_ESM.txt
 rs383830,26436499,pmid-26436499,q1,abstract,located,pmid-26436499.txt
+rs398484,35915156,pmid-35915156,q24,supplement,located,pmid-35915156.supp-41591_2022_1891_MOESM3_ESM.txt
 rs501120,17634449,pmid-17634449,q13,full_text,located,pmid-17634449.txt
 rs501120,19164808,pmid-19164808,q9,full_text,located,pmid-19164808.txt
 rs501120,19955471,pmid-19955471,q1,abstract,located,pmid-19955471.txt
@@ -44,10 +45,12 @@ rs1122608,36474045,pmid-36474045,q40,supplement,located,pmid-36474045.supp-41588
 rs1333049,17634449,pmid-17634449,q1,abstract,located,pmid-17634449.txt
 rs1333049,18362232,pmid-18362232,q3,abstract,located,pmid-18362232.txt
 rs1333049,36474045,pmid-36474045,q12,supplement,located,pmid-36474045.supp-41588_2022_1233_MOESM4_ESM.txt
+rs1410127,35915156,pmid-35915156,q23,supplement,located,pmid-35915156.supp-41591_2022_1891_MOESM3_ESM.txt
 rs1746048,21378990,pmid-21378990,q10,full_text,located,pmid-21378990.txt
 rs1746048,23531450,pmid-23531450,q1,abstract,located,pmid-23531450.txt
 rs1746048,28614256,pmid-28614256,q1,full_text,located,pmid-28614256.txt
 rs1746048,36474045,pmid-36474045,q36,supplement,located,pmid-36474045.supp-41588_2022_1233_MOESM4_ESM.txt
+rs2342572,35915156,pmid-35915156,q25,supplement,located,pmid-35915156.supp-41591_2022_1891_MOESM3_ESM.txt
 rs2943634,17634449,pmid-17634449,q6,full_text,located,pmid-17634449.txt
 rs2943634,19164808,pmid-19164808,q7,full_text,located,pmid-19164808.txt
 rs2943634,20017983,pmid-20017983,q4,full_text,located,pmid-20017983.txt
@@ -75,6 +78,9 @@ rs5742904,30071997,pmid-30071997,q2,abstract,located,pmid-30071997.txt
 rs5742904,9603795,pmid-9603795,q2,abstract,located,pmid-9603795.txt
 rs5820757,36474045,pmid-36474045,q50,supplement,located,pmid-36474045.supp-41588_2022_1233_MOESM4_ESM.txt
 rs5867305,36474045,pmid-36474045,q53,supplement,located,pmid-36474045.supp-41588_2022_1233_MOESM4_ESM.txt
+rs5929743,35915156,pmid-35915156,q20,supplement,located,pmid-35915156.supp-41591_2022_1891_MOESM3_ESM.txt
+rs5934659,35915156,pmid-35915156,q21,supplement,located,pmid-35915156.supp-41591_2022_1891_MOESM3_ESM.txt
+rs5975828,35915156,pmid-35915156,q22,supplement,located,pmid-35915156.supp-41591_2022_1891_MOESM3_ESM.txt
 rs6725887,21378990,pmid-21378990,q7,full_text,located,pmid-21378990.txt
 rs6725887,26629484,pmid-26629484,q3,full_text,located,pmid-26629484.txt
 rs6725887,36474045,pmid-36474045,q21,supplement,located,pmid-36474045.supp-41588_2022_1233_MOESM4_ESM.txt
@@ -91,6 +97,7 @@ rs7250581,19955471,pmid-19955471,q1,abstract,located,pmid-19955471.txt
 rs7250581,21378990,pmid-21378990,q27,supplement,located,pmid-21378990.supp-41588_2011_BFng784_MOESM10_ESM.txt
 rs7692387,23202125,pmid-23202125,q3,full_text,located,pmid-23202125.txt
 rs7692387,36474045,pmid-36474045,q10,supplement,located,pmid-36474045.supp-41588_2022_1233_MOESM4_ESM.txt
+rs7884019,35915156,pmid-35915156,q19,supplement,located,pmid-35915156.supp-41591_2022_1891_MOESM3_ESM.txt
 rs7903146,35915156,pmid-35915156,q4,supplement,located,pmid-35915156.supp-41591_2022_1891_MOESM3_ESM.txt
 rs7903146,36474045,pmid-36474045,q62,supplement,located,pmid-36474045.supp-41588_2022_1233_MOESM4_ESM.txt
 rs8055236,17554300,pmid-17554300,q6,full_text,located,pmid-17554300.txt
@@ -142,5 +149,6 @@ rs62956461,36474045,pmid-36474045,q51,supplement,located,pmid-36474045.supp-4158
 rs72447384,36474045,pmid-36474045,q52,supplement,located,pmid-36474045.supp-41588_2022_1233_MOESM4_ESM.txt
 rs75655731,36474045,pmid-36474045,q54,supplement,located,pmid-36474045.supp-41588_2022_1233_MOESM4_ESM.txt
 rs76353203,24941081,pmid-24941081,q4,full_text,located,pmid-24941081.txt
+rs147967693,35915156,pmid-35915156,q26,supplement,located,pmid-35915156.supp-41591_2022_1891_MOESM3_ESM.txt
 rs181100621,33632238,pmid-33632238,q3,supplement,located,pmid-33632238.supp-12967_2021_2751_MOESM2_ESM.txt
 rs186696265,36474045,pmid-36474045,q3,supplement,located,pmid-36474045.supp-41588_2022_1233_MOESM4_ESM.txt

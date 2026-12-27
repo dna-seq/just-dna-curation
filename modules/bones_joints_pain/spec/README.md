@@ -1,4 +1,4 @@
-# Bones, joints and pain, version 0.1.8
+# Bones, joints and pain, version 0.1.9
 
 A module about painful joints, long-lasting back pain, migraine, a squeezed nerve at the wrist, broken bones and
 fingers that curl into the palm. Each row says which version of a DNA spot went, on average, with higher or
@@ -145,6 +145,13 @@ because everyone has some number of them.
 | A weak grip in later life | almost half of people at age 80 | Great Britain, twelve studies; a mark close to the one this section uses (32 kg for men, 19 kg for women) | PMID 25474696 |
 | A finger that catches or locks | about 2 in 100 have been diagnosed with it | patients of health systems in the United States, 2015 to 2023 | PMID 42357875 |
 | Dupuytren's disease: fingers that slowly curl into the palm | 12 in 100 at age 55, 21 at 65 and 29 at 75 | Western countries, ten studies, early signs included | PMID 24263394 |
+
+## What changed in 0.1.9
+
+- **Two migraine results at spots on the X chromosome no longer count copies wrongly for men.** Two equal letters in a person's file mean two copies with two X chromosomes and one copy with
+  one X, as most men have. Earlier versions told everyone "two copies". The spots are
+  rs1507220 and rs4403550.
+- No spot, figure or direction of a result changed.
 
 ## What changed in 0.1.8
 

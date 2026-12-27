@@ -1,4 +1,4 @@
-# Coronary Artery Disease (coronary) — version 2.4.14
+# Coronary Artery Disease (coronary) — version 2.4.15
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
@@ -38,6 +38,14 @@ differ where you live. Do not multiply a percentage here by the odds of a DNA sp
 | Report section | How common | Population | Source |
 |---|---|---|---|
 | Coronary artery disease | From age 40 on, 49 in 100 men and 32 in 100 women get it | Framingham, United States: people examined in the 1970s, an older generation. Chest pain from the heart counts | PMID 10023892 |
+
+## What changed in 2.4.15
+
+- **Eight results at spots on the X chromosome no longer count copies wrongly for men.** Two equal letters in a person's file mean two copies with two X chromosomes and one copy with
+  one X, as most men have. Earlier versions told everyone "two copies". The spots are
+  rs1410127, rs147967693, rs2342572, rs398484, rs5929743, rs5934659, rs5975828 and rs7884019.
+- **These eight results now give the measured odds per copy,** where the text said "slightly lower" or "slightly higher".
+- No spot or direction of a result changed.
 
 ## What changed in 2.4.14
 
@@ -247,7 +255,7 @@ The module now covers 342 variants near 283 genes. Every dropped candidate and i
 3. **Allele checks.** Strand-ambiguous A/T or C/G SNPs are kept only if the study effect-allele frequency is
    ≤0.40 or ≥0.60 **and** the study's minor allele equals the 1000 Genomes minor allele (Ensembl). Indels are kept
    only if the study's two alleles map uniquely to the GRCh38 resolved ref/alt pair by length. rsIDs merged in
-   dbSNP are authored under the current ID (rs2457480 → rs527052).
+   dbSNP are authored under the current ID (rs2457480 → rs527052, a spot that 2.4.14 left out).
 4. **Tier B.** Rare functional variants with a published carrier odds ratio: APOB R3527Q (R3500Q, familial
    defective apoB-100; ClinVar Pathogenic/Likely pathogenic, 2 stars; OR 7.0 for ischaemic heart disease, PMID 9603795) and
    APOC3 R19X (loss-of-function; carrier OR 0.60 pooled across four APOC3 LoF variants, PMID 24941081). LPA
