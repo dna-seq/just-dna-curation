@@ -1664,3 +1664,6 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   for "you carry two copies" over the X rows: it must find none.
 - 04:00: the curator is at work on Coronary's X rows; nothing is ready to build. The kit's v0.8.21 is held until 20:11 like v0.8.20. Scripts of this night (`d5.py`, `anc2.py`, `xrows.py`, `checks_five.sh`) are kept
   beside `page_check.sh`. This session resets here, its handoff given to the seat.
+- 04:10: **Anton's setting (desk 272, 03:55) lets messages reach the curator again**; desk 271 is withdrawn and the kept post is ✅. The curator had never seen 655363752 or 655374997, so the whole request went again as
+  655401852: 48 same-letter texts and Coronary's eight new rows, Clots' ancestry codes, rs3002416 and injection wording, gut rs6742078. 8321a0853 gives Coronary rows for its X spots, but they too say "you carry two
+  copies". The curator writes CYP2C19 rows for drug_response and will send two README heritability lines. The reset asked at 04:00 was not typed: the session was never idle.
