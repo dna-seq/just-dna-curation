@@ -2,6 +2,28 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-27, 08:30 CET, before a reset)
+
+**Nothing of mine is half done.** Working tree clean but for `ids.txt` and other seats' files; everything below is pushed.
+
+- **Thiopurines for TPMT are in, with the NUDT15 warning the module seat asked for** (115b66633, 34c370eda): all 45 texts say
+  that NUDT15 sets the same doses and is not read here, so an ordinary TPMT result is no all-clear. Each cites the guideline's
+  NUDT15 cell. The README's fourth heritability line is the module seat's, sent in 655426969.
+- **Two things wait on others, both asked with the fork named:** NUDT15's 18 written rows wait on the lead (655426959) — releasing
+  a thiopurine makes `check panel` fail on four seed pairs naming `*2`, a name CPIC retired; rerun `thio_rows.py --write` once
+  settled. DPYD waits on the module seat (655430040) — the spec holds no variant table, so there is nothing to export against;
+  what our rows would add over production pharmgkb 1.0.3 is the dose step alone (it holds all three places for both drugs, with
+  no advice). No newer CPIC DPYD guideline than 2017 exists (PubMed, 2026-12-27); it is cached as pmid-29152729.
+- **The scout's table is finished** (16630615f): APOE before lecanemab in cognitive_intelligence, the MYOC eye examination with
+  its one-in-four and seven-in-ten figures in eyes_ears, the MITF skin checks in skin_looks. Nothing of that table is left.
+- **Anton's cohort answer for the thiopurines is posted** (655429975): his own file carries one changed copy of TPMT (both
+  `*3A` sites heterozygous, depth 24 and 33, PASS), which the guideline counts as an intermediate metabolizer — a reduced
+  starting dose if he is ever prescribed azathioprine and the rest. The other six genomes show no change there. Said with the
+  phase caveat and the NUDT15 gap. Extraction: `$S/act/gt_*.tsv` against `seed/haplotypes.csv`.
+- **Next, in order:** the acid-blocker and thiopurine work closes Anton's request except "Worth acting on" at the top of the
+  report (report-ui-builder's). Then CYP2D6 (codeine, tamoxifen, antidepressants) and CYP2C9 with VKORC1 (warfarin) in
+  drug_response, both diplotype panels like CYP2C19, each compared with pharmgkb first; and the older items of this file.
+
 ## State (2026-12-27, 07:30 CET)
 
 - **Coronary's two uncertain X spots carry the reviewer's own wording** (df162104d, asked in 655423777): not crossing an unusually
