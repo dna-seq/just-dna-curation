@@ -2,11 +2,12 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
-## State (2026-12-27, 22:15 CET)
+## State (2026-12-27, 23:20 CET, before a reset)
 
-**Nothing of mine is half done; everything is pushed** (last: fdc6ece10).
+**Nothing of mine is half done; everything is pushed.** Next is metoprolol; nothing of it is started.
 
-- **The thiopurine revision is in and waits on the model-reviewer's recheck** (my post 655492502 under 655488788). All
+- **The thiopurine revision is in and passed the model-reviewer, advice (655492825) and wording (655493634).** The
+  module seat is told what its README still owes (655495079); `modules/drug_response/PROGRESS.md` has the block. All
   54 rows are rewritten by `curator-scripts/thio25/rows.py` from CPIC's 2025 update (corpus/pmid-41618934.md, 48
   quotes), its correction (corpus/pmid-42050374.md, read on PubMed Central with a browser; Table 1 only, no pair of
   ours touched) and the database by both genes (db-cpic-2026-12-27, q68 to q125; keys in `drugs2d6/db_q.json` as
@@ -16,7 +17,7 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
     stands beside its condition, and the row's own grade is the database's for that gene with the other unassigned;
     headlines name the gene ("TPMT breaks down azathioprine less"), which is my change and the reviewer has not
     judged it yet; azathioprine's advice covers conditions that are not cancers only.
-  - I asked the reviewer whether about 400 words a text is too long.
+  - The reviewer did not object to texts of about 400 words; it checks the grades in context at the cohort report.
   - `check rows` refuses a `db-` note as a study and a reading heading with a fourth part: database lines are cited in
     `tier.cites`, `phenotype_call.cites` and the verdict reason only.
 - **dog_traits' vocabulary names `rows_genome_build: CanFam3.1`** (f75c403c7); the module seat is told and switches the
@@ -32,7 +33,8 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   topic, with staying out as the default.
 - **Coronary rs527052's reason is corrected** (the reviewer, 655493352): gnomAD and TOPMed disagree about G, unresolved;
   the exclusion stays. A frequency claim names its panel; "sequenced genomes" as a whole was an overstatement.
-- **Open with the reviewer:** its recheck of atomoxetine `*41/*41` (655489365).
+- **Open with the reviewer:** its recheck of atomoxetine `*41/*41` (655489365), and my question on rs141749679 in
+  the brain_ageing topic (655494938; the default is that the row stays out).
 - **Next rows:** metoprolol (pmid-38951961), then CYP2C9 with VKORC1. Compare the seed with CPIC's database by score
   first and send the plan to the model-reviewer.
 - A text read with the browser goes into the cache as `<key>.txt` with a `<key>.source.json` (`via: headless Chromium`),
