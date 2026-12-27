@@ -7,18 +7,18 @@ drug: omeprazole
 group: acid_blocker_cpic
 verdict: kept
 verdict_reason: >-
-  Kept from the panel: CPIC's 2020 guideline for the acid blockers calls this pair a ultrarapid metabolizer and grades
-  its advice for omeprazole optional, as the panel's own diplotypes.csv line does (pmid-32770672#q8). Compared against
-  production just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it holds no CYP2C19 row at all, so this
-  answer repeats nothing in production.
+  Kept from the panel: CPIC's 2020 guideline for the acid blockers calls this pair a ultrarapid metabolizer
+  (pmid-32770672#q8) and grades its advice for omeprazole optional, as the panel's own diplotypes.csv line does
+  (pmid-32770672#q13). Compared against production just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and
+  claim: it holds no CYP2C19 row at all, so this answer repeats nothing in production.
 tier:
   value: A
   cites:
-  - pmid-32770672#q8
+  - pmid-32770672#q13
 flags:
 - token: limited_panel
   cites:
-  - pmid-32770672#q8
+  - pmid-32770672#q13
 phenotype_call:
   phenotype: Ultrarapid Metabolizer
   cites:
@@ -40,7 +40,7 @@ contexts:
     is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-32770672
-  quote: q8
+  quote: q13
   role: anchor
   population: >-
     People given omeprazole, lansoprazole, pantoprazole or dexlansoprazole, adults and children, in the studies the

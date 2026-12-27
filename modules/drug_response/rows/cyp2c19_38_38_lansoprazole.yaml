@@ -11,16 +11,16 @@ verdict_reason: >-
   lansoprazole (https://github.com/dna-seq/just-dna-lite/issues/52). CPIC defines *38 as the version matching the
   reference sequence (db-cpic-2026-12-25#q2) with normal function (db-cpic-2026-12-25#q1) and calls this pair a normal
   metabolizer (db-cpic-2026-12-25#q9). The advice and its strength are the normal metabolizer's in the 2020 guideline
-  for the acid blockers (pmid-32770672#q10). Compared against production just-dna-seq/pharmgkb 1.0.3 on drug, clinical
+  for the acid blockers (pmid-32770672#q15). Compared against production just-dna-seq/pharmgkb 1.0.3 on drug, clinical
   context and claim: it holds no CYP2C19 row at all, so this answer repeats nothing in production.
 tier:
   value: A
   cites:
-  - pmid-32770672#q10
+  - pmid-32770672#q15
 flags:
 - token: limited_panel
   cites:
-  - pmid-32770672#q10
+  - pmid-32770672#q15
 phenotype_call:
   phenotype: Normal Metabolizer
   cites:
@@ -44,7 +44,7 @@ contexts:
     make; nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-32770672
-  quote: q10
+  quote: q15
   role: anchor
   population: >-
     People given omeprazole, lansoprazole, pantoprazole or dexlansoprazole, adults and children, in the studies the

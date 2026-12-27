@@ -7,18 +7,18 @@ drug: pantoprazole
 group: acid_blocker_cpic
 verdict: kept
 verdict_reason: >-
-  Kept from the panel: CPIC's 2020 guideline for the acid blockers calls this pair a poor metabolizer and grades its
-  advice for pantoprazole moderate, as the panel's own diplotypes.csv line does (pmid-32770672#q12). Compared against
-  production just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it holds no CYP2C19 row at all, so this
-  answer repeats nothing in production.
+  Kept from the panel: CPIC's 2020 guideline for the acid blockers calls this pair a poor metabolizer
+  (pmid-32770672#q12) and grades its advice for pantoprazole moderate, as the panel's own diplotypes.csv line does
+  (pmid-32770672#q17). Compared against production just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and
+  claim: it holds no CYP2C19 row at all, so this answer repeats nothing in production.
 tier:
   value: A
   cites:
-  - pmid-32770672#q12
+  - pmid-32770672#q17
 flags:
 - token: limited_panel
   cites:
-  - pmid-32770672#q12
+  - pmid-32770672#q17
 phenotype_call:
   phenotype: Poor Metabolizer
   cites:
@@ -41,7 +41,7 @@ contexts:
     you take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-32770672
-  quote: q12
+  quote: q17
   role: anchor
   population: >-
     People given omeprazole, lansoprazole, pantoprazole or dexlansoprazole, adults and children, in the studies the

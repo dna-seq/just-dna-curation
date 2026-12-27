@@ -80,6 +80,11 @@ seven drugs; the phenotypes' `says` lines now name the enzyme's work, which hold
 for one it breaks down. The two new sections need their heritability lines in the README, which is the module seat's
 (asked 2026-12-27); until then `curate export` refuses. A trial export with those two lines wrote 126 new lines.
 
+Corrected 2026-12-27 after the model-reviewer's reading (655418887): the first version of these rows cited each guideline's
+phenotype definitions table for the advice and the strength, because the script took the first table line starting with the
+phenotype's name. The dosing rows of Table 2 (q13 to q17 of pmid-32770672) and Table 3a (q10 to q14 of pmid-37032427) are now
+quoted and carry those claims; the definitions are cited by `phenotype_call` alone. Script `curator-scripts/drugs/fixq.py`.
+
 Next by what each adds: DPYD (fluorouracil, capecitabine) and TPMT with NUDT15 (thiopurines), each first compared
 with pharmgkb 1.0.3's rows on the same drug and gene; then CYP2D6, CYP2C9 with VKORC1, CYP3A5.
 
