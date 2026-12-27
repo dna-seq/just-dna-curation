@@ -24,6 +24,13 @@ place, the genotype's spelling, the drug in `release_drugs` or `waiting_drugs`);
 every line parsed by the installed format; tests on a fixture and on the first real rows. No DPYD row is added to a
 spec until it lands.
 
+**What the table cannot say, and the rows must.** A line reads one place. A person with a change at two different
+places of DPYD has less enzyme activity than either line says alone, and CPIC's advice for that person is stronger
+than for one change. The table has no line for the combination, so every conclusion says that its result is for this
+place alone and that a change found at another DPYD place lowers activity further. The model-reviewer reads for that
+sentence before a DPYD row is released. The panel we pulled is itself this table (30 lines for three places, from
+ClinPGx's annotations), which is why the gene is not written as pairs.
+
 ## RM55 — No phenytoin or fosphenytoin row is released until the compiler counts HLA genes (hold, 2026-12-27)
 **State:** parked, until v0.15.1 (just-dna-compiler's, installed here)
 **Owner:** lead
