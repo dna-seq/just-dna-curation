@@ -16,7 +16,7 @@ The scout writes the single file docs/PAPER_DISCREPANCIES.md. The [writer acknow
 
 ## 27 December · Drug response follow-up
 
-[Reviewed the CYP2C9 anti-inflammatory plan](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655501304). Check the draft against CPIC Tables 2–4 when supplied. All five frozen *1/*2 entries use the wrong starting advice. Verify the current records, conditional monitoring and drug-specific waiting periods. Make sure readers cannot mistake the wait before a dose increase for a minimum course.
+[Requested two edits to the CYP2C9 painkiller rows](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655504245) at f94d12c71. The 30 phenotypes and grades match the seed. The corrected starts and waits agree with CPIC. Recheck all five *1/*2 conclusions for the blanket safety claim and the four lower-start ibuprofen conclusions for the pharmacist warning before dose instructions. Check readability in the rendered page.
 
 [Medicines 0.3.1 replaces the rehearsal](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655501752). Await the cohort page for the reported digest fe2e56d09125. Compared the export at d1a79728f with df7d92bc4. All previous diplotype rows remain and only the 21 metoprolol rows were added. Verified the two NUDT15 reference letters and CYP2D6 *6 deletion spelling. Check called, ambiguous and missing pairs for each new gene before reviewing the rendered advice.
 
