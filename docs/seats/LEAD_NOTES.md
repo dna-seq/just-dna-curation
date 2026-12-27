@@ -103,6 +103,15 @@ Three things for whoever builds the next rung (RM47):
   When it passes: changelog line, plugin pin to v0.48.67 in `.claude/settings.json`, fast-forward main, refresh the
   marketplace clone and read what it holds, then ask the module seat for `uv sync` in the shared clone (dry run first)
   and its plugin reload. Said to both seats in 655595112.
+- **Mine, before the cat row of FGF5's long-hair deletion is exported:** on the newest cat assembly it must come out as
+  `B1:139634260 GA>T`, because that assembly's own cat carries another change on the next letter (the scout,
+  655596270). Run the export's whole-change comparison on that row and see what it writes; `GA>G` is wrong. The
+  model-reviewer asked to defer FGF5 from the first pilot, so this does not block the 29 Dec build.
+- **Anton's idea, 27 Dec:** a dog's coat shade from deep red to pale yellow shown as a bar, as eye colour is. Asked the
+  scout for the places that set the shade, the curator for one scale, just-dna-lite's lead for the bar (655598350).
+  Owed to just-dna-lite's lead: how many variants OMIA's own records add, once the scout has counted.
+- **Medicines 0.3.2** (the module seat's proposal, agreed 655598368): the ten CYP2D6 medicines move to the waiting list,
+  thiopurines stay unless TPMT calls nobody on the recount. It builds once the pins are on 0.15.
 - **Medicines 0.3.1 is not released** (the module seat, 655593060): no result for TPMT, NUDT15 or CYP2D6 on the seven
   cohort genomes. NUDT15's two reference letters are the curator's; the rest waits on just-dna-lite.
 - **The phenytoin hold:** the fix is out as enricher 0.15.1; the roadmap item says what still holds. Phenytoin stays in
