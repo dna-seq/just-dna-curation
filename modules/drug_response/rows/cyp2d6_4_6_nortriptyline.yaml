@@ -35,26 +35,25 @@ contexts:
 - clinical_context: any_use
   recommendation_strength: strong
   state: risk
-  phenotype: Nortriptyline side effects more likely
+  phenotype: Nortriptyline may accumulate in your body
   conclusion: >-
-    This advice applies where nortriptyline is started at the higher doses used for conditions such as depression. For
-    the lower doses used for conditions such as nerve pain the guideline gives separate advice, which this text does
-    not cover. Nortriptyline is one of the older antidepressants called tricyclics, a group of medicines used for
-    depression, nerve pain and to prevent migraine. The enzyme the gene CYP2D6 makes breaks it down into less active
-    forms, so how much work the enzyme does sets how much of the drug stays in the blood. The markers in your file fit
-    these two versions: a version (*4) that makes no working enzyme, and a version (*6) that makes no working enzyme.
-    This test cannot count gene copies or detect all rearranged versions of the gene. So this reading should be
-    confirmed by a test that counts the gene's copies before anyone acts on it. CPIC, the body that writes these
-    prescribing guidelines, counts this pair as a poor metabolizer: neither copy makes working enzyme. So
-    nortriptyline is expected to be cleared much more slowly and to build up in the blood, which makes side effects
-    more likely. The 2016 CPIC guideline advises avoiding tricyclics, nortriptyline included, and considering a
-    medicine that this enzyme does not break down. If a tricyclic is needed, it suggests starting at half the
-    recommended dose, then adjusting it by how you respond, with blood tests of the drug level to guide the dose. It
-    calls this advice strong, the highest of its three grades. What the guideline counts as well shown is the link
-    between this gene and the level of the drug in the blood; it says the link with how well treatment goes is less
-    well shown. A result like this is most useful when the medicine is being started: after months on it the dose has
-    often been adjusted already. Any change to what you take is your prescriber's to make; nothing here is a reason to
-    change or stop a medicine on your own.
+    This advice applies where nortriptyline is started at the higher doses used for conditions such as depression. The
+    lower doses used for conditions such as nerve pain are outside this advice. Nortriptyline is one of the older
+    antidepressants called tricyclics, a group of medicines used for depression, nerve pain and to prevent migraine.
+    The enzyme the gene CYP2D6 makes breaks it down into less active forms, so how much work the enzyme does sets how
+    much of the drug stays in the blood. The markers in your file fit these two versions: a version (*4) that makes no
+    working enzyme, and a version (*6) that makes no working enzyme. This test cannot count gene copies or detect all
+    rearranged versions of the gene. So this reading should be confirmed by a test that counts the gene's copies
+    before anyone acts on it. CPIC, the body that writes these prescribing guidelines, counts this pair as a poor
+    metabolizer: neither copy makes working enzyme. So nortriptyline is expected to be cleared much more slowly and to
+    build up in the blood, which makes side effects more likely. The 2016 CPIC guideline advises avoiding tricyclics,
+    nortriptyline included, and considering a medicine that this enzyme does not break down. If a tricyclic is needed,
+    it suggests starting at half the recommended dose, then adjusting it by how you respond; the prescriber can check
+    the amount of the medicine in your blood to guide the dose. It calls this advice strong, the highest of its three
+    grades. What the guideline counts as well shown is the link between this gene and the level of the drug in the
+    blood; it says the link with how well treatment goes is less well shown. A result like this is most useful when
+    the medicine is being started: after months on it the dose has often been adjusted already. Any change to what you
+    take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-27997040
   quote: q17

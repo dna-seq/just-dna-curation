@@ -38,30 +38,30 @@ contexts:
 - clinical_context: any_use
   recommendation_strength: optional
   state: risk
-  phenotype: Desipramine may cause more side effects
+  phenotype: Desipramine may leave your body slowly
   conclusion: >-
-    This advice applies where desipramine is started at the higher doses used for conditions such as depression. For
-    the lower doses used for conditions such as nerve pain the guideline gives separate advice, which this text does
-    not cover. Desipramine is one of the older antidepressants called tricyclics, a group of medicines used for
-    depression, nerve pain and to prevent migraine. The enzyme the gene CYP2D6 makes breaks it down into less active
-    forms, so how much work the enzyme does sets how much of the drug stays in the blood. The markers in your file fit
-    these two versions: the common form (*1), and a version (*6) that makes no working enzyme. This test cannot count
-    gene copies or detect all rearranged versions of the gene. So this reading should be confirmed by a test that
-    counts the gene's copies before anyone acts on it. CPIC, the body that writes these prescribing guidelines, counts
-    this pair as an intermediate metabolizer: the enzyme does less work than usual. So desipramine is expected to be
-    cleared more slowly and to reach a higher level in the blood than the same dose gives most people, which makes
-    side effects more likely. CPIC's current record for desipramine suggests the prescriber consider a starting dose a
-    quarter lower than the recommended one, then adjust it by how you respond, with blood tests of the drug level to
-    guide the dose. It calls this advice optional, the lowest of its three grades. When the 2016 guideline was
-    written, a pair like yours, one working copy beside one that makes no enzyme, was counted as a normal metabolizer,
-    and the guideline noted that studies sorted such people inconsistently. The advice is also carried over from
-    studies of two related medicines, amitriptyline and nortriptyline; fewer studies looked at desipramine itself.
-    What the guideline counts as well shown is the link between this gene and the level of the drug in the blood; it
-    says the link with how well treatment goes is less well shown. A result like this is most useful when the medicine
-    is being started: after months on it the dose has often been adjusted already. Some other medicines block this
-    enzyme strongly; the guideline notes a suggestion to treat a person taking one of those as a poor metabolizer
-    whatever their genes say. Any change to what you take is your prescriber's to make; nothing here is a reason to
-    change or stop a medicine on your own.
+    This advice applies where desipramine is started at the higher doses used for conditions such as depression. The
+    lower doses used for conditions such as nerve pain are outside this advice. Desipramine is one of the older
+    antidepressants called tricyclics, a group of medicines used for depression, nerve pain and to prevent migraine.
+    The enzyme the gene CYP2D6 makes breaks it down into less active forms, so how much work the enzyme does sets how
+    much of the drug stays in the blood. The markers in your file fit these two versions: the common form (*1), and a
+    version (*6) that makes no working enzyme. This test cannot count gene copies or detect all rearranged versions of
+    the gene. So this reading should be confirmed by a test that counts the gene's copies before anyone acts on it.
+    CPIC, the body that writes these prescribing guidelines, counts this pair as an intermediate metabolizer: the
+    enzyme does less work than usual. So desipramine is expected to be cleared more slowly and to reach a higher level
+    in the blood than the same dose gives most people, which makes side effects more likely. CPIC's current record for
+    desipramine suggests the prescriber consider a starting dose a quarter lower than the recommended one, then adjust
+    it by how you respond. The prescriber can check the amount of the medicine in your blood to guide the dose. It
+    calls this advice optional, the lowest of its three grades. When the 2016 guideline was written, a pair like
+    yours, one working copy beside one that makes no enzyme, was counted as a normal metabolizer, and the guideline
+    noted that studies sorted such people inconsistently. The advice is also carried over from studies of two related
+    medicines, amitriptyline and nortriptyline; fewer studies looked at desipramine itself. What the guideline counts
+    as well shown is the link between this gene and the level of the drug in the blood; it says the link with how well
+    treatment goes is less well shown. A result like this is most useful when the medicine is being started: after
+    months on it the dose has often been adjusted already. Some other medicines block this enzyme strongly; the
+    guideline notes a suggestion to treat a person taking one of those as a poor metabolizer whatever their genes say.
+    Any change to what you take is your prescriber's to make; nothing here is a reason to change or stop a medicine on
+    your own.
 studies:
 - note: pmid-27997040
   quote: q16

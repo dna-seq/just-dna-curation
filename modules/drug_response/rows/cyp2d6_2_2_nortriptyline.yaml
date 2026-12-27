@@ -35,23 +35,23 @@ contexts:
 - clinical_context: any_use
   recommendation_strength: strong
   state: neutral
-  phenotype: Nortriptyline likely usual, copies not counted
+  phenotype: Nortriptyline clearance uncertain without copy count
   conclusion: >-
-    This advice applies where nortriptyline is started at the higher doses used for conditions such as depression. For
-    the lower doses used for conditions such as nerve pain the guideline gives separate advice, which this text does
-    not cover. Nortriptyline is one of the older antidepressants called tricyclics, a group of medicines used for
-    depression, nerve pain and to prevent migraine. The enzyme the gene CYP2D6 makes breaks it down into less active
-    forms, so how much work the enzyme does sets how much of the drug stays in the blood. The markers in your file
-    match a version (*2) that works as the common one does. This test cannot tell how many copies of the gene you
-    have, nor detect all rearranged versions of it. So this reading should be confirmed by a test that counts the
-    gene's copies before anyone acts on it. Extra working copies, which this test cannot see, would clear the drug
-    faster than usual, so it might not work; for that result the guideline prefers another medicine. If you carry two
-    copies of that version, one from each parent, CPIC, the body that writes these prescribing guidelines, counts the
-    pair as a normal metabolizer, so your body is expected to clear nortriptyline at the usual rate. The 2016 CPIC
-    guideline advises starting at the recommended dose. It calls this advice strong, the highest of its three grades.
-    Some other medicines block this enzyme strongly; the guideline notes a suggestion to treat a person taking one of
-    those as a poor metabolizer whatever their genes say. Any change to what you take is your prescriber's to make;
-    nothing here is a reason to change or stop a medicine on your own.
+    This advice applies where nortriptyline is started at the higher doses used for conditions such as depression. The
+    lower doses used for conditions such as nerve pain are outside this advice. Nortriptyline is one of the older
+    antidepressants called tricyclics, a group of medicines used for depression, nerve pain and to prevent migraine.
+    The enzyme the gene CYP2D6 makes breaks it down into less active forms, so how much work the enzyme does sets how
+    much of the drug stays in the blood. The markers in your file match a version (*2) that works as the common one
+    does. This test cannot tell how many copies of the gene you have, nor detect all rearranged versions of it. So
+    this reading should be confirmed by a test that counts the gene's copies before anyone acts on it. If a test that
+    counts copies showed extra working copies, the enzyme would clear the drug faster than usual and it might not
+    work; for that confirmed result the guideline prefers another medicine. If you carry two copies of that version,
+    one from each parent, CPIC, the body that writes these prescribing guidelines, counts the pair as a normal
+    metabolizer, so your body is expected to clear nortriptyline at the usual rate. The 2016 CPIC guideline advises
+    starting at the recommended dose. It calls this advice strong, the highest of its three grades. Some other
+    medicines block this enzyme strongly; the guideline notes a suggestion to treat a person taking one of those as a
+    poor metabolizer whatever their genes say. Any change to what you take is your prescriber's to make; nothing here
+    is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-27997040
   quote: q15

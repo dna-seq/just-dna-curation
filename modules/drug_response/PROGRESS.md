@@ -199,8 +199,11 @@ venlafaxine (pmid-37032427, in the corpus), nortriptyline and desipramine (pmid-
   score. For nortriptyline at 1.0 (`*1/*4`, `*1/*6`, `*2/*4`, `*2/*6`) that is optional where the frozen seed says
   moderate; the text says the pair was counted as normal in 2016. Desipramine's lines agree with the seed: optional for
   every reduced result, because the advice is carried over from amitriptyline and nortriptyline.
-- An ordinary result's text says extra working copies, which the test cannot see, would clear the drug faster, and
-  that the guideline then prefers another medicine.
+- **The model-reviewer's wording (655479754)**: headlines "clearance uncertain without copy count", "may leave your
+  body slowly", "may accumulate in your body"; the side-effect risk is in the text below. An ordinary result's text
+  says that extra working copies, if a copy-counting test showed them, would clear the drug faster, and that the
+  guideline prefers another medicine for that confirmed result. Monitoring is said as the prescriber checking the
+  amount of the medicine in the blood.
 - `check rows` fails on the README alone until the module seat adds the heritability line for the new section.
 
 Next for this gene: paroxetine and venlafaxine (pmid-37032427), atomoxetine (pmid-30801677, two populations),
