@@ -232,5 +232,29 @@ venlafaxine (pmid-37032427, in the corpus), nortriptyline and desipramine (pmid-
   not that the result makes no difference.
 - `check rows` fails on the README alone until the module seat adds heritability lines for the two new sections.
 
-Next for this gene: atomoxetine (pmid-30801677, two populations), metoprolol (pmid-38951961).
+## CYP2D6: atomoxetine (2026-12-27)
 
+- **21 rows over the panel's 21 pairs, each with two contexts**, adults and children, from CPIC's 2019 guideline
+  (corpus/pmid-30801677.md, 37 quotes, full text) and CPIC's database (corpus/db-cpic-2026-12-27.md, third reading,
+  q49 to q67). Scripts `curator-scripts/drugs2d6/atx_notes.py`, `atx_rows.py`, `cpic_db3.py`. Plan to the
+  model-reviewer in 655486184, its answer 655486574.
+- **Four pairs carry different advice than the panel's lines** (`*1/*4`, `*1/*6`, `*2/*4`, `*2/*6`, a score of 1.0):
+  the panel keys the advice on the phenotype's name and gives them the slow start; the guideline and the database give
+  a score of 1.0 without `*10` the ordinary start. The grades agree everywhere: moderate, and strong for a poor result
+  in children. Such a row's tier is the children's and each text states its own grade.
+- **`*41/*41` moved between the paper and today**: 1.0 without `*10` in 2019 (ordinary steps), 0.5 now (slower steps,
+  as the database and the panel have it). The row's reason says so.
+- **The direction is two-sided and the texts say both sides**: slower clearance brings more side effects and more
+  improvement; an ordinary result responds less often than a poor one. No text calls a result good or bad.
+- **No dose figure in a reader's text**: the steps are said in words, the figures stay in the quoted table lines. A
+  blood-level check comes before any increase for a child who clears the drug slowly (the model-reviewer).
+- **Headline at a score of 1.0 is "Atomoxetine may clear somewhat more slowly"**: the reviewer's own wording has
+  seven words and `check rows` holds a headline to six.
+- New in `vocab.yaml`: the contexts `adults` and `children` (exported as the panel's "adults" and "pediatrics"), the
+  group `atomoxetine_cpic`, the drug in `release_drugs`.
+- Not read: the Dutch working group's advice on atomoxetine. If it differs from CPIC's, the texts must say so, as
+  venlafaxine's do.
+- `check rows` fails on the README alone until the module seat adds the heritability line for the new section.
+
+Next for this gene: metoprolol (pmid-38951961). Before it: the thiopurine texts against CPIC's updated guideline
+(the model-reviewer, 655485420).

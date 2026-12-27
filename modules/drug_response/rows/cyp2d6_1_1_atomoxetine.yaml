@@ -1,0 +1,205 @@
+diplotype:
+  gene: CYP2D6
+  haplotype_a: '*1'
+  haplotype_b: '*1'
+gene: CYP2D6
+drug: atomoxetine
+group: atomoxetine_cpic
+verdict: kept
+verdict_reason: >-
+  Kept from the panel: CPIC's 2019 guideline gives this advice for atomoxetine and grades it moderate, for children
+  (pmid-30801677#q24) and for adults (pmid-30801677#q30), as the panel's own diplotypes.csv lines do, and CPIC's
+  database carries the same advice and grade at this pair's activity score (db-cpic-2026-12-27#q65,
+  db-cpic-2026-12-27#q56). The phenotype follows the current scoring (pmid-33387367#q13). The panel cannot count the
+  gene's copies, which the guideline says a test should (pmid-30801677#q21). Compared against production
+  just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it names no CYP2D6 row at all, so this answer
+  repeats nothing in production.
+tier:
+  value: A
+  cites:
+  - pmid-30801677#q24
+  - pmid-30801677#q30
+  - db-cpic-2026-12-27#q65
+  - db-cpic-2026-12-27#q56
+flags:
+- token: limited_panel
+  cites:
+  - pmid-30801677#q21
+phenotype_call:
+  phenotype: Normal Metabolizer
+  cites:
+  - pmid-33387367#q13
+  - db-cpic-2026-12-27#q1
+  - db-cpic-2026-12-27#q1
+contexts:
+- clinical_context: adults
+  recommendation_strength: moderate
+  state: neutral
+  phenotype: Atomoxetine clearance uncertain without copy count
+  conclusion: >-
+    Atomoxetine is a non-stimulant medicine for attention-deficit/hyperactivity disorder (ADHD). The enzyme the gene
+    CYP2D6 makes clears it from the body. When that enzyme does less work, more of the medicine stays in the blood.
+    What follows is the advice for adults. At the places this test reads, the markers in your file match the common
+    form (*1). This test cannot tell how many copies of the gene you have, nor detect all rearranged versions of it.
+    So this reading should be confirmed by a test that counts the gene's copies before anyone acts on it. Extra copies
+    can matter, depending on which version you carry. If a more complete test predicts that your body clears this
+    medicine unusually fast, the guideline keeps the same steps; it says, on very limited data, that the usual doses
+    are then unlikely to leave enough of the medicine in the blood. If you carry two copies of that version, one from
+    each parent, CPIC, the body that writes these prescribing guidelines, counts the pair as a normal metabolizer, so
+    your body is expected to clear atomoxetine at the usual rate. The guideline notes that people with this result
+    respond to atomoxetine less often than poor metabolizers, people with no working copy, and more often than they do
+    stop it because it is not working. The 2019 CPIC guideline advises the usual start for adults: begin at the
+    starting dose and raise it after three days. If the medicine is not working after two weeks and causes no side
+    effects, the prescriber can consider raising the dose once more; if it still is not working two weeks later, the
+    prescriber can check the amount of the medicine in the blood and, if that amount is low, consider raising the dose
+    in proportion. The guideline adds that some people may need more than the usual top dose. It calls this advice
+    moderate, the middle of its three grades. The guideline adds that some other medicines strongly block this enzyme,
+    bupropion, fluoxetine and paroxetine among them: a person taking one clears atomoxetine as slowly as someone with
+    no working copy, even with an ordinary result here. It also says the gene result is one of several things a
+    prescriber weighs. Any change to what you take is your prescriber's to make; nothing here is a reason to change or
+    stop a medicine on your own.
+- clinical_context: children
+  recommendation_strength: moderate
+  state: neutral
+  phenotype: Atomoxetine clearance uncertain without copy count
+  conclusion: >-
+    Atomoxetine is a non-stimulant medicine for attention-deficit/hyperactivity disorder (ADHD). The enzyme the gene
+    CYP2D6 makes clears it from the body. When that enzyme does less work, more of the medicine stays in the blood.
+    What follows is the advice for children. At the places this test reads, the markers in your file match the common
+    form (*1). This test cannot tell how many copies of the gene you have, nor detect all rearranged versions of it.
+    So this reading should be confirmed by a test that counts the gene's copies before anyone acts on it. Extra copies
+    can matter, depending on which version you carry. If a more complete test predicts that your body clears this
+    medicine unusually fast, the guideline keeps the same steps; it says, on very limited data, that the usual doses
+    are then unlikely to leave enough of the medicine in the blood. If you carry two copies of that version, one from
+    each parent, CPIC, the body that writes these prescribing guidelines, counts the pair as a normal metabolizer, so
+    your body is expected to clear atomoxetine at the usual rate. The guideline notes that people with this result
+    respond to atomoxetine less often than poor metabolizers, people with no working copy, and more often than they do
+    stop it because it is not working. The 2019 CPIC guideline advises the usual start for children: begin at the
+    starting dose for the child's weight and raise it after three days. If the medicine is not working after two weeks
+    and causes no side effects, the prescriber can check the amount of the medicine in the blood and, if that amount
+    is low, consider raising the dose in proportion. It calls this advice moderate, the middle of its three grades.
+    The guideline adds that some other medicines strongly block this enzyme, bupropion, fluoxetine and paroxetine
+    among them: a person taking one clears atomoxetine as slowly as someone with no working copy, even with an
+    ordinary result here. It also says the gene result is one of several things a prescriber weighs. Any change to
+    what you take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+studies:
+- note: pmid-30801677
+  quote: q24
+  role: anchor
+  population: >-
+    People given atomoxetine in the studies the guideline reviews, children
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation for a normal metabolizer, Table 2 (children), 2019"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for children, as it stood in 2019
+  curator: claude-fable-5-2
+- note: pmid-30801677
+  quote: q30
+  role: other
+  population: >-
+    People given atomoxetine in the studies the guideline reviews, adults
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation for a normal metabolizer, Table 3 (adults), 2019"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for adults, as it stood in 2019
+  curator: claude-fable-5-2
+- note: pmid-33387367
+  quote: q13
+  role: other
+  population: >-
+    People whose pair of CYP2D6 versions gives this activity score
+  study_design: clinical_guideline
+  analysis_note: "CPIC's assignment of a phenotype to each activity score, Table 1 of its 2021 opioid guideline"
+  statistical_test: >-
+    The guideline body's current assignment of a phenotype to an activity score
+  curator: claude-fable-5-2
+- note: pmid-30801677
+  quote: q21
+  role: other
+  population: >-
+    People tested for CYP2D6 versions
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that a test should count the gene's copies, 2019"
+  statistical_test: >-
+    The prescribing guideline's statement on missing and extra copies of this gene, 2019
+  curator: claude-fable-5-2
+- note: pmid-30801677
+  quote: q2
+  role: other
+  population: >-
+    People given atomoxetine
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of what the enzyme does to atomoxetine, 2019"
+  statistical_test: >-
+    The prescribing guideline's description of how the drug is processed, 2019
+  curator: claude-fable-5-2
+- note: pmid-30801677
+  quote: q7
+  role: other
+  population: >-
+    People with a poor CYP2D6 result compared with everyone else, given atomoxetine
+  study_design: clinical_guideline
+  analysis_note: "CPIC's summary of response and side effects by result, 2019"
+  statistical_test: >-
+    The prescribing guideline's summary of the evidence, 2019
+  curator: claude-fable-5-2
+- note: pmid-30801677
+  quote: q19
+  role: other
+  population: >-
+    People taking atomoxetine with a medicine that blocks CYP2D6
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on medicines that block the enzyme, 2019"
+  statistical_test: >-
+    The prescribing guideline's caveat on other medicines, 2019
+  curator: claude-fable-5-2
+- note: pmid-30801677
+  quote: q20
+  role: other
+  population: >-
+    People taking atomoxetine with a medicine that blocks CYP2D6
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that such a person resembles a poor metabolizer, 2019"
+  statistical_test: >-
+    The prescribing guideline's caveat on other medicines, 2019
+  curator: claude-fable-5-2
+- note: pmid-30801677
+  quote: q22
+  role: other
+  population: >-
+    People prescribed atomoxetine
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that the genotype is one piece of information among several, 2019"
+  statistical_test: >-
+    The prescribing guideline's caveat on what else bears on prescribing, 2019
+  curator: claude-fable-5-2
+- note: pmid-30801677
+  quote: q8
+  role: other
+  population: >-
+    People with a poor CYP2D6 result compared with everyone else, given atomoxetine
+  study_design: clinical_guideline
+  analysis_note: "CPIC's summary of who improves and who stops, 2019"
+  statistical_test: >-
+    The prescribing guideline's summary of the evidence, 2019
+  curator: claude-fable-5-2
+- note: pmid-30801677
+  quote: q12
+  role: other
+  population: >-
+    People whose CYP2D6 result predicts ultrarapid metabolism, the enzyme working unusually fast
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on ultrarapid metabolizers, 2019"
+  statistical_test: >-
+    The prescribing guideline's statement on people whose enzyme works unusually fast, 2019
+  curator: claude-fable-5-2
+- note: pmid-30801677
+  quote: q13
+  role: other
+  population: >-
+    People with a normal or ultrarapid CYP2D6 result given atomoxetine
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of its advice for normal and ultrarapid metabolizers, 2019"
+  statistical_test: >-
+    The prescribing guideline's reasoning for its advice, 2019
+  curator: claude-fable-5-2

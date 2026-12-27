@@ -49,6 +49,10 @@ groups:
     method: clinical-guideline
     category: "Paroxetine and venlafaxine: how your body processes them"
     source: "the CPIC guideline for serotonin reuptake inhibitor antidepressants, 2023 update (pmid-37032427)"
+  atomoxetine_cpic:
+    method: clinical-guideline
+    category: "Atomoxetine for ADHD: how fast your body clears it"
+    source: "the CPIC guideline for CYP2D6 genotype and atomoxetine therapy, 2019 (pmid-30801677)"
 
 directions: [higher, lower, unknown]
 orientation: "the allele pair written as the panel's own diplotypes.csv writes it, which orders the two as text and
@@ -57,7 +61,7 @@ orientation: "the allele pair written as the panel's own diplotypes.csv writes i
 weight_scales:
   none:
     compute: none
-    groups: [clopidogrel_cpic, acid_blocker_cpic, citalopram_cpic, thiopurine_cpic, opioid_cpic, tamoxifen_cpic, tricyclic_cpic, paroxetine_venlafaxine_cpic]
+    groups: [clopidogrel_cpic, acid_blocker_cpic, citalopram_cpic, thiopurine_cpic, opioid_cpic, tamoxifen_cpic, tricyclic_cpic, paroxetine_venlafaxine_cpic, atomoxetine_cpic]
 
 significance:
   significant: 5.0e-8
@@ -94,6 +98,12 @@ clinical_contexts:
   any_use:
     exports: "general"
     says: "any reason the drug is prescribed: the guideline gives one piece of advice for all of them"
+  adults:
+    exports: "adults"
+    says: "treatment of an adult: the guideline has a table of its own for adults"
+  children:
+    exports: "pediatrics"
+    says: "treatment of a child: the guideline has a table of its own for children"
 
 # CPIC's own strengths, and `none` for a pair and context the guideline declines to advise on. `none`
 # is a finding of its own: the guideline declined, which a row says in those words.
@@ -105,7 +115,7 @@ recommendation_strengths: [strong, moderate, optional, none]
 # 653155453). A curated row for a drug not named here is refused, so nothing is dropped in silence.
 # Each later gene adds one line here rather than a re-seed. REQUIREMENTS decision 1 sets the first
 # release at clopidogrel and CYP2C19 alone.
-release_drugs: [mercaptopurine, azathioprine, thioguanine, clopidogrel, omeprazole, lansoprazole, pantoprazole, dexlansoprazole, citalopram, escitalopram, codeine, tramadol, hydrocodone, tamoxifen, nortriptyline, desipramine, paroxetine, venlafaxine]
+release_drugs: [mercaptopurine, azathioprine, thioguanine, clopidogrel, omeprazole, lansoprazole, pantoprazole, dexlansoprazole, citalopram, escitalopram, codeine, tramadol, hydrocodone, tamoxifen, nortriptyline, desipramine, paroxetine, venlafaxine, atomoxetine]
 
 heritability:
 heritability_unknown:
@@ -131,5 +141,8 @@ heritability_unknown:
     carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
     which is what a heritability figure measures."
   paroxetine_venlafaxine_cpic: "a share for a population does not apply here. This section reads the two gene versions you
+    carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
+    which is what a heritability figure measures."
+  atomoxetine_cpic: "a share for a population does not apply here. This section reads the two gene versions you
     carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
     which is what a heritability figure measures."
