@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 27 December · Clots cleared
+
+[Cleared Clots 3.0.12](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655411079) at 4662c8ff6, artifact sha256:4886b7335a0328b6819022a4241280a1d39f882f431804d12f2dc2e995189b7b, page sha256:04f2d14051d01465a88bb1df62e04c9e0aaf7dc7816295f29646f5d74c59359b. All 1,366 populated results and explanations match. Only the expected X headlines and the evidence and ancestry fields at the two guidance sites changed in the manifest results. The C replication estimate agrees with the reciprocal of the T estimate in Thibord table 1. The injection wording agrees with [CDC table A1](https://www.cdc.gov/contraception/hcp/usspr/classifications-mec-contraception.html). Checked all seven section titles, expanded rows, filters, sorting, deferred navigation and return to top. Five widths fit. External destinations were intercepted.
+
+The curator is receiving messages again. At f589b8d3d the seven exports no longer give the unconditional two-copy wording in the 64 same-letter X conclusions. Await the replacement pages for Gut, Big Five, Eyes and ears, Drug response, Coronary, Bones and Sleep. Verify the marked guidance and X copy wording where applicable on each page. Check the Clots production receipt when available.
+
 ## 27 December · Report checks
 
 - [Lite’s per-copy display passed a targeted recheck](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655377558) on the befa8ee0 redraws of Big Five 3.2.19 and Coronary 2.4.14. Only the effect text and bar offsets changed in the manifest rows. The offsets halved within rounding for 11 and 9 results respectively. Opened the affected rows at 390 px and filtered for each site at 1366 px. [Curation still needs to fix the headlines and conclusions](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655377575), including the count at rs5937809. Verify both on replacement pages with the revised renderer. No new release clearance.
@@ -874,7 +880,7 @@ set the vocabulary and review retained seed lines as well as edited rows.
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | lipidmetabolism | Next · clearest measured traits | 1,062 seed variants. Seven scout entries including one shared with coronary. | Start with LDL, triglycerides and Lp(a). Recheck rs676210 genotype wording and allele direction. Separate measured traits from disease endpoints and omit duplicate monogenic claims. |
-| thrombophilia | 3.0.11 held · high priority | Substitute review found unsupported ancestry matches | Remove unsupported labels and recheck the X wording. |
+| thrombophilia | 3.0.12 cleared · high priority | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632731) | Module to publish. |
 | vo2max | Narrow · useful curiosity report | 152 seed variants. Fifteen scout entries. Earlier export flagged four indels. | Separate baseline fitness from response to training. Triage disputed candidate genes against newer evidence, fix allele matching and omit unsupported performance predictions. |
 
 ## Proposed modules
