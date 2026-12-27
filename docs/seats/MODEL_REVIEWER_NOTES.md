@@ -1,5 +1,12 @@
 # Module release readiness
 
+## 27 December · Mood, mind and habits
+
+[Recommended the planned habits trait first](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655591457) at [the proposal revision](https://github.com/dna-seq/just-dna-curation/commit/7c60352ee). Diagnosis-only rows remain on hold.
+[Zhou](https://pmc.ncbi.nlm.nih.gov/articles/PMC10719093/) combines diagnoses and questionnaire responses. All 85 European leads in Supplementary Table 1 clear the threshold with concordant beta and Z signs. Seven pairs need strand resolution.
+The table uses hg19 and effective N. No interpretable unit established for pooled beta. Icick lacks direction and cannot independently replicate this endpoint.
+No rows at review. Check the first small set for allele alignment, contrasting findings in Table 2, neutral wording and the precise trait before cohort review.
+
 ## 27 December · Final coronary email
 
 [Cleared the rewritten seventh draft](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655586157) in the [final set](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655585975), which supersedes the earlier wording.
