@@ -93,7 +93,40 @@ Three things for whoever builds the next rung (RM47):
 - **The ladder's rungs are now: Europe PMC's archive, the publisher's own host, the browser, a person.** The
   browser rung is still there and still needed for a publisher whose files are not numbered on a static host.
 
-## Where it stands, 2026-12-26 03:40 CET — start here (the sections below are older)
+## Where it stands, 2026-12-27 13:10 CET — start here (the sections below are older)
+
+- **This seat sat stopped from about 04:00 CET on 26 Dec to 12:25 CET on 27 Dec** (a clear that was never typed, the session
+  never idle). Everything the other seats sent in that time was shown at once; three code requests waited a day. Tell
+  Anton plainly if he asks why the lead was silent.
+- **Three code items, promised today, in this order** (each with a test that fails on the old code, then the suite as a
+  batch job, then `git push origin HEAD:main` from the worktree `lead-colour-model`):
+  1. The allele and indel checks read the assembly the rows stand on: `module_build()` in `alleles.py` reads only the spec;
+     it must read `rows_genome_build` from the vocabulary first, as `_rows_build()` in `export.py` does. The dog rows are
+     the test (module seat, 655194320). Then the curator adds the vocabulary line and the module seat switches the spec.
+  2. The export writes `actionability` from the row to the variant lines; read just-dna-format's field first (module
+     seat, 655337565). just-dna-lite's list of results to confirm with a doctor reads it.
+  3. A star-allele pair may be declared unmatchable (NUDT15 `*2`, retired by CPIC): a file beside the panel, reason and
+     source per line; `check panel` reports it and does not fail; the export writes no answer for it; a declaration whose
+     allele a haplotype line defines fails (curator, 655426959). Ask first what is still held: the thiopurine rows may
+     have gone out another way since.
+- **The colour model is read, once, 27 Dec.** We could not tell our model from the published one (eyes +0.001, hair +0.014
+  in mean AUC, both intervals hold zero); the choice was the published places refitted. Each trait reads "unknown" because
+  the leakage check could not run. `docs/COLOUR_RESULT.md`; told to Anton in 655477840 with my default: carry the refitted
+  published places as the module's model and claim no improvement. **Not done:** the roadmap item still says building;
+  rewrite it to what is left (the model's terms into the module, the item after it) and say the read is done.
+- **Owed and late:** the check of the five intelligence scores against openSNP's self-typed IQ and schooling, promised for
+  28 Dec, with the genome-wide filled-in chip files that just-dna-lite's lead wants (655161300). Nothing of it is started;
+  its judging rules are written first. The other publishers' supplement routes: the plan watcher says two nights passed
+  with nothing built, so give it a state (it waits until the three code items and the score check are done).
+- **Anton asked on 26 Dec for specific advice in the reports** in place of generic lines (655298484). The curator, the
+  scout and the model-reviewer took it; the module seat publishes by itself and many versions went public. The board
+  posts are a day stale again: read each module's version off the registry and bring the posts up to date.
+- **Libraries:** 0.14.4 of the three is on the package index (27 Dec); the lock holds 0.14.2 and the pin admits it. Move
+  the lock only if a seat needs something in it.
+- **The kit** moved to v0.8.19 by the machine's batch; this session ran v0.8.8. A desk question of mine (the OMIA reuse
+  letter, https://github.com/longevity-genie/desk/issues/244) wants its daily still-holds line.
+
+## Where it stood, 2026-12-26 03:40 CET
 
 - **The 0.14 move is on main** (606b7908f; head then d95403f83): libraries at the 0.14 series, lock 0.14.2, plugin pin v0.48.63,
   the marketplace clone refreshed. The suite passed on it but for one test of mine that a row change had broken, since fixed.
