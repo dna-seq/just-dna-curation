@@ -10,9 +10,12 @@ verdict_reason: >-
   CPIC's 2018 tamoxifen guideline grades its advice strong for this pair's activity score (pmid-29385237#q13), and
   CPIC's database, which keys the advice on the score under today's values, gives the same grade
   (db-cpic-2026-12-27#q7). The panel's own diplotypes.csv line carries the same grade. The phenotype follows the
-  current scoring (pmid-33387367#q15). The panel cannot count the gene's copies, which the guideline says a test
-  should include (pmid-29385237#q6). Compared against production just-dna-seq/pharmgkb 1.0.3 on drug, clinical context
-  and claim: it names no CYP2D6 row at all, so this answer repeats nothing in production.
+  current scoring (pmid-33387367#q15). The guideline covers treatment after surgery for breast cancer that responds to
+  oestrogen and no other use of the drug (pmid-29385237#q15), and the text opens with that limit; the context key
+  stays the panel's general one, because the vocabulary allows one key per exported context. The panel cannot count
+  the gene's copies, which the guideline says a test should include (pmid-29385237#q6). Compared against production
+  just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it names no CYP2D6 row at all, so this answer
+  repeats nothing in production.
 tier:
   value: S
   cites:
@@ -34,21 +37,23 @@ contexts:
   state: risk
   phenotype: Tamoxifen likely to work less well
   conclusion: >-
-    Tamoxifen is a medicine for breast cancers that grow in response to the hormone oestrogen. Much of its effect
-    comes from stronger forms of it, endoxifen above all, which the enzyme the gene CYP2D6 makes produces from it. The
-    markers in your file match a version (*4) that makes no working enzyme. This test cannot tell how many copies of
-    the gene you have, nor detect all rearranged versions of it. So this reading should be confirmed by a test that
-    counts the gene's copies before anyone acts on it. If you carry two copies of that version, one from each parent,
-    the guideline counts the pair as a poor metabolizer: neither copy makes working enzyme. So your body is expected
-    to make much less endoxifen, and in some studies women with such results had a higher chance of the cancer
-    returning on tamoxifen. The 2018 CPIC guideline recommends another hormone treatment instead: an aromatase
-    inhibitor, a medicine that lowers oestrogen, for women after the menopause, or an aromatase inhibitor together
-    with treatment that switches off the ovaries for women before it. It notes that these treatments do better than
-    tamoxifen whatever the genes say, and that women with this result who switched from tamoxifen to an aromatase
-    inhibitor were at no higher risk of the cancer returning. A higher dose of tamoxifen raises endoxifen but not to
-    the usual level; the guideline says it can be considered only where an aromatase inhibitor cannot be used. It
-    calls this advice strong, the highest of its three grades. Any change to what you take is your prescriber's to
-    make; nothing here is a reason to change or stop a medicine on your own.
+    This advice applies to women taking tamoxifen after surgery for early oestrogen-sensitive breast cancer, to reduce
+    the chance of it returning. The guideline does not cover tamoxifen taken to prevent a first cancer or for cancer
+    that has spread. Tamoxifen is a medicine for breast cancers that grow in response to the hormone oestrogen. Much
+    of its effect comes from stronger forms of it, endoxifen above all, which the enzyme the gene CYP2D6 makes
+    produces from it. The markers in your file match a version (*4) that makes no working enzyme. This test cannot
+    tell how many copies of the gene you have, nor detect all rearranged versions of it. So this reading should be
+    confirmed by a test that counts the gene's copies before anyone acts on it. If you carry two copies of that
+    version, one from each parent, the guideline counts the pair as a poor metabolizer: neither copy makes working
+    enzyme. So your body is expected to make much less endoxifen, and in some studies women with such results had a
+    higher chance of the cancer returning on tamoxifen. The 2018 CPIC guideline recommends another hormone treatment
+    instead: an aromatase inhibitor, a medicine that lowers oestrogen, for women after the menopause, or an aromatase
+    inhibitor together with treatment that switches off the ovaries for women before it. It notes that these
+    treatments do better than tamoxifen whatever the genes say, and that women with this result who switched from
+    tamoxifen to an aromatase inhibitor were at no higher risk of the cancer returning. A higher dose of tamoxifen
+    raises endoxifen but not to the usual level; the guideline says it can be considered only where an aromatase
+    inhibitor cannot be used. It calls this advice strong, the highest of its three grades. Any change to what you
+    take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-29385237
   quote: q13
@@ -79,6 +84,16 @@ studies:
   analysis_note: "CPIC's statement on rare versions and copy number in a test, 2018"
   statistical_test: >-
     The prescribing guideline's statement of what a genetic test of this gene should include, 2018
+  curator: claude-fable-5-2
+- note: pmid-29385237
+  quote: q15
+  role: other
+  population: >-
+    Women given tamoxifen after surgery for breast cancer that responds to oestrogen
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of the one setting its advice covers, 2018"
+  statistical_test: >-
+    The prescribing guideline's statement of its scope, 2018
   curator: claude-fable-5-2
 - note: pmid-29385237
   quote: q2
