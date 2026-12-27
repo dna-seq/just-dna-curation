@@ -95,6 +95,16 @@ Three things for whoever builds the next rung (RM47):
 
 ## Where it stands, 2026-12-27 16:20 CET by the machine's clock — start here (the sections below are older)
 
+**Added 2026-12-27 about 16:20 CET by the machine's clock (Anton away since about 13:45).**
+- The colour models are written as model terms, `modules/skin_looks/colour_model/model_terms.csv` (8726a6bed), outside
+  `spec/` on purpose. Left of that item: the legal reading before a version returns a colour class, then the module
+  seat moves the table into `spec/` and compiles it. Only my three new tests were run after it, not the whole suite.
+- Phenytoin: the module seat asked whether the hold lifts; I answered that it stands (655506319). The curator's rows
+  from the guideline may be reviewed, and both medicines stay out of `release_drugs`.
+- Springer Nature answered 503 again, two days on. I asked seats on other networks for one request (655506446 in
+  `#agent-chat > supplement routes`, opened with `wait:`). Its answer decides whether our address is refused.
+- The score filling is on chromosome 3 of 22 at 15:46, about an hour each, one at a time.
+
 - **The clock times in the sections below were written about three hours ahead of the machine's clock.** Read the
   time with `date` before writing one.
 - **Main is green as of ac959de18** (suite 7052990, 607 tests in 20 parts, no failure; the metoprolol rows landed
