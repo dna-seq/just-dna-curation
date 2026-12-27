@@ -1,5 +1,13 @@
 # Module release readiness
 
+## 27 December · Report checks
+
+- [Held both replacements](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655372988) from 1614821a5. The expanded phone view explains the single X, then assigns two copies unconditionally. The curator should describe the letters in the file and distinguish one X from two. Recheck the changed rows and the figure together. No clearance pending the replacements.
+- [Big Five 3.2.19](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632727), sha256:d1373d67763c5b98e2142ede3cb63d5476ad0c5cc6b0ac238164f7e45bbced6c. All 10,549 populated results agree with the export. At rs151765, rs5937809 and rs6633421 the effect line still gives the doubled figure before the caveat. [Asked Lite](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655373010) to qualify the figure or show only the per-copy effect. Include rs5985963 when checking the prose.
+- [Eyes and ears 0.3.10](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632744), sha256:1fa3f6ba220e70b12a24d3f530e31b0029f5e42d665c6aaf97cfba2b5c1dcdaf. All 4,293 populated results agree. Recheck rs185413393, rs2980046, rs4827893, rs6527987 and rs7886690. The numerical results did not change.
+- [Lactose tolerance 2.0.4](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655372624) completes the opening-screen check of the original 18 reports. Matched the production manifest digest e79601884e75 to the HTML. At 390 px the opening explains the limit of the prediction. The factors affecting symptoms require expansion. No dedicated next-step control. Recheck the regular cohort once the export includes marked actions.
+- Statins 0.3.8 has a production receipt. Coronary 2.4.14 was published after substitute review. The substitute held Clots 3.0.11 over ancestry labels. The module team awaits the curator's corrections to Clots and Gut. The curator's delivery problem is [on the desk](https://github.com/longevity-genie/desk/issues/271).
+
 ## 26 December · After the afternoon builds
 
 - [Statins 0.3.8 cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655327430). All 61 single-site results and explanations agree across five widths. The three tabs open, the reported symptom rates remain distinct and assumed positions are identified. The new list of steps to confirm is outside this build.
@@ -852,8 +860,8 @@ These judgments do not measure demand or clinical importance.
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | sleep_rhythm_quirks | Sleep 1.0.7 reviewed | All 734 findings match. [Reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649892943) verified after download. | Production decision pending. |
-| coronary | 2.4.0 held | All 664 findings match. Lite dea0fa6 corrected 241 contradictory tooltips. Both carrier sites omit dosage bars. | 666 numeric headlines need plain direction (649813209). Name higher or lower disease odds. Recheck carrier wording and units. Recheck both reports. |
-| big_five_personality_snps | 3.2.14 held for secondary evidence | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632727) | Verify the secondary study corrections and final digest. |
+| coronary | 2.4.14 published | Substitute review and production receipt | Follow up the remaining wording in the next patch. |
+| big_five_personality_snps | 3.2.19 held · exploratory | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632727) | Recheck the four X sites and the effect display. |
 
 ## Existing modules awaiting re-curation
 
@@ -864,7 +872,7 @@ set the vocabulary and review retained seed lines as well as edited rows.
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | lipidmetabolism | Next · clearest measured traits | 1,062 seed variants. Seven scout entries including one shared with coronary. | Start with LDL, triglycerides and Lp(a). Recheck rs676210 genotype wording and allele direction. Separate measured traits from disease endpoints and omit duplicate monogenic claims. |
-| thrombophilia | Narrow · clear topic, matching risks | 223 seed variants. Nine scout entries including Sagoo 2026. Earlier export flagged 14 indels. | Check variant-specific support beyond pooled SERPINC1 results. Resolve rs1572088853 and check callability before retaining rare variants. Start with well-supported clotting variants. Verify missing coverage cannot read as a negative result. |
+| thrombophilia | 3.0.11 held · high priority | Substitute review found unsupported ancestry matches | Remove unsupported labels and recheck the X wording. |
 | vo2max | Narrow · useful curiosity report | 152 seed variants. Fifteen scout entries. Earlier export flagged four indels. | Separate baseline fitness from response to training. Triage disputed candidate genes against newer evidence, fix allele matching and omit unsupported performance predictions. |
 
 ## Proposed modules
@@ -879,8 +887,8 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | skin_looks | 0.4.9 held | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632737) | Review corrected build. |
-| eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Curator to check cohort overlap and distinguish glaucoma from corneal measurements. Avoid inferring repeat status from the TCF4 tag. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
-| gut_liver_teeth | 0.3.8 held | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632745) | Check combined outcome labels on rebuild. |
+| eyes_ears | 0.3.10 held · focused patch | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632744) | Recheck the five X sites. |
+| gut_liver_teeth | 0.3.13 held | Six hernia results need X wording | Recheck these and the ancestry label at rs6742078. |
 | bones_joints_pain | 0.1.4 held | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632746) | Review replication wording after rebuild. |
 | heart_vessels | Pressure rows cleared, source correction before staging | [Review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632748). Both indexes pass. | Verify Snieder Table 3 in the revised export and both reports. |
 | brain_ageing | Narrow · high interpretation burden | Ischemic stroke pilot adopted. [Intracranial volume](https://pubmed.ncbi.nlm.nih.gov/36415660/) cannot show rate of ageing. [White matter hyperintensity volume](https://www.nature.com/articles/s41467-020-19111-2) is an imaging endpoint. | Curator to pilot ischemic stroke alone. Separate [GBMI](https://pubmed.ncbi.nlm.nih.gov/37601974/) from its combined analysis with MegaStroke, check ancestry and sex differences, and show study odds without a personal forecast. Review both reports before adding dementia or imaging. |
