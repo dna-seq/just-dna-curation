@@ -1,0 +1,207 @@
+diplotype:
+  gene: CYP2D6
+  haplotype_a: '*4'
+  haplotype_b: '*4'
+gene: CYP2D6
+drug: metoprolol
+group: metoprolol_cpic
+verdict: kept
+verdict_reason: >-
+  Kept from the panel: CPIC's 2024 guideline gives this advice for metoprolol and grades it moderate
+  (pmid-38951961#q29), as the panel's own diplotypes.csv line does, and CPIC's database carries the same advice and
+  grade at this pair's activity score (db-cpic-2026-12-27#q126). The phenotype is the guideline's own for this score
+  (pmid-38951961#q34). The panel cannot count the gene's copies, which the guideline calls essential for predicting
+  the phenotype (pmid-38951961#q22). The Dutch working group's advice, read as NCBI's summary of it in its abstract,
+  adds conditional steps for intermediate and poor results (pmid-28520381#q3) and does not contradict CPIC's; the text
+  states it beside CPIC's and the row's strength stays CPIC's. Compared against production just-dna-seq/pharmgkb 1.0.3
+  on drug, clinical context and claim: it names no CYP2D6 row at all, so this answer repeats nothing in production.
+tier:
+  value: A
+  cites:
+  - pmid-38951961#q29
+  - db-cpic-2026-12-27#q126
+flags:
+- token: limited_panel
+  cites:
+  - pmid-38951961#q22
+phenotype_call:
+  phenotype: Poor Metabolizer
+  cites:
+  - pmid-38951961#q34
+  - db-cpic-2026-12-27#q3
+  - db-cpic-2026-12-27#q3
+contexts:
+- clinical_context: any_use
+  recommendation_strength: moderate
+  state: risk
+  phenotype: Metoprolol may accumulate in your body
+  conclusion: >-
+    Metoprolol is a beta-blocker, a medicine that slows the heart and lowers blood pressure. It is used for high blood
+    pressure, heart failure, heart rhythm problems and after a heart attack. The enzyme the gene CYP2D6 makes breaks
+    it down into forms that are mostly inactive. When that enzyme does less work, more of the medicine stays in the
+    blood. The markers in your file match a version (*4) that makes no working enzyme. This test cannot tell how many
+    copies of the gene you have, nor detect all rearranged versions of it. So this reading should be confirmed by a
+    test that counts the gene's copies before anyone acts on it. If you carry two copies of that version, one from
+    each parent, CPIC, the body that writes these prescribing guidelines, counts the pair as a poor metabolizer:
+    neither copy makes working enzyme. So metoprolol is expected to be cleared much more slowly and to reach a level
+    in the blood several times higher than usual. The guideline says heart rate and blood pressure then fall more than
+    in other people. It says this may raise the risk of too slow a heartbeat, and that few studies large enough have
+    measured that risk. What it means for how patients fare in the long run, it calls unclear. The 2024 CPIC guideline
+    advises starting at the lowest recommended starting dose, raising it carefully until the medicine works or the
+    recommended dose is reached, and watching more closely for a slow heartbeat. As an alternative, it suggests the
+    prescriber consider another beta-blocker. It calls this advice moderate, the middle of its three grades. Most
+    evidence comes from adults. For children, prescribers need to use extra caution in applying it. The Dutch
+    guideline group adds a conditional step for this result, as a reference published by the US National Center for
+    Biotechnology Information summarises it. It describes the consequences as limited mainly to a slow heartbeat that
+    causes no symptoms. Where the heart rate should come down gradually, or where a slow heartbeat does cause
+    symptoms, it advises raising the dose in smaller steps, keeping to a top dose lower still, or both. The guideline
+    stresses two limits on this advice. It gives no reduced dose, and nothing in it should stop the dose being raised
+    to the level a person tolerates or the level treatment guidelines recommend, for example in heart failure or after
+    a heart attack. And for a person who already takes metoprolol and tolerates it well, it says a change made on this
+    result alone is probably unnecessary, provided the dose, the person's other medicines and their health stay the
+    same. It bases that view mainly on expert opinion. The guideline adds that some other medicines strongly block
+    this enzyme, and that a person who takes one may clear metoprolol as slowly as someone with no working copy,
+    whatever the genetic result says. It also says the gene result is one of several things a prescriber weighs,
+    alongside the liver, other heart conditions and diabetes. Any change to what you take is your prescriber's to
+    make; nothing here is a reason to change or stop a medicine on your own.
+studies:
+- note: pmid-38951961
+  quote: q29
+  role: anchor
+  population: >-
+    People given metoprolol in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 2, 2024"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for metoprolol, as it stood in 2024
+  curator: claude-fable-5-2
+- note: pmid-38951961
+  quote: q34
+  role: other
+  population: >-
+    People whose pair of CYP2D6 versions gives this activity score
+  study_design: clinical_guideline
+  analysis_note: "CPIC's assignment of a phenotype to each activity score, Table 1, 2024"
+  statistical_test: >-
+    The guideline's assignment of a phenotype to an activity score
+  curator: claude-fable-5-2
+- note: pmid-38951961
+  quote: q22
+  role: other
+  population: >-
+    People tested for CYP2D6 versions
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that the gene's copy number is needed to predict the phenotype, 2024"
+  statistical_test: >-
+    The prescribing guideline's statement on counting copies of this gene, 2024
+  curator: claude-fable-5-2
+- note: pmid-38951961
+  quote: q3
+  role: other
+  population: >-
+    People given metoprolol
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of what the enzyme does to metoprolol, 2024"
+  statistical_test: >-
+    The prescribing guideline's description of how the drug is processed, 2024
+  curator: claude-fable-5-2
+- note: pmid-38951961
+  quote: q19
+  role: other
+  population: >-
+    People who take a medicine that strongly blocks CYP2D6
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on medicines that block the enzyme, 2024"
+  statistical_test: >-
+    The prescribing guideline's caveat on other medicines, 2024
+  curator: claude-fable-5-2
+- note: pmid-38951961
+  quote: q24
+  role: other
+  population: >-
+    People prescribed metoprolol
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that the genotype is one factor among several, 2024"
+  statistical_test: >-
+    The prescribing guideline's caveat on what else bears on prescribing, 2024
+  curator: claude-fable-5-2
+- note: pmid-38951961
+  quote: q4
+  role: other
+  population: >-
+    People with a poor CYP2D6 result given the same dose of metoprolol as others
+  study_design: clinical_guideline
+  analysis_note: "CPIC's summary of drug levels in poor metabolizers, 2024"
+  statistical_test: >-
+    The prescribing guideline's summary of the evidence, 2024
+  curator: claude-fable-5-2
+- note: pmid-38951961
+  quote: q6
+  role: other
+  population: >-
+    People with a poor CYP2D6 result given metoprolol
+  study_design: clinical_guideline
+  analysis_note: "CPIC's summary of heart rate and blood pressure in poor metabolizers, 2024"
+  statistical_test: >-
+    The prescribing guideline's summary of the evidence, 2024
+  curator: claude-fable-5-2
+- note: pmid-38951961
+  quote: q7
+  role: other
+  population: >-
+    People with a poor CYP2D6 result given metoprolol
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on the risk of a slow heartbeat, 2024"
+  statistical_test: >-
+    The prescribing guideline's caveat on how well that risk has been measured, 2024
+  curator: claude-fable-5-2
+- note: pmid-38951961
+  quote: q10
+  role: other
+  population: >-
+    People given a beta-blocker whose dose is raised in steps
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that its advice must not stop dose increases, 2024"
+  statistical_test: >-
+    The prescribing guideline's limit on its own advice, 2024
+  curator: claude-fable-5-2
+- note: pmid-38951961
+  quote: q18
+  role: other
+  population: >-
+    People with a poor CYP2D6 result who already take metoprolol and tolerate it
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on patients already receiving metoprolol, 2024"
+  statistical_test: >-
+    The prescribing guideline's advice for people already on treatment, which it bases mainly on expert opinion, 2024
+  curator: claude-fable-5-2
+- note: pmid-38951961
+  quote: q16
+  role: other
+  population: >-
+    Children given a beta-blocker
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on children, 2024"
+  statistical_test: >-
+    The prescribing guideline's caveat on applying its advice to children, 2024
+  curator: claude-fable-5-2
+- note: pmid-28520381
+  quote: q3
+  role: other
+  population: >-
+    People with an intermediate or poor CYP2D6 result given metoprolol
+  study_design: review
+  analysis_note: "The Dutch working group's advice, as NCBI's Medical Genetics Summaries reports it in its abstract"
+  statistical_test: >-
+    Another guideline body's conditional advice for the same results, from a third party's summary
+  curator: claude-fable-5-2
+- note: pmid-28520381
+  quote: q2
+  role: other
+  population: >-
+    People with an intermediate or poor CYP2D6 result given metoprolol
+  study_design: review
+  analysis_note: "The Dutch working group's statement of the consequences, as NCBI's Medical Genetics Summaries reports it in its abstract"
+  statistical_test: >-
+    Another guideline body's view of what the result means, from a third party's summary
+  curator: claude-fable-5-2

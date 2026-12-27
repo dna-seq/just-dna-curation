@@ -280,3 +280,35 @@ rows (655492825) and passed the wording (655493634). It checks the grades in con
   its count of strong and moderate answers, and its list of sources).
 
 Next for CYP2D6: metoprolol (pmid-38951961).
+
+## CYP2D6: metoprolol (2026-12-27)
+
+- **21 rows over the panel's 21 pairs, one context**, from CPIC's 2024 beta-blocker guideline (corpus/pmid-38951961.md,
+  36 quotes, full text read whole) and CPIC's database (corpus/db-cpic-2026-12-27.md, fifth reading, q126 to q137).
+  The panel's lines agree with the database at every score in phenotype, grade and advice, so every row is `kept`:
+  7 normal pairs (strong, usual start), 11 intermediate (moderate, usual start), 3 poor (moderate: lowest starting
+  dose, a careful rise, a closer watch for a slow heartbeat, or another beta-blocker). Scripts
+  `curator-scripts/met/notes.py`, `db5.py`, `nl_note.py`, `rows.py`. Plan to the model-reviewer in 655495898, its
+  answer 655496152.
+- **An intermediate result is neutral, a poor one risk** (the model-reviewer): the guideline advises the usual start
+  for an intermediate result despite the higher drug level and names no harm.
+- **The Dutch advice is stated beside CPIC's, as conditional steps and not as a disagreement.** It is read from the
+  abstract of NCBI's Medical Genetics Summaries chapter (corpus/pmid-28520381.md), a third party's summary, and every
+  text says so; the chapter's Table 3 is not read. For intermediate and poor results: smaller dose steps, a lower top
+  dose, or both, where the heart rate should fall gradually or a slow heartbeat causes symptoms. For ultrarapid
+  metabolism, which the panel cannot show, a normal row sets CPIC's lack of advice beside the Dutch conditional one.
+- **Poor rows carry the guideline's two limits on its own advice**: no reduced dose and nothing that stops the dose
+  being raised to the tolerated or recommended level; and no change for someone who already tolerates the medicine,
+  provided dose, other medicines and health stay the same, which the guideline bases mainly on expert opinion.
+- **One sentence on children in every text**, the model-reviewer's: most evidence comes from adults, and prescribers
+  need extra caution in applying it to children. No separate context for children.
+- No dose figure and no fold figure in a reader's text. The texts name no blocking medicine, because the guideline's
+  own text names none (the NCBI chapter does; its sentence is quoted in the note only).
+- The phenotype is cited from this guideline's own Table 1, which uses today's activity values.
+- New in `vocab.yaml`: the group `metoprolol_cpic`, the drug in `release_drugs`.
+- `check rows` fails on the README alone until the module seat adds the heritability line for the section
+  "Metoprolol, a beta-blocker for the heart and blood pressure".
+
+Next: CYP2C9 with VKORC1. The frozen seed holds no warfarin line keyed on a CYP2C9 pair (its CYP2C9 lines are five
+anti-inflammatory medicines and phenytoin, six pairs each), and VKORC1 is a variant-only panel: the plan must say what
+a warfarin row would be keyed on before anything is written.

@@ -1,0 +1,172 @@
+diplotype:
+  gene: CYP2D6
+  haplotype_a: '*1'
+  haplotype_b: '*41'
+gene: CYP2D6
+drug: metoprolol
+group: metoprolol_cpic
+verdict: kept
+verdict_reason: >-
+  Kept from the panel: CPIC's 2024 guideline gives this advice for metoprolol and grades it strong
+  (pmid-38951961#q27), as the panel's own diplotypes.csv line does, and CPIC's database carries the same advice and
+  grade at this pair's activity score (db-cpic-2026-12-27#q131). The phenotype is the guideline's own for this score
+  (pmid-38951961#q32). The panel cannot count the gene's copies, which the guideline calls essential for predicting
+  the phenotype (pmid-38951961#q22). For ultrarapid metabolism, which this panel cannot show, the text sets CPIC's
+  lack of advice beside the Dutch working group's conditional advice, read as NCBI's summary of it in its abstract
+  (pmid-28520381#q5). Compared against production just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it
+  names no CYP2D6 row at all, so this answer repeats nothing in production.
+tier:
+  value: S
+  cites:
+  - pmid-38951961#q27
+  - db-cpic-2026-12-27#q131
+flags:
+- token: limited_panel
+  cites:
+  - pmid-38951961#q22
+phenotype_call:
+  phenotype: Normal Metabolizer
+  cites:
+  - pmid-38951961#q32
+  - db-cpic-2026-12-27#q1
+  - db-cpic-2026-12-27#q6
+contexts:
+- clinical_context: any_use
+  recommendation_strength: strong
+  state: neutral
+  phenotype: Metoprolol clearance uncertain without copy count
+  conclusion: >-
+    Metoprolol is a beta-blocker, a medicine that slows the heart and lowers blood pressure. It is used for high blood
+    pressure, heart failure, heart rhythm problems and after a heart attack. The enzyme the gene CYP2D6 makes breaks
+    it down into forms that are mostly inactive. When that enzyme does less work, more of the medicine stays in the
+    blood. The markers in your file fit these two versions: the common form (*1), and a version (*41) that works less
+    well than the common one. This test cannot count gene copies or detect all rearranged versions of the gene. So
+    this reading should be confirmed by a test that counts the gene's copies before anyone acts on it. Extra copies
+    can matter, depending on which version you carry: the body may then clear the medicine faster, so less of it stays
+    in the blood. For a result that a fuller test confirms as unusually fast enzyme work, CPIC gives no advice,
+    because it found too little evidence on whether metoprolol then works less well; that is guidance being absent,
+    not a finding that the result makes no difference. The Dutch guideline group, as a reference published by the US
+    National Center for Biotechnology Information summarises it, says the medicine works hardly less well at the usual
+    top dose with such a result; only if it does not work well enough at that dose does it advise raising the dose
+    further, within a limit and according to effect and side effects, or choosing another medicine. CPIC, the body
+    that writes these prescribing guidelines, counts this pair as a normal metabolizer, so your body is expected to
+    clear metoprolol at the usual rate. The 2024 CPIC guideline advises starting at the usual dose. It calls this
+    advice strong, the highest of its three grades. Most evidence comes from adults. For children, prescribers need to
+    use extra caution in applying it. The guideline adds that some other medicines strongly block this enzyme, and
+    that a person who takes one may clear metoprolol as slowly as someone with no working copy, whatever the genetic
+    result says. It also says the gene result is one of several things a prescriber weighs, alongside the liver, other
+    heart conditions and diabetes. Any change to what you take is your prescriber's to make; nothing here is a reason
+    to change or stop a medicine on your own.
+studies:
+- note: pmid-38951961
+  quote: q27
+  role: anchor
+  population: >-
+    People given metoprolol in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 2, 2024"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for metoprolol, as it stood in 2024
+  curator: claude-fable-5-2
+- note: pmid-38951961
+  quote: q32
+  role: other
+  population: >-
+    People whose pair of CYP2D6 versions gives this activity score
+  study_design: clinical_guideline
+  analysis_note: "CPIC's assignment of a phenotype to each activity score, Table 1, 2024"
+  statistical_test: >-
+    The guideline's assignment of a phenotype to an activity score
+  curator: claude-fable-5-2
+- note: pmid-38951961
+  quote: q22
+  role: other
+  population: >-
+    People tested for CYP2D6 versions
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that the gene's copy number is needed to predict the phenotype, 2024"
+  statistical_test: >-
+    The prescribing guideline's statement on counting copies of this gene, 2024
+  curator: claude-fable-5-2
+- note: pmid-38951961
+  quote: q3
+  role: other
+  population: >-
+    People given metoprolol
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of what the enzyme does to metoprolol, 2024"
+  statistical_test: >-
+    The prescribing guideline's description of how the drug is processed, 2024
+  curator: claude-fable-5-2
+- note: pmid-38951961
+  quote: q19
+  role: other
+  population: >-
+    People who take a medicine that strongly blocks CYP2D6
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on medicines that block the enzyme, 2024"
+  statistical_test: >-
+    The prescribing guideline's caveat on other medicines, 2024
+  curator: claude-fable-5-2
+- note: pmid-38951961
+  quote: q24
+  role: other
+  population: >-
+    People prescribed metoprolol
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that the genotype is one factor among several, 2024"
+  statistical_test: >-
+    The prescribing guideline's caveat on what else bears on prescribing, 2024
+  curator: claude-fable-5-2
+- note: pmid-38951961
+  quote: q26
+  role: other
+  population: >-
+    People whose CYP2D6 result predicts ultrarapid metabolism, the enzyme working unusually fast
+  study_design: clinical_guideline
+  analysis_note: "CPIC's entry for ultrarapid metabolizers, Table 2, 2024"
+  statistical_test: >-
+    The prescribing guideline's own entry for ultrarapid metabolizers, people whose enzyme works unusually fast: no
+    recommendation, 2024
+  curator: claude-fable-5-2
+- note: pmid-38951961
+  quote: q14
+  role: other
+  population: >-
+    People whose CYP2D6 result predicts ultrarapid metabolism, given metoprolol
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on the evidence for ultrarapid metabolizers, 2024"
+  statistical_test: >-
+    The prescribing guideline's reasoning, 2024
+  curator: claude-fable-5-2
+- note: pmid-38951961
+  quote: q16
+  role: other
+  population: >-
+    Children given a beta-blocker
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on children, 2024"
+  statistical_test: >-
+    The prescribing guideline's caveat on applying its advice to children, 2024
+  curator: claude-fable-5-2
+- note: pmid-28520381
+  quote: q4
+  role: other
+  population: >-
+    People whose CYP2D6 result predicts ultrarapid metabolism, given metoprolol
+  study_design: review
+  analysis_note: "The Dutch working group's statement on ultrarapid metabolizers, as NCBI's Medical Genetics Summaries reports it in its abstract"
+  statistical_test: >-
+    Another guideline body's position for ultrarapid metabolizers, from a third party's summary
+  curator: claude-fable-5-2
+- note: pmid-28520381
+  quote: q5
+  role: other
+  population: >-
+    People whose CYP2D6 result predicts ultrarapid metabolism and for whom metoprolol does not work well enough at the
+    usual top dose
+  study_design: review
+  analysis_note: "The Dutch working group's advice for ultrarapid metabolizers, as NCBI's Medical Genetics Summaries reports it in its abstract"
+  statistical_test: >-
+    Another guideline body's conditional advice, from a third party's summary
+  curator: claude-fable-5-2
