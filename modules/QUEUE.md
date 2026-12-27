@@ -30,7 +30,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 22 | superhuman | | not assessed: just-dna-seq/superhuman 2.4.3 |
 | 23 | smell | | not assessed: antonkulaga/smell 0.1.3 |
 | 24 | statin_response | curator | 0.3.8 in production (just-dna-seq, 26 Dec); next: the direction of the SLCO1B1 medicine rows |
-| 25 | drug_response | curator | 0.2.1 in production (27 Dec): seven medicines through CYP2C19; thiopurine rows for TPMT are written, and wait for NUDT15 or a sentence that says it was not read; the other eleven panels are seeded and wait on vocab.yaml release_drugs |
+| 25 | drug_response | curator | 0.2.1 in production (27 Dec): seven medicines through CYP2C19; 0.3.1 on the test registry adds thirteen through TPMT, NUDT15 and CYP2D6 and waits for its page and review; the curator is writing the CYP2C9 anti-inflammatory medicines |
 | 26 | dog_traits | curator | ten rows, never published; the spec states its species since 26 Dec. It compiles on ROS_Cfam_1.0 in a rehearsal; the switch waits for two checks to read the rows' own assembly, and a publish for the run on a real dog |
 
 States: `waits for REQUIREMENTS.md`, `ready`, `curating`, `blocked: <why>`, `done <version>`.
