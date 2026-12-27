@@ -1,5 +1,16 @@
 # Module release readiness
 
+## 27 December · Source discrepancy for the lead
+
+One open question about [the coronary paper](https://www.nature.com/articles/s41591-022-01891-3), Supplementary Table 2. Source lines are q20 and q22 in corpus/pmid-35915156.md. Recalculated a two-sided normal Wald probability as `erfc(abs(beta / SE) / sqrt(2))` using the printed coefficient and standard error.
+
+| Variant | Printed probability | Recalculated under that assumption |
+|---|---:|---:|
+| rs5929743 | 4.91e-9 | 0.02074 |
+| rs5975828 | 9.40e-9 | 0.00137 |
+
+Ask whether the probabilities use a different test, sample or estimate, and which columns belong together. Check the latest supplement and published corrections before outreach. Author confirmation and any correspondence are unknown. Treat this as one candidate inquiry with two examples. Exclude it from confirmed corrections and keep module wording fixes separate.
+
 ## 27 December · Paroxetine and venlafaxine plan
 
 [Requested explicit treatment of the guideline disagreement](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655482185). Check the first intermediate venlafaxine example against CPIC Table 2c (PMID 37032427) and Dutch Table 2 (PMID 38956296). Preserve the CPIC grade and explain the different recommendations. Verify minimal additional self-inhibition in poor paroxetine results. Both medicines need confirmed ultrarapid status before applying that guidance.
