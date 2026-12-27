@@ -1,0 +1,122 @@
+diplotype:
+  gene: CYP2D6
+  haplotype_a: '*2'
+  haplotype_b: '*41'
+gene: CYP2D6
+drug: venlafaxine
+group: paroxetine_venlafaxine_cpic
+verdict: kept
+verdict_reason: >-
+  Kept from the panel: CPIC's 2023 guideline gives this advice for venlafaxine and grades it strong
+  (pmid-37032427#q33), as the panel's own diplotypes.csv line does, and CPIC's database carries the same grade at this
+  pair's activity score (db-cpic-2026-12-27#q44). The phenotype follows the current scoring (pmid-33387367#q13). The
+  panel cannot count the gene's copies, which the guideline says many laboratories report (pmid-37032427#q17).
+  Compared against production just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it names no CYP2D6 row
+  at all, so this answer repeats nothing in production.
+tier:
+  value: S
+  cites:
+  - pmid-37032427#q33
+  - db-cpic-2026-12-27#q44
+flags:
+- token: limited_panel
+  cites:
+  - pmid-37032427#q17
+phenotype_call:
+  phenotype: Normal Metabolizer
+  cites:
+  - pmid-33387367#q13
+  - db-cpic-2026-12-27#q2
+  - db-cpic-2026-12-27#q6
+contexts:
+- clinical_context: any_use
+  recommendation_strength: strong
+  state: neutral
+  phenotype: Venlafaxine conversion uncertain without copy count
+  conclusion: >-
+    Venlafaxine is an antidepressant used for depression and anxiety disorders. The enzyme the gene CYP2D6 makes turns
+    it into another active form, desvenlafaxine. So when the enzyme does less work, more of the drug stays as
+    venlafaxine and less becomes that form. The markers in your file fit these two versions: a version (*2) that works
+    as the common one does, and a version (*41) that works less well than the common one. This test cannot count gene
+    copies or detect all rearranged versions of the gene. So this reading should be confirmed by a test that counts
+    the gene's copies before anyone acts on it. Extra copies can matter, depending on which version you carry: more of
+    the drug may be turned into its active form. For a result that predicts unusually fast enzyme work the guideline
+    recommends no action, because it found minimal evidence that the difference matters. CPIC, the body that writes
+    these prescribing guidelines, counts this pair as a normal metabolizer, so your body is expected to turn
+    venlafaxine into its active form at the usual rate. The 2023 CPIC guideline advises starting at the recommended
+    dose. It calls this advice strong, the highest of its three grades. The guideline adds that other medicines a
+    person takes, and things such as age and how well the kidneys and liver work, also bear on the choice and the
+    dose. Any change to what you take is your prescriber's to make; nothing here is a reason to change or stop a
+    medicine on your own.
+studies:
+- note: pmid-37032427
+  quote: q33
+  role: anchor
+  population: >-
+    People given venlafaxine in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 2c, 2023"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for venlafaxine, as it stood in 2023
+  curator: claude-fable-5-2
+- note: pmid-33387367
+  quote: q13
+  role: other
+  population: >-
+    People whose pair of CYP2D6 versions gives this activity score
+  study_design: clinical_guideline
+  analysis_note: "CPIC's assignment of a phenotype to each activity score, Table 1 of its 2021 opioid guideline"
+  statistical_test: >-
+    The guideline body's current assignment of a phenotype to an activity score
+  curator: claude-fable-5-2
+- note: pmid-37032427
+  quote: q17
+  role: other
+  population: >-
+    People tested for CYP2D6 versions
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that laboratories report the gene's copy number, 2023"
+  statistical_test: >-
+    The prescribing guideline's statement on missing, extra and rearranged copies of this gene, 2023
+  curator: claude-fable-5-2
+- note: pmid-37032427
+  quote: q16
+  role: other
+  population: >-
+    People given an antidepressant that CYP2D6 processes
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of what the enzyme does to these medicines, 2023"
+  statistical_test: >-
+    The prescribing guideline's description of how the drug is processed, 2023
+  curator: claude-fable-5-2
+- note: pmid-37032427
+  quote: q18
+  role: other
+  population: >-
+    People prescribed an antidepressant
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on other medicines and clinical factors, 2023"
+  statistical_test: >-
+    The prescribing guideline's caveat on what else bears on prescribing, 2023
+  curator: claude-fable-5-2
+- note: pmid-37032427
+  quote: q32
+  role: other
+  population: >-
+    People whose CYP2D6 result predicts ultrarapid metabolism, the enzyme working unusually fast
+  study_design: clinical_guideline
+  analysis_note: "CPIC's entry for ultrarapid metabolizers, Table 2c, 2023"
+  statistical_test: >-
+    The prescribing guideline's own entry for ultrarapid metabolizers, people whose enzyme works unusually fast: no
+    recommendation, 2023
+  curator: claude-fable-5-2
+- note: pmid-37032427
+  quote: q20
+  role: other
+  population: >-
+    People whose CYP2D6 result predicts ultrarapid metabolism, given venlafaxine
+  study_design: clinical_guideline
+  analysis_note: "CPIC's reason for giving no advice for ultrarapid metabolizers, 2023"
+  statistical_test: >-
+    The prescribing guideline's reasoning, 2023
+  curator: claude-fable-5-2

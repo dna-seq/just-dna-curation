@@ -45,6 +45,10 @@ groups:
     method: clinical-guideline
     category: "Nortriptyline and desipramine at the doses used for depression"
     source: "the CPIC guideline for CYP2D6 and CYP2C19 and tricyclic antidepressants, 2016 update (pmid-27997040)"
+  paroxetine_venlafaxine_cpic:
+    method: clinical-guideline
+    category: "Paroxetine and venlafaxine: how your body processes them"
+    source: "the CPIC guideline for serotonin reuptake inhibitor antidepressants, 2023 update (pmid-37032427)"
 
 directions: [higher, lower, unknown]
 orientation: "the allele pair written as the panel's own diplotypes.csv writes it, which orders the two as text and
@@ -53,7 +57,7 @@ orientation: "the allele pair written as the panel's own diplotypes.csv writes i
 weight_scales:
   none:
     compute: none
-    groups: [clopidogrel_cpic, acid_blocker_cpic, citalopram_cpic, thiopurine_cpic, opioid_cpic, tamoxifen_cpic, tricyclic_cpic]
+    groups: [clopidogrel_cpic, acid_blocker_cpic, citalopram_cpic, thiopurine_cpic, opioid_cpic, tamoxifen_cpic, tricyclic_cpic, paroxetine_venlafaxine_cpic]
 
 significance:
   significant: 5.0e-8
@@ -101,7 +105,7 @@ recommendation_strengths: [strong, moderate, optional, none]
 # 653155453). A curated row for a drug not named here is refused, so nothing is dropped in silence.
 # Each later gene adds one line here rather than a re-seed. REQUIREMENTS decision 1 sets the first
 # release at clopidogrel and CYP2C19 alone.
-release_drugs: [mercaptopurine, azathioprine, thioguanine, clopidogrel, omeprazole, lansoprazole, pantoprazole, dexlansoprazole, citalopram, escitalopram, codeine, tramadol, hydrocodone, tamoxifen, nortriptyline, desipramine]
+release_drugs: [mercaptopurine, azathioprine, thioguanine, clopidogrel, omeprazole, lansoprazole, pantoprazole, dexlansoprazole, citalopram, escitalopram, codeine, tramadol, hydrocodone, tamoxifen, nortriptyline, desipramine, paroxetine, venlafaxine]
 
 heritability:
 heritability_unknown:
@@ -124,5 +128,8 @@ heritability_unknown:
     carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
     which is what a heritability figure measures."
   tricyclic_cpic: "a share for a population does not apply here. This section reads the two gene versions you
+    carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
+    which is what a heritability figure measures."
+  paroxetine_venlafaxine_cpic: "a share for a population does not apply here. This section reads the two gene versions you
     carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
     which is what a heritability figure measures."

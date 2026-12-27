@@ -1,0 +1,131 @@
+diplotype:
+  gene: CYP2D6
+  haplotype_a: '*10'
+  haplotype_b: '*6'
+gene: CYP2D6
+drug: paroxetine
+group: paroxetine_venlafaxine_cpic
+verdict: kept
+verdict_reason: >-
+  Kept from the panel: CPIC's 2023 guideline gives this advice for paroxetine and grades it optional
+  (pmid-37032427#q30), as the panel's own diplotypes.csv line does, and CPIC's database carries the same grade at this
+  pair's activity score (db-cpic-2026-12-27#q32). The phenotype follows the current scoring (pmid-33387367#q14). The
+  panel cannot count the gene's copies, which the guideline says many laboratories report (pmid-37032427#q17).
+  Compared against production just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it names no CYP2D6 row
+  at all, so this answer repeats nothing in production.
+tier:
+  value: A
+  cites:
+  - pmid-37032427#q30
+  - db-cpic-2026-12-27#q32
+flags:
+- token: limited_panel
+  cites:
+  - pmid-37032427#q17
+phenotype_call:
+  phenotype: Intermediate Metabolizer
+  cites:
+  - pmid-33387367#q14
+  - db-cpic-2026-12-27#q5
+  - db-cpic-2026-12-27#q4
+contexts:
+- clinical_context: any_use
+  recommendation_strength: optional
+  state: risk
+  phenotype: Paroxetine may leave your body slowly
+  conclusion: >-
+    Paroxetine is an antidepressant used for depression and anxiety disorders. The enzyme the gene CYP2D6 makes breaks
+    it down into less active forms. Paroxetine also blocks that same enzyme: as the dose rises and the drug settles in
+    the blood, the enzyme may come to work more slowly than a result like this predicts. The markers in your file fit
+    these two versions: a version (*10) that works less well than the common one, and a version (*6) that makes no
+    working enzyme. This test cannot count gene copies or detect all rearranged versions of the gene. So this reading
+    should be confirmed by a test that counts the gene's copies before anyone acts on it. CPIC, the body that writes
+    these prescribing guidelines, counts this pair as an intermediate metabolizer: the enzyme does less work than
+    usual. So paroxetine is expected to be cleared more slowly when treatment starts or at lower doses, and to reach a
+    higher level in the blood, which may make side effects more likely. The 2023 CPIC guideline suggests the
+    prescriber consider a lower starting dose and raising it more slowly than usual. It calls this advice optional,
+    the lowest of its three grades, a grade it reached after taking into account that paroxetine blocks its own
+    enzyme. The guideline adds that other medicines a person takes, and things such as age and how well the kidneys
+    and liver work, also bear on the choice and the dose. Any change to what you take is your prescriber's to make;
+    nothing here is a reason to change or stop a medicine on your own.
+studies:
+- note: pmid-37032427
+  quote: q30
+  role: anchor
+  population: >-
+    People given paroxetine in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 2a, 2023"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for paroxetine, as it stood in 2023
+  curator: claude-fable-5-2
+- note: pmid-33387367
+  quote: q14
+  role: other
+  population: >-
+    People whose pair of CYP2D6 versions gives this activity score
+  study_design: clinical_guideline
+  analysis_note: "CPIC's assignment of a phenotype to each activity score, Table 1 of its 2021 opioid guideline"
+  statistical_test: >-
+    The guideline body's current assignment of a phenotype to an activity score
+  curator: claude-fable-5-2
+- note: pmid-37032427
+  quote: q17
+  role: other
+  population: >-
+    People tested for CYP2D6 versions
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that laboratories report the gene's copy number, 2023"
+  statistical_test: >-
+    The prescribing guideline's statement on missing, extra and rearranged copies of this gene, 2023
+  curator: claude-fable-5-2
+- note: pmid-37032427
+  quote: q16
+  role: other
+  population: >-
+    People given an antidepressant that CYP2D6 processes
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of what the enzyme does to these medicines, 2023"
+  statistical_test: >-
+    The prescribing guideline's description of how the drug is processed, 2023
+  curator: claude-fable-5-2
+- note: pmid-37032427
+  quote: q18
+  role: other
+  population: >-
+    People prescribed an antidepressant
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on other medicines and clinical factors, 2023"
+  statistical_test: >-
+    The prescribing guideline's caveat on what else bears on prescribing, 2023
+  curator: claude-fable-5-2
+- note: pmid-37032427
+  quote: q21
+  role: other
+  population: >-
+    People with an intermediate CYP2D6 result given paroxetine
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement of its advice for intermediate metabolizers, 2023"
+  statistical_test: >-
+    The prescribing guideline's reasoning for its advice, 2023
+  curator: claude-fable-5-2
+- note: pmid-37032427
+  quote: q22
+  role: other
+  population: >-
+    People with an intermediate CYP2D6 result given paroxetine
+  study_design: clinical_guideline
+  analysis_note: "CPIC's reason for the optional grade, 2023"
+  statistical_test: >-
+    The prescribing guideline's reasoning for its grade, 2023
+  curator: claude-fable-5-2
+- note: pmid-37032427
+  quote: q27
+  role: other
+  population: >-
+    People with a normal or intermediate CYP2D6 result taking paroxetine
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on paroxetine blocking its own enzyme, 2023"
+  statistical_test: >-
+    The prescribing guideline's caveat on paroxetine blocking CYP2D6, 2023
+  curator: claude-fable-5-2

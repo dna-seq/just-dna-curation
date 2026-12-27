@@ -206,6 +206,22 @@ venlafaxine (pmid-37032427, in the corpus), nortriptyline and desipramine (pmid-
   amount of the medicine in the blood.
 - `check rows` fails on the README alone until the module seat adds the heritability line for the new section.
 
-Next for this gene: paroxetine and venlafaxine (pmid-37032427), atomoxetine (pmid-30801677, two populations),
-metoprolol (pmid-38951961).
+- **Ultrarapid metabolism is not "extra working copies"** (the model-reviewer, 655481797): `*2x2/*10` has an extra copy and
+  counts as normal. Study labels in every CYP2D6 row name ultrarapid metabolism, and an ordinary text says "Extra
+  copies can matter, depending on which version you carry", with the alternative tied to what a fuller test predicts.
+
+## CYP2D6: paroxetine and venlafaxine (2026-12-27)
+
+- **42 rows over the panel's 21 pairs**, from CPIC's 2023 antidepressant guideline (corpus/pmid-37032427.md, its third
+  reading, quotes q15 to q35) and CPIC's database (corpus/db-cpic-2026-12-27.md, second reading, q31 to q48). The
+  panel's lines agree with the database at every score, so every row is `kept` and no grade is corrected. Scripts
+  `curator-scripts/drugs2d6/pv_notes.py`, `pv_rows.py`, `cpic_db2.py`. Plan to the model-reviewer in 655481734.
+- **Paroxetine blocks its own enzyme**; every paroxetine text says so, since it limits what any result predicts, and
+  the intermediate advice is optional for that reason.
+- **Venlafaxine with an intermediate result is strength `none`, tier B**: the guideline recommends no action for lack of
+  evidence, and CPIC's record lists the pair at ClinPGx level 1A (db note q48). The text says the guideline declined,
+  not that the result makes no difference.
+- `check rows` fails on the README alone until the module seat adds heritability lines for the two new sections.
+
+Next for this gene: atomoxetine (pmid-30801677, two populations), metoprolol (pmid-38951961).
 
