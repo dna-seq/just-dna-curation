@@ -1740,3 +1740,14 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - **cat_traits:** `spec/logo.png` drawn (`module_seat_scripts/logo/mk_cat.py`). The spec is built as rows arrive; the
   lead's estimate for a first build is the evening of 29 Dec. Rows on Felis_catus_9.0, published on
   F.catus_Fca126_mat1.0, both in the assemblies folder. Export `CURATION_ASSEMBLIES` by hand first.
+
+## 2026-12-28, ~01:40 — Medicines 0.3.2 prepared; its export is refused by the CYP2D6 fill lines
+
+- The curator moved the ten CYP2D6 medicines to `waiting_drugs` and filled NUDT15's two letters (9781bf5fd); the lead and
+  the reviewer agree with the smaller version. The reviewer also wants **paired coverage** counted: how often one genome
+  resolves both TPMT and NUDT15.
+- `spec/README.md` and `module_spec.yaml` are rewritten for 0.3.2 (ten medicines, CYP2D6 said as not read, TPMT's
+  often-unread place). **The tables in `spec/` are still 0.3.1's**: the export refuses, because each CYP2D6 line of
+  `panel_additions/fills/haplotypes.csv` "fills no line of haplotypes.csv" once the gene is left out. Reported to the
+  lead; the export is theirs. `check rows drug_response` exits 0. Backup of the 0.3.1 spec: `drug_response_032`.
+- The export takes more than two minutes now: run it in the background with a log.
