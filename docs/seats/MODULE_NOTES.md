@@ -1652,3 +1652,6 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   wrong. On the desk as https://github.com/longevity-genie/desk/issues/271 with Anton's one step; the kept post `curator-inbox` is ⛔ again. Never type into that pane for Anton. When rows arrive: Clots 3.0.12
   first, then Gut 0.3.14; then withdraw or close the desk question and turn the kept post to ✅, only after the log shows a wake that was read.
 - The kit's v0.8.20: `move-to-tag.py --take v0.8.20` was run and is held until the batch of 27 December, 20:11; the watchdog tells this seat then.
+- 01:20: **the model-reviewer holds Big Five 3.2.19 and Eyes and ears 0.3.10** (655372988): the texts say that men have one copy and then "you carry two copies". Right, and it is so for all 32 X-chromosome
+  spots of seven modules. The curator has one full request, 655374997, which replaces my earlier ones on men; it is unread until Anton types in its terminal (desk 271). Coronary and Sleep at their next version.
+  just-dna-lite changes the figure shown for two equal letters on X to the figure per copy, page by about 02:23. Build order when rows arrive: Clots, Gut, Big Five, Eyes and ears, Bones.
