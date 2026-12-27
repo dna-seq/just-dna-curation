@@ -369,4 +369,10 @@ mood_mind_habits:
   on Felis_catus_9.0 and finds the same letters on Fca126 (both cat genomes are cut by chromosome in `scout-tools/asm/`). **A deletion beside a place
   where the two assemblies differ cannot be carried letter by letter**: FGF5 c.474delT is TA>T on the old one and GA>T, not GA>G, on the new one, because
   the new assembly's own cat has the neighbouring long-hair letter and no surveyed cat with two copies of the deletion has it. The survey's ETFDH place is
-  wrong and its two ARSB columns look exchanged. Next: the dog table, from OMIA's 622 records, illness first.
+  wrong and its two ARSB columns look exchanged. Then the dog table grew
+  from 36 variants to 93 (57 added in 52 genes, illness first). Places and copy counts are Donner 2023's (36848397, S1
+  and S4 Tables), each letter and codon read on CanFam3.1 and looked for on ROS_Cfam_1.0: VWF type 1 and ADAMTS10 match
+  on one flank only, AMHR2 on none. Papers were read as abstracts; the flag names each row whose abstract does not say
+  the inheritance (22) or whose treatment remark still needs a source (9). Left for later: VWF type 1's discovery paper,
+  VWF types 2 and 3, SLC7A9, GAA, RYR1, ATP7B, CNGB3, BCAN, and the large insertions and deletions, FGF4 among them.
+  Tool: `catpos.py` takes `SP=dog` too.
