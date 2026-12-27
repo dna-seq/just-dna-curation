@@ -166,5 +166,65 @@
     "content_signature": "sha256:acb02c965c04ef7cf8901985940058695dde4a16c617c4270f68f16ae0df15e6",
     "registry_url": "https://module-registry.just-dna.life",
     "published_at": "2026-12-25T21:52:41+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/cognitive_intelligence@3.0.4",
+    "namespace": "test-just-dna-curation",
+    "name": "cognitive_intelligence",
+    "version": "3.0.4",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:c2bf2fabdd1be81c9ee354f2e1712f2c1b9374383f02ac8553712497981fd5bc",
+    "content_signature": "sha256:33c00ea5d5ccb7e113928fcf012a84701838aa50a3c5a9406d40bcf52c49761c",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-26T02:59:23+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/cognitive_intelligence@3.0.5",
+    "namespace": "test-just-dna-curation",
+    "name": "cognitive_intelligence",
+    "version": "3.0.5",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:9f38ba6601e2a2b7413fcefac01178ce871dde8de7e1b2fab9be0a9e626c9b24",
+    "content_signature": "sha256:42760fa3a0f1b9d8575a10f0ebbfe28a67ef93543d4858cf0b6c27c32be10d1a",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-26T12:18:20+00:00"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/cognitive_intelligence@3.0.5",
+    "namespace": "just-dna-seq",
+    "name": "cognitive_intelligence",
+    "version": "3.0.5",
+    "owner": "just-dna-seq",
+    "artifact_digest": "sha256:9f38ba6601e2a2b7413fcefac01178ce871dde8de7e1b2fab9be0a9e626c9b24",
+    "content_signature": "sha256:42760fa3a0f1b9d8575a10f0ebbfe28a67ef93543d4858cf0b6c27c32be10d1a",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-26T12:53:37+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/cognitive_intelligence@3.0.6",
+    "namespace": "test-just-dna-curation",
+    "name": "cognitive_intelligence",
+    "version": "3.0.6",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:9f38ba6601e2a2b7413fcefac01178ce871dde8de7e1b2fab9be0a9e626c9b24",
+    "content_signature": "sha256:42760fa3a0f1b9d8575a10f0ebbfe28a67ef93543d4858cf0b6c27c32be10d1a",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-26T14:30:36+00:00"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/cognitive_intelligence@3.0.6",
+    "namespace": "just-dna-seq",
+    "name": "cognitive_intelligence",
+    "version": "3.0.6",
+    "owner": "just-dna-seq",
+    "artifact_digest": "sha256:9f38ba6601e2a2b7413fcefac01178ce871dde8de7e1b2fab9be0a9e626c9b24",
+    "content_signature": "sha256:42760fa3a0f1b9d8575a10f0ebbfe28a67ef93543d4858cf0b6c27c32be10d1a",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-26T15:40:59+00:00"
   }
 ]

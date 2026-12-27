@@ -27,7 +27,7 @@ genotypes:
   state: neutral
   phenotype: 'Bad cholesterol: 0 TGGCTCACGCCTGTA copies'
   conclusion: At this spot near the BMPR2 gene you carry two copies of the T version. In a large study of blood fats (Graham
-    2021, up to 1.65 million people of five ancestry groups), each copy of the TGGCTCACGCCTGTA version went with higher LDL
+    2021, up to 1.55 million people of five ancestry groups), each copy of the TGGCTCACGCCTGTA version went with higher LDL
     cholesterol, the "bad" cholesterol (+0.0224 standard deviations per TGGCTCACGCCTGTA copy). The TGGCTCACGCCTGTA
     version was on about 73 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines
     and the many other spots count together. A routine blood test shows your actual level, and that number, not this result,
@@ -36,7 +36,7 @@ genotypes:
   state: risk
   phenotype: 'More bad cholesterol: 1 TGGCTCACGCCTGTA'
   conclusion: At this spot near the BMPR2 gene you carry one copy of the TGGCTCACGCCTGTA version and one of the T version.
-    In a large study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the
+    In a large study of blood fats (Graham 2021, up to 1.55 million people of five ancestry groups), each copy of the
     TGGCTCACGCCTGTA version went with higher LDL cholesterol, the "bad" cholesterol (+0.0224 standard deviations per TGGCTCACGCCTGTA
     copy). The TGGCTCACGCCTGTA version was on about 73 % of chromosomes in that study. One spot moves the level
     only a little; food, weight, medicines and the many other spots count together. A routine blood test shows your actual
@@ -45,7 +45,7 @@ genotypes:
   state: risk
   phenotype: 'More bad cholesterol: 2 TGGCTCACGCCTGTA'
   conclusion: At this spot near the BMPR2 gene you carry two copies of the TGGCTCACGCCTGTA version. In a large study of
-    blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the TGGCTCACGCCTGTA version
+    blood fats (Graham 2021, up to 1.55 million people of five ancestry groups), each copy of the TGGCTCACGCCTGTA version
     went with higher LDL cholesterol, the "bad" cholesterol (+0.0224 standard deviations per TGGCTCACGCCTGTA copy).
     The TGGCTCACGCCTGTA version was on about 73 % of chromosomes in that study. One spot moves the level only a little; food,
     weight, medicines and the many other spots count together. A routine blood test shows your actual level, and that number,

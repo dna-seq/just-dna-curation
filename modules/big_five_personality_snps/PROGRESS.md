@@ -223,3 +223,27 @@ The curator's order of work for this module, and why that order.
   (Turley 2018 Supplementary Table 14, A raises subjective well-being, the seed's allele confirmed). The strand caution of 11
   rows at sites with all four bases no longer says a non-palindromic pair "reads the same on either strand": it says the
   site also carries the other strand's pair.
+- 2026-12-26, the hold of 3.2.16 (the curator's holds1226/bigfive.py): loneliness's common-spot share from Day 2018 and Abdellaoui 2019;
+  rs1150752, rs62551639, rs72765272, rs2282040, rs12524535 and rs28510415 say how common the counted version is; the mood, wellbeing,
+  worry and loneliness texts no longer read the 2026 study's silence as evidence; its size per trait for extraversion and openness.
+  Left: worry's own share (a supplementary figure of Nagel 2018) and wellbeing's (Baselmans 2018, Okbay 2016).
+
+## For the README: how common is it (written 2026-12-26, for the module seat)
+
+Every figure is quoted in its paper's note in `corpus/`. A questionnaire score is something everyone has, so only loneliness has a share. No row for: Agreeableness; Conscientiousness; Extraversion; Mood instability; Neuroticism; Openness; Wellbeing; Worry.
+Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on this table).
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Loneliness | about 3 in 100 adults under 60 in northern Europe and 8 to 10 in eastern Europe; from age 60 about 5 and 21 | national surveys in Europe, one question on loneliness | PMID 35140066 |
+
+## For the README: a heritability figure that replaces "not yet found" (written 2026-12-26, for the module seat)
+
+`check rows` fails on this line until the README follows.
+
+| Report section | Genes overall | Who was studied | Source |
+|---|---|---|---|
+| Mood instability | about 31 % (27 to 35 %), on a scale of quick, strong shifts of mood | 5,533 twins and 1,202 brothers and sisters, three countries | PMID 20695804 |
+
+Worry stays "not yet found": a PubMed search on 2026-12-26 for twin studies of worry found one review, which gives none for worry itself (PMID 28867940).
+Wellbeing already has both its figures (PMID 25715755), so that point of the list above is closed.

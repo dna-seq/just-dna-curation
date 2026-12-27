@@ -56,3 +56,13 @@ The curator's order of work for this module, and why that order.
   mirror-letter spots carry `strand_unconfirmed`. Three probabilities are too small for a number and are left unverified.
   The generator is `urate/rows.py` in the account's curator-scripts folder.
 - 2026-12-13: plan review of the first draft (649709884), folded into REQUIREMENTS.md.
+
+## For the README: how common is it (written 2026-12-26, for the module seat)
+
+Every figure is quoted in its paper's note in `corpus/`. 
+Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on this table).
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Urate in the blood: a waste product that raises the chance of gout when it stays high | 20 in 100 have high urate; 5 in 100 men and 3 in 100 women have gout | adults in the United States, 2015 to 2016 | PMID 30618180 |
+| Kidney stones: hard mineral lumps that form in the kidney and hurt when they move | 11 in 100 men and 7 in 100 women have had one | adults in the United States, 2007 to 2010, by their own answer | PMID 22498635 |

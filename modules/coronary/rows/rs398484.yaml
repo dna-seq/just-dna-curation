@@ -1,0 +1,91 @@
+rsid: rs398484
+gene: CYSLTR1
+group: merged_novel
+verdict: kept
+verdict_reason: >-
+  A seed line on the X chromosome, now a row so that its texts tell men about their one copy. Tcheandjieu 2022,
+  Supplementary Table 3 (pmid-35915156#q24): T against C, frequency 0.6232, beta 0.019 (natural log odds), P
+  1.59e-08. Oriented to C, the allele under 0.5, OR 0.9812 per copy. Genome-wide in this study alone, not in the
+  module's anchor: tier B, as seeded. Weights are none, as for every row here.
+tier:
+  value: B
+  cites:
+  - pmid-35915156#q24
+effect:
+  effect_allele: C
+  effect_size: 0.981179362242806
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  oriented_from: T
+  direction: protective
+  weight_scale: log_odds
+  cites:
+  - pmid-35915156#q24
+  - pmid-35915156#q18
+genotypes:
+- genotype: C/C
+  state: protective
+  phenotype: "Lower odds: C/C (0.981× odds/copy)"
+  conclusion: >-
+    At this spot near the CYSLTR1 gene your file shows C and C. This spot is on the X chromosome: with two X
+    chromosomes that is two copies of C; with one X, as most men have, it is one copy. Coronary artery disease is
+    a narrowing of the heart's own arteries, which can cause chest pain or a heart attack. In a study that pooled
+    US veterans of European, African and Hispanic ancestry with UK Biobank, other groups and a Japanese biobank
+    (Tcheandjieu et al. 2022), each copy of the C version went with 0.981 times the odds of coronary disease;
+    above 1 means higher odds, below 1 lower. The C version is on about 38 % of chromosomes in that study. It was
+    found in this one study, so it is less certain. Each such spot has only a small effect: blood pressure,
+    cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
+- genotype: C/T
+  state: protective
+  phenotype: "Lower odds: 1 C (0.981× odds/copy)"
+  conclusion: >-
+    This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that
+    one copy. At this spot near the CYSLTR1 gene you carry one copy of the C version and one of the T version.
+    Coronary artery disease is a narrowing of the heart's own arteries, which can cause chest pain or a heart
+    attack. In a study that pooled US veterans of European, African and Hispanic ancestry with UK Biobank, other
+    groups and a Japanese biobank (Tcheandjieu et al. 2022), each copy of the C version went with 0.981 times the
+    odds of coronary disease; above 1 means higher odds, below 1 lower. The C version is on about 38 % of
+    chromosomes in that study. It was found in this one study, so it is less certain. Each such spot has only a
+    small effect: blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a
+    diagnosis.
+- genotype: T/T
+  state: neutral
+  phenotype: "Coronary disease: 0 C copies"
+  conclusion: >-
+    At this spot near the CYSLTR1 gene you carry no copy of the C version. Your file shows T and T. This spot is
+    on the X chromosome: with two X chromosomes that is two copies of T; with one X, as most men have, it is one
+    copy. Coronary artery disease is a narrowing of the heart's own arteries, which can cause chest pain or a
+    heart attack. In a study that pooled US veterans of European, African and Hispanic ancestry with UK Biobank,
+    other groups and a Japanese biobank (Tcheandjieu et al. 2022), each copy of the C version went with 0.981
+    times the odds of coronary disease; above 1 means higher odds, below 1 lower. The C version is on about 38 %
+    of chromosomes in that study. It was found in this one study, so it is less certain. Each such spot has only a
+    small effect: blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a
+    diagnosis.
+flags: []
+studies:
+- note: pmid-35915156
+  quote: q24
+  role: anchor
+  population: >-
+    Tcheandjieu 2022: the Million Veteran Program (white, Black and Hispanic veterans), UK Biobank,
+    CARDIoGRAMplusC4D and Biobank Japan
+  ancestry:
+  - EUR
+  - AFR
+  - AMR
+  - EAS
+  p_value: '1.59e-08'
+  p_value_num: 1.59e-08
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.019
+  effect_measure: beta
+  effect_unit: >-
+    log odds of coronary disease per copy of the effect allele
+  study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 3, beta as printed (natural log odds); additive model (pmid-35915156#q7)"
+  statistical_test: >-
+    Groups of several ancestries pooled, each copy counted
+  curator: claude-opus-5-5

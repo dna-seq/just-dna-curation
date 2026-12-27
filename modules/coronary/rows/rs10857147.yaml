@@ -1,0 +1,115 @@
+rsid: rs10857147
+gene: FGF5
+group: anchor_lead
+verdict: added
+verdict_reason: >-
+  Not in the seed, which left out insertions, deletions and mirror-letter pairs of the anchor's leads (scout,
+  2026-12-14). The anchor gives A (frequency 0.7071) an odds ratio of 0.9595, P 5.13082e-14, in its primary
+  analysis (pmid-36474045#q69). The effect is written for the less common T, with the odds ratio inverted. A and T
+  are mirror letters; the 1000 Genomes Europeans give A 0.7356, T 0.2644 (db-ensembl-116#q335), outside the 0.4 to
+  0.6 where the strand is in doubt, and on the study's side of it. Tier B: in the white participants of the
+  Million Veteran Program alone A has a beta of -0.0211, P 0.001415 (pmid-35915156#q13), the same direction and
+  not genome-wide; earlier papers that found the locus share the anchor's cohorts.
+tier:
+  value: B
+  cites:
+  - pmid-36474045#q69
+effect:
+  effect_allele: T
+  effect_size: 1.0422099389950108
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  oriented_from: A
+  direction: risk
+  weight_scale: log_odds
+  cites:
+  - pmid-36474045#q69
+  - pmid-36474045#q1
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Coronary disease: 0 T copies'
+  conclusion: >-
+    Genome-wide in one large study, small effect (research grade): You carry two copies of the A version, the more
+    common one, at this spot near the FGF5 gene, which this module takes as the baseline chance of coronary artery
+    disease (narrowing of the heart's own arteries, which can cause chest pain or a heart attack). About 50 in 100
+    people in the study population are estimated to carry the other version, which raises that chance. The link
+    comes from a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045). In US veterans,
+    who were not part of that study, the same version pointed the same way, short of the usual bar for a genetic
+    finding (Tcheandjieu et al. 2022, PMID 35915156). Blood pressure, cholesterol, smoking, diabetes and family
+    history matter far more. This is not a diagnosis.
+- genotype: A/T
+  state: risk
+  phenotype: 'Higher odds: 1 T (1.042× odds/copy)'
+  conclusion: >-
+    Genome-wide in one large study, small effect (research grade): You carry one copy of the T version, the less
+    common one, at a spot near the FGF5 gene. It is linked to a higher chance of coronary artery disease
+    (narrowing of the heart's own arteries, which can cause chest pain or a heart attack). In the study, each copy
+    of T went with 1.042 times the odds. About 41 in 100 people in the study population are estimated to carry one
+    copy, from how common the version is. The link passed the usual bar for a genetic finding in a genome-wide
+    study of over a million people (Aragam et al. 2022, PMID 36474045); which gene the spot acts through is not
+    known for certain. In US veterans, who were not part of that study, the same version pointed the same way,
+    short of the usual bar for a genetic finding (Tcheandjieu et al. 2022, PMID 35915156). Blood pressure,
+    cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
+- genotype: T/T
+  state: risk
+  phenotype: 'Higher odds: 2 T (1.042× odds/copy)'
+  conclusion: >-
+    Genome-wide in one large study, small effect (research grade): You carry two copies of the T version, the less
+    common one, at a spot near the FGF5 gene. It is linked to a higher chance of coronary artery disease
+    (narrowing of the heart's own arteries, which can cause chest pain or a heart attack). In the study, each copy
+    of T went with 1.042 times the odds. About 9 in 100 people in the study population are estimated to carry two
+    copies, from how common the version is. The link passed the usual bar for a genetic finding in a genome-wide
+    study of over a million people (Aragam et al. 2022, PMID 36474045); which gene the spot acts through is not
+    known for certain. In US veterans, who were not part of that study, the same version pointed the same way,
+    short of the usual bar for a genetic finding (Tcheandjieu et al. 2022, PMID 35915156). Blood pressure,
+    cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
+flags: []
+studies:
+- note: pmid-36474045
+  quote: q69
+  role: anchor
+  population: >-
+    1,161,030 people, mostly of European ancestry, of whom 179,721 had coronary artery disease
+  ancestry:
+  - EUR
+  p_value: '5.13082e-14'
+  p_value_num: 5.13082e-14
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.9594995812113314
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: 0.949227429258353 to 0.9698828942016888
+  study_design: gwas_meta_analysis
+  analysis_note: "inverse-variance weighted fixed-effect meta-analysis; Supplementary Tables 3 and 10"
+  statistical_test: >-
+    Groups pooled, each weighted by how precise its own estimate was
+  sample_size: 1161030
+  sample_unit: individuals
+  n_cases: 179721
+  curator: claude-opus-5-6
+- note: pmid-35915156
+  quote: q13
+  role: replication
+  population: >-
+    White participants of the Million Veteran Program, a study of US veterans
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: '0.001415'
+  p_value_num: 0.001415
+  stat_significance: suggestive
+  effect_allele: A
+  effect_size: -0.0211
+  effect_measure: beta
+  effect_unit: >-
+    natural logarithm of the odds ratio, per copy of the effect allele
+  study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 1, MVP whites alone; beta as printed (log odds)"
+  statistical_test: >-
+    One group of people tested on its own; the figure is for this spot
+  curator: claude-opus-5-6

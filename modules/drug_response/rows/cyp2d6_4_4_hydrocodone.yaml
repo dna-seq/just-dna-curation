@@ -1,0 +1,86 @@
+diplotype:
+  gene: CYP2D6
+  haplotype_a: '*4'
+  haplotype_b: '*4'
+gene: CYP2D6
+drug: hydrocodone
+group: opioid_cpic
+verdict: kept
+verdict_reason: >-
+  Kept from the panel: CPIC's 2021 opioid guideline places this pair in the poor metabolizer range (pmid-33387367#q15)
+  and grades its advice for hydrocodone optional, as the panel's own diplotypes.csv line does (pmid-33387367#q27). The
+  panel reads single letters and neither a missing copy nor extra copies of the gene, which the guideline says a test
+  must state (pmid-33387367#q5), so the text says what this result leaves open. Compared against production
+  just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it names no CYP2D6 row at all, so this answer
+  repeats nothing in production.
+tier:
+  value: A
+  cites:
+  - pmid-33387367#q27
+flags:
+- token: limited_panel
+  cites:
+  - pmid-33387367#q5
+phenotype_call:
+  phenotype: Poor Metabolizer
+  cites:
+  - pmid-33387367#q15
+contexts:
+- clinical_context: any_use
+  recommendation_strength: optional
+  state: risk
+  phenotype: Hydrocodone pain relief effect uncertain
+  conclusion: >-
+    Hydrocodone is an opioid painkiller. The enzyme the gene CYP2D6 makes turns a small part of it into a stronger
+    form, hydromorphone. The markers in your file match a version (*4) that makes no working enzyme. This test cannot
+    tell how many copies of the gene you have, nor detect all rearranged versions of it. So this reading should be
+    confirmed by a test that counts the gene's copies before anyone acts on it. If you carry two copies of that
+    version, one from each parent, the guideline counts the pair as a poor metabolizer: neither copy makes working
+    enzyme. Your body then makes less hydromorphone, but the guideline found too little evidence to say whether that
+    means less pain relief or different side effects. The 2021 CPIC guideline advises the usual dose of hydrocodone
+    for your age or weight, as its label gives it. If it does not relieve the pain and an opioid is needed, it
+    suggests the prescriber consider one other than codeine or tramadol, which rely on the same enzyme. Whether a
+    higher dose of hydrocodone would help instead is not known. It calls this advice optional, the lowest of its three
+    grades. Any change to what you take is your prescriber's to make; nothing here is a reason to change or stop a
+    medicine on your own.
+studies:
+- note: pmid-33387367
+  quote: q27
+  role: anchor
+  population: >-
+    People given codeine, tramadol or hydrocodone for pain, adults and children, in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 4, 2021"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for this opioid, as it stood in 2021
+  curator: claude-fable-5-2
+- note: pmid-33387367
+  quote: q15
+  role: other
+  population: >-
+    People whose pair of CYP2D6 versions gives this activity score
+  study_design: clinical_guideline
+  analysis_note: "CPIC's assignment of a phenotype to each activity score, Table 1, 2021"
+  statistical_test: >-
+    The prescribing guideline's own assignment of a phenotype to an activity score, 2021
+  curator: claude-fable-5-2
+- note: pmid-33387367
+  quote: q5
+  role: other
+  population: >-
+    People tested for CYP2D6 versions
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on copy number in a CYP2D6 test, 2021"
+  statistical_test: >-
+    The prescribing guideline's statement of what a genetic test of this gene must report, 2021
+  curator: claude-fable-5-2
+- note: pmid-33387367
+  quote: q11
+  role: other
+  population: >-
+    People with a reduced or poor CYP2D6 result given hydrocodone
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on raising the dose, 2021"
+  statistical_test: >-
+    The prescribing guideline's statement of what is not known about dose, 2021
+  curator: claude-fable-5-2

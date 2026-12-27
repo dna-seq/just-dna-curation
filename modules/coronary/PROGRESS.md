@@ -4,6 +4,18 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Next
 
+- Ten leads of the anchor that the seed had left out are rows (2026-12-26, the curator's coronary_leads/rows.py). The seed had skipped every
+  insertion, deletion and mirror-letter pair among them, 20 by the scout's list of 2026-12-14. Written: rs10857147, rs11316597, rs4345341,
+  rs5887949, rs11410951, rs35219138, rs75082222 at tier B; rs41312891, rs12468870 and rs60315715 at tier A, the last on US veterans alone.
+  rs5887949 and rs60315715 are the anchor's rs756142636 and rs768453105, older names. The seven insertions and deletions were held against
+  GRCh38 by hand and by `check indels`. Their files are named by GRCh38 position (11-13274204-AT-A and so on), the rs number standing in the
+  verdict's reason: dbSNP holds the change both ways under each number (held by the module seat, 2026-12-26).
+- **Nine of the 20 are left out on purpose**: rs10131894, rs10176176, rs11585169, rs2492304, rs8000794, rs884811, rs2285219, rs7622417,
+  rs8176893. Each is A/T or C/G with both versions near half in Europeans, so two of the same letter cannot be matched and the row would
+  say nothing to about half of its readers. Take them only if the strand rule changes. The twentieth, rs2457480, is rs527052, held already.
+- **rs527052 is corrected**: the anchor puts G at 10 %, sequenced genomes show it below 0.1 %, so A/A in a sequenced file does not tell which
+  version a person carries; its headline now says so. All 264 spots that the anchor's tables list were compared with gnomAD or 1000 Genomes
+  (coronary_leads/freq2.py): no other is off like this. rs6475608 differs by 0.10 (T 0.397 against 0.293) and is left as it is.
 - Headlines as numbers (Anton 649789926, 2026-12-14; RM16): the 47 rows' phenotypes read `Coronary disease: k E (OR x/copy)`
   (`Coronary disease: not confirmed (OR x)` for the four unconfirmed legacy leads), E and x from the row's effect block,
   else one study of the row by role (anchor, replication, null, other; Aragam 2022, then CARDIoGRAMplusC4D 2015, then
@@ -157,3 +169,12 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
   pair without the raising version. rs12413409 counts the less common A (0.89 per copy, oriented_from G), because G is on about
   91 % of chromosomes. rs1333049's texts give the headline's pooled 1.24 and name the seven new studies' 1.29 beside it.
   rs6922269 and rs8055236 say "weak" in the headline; six words is the limit, so "weak evidence" with the figure does not fit.
+
+## For the README: how common is it (written 2026-12-26, for the module seat)
+
+Every figure is quoted in its paper's note in `corpus/`. 
+Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on this table).
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Coronary artery disease | 49 in 100 men and 32 in 100 women, from age 40 on | Framingham, United States, people examined in the 1970s, an older generation; chest pain from the heart counts | PMID 10023892 |

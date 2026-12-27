@@ -151,5 +151,101 @@
     "content_signature": "sha256:cf9633c65a16c45dac7247df2fc45da3d2bca6ce9d13d6f4464553081bc86c50",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-25T21:50:12+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/gut_liver_teeth@0.3.10",
+    "namespace": "test-just-dna-curation",
+    "name": "gut_liver_teeth",
+    "version": "0.3.10",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:0cc8cb882271184737b9b37ceb0b287646d57edaa43325265175a603cf429260",
+    "content_signature": "sha256:90f1c56fbb890a1dedb04976b7e037bed5065c23c122b1545e428668b2a79059",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-26T03:25:27+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/gut_liver_teeth@0.3.11",
+    "namespace": "test-just-dna-curation",
+    "name": "gut_liver_teeth",
+    "version": "0.3.11",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:1fd4bb98896c74536d779e4c4f0524b6ad5dcb91776d3b20aee051885dca1646",
+    "content_signature": "sha256:ad007b678fe7b7f7f3163633f3ec7f1cab469bac3f8900617f2597ed52a781e3",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-26T12:20:52+00:00"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/gut_liver_teeth@0.3.11",
+    "namespace": "just-dna-seq",
+    "name": "gut_liver_teeth",
+    "version": "0.3.11",
+    "owner": "just-dna-seq",
+    "artifact_digest": "sha256:1fd4bb98896c74536d779e4c4f0524b6ad5dcb91776d3b20aee051885dca1646",
+    "content_signature": "sha256:ad007b678fe7b7f7f3163633f3ec7f1cab469bac3f8900617f2597ed52a781e3",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-26T14:01:58+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/gut_liver_teeth@0.3.12",
+    "namespace": "test-just-dna-curation",
+    "name": "gut_liver_teeth",
+    "version": "0.3.12",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:1fd4bb98896c74536d779e4c4f0524b6ad5dcb91776d3b20aee051885dca1646",
+    "content_signature": "sha256:ad007b678fe7b7f7f3163633f3ec7f1cab469bac3f8900617f2597ed52a781e3",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-26T14:34:13+00:00"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/gut_liver_teeth@0.3.12",
+    "namespace": "just-dna-seq",
+    "name": "gut_liver_teeth",
+    "version": "0.3.12",
+    "owner": "just-dna-seq",
+    "artifact_digest": "sha256:1fd4bb98896c74536d779e4c4f0524b6ad5dcb91776d3b20aee051885dca1646",
+    "content_signature": "sha256:ad007b678fe7b7f7f3163633f3ec7f1cab469bac3f8900617f2597ed52a781e3",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-26T16:06:26+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/gut_liver_teeth@0.3.13",
+    "namespace": "test-just-dna-curation",
+    "name": "gut_liver_teeth",
+    "version": "0.3.13",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:bce3baf0bdb370cae7b86ec1d46f9a92b97656e4aeafcdc806e02060fa036dc0",
+    "content_signature": "sha256:040f5b8ec00d5a2baa0548ff8b822e68c1bfe43e464416edde8934ddd571d98a",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-26T21:55:29+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/gut_liver_teeth@0.3.14",
+    "namespace": "test-just-dna-curation",
+    "name": "gut_liver_teeth",
+    "version": "0.3.14",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:7b639a9bd7a70160d6b22122f7f213c4d90336ad4bf78080a8f279712e74f6ca",
+    "content_signature": "sha256:1dda95a21946782da8c0623a28d564c3638a83167590133a7b44477331901be8",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-27T03:34:33+00:00"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/gut_liver_teeth@0.3.14",
+    "namespace": "just-dna-seq",
+    "name": "gut_liver_teeth",
+    "version": "0.3.14",
+    "owner": "just-dna-seq",
+    "artifact_digest": "sha256:7b639a9bd7a70160d6b22122f7f213c4d90336ad4bf78080a8f279712e74f6ca",
+    "content_signature": "sha256:1dda95a21946782da8c0623a28d564c3638a83167590133a7b44477331901be8",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-27T04:54:29+00:00"
   }
 ]

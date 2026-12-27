@@ -1,0 +1,63 @@
+diplotype:
+  gene: CYP2C19
+  haplotype_a: '*3'
+  haplotype_b: '*4'
+gene: CYP2C19
+drug: escitalopram
+group: citalopram_cpic
+verdict: kept
+verdict_reason: >-
+  Kept from the panel: CPIC's 2023 guideline for the antidepressants calls this pair a poor metabolizer
+  (pmid-37032427#q6) and grades its advice for escitalopram strong, as the panel's own diplotypes.csv line does
+  (pmid-37032427#q14). Compared against production just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and
+  claim: it holds no CYP2C19 row at all, so this answer repeats nothing in production.
+tier:
+  value: S
+  cites:
+  - pmid-37032427#q14
+flags:
+- token: limited_panel
+  cites:
+  - pmid-37032427#q14
+phenotype_call:
+  phenotype: Poor Metabolizer
+  cites:
+  - pmid-37032427#q6
+contexts:
+- clinical_context: any_use
+  recommendation_strength: strong
+  state: risk
+  phenotype: Escitalopram cleared much more slowly
+  conclusion: >-
+    Escitalopram is an antidepressant and a close relative of citalopram; the enzyme the gene CYP2C19 makes does most
+    of the work of breaking it down into less active forms. One of your two copies carries a version (*3) that makes
+    no working enzyme; the other carries a version (*4) that makes no working enzyme. So the drug is likely cleared
+    much more slowly than usual: more of it stays in the blood, which may make side effects more likely. The 2023 CPIC
+    guideline advises the prescriber to consider another antidepressant that does not depend mainly on this gene. If
+    escitalopram is still the right choice, it suggests a lower starting dose, raised more slowly, and a maintenance
+    dose half the usual one. It calls this advice strong, the highest of its three grades. The US label for
+    escitalopram carries no such dose advice, though the guideline notes it may share citalopram's risk to the heart's
+    rhythm. This test reads only a few places in the gene and can tell apart six versions of CYP2C19; others exist
+    that it cannot see. Any change to what you take is your prescriber's to make; nothing here is a reason to change
+    or stop a medicine on your own.
+studies:
+- note: pmid-37032427
+  quote: q14
+  role: anchor
+  population: >-
+    People given citalopram or escitalopram in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 3a, 2023 update"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for citalopram and escitalopram, as it stood in 2023
+  curator: claude-opus-5-5
+- note: pmid-37032427
+  quote: q9
+  role: other
+  population: >-
+    People with a poor CYP2C19 result given citalopram or escitalopram
+  study_design: clinical_guideline
+  analysis_note: "The US drug label's advice on dose and heart rhythm, as the guideline reports it, 2023"
+  statistical_test: >-
+    The prescribing guideline's report of the US drug label, 2023
+  curator: claude-opus-5-5

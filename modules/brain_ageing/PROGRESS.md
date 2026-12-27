@@ -145,3 +145,31 @@ The curator's order of work for this module, and why that order.
   reads it properly in production. Every dementia row tells the reader that the strongest inherited factor known
   is not in the section and where it is read, so that a section without it is not read as a section with nothing
   in it.
+
+## For the README: how common is it (written 2026-12-26, for the module seat)
+
+Every figure is quoted in its paper's note in `corpus/`. The three kinds of stroke have no lifetime share, only new cases in a year (scout/leads/how-common.tsv). No row for: Stroke from a clot that travelled from the heart, which an irregular heartbeat can throw; Stroke from a furred-up large artery: a clot on a narrowed vessel in the neck or head; Stroke in one of the brain's smallest vessels, which leaves a small deep scar.
+Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on this table).
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Dementia: common spots, not counting the APOE gene | about 42 in 100, from age 55 to 95 | United States; more in women | PMID 39806070 |
+| Stroke: a blood clot or a bleed that cuts the brain's blood supply | about 25 in 100 women and 25 in 100 men, from age 25 on | worldwide, 2016; 18 in 100 by a clot and 8 in 100 by a bleed | PMID 30575491 |
+| Epilepsy of any kind: repeated seizures a doctor diagnoses | about 8 in 1,000 have had it, 6 in 1,000 have it now | worldwide | PMID 27986877 |
+| Generalised epilepsy: seizures that take in the whole brain from the start | 1 to 3 in 1,000 adults | the Danish island of Funen | PMID 31838768 |
+| Parkinson's disease: common spots | 5 to 6 in 100 women and 6 to 7 in 100 men, from age 45 on | France, 2010; male doctors in the United States | PMID 30145805, PMID 19188574 |
+
+## For the README: heritability figures that replace "not yet found" (written 2026-12-26, for the module seat)
+
+The entries are in `vocab.yaml`; the README table follows at the next build, and `check rows` fails on these lines until it does.
+Each figure is quoted in its paper's note in `corpus/`.
+
+| Report section | Genes overall | Who was studied | Source |
+|---|---|---|---|
+| Parkinson's disease: common spots | 27 to 34 % | twins in the United States and Sweden | PMID 30786044, PMID 21482443 |
+| Epilepsy of any kind: repeated seizures a doctor diagnoses | 70 to 88 % | Danish twins, two studies | PMID 11325572, PMID 12948623 |
+| Stroke: a blood clot or a bleed that cuts the brain's blood supply | 17 to 32 %; the higher figure is for dying of a stroke | Danish twins | PMID 11872902 |
+
+Dementia and the three kinds of stroke stay "not yet found", now with a related figure in the reason (Alzheimer's with the APOE gene, furring of the neck
+arteries, atrial fibrillation, damage to the white matter): a related figure never goes in the table's own column. Generalised epilepsy has no share either;
+among Danish twins both had it in 65 % of identical and 12 % of other pairs (pmid-12948623#q2).

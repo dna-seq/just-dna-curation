@@ -1,4 +1,4 @@
-# Heart and vessels, version 0.1.3
+# Heart and vessels, version 0.1.4
 
 A module about blood pressure: the upper number of a reading, the lower number, and the gap between them. Each row
 says which version of a DNA spot went, on average, with a slightly higher or lower reading among the participants of
@@ -52,13 +52,15 @@ that exact measure: it never means that no DNA spots were found.
 The first column is about everything inherited, the second about all common spots together. Neither is the share that the 113 spots of
 this module explain: in the same 10,210 people that was less than a tenth of one percent for each number.
 
-## What changed in 0.1.3
+## What changed in 0.1.4
 
 - **The share explained by common DNA spots has figures now,** between 16 and 19 %. Version 0.1.2 said that none had been found, and the
   module's own source prints them.
 - **Every result says how the new spots compared in Japanese people and in people of African ancestry.**
 - The evidence letter is explained in plain words.
 - No spot was added or removed, and no figure or direction changed.
+
+Version 0.1.3 was made by the registry itself when its file format changed. It has the same content as 0.1.2.
 
 ## What changed in 0.1.2
 

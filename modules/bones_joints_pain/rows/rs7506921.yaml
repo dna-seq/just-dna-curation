@@ -33,18 +33,19 @@ genotypes:
   state: neutral
   phenotype: 'Migraine: cannot be matched'
   conclusion: >-
-    At this spot in or beside the RBBP8 gene your file reads two copies of A. Migraine is a headache disorder, not a
-    single headache: attacks of moderate to severe, usually one-sided throbbing pain, often with nausea and with a
-    dislike of light and sound. About one person in six has migraine at some point, and it is about three times as
-    common in women as in men. The study's result cannot be lined up with your letters here. The two versions at
-    this spot are A and T, which swap places when a laboratory reads the other strand of the DNA, and both are
-    common, so there is no way to tell whether the study's A is the A in your file or the T. The study found one of
-    the two versions going with 1.04 times the odds of migraine, and which of them you carry cannot be said, so no
-    result is shown for you at this spot. Everyone studied was of European ancestry, and in four of the five
-    collections migraine was self-reported rather than diagnosed in a clinic, so the figure may read differently
-    elsewhere. The difference is small, and every one of this study's 123 findings is small. This is an average
-    difference between large groups, and it cannot tell you whether you will have migraine attacks: sleep, stress,
-    hormones and many other spots like this one each add a little.
+    At this spot in or beside the RBBP8 gene your file reads two copies of A. Migraine is a headache disorder, not
+    a single headache: attacks of moderate to severe, usually one-sided throbbing pain, often with nausea and with
+    a dislike of light and sound. About one person in six has migraine at some point, and it is about three times
+    as common in women as in men. The study's result cannot be lined up with your letters here. The two versions
+    at this spot are A and T, which swap places when a laboratory reads the other strand of the DNA, and both are
+    common, so there is no way to tell whether the study's A is the A in your file or the T. The study found one
+    of the two versions going with 1.04 times the odds of migraine, and which of them you carry cannot be said, so
+    no result is shown for you at this spot. A later study of more than 433,000 United States veterans also found
+    a signal at this spot. It prints no direction, so we cannot tell whether it agrees. Everyone studied was of
+    European ancestry, and in four of the five collections migraine was self-reported rather than diagnosed in a
+    clinic, so the figure may read differently elsewhere. The difference is small, and every one of this study's
+    123 findings is small. This is an average difference between large groups, and it cannot tell you whether you
+    will have migraine attacks: sleep, stress, hormones and many other spots like this one each add a little.
 - genotype: A/T
   state: risk
   phenotype: 'Migraine: 1 copy (1.04× odds/copy)'
@@ -54,30 +55,32 @@ genotypes:
     nausea and with a dislike of light and sound. About one person in six has migraine at some point, and it is
     about three times as common in women as in men. The two versions at this spot are A and T, which swap places
     when a laboratory reads the other strand of the DNA. That does not matter for your own result: carrying one of
-    each means you carry exactly one copy of the version the study measured, whichever letter it wrote for it. In a
-    meta-analysis of 873,341 people of European ancestry, 102,084 of whom had migraine, each copy of A went with
-    1.04 times the odds of migraine. That is about 4.0 % higher odds per copy. A is on about 53 % of chromosomes in
-    the study. Everyone studied was of European ancestry, and in four of the five collections migraine was
-    self-reported rather than diagnosed in a clinic, so the figure may read differently elsewhere. The difference is
-    small, and every one of this study's 123 findings is small. This is an average difference between large groups,
-    and it cannot tell you whether you will have migraine attacks: sleep, stress, hormones and many other spots like
-    this one each add a little.
+    each means you carry exactly one copy of the version the study measured, whichever letter it wrote for it. In
+    a meta-analysis of 873,341 people of European ancestry, 102,084 of whom had migraine, each copy of A went with
+    1.04 times the odds of migraine. That is about 4.0 % higher odds per copy. A is on about 53 % of chromosomes
+    in the study. A later study of more than 433,000 United States veterans also found a signal at this spot. It
+    prints no direction, so we cannot tell whether it agrees. Everyone studied was of European ancestry, and in
+    four of the five collections migraine was self-reported rather than diagnosed in a clinic, so the figure may
+    read differently elsewhere. The difference is small, and every one of this study's 123 findings is small. This
+    is an average difference between large groups, and it cannot tell you whether you will have migraine attacks:
+    sleep, stress, hormones and many other spots like this one each add a little.
 - genotype: T/T
   state: neutral
   phenotype: 'Migraine: cannot be matched'
   conclusion: >-
-    At this spot in or beside the RBBP8 gene your file reads two copies of T. Migraine is a headache disorder, not a
-    single headache: attacks of moderate to severe, usually one- sided throbbing pain, often with nausea and with a
-    dislike of light and sound. About one person in six has migraine at some point, and it is about three times as
-    common in women as in men. The study's result cannot be lined up with your letters here. The two versions at
-    this spot are A and T, which swap places when a laboratory reads the other strand of the DNA, and both are
-    common, so there is no way to tell whether the study's A is the A in your file or the T. The study found one of
-    the two versions going with 1.04 times the odds of migraine, and which of them you carry cannot be said, so no
-    result is shown for you at this spot. Everyone studied was of European ancestry, and in four of the five
-    collections migraine was self-reported rather than diagnosed in a clinic, so the figure may read differently
-    elsewhere. The difference is small, and every one of this study's 123 findings is small. This is an average
-    difference between large groups, and it cannot tell you whether you will have migraine attacks: sleep, stress,
-    hormones and many other spots like this one each add a little.
+    At this spot in or beside the RBBP8 gene your file reads two copies of T. Migraine is a headache disorder, not
+    a single headache: attacks of moderate to severe, usually one-sided throbbing pain, often with nausea and with
+    a dislike of light and sound. About one person in six has migraine at some point, and it is about three times
+    as common in women as in men. The study's result cannot be lined up with your letters here. The two versions
+    at this spot are A and T, which swap places when a laboratory reads the other strand of the DNA, and both are
+    common, so there is no way to tell whether the study's A is the A in your file or the T. The study found one
+    of the two versions going with 1.04 times the odds of migraine, and which of them you carry cannot be said, so
+    no result is shown for you at this spot. A later study of more than 433,000 United States veterans also found
+    a signal at this spot. It prints no direction, so we cannot tell whether it agrees. Everyone studied was of
+    European ancestry, and in four of the five collections migraine was self-reported rather than diagnosed in a
+    clinic, so the figure may read differently elsewhere. The difference is small, and every one of this study's
+    123 findings is small. This is an average difference between large groups, and it cannot tell you whether you
+    will have migraine attacks: sleep, stress, hormones and many other spots like this one each add a little.
 flags:
 - token: 'strand_unconfirmed'
   cites:

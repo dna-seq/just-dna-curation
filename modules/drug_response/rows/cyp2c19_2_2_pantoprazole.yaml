@@ -1,0 +1,73 @@
+diplotype:
+  gene: CYP2C19
+  haplotype_a: '*2'
+  haplotype_b: '*2'
+gene: CYP2C19
+drug: pantoprazole
+group: acid_blocker_cpic
+verdict: kept
+verdict_reason: >-
+  Kept from the panel: CPIC's 2020 guideline for the acid blockers calls this pair a poor metabolizer
+  (pmid-32770672#q12) and grades its advice for pantoprazole moderate, as the panel's own diplotypes.csv line does
+  (pmid-32770672#q17). Compared against production just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and
+  claim: it holds no CYP2C19 row at all, so this answer repeats nothing in production.
+tier:
+  value: A
+  cites:
+  - pmid-32770672#q17
+flags:
+- token: limited_panel
+  cites:
+  - pmid-32770672#q17
+phenotype_call:
+  phenotype: Poor Metabolizer
+  cites:
+  - pmid-32770672#q12
+contexts:
+- clinical_context: any_use
+  recommendation_strength: moderate
+  state: neutral
+  phenotype: Pantoprazole cleared much more slowly
+  conclusion: >-
+    Pantoprazole is a stomach-acid blocker, and the enzyme the gene CYP2C19 makes does most of the work of breaking it
+    down into forms that no longer block acid. Both your copies carry a version (*2) that makes no working enzyme. So
+    the drug is likely cleared much more slowly than usual: more of it stays in the blood, which makes it more likely
+    to work and may also raise the chance of side effects. The 2020 CPIC guideline advises the usual starting dose. If
+    the drug is taken for more than 12 weeks and it works, it suggests the prescriber consider halving the daily dose,
+    to lower the risks of strong acid suppression kept up for a long time, and keep checking that it still works. It
+    calls this advice moderate, the middle of its three grades. Two other acid blockers, esomeprazole and rabeprazole,
+    depend less on this gene, and the guideline gives no advice by genotype for them. This test reads only a few
+    places in the gene and can tell apart six versions of CYP2C19; others exist that it cannot see. Any change to what
+    you take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+studies:
+- note: pmid-32770672
+  quote: q17
+  role: anchor
+  population: >-
+    People given omeprazole, lansoprazole, pantoprazole or dexlansoprazole, adults and children, in the studies the
+    guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 2, 2020"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for the acid blockers, as it stood in 2020
+  curator: claude-opus-5-5
+- note: pmid-32770672
+  quote: q6
+  role: other
+  population: >-
+    People with a reduced CYP2C19 result taking an acid blocker for more than 12 weeks
+  study_design: clinical_guideline
+  analysis_note: "CPIC's reason for halving a long-term dose once the drug works, 2020"
+  statistical_test: >-
+    The prescribing guideline's reasoning for its long-term dose advice, 2020
+  curator: claude-opus-5-5
+- note: pmid-32770672
+  quote: q3
+  role: other
+  population: >-
+    People given esomeprazole or rabeprazole
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that these two depend less on CYP2C19, 2020"
+  statistical_test: >-
+    The prescribing guideline's statement on which acid blockers its advice covers, 2020
+  curator: claude-opus-5-5

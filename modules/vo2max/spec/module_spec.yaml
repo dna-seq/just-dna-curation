@@ -8,7 +8,7 @@ module:
   icon: activity
   color: '#2185d0'
   icon_set: fomantic
-  version: 3.0.6
+  version: 3.0.7
 defaults:
   curator: just-dna-seq
   method: expert-curated

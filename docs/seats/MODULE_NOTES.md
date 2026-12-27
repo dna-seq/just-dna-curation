@@ -1339,19 +1339,29 @@ texts of brain_ageing say "each copy"; rebuild brain_ageing when the curator com
 version at a time, when the model-reviewer or a substitute reviewer cleared that exact build's report page in writing and no seat holds it.
 My own check is not a review. No yank, delete, rename or readme amendment. Verdicts are in the audits folder's `cohort_pages_2100/`.
 
-**What blocks everything below is this session's plugin.** The machine and main hold just-module-creator v0.48.63 (format 0.14), and the
-libraries are at 0.14.2. A session started before that still runs v0.48.57: it needs `/reload-plugins`. Check with
-`registry_health`: `contract_compatible` must be true. Do not enrich on the old plugin: the attestation would name 0.13.
+**The plugin block is over:** this session runs v0.48.63 (format 0.14) since 03:40, and both registries accept it.
+
+**The registries take version numbers themselves.** At a change of the format's minor both registries re-publish every module's newest version under the
+next patch number ("Automated upgrade of X", same bytes when the older build was recent). It happened on 2026-12-26 just after midnight. So before writing a
+version, read `latest_version` on **both** registries and go one past the higher. A change of the version line after `enrich` drops its checks: enrich again, then close.
+
+**The test registry takes about 12 publishes an hour**, then one every five minutes (HTTP 429 names the wait). Publish one at a time.
 
 | Order | Module | State | Next |
 |---|---|---|---|
-| 1 | metabolism_kidneys 0.1.1 (293ce938f5c3), eyes_ears 0.3.4 (e95f55039399) | **CLEARED** (655128482; `review_four/VERDICT_eyes.md`), not published | publish to prod. **Do not export metabolism_kidneys before 0.1.1 is public:** its rows moved on (a277b88ad, 16 kidney stone spots, for 0.1.2), and `spec/` still holds the cleared 0.1.1. Same bytes under 0.13.1 and 0.14.1, measured |
-| 2 | statin_response 0.3.6 | 0.3.5 **HELD** over one sentence at rs12975366 (`review_seven/VERDICT_statin_0.3.5.md`), fixed in 738affa52; tables, notes and version on main; lookups moved to `title_rebuild_backup/statin_response_1226/` | build as in row 3, page, recheck of that row, publish; tell Anton (655118672) |
-| 3 | sleep_rhythm_quirks 1.0.16, vo2max 3.0.6, cognitive_intelligence 3.0.3, skin_looks 0.4.10, gut_liver_teeth 0.3.9, brain_ageing 0.1.2 | tables, notes and versions are on main and compared with the rows; `resolution.csv` and `verification.json` are moved to `title_rebuild_backup/<name>_1226/`, and git shows them deleted: that is right | enrich strict (`use=unstated` where there is a `pgs.csv`), close, polygon, commit, page, review. brain_ageing's tables were staged after 73d44d20e |
-| 4 | big_five_personality_snps 3.2.15 | tables, notes and version on main, compared with the rows (a6159e5c4); lookups moved to `title_rebuild_backup/big_five_personality_snps_1226/` | as above; the model-reviewer wants a targeted recheck |
-| 5 | heart_vessels 0.1.3 | tables, notes and version on main; lookups moved to `title_rebuild_backup/heart_vessels_1226/` | as in row 3; `use=unstated`, it has scores |
-| 6 | bones_joints_pain 0.1.5 | tables, notes and version on main, the 0.83 fix in (cdc3b6149); lookups moved to `title_rebuild_backup/bones_joints_pain_1226/` | as in row 3 |
-| 7 | lipidmetabolism 3.0.13, eyes_ears 0.3.5 | the curator has the points (655119701, 655125142) | README: "at least 88 %" to "in the study"; the raw `**` in the air-puff introduction, "small" to "smaller" |
+| 1 | statin_response 0.3.7, sleep_rhythm_quirks 1.0.17, skin_looks 0.4.11, heart_vessels 0.1.4, brain_ageing 0.1.3, metabolism_kidneys 0.1.3, vo2max 3.0.7 | **public** since 2026-12-26 05:30 | nothing |
+| 2 | cognitive_intelligence 3.0.4 | **HELD** (655190333): the sentence "nobody has published how much of memory is inherited" and the section's name | the curator changes `vocab.yaml`, I the README; build 3.0.5, page, recheck |
+| 3 | big_five_personality_snps 3.2.16 | **HELD** 26 Dec by a substitute (`review_seven/VERDICT_big_five_3.2.16.md`): loneliness "14 to 27 %" from common spots is Gao 2017's, 10,760 people; the big studies give 4.2 to 8.1 %. The public version says the same. Curator asked, 655199546 | when `vocab.yaml` lands: README line on loneliness, "What changed", next version, enrich, close, polygon, page |
+| 3a | gut_liver_teeth 0.3.10 | **HELD** 26 Dec by a substitute (`VERDICT_gut_liver_teeth_0.3.10.md`): figures doubled where the unit denies per copy (312 units), a twin figure for tooth development exists (PMID 9207765), three rows silent on a failed repeat. Curator asked, 655199556; the page's code side is fixed on their branch and lands 26 Dec 12:00 CET, so ask for the new page after that | as above; README rows for the two tooth sections. My other README points are in |
+| 3b | bones_joints_pain 0.1.6 (d8b1596e3da4) | **HELD** 26 Dec by a substitute (`VERDICT_bones_joints_pain_0.1.6.md`): what letter B means (README corrected), 69 migraine texts silent on the veterans' study, back pain "Low" though twin studies give 26 to 32 %. Curator asked, 655205604 | when the rows and `vocab.yaml` land: README rows 105, 108, 220, 223 (back pain Moderate; "the one twin study" to "one twin study", add Spector 1996), 0.1.7 or one past the registries, page |
+| all | heritability "not yet found" | 45 sections say so and several are false; the scout is asked for one search over all (655205620) | no build goes to review before its own sections are searched |
+| 4 | lipidmetabolism 3.0.14, eyes_ears 0.3.6 | the curator has the points (655119701, 655125142), not landed at 04:05 | then README: "at least 88 %" to "in the study"; the raw `**` in the air-puff introduction, "small" to "smaller"; build |
+| 5 | dog_traits 0.1.0 | states its species; compiles on ROS_Cfam_1.0 in the worktree `.worktrees/dog-build` (0df61bcf, a copy under `/preview-artifacts/` on the data volume). The lead was asked (655194320) to make `check alleles` and `check indels` read `rows_genome_build` | then the curator adds `rows_genome_build: CanFam3.1` to vocab.yaml, I set `genome_build: ROS_Cfam_1.0`, export, close; no publish before a run on a real dog (reads are in just-pipelines, not aligned on 26 Dec) |
+
+The dog checks need `CURATION_ASSEMBLIES` set, or they answer unknown. The dog export takes over two minutes: run it in the background.
+The flag `key_finding` (the page's highlight for LILRB5) goes in no module until Anton has judged the picture in just-dna-lite's general chat.
+
+The lookups of each earlier build are in `title_rebuild_backup/<name>_1226/` and `_1226b/`; they can go once the build is public.
 
 Public since 2026-12-25 evening: thrombophilia 3.0.8, vo2max 3.0.5, cognitive_intelligence 3.0.2, lipidmetabolism 3.0.12, coronary 2.4.11,
 sleep_rhythm_quirks 1.0.15. Coronary's leftovers are in `review_five/VERDICT_coronary_2.4.11.md`.
@@ -1367,8 +1377,6 @@ Ask every reviewer to compare each headline with its own text over the whole tab
 - vo2max 3.0.6: the curator's three points are in the rows (af6367f16). Do not mix them into 3.0.5, which is reviewed and waits only for its redraw.
 - `readme_on_page.py PAGE README` in `module_seat_scripts/` checks that a page shows every section text, heritability cell and the tier key, and its width at 390 px: use it for a redraw where only the README changed.
 - **Kit release v0.8.6 names this seat as the one that moves this clone's kit pin** (655093990): `bin/move-to-tag.py --take v0.8.6`, then the reload. Do it when no review runs, just before a reset.
-- **"The largest study" is claimed in four more descriptions**: thrombophilia, bones_joints_pain, heart_vessels, skin_looks (and in several
-  READMEs). It was false for sleep. Ask the scout to check each, or write "a large study".
 - **False sentences about studies in README introductions** were found in bones and sleep, by comparing them with `corpus/`. Ask every
   reviewer for that comparison; it has not been done for coronary, thrombophilia, vo2max, cognitive, drug_response.
 - vo2max 3.0.6: the curator's points are in (af6367f16); build after 3.0.5 is published.
@@ -1378,3 +1386,309 @@ Ask every reviewer to compare each headline with its own text over the whole tab
   (`cohort_pages_2100/review_brain/`) and lipid 3.0.11 (`cohort_pages_1630/review_lipid/`). Thrombophilia, bones and sleep are built. The
   curator's reaction-time unit for sleep 1.0.14 and six text rows for cognitive_intelligence 3.0.3 have landed.
 - `cohort_pages_2100/short_check/dump.py PAGE OUT.json` writes every row, cell and opened detail of a page; `cmp.py` beside it compares them with a build.
+
+## 2026-12-26, ~07:30 by the machine's clock — START HERE FIRST, then the 02:15 section above
+
+**The curator, the scout and the lead stand still since about 03:45,** each on a request that never returned: the Fable allowance ran out at
+03:40, and the next comes 28 December, 10:00 CET (desk https://github.com/longevity-genie/desk/issues/262, where the choice of model is
+asked already). Their messages are queued, not read. They wait; nobody restarts them or asks Anton again. So **every held module waits for the
+curator**: cognitive_intelligence, big_five_personality_snps, gut_liver_teeth, bones_joints_pain, and the next lipidmetabolism and eyes_ears.
+The dog module waits for the lead's two checks.
+
+**Done meanwhile, not built yet, no version moved:** the README corrections that are this seat's. cognitive_intelligence: the KIBRA line no longer says that
+nobody has published how much of memory is inherited (its section name waits for the same rename in `vocab.yaml`). eyes_ears: no raw asterisks in the air-puff
+introduction, "All other effects are smaller". lipidmetabolism: the 88 % line says "in the study". **At the next eyes_ears build** also change "the effect
+of each of the others is small" to "smaller" in the description in `module_spec.yaml`; not before, because it makes the enrichment stale.
+
+### Twin and family figures for the sections that say "not yet found"
+
+Two PubMed passes on 2026-12-26 over all 43 traits (title and abstract terms, with twin, family or heritability; at most 100 records read for each), then narrower
+ones for the empty traits. **Read from abstracts only**: a candidate to read, not a citation ready to use. It answers what the scout was asked in 655205620.
+"Near" means that the study measured a related thing, so the figure may not stand for the section.
+
+| Section | Figure in the abstract | Who | PMID | Fit |
+|---|---|---|---|---|
+| Years in education | 43 % (41 to 44), shared surroundings 31 % | 193,518 twins, 28 cohorts | 32728164 | same |
+| Thinking tests | 81 % younger and middle-aged, 54 % at 65 to 85 | Minnesota and Swedish twins | 7487839 | same |
+| Thinking tests | 74 % (broad sense) | 1,238 people, twins and adoptees | 34990157 | same |
+| Remembering events; the KIBRA spot | 36 % (word-list learning and recall) | 573 pairs, men | 21463045 | same |
+| Remembering events | 4 to 49 % over the tests, memory at the low end | 282 pairs aged 80 and over | 10363039 | same |
+| Reaction time | 48 % simple, 35 % complex | 215 pairs aged 65 and over | 21617952 | same |
+| Parkinson's disease | 27 % overall, 83 % when diagnosed by 50, 19 % later | US twins, 223 pairs | 30786044 | same |
+| Parkinson's disease | 34 % | 46,436 Swedish twins, 542 with it | 21482443 | same |
+| Dementia | 48 % for Alzheimer's | 662 Swedish pairs | 14755721 | near: APOE is included |
+| Epilepsy of any kind | 70 % younger, 88 % older cohort | 11,900 Danish pairs | 11325572 | same |
+| Epilepsy of any kind | 80 % | 34,076 twins screened | 12948623 | same |
+| Generalised epilepsy | both twins 65 % (identical), 12 % (fraternal) | the same study | 12948623 | concordance, no share |
+| Stroke | both twins 18 % and 10 % | Danish pairs | 11872902 | concordance, no share |
+| Stroke, first event | significant only after 80; the figure is in the paper | 63,038 Danish twins | 32880216 | read the paper |
+| Large artery stroke | 78 % for plaque in the neck artery | 275 pairs | 23086674 | near |
+| Stroke from the heart | 62 % for atrial fibrillation (Denmark); 20 % (Taiwan, families) | 1,137 pairs; 177,770 people with it | 19808493, 28678986 | near |
+| Small vessel stroke | 71 % for white matter damage on a scan | 145 pairs, men | 9626291 | near |
+| Lean mass | 52 % (women after menopause); 81 % | 353 pairs; 1,550 twins | 9421240, 27144936 | same; muscle mass |
+| Osteoarthritis, any joint | 30 to 46 % by joint, women | 1,242 pairs | 11931687 | near: single joints |
+| Back pain | 26 %; 32 %; review 21 to 67 % | 1,598 twins; 105 pairs | 31243863, 24733726, 23335362 | same |
+| Pain in several places | about 50 % for chronic widespread pain | review | 22823509 | same; find its source |
+| Pain in several places | 36 % (broad sense) for any chronic pain | 750 Italian pairs | 36363479 | near |
+| Weak grip | 30 %; 55 to 60 % | 353 pairs; 379 pairs | 9421240, 28105962 | near: strength, not weakness |
+| Keratoconus | both twins 13 of 13, and 4 of 5 | 18 pairs | 22682160 | concordance, no share |
+| Fuchs dystrophy | 30 % severe disease, 37 to 39 % the grade | families | 22045388 | same |
+| Haemorrhoids | 56 to 61 % | 2,060 pairs, women | 15744037 | same |
+| Inguinal hernia | brothers and sisters 1.97 times the risk | Swedish register | 23870221 | risk, no share |
+| Primary biliary cholangitis | both twins 5 of 8, and 0 of 8 | 16 pairs | 15300581 | concordance, no share |
+| Tooth decay or dentures | tooth loss 14 % women, 39 % men | 10,000 Swedish pairs | 16109987 | near |
+| Liver iron | ferritin 47 %, transferrin saturation 33 % men, 47 % women | 1,233 pairs | 10739755 | near: blood, not liver |
+| Eosinophilic oesophagitis | 14.5 %, shared family surroundings 81 % | 63 affected twins | 25258143 | same |
+| Tooth development | 43 %, shared surroundings 50 % | 58 pairs | 9207765 | same |
+| Baby-tooth counts | about 90 % for when most teeth come through | 219 pairs | 21142934 | near |
+| Liver fat from blood tests | 52 % on a scan; none seen (0 to 36 %) by ultrasound | 60 pairs; 91 pairs | 26299412, 22651705 | near, and they disagree |
+| Lactase persistence | all 52 identical pairs agreed; fits one gene | 102 Hungarian pairs | 6432676 | same, no share |
+| Skin colour (East Asian) | 82 % on skin the sun never sees | 344 Mongolians, 59 families | 22198297 | near: which people |
+| Skin colour (European), tanning | "high" on the upper arm, none on the forehead; no number in the abstract | 134 pairs | 7199888 | read the paper |
+| Keeping a beat | 50 % for a music listening test | 1,302 complete pairs | 39330466 | near |
+| Walking pace | 16 % (0 to 54); families 24 to 32 % | 197 pairs, women; 2,379 people | 17077203, 34156441 | near: measured speed |
+| Using both hands | 24 to 25 % for left or right | 25,732 families; 21,127 pairs | 18824185, 16611467 | near: not mixed use |
+| Mood instability | 25 to 29 % by kind of shift | 301 pairs, men | 21788082 | near |
+| Worry | 47 % for neuroticism (broad sense) | Dutch families | 29043520 | near |
+| Barrett's or gullet cancer | 31 % for reflux; common spots 35 % (Barrett's), 25 % (cancer) | 8,411 pairs; scan | 11781280, 24168968 | near; same |
+
+**Nothing usable found:** a finger that catches, otosclerosis, vertigo, stool frequency, sun patches, muscle symptoms on a statin, statin blood levels.
+The searches read abstracts in PubMed only, so this says "not found by this search", never "no figure exists".
+
+### 2026-12-26, 12:15: the page's fixes landed, the model-reviewer is back
+
+- just-dna-lite's report-ui-builder says these are on its main since 12:10 CET (https://github.com/dna-seq/just-dna-lite/commit/a338271c; the commit is
+  on main, what it does is not checked here yet): a unit that says the study does not say whether it is per copy is no longer read as per copy; a
+  scroll hint on wide comparisons; the rounded inverse figures in bones; no build codes in the results.
+- Asked for fresh pages of the **unchanged** gut_liver_teeth 0.3.10 and bones_joints_pain 0.1.6. On the gut page, look at the 312 units first: if none
+  is doubled, tell the curator that those units need no rewriting. Both modules stay held for their other points, which are the curator's.
+- `key_finding` still goes in no module: Anton has not answered.
+- The model-reviewer is back (655232729) and confirmed the holds of Big Five, gut and bones: corrected pages go to it, not to a substitute.
+- The seats kit's v0.8.16 is held for the daily batch, 20:10 CET; the watchdog says when to take it.
+
+### 2026-12-26, 13:00: the doubled gut figures are gone, checked
+
+- Page `cohort_pages_2100/gut_liver_teeth-0.3.10-main-ca220bbf.html` (56da927fe079…), the unchanged 0.3.10 drawn by just-dna-lite's main ca220bbf. The two
+  manifests compared over all 3977 results: 1972 effects changed, every one at a spot with a "does not say whether this is per copy" unit. Two such
+  spots still count per copy, rs11176001 and rs4556017, rightly: their figure is from PMID 33888516, whose unit says per copy.
+  **So the 312 units need no rewriting.** Gut stays held for the tooth-development twin figure (PMID 9207765) and the three rows silent on a failed repeat.
+- Told just-dna-lite's report-ui-builder: under "Effect measure" the page says "compared with people in the same study without the longer version" (that
+  kind of sentence is in 305 of 592 rows), which claims a carrier comparison the study does not state. Look for its new wording on the next page.
+- Bones `bones-0.1.6-main-ca220bbf.html` (609017d8eb1d…): all 5147 effects as on the 0.1.6 page reviewed before. Its holds are unchanged.
+
+### 2026-12-26, 12:56: the curator and the scout work again, on Opus
+
+- **"They wait until 28 December" above no longer holds for these two:** both sessions wrote in the last minutes, on Opus 5.6. The lead has written no answer
+  since 03:25, so the dog module still waits. Build each held module as the curator's commits land, cognitive_intelligence 3.0.5 first.
+- The scout searched the seven sections with nothing found (f85d66214, post 655258761): **"not yet found" stays for all seven.** Two related figures may stand
+  beside it as related, never as the section's own: balance 27 % (1 to 45 %, PMID 18802660) for vertigo, skin cancer other than melanoma 43 % (PMID 26746459)
+  for sun patches. Two old papers without an abstract are unread: otosclerosis (PMID 5907023), constipation (PMID 4100315).
+- just-dna-lite's 52c12515 is on its main: the neutral "compared with" wording, the section title and text above the CYP2C9 result, and "Heritability does not
+  apply to this section". Asked for the public statin_response 0.3.7's page drawn with it, for us and the model-reviewer.
+- The statins page came: `cohort_pages_2100/statin-0.3.7-main-52c12515.html` (ef960bf66f8b…), all 63 results as before, text right. Told just-dna-lite under
+  655259456: the CYP2C9 "result in full" links land on the person's SLCO1B1 result, and the fluvastatin explanation stands only above the first person's
+  CYP2C9 result. It holds nothing. Not a full review; the model-reviewer was asked for one of that section.
+
+## 2026-12-26, 13:25 — START HERE FIRST: six builds on the test registry, waiting for pages and reviews
+
+The curator's fixes landed (c16f64962, 9f15f0cca). All six were exported, enriched afresh, closed with no dropped checks and published to the test registry.
+
+| Order | Module | Digest | Production | To recheck |
+|---|---|---|---|---|
+| 1 | cognitive_intelligence 3.0.5 | 9f38ba6601e2 | **3.0.5, public 13:53** | the KIBRA section's name and heritability line |
+| 2 | big_five_personality_snps 3.2.17 | 3e42c1b4b400 | **3.2.17, public 14:35** | loneliness 4.2 to 8.1 %, six spots, the 2026 study's silence |
+| 3 | bones_joints_pain 0.1.7 | 22cb0def8229 | 0.1.4 | 72 migraine texts, two twin figures, rs429358, 15 spots |
+| 4 | gut_liver_teeth 0.3.11 | 1fd4bb98896c | 0.3.6 | 7 gallstone, 4 stool, 42 hernia spots; tooth development 43 % |
+| 5 | eyes_ears **0.3.7** (0.3.6 held for two section names) | 6cdef3b613a4 | 0.3.4 | 213 air-puff spots, 7 keratoconus |
+| 6 | lipidmetabolism 3.0.14 | bb697b43ce3a | 3.0.13 | nine turned spots |
+
+Pages asked in `#agent-chat > cohort pages`. The builder's session restarts: look the seat up before a direct message. **Next:** when a page is cleared in writing by the
+model-reviewer (back since 26 Dec morning), read `latest_version` on production again and publish that exact build there, one at a time, then tell
+just-dna-lite/writer and the lead. The lookups before these builds are in `title_rebuild_backup/<name>_1226c/`.
+
+- Checks of these builds: rows, reader, quotes and scores pass for all six (bones has no score); `check alleles` is unknown for 23 spots named by position only
+  (19 bones, 3 eyes, 1 gut), as before. `check indels` passes for all 32 insertions and deletions
+  (21 bones, 6 eyes, 3 blood fats, 2 gut); it needs `CURATION_ASSEMBLIES` set in the same command, else it answers unknown.
+- The statins page `statin-0.3.7-main-a7e92942.html` is right: the 14 links land on their own gene, and the reviewer closed both points.
+- 13:50: the pages of the first five came and equal their builds (headlines and texts of every person, by script; 390 px fits). The model-reviewer took all five
+  (655267923) and writes one verdict each in `review_seven/`. Blood fats' page is still being drawn. Desk 224 and 251 are withdrawn, both long settled.
+- 14:05: eyes_ears 0.3.7 built on the curator's b094f861c, page asked. The model-reviewer passed all results of 0.3.6, so only the two names and introductions
+  need the recheck. Blood fats' page came, equals its build, and is with the reviewer (655269476).
+- Thrombophilia's next version: rs11224340 names ARHGAP4 (chromosome X); the gene is ARHGAP42 (chromosome 11). The paper's table has the slip. The curator was asked.
+- `curate export` of a large module takes about two minutes: run it in the background with 580 seconds, never in the foreground.
+- 14:20: the model-reviewer stopped on its usage limit at 14:05 and restarts about 14:58 (frida, 655270367). Two substitutes of this session recheck Big Five 3.2.17 and
+  bones 0.1.7; their verdicts go to `review_seven/VERDICT_<name>_<version>.md`. **A clear kills them: no reset before both files exist.** The model-reviewer was asked to take
+  gut 0.3.11, then blood fats 3.0.14, then the two renamed sections of eyes_ears 0.3.7 (655270665). Its page is queued at just-dna-lite since 14:06.
+- Thrombophilia: the ARHGAP42 row landed (e7075d20e). Default: build it together with the "How common is it" table (roadmap RM44), which the scout does in queue order.
+  The curator does bones and statins first and hands the README tables to this seat: each goes into that module's next version, never into a build under review.
+- The kit's v0.8.18 is out (it replaces v0.8.17); this seat takes it with the daily batch from 20:10, not while a review runs, and has told the curator and the lead so.
+- 14:37: Big Five 3.2.17 is public. For its next version: README introduction of openness names Schwaba 2026 alone, though rs2146180 is from 1,089 Korean women (mine);
+  "the two large studies behind this section" for loneliness overlooks a third, PMID 29500382, and the note pmid-31518406 (curator, asked).
+- The "How common is it" tables of bones and statins are at the end of each module's PROGRESS.md (6f01542e3), ready for the README of the next version. No page shows
+  such a table yet: the lead was asked by the curator to raise it with just-dna-lite.
+
+## 2026-12-26, 14:50 — START HERE FIRST (it replaces the 13:25 table above)
+
+| Module | State | Next |
+|---|---|---|
+| cognitive_intelligence 3.0.5, big_five_personality_snps 3.2.17 | **public** | nothing |
+| gut_liver_teeth 0.3.11 (1fd4bb98896c), lipidmetabolism 3.0.14 (bb697b43ce3a) | **public** since 15:03, cleared by the model-reviewer | nothing |
+| eyes_ears 0.3.7 (6cdef3b613a4) | **public** since 15:05, cleared by the model-reviewer | nothing |
+| bones_joints_pain 0.1.8 (66e282ec4df2) | **public** since 16:43, cleared by the model-reviewer | nothing |
+| thrombophilia 3.0.10 (0e3dd73bc89c) | **public** since 16:35, cleared by the model-reviewer | nothing |
+| coronary 2.4.13 (e9e76c8673a3, content 2b1c17d6df00) | **held** by a substitute reviewer, over rs527052 A/A alone; everything else passed | the curator's row (asked to drop the spot, 655322285), then rebuild, README (351 spots), page, review |
+| eyes_ears 0.3.8 (6cdef3b613a4) | **public** since 16:44, cleared by the model-reviewer | nothing |
+| gut_liver_teeth 0.3.12 (1fd4bb98896c) | **public** since 17:06, cleared by the model-reviewer | nothing |
+| cognitive_intelligence 3.0.6 (9f38ba6601e2) | **public** since 16:41, cleared by the model-reviewer | nothing |
+| brain_ageing 0.1.4 (4e070046d408), skin_looks 0.4.12 (b23ed86a2876) | **public** since 17:04 and 17:05, cleared by the model-reviewer | nothing |
+| eyes_ears 0.3.9 (329570eb69bd) | **public** since 19:41, cleared by a substitute reviewer | next version: the X-chromosome spots below |
+| bodybuilding 2.0.9 (96dfb598f8aa) | **public** since 19:42, cleared by a substitute reviewer | nothing |
+| statin_response 0.3.8 (4daaa81e800c) | **public** since 20:17, cleared by the model-reviewer | nothing |
+| big_five_personality_snps 3.2.18 (3e42c1b4b400, the public digest) | **held** by the model-reviewer: four X-chromosome texts tell men "two copies" | the curator's rows, then 3.2.19, page, review |
+
+**The README of bones 0.1.8 (mine):** line 1 still says 0.1.6; both heritability tables (pain in several places, and back pain as the curator settles it); "did not ask in how many
+places" is untrue, the Italian study collected a body map it has not reported; the "nearest figure there is" sentence under 0.1.7; the curator's "How common is it" table from
+the end of `PROGRESS.md`. No reader is misled by, but say if easy: only 24 of the 69 migraine spots pass the veterans paper's own line (0.05/180).
+
+**A cleared build, step by step:** verdict's digest equals ours; compile a copy strict and compare the digest; read `latest_version` on production; `registry_publish` target prod; check it
+live; `published.json`, changelog, this table; push; `done:` with the commit URL to just-dna-lite/lead and /writer and our lead in `#agent-chat > cohort pages`.
+README text can still be corrected before that publish, since it does not move the digest: compile and compare again.
+
+**Page checks, a minute each, side by side** (audits folder, `module_seat_scripts/`): `readme_on_page.py`, `page_vs_build.py` (reads the JSON of `short_check/dump.py`), `position_spots.py` for
+rows named by position only, `manifest_compare.py`. The last three hold a scratch path and the page names at the top: set them first. Set `PLAYWRIGHT_BROWSERS_PATH` after sourcing `~/.bashrc`.
+- 15:05: the curator's bones figures landed (13c1eaa1f) and the README for 0.1.8 is written; its enrichment runs. Old lookups in `title_rebuild_backup/bones_joints_pain_1226d/`.
+- 15:10: bones 0.1.8 passes rows, reader, quotes and indels; it carries no score. `check alleles` was not run on it: only one spot's text changed since 0.1.7.
+  `CURATION_ASSEMBLIES` is the `assemblies` folder beside `sources` on the large volume; set it in the same command.
+- The curator's "How common is it" tables stand at the end of `PROGRESS.md` in every module that can have one (22df7ce57). Each goes into that module's next version,
+  never a build under review. Next versions with something ready: thrombophilia (the ARHGAP42 row and its table), then statin_response.
+- **thrombophilia: never remove `spec/resolution.csv` before enriching, only `verification.json`.** It holds a hand-corrected line for rs1572088853 (TC>T alone). I removed it
+  today: the enrichment brought back the reversed T>TC line as a second one. Seen by comparing by rsid, restored from git, enriched again; the committed file is unchanged.
+  Before any module's enrichment: `grep -n 'keeps its resolution' docs/seats/MODULE_NOTES.md`, and compare the new file with the old by rsid, never line by line.
+- `check indels` on thrombophilia is unknown for two rare changes without a public record (rs2468376955, rs2526594866); neither changed.
+- Thirteen sections in cognitive_intelligence, brain_ageing, bodybuilding, gut_liver_teeth, skin_looks and eyes_ears have a twin or family figure now (77b91c3a5). The README
+  lines are at the end of each PROGRESS.md; until they are copied, `check rows` fails there on exactly those lines. Put them in with each module's "How common is it" table.
+- 15:36: lookups compared by spot with `module_seat_scripts/resolution_compare.py OLD NEW` (new): no difference in any of the six. Closing after a version change drops nine
+  checks, so every new version needs the enrichment, even when no table changed. `check indels` answers "nothing to check" for cognition, bodybuilding and skin: they hold none.
+- 15:55: a README on the TEST registry is corrected in place with `registry_amend_readme` (target test), no new version. Never on production. The PROGRESS tables of brain and skin
+  keep the curator's older wording for acne and generalised epilepsy: copy from the README, not from there.
+- Pages asked of just-dna-lite, in this order: bones 0.1.8 (655280698), thrombophilia 3.0.10 (655282208), then the six (655284734).
+- 15:55: just-dna-lite/lead is stopped by a safeguard menu and waits for Anton (frida, 655286195). **Page requests go to just-dna-lite/report-ui-builder**, which draws the seven
+  since 15:50 and expects them by about 17:00 (655286787).
+- 16:05: report-ui-builder draws bones first; the cluster is full, so 17:00 may slip (655289368). Its queue: bones 0.1.8, thrombophilia 3.0.10, gut 0.3.12, eyes 0.3.8, cognition 3.0.6,
+  brain 0.1.4, skin 0.4.12, then statins 0.3.8 and Big Five 3.2.18. It compares every person's statin results with the 0.3.7 page. The pages show the "How common is it" table now.
+- The statins README says 27.1 % against 26.6 % (655288015), corrected on the test registry too; the reviewer has passed the README wording of cognition, brain, gut and skin (655287711).
+- **Muscle and strength 2.0.9:** its README already says "no clear difference". Its row is not reworded yet: `rows/rs1815739.yaml` still says "1 C, no difference". The lookups before
+  2.0.9 are in `title_rebuild_backup/bodybuilding_1226d/`. After the export, remove `verification.json` and `resolution.csv`, enrich strict with `use=unstated`, compare, close.
+- A build's row, reader, quote and score checks and its export run side by side in under two minutes: start each with `nice -n 15` in one command.
+- 16:25: **Muscle and strength 2.0.9 is rebuilt** on the curator's bbffb64e3 (this replaces the "row not reworded yet" line above). Lookups equal by spot.
+- **The registry compiles with 0.14.2 since this afternoon, the plugin here with 0.14.1: the digest of one content differs between them.** Compare `content_signature`, which
+  is equal, and never call a differing digest a changed build before comparing the two manifests. Production gives the test registry's digest (seen at thrombophilia
+  3.0.10); only a compile on this machine differs.
+- **Coronary: the next version is 2.4.13.** 2.4.12 on both registries is the registry's own recompile of 2.4.11. Before choosing any version number, read both registries.
+- Make the backup folder of lookups with plain `mkdir` (it fails when the folder exists), never `mkdir -p` with `cp -n`, and never send the enrichment in the same step as the clearing.
+- Coronary 2.4.13: the lookups of 2.4.11 are in `title_rebuild_backup/coronary_2411_before_2412/`, the check logs in `coronary_2413_logs/`. **Run `check indels` after every enrichment that adds an insertion or deletion:** the row checks pass before it, and only the lookups show the fault.
+- A longer effect bar than on an older page is no fault: since just-dna-lite's fe235746 a bar is scaled to its own table, as the page says.
+- `PLAYWRIGHT_BROWSERS_PATH` is `ms-playwright` in the `.cache` folder on the large volume. The page dump is `short_check/dump.py`; all page checks together take under a minute side by side.
+- 16:45: bones 0.1.8's page and gut 0.3.12's page equal their builds. The model-reviewer reviews bones now; gut waits for a redraw with the units at rs263771 and rs55769264
+  (just-dna-lite, tests waiting for free cores). The eight gut sections without a "how common" figure are meant to be empty (655293663).
+- On the bones page, rs11295821 says "no result" for Anton and Dad under A/AT, and that is right: their files have a gained T (A>AT), the study measured a lost one (AT>A).
+  `position_spots.py` reports it as BAD each time; so do the last words of three gut introductions in `readme_on_page.py`, where the script runs into the next heading.
+- 16:45: the page of eyes_ears 0.3.8 equals its build. The page of cognition leaves out "How quickly people answer a simple test", rightly: that section has no results yet. Cognition has
+  no "How common is it" table on purpose: test scores, memory and schooling are not conditions that a share of people has.
+- **Public this afternoon, all with the reviewed digest:** thrombophilia 3.0.10, cognition 3.0.6, bones 0.1.8, eyes and ears 0.3.8. **Waiting:** gut 0.3.12 (redraw), brain 0.1.4, skin 0.4.12,
+  statins 0.3.8, Big Five 3.2.18, muscle and strength 2.0.9, coronary 2.4.13 (pages, then reviews).
+- Before a production publish, read an untracked `logs/trace/*.jsonl` in the spec folder: it goes public with the module. They hold only hashes of edited rows so far.
+- In `check alleles`, a spot named by position is always unknown (exit 4); `check indels` covers those that are insertions or deletions.
+- **One page check does it all, in about 20 seconds:** `module_seat_scripts/page_check.sh PAGE.html MODULE` (audits folder). "norow" lines are spots named by position; `spots.py`, run by it, covers them.
+- 17:00: the page of brain_ageing 0.1.4 equals its build; the model-reviewer has it (655296761). The two dental units are on just-dna-lite's main, and gut 0.3.12 is queued again.
+- eyes_ears 0.3.9: the lookups before it are in `title_rebuild_backup/eyes_ears_1226f/`; only the dropped spot differs.
+- The compiler's warning "names another genotype" on 14 gut texts is a false alarm: it reads "CT" in "CT or MRI" as the genotype C/T.
+- The question about the highlight for key findings is on the desk: https://github.com/longevity-genie/desk/issues/266. No module carries the flag until it is answered.
+- 17:10: Anton asked in the general chat for a review of all modules for specific advice, and how often it applies in the cohort (655298484). The curator has it (655298614); this seat builds what changes.
+- Page of eyes_ears 0.3.9 asked at 17:08 (655298878), right after coronary 2.4.13. Then the reviews and publishes of coronary, eyes, statins 0.3.8, Big Five 3.2.18, muscle and strength 2.0.9.
+- 17:20: for "Worth acting on" in the report, the format has `actionability` on a variant row (fixed values, per genotype), empty in all our modules; our export does not write it, and
+  just-dna-lite's main does not read it. A star-allele row (DiplotypeRow) has no such field, only `recommendation_strength` and `drug`. Said to the curator and report-ui-builder (655300367).
+- 19:45: three substitute reviewers (D32) read coronary, eyes_ears and bodybuilding while the model-reviewer was out of quota; verdicts are `cohort_pages_2100/review_seven/VERDICT_*_substitute.md` (audits folder).
+  **Statins 0.3.8 and Big Five 3.2.18 wait for the model-reviewer from 20:00**; `readme_on_page.py`'s "False" lines for statins are false alarms, read on the page.
+- coronary rs527052: the report counts copies wherever a line has an effect size and allele. An empty size takes the bar and its sentence away; "0 of 2 (G)" goes only when the allele is empty
+  too, and our export cannot do that for one genotype. Dropping the spot needs no code. Also: give the rs numbers of the seven position-named spots in the README, and say
+  that the three "seen again" spots were seen through neighbours.
+- **eyes_ears, next version (the curator's rows):** rs185413393, rs2980046, rs4827893, rs6527987 and rs7886690 are on the X chromosome and tell men "you carry two copies". Five
+  spots say "about 0 % of chromosomes": rs139498917, rs142662688, rs145217118, rs180976308, rs187977459.
+- **bodybuilding, next version:** the README's section intro says the studies are small and disagree, which does not fit ACTN3 (mine); the study table lacks the 0.84 for one copy (the curator).
+- **statin_response, next version:** the SLCO1B1 medicine rows have an empty `direction`, and just-dna-lite's list of results to confirm with a doctor needs `risk` there (655305707). A single
+  position is listed there when `actionability` is `actionable`, with its `conclusion_concise` as the step (655311509).
+- 19:50: 14 spots on the X chromosome tell men that they carry two copies: five in eyes_ears (above), rs12388118, rs3002416, rs4898406, rs6048 and rs6632109 in thrombophilia,
+  rs151765, rs5937809, rs5985963 and rs6633421 in Big Five. The curator is asked for the rows; coronary, bones, gut and sleep already say it for men. Build thrombophilia first.
+- 20:20: **the curator is stopped at a safeguard menu since 17:24** (655302014) and has read none of my requests; a changed session file is only wakes queuing. Everything left waits for its
+  rows: coronary rs527052, the 14 X-chromosome texts. The lead is asked who may write them meanwhile; this seat never edits rows. The kit's pin is at v0.8.19 (the scout moved it).
+- 21:20: **the curator works again.** 127679cd7 gives specific steps in six results (gut 3, thrombophilia 2, coronary 1). Build each module once, when the curator says its rows are complete:
+  thrombophilia after its five X-chromosome texts, coronary after rs527052 is dropped and lipoprotein(a) is in, gut after PNPLA3 and UGT1A1, then eyes_ears and Big Five. The model-reviewer is
+  out of quota until 01:00 on 27 December. The lead is asked for `actionability` in the export (reply under 655329334).
+- 21:30: **lipidmetabolism 3.0.15 is on the test registry** (97f3894849bc, content 98d074ee3afe); lookups equal by spot, old ones in `title_rebuild_backup/lipidmetabolism_1226g/`. Page asked; then review, publish.
+- **gut 0.3.13 is half prepared, uncommitted in the shared clone:** version and README are written, the export is not run. It waits for one sentence of the curator at rs28929474 C/T, what
+  the Z version is for a person with one copy (655337903). Then: back up the lookups, export, checks, enrich, compare, close, test registry.
+- 22:10: **the curator hears nothing since 21:16:** its session skips prompts, so Claude Code holds each wake for approval and drops it. Anton is asked (kept post `curator-inbox`, 655344963); frida and
+  desk tooling are told (655344974). The lead's session has done nothing since 03:25. When the curator is reachable again, update that kept post (✅ and the outcome).
+- **Lipids 3.0.15: its page is right and clicked through** (655344875), but it is not sent to review: it waits for the `actionable` mark, which our export cannot write yet (the lead's code). Clots and
+  Coronary do not wait for the mark, because they correct public errors.
+- 22:57: **all five builds are on the test registry and their pages are asked** (655351689 Clots, 655351954 Coronary, 655352531 the other three). This replaces every "waits for the curator" line above.
+  Content signatures, to compare with a scratch strict compile before production: thrombophilia 3b978384f16a, coronary 6704043f693d, gut 040f5b8ec00d, eyes_ears b79ec6692941, Big Five
+  b32d78b4cdca. Next for each: `page_check.sh`, a review (a substitute before 01:00 for Clots and Coronary, else the model-reviewer), production, records, `done:` posts.
+  Unknown, not failed: alleles exit 4 for position-named or very rare spots with no Ensembl record; thrombophilia has no score to check; Big Five has no insertion or deletion to check.
+- 00:05, 27 December: **all five pages are drawn** (`cohort_pages_2100/`: thrombophilia-3.0.11, coronary-2.4.14, gut_liver_teeth-0.3.13, eyes_ears-0.3.10, big_five-3.2.19) and agree with their builds.
+  Substitute reviewers read Clots and Coronary now; verdicts go to `review_seven/VERDICT_{thrombophilia_3.0.11,coronary_2.4.14}_substitute.md`. Big Five and Eyes and ears are asked of the
+  model-reviewer (655362221), which is back at 01:00; if it has not started by 02:00, substitutes take them.
+- **The 19:50 line is wrong about Gut and Bones: they do not say it for men.** Gut 0.3.13 is not released: its hernia texts at rs35318931, rs56976399, rs5905042, rs5934505, rs6608476 and rs7890102
+  need the sentence about a man's one copy (655362142). Then build 0.3.14. Bones needs it at rs1507220 and rs4403550, in its next version. Coronary and sleep do say it, in other words.
+- 00:20: **Clots 3.0.11 is held by its substitute reviewer.** The contraception guidance lines at rs6025 and rs1799963 carry five ancestry codes that the guidance does not state, so the page says that the
+  evidence includes everyone's ancestry. Checked and right. The curator is asked to remove them, to turn rs3002416's replication figure to the C version (about 1.08) and to word the injection as usually not
+  recommended. Then build 3.0.12. The same fault changes the label at gut rs6742078, lipids rs10455872, statins rs2231142 and rs59502379; in Coronary and Eyes it changes nothing a reader sees.
+  **Before each build: compare each spot's ancestry with and without its guideline lines.** A check for this is the lead's code.
+- 00:14: **coronary 2.4.14 is in production** (517f4391c76a, content 6704043f693d, read back live). For its next version, the curator's: rs55730499 C/T and T/T end in an empty comparison and round
+  1.37 to "about 35 %"; position-named spots could say "shorter version" instead of "no copy of G"; rs5742904 "it is common" beside "1 in 1,000"; rs12468870 and 9-120964471 say
+  `independent_of_anchor: true` against their own reason. Mine, README: the history still says "now covers 342" and "rs2457480 → rs527052"; rs10857147 pointed the same way in the second study.
+- 00:55: **the curator still hears nothing**, by its session's log: each wake since 22:57 was held and dropped, so 655362142 (Gut), 655362267 (Bones) and 655363752 (Clots) are unread. My "settled" was
+  wrong. On the desk as https://github.com/longevity-genie/desk/issues/271 with Anton's one step; the kept post `curator-inbox` is ⛔ again. Never type into that pane for Anton. When rows arrive: Clots 3.0.12
+  first, then Gut 0.3.14; then withdraw or close the desk question and turn the kept post to ✅, only after the log shows a wake that was read.
+- The kit's v0.8.20: `move-to-tag.py --take v0.8.20` was run and is held until the batch of 27 December, 20:11; the watchdog tells this seat then.
+- 01:20: **the model-reviewer holds Big Five 3.2.19 and Eyes and ears 0.3.10** (655372988): the texts say that men have one copy and then "you carry two copies". Right, and it is so for all 32 X-chromosome
+  spots of seven modules. The curator has one full request, 655374997, which replaces my earlier ones on men; it is unread until Anton types in its terminal (desk 271). Coronary and Sleep at their next version.
+  just-dna-lite changes the figure shown for two equal letters on X to the figure per copy, page by about 02:23. Build order when rows arrive: Clots, Gut, Big Five, Eyes and ears, Bones.
+- 01:55: **the X-chromosome headlines change too** (655377575): "A/A" in place of "2 A" for two equal letters; `check rows` accepts it, tried on one row of five modules. "0 A copies" and "1 A" stay. Coronary's eight
+  X spots have no row files (their texts come from the seed), so they need rows at its next version. just-dna-lite's per-copy figure passed the reviewer's recheck and is not on its main yet.
+  The model-reviewer has a fresh allowance since 01:35: reviews go to it again.
+- For the lead: `check rows` let "Lower hernia odds: 2 G (×0.90)" pass on rs35318931 A/A, a headline that counts a letter the genotype does not have. FORMATS.md says that it fails. Tried in memory only.
+- 02:15: **do not build from 0e3462f91 alone.** It fixes the headlines of the 24 X rows and gives Gut and Bones the sentence for men, but every same-letter text still says "you carry two copies", and Clots'
+  ancestry codes stand. One held wake was approved in the curator's terminal at 01:50, so it saw 655379402 only; 655363752 and 655374997 are pointed to again in 655383944. Before building, run a search
+  for "you carry two copies" over the X rows: it must find none.
+- 04:00: the curator is at work on Coronary's X rows; nothing is ready to build. The kit's v0.8.21 is held until 20:11 like v0.8.20. Scripts of this night (`d5.py`, `anc2.py`, `xrows.py`, `checks_five.sh`) are kept
+  beside `page_check.sh`. This session resets here, its handoff given to the seat.
+- 04:10: **Anton's setting (desk 272, 03:55) lets messages reach the curator again**; desk 271 is withdrawn and the kept post is ✅. The curator had never seen 655363752 or 655374997, so the whole request went again as
+  655401852: 48 same-letter texts and Coronary's eight new rows, Clots' ancestry codes, rs3002416 and injection wording, gut rs6742078. 8321a0853 gives Coronary rows for its X spots, but they too say "you carry two
+  copies". The curator writes CYP2C19 rows for drug_response and will send two README heritability lines. The reset asked at 04:00 was not typed: the session was never idle.
+- 04:45: **the curator corrected all seven modules' X texts within minutes (c1a387eef … 356f9412f), and seven builds are on the test registry**: thrombophilia 3.0.12, gut_liver_teeth 0.3.14, big_five_personality_snps 3.2.20,
+  eyes_ears 0.3.11, drug_response 0.2.0 (six more CYP2C19 medicines, b32075f5e), coronary 2.4.15, bones_joints_pain 0.1.9. Lookups equal by spot in all; only the intended results changed; `xrows.py` finds no "you carry two
+  copies"; `anc2.py` finds no ancestry code that a guideline line adds. Next for each: the page from just-dna-lite/report-ui-builder (asked in 655405738, Clots by about 05:08, then in the order above), `page_check.sh`, the model-reviewer,
+  a scratch compile, production. Sleep 1.0.18 (two X spots) is there too since 04:46;
+  its export takes over two minutes, so run it in the background.
+- 05:10: **thrombophilia 3.0.12 is in production** (4886b7335a03), cleared by the model-reviewer in 655411079. Seven pages are to come from report-ui-builder, waiting for cluster cores; for each: `page_check.sh`, a review request in the module's
+  topic, `compile_module` to a scratch folder (compare `content_signature`), then `registry_publish` to prod. `curate index --check` is current (exit 0; over two minutes, so in the background).
+- 06:10: **all seven are in production**, each at the digest the model-reviewer cleared (gut 0.3.14, Big Five 3.2.20, eyes 0.3.11, coronary 2.4.15, bones 0.1.9, sleep 1.0.18, drug_response 0.2.0). Next builds, both small: drug_response 0.2.1
+  (677ba6e50: clopidogrel's `response` cells are empty, 63 lines) and coronary 2.4.16 (f0f3ad382: rs5929743 and rs5975828 say their size is less certain). The new citations of drug_response (1851f35c7) reach no published file: compared by an export.
+  Two lessons: `readme_on_page.py` cut a section's text at the next bullet only, so the last section of a group read "intro False"; fixed, and a "missing text" is searched on the page by eye before a readme says so. A study's
+  heterogeneity column is read against the threshold the study states (Tcheandjieu: 0.0007), never 0.05. Just-dna-lite is fixing tables that stay wide when a phone view is widened.
+- 06:20: **drug_response 0.2.1 (469dfd79eb9d, content 78fd39e97fea) and coronary 2.4.16 (f40e21f14e4e, content 55af3a725873) are on the test registry**, pages asked of just-dna-lite/report-ui-builder. Then the usual: `page_check.sh`, review, scratch compile, production.
+- 06:35: **coronary 2.4.17 (ba5f56b39a43, content c84aaa71ce4e) replaces 2.4.16**, stopped in 655423777; its page is asked for in 655426157's thread. Just-dna-lite's wide-table fault is fixed (b9600ae3 there). The curator is adding
+  the thiopurine medicines to drug_response, so 0.2.1's `spec/` must be released before anything is exported into it again.
+- 06:55: **drug_response 0.2.1 is in production** (469dfd79eb9d). **Do not build the thiopurine rows (115b66633) yet**: none of the 45 TPMT texts names NUDT15, the second gene for the same medicines, so "the usual risk" may reassure falsely;
+  asked of the curator and the lead. When they are built, the README needs the curator's heritability line for "Thiopurine medicines: how much your body can take" (655426969).
+- 07:40: **coronary 2.4.17 is in production** (ba5f56b39a43, read back live), cleared in 655431855 on the page `coronary-2.4.17-main-64602f93.html`. **The hold on the thiopurine rows is lifted** by 34c370eda: all 45 TPMT texts
+  name NUDT15. drug_response 0.3.0 is half prepared: the README has the heritability line (uncommitted, with the export's two csv files), and an export to the scratch folder passes (87 new lines). Still to write: the README's
+  section text, counts and version notes, the description in `module_spec.yaml`. TPMT's haplotype lines carry no `requires_callable`, as pulled; `call_tpmt.py` (beside `page_check.sh`, made-up genotypes) shows what just-dna-lite's
+  caller does with them: the three deciding places unread gives no result, and one changed letter at both places of `*3A` gives "ambiguous" between `*1/*3A` and `*3B/*3C`, which is honest. The curator asks for DPYD's
+  `pharm_variants.csv` in the spec (655430040), not yet answered. Phenytoin (just-dna-compiler's warning): 12 CPIC-drafted lines stand in drug_response's frozen seed and `panels/cyp2c9`, none in any spec or release.
+- 09:00: **drug_response 0.3.0 is not on any registry: the enricher cannot place TPMT's `*2`, `*3A`, `*3B`, `*3C`**, because seven `*1` lines with no rs number carry no reference letter (6:18132163, 18143597, 18143613, 18143643,
+  18147856, 18149004, 18149104). Asked of the curator (reply to 655475926): `panel_additions/fills/haplotypes.csv` with `ref` from CPIC, as for CYP2C9 in statin_response; CYP2D6 has ten such lines. The build stands in the worktree
+  `.worktrees/dr030` (exported, enriched, `verification.json` new, not closed); the shared clone's `spec/` keeps 0.2.1's tables with the README and `module_spec.yaml` already at 0.3.0 (committed, so that the curator's `check rows`
+  finds both new heritability lines). The curator's CYP2D6 rows (codeine, tramadol, hydrocodone, d26333f80) wait for changed headlines; build them with the thiopurines. The README still needs CYP2D6's section text, table line and counts.

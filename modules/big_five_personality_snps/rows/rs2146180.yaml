@@ -25,34 +25,32 @@ genotypes:
   phenotype: "Openness: 0 G copies"
   conclusion: >-
     At this spot near the PTPRD gene you carry two copies of the A version. In one study of 1,089 young Korean
-    women, the G version went with lower openness scores and the A version with higher ones. The same group
-    then tested the spot in 2,090 other women and found nothing, so the result stands on the first sample
-    alone. The newest and largest personality study, of about 1.1 million people, does not count this spot
-    among its main findings. Personality is shaped far more by upbringing, life experience and chance than by
-    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
-    psychological assessment.
+    women, the G version went with lower openness scores and the A version with higher ones. The same group then
+    tested the spot in 2,090 other women and found nothing, so the result stands on the first sample alone. The
+    newest and largest personality study, of about 610,000 people for this trait, does not count this spot among
+    its main findings. Personality is shaped far more by upbringing, life experience and chance than by any single
+    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 - genotype: A/G
   state: neutral
   phenotype: "Openness: one G copy, not confirmed"
   conclusion: >-
-    At this spot near the PTPRD gene you carry one copy of the G version and one of the A version. In one
-    study of 1,089 young Korean women, each G copy went with a lower openness score. The same group then
-    tested the spot in 2,090 other women and found nothing, so the result stands on the first sample alone.
-    The newest and largest personality study, of about 1.1 million people, does not count this spot among its
-    main findings. Personality is shaped far more by upbringing, life experience and chance than by any single
-    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    At this spot near the PTPRD gene you carry one copy of the G version and one of the A version. In one study of
+    1,089 young Korean women, each G copy went with a lower openness score. The same group then tested the spot in
+    2,090 other women and found nothing, so the result stands on the first sample alone. The newest and largest
+    personality study, of about 610,000 people for this trait, does not count this spot among its main findings.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this
+    result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
   phenotype: "Openness: two G copies, not confirmed"
   conclusion: >-
     At this spot near the PTPRD gene you carry two copies of the G version. In one study of 1,089 young Korean
-    women, the G version went with lower openness scores than the A version. The same group then tested the
-    spot in 2,090 other women and found nothing, so the result stands on the first sample alone. The newest
-    and largest personality study, of about 1.1 million people, does not count this spot among its main
-    findings. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
-    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    women, the G version went with lower openness scores than the A version. The same group then tested the spot
+    in 2,090 other women and found nothing, so the result stands on the first sample alone. The newest and largest
+    personality study, of about 610,000 people for this trait, does not count this spot among its main findings.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this
+    result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 studies:
 - note: pmid-23903073
   quote: q4

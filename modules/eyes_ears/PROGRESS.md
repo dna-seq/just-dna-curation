@@ -4,6 +4,10 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **Three corneal spots had the wrong second letter, fixed 2026-12-26** (curator-scripts/letters/). Simcoe 2020's Tables 1 and 2 print one letter
+  only; at rs249768, rs116998555 and rs544072714 the row said A where the changed letter is T (Tables 5 and 6). At rs249768 T is on 21 % of
+  chromosomes, so everyone carrying it got no match. rs544072714 is dropped: the study counts 8 %, gnomAD 0.14 %, nobody re-tested it. All 355
+  rows on this study were held against Tables 5 and 6. One more differs, rs7886690 (C there): the row's A fits the study's frequency and stays.
 - **The page review of 0.3.3 (cohort page bf60020), the curator's points, done 2026-12-25** by
   `curator-scripts/eyes_review/review_0_3_3.py`. No result, tier, letter or figure changed; 470 rows changed in their
   words. 113 analysis cells lost their method names (the joint analysis of 16 corneal thickness spots, the mixed model
@@ -149,3 +153,33 @@ The curator's order of work for this module, and why that order.
   - Keratoconus, Hardcastle 2021 (corpus/pmid-33649486.md), 35 of 36 regions: 34 rows (6 A, 28 B) and SMAD3's rs12912010,
     which keeps its corneal thickness row and gains the study. Odds ratios computed as exp of the printed log odds.
     Many are B because the replication tested a neighbouring variant, not the final lead.
+- 2026-12-26, the review of 0.3.4 (the curator's holds1226/eyes.py): the air-puff re-test said as it pointed, 187 same and 26 opposite
+  (pmid-32716492 now quotes the group's size and the overall agreement); the neighbouring spots of seven keratoconus regions, from
+  Supplementary Data 2; vertigo's and glaucoma's case definitions.
+- 2026-12-26, the hold of 0.3.6: two section titles named in plain words, "Corneal thickness after accounting for a nearby DNA change" and
+  "Open-angle glaucoma in studies across several continents".
+
+## For the README: how common is it (written 2026-12-26, for the module seat)
+
+Every figure is quoted in its paper's note in `corpus/`. A measurement is something everyone has. No row for: Corneal thickness; Corneal thickness after accounting for a nearby DNA change; How the cornea responds to an air puff.
+Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on this table).
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Fuchs corneal dystrophy | about 7 in 100 over 30 show signs on examination; 1 in 100 over 65 have the diagnosis | four studies worldwide; health records in the United States | PMID 35462618, PMID 37906001 |
+| Glaucoma (open-angle) | after age 70: 6 in 100 white, 16 in 100 black and 3 in 100 Asian people | 46 studies worldwide | PMID 17003413 |
+| Open-angle glaucoma in studies across several continents | after age 70: 6 in 100 white, 16 in 100 black and 3 in 100 Asian people | 46 studies worldwide | PMID 17003413 |
+| Keratoconus | about 5 in 1,000 at ages 20 to 29, the age with the most | worldwide; very uncertain, from 1 to 28 in 1,000 | PMID 40833011 |
+| Otosclerosis: a stiffened ear bone that dulls hearing | at least 10 in 1,000 women and 5 in 1,000 men at ages 50 to 59 | South Australia, 1984, counting only people who were operated on | PMID 6333941 |
+| Vertigo: the spinning feeling that comes from the balance organs | about 7 in 100 have had it | adults in Germany, by interview | PMID 16186531 |
+
+## For the README: heritability figures that replace "not yet found" (written 2026-12-26, for the module seat)
+
+The entries are in `vocab.yaml`; the README table follows at the next build, and `check rows` fails on these lines until it does.
+Each figure is quoted in its paper's note in `corpus/`.
+
+| Report section | Genes overall | Who was studied | Source |
+|---|---|---|---|
+| Fuchs corneal dystrophy | 30 % for severe disease, 37 to 39 % for how far it has gone | 322 families picked for having it | PMID 22045388 |
+
+Keratoconus stays "not yet found"; its reason no longer says that nothing has been published, and names the 18 pairs of twins (PMID 22682160).

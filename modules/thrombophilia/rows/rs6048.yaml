@@ -23,35 +23,38 @@ genotypes:
   state: neutral
   phenotype: 'Blood clots: 0 A copies'
   conclusion: >-
-    At this spot near the F9 gene you carry two copies of the G version. In a large genetic study of blood
-    clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
+    At this spot near the F9 gene your file shows G and G. This spot is on the X chromosome: with two X
+    chromosomes that is two copies of G; with one X, as most men have, it is one copy. In a large genetic study of
+    blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
     studies), the A version went with higher odds of a clot than the G version (odds ratio 1.07, as the study
-    reports it; the paper does not say how it depends on the number of copies). It replicated in a separate
-    sample (odds ratio 1.08). The A version is on about 72 % of chromosomes in that study. The effect is
-    small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this
-    result says nothing useful about you on its own.
+    reports it; the paper does not say how it depends on the number of copies). It replicated in a separate sample
+    (odds ratio 1.08). The A version is on about 72 % of chromosomes in that study. The effect is small: age,
+    weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing
+    useful about you on its own.
 - genotype: A/G
   state: neutral
   phenotype: 'Blood clots: 1 A, 1.07× odds'
   conclusion: >-
-    At this spot near the F9 gene you carry one copy of the A version and one of the G version. In a large
-    genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several
+    This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that
+    one copy. At this spot near the F9 gene you carry one copy of the A version and one of the G version. In a
+    large genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several
     ancestries, from 30 studies), the A version went with higher odds of a clot than the G version (odds ratio
-    1.07, as the study reports it; the paper does not say how it depends on the number of copies). It
-    replicated in a separate sample (odds ratio 1.08). The A version is on about 72 % of chromosomes in that
-    study. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter
-    far more, and this result says nothing useful about you on its own.
+    1.07, as the study reports it; the paper does not say how it depends on the number of copies). It replicated
+    in a separate sample (odds ratio 1.08). The A version is on about 72 % of chromosomes in that study. The
+    effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and
+    this result says nothing useful about you on its own.
 - genotype: A/A
   state: neutral
-  phenotype: 'Blood clots: 2 A, 1.07× odds'
+  phenotype: "Blood clots: A/A, 1.07× odds"
   conclusion: >-
-    At this spot near the F9 gene you carry two copies of the A version. In a large genetic study of blood
-    clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
+    At this spot near the F9 gene your file shows A and A. This spot is on the X chromosome: with two X
+    chromosomes that is two copies of A; with one X, as most men have, it is one copy. In a large genetic study of
+    blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
     studies), the A version went with higher odds of a clot than the G version (odds ratio 1.07, as the study
-    reports it; the paper does not say how it depends on the number of copies). It replicated in a separate
-    sample (odds ratio 1.08). The A version is on about 72 % of chromosomes in that study. The effect is
-    small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this
-    result says nothing useful about you on its own.
+    reports it; the paper does not say how it depends on the number of copies). It replicated in a separate sample
+    (odds ratio 1.08). The A version is on about 72 % of chromosomes in that study. The effect is small: age,
+    weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing
+    useful about you on its own.
 studies:
 - note: pmid-36154123
   quote: q30

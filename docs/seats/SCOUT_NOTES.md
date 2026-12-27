@@ -348,3 +348,16 @@ mood_mind_habits:
   Springer Nature answered 503 and Europe PMC would not serve its archive.
 - 2026-12-25, Husky brown (33421162): closed on every route and no abstract. OMIA's record gives chr11:33317814G>A, Cys42Tyr, which reads
   right on the gene; absent from the 219 public dogs. The row waits for a reading of the paper; the table says so.
+- 2026-12-26, twin and family figures for the seven sections left empty: searched, table at the end of `scout/SEARCHES.md`. No section got a figure
+  for its own trait; vertigo and sun patches have a near one. Unread, no abstract: 5907023 (otosclerosis twins), 4100315 (constipation twins).
+- 2026-12-26, how common each trait is (the roadmap item that waited on the scout, missed in the last handoff): `scout/leads/how-common.tsv` for
+  bones_joints_pain and statin_response. Scripts in scout-tools/common: `prev.py QUERIES.json OUT.json` (one paced process, 14 sections in 22
+  seconds), `build.py` (refuses a quote that is not in its abstract). The curator accepted the shape (655271941) and asks for figures by
+  age and for women and men apart. **Done for all 18 modules with a heritability table** (`rows2.py` holds the other sixteen); 6 sections not found:
+  both hands, alcohol cirrhosis, three stroke kinds, clopidogrel. dog_traits left out: it is no human module.
+  A lifetime share and a share who have it now are never mixed; the two old twin papers are closed, the site answers with a bot check.
+- 2026-12-26, specific steps per result (Anton, 655298484; the curator leads and has the texts and the cohort): `scout/leads/guideline-steps.tsv`,
+  built by `steps.py` in scout-tools/common, which refuses a quote not in its paper. Open: the 2025 ESC/EAS lipid update is unread.
+- 2026-12-27, drug genes for the curator's next step: seven lines added to `scout/leads/guideline-steps.tsv` (DPYD, TPMT with NUDT15, testing before
+  clopidogrel). Use CPIC's 2025 thiopurine update (PMID 41618934), not 2018; the US fluorouracil and capecitabine labels now ask for a DPYD test.
+  Sweep of 27 December: nothing. Next sweep from 2026/12/26, `rm14/sweep.py` then `rm14/diff.py`. Kit pin is v0.8.19; v0.8.20 waits for the evening batch.

@@ -592,7 +592,7 @@ read. A coefficient nobody could obtain stays unknown and the model is not shipp
 ## RM29 — statin_response says what it assumes about a position missing from a file
 **State:** after RM45
 **Owner:** module
-**ETA:** about 2026-12-27 on the test registry, as statin_response 0.3.5 (module)
+**ETA:** on the test registry since 2026-12-26 as statin_response 0.3.8 (4daaa81e800c); it leaves this list when that version is public (module)
 
 Anton, 2026-12-22, reading Livia's report: "it is full-genome sequencing and the stuf fis known", of a line saying
 SLCO1B1's function is unknown because her file lists none of the 35 positions the result reads.

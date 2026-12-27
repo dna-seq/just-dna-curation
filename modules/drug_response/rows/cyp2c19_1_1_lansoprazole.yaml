@@ -1,0 +1,64 @@
+diplotype:
+  gene: CYP2C19
+  haplotype_a: '*1'
+  haplotype_b: '*1'
+gene: CYP2C19
+drug: lansoprazole
+group: acid_blocker_cpic
+verdict: kept
+verdict_reason: >-
+  Kept from the panel: CPIC's 2020 guideline for the acid blockers calls this pair a normal metabolizer
+  (pmid-32770672#q10) and grades its advice for lansoprazole moderate, as the panel's own diplotypes.csv line does
+  (pmid-32770672#q15). Compared against production just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and
+  claim: it holds no CYP2C19 row at all, so this answer repeats nothing in production.
+tier:
+  value: A
+  cites:
+  - pmid-32770672#q15
+flags:
+- token: limited_panel
+  cites:
+  - pmid-32770672#q15
+phenotype_call:
+  phenotype: Normal Metabolizer
+  cites:
+  - pmid-32770672#q10
+contexts:
+- clinical_context: any_use
+  recommendation_strength: moderate
+  state: neutral
+  phenotype: Lansoprazole cleared at the usual rate
+  conclusion: >-
+    Lansoprazole is a stomach-acid blocker, and the enzyme the gene CYP2C19 makes does most of the work of breaking it
+    down into forms that no longer block acid. Your file shows the common form (*1) on both copies at the places this
+    test reads. So the drug is likely cleared at the usual rate. The guideline notes that even this usual rate leaves
+    a standard dose more likely to fail than in people whose enzyme works less. The 2020 CPIC guideline advises the
+    usual starting dose. When the drug is used against the stomach bacterium H. pylori or to heal an inflamed, damaged
+    gullet, it suggests the prescriber consider a dose half again to twice as high, which may be split over the day,
+    and check that it works. It calls this advice moderate, the middle of its three grades. Two other acid blockers,
+    esomeprazole and rabeprazole, depend less on this gene, and the guideline gives no advice by genotype for them.
+    This does not mean the gene is normal: this test reads only a few places in the gene and can tell apart six
+    versions of CYP2C19; others exist that it cannot see. Any change to what you take is your prescriber's to make;
+    nothing here is a reason to change or stop a medicine on your own.
+studies:
+- note: pmid-32770672
+  quote: q15
+  role: anchor
+  population: >-
+    People given omeprazole, lansoprazole, pantoprazole or dexlansoprazole, adults and children, in the studies the
+    guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 2, 2020"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for the acid blockers, as it stood in 2020
+  curator: claude-opus-5-5
+- note: pmid-32770672
+  quote: q3
+  role: other
+  population: >-
+    People given esomeprazole or rabeprazole
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that these two depend less on CYP2C19, 2020"
+  statistical_test: >-
+    The prescribing guideline's statement on which acid blockers its advice covers, 2020
+  curator: claude-opus-5-5

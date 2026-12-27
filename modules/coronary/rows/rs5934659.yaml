@@ -1,0 +1,87 @@
+rsid: rs5934659
+gene: TBL1X
+group: merged_novel
+verdict: kept
+verdict_reason: >-
+  A seed line on the X chromosome, now a row so that its texts tell men about their one copy. Tcheandjieu 2022,
+  Supplementary Table 2 (pmid-35915156#q21): T against C, frequency 0.1, beta -0.0365944847120599 (natural log
+  odds), P 5.78e-09. Oriented to T, the allele under 0.5, OR 0.9641 per copy. Genome-wide in this study alone, not
+  in the module's anchor: tier B, as seeded. Weights are none, as for every row here.
+tier:
+  value: B
+  cites:
+  - pmid-35915156#q21
+effect:
+  effect_allele: T
+  effect_size: 0.964067
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: protective
+  weight_scale: log_odds
+  cites:
+  - pmid-35915156#q21
+  - pmid-35915156#q16
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: "Coronary disease: 0 T copies"
+  conclusion: >-
+    At this spot near the TBL1X gene you carry no copy of the T version. Your file shows C and C. This spot is on
+    the X chromosome: with two X chromosomes that is two copies of C; with one X, as most men have, it is one
+    copy. Coronary artery disease is a narrowing of the heart's own arteries, which can cause chest pain or a
+    heart attack. In a study of 190,493 people with coronary disease and 582,775 without, of European ancestry,
+    that pooled US veterans with UK Biobank and other groups (Tcheandjieu et al. 2022), each copy of the T version
+    went with 0.964 times the odds of coronary disease; above 1 means higher odds, below 1 lower. The T version is
+    on about 10 % of chromosomes in that study. It was found in this one study, so it is less certain. Each such
+    spot has only a small effect: blood pressure, cholesterol, smoking, diabetes and family history matter far
+    more. This is not a diagnosis.
+- genotype: C/T
+  state: protective
+  phenotype: "Lower odds: 1 T (0.964× odds/copy)"
+  conclusion: >-
+    This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that
+    one copy. At this spot near the TBL1X gene you carry one copy of the T version and one of the C version.
+    Coronary artery disease is a narrowing of the heart's own arteries, which can cause chest pain or a heart
+    attack. In a study of 190,493 people with coronary disease and 582,775 without, of European ancestry, that
+    pooled US veterans with UK Biobank and other groups (Tcheandjieu et al. 2022), each copy of the T version went
+    with 0.964 times the odds of coronary disease; above 1 means higher odds, below 1 lower. The T version is on
+    about 10 % of chromosomes in that study. It was found in this one study, so it is less certain. Each such spot
+    has only a small effect: blood pressure, cholesterol, smoking, diabetes and family history matter far more.
+    This is not a diagnosis.
+- genotype: T/T
+  state: protective
+  phenotype: "Lower odds: T/T (0.964× odds/copy)"
+  conclusion: >-
+    At this spot near the TBL1X gene your file shows T and T. This spot is on the X chromosome: with two X
+    chromosomes that is two copies of T; with one X, as most men have, it is one copy. Coronary artery disease is
+    a narrowing of the heart's own arteries, which can cause chest pain or a heart attack. In a study of 190,493
+    people with coronary disease and 582,775 without, of European ancestry, that pooled US veterans with UK
+    Biobank and other groups (Tcheandjieu et al. 2022), each copy of the T version went with 0.964 times the odds
+    of coronary disease; above 1 means higher odds, below 1 lower. The T version is on about 10 % of chromosomes
+    in that study. It was found in this one study, so it is less certain. Each such spot has only a small effect:
+    blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
+flags: []
+studies:
+- note: pmid-35915156
+  quote: q21
+  role: anchor
+  population: >-
+    Tcheandjieu 2022: the Million Veteran Program, UK Biobank and CARDIoGRAMplusC4D, people of European ancestry:
+    190,493 with coronary disease and 582,775 without
+  ancestry:
+  - EUR
+  p_value: '5.78e-09'
+  p_value_num: 5.78e-09
+  stat_significance: significant
+  effect_allele: T
+  effect_size: -0.0365944847120599
+  effect_measure: beta
+  effect_unit: >-
+    log odds of coronary disease per copy of the effect allele
+  study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 2, beta as printed (natural log odds); additive model (pmid-35915156#q7)"
+  statistical_test: >-
+    Groups of European ancestry pooled, each copy counted
+  curator: claude-opus-5-5

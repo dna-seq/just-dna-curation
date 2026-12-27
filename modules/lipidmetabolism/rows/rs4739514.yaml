@@ -3,21 +3,23 @@ gene: LINC01605
 group: tg_index
 trait: triglycerides
 verdict: kept
-verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q539): logTG -0.017 SD per copy of C, genome-wide significant.
-  B.'
+verdict_reason: >-
+  Graham 2021 Supplementary Table 5 (pmid-34887591#q539): logTG -0.017 SD per copy of C, genome-wide
+  significant. B. Counted for C, the rarer version, which goes with the lower level: the raising version A is on
+  80 % of chromosomes in the study and 94 % in 1000 Genomes Europeans, so most people carry two copies of it
+  (review of 3.0.12, 2026-12-26).
 tier:
   value: B
   cites:
   - pmid-34887591#q539
 effect:
-  effect_allele: A
-  effect_size: 0.017
+  effect_allele: C
+  effect_size: -0.017
   effect_measure: beta
   effect_unit: >-
     standard deviations of the adjusted lipid level, per copy of the effect allele
   effect_model: per_allele
-  oriented_from: C
-  direction: higher
+  direction: lower
   weight_scale: none
   cites:
   - pmid-34887591#q539
@@ -25,30 +27,38 @@ effect:
   - pmid-34887591#q4
 genotypes:
 - genotype: C/C
-  state: neutral
-  phenotype: 'Blood fat: 0 A copies'
-  conclusion: At this spot near the LINC01605 gene you carry two copies of the C version. In a large study of blood fats
-    (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with higher triglycerides,
-    a blood fat (+0.0170 standard deviations per A copy). The A version was on about 80 % of chromosomes in that
-    study. One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine
-    blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+  state: protective
+  phenotype: 'Less blood fat: 2 C'
+  conclusion: >-
+    At this spot near the LINC01605 gene you carry two copies of the C version. In a large study of blood fats
+    (Graham 2021, up to 1.55 million people of five ancestry groups), each copy of the C version went with lower
+    triglycerides, a blood fat (-0.0170 standard deviations per C copy). The C version was on about 20 % of
+    chromosomes in that study and about 6 % in people of European ancestry. Most people carry two copies of A;
+    two copies of C are uncommon and go with a lower level. One spot moves the level only a little; food,
+    weight, medicines and the many other spots count together. A routine blood test shows your actual level, and
+    that number, not this result, is what a doctor acts on.
 - genotype: A/C
-  state: risk
-  phenotype: 'More blood fat: 1 A'
-  conclusion: At this spot near the LINC01605 gene you carry one copy of the A version and one of the C version. In a large
-    study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the A version went
-    with higher triglycerides, a blood fat (+0.0170 standard deviations per A copy). The A version was on about
-    80 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
-    spots count together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
-    acts on.
+  state: protective
+  phenotype: 'Less blood fat: 1 C'
+  conclusion: >-
+    At this spot near the LINC01605 gene you carry one copy of the A version and one of the C version. In a
+    large study of blood fats (Graham 2021, up to 1.55 million people of five ancestry groups), each copy of the
+    C version went with lower triglycerides, a blood fat (-0.0170 standard deviations per C copy). The C version
+    was on about 20 % of chromosomes in that study and about 6 % in people of European ancestry. Most people
+    carry two copies of A; one copy of C is less common and goes with a lower level. One spot moves the level
+    only a little; food, weight, medicines and the many other spots count together. A routine blood test shows
+    your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: A/A
-  state: risk
-  phenotype: 'More blood fat: 2 A'
-  conclusion: At this spot near the LINC01605 gene you carry two copies of the A version. In a large study of blood fats
-    (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with higher triglycerides,
-    a blood fat (+0.0170 standard deviations per A copy). The A version was on about 80 % of chromosomes in that
-    study. One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine
-    blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+  state: neutral
+  phenotype: 'Blood fat: 0 C copies'
+  conclusion: >-
+    At this spot near the LINC01605 gene you carry two copies of the A version. In a large study of blood fats
+    (Graham 2021, up to 1.55 million people of five ancestry groups), each copy of the C version went with lower
+    triglycerides, a blood fat (-0.0170 standard deviations per C copy). The C version was on about 20 % of
+    chromosomes in that study and about 6 % in people of European ancestry. Most people carry two copies of A,
+    so yours is the usual result and not a warning. One spot moves the level only a little; food, weight,
+    medicines and the many other spots count together. A routine blood test shows your actual level, and that
+    number, not this result, is what a doctor acts on.
 studies:
 - note: pmid-34887591
   quote: q539

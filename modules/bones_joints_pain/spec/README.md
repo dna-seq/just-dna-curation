@@ -1,11 +1,11 @@
-# Bones, joints and pain, version 0.1.5
+# Bones, joints and pain, version 0.1.9
 
 A module about painful joints, long-lasting back pain, migraine, a squeezed nerve at the wrist, broken bones and
 fingers that curl into the palm. Each row says which version of a DNA spot went, on average, with higher or
 lower odds of a condition among the participants of a large study, and how strong the evidence for that is.
 **Almost every effect here is small**, and nothing in this module predicts whether a person will get any of
 these conditions. The strongest osteoarthritis spot changes the odds by about a fifth. Dupuytren's disease is
-the exception: a few rare spots there more than double the odds per copy, which is still far from telling one
+the exception: two rare spots there more than double the odds per copy, which is still far from telling one
 person what will happen to them. Not a diagnosis. Weight, activity, injuries and age matter far more than any
 spot listed here.
 
@@ -66,7 +66,7 @@ section per entry.
   copy, at the immune stretch of chromosome 6.
 - **Breaking a hip:** This section is about a broken hip, the break that most often ends an older person's independence. The rows
   come from a study of 11,516 people with a broken hip and 723,838 without one, in five biobanks in Norway,
-  Sweden, the United Kingdom, Estonia and Finland. Three further spots from that study were already rows here under another condition, so the hip finding was added to those rows instead of repeating them and this section reports two
+  Sweden, the United Kingdom, Estonia and Finland. Three further spots from that study were already rows here under another condition, so the hip finding is listed among those rows' studies instead of being repeated here and this section reports two
   variants of its own. One of the two, rs4142680, could be read in only three of the five biobanks, so its own result counts
   8,401 people with a broken hip. A broken hip follows a fall, and bone strength, balance and eyesight bear on it far more
   than any spot here.
@@ -89,8 +89,10 @@ section per entry.
 
 - **Tiers.** The letter says how well a spot's link to the condition is supported, never how large its effect is. **S**: it
   doubles the odds or more, and was found again in a separate group of people; one spot here has it.
-  **A**: found in a large study and found again in a separate group of people. **B**: found in one large study. Either a
-  second group of people was asked and did not confirm it, or its results conflict, or nobody has asked one yet; the text of each result says which.
+  **A**: found in a large study and found again in a separate group of people. **B**: found in one large study, and not
+  shown to hold in a separate group of people. Where a second group was asked and did not confirm it, or its results conflict, the text
+  says so. For 69 migraine spots a later study of American veterans also found a signal. It printed no direction, so nobody can
+  tell from it whether the two agree.
 
 ## How heritable is it
 
@@ -102,14 +104,14 @@ one person. "Not yet found" means no estimate has been published, or none has be
 
 | Report section | Genes overall (twin or family studies) | Share explained by common DNA spots | What it means |
 |---|---|---|---|
-| Osteoarthritis in any joint: joint wear that brings pain and stiffness | not yet found: the inherited share differs by joint, so no one figure stands for all | not yet found | Unknown: the one twin study that measured several joints in the same women found the inherited share differs by joint, from 28 % at the hip to 68 % at the base of the thumb, and found little sign that the same genes act at all of them, so no single figure stands for all joints |
+| Osteoarthritis in any joint: joint wear that brings pain and stiffness | not yet found: the inherited share differs by joint, so no one figure stands for all | not yet found | Unknown: one twin study that measured several joints in the same women found the inherited share differs by joint, from 28 % at the hip to 68 % at the base of the thumb, and found little sign that the same genes act at all of them, so no single figure stands for all joints. Another, of 250 pairs of women, gives 54 % for a score that adds up X-rays of the hands and knees, without the hip |
 | Osteoarthritis of the hip: joint wear that brings pain and stiffness | 15 to 40 % (twins, X-rays read in 992 women) | not yet found | Moderate (genes overall; no estimate for common spots) |
 | Osteoarthritis of the knee: joint wear that brings pain and stiffness | 28 to 48 % (twins, the same women) | not yet found | Moderate (genes overall; no estimate for common spots) |
-| Long-lasting back pain | not yet found | 6.6 to 9.3 % (measured apart in three ancestry groups) | Low |
+| Long-lasting back pain | 26 to 35 % (twins, for lasting pain in the lower back, or pain in the back and neck) | 6.6 to 9.3 % (measured apart in three ancestry groups) | Moderate overall: common spots account for 7 to 9 %, where twin studies find about 26 to 35 % from genes overall. Single studies spread widely, from 21 to 67 % |
 | Migraine headaches | 40 to 60 % (twins and families) | 10.8 to 11.6 % | Moderate overall: common spots account for about 11 %, where twin studies find 40 to 60 % from genes overall |
 | Carpal tunnel syndrome: a squeezed nerve at the wrist | 46 % (twins, in women) | 16 to 34 % (measured apart in three countries) | Moderate overall, and common spots see a good part of it |
 | Breaking a bone | under 20 % (twins) | not yet found | Low |
-| Pain in several places at once | not yet found | 10.2 % | Low |
+| Pain in several places at once | about 50 % (twins, for lasting pain in many parts of the body) | 10.2 % | Moderate: about half for lasting widespread pain, the nearest measure to the number of painful places, and not the same one |
 | Breaking a bone in the forearm | about 50 % (twins, quoted from earlier work) | not yet found | Moderate |
 | How many health problems add up with age | 30 to 45 % (twins and families) | 11 % | Moderate overall: common spots account for 11 %, where family and twin work finds 30 to 45 % from genes overall |
 | Breaking a hip | 48 % (twins; it falls steeply with age) | not yet found | Moderate to high in younger old age, and much lower after 79 |
@@ -121,7 +123,53 @@ The hip and knee figures come from one twin study of 992 women whose joints were
 estimates of everything inherited, not the share these spots explain, and the two kinds of figure are not
 comparable with each other.
 
-## What changed in 0.1.5
+## How common is it
+
+How many people have or get each condition, so that "higher odds" means something. Each figure is for the people named beside it, and it may
+differ where you live. "Have it now" and "get it in their lifetime" are different questions. Many of these conditions are common, so do
+not multiply a percentage here by the odds of a DNA spot: the answer would be wrong. How many health problems add up with age has no line,
+because everyone has some number of them.
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Osteoarthritis in any joint: joint wear that brings pain and stiffness | about 29 in 100 have it now | adults in Spain, a doctor's diagnosis; neck and lower back count too | PMID 34625149 |
+| Osteoarthritis of the hip: joint wear that brings pain and stiffness | about 25 in 100 get it by age 85 | people who live to 85, one county in North Carolina | PMID 20713163 |
+| Osteoarthritis of the knee: joint wear that brings pain and stiffness | about 23 in 100 have it now | people aged 40 and over, 88 studies worldwide | PMID 34505846 |
+| Long-lasting back pain | about 4 to 20 in 100 have it now | adults, nine studies that define it differently; about 25 in 100 at 60 and over in one Brazilian study | PMID 26487293 |
+| Migraine headaches | 43 in 100 women and 18 in 100 men get it in their lifetime | households in the United States, by survey | PMID 18644028 |
+| Carpal tunnel syndrome: a squeezed nerve at the wrist | about 4 in 100 have it now | people aged 25 to 74, southern Sweden | PMID 10411196 |
+| Breaking a bone | 53 in 100 women and 21 in 100 men, from age 50 on | England and Wales, 1988 to 1998 | PMID 11728921 |
+| Pain in several places at once | about 11 in 100 have it now | adults, 25 studies; for widespread pain, the nearest measure and not the same one | PMID 26270591 |
+| Breaking a bone in the forearm | 22 in 100 women and 5 in 100 men, from age 45 on | Malmö, Sweden | PMID 11095169 |
+| Breaking a hip | 12 in 100 women and 5 in 100 men, from age 50 on | Canada, 2007 to 2008; about twice that in Malmö, Sweden | PMID 21557096, PMID 11095169 |
+| A weak grip in later life | almost half of people at age 80 | Great Britain, twelve studies; a mark close to the one this section uses (32 kg for men, 19 kg for women) | PMID 25474696 |
+| A finger that catches or locks | about 2 in 100 have been diagnosed with it | patients of health systems in the United States, 2015 to 2023 | PMID 42357875 |
+| Dupuytren's disease: fingers that slowly curl into the palm | 12 in 100 at age 55, 21 at 65 and 29 at 75 | Western countries, ten studies, early signs included | PMID 24263394 |
+
+## What changed in 0.1.9
+
+- **Two migraine results at spots on the X chromosome no longer count copies wrongly for men.** Two equal letters in a person's file mean two copies with two X chromosomes and one copy with
+  one X, as most men have. Earlier versions told everyone "two copies". The spots are
+  rs1507220 and rs4403550.
+- No spot, figure or direction of a result changed.
+
+## What changed in 0.1.8
+
+- **Pain in several places has a nearer figure from twins,** about 50 % for lasting pain in many parts of the body. Its line reads "Moderate".
+- Long-lasting back pain is 26 to 35 % from twins, and its line says how widely single studies spread.
+- **A new table says how common each condition is,** with the people each figure comes from.
+- No spot, figure or direction of a person's result changed.
+
+## What changed in 0.1.7
+
+- **Seventy-two migraine results now name a later study of United States veterans.** It found a signal at the same spots. For 69 of them it
+  printed no direction, so nobody can tell whether it agrees; for three it found the same.
+- **Long-lasting back pain has a figure from twins,** so its line reads "Moderate" where it read "Low".
+- At rs429358, near the APOE gene, the text says that the other version goes with more broken hips.
+- Fifteen spots for a weak grip and a broken hip say that nobody has checked them in a separate group.
+- No spot, figure or direction of a result changed.
+
+## What changed in 0.1.6
 
 - **Ninety-seven results now say that a repeat test did not confirm them.** They are for migraine, back pain, Dupuytren's disease, trigger
   finger and the count of health problems. The earlier texts did not say so.
@@ -130,6 +178,8 @@ comparable with each other.
 - Four Dupuytren's spots say that the repeat study's table gives conflicting results, so nobody can tell from it whether the link was confirmed.
 - The osteoarthritis texts no longer call their study the largest one.
 - No spot was added or removed.
+
+Version 0.1.5 was made by the registry itself when its file format changed. It has the same content as 0.1.4.
 
 ## What changed in 0.1.4
 
@@ -198,7 +248,7 @@ The first release: 765 spots in fourteen sections.
   for three leads only, and those three are the module's only tier A migraine rows. Five of the migraine rows were not tested there. Where a study line for the
   veterans study is given on another row, it says what that study found and that the direction there could not be checked.
 - **Effect alleles are not re-oriented.** The effect allele is exactly the one the source paper prints, except that a spot
-  whose counted version is on 88 % or more of chromosomes counts the rarer version, with the figure turned round. The row says which, with the frequency the source
+  whose counted version is on 88 % or more of chromosomes, in the study and in European reference data alike, counts the rarer version, with the figure turned round. The row says which, with the frequency the source
   itself reports. Re-orienting by a European frequency from Ensembl would fill a value from the same source that
   later checks it.
 - **Insertions and deletions are keyed on their position, not an rs number.** Eighteen rows name the
@@ -215,14 +265,14 @@ The table above gives each figure with a few words. The full sourcing, as the vo
 
 | Report section | Genes overall (twin or family studies) | Share explained by common DNA spots | What it means |
 |---|---|---|---|
-| Osteoarthritis in any joint: joint wear that brings pain and stiffness | not yet found | not yet found | Unknown: the one twin study that measured several joints in the same women found the inherited share differs by joint, from 28 % at the hip to 68 % at the base of the thumb, and found little sign that the same genes act at all of them, so no single figure stands for all joints |
+| Osteoarthritis in any joint: joint wear that brings pain and stiffness | not yet found | not yet found | Unknown: one twin study that measured several joints in the same women found the inherited share differs by joint, from 28 % at the hip to 68 % at the base of the thumb, and found little sign that the same genes act at all of them, so no single figure stands for all joints. Another, of 250 pairs of women, gives 54 % for a score that adds up X-rays of the hands and knees, without the hip |
 | Osteoarthritis of the hip: joint wear that brings pain and stiffness | 15 to 40 % (992 female twins, hips read from X-rays; the best estimate is 28 %, and the study's range of uncertainty runs from 15 % to 40 %) | not yet found | Moderate (genes overall; no estimate for common spots) |
 | Osteoarthritis of the knee: joint wear that brings pain and stiffness | 28 to 48 % (the same twins, knees read from X-rays; the best estimate is 37 %, and the range of uncertainty runs from 28 % to 48 %) | not yet found | Moderate (genes overall; no estimate for common spots) |
-| Long-lasting back pain | not yet found | 6.6 to 9.3 % (9.3 % in European, 7.5 % in African and 6.6 % in Hispanic participants of the source study; a share of the underlying risk of having the condition, which is how such shares are compared between conditions of different rarity) | Low |
+| Long-lasting back pain | 26 to 35 % (26 % in 1,598 adult twins, where the true figure could be from 9 to 42 %, and 32 % in 105 Australian twin pairs, both for lasting pain in the lower back; about 35 % for back and neck pain in a review of 56 papers; a review of 27 twin studies of low back pain of any length found 21 to 67 %; read from the studies' abstracts) | 6.6 to 9.3 % (9.3 % in European, 7.5 % in African and 6.6 % in Hispanic participants of the source study; a share of the underlying risk of having the condition, which is how such shares are compared between conditions of different rarity) | Moderate overall: common spots account for 7 to 9 %, where twin studies find about 26 to 35 % from genes overall. Single studies spread widely, from 21 to 67 % |
 | Migraine headaches | 40 to 60 % (twin and family studies, quoted by the source study rather than estimated by it) | 10.8 to 11.6 % (a share of the underlying risk of having migraine, worked out on the assumption that migraine affects 16 % of people) | Moderate overall: common spots account for about 11 %, where twin studies find 40 to 60 % from genes overall |
 | Carpal tunnel syndrome: a squeezed nerve at the wrist | 46 % in women, and 17 to 39 % of cases run in families (quoted by the source study rather than estimated by it) | 16 to 34 % (measured apart in each country: 19 % Iceland, 34 % United Kingdom, 16 % Denmark; a share of the underlying risk of having the condition) | Moderate overall, and common spots see a good part of it |
 | Breaking a bone | under 20 % (33,432 Swedish twins followed from the age of 50; the same study gives 27 % for the breaks typical of thin bones and 48 % for the hip alone, and the hip figure falls steeply with age) | not yet found | Low |
-| Pain in several places at once | not yet found (the source study quotes 16 % for any long-lasting pain and 30 % for severe long-lasting pain from family studies, neither of which measures the count of painful places) | 10.2 % (from common spots in 387,649 people of the UK Biobank) | Low |
+| Pain in several places at once | about 50 % (for lasting pain in many parts of the body, from a review of 56 papers on twins and pain, which calls its figures somewhat uncertain; two studies of women in one UK twin registry give more, above 60 % and 77 %; all ask whether a person has widespread pain, not in how many places; for lasting pain of any kind an Italian study of 750 twin pairs gives 36 %; read from the studies' abstracts; the source study quotes 16 % for any long-lasting pain and 30 % for severe long-lasting pain from family studies, neither of which measures the count of painful places) | 10.2 % (from common spots in 387,649 people of the UK Biobank) | Moderate: about half for lasting widespread pain, the nearest measure to the number of painful places, and not the same one |
 | Breaking a bone in the forearm | about 50 % (twin studies of the two commonest breaks outside the spine, the hip and the forearm, against 24 % for the spine; the source study quotes these figures from earlier work rather than estimating them) | not yet found | Moderate |
 | How many health problems add up with age | 30 to 45 % (family and twin work, quoted by the source study rather than estimated by it) | 11 % (from common spots in 175,226 people, give or take about half a percentage point) | Moderate overall: common spots account for 11 %, where family and twin work finds 30 to 45 % from genes overall |
 | Breaking a hip | 48 % (33,432 Swedish twins followed after the age of 50; the range of uncertainty runs from 28 % to 57 %, and it falls steeply with age, from 68 % before 69 to 3 % after 79) | not yet found | Moderate to high in younger old age, and much lower after 79 |

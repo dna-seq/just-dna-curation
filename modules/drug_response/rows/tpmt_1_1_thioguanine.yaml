@@ -1,0 +1,73 @@
+diplotype:
+  gene: TPMT
+  haplotype_a: '*1'
+  haplotype_b: '*1'
+gene: TPMT
+drug: thioguanine
+group: thiopurine_cpic
+verdict: added
+verdict_reason: >-
+  The panel's diplotypes.csv states this pair's phenotype and names no drug, so the whole thiopurine answer is written
+  from CPIC's 2018 guideline: it assigns this pair a normal metabolizer (pmid-30447069#q1) and gives that phenotype's
+  advice for thioguanine, graded strong (pmid-30447069#q11). Compared against production just-dna-seq/pharmgkb 1.0.3
+  on drug, clinical context and claim: it names no TPMT row at all, so this answer repeats nothing in production.
+tier:
+  value: S
+  cites:
+  - pmid-30447069#q11
+flags:
+- token: limited_panel
+  cites:
+  - pmid-30447069#q1
+phenotype_call:
+  phenotype: Normal Metabolizer
+  cites:
+  - pmid-30447069#q1
+contexts:
+- clinical_context: any_use
+  recommendation_strength: strong
+  state: neutral
+  phenotype: Thioguanine broken down as usual
+  conclusion: >-
+    Thioguanine is a thiopurine, used mainly against leukaemia. The enzyme the gene TPMT makes disposes of part of
+    the drug, so the less of that enzyme you have, the more of the active form builds up inside your cells. At the
+    places this test reads, both your copies of TPMT are the common version. Your pair of gene versions carries
+    the usual risk of the blood counts falling too low on these medicines. A second gene, NUDT15, sets these same
+    doses, and this result reads TPMT alone: whatever your TPMT result, two non-working copies of NUDT15 call for
+    a far smaller dose, and one such copy for a reduced one. A laboratory can test NUDT15 before a thiopurine is
+    started. The 2018 CPIC guideline advises the usual starting dose, adjusted as for anyone else, allowing two
+    weeks after each change before judging it. It calls this advice strong, the highest of its three grades. This
+    does not mean the gene is unchanged: this test reads three places in TPMT and can tell apart five versions of
+    it; others exist that it cannot see. Any change to what you take is your prescriber's to make; nothing here is
+    a reason to change or stop a medicine on your own.
+studies:
+- note: pmid-30447069
+  quote: q11
+  role: anchor
+  population: >-
+    People given mercaptopurine, azathioprine or thioguanine, adults and children, in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 2, 2018 update"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for the thiopurines, as it stood in 2018
+  curator: claude-opus-5
+- note: pmid-30447069
+  quote: q1
+  role: other
+  population: >-
+    People carrying this pair of TPMT versions
+  study_design: clinical_guideline
+  analysis_note: "CPIC's assignment of a phenotype to each allele pair, Table 1, 2018 update"
+  statistical_test: >-
+    The prescribing guideline's own assignment of a phenotype to this pair, 2018 update
+  curator: claude-opus-5
+- note: pmid-30447069
+  quote: q24
+  role: other
+  population: >-
+    People given a thiopurine who carry two no-function copies of NUDT15
+  study_design: clinical_guideline
+  analysis_note: "CPIC's dosing recommendation by NUDT15 phenotype, Table 3, 2018 update"
+  statistical_test: >-
+    The prescribing guideline's own graded advice by NUDT15 phenotype, 2018 update
+  curator: claude-opus-5

@@ -1,0 +1,87 @@
+diplotype:
+  gene: CYP2D6
+  haplotype_a: '*1'
+  haplotype_b: '*10'
+gene: CYP2D6
+drug: tamoxifen
+group: tamoxifen_cpic
+verdict: kept
+verdict_reason: >-
+  CPIC's 2018 tamoxifen guideline grades its advice strong for this pair's activity score (pmid-29385237#q9), and
+  CPIC's database, which keys the advice on the score under today's values, gives the same grade
+  (db-cpic-2026-12-27#q12). The panel's own diplotypes.csv line carries the same grade. The phenotype follows the
+  current scoring (pmid-33387367#q13). The panel cannot count the gene's copies, which the guideline says a test
+  should include (pmid-29385237#q6). Compared against production just-dna-seq/pharmgkb 1.0.3 on drug, clinical context
+  and claim: it names no CYP2D6 row at all, so this answer repeats nothing in production.
+tier:
+  value: S
+  cites:
+  - pmid-29385237#q9
+  - db-cpic-2026-12-27#q12
+flags:
+- token: limited_panel
+  cites:
+  - pmid-29385237#q6
+phenotype_call:
+  phenotype: Normal Metabolizer
+  cites:
+  - pmid-33387367#q13
+  - db-cpic-2026-12-27#q1
+  - db-cpic-2026-12-27#q5
+contexts:
+- clinical_context: any_use
+  recommendation_strength: strong
+  state: neutral
+  phenotype: Tamoxifen likely usual, copies not counted
+  conclusion: >-
+    Tamoxifen is a medicine for breast cancers that grow in response to the hormone oestrogen. Much of its effect
+    comes from stronger forms of it, endoxifen above all, which the enzyme the gene CYP2D6 makes produces from it. The
+    markers in your file fit these two versions: the common form (*1), and a version (*10) that works less well than
+    the common one. This test cannot count gene copies or detect all rearranged versions of the gene. So this reading
+    should be confirmed by a test that counts the gene's copies before anyone acts on it. Extra working copies, which
+    this test cannot see, would not change the advice below. The guideline counts this pair as a normal metabolizer,
+    so your body is expected to make enough endoxifen for the drug to work as intended. The 2018 CPIC guideline
+    advises the standard dose, and avoiding other medicines that block this enzyme moderately or strongly while taking
+    tamoxifen. It calls this advice strong, the highest of its three grades. Any change to what you take is your
+    prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+studies:
+- note: pmid-29385237
+  quote: q9
+  role: anchor
+  population: >-
+    Women given tamoxifen for breast cancer in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 2, 2018"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for tamoxifen, as it stood in 2018
+  curator: claude-fable-5-2
+- note: pmid-33387367
+  quote: q13
+  role: other
+  population: >-
+    People whose pair of CYP2D6 versions gives this activity score
+  study_design: clinical_guideline
+  analysis_note: "CPIC's assignment of a phenotype to each activity score, Table 1 of its 2021 opioid guideline"
+  statistical_test: >-
+    The guideline body's current assignment of a phenotype to an activity score
+  curator: claude-fable-5-2
+- note: pmid-29385237
+  quote: q6
+  role: other
+  population: >-
+    People tested for CYP2D6 versions
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement on rare versions and copy number in a test, 2018"
+  statistical_test: >-
+    The prescribing guideline's statement of what a genetic test of this gene should include, 2018
+  curator: claude-fable-5-2
+- note: pmid-29385237
+  quote: q8
+  role: other
+  population: >-
+    People with extra working copies of CYP2D6
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation for ultrarapid metabolizers, Table 2, 2018"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for people with extra working copies, 2018
+  curator: claude-fable-5-2

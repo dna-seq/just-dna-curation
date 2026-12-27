@@ -1,4 +1,4 @@
-# Sleep, rhythm and quirks, version 1.0.16
+# Sleep, rhythm and quirks, version 1.0.18
 
 A curiosity module: common DNA variants associated with everyday traits of sleep, timing and small oddities. Each
 row says whether a person's version of a spot went, on average, with a little more or a little less of a trait in a
@@ -28,7 +28,14 @@ and makes no per-copy claim; same variants and values.
   **A**: found in a large study and found again in a separate group of people. **B**: found in one large study.
   **C**: weak in this module's main study, although an earlier study had found it clearly.
 
-## What changed in 1.0.16
+## What changed in 1.0.18
+
+- **Two results at spots on the X chromosome no longer count copies wrongly for men.** Two equal letters in a person's file mean two copies with two X chromosomes and one copy with
+  one X, as most men have. Earlier versions told everyone "two copies". The spots are
+  rs4898322 and rs764935655.
+- No spot, figure or direction of a result changed.
+
+## What changed in 1.0.17
 
 - **Twenty-three spots now count their less common version.** The version counted before is on 88 % or more of chromosomes, so nearly everyone read,
   for example, "Slower walking: 2 A copies". The figures are the same, told from the other version, and each text says that most
@@ -36,6 +43,8 @@ and makes no per-copy claim; same variants and values.
 - Ninety-three spots on walking pace, keeping time to a beat and reaction time name their less common version. Before, the text said that
   the study does not say which it is.
 - No spot was added or removed.
+
+Version 1.0.16 was made by the registry itself when its file format changed. It has the same content as 1.0.15.
 
 ## What changed in 1.0.15
 

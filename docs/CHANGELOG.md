@@ -8,8 +8,222 @@
   model's own places refitted to our labels (mean log loss 0.660 and 0.750). No candidate with added places, published
   scores, whole neighbourhoods or trees came within one error of it; the trees came nearest for eyes. The protocol names
   the commit of the read again, because a module build rewrote the leads table; what the models read from it is unchanged.
+- **coronary 2.4.17 is in production** (just-dna-seq, ba5f56b39a43, the reviewed digest), cleared by the model-reviewer on the redrawn page: rs5929743 and rs5975828 say that the size of their effect is uncertain. 2.4.16 was never released.
+- **The scout's last three specific steps are in the rows.** The APOE result in cognitive_intelligence says that the US
+  recommendations of 2023 advise reading the APOE type before a first dose of lecanemab, and that it asks nothing of a well
+  person. The MYOC result in eyes_ears gives the reason for booking an eye examination with no symptoms: of 177 carriers in UK
+  Biobank, about one in four already showed glaucoma and about seven in ten of those had never been diagnosed; relatives may
+  carry it too. The MITF result in skin_looks says that regular skin checks and a genetic counsellor are worth raising where
+  melanoma, kidney or pancreatic cancer runs in the family, and that the evidence behind it is thin.
+- **drug_response 0.2.1 is in production** (just-dna-seq, 469dfd79eb9d, the reviewed digest), cleared by the model-reviewer: clopidogrel's results stand in plain words in the comparison table.
+- **drug_response answers the thiopurine medicines for TPMT** (mercaptopurine, azathioprine, thioguanine): 45 rows over the 15 pairs
+  the test reads, from CPIC's 2018 guideline. Each text gives the dose step for that pair — the usual start, 30 to 80 per cent of it,
+  or a tenth of it given three days a week, with another kind of medicine considered where the illness is not a cancer.
+  Every text says that a second gene, NUDT15, sets the same doses and that this result reads TPMT alone, so an ordinary TPMT
+  result is not read as an all-clear (the module seat, 655429010).
+  **NUDT15's six pairs wait**: releasing a thiopurine makes the gene's `*2` pairs fail `check panel`, and `*2` is a name no authority
+  defines any more (panel_additions/SOURCES.md). Asked of the lead.
+- **coronary 2.4.17 is on the test registry** (ba5f56b39a43) in place of 2.4.16, which the model-reviewer stopped: "found no disagreement" could read as proof that the study's groups agree. The two texts
+  (rs5929743, rs5975828) now say only that two figures in the study's table do not agree, so the size of the effect is uncertain.
+- **drug_response 0.2.1 and coronary 2.4.16 are on the test registry** (469dfd79eb9d, f40e21f14e4e): clopidogrel's results stand in plain words in the comparison table, and rs5929743 and rs5975828
+  say that their size is less certain. Only those cells changed (63 and 6); both wait for a page and a review.
+- **Seven corrected modules are in production** (just-dna-seq), each with the digest that the model-reviewer cleared: gut_liver_teeth 0.3.14 (7b639a9bd7a7), big_five_personality_snps 3.2.20
+  (59436ec95205), eyes_ears 0.3.11 (011527871efc), coronary 2.4.15 (43546a0e4e77), bones_joints_pain 0.1.9 (d41062c72516), sleep_rhythm_quirks 1.0.18 (f79a59707263) and drug_response 0.2.0
+  (2b0a209dd755). The first six no longer tell men that they carry two copies at a spot on the X chromosome; drug_response answers six more medicines.
+- **Two false lines of mine were public for minutes and are corrected in the readmes**: Gut's said that the report had left out what irritable bowel syndrome is (it had not), and Coronary's said that
+  the study's groups differed more at rs5929743 and rs5975828 (the study found no such difference; what does not fit is its printed uncertainty against its printed probability).
+- **Two coronary results on the X chromosome say that their size is uncertain** (rs5929743, rs5975828): "Only one study reported
+  this link. Two figures in its table do not agree, so the size of the effect is uncertain." An earlier wording said that the study
+  found no disagreement between its pooled groups, which the reviewer read as a claim of agreement: the study's threshold for that
+  test is unusually strict (0.0007), so not crossing it leaves smaller differences possible. That stays in the row's methods note.
+- **Clopidogrel's results read like the new drugs' in the comparison table**: the guideline's own sentence ("reduced clopidogrel
+  active metabolite formation; increased on-treatment platelet reactivity") is no longer carried into the reader's table, which now
+  shows the plain headline. The sentence stays in the article note. Asked by the module seat (655418391).
+- **drug_response's new rows cite the advice they give.** The six new drugs' rows cited the guidelines' phenotype definitions
+  table for the advice and its grade; the dosing rows of Table 2 and Table 3a are now quoted and cited for those claims, and the
+  definitions stay where they belong, on the phenotype. Found by the model-reviewer (655418887).
+- **thrombophilia 3.0.12 is in production** (just-dna-seq, 4886b7335a03, the reviewed digest), cleared by the model-reviewer: five X-chromosome results no longer tell men that they carry two
+  copies, factor V Leiden and prothrombin G20210A name the contraceptives that matter, and rs3002416's second figure is for the C version.
+- **drug_response answers four stomach-acid blockers and two antidepressants**: omeprazole, lansoprazole, pantoprazole and
+  dexlansoprazole from CPIC's 2020 guideline, citalopram and escitalopram from its 2023 one, for all 21 CYP2C19 pairs the test
+  reads. Each text gives the guideline's step for that result (twice the starting dose, halving a long-term dose once it works, a
+  slower start or another antidepressant) and its grade. The export waits for two heritability lines in the module's README.
+- **sleep_rhythm_quirks: its 2 X-chromosome spots** say for two equal letters what the file shows and what it means with two X
+  chromosomes and with one, and nothing after that counts two copies for the reader.
+- **bones_joints_pain: its 2 X-chromosome spots** say for two equal letters what the file shows and what it means with two X
+  chromosomes and with one, and nothing after that counts two copies for the reader.
+- **coronary: its 8 X-chromosome spots** say for two equal letters what the file shows and what it means with two X
+  chromosomes and with one, and nothing after that counts two copies for the reader.
+- **eyes_ears: its 5 X-chromosome spots** say for two equal letters what the file shows and what it means with two X
+  chromosomes and with one, and nothing after that counts two copies for the reader.
+- **big_five_personality_snps: its 4 X-chromosome spots** say for two equal letters what the file shows and what it means with two X
+  chromosomes and with one, and nothing after that counts two copies for the reader.
+- **gut_liver_teeth: the six hernia spots on the X chromosome** say for two equal letters what the file shows and what it means with
+  two X chromosomes and with one; the UK guideline entry of rs6742078 carries no ancestry, which the guideline does not state.
+- **thrombophilia: the reviewer's four holds are fixed.** Its five X-chromosome spots say for two equal letters what the file shows and
+  what it means with two X chromosomes and with one, and nothing after that counts two copies; the contraception guidance entries
+  of rs6025 and rs1799963 carry no ancestry, which the guidance does not state; rs3002416's replication is given for the C version
+  (about 1.08) rather than the T version's 0.93; and the injection is "usually not recommended", which is what category 3 means.
+
+- **coronary's eight spots on the X chromosome are rows** (Tcheandjieu 2022, Supplementary Tables 2 and 3): their texts tell men
+  about their one copy and give the odds per copy in place of the seed's "slightly lower"; tier B, as seeded.
+- **Every curated result on the X chromosome counts copies a man can have**: the 24 rows in six modules write two equal letters
+  as the letters ("A/A") in the headline, not as "2 A", since a man's file shows his one copy twice; the eight in gut_liver_teeth and
+  bones_joints_pain also gained the sentence for men that the other sixteen carry. Coronary's eight X spots are seed lines and wait for rows.
+- **coronary 2.4.14 is in production** (just-dna-seq, 517f4391c76a, the reviewed digest), cleared by a substitute reviewer (D32): rs527052, whose result misled people, is left out, ten spots
+  are new, and the APOB and lipoprotein(a) results name a guideline step. The registry's listing line no longer says "27 curated loci".
+- thrombophilia 3.0.11 is held by its substitute reviewer: the contraception guidance lines carry ancestry codes that the guidance does not state. Public 3.0.10 stays.
+- gut_liver_teeth 0.3.13 goes no further: six hernia results on the X chromosome do not say that a man has one copy.
+
 ## 2026-12-26
 
+- **Five builds on the test registry, none public yet**: thrombophilia 3.0.11 (74525f90fa8d), coronary 2.4.14 (517f4391c76a), gut_liver_teeth 0.3.13 (bce3baf0bdb3), eyes_ears
+  0.3.10 (1fa3f6ba220e) and big_five_personality_snps 3.2.19 (d1373d67763c). They carry the X-chromosome texts for men and the guideline steps below. Coronary leaves rs527052 out and has
+  351 spots. In the other four, no spot, figure or direction changed.
+- **Rows the module seat was waiting for**: fourteen results on the X chromosome (five in eyes_ears, five in thrombophilia,
+  four in Big Five) now say that a man carries one copy, so two same letters in his file are that one copy; five eyes_ears texts that
+  said "about 0 % of chromosomes" give the study's figure (0.1 to 0.5 %); coronary rs527052 is dropped, because the report printed a copy
+  count beside "cannot be told"; SERPINA1 Z with one copy says what that means for the lungs (UK Biobank, 2021).
+- lipidmetabolism 3.0.15 on the test registry (97f3894849bc): two lipoprotein(a) results say when relatives are worth testing, and a table says how common inherited very high
+  cholesterol is. No figure or direction changed. The public version is 3.0.14.
+- **Specific steps in six more results**: coronary's lipoprotein(a) spot now says that European heart experts advise one
+  measurement for every adult, where it left the test to the doctor (EAS 2022); the two lipoprotein(a) spots in Lipids add that relatives
+  are worth testing when the level is raised (NLA 2024); PNPLA3 says that the gene test is not used for care outside research yet (EASL
+  2024); the UGT1A1 marker says that a proper test is offered before irinotecan and that the marker cannot replace it (UK 2026); TCF4 says
+  what a surgeon checks before cataract surgery in Fuchs dystrophy (review 2022). Five corpus notes. Not built yet.
+- **Specific steps from guidelines in six results** (Anton's request for advice beyond "live healthy", scout's table
+  `scout/leads/guideline-steps.tsv`): HFE C282Y with two copies names the two iron blood tests that diagnose haemochromatosis, says that
+  early treatment prevents its harm and that relatives can be tested (EASL 2022); H63D no longer reads as a cause of haemochromatosis,
+  which the same guideline dropped; SERPINA1 Z says that relatives of a confirmed carrier can be offered a test (Canadian 2025); APOB
+  R3527Q says that relatives are tested (expert panel 2018); factor V Leiden and the prothrombin change name the contraceptive
+  methods rated unsafe and those that remain open (US guidance 2024). Five corpus notes, each quote checked. Not built yet.
+- **statin_response 0.3.8 is in production** (just-dna-seq, 4daaa81e800c, the reviewed digest): the README says what a result assumes when a file does not list a place, and how
+  common muscle symptoms are. No result changed.
+- big_five_personality_snps 3.2.18 is held by the model-reviewer: four results on the X chromosome tell men that they carry two copies. The public 3.2.17 says the same.
+- **eyes_ears 0.3.9 is in production** (just-dna-seq, 329570eb69bd, the reviewed digest), cleared by a substitute reviewer (D32): people with a T at rs249768 or rs116998555 now get a
+  result, and rs544072714 is left out.
+- **bodybuilding 2.0.9 is in production** (just-dna-seq, 96dfb598f8aa, the reviewed digest), cleared by a substitute reviewer (D32): the ACTN3 result no longer gives a figure per copy.
+- coronary 2.4.13 is held by its substitute reviewer over rs527052 alone: the page says "cannot be told" and also "carries no copy of G". It is not released.
+- **gut_liver_teeth 0.3.12 is in production** (just-dna-seq, 1fd4bb98896c, the reviewed digest): figures from twins or families for two conditions, and how common each condition is.
+- **skin_looks 0.4.12 is in production** (just-dna-seq, b23ed86a2876, the reviewed digest): a family figure for skin colour in East Asian people, and how common each condition is.
+- **brain_ageing 0.1.4 is in production** (just-dna-seq, 4e070046d408, the reviewed digest): figures from twins or families for three conditions, and how common each condition is.
+- eyes_ears 0.3.9 on the test registry (329570eb69bd): rs249768 and rs116998555 carry the letter T, and rs544072714 is left out, so 642 spots. No other result changed. The
+  public 0.3.8 gives people with a T at those two spots no result until 0.3.9 is cleared.
+- coronary 2.4.13 on the test registry (e9e76c8673a3): ten new spots, seven of them named by position; rs527052 no longer misleads people with A/A. The public
+  2.4.12, the registry's own copy of 2.4.11, carries that fault until 2.4.13 is cleared.
+- **eyes_ears 0.3.8 is in production** (just-dna-seq, 6cdef3b613a4, the reviewed digest): a family figure for Fuchs dystrophy, and how common each condition is.
+- **bones_joints_pain 0.1.8 is in production** (just-dna-seq, 66e282ec4df2, the reviewed digest), in place of 0.1.4: 97 results say that a repeat test did not confirm them, 43 spots count
+  their less common version, and each section says how common its condition is.
+- **cognitive_intelligence 3.0.6 is in production** (just-dna-seq, 9f38ba6601e2, the reviewed digest): inherited shares from twin studies for four sections.
+- **thrombophilia 3.0.10 is in production** (just-dna-seq, 0e3dd73bc89c, the reviewed digest): the right gene at rs11224340, and how common clots are.
+- eyes_ears: two corneal spots, rs249768 and rs116998555, carry the letter T where the row said A, so people with T now get a match (about 21 %
+  of chromosomes at rs249768). A third, rs544072714, is dropped: sequenced genomes do not show the version its study counted. The letters
+  of 6,811 single-letter rows were compared with the reference, and the frequency in the 6,516 texts that state one: no other fault was found.
+  About 590 texts state no frequency, so theirs is not compared. Not built yet.
+- coronary: ten leads of its main study that the module never held, seven insertions or deletions and three single letters, three of them seen
+  again in a second study. rs527052 no longer tells people with A/A that they carry the common version: sequencing shows A/A for nearly
+  everyone there. Nine more leads are left out because their letters cannot be matched to a file. Not built yet.
+- bodybuilding, rs1815739 (ACTN3): one C copy shows "no clear difference", where the row said "no difference" (0.84, 0.71 to 1.00).
+- big_five_personality_snps 3.2.18 on the test registry (3e42c1b4b400, the public digest): a twin figure for mood instability, a table on how common loneliness is, and
+  openness names its one spot from an earlier study. No result changed.
+- statin_response 0.3.8 on the test registry (4daaa81e800c): the README says what a result assumes when a file does not list a place, and how common muscle symptoms
+  are. The six lines of SLCO1B1 `*45` and CYP2C9 `*36` that had no reference letter carry the panel's own; the genome agrees with all 131 places. No result changed.
+- bodybuilding 2.0.9 on the test registry (96dfb598f8aa, rebuilt 16:23 with "no clear difference" for one C copy): the ACTN3 result gives no figure per copy any more, in its headlines, texts and README. It replaces
+  2.0.8, which was held for that and never released. The public 2.0.7 carries the fault until 2.0.9 is cleared.
+- README lines of cognitive_intelligence, brain_ageing, skin_looks and gut_liver_teeth made more exact after the model-reviewer's reading; replaced on the test registry too.
+  bodybuilding 2.0.8 is held: the ACTN3 figure per copy is not what its study found by genotype.
+- bodybuilding, rs1815739 (ACTN3): "1.28× odds/copy" is gone. The study compared how common the letter is; by genotype two C copies are more common
+  among power athletes, one copy is not. The public 2.0.7 carries the fault until the next build. All 7,591 rows searched for the same fault: no other.
+- Six modules on the test registry with twin or family figures for thirteen report sections that said "not yet found": cognitive_intelligence 3.0.6, brain_ageing 0.1.4,
+  bodybuilding 2.0.8, gut_liver_teeth 0.3.12, skin_looks 0.4.12, eyes_ears 0.3.8. Four of them have a README table on how common each condition is. No result changed.
+- thrombophilia 3.0.10 on the test registry (0e3dd73bc89c): rs11224340 names ARHGAP42, a plainer section title, and a README table on how common clots are.
+- big_five_personality_snps: mood instability has a twin figure, 31 % (PMID 20695804). Worry still has none. Not built yet.
+- Twin and family figures for 13 report sections of six modules that said "not yet found": schooling, thinking tests, two on memory, reaction time,
+  Parkinson's disease, epilepsy, stroke, lean mass, haemorrhoids, eosinophilic oesophagitis, skin colour in East Asians and Fuchs dystrophy.
+  21 papers noted, mostly from their abstracts. Dementia, three kinds of stroke and keratoconus still have none; their reasons name what was measured nearby. Not built yet.
+- eyes_ears 0.3.7 in production (6cdef3b613a4), cleared by the model-reviewer on that exact build. Its README title named 0.3.6; corrected before the publish, the digest unchanged.
+- bones_joints_pain 0.1.8 on the test registry (66e282ec4df2): about 50 % from twins for pain in several places, 26 to 35 % for back pain, and the first README table on how
+  common each condition is.
+- lipidmetabolism 3.0.14 in production (bb697b43ce3a), cleared by the model-reviewer on that exact build.
+- gut_liver_teeth 0.3.11 in production (1fd4bb98896c), cleared by the model-reviewer on that exact build.
+- How common each condition is, for eleven more modules: 42 sections, from 43 papers noted (ten read whole, the rest as abstracts). The
+  tables stand in each module's PROGRESS.md for its README; sections that report a measurement get none.
+- bones_joints_pain, the hold of 0.1.7: pain in several places takes the twin figure for widespread lasting pain, about 50 %, in place of
+  any lasting pain's 36 %; back pain's is 26 to 35 %. big_five_personality_snps: loneliness names "two of the large studies". Not built yet.
+- bones_joints_pain 0.1.7 held by a substitute review: a nearer and higher twin figure exists for pain in several places. 0.1.8 follows.
+- big_five_personality_snps 3.2.17 in production (3e42c1b4b400), cleared by a substitute reviewer while the model-reviewer was stopped. Its README points
+  were corrected before the publish; the digest is the reviewed one.
+- bones_joints_pain and statin_response: how common each condition is, 13 sections and one, for the README's table "How common is it".
+  Fourteen papers noted, eight of them from the abstract only; the tables stand in each module's PROGRESS.md. just-dna-lite does not read
+  such a table yet.
+- thrombophilia: rs11224340 is named by ARHGAP42, the gene beside it on chromosome 11. The study prints ARHGAP4, which is on
+  chromosome X; the row says so. The result does not change. Not built yet.
+- eyes_ears 0.3.7 on the test registry (6cdef3b613a4) in place of 0.3.6, which the review held for two section names a reader had to decode.
+  Both are plain now, and their introductions begin with the trait. No result changed.
+- cognitive_intelligence 3.0.5 in production (9f38ba6601e2), cleared by the model-reviewer on that exact build.
+- eyes_ears, the hold of 0.3.6: two sections have plain titles, "Corneal thickness after accounting for a nearby DNA change" and
+  "Open-angle glaucoma in studies across several continents". Not built yet.
+- lipidmetabolism 3.0.14 on the test registry (bb697b43ce3a), waiting for its page and review. What changed is in its README.
+- eyes_ears 0.3.6 on the test registry (d9874449de29), waiting for its page and review. What changed is in its README.
+- gut_liver_teeth 0.3.11 on the test registry (1fd4bb98896c), waiting for its page and review. What changed is in its README.
+- bones_joints_pain 0.1.7 on the test registry (22cb0def8229), waiting for its page and review. What changed is in its README.
+- big_five_personality_snps 3.2.17 on the test registry (3e42c1b4b400), waiting for its page and review. What changed is in its README.
+- cognitive_intelligence 3.0.5 on the test registry (9f38ba6601e2), waiting for its page and review: the KIBRA section's plainer name,
+  and its heritability line. The README, version and tables of the other five modules held or reviewed that night follow one by one.
+- cognitive_intelligence, the hold of 3.0.4: the KIBRA section is named "Memory for events and the KIBRA gene", and its
+  heritability note no longer says that nobody has published how much of memory is inherited. Not built yet.
+- big_five_personality_snps, the hold of 3.2.16: common spots explain 4.2 to 8.1 % of loneliness, from the two large studies behind
+  the section, where one small early study's 14 to 27 % stood. Six spots say that most people carry two of the version they count;
+  the texts on mood, wellbeing, worry and loneliness say that the newest study did not measure those traits. Not built yet.
+- bones_joints_pain, the hold of 0.1.6: 69 migraine texts say that a later study of veterans also found a signal without printing its
+  direction, and three that it found the same. Back pain has a twin figure, 26 to 32 %, and pain in several places the nearest one,
+  36 %. rs429358 says that its other version goes with more broken hips. Fifteen spots for a weak grip and a broken hip say that
+  nobody has checked them in a separate group. Not built yet.
+- gut_liver_teeth, the hold of 0.3.10: seven gallstone rows say what a separate Finnish group found, four stool frequency rows what
+  100,640 East Asian people showed, and 42 hernia rows how the four follow-up groups pointed. Tooth development seen on X-rays has a
+  twin figure, 43 %. Not built yet.
+- eyes_ears: 213 air-puff spots say how the smaller re-test pointed, 187 the same way and 26 the other, where they said that the
+  result "did not hold up"; seven keratoconus spots say that a neighbouring spot held up; vertigo counts people with it in their
+  medical records, and the separate glaucoma group people who said that they have it. Not built yet.
+- lipidmetabolism: nine more spots count their rarer, lowering version, since the raising one is on 88 % or more of European
+  chromosomes; "up to 1.55 million people" where the texts said 1.65; two PCSK9 texts name what the study counted as heart disease.
+  Not built yet.
+- READMEs, not built yet: cognitive_intelligence no longer says that nobody has published how much of memory is inherited; eyes_ears says
+  that its other effects are "smaller", not "small"; lipidmetabolism says that its 88 % line is counted in the study. The module notes hold
+  candidate twin and family figures for most of the report sections that say "not yet found", read from abstracts only.
+- bones_joints_pain 0.1.6 is held by a substitute reviewer: the README's meaning of evidence letter B was untrue for 69 migraine spots
+  (corrected there, not built yet), and back pain is called little inherited although twin studies give 26 to 32 %. 45 report sections
+  of all modules say that no twin or family figure was found; the scout is asked to search them all.
+- big_five_personality_snps 3.2.16 and gut_liver_teeth 0.3.10 are held by substitute reviewers. Big Five gives 14 to 27 % as the share of
+  loneliness that common spots explain, from one early small study, where the two large ones find 4.2 to 8.1 %; the public version has
+  the same figure. In gut, the page doubles figures whose study does not say that they are per copy; one twin figure and three
+  repeat tests are left out. READMEs: IBS no longer "genes explain little of it", the kind of gullet cancer is named, Big Five's counts of quotes are
+  today's. Not built yet.
+- dog_traits states its species (NCBI taxon 9615) and is titled "Dog traits"; it has a README. Rehearsed on the newest dog assembly,
+  ROS_Cfam_1.0: all ten changes carried over with their letters checked, two of them with reference and variant swapped, and the strict
+  compile passes. Not switched over yet, because `check alleles` and `check indels` read the rows on the published assembly
+  instead of their own. Not published.
+- `modules/QUEUE.md`: the state of eighteen modules, read from the publish receipts and the live registry; four still said that a
+  publish waited on Anton.
+- **vo2max 3.0.7 (f6792dbc118c) is in production,** cleared by the model-reviewer on that build.
+- bones_joints_pain 0.1.6: the page failed its check at three turned Dupuytren's spots whose two studies are in different units. The
+  cause is the page's test for a turned-over figure, which rounded figures miss; the module stays as built, and the page is redrawn.
+- **metabolism_kidneys 0.1.3 (b6e7876c24e4) is in production,** cleared by the model-reviewer on that build.
+- **In production (just-dna-seq), each cleared by the model-reviewer on that build: statin_response 0.3.7, sleep_rhythm_quirks 1.0.17,
+  skin_looks 0.4.11, and for the first time heart_vessels 0.1.4 and brain_ageing 0.1.3.** The digests equal the reviewed ones. The
+  release note of brain_ageing 0.1.3 leaves out Parkinson's disease; the module's description and README name it.
+- cognitive_intelligence 3.0.4 is held by the model-reviewer: the section on one memory spot says that nobody has published how much of
+  memory is inherited, and twin studies have. The sentence and the section's name change in the next version.
+- **On the test registry, rebuilt on format 0.14: statin_response 0.3.7 (875a0f199f28), cognitive_intelligence 3.0.4 (c2bf2fabdd1b),
+  heart_vessels 0.1.4 (f9c447f91055), brain_ageing 0.1.3 (4e070046d408), sleep_rhythm_quirks 1.0.17 (74a0e0d1026e) and skin_looks
+  0.4.11 (b23ed86a2876).** They hold the rows written below as "not built yet". What each changes is in its README. No review yet.
+- **Also on the test registry: big_five_personality_snps 3.2.16 (2d5e5483e90d), bones_joints_pain 0.1.6 (d8b1596e3da4), vo2max 3.0.7
+  (f6792dbc118c), gut_liver_teeth 0.3.10 (0cc8cb882271) and metabolism_kidneys 0.1.3 (b6e7876c24e4).** The kidney stones README counts
+  fifteen spots with evidence letter A and forty with B, after the East Asian results. No review yet.
+- One version number is skipped in each: shortly after midnight both registries re-published every module's newest version under the next
+  patch number, recompiled by themselves for format 0.14 with the same content. Our numbers go one past the higher of the two registries.
+- **In production: metabolism_kidneys 0.1.1 (293ce938f5c3), its first public version, and eyes_ears 0.3.4 (e95f55039399).** Both digests
+  equal the reviewed builds; the same tables were compiled under format 0.13.1, 0.14.1 and 0.14.2 first and gave the same digests.
 - mood_mind_habits: the pilot is started. A note on its source, the 2025 pooled study of diagnosed alcohol use disorder, read
   from the main text; the module's vocabulary, with one section and its heritability; the curator holds the module. No row yet:
   the table of the study's independent variants could not be fetched that night.

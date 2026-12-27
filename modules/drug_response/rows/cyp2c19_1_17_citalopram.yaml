@@ -1,0 +1,51 @@
+diplotype:
+  gene: CYP2C19
+  haplotype_a: '*1'
+  haplotype_b: '*17'
+gene: CYP2C19
+drug: citalopram
+group: citalopram_cpic
+verdict: kept
+verdict_reason: >-
+  Kept from the panel: CPIC's 2023 guideline for the antidepressants calls this pair a rapid metabolizer
+  (pmid-37032427#q3) and grades its advice for citalopram optional, as the panel's own diplotypes.csv line does
+  (pmid-37032427#q11). Compared against production just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and
+  claim: it holds no CYP2C19 row at all, so this answer repeats nothing in production.
+tier:
+  value: A
+  cites:
+  - pmid-37032427#q11
+flags:
+- token: limited_panel
+  cites:
+  - pmid-37032427#q11
+phenotype_call:
+  phenotype: Rapid Metabolizer
+  cites:
+  - pmid-37032427#q3
+contexts:
+- clinical_context: any_use
+  recommendation_strength: optional
+  state: risk
+  phenotype: Citalopram cleared faster than usual
+  conclusion: >-
+    Citalopram is an antidepressant, and the enzyme the gene CYP2C19 makes does most of the work of breaking it down
+    into less active forms. One of your two copies carries the common form (*1); the other carries a version (*17)
+    that makes more of the enzyme than usual. So the drug is likely cleared faster than usual: less of it stays in the
+    blood, which makes it less likely to help. The 2023 CPIC guideline advises the usual starting dose. If the usual
+    maintenance dose does not help enough, the prescriber may consider a higher maintenance dose or another
+    antidepressant that does not depend mainly on this gene. It calls this advice optional, the lowest of its three
+    grades. This test reads only a few places in the gene and can tell apart six versions of CYP2C19; others exist
+    that it cannot see. Any change to what you take is your prescriber's to make; nothing here is a reason to change
+    or stop a medicine on your own.
+studies:
+- note: pmid-37032427
+  quote: q11
+  role: anchor
+  population: >-
+    People given citalopram or escitalopram in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 3a, 2023 update"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for citalopram and escitalopram, as it stood in 2023
+  curator: claude-opus-5-5

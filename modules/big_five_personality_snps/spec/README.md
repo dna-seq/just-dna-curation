@@ -1,4 +1,4 @@
-# Big Five Personality SNPs, version 3.2.15
+# Big Five Personality SNPs, version 3.2.20
 
 Common DNA variants associated with the five broad personality traits (extraversion, agreeableness,
 conscientiousness, neuroticism, openness to experience). Each row says whether a person's version of a spot was
@@ -20,8 +20,8 @@ The report lists one section per entry below. Every effect is tiny; none of thes
   studies. Each spot makes only a tiny difference.
 - **Conscientiousness:** how organised, careful and dependable a person is, by questionnaire. From Schwaba 2026.
   Each spot makes only a tiny difference.
-- **Openness:** curiosity and openness to new ideas, art and experience, by questionnaire. From Schwaba 2026.
-  Each spot makes only a tiny difference.
+- **Openness:** curiosity and openness to new ideas, art and experience, by questionnaire. From Schwaba 2026, except one
+  spot, rs2146180, from an earlier study of 1,089 young Korean women that was not confirmed in a second group. Each spot makes only a tiny difference.
 - **Agreeableness:** how trusting, kind and cooperative a person is, by questionnaire. From Schwaba 2026, which found the
   fewest spots for this trait. Each spot makes only a tiny difference.
 - **Worry:** a single questionnaire item, not a full personality score. Each study asked one of two questions, whether
@@ -56,15 +56,52 @@ section holds rows of more than one trait, its row names each.
 |---|---|---|---|
 | Neuroticism | about 41 % (twins, one study using a standard personality questionnaire) | about 8.3 % (the 2026 study; older, smaller studies gave 9 to 15 %) | Low to moderate |
 | Worry | not yet found | not yet found | Unknown: no figure for worry alone; common variants explain 8-12% across all neuroticism items, worry among them |
-| Mood instability | not yet found | about 9 % (UK Biobank) | Low |
+| Mood instability | about 31 % (twins and their brothers and sisters, three countries, on a scale of quick, strong shifts of mood; most likely between 27 and 35 %) | about 9 % (UK Biobank) | Low to moderate |
 | Wellbeing | about 36 % (twins and families, several studies pooled; most likely between 34 and 38 %) | 5 to 10 % (from genotyped unrelated people, as cited by Bartels 2015) | Low to moderate |
 | Extraversion | about 53 % (twins, one study using a standard personality questionnaire) | about 9.3 % (the 2026 study) | Moderate |
-| Loneliness | 37 to 55 % (twins, twin and family studies, as cited by Gao 2017) | 14 to 27 % (adults aged 50 and over) | Moderate |
+| Loneliness | 37 to 55 % (twins, twin and family studies, as cited by Gao 2017) | 4.2 to 8.1 % (two of the large studies behind this section, of up to 452,302 and 511,280 people; an early study of 10,760 people aged 50 and over gave 14 to 27 %, far less certain) | Moderate |
 | Conscientiousness | about 44 % (twins, one study using a standard personality questionnaire) | about 7.1 % (the 2026 study) | Low to moderate |
 | Openness | about 61 % (twins, one study using a standard personality questionnaire) | about 7.4 % (the 2026 study) | Moderate |
 | Agreeableness | about 41 % (twins, one study using a standard personality questionnaire) | about 4.8 % (the 2026 study) | Low to moderate |
 
-## What changed in 3.2.15
+## How common is it
+
+How many people feel lonely, so that a result means something. Each figure is for the people named beside it, and it may differ where you
+live. Do not multiply a percentage here by the effect of a DNA spot: the answer would be wrong. The other sections have no line, because
+a score on a questionnaire is something that everyone has.
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Loneliness | about 3 in 100 adults under 60 in northern Europe and 8 to 10 in eastern Europe; from age 60 about 5 and 21 | national surveys in Europe, one question on loneliness | PMID 35140066 |
+
+## What changed in 3.2.20
+
+- **Four results at spots on the X chromosome no longer count copies wrongly for men.** Two equal letters in a person's file mean two copies with two X chromosomes and one copy with
+  one X, as most men have. Earlier versions told everyone "two copies". The spots are
+  rs151765, rs5937809, rs5985963 and rs6633421.
+- No spot, figure or direction of a result changed.
+
+Versions 3.2.18 and 3.2.19 were test builds and were never released.
+
+## What changed in 3.2.18
+
+- **Mood instability now has a figure from twins,** about 31 %, where the table said "not yet found".
+- A new table says how common loneliness is.
+- The introduction of openness says that one of its spots comes from an earlier, small study.
+- No spot, result or figure of a spot changed.
+
+## What changed in 3.2.17
+
+- **Common spots explain less of loneliness than this page said:** 4.2 to 8.1 %, from the two large studies behind the section.
+  The earlier 14 to 27 % came from one small study.
+- Six spots now say that most people carry two copies of the version they count.
+- At 80 spots for mood, wellbeing, worry or loneliness, the texts say that the newest study did not measure those traits. Its silence
+  says nothing for or against them. At 12 more, the texts say that it links the spot to a personality trait.
+- Five spots give the newest study's real number of people for their trait: about 660,000 for extraversion and 612,000 for openness.
+- At rs6481128, the study details now say what an added group found.
+- No spot was added or removed, and no result changed its direction or size.
+
+## What changed in 3.2.16
 
 - **Fourteen results, 13 for neuroticism and one for worry, now say that one of their studies disagrees.** The table of Hill 2020 points the opposite way to the main
   study there, and it may name the two versions the other way round. Its lines no longer count as agreeing. The results keep the main
@@ -73,6 +110,8 @@ section holds rows of more than one trait, its row names each.
 - Four extraversion study lines say more carefully what the added groups showed.
 - The share of neuroticism that common spots explain comes from the 2026 study now, as for the other four traits.
 - No spot was added or removed.
+
+Version 3.2.15 was made by the registry itself when its file format changed. It has the same content as 3.2.14.
 
 ## What changed in 3.2.14
 
@@ -223,8 +262,7 @@ of the trait association and the evidence tier. Summing tiny, correlated, partly
 number would read as a personality score it is not. An aggregate, where a reader wants one, comes from a published,
 validated polygenic score (`pgs.csv`), computed by the consumer.
 
-The 24 variants still as 2.1.2 wrote them lose 2.1.2's hand-set weights too (72 genotype lines): no line of this
-module carries a weight.
+No line of this module carries a weight.
 
 ## Reading the rows
 
@@ -240,14 +278,13 @@ module carries a weight.
 
 ## Quotes, and what checked them
 
-Of 2,225 verbatim quotes, 2,180 are lines of a supplementary table (the anchor's 1,258; Nagel 2018's two papers
-719; Luciano 2018 172; Baselmans 2019 73), 2 are main-text sentences and 43 could not be located (`unchecked`).
-`curate check quotes` located each in the cached article or named supplement (`../quote_sources.csv`). The
-enricher's literature pass (strict, full text) reads main text only: it found the 2 main-text quotes and none of the
-supplement lines, which its `verification.json` records as 1,849 findings. That is the reach of the pass, not 1,849
-wrong quotes.
+Of the module's 2,297 study lines, 2,291 carry a verbatim quote and 6 have none: for five the
+paper could not be obtained, and for one its table, so they rest on the GWAS Catalog's record and say so. 2,273 of the quotes are lines of a supplementary table, and the others are in the article's main text.
+`curate check quotes` located them in the cached article or named supplement (`../quote_sources.csv`). The
+enricher's literature pass reads main text only, so it reports the supplement lines as not found. That is the reach of
+the pass, not a fault of the quotes.
 
-The anchor (Schwaba 2026) is licensed CC BY-NC-ND: its 1,258 quoted table lines are publisher text in this module,
+The anchor (Schwaba 2026) is licensed CC BY-NC-ND: its 1,257 quoted table lines are publisher text in this module,
 which declares CC-BY-4.0. The module owner keeps CC-BY-4.0 with these quotes (2026-12-13,
 https://github.com/longevity-genie/desk/issues/114, option 1); the anchor's own terms (CC BY-NC-ND) still apply to
 its text, and a commercial distribution has to answer for those lines.

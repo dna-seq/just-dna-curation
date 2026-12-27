@@ -28,7 +28,7 @@ genotypes:
   state: neutral
   phenotype: 'Good cholesterol: 0 C copies'
   conclusion: At this spot near the PCM1 gene you carry two copies of the T version. In a large study of blood fats (Graham
-    2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher HDL cholesterol,
+    2021, up to 1.55 million people of five ancestry groups), each copy of the C version went with higher HDL cholesterol,
     often called the "good" cholesterol (+0.0102 standard deviations per C copy). The C version was on about
     44 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
     spots count together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
@@ -37,7 +37,7 @@ genotypes:
   state: neutral
   phenotype: 'More good cholesterol: 1 C'
   conclusion: At this spot near the PCM1 gene you carry one copy of the C version and one of the T version. In a large
-    study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went
+    study of blood fats (Graham 2021, up to 1.55 million people of five ancestry groups), each copy of the C version went
     with higher HDL cholesterol, often called the "good" cholesterol (+0.0102 standard deviations per C copy).
     The C version was on about 44 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines
     and the many other spots count together. A routine blood test shows your actual level, and that number, not this result,
@@ -46,7 +46,7 @@ genotypes:
   state: neutral
   phenotype: 'More good cholesterol: 2 C'
   conclusion: At this spot near the PCM1 gene you carry two copies of the C version. In a large study of blood fats (Graham
-    2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher HDL cholesterol,
+    2021, up to 1.55 million people of five ancestry groups), each copy of the C version went with higher HDL cholesterol,
     often called the "good" cholesterol (+0.0102 standard deviations per C copy). The C version was on about
     44 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
     spots count together. A routine blood test shows your actual level, and that number, not this result, is what a doctor

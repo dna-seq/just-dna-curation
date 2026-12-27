@@ -1,4 +1,4 @@
-# Cholesterol and blood fats (version 3.0.12)
+# Cholesterol and blood fats (version 3.0.15)
 
 **Read first: the 21 lipoprotein(a) spots lie close together in one gene and share one signal. Never add their effects up.**
 
@@ -25,6 +25,36 @@ section holds rows of more than one trait, its row names each.
 | Lipoprotein(a), a fat particle you inherit | about 94 % (a study of women twins) | not yet found | High (genes overall; common spots not yet found) |
 | Rare strong changes to cholesterol and heart risk | bad cholesterol: about 66 % (Chinese adult twins); heart disease: 40 to 60 % (twins, deaths from heart disease) | heart disease: 30 to 36 % (a share of the underlying risk, in the Million Veteran Program) | Moderate |
 
+## How common is it
+
+How many people have the condition at all, so that "higher odds" means something. The figure is for the people named beside it, and it may
+differ where you live. Do not multiply a percentage here by the odds of a DNA spot: the answer would be wrong. The other sections have no
+line, because a level of fat in the blood is something everyone has.
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Rare strong changes to cholesterol and heart risk | about 1 in 300 carry inherited very high cholesterol, one of the conditions in this section | 42 studies of the general population | PMID 32468833 |
+
+## What changed in 3.0.15
+
+- **Two lipoprotein(a) results now name a step for relatives.** At rs10455872 and rs3798220, people with the version that raises lipoprotein(a) read that,
+  if a blood test shows a raised level, parents, brothers, sisters and children are worth testing too. The advice is the US National Lipid Association's.
+- **A new table says how common inherited very high cholesterol is.**
+- No spot, figure or direction of a result changed.
+
+## What changed in 3.0.14
+
+- **At nine more spots, people with the common version are no longer marked "Higher risk".** They are rs10886863, rs11845699,
+  rs12591142, rs1800978, rs285186, rs4739514, rs4883201, rs6493583 and rs750772. The version that raises the level is on at least
+  88 % of chromosomes in Europeans there. These spots now count the rarer version, which goes with a lower level.
+- **The line for turning a spot** is now 88 % of chromosomes in the study or in Europeans. Before, it looked at the study only.
+- The texts give the most people read at any one spot, 1.55 million, where they said 1.65 million.
+- Two texts near PCSK9 say what their study counted as heart disease: a heart attack, a death from heart disease, or an
+  operation on the heart's arteries.
+- No spot was added or removed. Where the counted version changed, the figure is the same size with the opposite sign.
+
+Version 3.0.13 was made by the registry itself when its file format changed. It has the same content as 3.0.12.
+
 ## What changed in 3.0.12
 
 - **At two more spots, people with the common version are no longer marked "Higher risk".** At rs328, near the LPL gene, and
@@ -42,8 +72,8 @@ section holds rows of more than one trait, its row names each.
   version that raises the level. Version 3.0.10 counted that version, so someone with one copy of it was marked at risk,
   although one copy means a lower level than most people have. These spots now count the rarer version. One copy reads, for
   example, "Less bad cholesterol: 1 T" and is marked as helpful, and two copies of the common version are neutral.
-- **Where the line is:** the raising version is on at least 88 % of chromosomes, so more than three people in four carry two
-  copies of it. Below that line a result still counts the raising version.
+- **Where the line is:** the raising version is on at least 88 % of chromosomes in the study, so more than three people in
+  four there carry two copies of it. Below that line a result still counts the raising version.
 - **Two lipoprotein(a) spots, rs4708871 and rs6919346, name the right letter as the rarer one.** Before, they had it the other way round.
 - **Two copies of T at rs7412, near the APOE gene, are neutral,** because this spot alone does not show the APOE type.
 - The section texts explain what a standard deviation is and what a mark means. Each study line gives the number of people read at

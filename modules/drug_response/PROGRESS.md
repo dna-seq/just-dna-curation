@@ -69,6 +69,46 @@ No overlap of any kind: CYP1A2, CYP2C9, CYP2D6, UGT1A1 (pharmgkb names UGT1A1 bu
 six CES1 ones above: a different gene and a different claim. So the clopidogrel–CYP2C19 rows repeat nothing in
 production, and each row's reason says so in those terms.
 
+## Acid blockers and the two antidepressants are rows (2026-12-27)
+
+For Anton's request for specific advice (655298484): 126 rows, the 21 CYP2C19 pairs for each of omeprazole,
+lansoprazole, pantoprazole, dexlansoprazole, citalopram and escitalopram, one clinical setting each (`any_use`,
+exported as the panel's `general`), since both guidelines give one recommendation per phenotype. The 90 pairs the
+panel holds are `kept`: its phenotypes and strengths match CPIC's Table 2 (2020, pmid-32770672) and Table 3a (2023,
+pmid-37032427) line for line. The 36 pairs with *38 are `added`, as clopidogrel's are. `release_drugs` names all
+seven drugs; the phenotypes' `says` lines now name the enzyme's work, which holds both for a drug it switches on and
+for one it breaks down. The two new sections need their heritability lines in the README, which is the module seat's
+(asked 2026-12-27); until then `curate export` refuses. A trial export with those two lines wrote 126 new lines.
+
+Corrected 2026-12-27 after the model-reviewer's reading (655418887): the first version of these rows cited each guideline's
+phenotype definitions table for the advice and the strength, because the script took the first table line starting with the
+phenotype's name. The dosing rows of Table 2 (q13 to q17 of pmid-32770672) and Table 3a (q10 to q14 of pmid-37032427) are now
+quoted and carry those claims; the definitions are cited by `phenotype_call` alone. Script `curator-scripts/drugs/fixq.py`.
+
+## Thiopurines, TPMT only (2026-12-27)
+
+45 rows, the 15 TPMT pairs for mercaptopurine, azathioprine and thioguanine, from CPIC's 2018 guideline
+(corpus/pmid-30447069.md, 26 quotes: Table 1's six phenotype assignments, the two dosing tables' names, and the
+eighteen dosing cells with their grades). The panel names no drug for TPMT or NUDT15, so every answer is `added` and
+written from the guideline. Script `curator-scripts/drugs/thio_notes.py` and `thio_rows.py`.
+
+**NUDT15's 18 rows are written and held back.** Releasing a thiopurine makes NUDT15 a used gene, and `check panel`
+then fails on the four seed pairs naming `*2`, which no authority defines any more (it became a sub-allele of `*3`;
+panel_additions/SOURCES.md). Rerun `thio_rows.py --write` once that is settled; the rows pass every other check.
+
+## DPYD, read 2026-12-27 and not written: the module has no variant table
+
+DPYD is answered per place in the gene, and `spec/` holds only the three panel tables, so `seed/` has nothing for a
+variant row to export against: the spec must gain `pharm_variants.csv` and the seed grow with `curate seed --add`,
+which is the module seat's (asked 2026-12-27). What our rows would add over production pharmgkb 1.0.3, which holds
+all three places for both fluorouracil and capecitabine at evidence level 1A from the same annotations, is the dose
+step alone: pharmgkb says "increased risk and increased severity of drug toxicity", CPIC's 2017 guideline (cached as
+pmid-29152729; no newer update exists, searched 2026-12-27) says half the starting dose for one changed copy and
+avoid the drug for two.
+
+Next by what each adds: DPYD (fluorouracil, capecitabine) and TPMT with NUDT15 (thiopurines), each first compared
+with pharmgkb 1.0.3's rows on the same drug and gene; then CYP2D6, CYP2C9 with VKORC1, CYP3A5.
+
 ## The format landed; the fifteen clopidogrel rows are written
 
 The blocker recorded here on 2026-12-20 is gone. The lead landed the diplotype row on main (1d5b5c8f, 7936acca):
@@ -107,3 +147,38 @@ run here. The rows are checked but not exported.
   so it is ready for whatever row shape lands.
 - 2026-12-20: the format gap found and filed to the lead — the rows cannot be written until the row format can key on
   an allele pair.
+
+## CYP2D6: the three opioids are rows (2026-12-27)
+
+Codeine, tramadol and hydrocodone, 63 rows over the panel's 21 pairs, from CPIC's 2021 opioid guideline
+(corpus/pmid-33387367.md, 27 quotes, full text). Every strength matches the panel's own line; the plan went to the
+model-reviewer first (655475007). Scripts `curator-scripts/drugs2d6/opioid_notes.py`, `opioid_rows.py`.
+
+- **The panel cannot count the gene's copies**, so no ordinary result is an all-clear: the codeine and tramadol
+  texts for a normal result say that extra working copies are not seen, and that the guideline tells such people to
+  avoid the drug. Every text names the limit.
+- **The `*41` version's activity value differs between this guideline's examples and CPIC's later tables**; for every
+  pair the panel reads the phenotype is the same under either (asserted in `opioid_rows.py`), so rows state no score.
+- `check rows` fails on the README alone until the module seat adds the heritability line for the section
+  "Codeine, tramadol and hydrocodone: how your body switches them on".
+
+Next for this gene, each from its own guideline, all fetched as full text: tamoxifen (pmid-29385237), paroxetine and
+venlafaxine (pmid-37032427, in the corpus), nortriptyline and desipramine (pmid-27997040), atomoxetine
+(pmid-30801677), metoprolol (pmid-38951961).
+
+## CYP2D6: tamoxifen, and the reviewer's wording for every CYP2D6 text (2026-12-27)
+
+- **Tamoxifen is 21 rows**, from CPIC's 2018 guideline (corpus/pmid-29385237.md, 14 quotes) and CPIC's database read the
+  same day (corpus/db-cpic-2026-12-27.md). Scripts `curator-scripts/drugs2d6/tam_notes.py`, `tam_rows.py`, `cpic_db.py`,
+  `common.py`.
+- **Four of the panel's tamoxifen lines carry the wrong grade, and four of its nortriptyline lines do too.** CPIC keys
+  these two drugs on the activity score, not on the phenotype's name: at a score of 1.0 (`*1/*4`, `*1/*6`, `*2/*4`,
+  `*2/*6`) the grade is optional in the paper's Table 2 and in CPIC's database, and the frozen seed says moderate. The
+  rows follow the guideline; the tier is A under either grade. The other eight CYP2D6 drugs of the panel were compared
+  line by line with CPIC's database and agree. Told to the lead and the module seat for the upstream drafter.
+- **The model-reviewer's wording (655476269) is in all 84 CYP2D6 rows**: the text says what the markers match or fit,
+  then that the test cannot count copies or see all rearranged versions and needs confirming, before any dose language;
+  a pair of two identical versions is read conditionally; no text says that a missing copy means less enzyme. An
+  ordinary result's headline says "copies not counted".
+- `check rows` fails on the README alone until the module seat adds the heritability line for "Tamoxifen: how well your
+  body switches it on".

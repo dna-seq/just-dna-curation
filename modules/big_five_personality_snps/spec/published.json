@@ -217,5 +217,89 @@
     "content_signature": "sha256:9be7cc0722137fb5a07c5c7396675f0022b06ae2bfa0e7e303ee0cf35b8330e0",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-25T21:48:56+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/big_five_personality_snps@3.2.16",
+    "namespace": "test-just-dna-curation",
+    "name": "big_five_personality_snps",
+    "version": "3.2.16",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:2d5e5483e90d4aa046ab3721cb8750a3215b7cd69ae567a8c149d8a5217ba924",
+    "content_signature": "sha256:4e5b8539aeb046224cc30cf9497c7dd358e7f85a86a101f251d9e6d673436695",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-26T03:08:10+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/big_five_personality_snps@3.2.17",
+    "namespace": "test-just-dna-curation",
+    "name": "big_five_personality_snps",
+    "version": "3.2.17",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:3e42c1b4b400207a07b462736affe990bbabd62c786f7a49bf51e8d49f5ce17b",
+    "content_signature": "sha256:c0cf8da8c44c1b6fcfc5cf351541a3013b936267aad05c990fd190dd8c5a0112",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-26T12:19:16+00:00"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/big_five_personality_snps@3.2.17",
+    "namespace": "just-dna-seq",
+    "name": "big_five_personality_snps",
+    "version": "3.2.17",
+    "owner": "just-dna-seq",
+    "artifact_digest": "sha256:3e42c1b4b400207a07b462736affe990bbabd62c786f7a49bf51e8d49f5ce17b",
+    "content_signature": "sha256:c0cf8da8c44c1b6fcfc5cf351541a3013b936267aad05c990fd190dd8c5a0112",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-26T13:35:45+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/big_five_personality_snps@3.2.18",
+    "namespace": "test-just-dna-curation",
+    "name": "big_five_personality_snps",
+    "version": "3.2.18",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:3e42c1b4b400207a07b462736affe990bbabd62c786f7a49bf51e8d49f5ce17b",
+    "content_signature": "sha256:c0cf8da8c44c1b6fcfc5cf351541a3013b936267aad05c990fd190dd8c5a0112",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-26T14:56:51+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/big_five_personality_snps@3.2.19",
+    "namespace": "test-just-dna-curation",
+    "name": "big_five_personality_snps",
+    "version": "3.2.19",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:d1373d67763c5b98e2142ede3cb63d5476ad0c5cc6b0ac238164f7e45bbced6c",
+    "content_signature": "sha256:b32d78b4cdca2346876bf66363e271ee620da55761a74b08bed21e6b3ace2c15",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-26T21:56:21+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/big_five_personality_snps@3.2.20",
+    "namespace": "test-just-dna-curation",
+    "name": "big_five_personality_snps",
+    "version": "3.2.20",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:59436ec9520500b8f1f04881cb08a210e8ce92576c7ec290ef6865f693a89139",
+    "content_signature": "sha256:deecd5c0bf07e076b4f1e583c0fb066507d6a7b89379df514746b0aea7f1963e",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-27T03:38:11+00:00"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/big_five_personality_snps@3.2.20",
+    "namespace": "just-dna-seq",
+    "name": "big_five_personality_snps",
+    "version": "3.2.20",
+    "owner": "just-dna-seq",
+    "artifact_digest": "sha256:59436ec9520500b8f1f04881cb08a210e8ce92576c7ec290ef6865f693a89139",
+    "content_signature": "sha256:deecd5c0bf07e076b4f1e583c0fb066507d6a7b89379df514746b0aea7f1963e",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-27T04:55:30+00:00"
   }
 ]

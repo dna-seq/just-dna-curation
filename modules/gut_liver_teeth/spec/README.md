@@ -1,4 +1,4 @@
-# Gut, liver and teeth (version 0.3.9)
+# Gut, liver and teeth (version 0.3.14)
 
 This module reads places in your DNA linked to fifteen traits of the gut, the gullet, the liver and the teeth: common
 complaints such as haemorrhoids and gallstones, measures such as liver fat, and a few conditions a doctor treats.
@@ -48,15 +48,15 @@ Each entry says what the trait is, what the study measured, and the main limit. 
   used UK Biobank and groups in Finland, Estonia and Denmark. A doctor assesses a hernia.
 - **Stool frequency:** how many times a day a person opens their bowels, as they reported it themselves. Each spot shifts this
   by a tiny fraction; diet, fluids and medicines matter far more.
-- **Irritable bowel syndrome (IBS):** a long-lasting bowel complaint, belly pain with diarrhoea, constipation or both, with no
+- **Irritable bowel syndrome:** IBS for short, a long-lasting bowel complaint, belly pain with diarrhoea, constipation or both, with no
   visible damage. The study compared 53,400 people with IBS, by symptom questionnaire, their own report of a diagnosis or
   health records, with 433,201 without.
-  Its causes are not well understood, and genes explain little of it.
+  Its causes are not well understood, and twin studies disagree on how much genes matter.
 
 **Gullet**
 
 - **Barrett's oesophagus or gullet cancer:** in Barrett's oesophagus the lining of the lower gullet changes after years of acid reflux. The study took
-  11,208 people with it together with 5,582 people who had gullet cancer, and compared them with 32,476 people who had neither. So every figure here is for having either
+  11,208 people with it together with 5,582 people who had one type of gullet cancer (adenocarcinoma), and compared them with 32,476 people who had neither. So every figure here is for having either
   condition, never for one of them alone. Barrett's oesophagus slightly raises the chance of gullet cancer, so doctors may
   watch it with repeat camera tests.
 - **Eosinophilic oesophagitis:** an allergic inflammation of the gullet that makes swallowing hard, often in children and
@@ -97,7 +97,7 @@ Each entry says what the trait is, what the study measured, and the main limit. 
   besides decay, such as gum disease and injury, so these spots are lower confidence and shown apart.
 - **Tooth development in children:** how far a child's teeth have formed for their age, scored on a dental X-ray in 2,793
   children aged about 10 in Rotterdam. It was measured in children only and says nothing about adult teeth. The one spot
-  was not confirmed on its own in a second group of children, only through baby-tooth counts (next entry).
+  was not confirmed on its own in a second group of children, only through baby-tooth counts.
 - **Tooth development with baby-tooth counts, lower confidence:** spots that passed the genome-wide bar only when the
   X-ray study was combined with counts of how many teeth infants had (in two other studies), so they are shown apart.
 
@@ -107,7 +107,7 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 - **PNPLA3 rs2294915, alcohol-related cirrhosis:** 2.07 times the odds per copy, in heavy drinkers.
 - **RHOG rs147702004, eosinophilic oesophagitis:** 1.95 times the odds per copy, in one study not yet confirmed elsewhere.
 - **HFE rs1800562 (C282Y), liver iron:** 0.41 standard deviations more liver iron per copy. Two copies are the commonest
-  cause of hereditary iron overload; a blood test of iron and ferritin checks it.
+  cause of hereditary iron overload; two blood tests, ferritin and transferrin saturation, check it.
 - **UGT1A1 rs6742078, blood bilirubin:** one copy of T goes with about 27 % more bilirubin, two copies with about 61 % more,
   in 9,464 people. The marker often travels with a change linked to Gilbert's syndrome, but cannot confirm or rule it out.
 - **TM6SF2 and PNPLA3, fatty liver:** 0.28 and 0.20 standard deviations more liver fat per copy.
@@ -115,6 +115,25 @@ Each entry says what the trait is, what the study measured, and the main limit. 
   Every other spot changes them by at most 1.6 times per copy, most by under 1.2 times.
 
 No result here is added up with another. The one polygenic score, for gallstones, is a published one and stands apart.
+
+## How common is it
+
+How many people have or get each condition, so that "higher odds" means something. Each figure is for the people named beside it, and it may
+differ where you live. "Have it now" and "get it in their lifetime" are different questions. Do not multiply a percentage here by the odds of a
+DNA spot: the answer would be wrong. A section with no line has no figure we could use, or measures something that everyone has.
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Haemorrhoids | about 1 in 4 have had them | 150 studies worldwide; clinic patients and pregnant women are among them, so probably fewer in people at large | PMID 41450176 |
+| Diverticular disease | over 5 in 100 are in hospital with an inflamed pouch once in their lifetime | New Zealand, aged 30 and over; many more have pouches without knowing | PMID 31396759 |
+| Fatty liver | about 30 in 100 adults have it now; 37 in 100 men and 26 in 100 women over all ages | worldwide, not caused by alcohol | PMID 39094335 |
+| Gallstones | 8 in 100 women and 5 in 100 men have them now; at 60, 25 and 15 have or had them | worldwide; at 60, 556 people in Stockholm | PMID 38382725, PMID 8578175 |
+| Irritable bowel syndrome | 12 in 100 women and 9 in 100 men by one definition; 4 in 100 overall by a stricter, newer one | adults, more than 30 countries | PMID 32702295 |
+| Inguinal hernia | 27 to 43 in 100 men and 3 to 6 in 100 women have an operation for it in their lifetime | Oxford, England, 1976 to 1986, and one county in Minnesota, 1989 to 2008 | PMID 8921464, PMID 23388353 |
+| Primary biliary cholangitis | about 2 in 10,000 | 25 countries | PMID 40398833 |
+| Barrett's oesophagus or gullet cancer | about 1 in 100 without risk signs and 6 in 100 over 50 have Barrett's | worldwide, seen through a camera; the cancer is not counted here | PMID 31152737 |
+| Tooth decay | about 28 in 100 have untreated decay in their adult teeth now | worldwide, 2021, all ages | PMID 40024264 |
+| Eosinophilic oesophagitis | about 4 in 10,000 | 15 countries; found more often in recent years | PMID 37331411 |
 
 ## How heritable is it
 
@@ -129,7 +148,7 @@ section holds rows of more than one trait, its row names each.
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
 | Liver fat estimated from blood tests, lower confidence | not yet found | not yet found | Unknown: no figure for liver fat estimated from blood tests; the twin figure is for liver fat measured by MRI |
-| Haemorrhoids | not yet found | about 5 % | Low |
+| Haemorrhoids | 56 to 61 % (2,060 pairs of women twins in the United Kingdom) | about 5 % | Moderate to high overall: common spots together explain about 5 % of the differences |
 | Gallstones | about 29 % (symptomatic gallstones, one family study) | not yet found | Low to moderate (genes overall; common spots not yet found) |
 | Inguinal hernia | not yet found | about 12 % (a share of the underlying risk; the paper's other two methods give lower values) | Low to moderate |
 | Diverticular disease | 36 to 46 % (family studies, from brothers and sisters; the best single figure is about 41 %) | about 11 % (European) | Low to moderate |
@@ -139,23 +158,54 @@ section holds rows of more than one trait, its row names each.
 | Fatty liver | about 52 % (twins, liver fat measured by MRI; the true figure could be from 31 to 73 %) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Barrett's oesophagus or gullet cancer | not yet found | Barrett's oesophagus: about 17 % (a share of the underlying risk, if 1.6 % of people get it in their lifetime). Gullet cancer: about 12 % | Low to moderate |
 | Liver iron | not yet found | about 7 % | Low |
-| Eosinophilic oesophagitis | not yet found | about 19 % | Low to moderate |
+| Eosinophilic oesophagitis | 14.5 % (63 affected twins and triplets) | about 19 % | Low: what the family shared explained 81 % in that small study, far more than genes |
 | Tooth decay | 49.1 % to 62.7 % (up to 41,678 Swedish twins aged 7 to 97, their decay read from dental records) | not yet found for decay alone, and the same twin study says the known spots account for under 2 % of it | High overall, and common spots see very little of it |
 | Irritable bowel syndrome | 0 to 57 % (twins, twin studies disagree widely) | about 6 % | Uncertain: studies disagree |
 | Alcohol-related cirrhosis | 50 % (15,924 twin pairs followed into their seventies; most of what is inherited is the liability to alcoholism itself rather than to the liver damage) | not yet found | Moderate |
 | Blood bilirubin | about 49 % (family studies, Framingham families; much of it sits at the UGT1A1 gene) | not yet found | Moderate (genes overall; common spots not yet found) |
-| Tooth development with baby-tooth counts, lower confidence | not yet found | about 25 % (number of baby teeth in infancy, the lower-confidence measure; none published for development seen on X-rays) | Low to moderate |
-| Tooth development in children | not yet found | not yet found | Unknown: no figure for tooth development seen on X-rays; the published ones are for when baby teeth come through and how many there are |
+| Tooth development with baby-tooth counts, lower confidence | not yet found | about 25 % (number of baby teeth in infancy, the lower-confidence measure; for development seen on X-rays a small twin study gives about 43 %) | Low to moderate |
+| Tooth development in children | about 43 % (58 pairs of twins, teeth read from X-rays; what the twins shared at home explained about half; one small study from 1997, read from its abstract) | not yet found | Uncertain: one small twin study |
 
 Where a share from common DNA spots is known, it is low: most of the differences between people come from something
-other than these spots. The family and twin figures are higher because they count all inherited influences. Bilirubin is
+other than these spots. Most family and twin figures are higher because they count all inherited influences. For eosinophilic oesophagitis the twin figure is lower: it comes from only 63 twins and triplets. Bilirubin is
 the exception: much of its inherited part sits at the one gene this module reads.
 
-## What changed in 0.3.9
+## What changed in 0.3.14
+
+- **One statement was out of date and is corrected.** At rs1799945 (H63D), earlier versions said that this HFE version helps to cause inherited iron overload.
+  The European liver guideline of 2022 no longer counts it as a cause on its own.
+- **Four results now say what a guideline says about them:**
+  - rs1800562 (C282Y), two copies: which two blood tests diagnose iron overload, that early treatment prevents harm, and that relatives can be tested.
+  - rs28929474 (the Z version of alpha-1 antitrypsin): what one copy and two copies mean, and that relatives can be offered a test once a test confirms the version.
+  - rs6742078 (UGT1A1): a proper gene test should be offered before the cancer medicine irinotecan, and this marker cannot take its place.
+  - rs738408 (PNPLA3): the European guideline does not yet use this gene to decide anyone's care.
+- **Six hernia results at spots on the X chromosome no longer count copies wrongly for men.** Two equal letters in a person's file mean two copies with two X chromosomes and one copy with
+  one X, as most men have. Earlier versions told everyone "two copies". The spots are
+  rs35318931, rs56976399, rs5905042, rs5934505, rs6608476 and rs7890102.
+- No spot, figure or direction of a result changed.
+
+Version 0.3.13 was a test build and was never released.
+
+## What changed in 0.3.12
+
+- **Haemorrhoids and eosinophilic oesophagitis now have a figure from twins or families,** where the table said "not yet found".
+- **A new table says how common each condition is,** with the people each figure comes from.
+- No spot, figure or direction of a result changed.
+
+## What changed in 0.3.11
+
+- **Repeat tests are told more fully.** Seven gallstone spots say what a separate Finnish group found. Four spots for stool
+  frequency say what a later study of 100,640 East Asian people showed. Forty-two hernia spots say how the four follow-up groups pointed.
+- **Tooth development seen on X-rays has a figure from twins,** about 43 %, from one small study.
+- No spot, figure or direction of a result changed.
+
+## What changed in 0.3.10
 
 - **The Barrett's section says that it covers two conditions.** Its study counted people with Barrett's oesophagus and people with gullet
   cancer together, so the section and its headlines now say "either condition". Earlier headlines named only Barrett's.
 - No figure or direction changed.
+
+Version 0.3.9 was made by the registry itself when its file format changed. It has the same content as 0.3.8.
 
 ## What changed in 0.3.8
 

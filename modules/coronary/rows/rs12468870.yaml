@@ -1,0 +1,124 @@
+rsid: rs12468870
+gene: AAK1
+group: anchor_lead
+verdict: added
+verdict_reason: >-
+  Not in the seed, which left out insertions, deletions and mirror-letter pairs of the anchor's leads (scout,
+  2026-12-14). Supplementary Table 17 gives C (frequency 0.6052) a combined beta of -0.0277 with Biobank Japan, P
+  5.114e-10; the primary analysis alone gives P 4.183e-06, not genome-wide (pmid-36474045#q76). The effect is
+  written for the less common G, with the odds ratio inverted. C and G are mirror letters; the 1000 Genomes
+  Europeans give C 0.6153, G 0.3847 (db-ensembl-116#q342), outside the 0.4 to 0.6 where the strand is in doubt,
+  and on the study's side of it. Tier A as for rs11721038: Tcheandjieu 2022, which adds the Million Veteran
+  Program to the anchor's consortia, leads the same signal with rs4346430 A (frequency 0.4103, beta 0.0217, P
+  1.687e-8) (pmid-35915156#q15); r2 0.99 in 1000 Genomes Europeans (db-ensembl-116#q333), and the two rarer
+  versions pair by frequency and point the same way. It shares cohorts with the anchor, and the veterans' own
+  result is not printed.
+tier:
+  value: A
+  cites:
+  - pmid-36474045#q76
+  - pmid-35915156#q15
+  - db-ensembl-116#q333
+effect:
+  effect_allele: G
+  effect_size: 1.028109258527833
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  oriented_from: C
+  direction: risk
+  weight_scale: log_odds
+  cites:
+  - pmid-36474045#q76
+  - pmid-36474045#q1
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Coronary disease: 0 G copies'
+  conclusion: >-
+    Well established, small effect (research grade): You carry two copies of the C version, the more common one,
+    at this spot near the AAK1 gene, which this module takes as the baseline chance of coronary artery disease
+    (narrowing of the heart's own arteries, which can cause chest pain or a heart attack). About 63 in 100 people
+    in the study population are estimated to carry the other version, which raises that chance. The link comes
+    from a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045), and reached genome-wide
+    significance only once a Japanese sample was added. Another study of 2022 (Tcheandjieu et al., PMID 35915156),
+    which pooled US veterans with some of the same cohorts, found the same signal at genome-wide significance,
+    through a nearby variant inherited together with this one. Blood pressure, cholesterol, smoking, diabetes and
+    family history matter far more. This is not a diagnosis.
+- genotype: C/G
+  state: risk
+  phenotype: 'Higher odds: 1 G (1.028× odds/copy)'
+  conclusion: >-
+    Well established, small effect (research grade): You carry one copy of the G version, the less common one, at
+    a spot near the AAK1 gene. It is linked to a higher chance of coronary artery disease (narrowing of the
+    heart's own arteries, which can cause chest pain or a heart attack). In the study, each copy of G went with
+    1.028 times the odds. About 48 in 100 people in the study population are estimated to carry one copy, from how
+    common the version is. The link reached genome-wide significance in a study of over a million people (Aragam
+    et al. 2022, PMID 36474045) only once a Japanese sample was added; in the main, mostly European analysis it
+    fell short. Which gene the spot acts through is not known for certain. Another study of 2022 (Tcheandjieu et
+    al., PMID 35915156), which pooled US veterans with some of the same cohorts, found the same signal at
+    genome-wide significance, through a nearby variant inherited together with this one. Blood pressure,
+    cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
+- genotype: G/G
+  state: risk
+  phenotype: 'Higher odds: 2 G (1.028× odds/copy)'
+  conclusion: >-
+    Well established, small effect (research grade): You carry two copies of the G version, the less common one,
+    at a spot near the AAK1 gene. It is linked to a higher chance of coronary artery disease (narrowing of the
+    heart's own arteries, which can cause chest pain or a heart attack). In the study, each copy of G went with
+    1.028 times the odds. About 16 in 100 people in the study population are estimated to carry two copies, from
+    how common the version is. The link reached genome-wide significance in a study of over a million people
+    (Aragam et al. 2022, PMID 36474045) only once a Japanese sample was added; in the main, mostly European
+    analysis it fell short. Which gene the spot acts through is not known for certain. Another study of 2022
+    (Tcheandjieu et al., PMID 35915156), which pooled US veterans with some of the same cohorts, found the same
+    signal at genome-wide significance, through a nearby variant inherited together with this one. Blood pressure,
+    cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
+flags: []
+studies:
+- note: pmid-36474045
+  quote: q76
+  role: anchor
+  population: >-
+    The main study, mostly of European ancestry, combined with Biobank Japan
+  ancestry:
+  - EUR
+  - EAS
+  p_value: '5.114e-10'
+  p_value_num: 5.114e-10
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.9726592691441344
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 17, primary meta-analysis with Biobank Japan (fixed effect), OR as exp(beta); the primary analysis alone P 4.183e-06, not genome-wide"
+  statistical_test: >-
+    The main analysis, pooling the contributing studies with a Japanese biobank
+  curator: claude-opus-5-6
+- note: pmid-35915156
+  quote: q15
+  role: replication
+  population: >-
+    Million Veteran Program (white, Black, Hispanic) with UK Biobank, CARDIoGRAMplusC4D and Biobank Japan
+  ancestry:
+  - EUR
+  - AFR
+  - AMR
+  - EAS
+  independent_of_anchor: true
+  proxy_rsid: rs4346430
+  p_value: '1.687e-08'
+  p_value_num: 1.687e-08
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.0217
+  effect_measure: beta
+  effect_unit: >-
+    natural logarithm of the odds ratio, per copy of the effect allele
+  study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 3, multi-population meta-analysis, beta as printed (log odds)"
+  statistical_test: >-
+    Groups of several ancestries pooled; the figure is for the nearby spot rs4346430, which travels with this one
+  curator: claude-opus-5-6

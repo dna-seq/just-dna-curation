@@ -2,6 +2,105 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-27, 13:15 CET)
+
+- **CYP2D6 stands at 84 rows: three opioids and tamoxifen** (e0a316d06), all with the model-reviewer's wording (655476269):
+  markers first, then the copy-count limit and the need to confirm, then the guideline; identical pairs read conditionally;
+  no "missing copy means less enzyme". Shared text lives in `curator-scripts/drugs2d6/common.py` (`alleles`, `CONFIRM`,
+  `counts`, `row`, `study`): use it for every later CYP2D6 drug. Recheck asked of the reviewer in the post after 655476269.
+- **CPIC keys tamoxifen and the tricyclics on the activity score, the seed on the phenotype's name**: at 1.0 the grade is
+  optional, the seed says moderate for tamoxifen and nortriptyline (four pairs each). `corpus/db-cpic-2026-12-27.md` holds
+  the database lines, `drugs2d6/db_q.json` their quote numbers (nortriptyline and desipramine included already). Told to the
+  lead and module seat. **Before each next drug, compare the seed with CPIC's database by score** (the audit loop is in this
+  session's history: `api.cpicpgx.org/v1/recommendation_view?drugname=eq.<drug>`); atomoxetine has two populations.
+- **A `db-` note is cited from a tier or a phenotype call, never as a study**; a headline holds six words and no colon.
+- **Next:** nortriptyline and desipramine (pmid-27997040, fetched), paroxetine and venlafaxine (pmid-37032427), atomoxetine,
+  metoprolol; README heritability line for tamoxifen is the module seat's.
+
+## State (2026-12-27, 10:45 CET)
+
+- **CYP2D6 has begun: codeine, tramadol and hydrocodone are rows** (d26333f80), 63 over the panel's 21 pairs, from CPIC's 2021
+  opioid guideline (pmid-33387367, 27 quotes). Scripts `curator-scripts/drugs2d6/opioid_notes.py`, `opioid_rows.py` (the pattern
+  for the next drugs: note script writes `opioid_q.json`, rows script asserts the seed's strength against the guideline's).
+  Plan sent to the model-reviewer first (655475007), rows announced in 655475926 with one open point for it: whether the
+  headline of an ordinary codeine or tramadol result should carry the copy-number limit too (21 rows). `check rows` fails on
+  the README's heritability line alone, the module seat's.
+- **The panel cannot count the gene's copies** (no missing copy, no extra copies), so no ordinary result is an all-clear; every
+  later CYP2D6 drug carries the same limit, worded for what extra copies do to that drug.
+- **`*41` counts 0.5 in the 2021 guideline's examples and 0.25 in the 2023 and 2024 ones**; phenotypes of the panel's 21 pairs
+  are the same under either. State no score in a text.
+- **A headline holds no colon** unless quoted: YAML reads it as a mapping.
+- **Cohort first look, not posted as a result:** at rs3892097 and rs1065852 five of seven genomes carry a `*4`, two sons look
+  homozygous (read balance 0.87 and 0.82, so reads of the look-alike gene may be mixed in); Anton's file lists neither spot.
+  Say it only with the report's own call beside it.
+- **Next for CYP2D6, all fetched as full text:** tamoxifen (pmid-29385237), paroxetine and venlafaxine (pmid-37032427, already a
+  note), nortriptyline and desipramine (pmid-27997040), atomoxetine (pmid-30801677, two contexts: adults and children),
+  metoprolol (pmid-38951961). Then CYP2C9 with VKORC1 for warfarin.
+
+## State (2026-12-27, 08:30 CET, before a reset)
+
+**Nothing of mine is half done.** Working tree clean but for `ids.txt` and other seats' files; everything below is pushed.
+
+- **Thiopurines for TPMT are in, with the NUDT15 warning the module seat asked for** (115b66633, 34c370eda): all 45 texts say
+  that NUDT15 sets the same doses and is not read here, so an ordinary TPMT result is no all-clear. Each cites the guideline's
+  NUDT15 cell. The README's fourth heritability line is the module seat's, sent in 655426969.
+- **Two things wait on others, both asked with the fork named:** NUDT15's 18 written rows wait on the lead (655426959) — releasing
+  a thiopurine makes `check panel` fail on four seed pairs naming `*2`, a name CPIC retired; rerun `thio_rows.py --write` once
+  settled. DPYD waits on the module seat (655430040) — the spec holds no variant table, so there is nothing to export against;
+  what our rows would add over production pharmgkb 1.0.3 is the dose step alone (it holds all three places for both drugs, with
+  no advice). No newer CPIC DPYD guideline than 2017 exists (PubMed, 2026-12-27); it is cached as pmid-29152729.
+- **The scout's table is finished** (16630615f): APOE before lecanemab in cognitive_intelligence, the MYOC eye examination with
+  its one-in-four and seven-in-ten figures in eyes_ears, the MITF skin checks in skin_looks. Nothing of that table is left.
+- **Anton's cohort answer for the thiopurines is posted** (655429975): his own file carries one changed copy of TPMT (both
+  `*3A` sites heterozygous, depth 24 and 33, PASS), which the guideline counts as an intermediate metabolizer — a reduced
+  starting dose if he is ever prescribed azathioprine and the rest. The other six genomes show no change there. Said with the
+  phase caveat and the NUDT15 gap. Extraction: `$S/act/gt_*.tsv` against `seed/haplotypes.csv`.
+- **Next, in order:** the acid-blocker and thiopurine work closes Anton's request except "Worth acting on" at the top of the
+  report (report-ui-builder's). Then CYP2D6 (codeine, tamoxifen, antidepressants) and CYP2C9 with VKORC1 (warfarin) in
+  drug_response, both diplotype panels like CYP2C19, each compared with pharmgkb first; and the older items of this file.
+
+## State (2026-12-27, 07:30 CET)
+
+- **Coronary's two uncertain X spots carry the reviewer's own wording** (df162104d, asked in 655423777): not crossing an unusually
+  strict threshold is not evidence that the groups agreed. The threshold and the figure mismatch stay in the row's methods note.
+- **The thiopurines are rows for TPMT** (115b66633): 45 over its 15 pairs, from CPIC's 2018 guideline (pmid-30447069, 26 quotes).
+  Scripts `curator-scripts/drugs/thio_notes.py`, `thio_rows.py`; the README's fourth heritability line is asked of the module seat.
+- **NUDT15's 18 thiopurine rows are written and held back, and the lead has the fork** (655426959): releasing a thiopurine makes
+  NUDT15 a used gene and `check panel` fails on the four seed pairs naming `*2`, a name CPIC turned into a sub-allele of `*3` and
+  PharmVar does not carry. Rerun `thio_rows.py --write` once it is settled. Default while waiting: TPMT alone is released.
+- **Next:** DPYD for fluorouracil and capecitabine. Its panel carries variant rows rather than pairs, and production pharmgkb 1.0.3
+  holds DPYD rows for both drugs, so each candidate is compared on drug, context and claim before any row (PROGRESS says how).
+  The 2017 guideline is cached as pmid-29152729; check for a newer CPIC update before reading it.
+
+## State (2026-12-27, 06:15 CET)
+
+- **The reviewer caught a real citation fault in the six new drugs and it is fixed** (1851f35c7): the rows cited each guideline's
+  phenotype **definitions** table for the advice and its grade, because `rows.py` took the first table line starting with the
+  phenotype's name. The dosing rows of Table 2 and Table 3a are now quoted (q13 to q17 of pmid-32770672, q10 to q14 of
+  pmid-37032427) and carry those claims; the definitions stay on `phenotype_call`. Script `curator-scripts/drugs/fixq.py`.
+  **A second reading of a note on the same day needs the plain heading** `## Reading <date>, <depth>, <module>`: anything in
+  brackets makes `check rows` and `check quotes` call every citing row malformed.
+- **Clopidogrel's 21 rows lost their `response` field** (677ba6e50), so the comparison table shows the plain headline, as the new
+  drugs' do. That changes the artifact: the reviewer wants a focused recheck on the next build (told in 655421591).
+- **Two coronary X spots say their size is less certain** (f0f3ad382). The module seat read the heterogeneity column as the groups
+  disagreeing; the supplement sets the threshold at 0.0007 (0.05 over 67 spots) and says no lead spot showed heterogeneity, so
+  rs5929743 (0.0017) and rs5975828 (0.0131) do not. What is real is that the printed uncertainty does not fit the printed
+  probability, and both texts now say so.
+
+## State (2026-12-27, 05:30 CET)
+
+- **The module seat's last corrections are all in (655401852), seven commits, one per module**: Clots c1a387eef (X texts,
+  no ancestry on the contraception guidance, rs3002416 for C about 1.08, injection "usually not recommended"), Gut eb20a6ff9,
+  Big Five fdb3924be, Eyes and ears 48ab1685d, Coronary ba2789bbd, Bones b84753a30, Sleep 356f9412f. An X spot with two equal
+  letters now says "your file shows T and T" and then what that means with two X chromosomes or one; nothing after counts two
+  copies. Script `curator-scripts/drugs/xfix.py`. Heterozygous X texts keep the older sentence for men.
+- **drug_response: six more drugs are rows** (b32075f5e): four acid blockers and citalopram/escitalopram, 126 rows over all 21
+  CYP2C19 pairs (scripts `curator-scripts/drugs/notes.py`, `rows.py`). **Export refuses until the module seat adds two
+  heritability lines to the README** (sent 655403952). Cohort count told to Anton (655404088): 1 of 7 two non-working copies,
+  4 one, 2 one faster copy; the cohort files lack rs28399504 and rs3758581, so it is a first look.
+- **Next for Anton's request:** DPYD (fluorouracil, capecitabine) and TPMT with NUDT15 (thiopurines), each compared first with
+  pharmgkb 1.0.3's rows on the same drug and gene; then the scout's open items (APOE before lecanemab, MYOC relatives, MITF E318K).
+
 ## State (2026-12-26, 03:30 CET)
 
 - **Nothing of mine is half done; the five items open at 01:40 are written, pushed and answered.** Bones, joints and pain's hold
@@ -19,6 +118,71 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - **Gout (Major 2024, PMID 39406924) is not readable yet, and that is unknown, not closed** (still so at 03:40 CET, 26 Dec): Europe PMC holds the
   abstract alone and no PMC copy; nature.com and its static host answered 503 to every request, a file known to exist
   included. Retry both, then the browser step, before anyone is asked.
+- **Twin figures: 13 sections of six modules have one** (2026-12-26, `holds1226/twins.py`, `twins_docs.py`; tables in each PROGRESS.md, `check rows` fails
+  on the README until the module seat follows). Left out on purpose as "near" only: liver iron, tooth loss, walking speed, a listening test, hand preference,
+  mood shifts, reflux. **The candidates table in the module notes missed a printed share** (stroke, PMID 11872902): read the abstract, not the table.
+- Big Five: mood instability's twin figure is in (`holds1226/mood.py`), wellbeing had both already, and no twin study of worry was found.
+- **An odds ratio of a letter's frequency is not a figure per copy** (ACTN3, 2026-12-26): in a pooled study of one gene, read the figures by genotype and
+  look for an additive model before writing "per copy". `holds1226/allelic.py` and `allelic2.py` list per-copy figures that stand on no genome-wide scan.
+- **Two roadmap items are done on this seat's side, told to the lead 2026-12-26:** statins' note on disagreeing units (real, one spot, in its
+  PROGRESS) and the 31 open positions (all written; CYP2C19's are in production in drug_response 0.1.3, SLCO1B1 `*45` and CYP2C9 `*36` in
+  statin_response 0.3.7; CYP2D6's and CYP2B6's wait in `panel_additions/` for those genes' release).
+- **FIRST: specific recommendations (Anton, 2026-12-26, message 655298484):** "Can you review all or modules in terms of actionable other then generic:
+  leave healthy, exercise, eat healthy, do regular medical checks? I want you to review all reports for more specific recommendations and also check how
+  those actionable are seen in our regular cohort". First answer posted there the same day; scripts and the list in `curator-scripts/actionable/`
+  (`coh.py` counts carriers in the seven genomes; a place a file does not list is read as the reference). Order: (1) the scout's guideline table arrives,
+  then the steps for HFE, LPA in coronary, APOB rs5742904, lactase, PNPLA3 (held through rs2294915) and SERPINA1 Z, each cited, none invented; the
+  scout also lists where a guideline says to change nothing; (2) the drug_response panels, DPYD and TPMT first; (3) "Worth acting on" at the top of the
+  report, asked of report-ui-builder: it says which field it reads.
+  **State 2026-12-26 evening:** step (1) done for twelve results in 127679cd7 and e60306056 (scripts `curator-scripts/actionable/batch1.py`,
+  `batch2.py`, `batch1_lib.py`), told to Anton (655337551) and the module seat. Left on purpose: statin milligrams (the module's rule),
+  MC1R (no guideline). Still open from the scout's table: APOE before lecanemab, MYOC relatives, MITF E318K, ABCG2 and allopurinol
+  (research only). Next is (2): CYP2C19 for acid blockers and citalopram from the panels we hold, then DPYD and TPMT. The format's
+  `actionability` field exists on a variant row and nothing writes or reads it yet (module seat, 655300367).
+  **2026-12-27 night:** the module seat's waiting rows are all in: 6c2f5b06f (X texts, eyes frequencies, coronary rs527052 dropped,
+  SERPINA1 one copy), 0e3462f91 (X headlines "A/A", gut and bones X rows), 8321a0853 (coronary's eight X spots as rows,
+  `curator-scripts/actionable/xcoronary.py`). Every curated X row in seven modules now says one copy for men. Other sessions' direct
+  messages reach this seat again since Anton's fix (desk #272); desk #273 withdrawn. Next: CYP2C19 for acid blockers and citalopram.
+- **The gene a variant acts on (roadmap, 30 Dec): start here** (`curator-scripts/effector_genes/genes.py`, 2026-12-26). The osteoarthritis study scored
+  8,785 genes itself on 24 lines of evidence: Supplementary Table 13 of `manual/pmid-40205036/files/41586_2025_8771_MOESM3_ESM.xlsx`, effector gene = score 3
+  or more. Of 291 rows, 277 placed: our gene is the only or the clear best one in 73, one other gene in 36, several in 126 (ours among them in 59),
+  none in 42; 14 rows named by position are not placed yet. So never swap in the top score: name the gene only where one stands, else say several or none.
+  A score is for the region, not the spot, and a region can hold several signals. Check old names first (AQPEP is LVRN, ACPL2 is PXYLP1): part of the 36
+  is only that. No tier moves. Then the other sections: Open Targets answers from here (GraphQL). "In or beside" now stands in 1,405 rows of five
+  modules, not 810. Bones 0.1.8 is in production since 26 Dec, so its rows are free to change.
+- **Coronary's 20 missing leads are settled** (`curator-scripts/coronary_leads/`, PROGRESS): ten rows, one already held under a newer name, nine left
+  out for their letters. **Before a lead is called missing, look up its name at Ensembl**: three of the 20 were older names.
+  **A new insertion or deletion is named by GRCh38 position from the start**, never by rs number, when dbSNP holds it both ways.
+- **The study's frequency against sequenced genomes is compared in every module (2026-12-26)**: `curator-scripts/letters/` (`claims2.py` the texts,
+  `tri2.py` the letters). Faults: Coronary's rs527052 and three spots of Eyes and ears, all fixed. About 590 texts state no frequency
+  and are not compared. A gap is usually the people studied (Finns, Koreans,
+  Japanese): look at those before calling it a fault. Open: rs58127855 in Sleep (1 % in the study, 0.1 % in Europeans, unconfirmed; its text says so).
+- **A table that prints one letter: take the other from the paper, never from the catalogue's list**, which may hold several. `check alleles` misses
+  a wrong one where the 1000 Genomes has no frequency (told to the lead).
+- **"No difference" needs more than an interval that reaches 1.00**: write "no clear difference" (ACTN3, held by the model-reviewer).
+- **A unit lost in the report:** the compiled row holds no unit where its study lines differ, and the report takes it from the line with the row's
+  own figure. `holds1226/units_lost.py` runs the report's own function over every spec: two gut spots stay without one (rs263771, rs55769264: the
+  paper prints the same number for two outcomes), asked of just-dna-lite; the rows are right.
+- **PMC's open-data store** (docs/ROADMAP.md) holds Icick 2025's text (PMC12048032) but none of its supplement, and the gout paper is not in PMC.
+- **"How common is it" is written for every module that can have it** (2026-12-26): a table in each PROGRESS.md for the module seat, a
+  note per paper; `curator-scripts/holds1226/common.py`, `common2.py`, `common3.py`, `commonlib.py`. just-dna-lite reads no such table
+  yet (the lead asked them). Open: raised lipoprotein(a)'s source study; napping's and red hair's counts, in the sections' own studies.
+  `check quotes --module` reads only notes a row cites; new notes need the full `check quotes`, some minutes in the background.
+- **A scout's figure is read in its paper before it is used**: weak grip had a stricter mark than our study's, loneliness was northern
+  Europe's alone, insomnia's 16 % is not the figure its paper calls the best (12 %), haemorrhoids' pool holds pregnant women and patients.
+- **A long background loop keeps this session "working"**, so the kit types neither /compact nor /reload-plugins. Test Springer by hand
+  at a wake (`curl -A curation-fetch/1.0 https://link.springer.com/`), never with a loop.
+- Thrombophilia's next version carries rs11224340's gene as ARHGAP42 (the paper prints ARHGAP4, on chromosome X).
+- **2026-12-26, 13:15 CET: six modules' review points are in, all by `curator-scripts/holds1226/`** (`lib.py` edits one block scalar
+  in place and checks the parsed row). c16f64962: cognition, Big Five, bones, gut; 9f15f0cca: eyes and ears, cholesterol. Waiting on
+  the module seat's builds; on those four `check rows` fails on the README heritability rows alone until it does.
+- **Waiting on the lead for the dogs:** once `check alleles` and `check indels` read `rows_genome_build` (655194320), add
+  `rows_genome_build: CanFam3.1` to dog_traits' `vocab.yaml`; not before, both checks fail on it now.
+- **Left over, none holds a release:** the twin figures in the module notes' table (most "not yet found" sections have one, abstracts
+  only); Big Five's worry and wellbeing shares; bones' 38 spots with a silent second condition.
+- **A review's side remark is checked like any claim**: rs12700026 was said to point the same way in East Asia and points the other.
+- **Checks side by side**: `check rows` is about 100 s a module on a busy node; five at once under `xargs -P 5` cost no more.
+- **An `rm` on a shell variable is stopped by the client's safety check, and the whole command with it**: write logs over, never delete.
 - **mood_mind_habits is held by this seat since 2026-12-26; its pilot waits on one table.** Written and pushed (ae411a8ad): the
   note on Icick 2025 (pmid-40322774, main text only), `vocab.yaml` (one section, trait id null, heritability from q9 and q10),
   PROGRESS with the order of work. **Not written: any row.** Supplementary Table 2 (the independent variants by ancestry) was

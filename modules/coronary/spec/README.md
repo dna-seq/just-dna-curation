@@ -1,4 +1,4 @@
-# Coronary Artery Disease (coronary) — version 2.4.11
+# Coronary Artery Disease (coronary) — version 2.4.17
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
@@ -29,6 +29,56 @@ section holds rows of more than one trait, its row names each.
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
 | Coronary artery disease | 40 to 60 % (twins, fatal coronary disease) | 30 to 36 % (across four ancestry groups in the Million Veteran Program) | Moderate |
+
+## How common is it
+
+How many people get the disease at all, so that "higher odds" means something. The figure is for the people named beside it, and it may
+differ where you live. Do not multiply a percentage here by the odds of a DNA spot: the answer would be wrong.
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Coronary artery disease | From age 40 on, 49 in 100 men and 32 in 100 women get it | Framingham, United States: people examined in the 1970s, an older generation. Chest pain from the heart counts | PMID 10023892 |
+
+## What changed in 2.4.17
+
+- **Two results on the X chromosome now say that the size of their effect is uncertain:** rs5929743 and rs5975828. Two figures in the study's table do not agree with each other there:
+  the uncertainty it prints does not fit the probability it prints.
+- No spot, figure or direction of a result changed.
+
+Version 2.4.16 was a test build and was never released.
+
+## What changed in 2.4.15
+
+- **Eight results at spots on the X chromosome no longer count copies wrongly for men.** Two equal letters in a person's file mean two copies with two X chromosomes and one copy with
+  one X, as most men have. Earlier versions told everyone "two copies". The spots are
+  rs1410127, rs147967693, rs2342572, rs398484, rs5929743, rs5934659, rs5975828 and rs7884019.
+- **These eight results now give the measured odds per copy,** where the text said "slightly lower" or "slightly higher".
+- **Two figures are corrected to the study's own table:** rs5929743 from 1.031 to 1.024 times the odds per copy, and rs5975828 from 1.042 to 1.029. The uncertainty
+  the study prints for these two spots does not fit the probability it prints, so their size is less certain. Two others are more exact: rs5934659 is 0.964 (it was 0.96) and rs7884019 is
+  0.972 (it was 0.97).
+- The nearest gene to rs7884019 is named TDGF1P3, as the study names it.
+- No spot or direction of a result changed.
+
+## What changed in 2.4.14
+
+- **One spot is left out, rs527052, because its result misled people.** Earlier versions said that people with A/A carry the common version. The study counted the
+  other version, G, on about 10 in 100 copies of this place, but sequenced genomes of people of European ancestry show it on fewer than 1 in 1,000. So
+  a person's file cannot tell which version the study would have counted.
+- **Ten spots are new.** They come from the main study behind this module, and earlier versions had left them out. The module now has 351 spots.
+  - Three are changes of a single letter: rs10857147, rs12468870 and rs4345341.
+  - Seven are short pieces of DNA that some people have and others lack. The module names them by their place (GRCh38), because their rs numbers cover more
+    than one change: 7:140060740 (rs5887949), 9:120964471 (rs41312891), 10:33227445 (rs75082222), 11:13274204 (rs11316597), 11:111750675 (rs11410951),
+    19:41284181 (rs60315715) and 21:43698032 (rs35219138).
+  - Three of the ten were seen again in a second study: rs12468870, 9:120964471 and 19:41284181. Each was seen
+    through a neighbouring spot. For 19:41284181 the second group was separate; for the other two, some people were also in the main study.
+- **The APOB change rs5742904 now has advice for relatives:** an international expert panel recommends genetic testing for close relatives of people
+  with this inherited high cholesterol.
+- **The lipoprotein(a) result at rs55730499 now names the blood test** that guidelines advise.
+- A table says how common coronary artery disease is.
+
+Version 2.4.13 was a test build and was never released.
+
+Version 2.4.12 was made by the registry itself when its file format changed. It has the same content as 2.4.11.
 
 ## What changed in 2.4.11
 
@@ -217,7 +267,7 @@ The module now covers 342 variants near 283 genes. Every dropped candidate and i
 3. **Allele checks.** Strand-ambiguous A/T or C/G SNPs are kept only if the study effect-allele frequency is
    ≤0.40 or ≥0.60 **and** the study's minor allele equals the 1000 Genomes minor allele (Ensembl). Indels are kept
    only if the study's two alleles map uniquely to the GRCh38 resolved ref/alt pair by length. rsIDs merged in
-   dbSNP are authored under the current ID (rs2457480 → rs527052).
+   dbSNP are authored under the current ID (rs2457480 → rs527052, a spot that 2.4.14 left out).
 4. **Tier B.** Rare functional variants with a published carrier odds ratio: APOB R3527Q (R3500Q, familial
    defective apoB-100; ClinVar Pathogenic/Likely pathogenic, 2 stars; OR 7.0 for ischaemic heart disease, PMID 9603795) and
    APOC3 R19X (loss-of-function; carrier OR 0.60 pooled across four APOC3 LoF variants, PMID 24941081). LPA

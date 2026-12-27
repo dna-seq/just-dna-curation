@@ -12,8 +12,11 @@ verdict_reason: >-
   cases and 1,589,983 controls, gives odds ratio 1.06 and P 2.4e-23. This is the same spot that Nethander 2022
   reports for hip fracture, at odds ratio 1.11; that section of the module is not written yet. No weight. Gene:
   ETS2, the closest gene as the paper names it, a label and not a claim about cause. The table's positions are on
-  the older genome build, so the row is keyed on its rs number.
-  This spot is also one of the five signals for breaking a hip in Nethander 2022 (pmid-36260985#q9), where G goes with 1.11 times the odds per copy (P 3.7e-10, range 1.07 to 1.14) in 735354 people of five European biobanks of whom 11516 had broken a hip; the module keeps one row per variant and this row's trait has the smaller p-value, so that finding is recorded here rather than in the hip section.
+  the older genome build, so the row is keyed on its rs number. This spot is also one of the five signals for
+  breaking a hip in Nethander 2022 (pmid-36260985#q9), where G goes with 1.11 times the odds per copy (P 3.7e-10,
+  range 1.07 to 1.14) in 735,354 people of five European biobanks of whom 11,516 had broken a hip; the module
+  keeps one row per variant and this row's trait has the smaller p-value, so that finding is recorded here rather
+  than in the hip section.
 tier:
   value: A
   cites:
@@ -134,7 +137,7 @@ studies:
   role: other
   trait: hip_fracture
   population: >-
-    735354 people from five European biobanks, of whom 11516 had broken a hip
+    735,354 people from five European biobanks, of whom 11,516 had broken a hip
   ancestry:
   - EUR
   p_value: '3.7e-10'

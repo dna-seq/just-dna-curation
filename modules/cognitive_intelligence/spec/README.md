@@ -1,4 +1,4 @@
-# Cognitive intelligence, version 3.0.3
+# Cognitive intelligence, version 3.0.6
 
 **A research preview.** This module reports spots in the DNA tied to scores on tests of thinking and reasoning, to
 remembering events, and to how long people stayed in education. Each row says which version of a spot went, on
@@ -34,7 +34,7 @@ Each entry says what the section measures and the main limit. The report lists o
   and the spots here say very little about any one person.
 - **How quickly people answer a simple test:** This section is about reaction time on a short timed test. It has no
   rows in this version.
-- **Memory: one more spot, which explains half a percent of the differences between people:** This section is about one spot in the gene KIBRA (also called WWC1), studied on its own
+- **Memory for events and the KIBRA gene:** This section is about one spot in the gene KIBRA (also called WWC1), studied on its own
   rather than found by a genome-wide search, pooled over seventeen samples. Its own authors report that it accounts for about half of
   one percent of the differences between people.
 
@@ -54,11 +54,11 @@ exact measure: it never means that no DNA spots were found.
 
 | Report section | Genes overall (twin or family studies) | Share explained by common DNA spots | What it means |
 |---|---|---|---|
-| How long people stayed in education | not yet found | not yet found | Not yet found: the scans here measure how well a score predicts schooling, not how much of it is inherited, and the country, the century and the family a person is born into matter at least as much |
-| Scores on tests of thinking and reasoning | not yet found | 19 to 22 % (the share common spots account for, in 269,867 people; Savage 2018, PMID 29942086) | Low: common spots together explain about a fifth of the differences, and the spots in this module far less |
-| Remembering events | not yet found | not yet found | Not yet found: no study behind this section publishes how much of memory is inherited |
-| How quickly people answer a simple test | not yet found | not yet found | Not yet found: this section has no rows in this version |
-| Memory: one more spot, which explains half a percent of the differences between people | not yet found | not yet found | Not yet found: nobody has published how much of memory is inherited, and one spot measured on its own answers a different question |
+| How long people stayed in education | 43 % (193,518 twins from 16 countries) | not yet found | Moderate: what twins shared at home explained a further 31 %, and the country and the century a person is born into matter too. The scans here measure how well a score predicts schooling, not how much of it is inherited |
+| Scores on tests of thinking and reasoning | 54 to 81 % (twins in Minnesota and Sweden: 81 % up to the age of 65, 54 % from 65 to 85) | 19 to 22 % (the share common spots account for, in 269,867 people; Savage 2018, PMID 29942086) | High overall, and lower in the older group studied: common spots together explain about a fifth of the differences, and the spots in this module far less |
+| Remembering events | 36 % (learning and recalling a list of words, in 573 pairs of men in their fifties) | not yet found | Moderate: this is one kind of memory test in one group of men, and other tests give other figures |
+| How quickly people answer a simple test | 48 % (Australian twins aged 65 and over) | not yet found | Moderate: this section has no rows in this version |
+| Memory for events and the KIBRA gene | 36 % (learning and recalling a list of words, in 573 pairs of men in their fifties) | not yet found | Moderate: the estimate is for differences in learning and recalling words among the men tested. It does not measure the contribution of KIBRA alone |
 
 ## The two reasoning scores
 
@@ -69,12 +69,26 @@ catalogue of scores grades both Low, its lowest grade. They are here because a s
 and every published one of a size we accept is graded Low. A score places a person within a reference group. It is
 not a measure of that person's intelligence, and the two can place the same person differently.
 
-## What changed in 3.0.3
+## What changed in 3.0.6
+
+- **Schooling, thinking tests, memory and reaction time now have a figure from twins or families,** where the table said "not yet found".
+- No spot, figure or direction of a result changed.
+
+## What changed in 3.0.5
+
+- **The section on the KIBRA gene has a plainer name,** "Memory for events and the KIBRA gene".
+- Its line on how much is inherited says only what its study did not estimate. Before, it said that nobody has published
+  how much of memory is inherited, which is not so.
+- No spot, figure or direction changed.
+
+## What changed in 3.0.4
 
 - **Headlines name the version they count**, for example "2 A" instead of "2 copies".
 - At rs8056683, rs12150530 and rs56116382 the text for one copy says that most people carry two copies of the counted version.
 - Six memory results say more exactly whom the study covered.
 - No spot, figure or direction changed.
+
+Version 3.0.3 was made by the registry itself when its file format changed. It has the same content as 3.0.2.
 
 ## What changed in 3.0.2
 
