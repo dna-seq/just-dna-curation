@@ -4,6 +4,8 @@
 - **drug_response answers the thiopurine medicines for TPMT** (mercaptopurine, azathioprine, thioguanine): 45 rows over the 15 pairs
   the test reads, from CPIC's 2018 guideline. Each text gives the dose step for that pair — the usual start, 30 to 80 per cent of it,
   or a tenth of it given three days a week, with another kind of medicine considered where the illness is not a cancer.
+  Every text says that a second gene, NUDT15, sets the same doses and that this result reads TPMT alone, so an ordinary TPMT
+  result is not read as an all-clear (the module seat, 655429010).
   **NUDT15's six pairs wait**: releasing a thiopurine makes the gene's `*2` pairs fail `check panel`, and `*2` is a name no authority
   defines any more (panel_additions/SOURCES.md). Asked of the lead.
 - **coronary 2.4.17 is on the test registry** (ba5f56b39a43) in place of 2.4.16, which the model-reviewer stopped: "found no disagreement" could read as proof that the study's groups agree. The two texts
