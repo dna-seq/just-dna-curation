@@ -1,5 +1,10 @@
 ## 2026-12-27
 
+- **drug_response answers the thiopurine medicines for TPMT** (mercaptopurine, azathioprine, thioguanine): 45 rows over the 15 pairs
+  the test reads, from CPIC's 2018 guideline. Each text gives the dose step for that pair — the usual start, 30 to 80 per cent of it,
+  or a tenth of it given three days a week, with another kind of medicine considered where the illness is not a cancer.
+  **NUDT15's six pairs wait**: releasing a thiopurine makes the gene's `*2` pairs fail `check panel`, and `*2` is a name no authority
+  defines any more (panel_additions/SOURCES.md). Asked of the lead.
 - **coronary 2.4.17 is on the test registry** (ba5f56b39a43) in place of 2.4.16, which the model-reviewer stopped: "found no disagreement" could read as proof that the study's groups agree. The two texts
   (rs5929743, rs5975828) now say only that two figures in the study's table do not agree, so the size of the effect is uncertain.
 - **drug_response 0.2.1 and coronary 2.4.16 are on the test registry** (469dfd79eb9d, f40e21f14e4e): clopidogrel's results stand in plain words in the comparison table, and rs5929743 and rs5975828

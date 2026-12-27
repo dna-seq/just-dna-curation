@@ -85,6 +85,17 @@ phenotype definitions table for the advice and the strength, because the script 
 phenotype's name. The dosing rows of Table 2 (q13 to q17 of pmid-32770672) and Table 3a (q10 to q14 of pmid-37032427) are now
 quoted and carry those claims; the definitions are cited by `phenotype_call` alone. Script `curator-scripts/drugs/fixq.py`.
 
+## Thiopurines, TPMT only (2026-12-27)
+
+45 rows, the 15 TPMT pairs for mercaptopurine, azathioprine and thioguanine, from CPIC's 2018 guideline
+(corpus/pmid-30447069.md, 26 quotes: Table 1's six phenotype assignments, the two dosing tables' names, and the
+eighteen dosing cells with their grades). The panel names no drug for TPMT or NUDT15, so every answer is `added` and
+written from the guideline. Script `curator-scripts/drugs/thio_notes.py` and `thio_rows.py`.
+
+**NUDT15's 18 rows are written and held back.** Releasing a thiopurine makes NUDT15 a used gene, and `check panel`
+then fails on the four seed pairs naming `*2`, which no authority defines any more (it became a sub-allele of `*3`;
+panel_additions/SOURCES.md). Rerun `thio_rows.py --write` once that is settled; the rows pass every other check.
+
 Next by what each adds: DPYD (fluorouracil, capecitabine) and TPMT with NUDT15 (thiopurines), each first compared
 with pharmgkb 1.0.3's rows on the same drug and gene; then CYP2D6, CYP2C9 with VKORC1, CYP3A5.
 
