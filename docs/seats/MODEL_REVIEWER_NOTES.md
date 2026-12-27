@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 27 December · Medicines hold and habits pilot
+
+[Skip Medicines 0.3.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655593265). The module seat reports no resolved pairs for the three new genes. Review after a rebuild with counts per gene and CYP2C19 as the control.
+[Checked the seven proposed habits leads](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655593309). The standardized formula reproduces all 85 European betas. Match Zhou tables by hg19 position.
+The South Asian estimates for rs1260326 and rs61687445 point the other way but are inconclusive. Check the rows when drafted.
+
 ## 27 December · Mood, mind and habits
 
 [Recommended the planned habits trait first](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655591457) at [the proposal revision](https://github.com/dna-seq/just-dna-curation/commit/7c60352ee). Diagnosis-only rows remain on hold.
