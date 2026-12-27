@@ -2,6 +2,26 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-27, 10:45 CET)
+
+- **CYP2D6 has begun: codeine, tramadol and hydrocodone are rows** (d26333f80), 63 over the panel's 21 pairs, from CPIC's 2021
+  opioid guideline (pmid-33387367, 27 quotes). Scripts `curator-scripts/drugs2d6/opioid_notes.py`, `opioid_rows.py` (the pattern
+  for the next drugs: note script writes `opioid_q.json`, rows script asserts the seed's strength against the guideline's).
+  Plan sent to the model-reviewer first (655475007), rows announced in 655475926 with one open point for it: whether the
+  headline of an ordinary codeine or tramadol result should carry the copy-number limit too (21 rows). `check rows` fails on
+  the README's heritability line alone, the module seat's.
+- **The panel cannot count the gene's copies** (no missing copy, no extra copies), so no ordinary result is an all-clear; every
+  later CYP2D6 drug carries the same limit, worded for what extra copies do to that drug.
+- **`*41` counts 0.5 in the 2021 guideline's examples and 0.25 in the 2023 and 2024 ones**; phenotypes of the panel's 21 pairs
+  are the same under either. State no score in a text.
+- **A headline holds no colon** unless quoted: YAML reads it as a mapping.
+- **Cohort first look, not posted as a result:** at rs3892097 and rs1065852 five of seven genomes carry a `*4`, two sons look
+  homozygous (read balance 0.87 and 0.82, so reads of the look-alike gene may be mixed in); Anton's file lists neither spot.
+  Say it only with the report's own call beside it.
+- **Next for CYP2D6, all fetched as full text:** tamoxifen (pmid-29385237), paroxetine and venlafaxine (pmid-37032427, already a
+  note), nortriptyline and desipramine (pmid-27997040), atomoxetine (pmid-30801677, two contexts: adults and children),
+  metoprolol (pmid-38951961). Then CYP2C9 with VKORC1 for warfarin.
+
 ## State (2026-12-27, 08:30 CET, before a reset)
 
 **Nothing of mine is half done.** Working tree clean but for `ids.txt` and other seats' files; everything below is pushed.
