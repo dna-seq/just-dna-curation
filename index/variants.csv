@@ -334,7 +334,7 @@ rs388738,eyes_ears,no,,yes,added,A
 rs391236,big_five_personality_snps,no,,yes,added,B
 rs393091,eyes_ears,no,,yes,added,B
 rs393155,big_five_personality_snps,yes,,yes,re-tiered,C
-rs398484,coronary,yes,B,no,,
+rs398484,coronary,yes,B,yes,kept,B
 rs400824,lipidmetabolism,yes,B,yes,kept,B
 rs402348,lipidmetabolism,yes,B,yes,kept,B
 rs404138,big_five_personality_snps,no,,yes,added,B
@@ -1029,7 +1029,7 @@ rs1405212,bodybuilding,no,,yes,added,B
 rs1407040,metabolism_kidneys,no,,yes,added,B
 rs1407258,big_five_personality_snps,no,,yes,added,B
 rs1408579,lipidmetabolism,yes,B,yes,kept,B
-rs1410127,coronary,yes,B,no,,
+rs1410127,coronary,yes,B,yes,kept,B
 rs1412056,big_five_personality_snps,no,,yes,added,B
 rs1412065,big_five_personality_snps,no,,yes,added,B
 rs1412234,lipidmetabolism,yes,B,yes,kept,B
@@ -1702,7 +1702,7 @@ rs2337015,big_five_personality_snps,no,,yes,added,B
 rs2338115,bodybuilding,no,,yes,added,B
 rs2338695,big_five_personality_snps,no,,yes,added,B
 rs2339718,lipidmetabolism,yes,B,yes,kept,B
-rs2342572,coronary,yes,B,no,,
+rs2342572,coronary,yes,B,yes,kept,B
 rs2344918,big_five_personality_snps,no,,yes,added,A
 rs2348477,eyes_ears,no,,yes,added,B
 rs2351524,brain_ageing,no,,yes,added,A
@@ -2681,11 +2681,11 @@ rs5820757,coronary,yes,B,yes,kept,B
 rs5827412,brain_ageing,no,,yes,added,B
 rs5867305,coronary,yes,B,yes,kept,B
 rs5905042,gut_liver_teeth,no,,yes,added,B
-rs5929743,coronary,yes,B,no,,
+rs5929743,coronary,yes,B,yes,kept,B
 rs5934505,gut_liver_teeth,no,,yes,added,B
-rs5934659,coronary,yes,B,no,,
+rs5934659,coronary,yes,B,yes,kept,B
 rs5937809,big_five_personality_snps,no,,yes,added,B
-rs5975828,coronary,yes,B,no,,
+rs5975828,coronary,yes,B,yes,kept,B
 rs5985963,big_five_personality_snps,no,,yes,added,A
 rs5999109,big_five_personality_snps,no,,yes,added,B
 rs6000890,metabolism_kidneys,no,,yes,added,A
@@ -3415,7 +3415,7 @@ rs7863424,eyes_ears,no,,yes,added,A
 rs7864436,metabolism_kidneys,no,,yes,added,B
 rs7864568,lipidmetabolism,yes,B,yes,kept,B
 rs7873013,bones_joints_pain,no,,yes,added,A
-rs7884019,coronary,yes,B,no,,
+rs7884019,coronary,yes,B,yes,kept,B
 rs7886690,eyes_ears,no,,yes,added,B
 rs7890102,gut_liver_teeth,no,,yes,added,A
 rs7893754,big_five_personality_snps,no,,yes,added,A
@@ -6981,7 +6981,7 @@ rs147786161,bones_joints_pain,no,,yes,added,B
 rs147791730,lipidmetabolism,yes,B,yes,kept,B
 rs147829643,lipidmetabolism,yes,B,yes,kept,B
 rs147861665,big_five_personality_snps,no,,yes,added,A
-rs147967693,coronary,yes,B,no,,
+rs147967693,coronary,yes,B,yes,kept,B
 rs148024643,bones_joints_pain,no,,yes,added,B
 rs148161264,skin_looks,no,,yes,added,A
 rs148190310,metabolism_kidneys,no,,yes,added,B

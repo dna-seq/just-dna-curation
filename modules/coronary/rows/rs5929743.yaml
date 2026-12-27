@@ -1,0 +1,87 @@
+rsid: rs5929743
+gene: MAP7D3
+group: merged_novel
+verdict: kept
+verdict_reason: >-
+  A seed line on the X chromosome, now a row so that its texts tell men about their one copy. Tcheandjieu 2022,
+  Supplementary Table 2 (pmid-35915156#q20): G against A, frequency 0.55, beta -0.0239413198814288 (natural log
+  odds), P 4.91e-09. Oriented to A, the allele under 0.5, OR 1.0242 per copy. Genome-wide in this study alone, not
+  in the module's anchor: tier B, as seeded. Weights are none, as for every row here.
+tier:
+  value: B
+  cites:
+  - pmid-35915156#q20
+effect:
+  effect_allele: A
+  effect_size: 1.02423021417678
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  oriented_from: G
+  direction: risk
+  weight_scale: log_odds
+  cites:
+  - pmid-35915156#q20
+  - pmid-35915156#q16
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: "Higher odds: A/A (1.024× odds/copy)"
+  conclusion: >-
+    This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that
+    one copy. At this spot near the MAP7D3 gene you carry two copies of the A version. Coronary artery disease is
+    a narrowing of the heart's own arteries, which can cause chest pain or a heart attack. In a study of 190,493
+    people with coronary disease and 582,775 without, of European ancestry, that pooled US veterans with UK
+    Biobank and other groups (Tcheandjieu et al. 2022), each copy of the A version went with 1.024 times the odds
+    of coronary disease; above 1 means higher odds, below 1 lower. The A version is on about 45 % of chromosomes
+    in that study. It was found in this one study, so it is less certain. Each such spot has only a small effect:
+    blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
+- genotype: A/G
+  state: risk
+  phenotype: "Higher odds: 1 A (1.024× odds/copy)"
+  conclusion: >-
+    This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that
+    one copy. At this spot near the MAP7D3 gene you carry one copy of the A version and one of the G version.
+    Coronary artery disease is a narrowing of the heart's own arteries, which can cause chest pain or a heart
+    attack. In a study of 190,493 people with coronary disease and 582,775 without, of European ancestry, that
+    pooled US veterans with UK Biobank and other groups (Tcheandjieu et al. 2022), each copy of the A version went
+    with 1.024 times the odds of coronary disease; above 1 means higher odds, below 1 lower. The A version is on
+    about 45 % of chromosomes in that study. It was found in this one study, so it is less certain. Each such spot
+    has only a small effect: blood pressure, cholesterol, smoking, diabetes and family history matter far more.
+    This is not a diagnosis.
+- genotype: G/G
+  state: neutral
+  phenotype: "Coronary disease: 0 A copies"
+  conclusion: >-
+    This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that
+    one copy. At this spot near the MAP7D3 gene you carry no copy of the A version. Coronary artery disease is a
+    narrowing of the heart's own arteries, which can cause chest pain or a heart attack. In a study of 190,493
+    people with coronary disease and 582,775 without, of European ancestry, that pooled US veterans with UK
+    Biobank and other groups (Tcheandjieu et al. 2022), each copy of the A version went with 1.024 times the odds
+    of coronary disease; above 1 means higher odds, below 1 lower. The A version is on about 45 % of chromosomes
+    in that study. It was found in this one study, so it is less certain. Each such spot has only a small effect:
+    blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
+flags: []
+studies:
+- note: pmid-35915156
+  quote: q20
+  role: anchor
+  population: >-
+    Tcheandjieu 2022: the Million Veteran Program, UK Biobank and CARDIoGRAMplusC4D, people of European ancestry:
+    190,493 with coronary disease and 582,775 without
+  ancestry:
+  - EUR
+  p_value: '4.91e-09'
+  p_value_num: 4.91e-09
+  stat_significance: significant
+  effect_allele: G
+  effect_size: -0.0239413198814288
+  effect_measure: beta
+  effect_unit: >-
+    log odds of coronary disease per copy of the effect allele
+  study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 2, beta as printed (natural log odds); additive model (pmid-35915156#q7)"
+  statistical_test: >-
+    Groups of European ancestry pooled, each copy counted
+  curator: claude-opus-5-5

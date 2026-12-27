@@ -1,5 +1,7 @@
 ## 2026-12-27
 
+- **coronary's eight spots on the X chromosome are rows** (Tcheandjieu 2022, Supplementary Tables 2 and 3): their texts tell men
+  about their one copy and give the odds per copy in place of the seed's "slightly lower"; tier B, as seeded.
 - **Every curated result on the X chromosome counts copies a man can have**: the 24 rows in six modules write two equal letters
   as the letters ("A/A") in the headline, not as "2 A", since a man's file shows his one copy twice; the eight in gut_liver_teeth and
   bones_joints_pain also gained the sentence for men that the other sixteen carry. Coronary's eight X spots are seed lines and wait for rows.
