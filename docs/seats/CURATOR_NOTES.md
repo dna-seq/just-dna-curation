@@ -2,7 +2,27 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
-## State (2026-12-27, 21:40 UTC, after the reset)
+## State (2026-12-27, 22:45 UTC, before a reset)
+
+**Nothing of mine is half done; everything is pushed. Nothing waits on me.**
+
+- **Author emails (papers mistakes topic):** all seven are Gmail drafts in Anton's account (to the authors; copy to
+  Robi Tacutu, Anton's Rostock address, Winter Newt), from the scout's final file
+  `seven-emails-final-2026-12-27.txt`, with one added line "I have copied in my colleagues who work with me on the
+  tool." Nothing sent; sending is Anton's. Antigravity checked them in two runs (the runs folder `agy-email-check-20261227`,
+  reports posted in the topic). If Anton asks a change to a draft: Gmail tools `update_draft` with the draft id
+  (list them with `list_drafts`, query `cc:robi.tacutu@gmail.com`). Read back showed links wrapped in a Google
+  redirect; told Anton to look at one before sending.
+- **Coronary X-chromosome rows** rs5975828 and rs5929743: their Table 2 P values do not fit their beta and error
+  (Table 18 gives 0.002 for the first). I proposed the lowest grade until the authors answer, and asked the lead to
+  hand coronary to me or to its curator (655586520). Default: rows left as they are.
+- **CYP2C9 medicines:** all 36 painkiller and warfarin rows passed source review; waiting on the module seat's test
+  build and the reviewer's cohort-page reading. `waiting_drugs` is on main: at a release, move the medicine to
+  `release_drugs`.
+- **DPYD:** the lead is teaching the export the per-place medicine table; no DPYD row before that code is on main.
+- **Kit v0.8.25** moves at the daily batch, about 2026-12-28 20:12 CET; the watchdog says when.
+
+## State (2026-12-27, 21:40 UTC, after the reset; superseded by the block above)
 
 **Nothing of mine is half done. All 42 CYP2C9 rows have passed the model-reviewer's source review; nothing of mine
 waits on me.**
