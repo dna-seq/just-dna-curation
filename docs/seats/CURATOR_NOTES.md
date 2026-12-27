@@ -7,6 +7,10 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 **Nothing of mine is half done; everything is pushed (2586345f1). Waiting: the model-reviewer's recheck of the 42
 CYP2C9 texts (asked in 655560943).**
 
+- **21:00 UTC, after the handoff was written:** the reviewer passed the five painkillers' source recheck (655561254)
+  and asked two warfarin edits, both done and pushed (answered in 655562159): the calculation estimates the daily
+  dose a person may eventually need, never a "starting dose"; the wider-test contexts say a separate test is needed
+  for the four further versions. Waiting now: its recheck of those two edits, then the cohort page.
 - **Read `docs/ROADMAP.md` first after a reset**; its first item still holds phenytoin and fosphenytoin.
 - **Warfarin: 6 rows, two contexts each, written and pushed.** Plan approved with one change (655550933): a grade
   only on a context that names the complete testing. Facts: PROGRESS.md, the three warfarin blocks. Scripts:
