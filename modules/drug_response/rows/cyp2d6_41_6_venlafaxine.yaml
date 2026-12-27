@@ -12,8 +12,10 @@ verdict_reason: >-
   diplotypes.csv line says the same, and so does CPIC's database at this pair's activity score
   (db-cpic-2026-12-27#q40). The strength is none, which is the guideline declining to advise. The tier is B because
   CPIC's record lists this gene and drug at ClinPGx level 1A (db-cpic-2026-12-27#q48) and no prescribing advice exists
-  for this result. The phenotype follows the current scoring (pmid-33387367#q14). The panel cannot count the gene's
-  copies, which the guideline says many laboratories report (pmid-37032427#q17). Compared against production
+  for this result. The Dutch working group's 2024 guideline, read as its abstract, advises avoiding venlafaxine for
+  intermediate and poor metabolizers (pmid-38956296#q2); the text states that beside CPIC's position and the row's
+  strength stays CPIC's. The phenotype follows the current scoring (pmid-33387367#q14). The panel cannot count the
+  gene's copies, which the guideline says many laboratories report (pmid-37032427#q17). Compared against production
   just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it names no CYP2D6 row at all, so this answer
   repeats nothing in production.
 tier:
@@ -40,17 +42,20 @@ contexts:
   conclusion: >-
     Venlafaxine is an antidepressant used for depression and anxiety disorders. The enzyme the gene CYP2D6 makes turns
     it into another active form, desvenlafaxine. So when the enzyme does less work, more of the drug stays as
-    venlafaxine and less becomes that form. The markers in your file fit these two versions: a version (*41) that
-    works less well than the common one, and a version (*6) that makes no working enzyme. This test cannot count gene
-    copies or detect all rearranged versions of the gene. So this reading should be confirmed by a test that counts
-    the gene's copies before anyone acts on it. CPIC, the body that writes these prescribing guidelines, counts this
-    pair as an intermediate metabolizer: the enzyme does less work than usual. So less venlafaxine is expected to be
-    turned into its active form, and more stays as venlafaxine. The 2023 CPIC guideline recommends no action for this
-    result: it found minimal evidence that the difference changes how well venlafaxine works or its side effects. That
-    is the guideline declining to advise a change for lack of evidence, not a finding that the result makes no
-    difference. The guideline adds that other medicines a person takes, and things such as age and how well the
-    kidneys and liver work, also bear on the choice and the dose. Any change to what you take is your prescriber's to
-    make; nothing here is a reason to change or stop a medicine on your own.
+    venlafaxine and less becomes that form. Both are active, so less conversion alone does not predict less benefit.
+    The markers in your file fit these two versions: a version (*41) that works less well than the common one, and a
+    version (*6) that makes no working enzyme. This test cannot count gene copies or detect all rearranged versions of
+    the gene. So this reading should be confirmed by a test that counts the gene's copies before anyone acts on it.
+    CPIC, the body that writes these prescribing guidelines, counts this pair as an intermediate metabolizer: the
+    enzyme does less work than usual. So less venlafaxine is expected to be turned into its active form, and more
+    stays as venlafaxine. The guidelines disagree. CPIC, in its 2023 guideline, found too little evidence that the
+    difference changes how well venlafaxine works or its side effects, and gives no advice for this result; that is
+    guidance being absent, not a finding that the result makes no difference. The Dutch guideline of 2024 advises
+    avoiding venlafaxine with this result and choosing an antidepressant that this enzyme processes less; where that
+    is not possible and side effects occur, it advises a lower dose with a check on the effect or on the amount of the
+    medicine in the blood. The guideline adds that other medicines a person takes, and things such as age and how well
+    the kidneys and liver work, also bear on the choice and the dose. Any change to what you take is your prescriber's
+    to make; nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-37032427
   quote: q34
@@ -111,4 +116,24 @@ studies:
   analysis_note: "CPIC's statement that no adjustment is warranted, 2023"
   statistical_test: >-
     The prescribing guideline's statement on intermediate metabolizers, 2023
+  curator: claude-fable-5-2
+- note: pmid-38956296
+  quote: q2
+  role: other
+  population: >-
+    People with an intermediate or poor CYP2D6 result given venlafaxine
+  study_design: clinical_guideline
+  analysis_note: "The Dutch working group's recommendation, from its abstract, 2024"
+  statistical_test: >-
+    Another guideline body's advice for the same results, which differs from CPIC's, 2024
+  curator: claude-fable-5-2
+- note: pmid-38956296
+  quote: q3
+  role: other
+  population: >-
+    People with an intermediate or poor CYP2D6 result for whom venlafaxine cannot be avoided
+  study_design: clinical_guideline
+  analysis_note: "The Dutch working group's advice where venlafaxine is kept, from its abstract, 2024"
+  statistical_test: >-
+    Another guideline body's advice for the same results, 2024
   curator: claude-fable-5-2

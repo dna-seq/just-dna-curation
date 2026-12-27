@@ -35,18 +35,18 @@ contexts:
   phenotype: Paroxetine may accumulate in your body
   conclusion: >-
     Paroxetine is an antidepressant used for depression and anxiety disorders. The enzyme the gene CYP2D6 makes breaks
-    it down into less active forms. Paroxetine also blocks that same enzyme: as the dose rises and the drug settles in
-    the blood, the enzyme may come to work more slowly than a result like this predicts. The markers in your file fit
-    these two versions: a version (*4) that makes no working enzyme, and a version (*6) that makes no working enzyme.
-    This test cannot count gene copies or detect all rearranged versions of the gene. So this reading should be
-    confirmed by a test that counts the gene's copies before anyone acts on it. CPIC, the body that writes these
-    prescribing guidelines, counts this pair as a poor metabolizer: neither copy makes working enzyme. So paroxetine
-    is expected to be cleared much more slowly and to reach a higher level in the blood, which may make side effects
-    more likely. The 2023 CPIC guideline suggests the prescriber consider half the recommended starting dose, raising
-    it more slowly than usual, and a long-term dose half the usual one. It calls this advice moderate, the middle of
-    its three grades. The guideline adds that other medicines a person takes, and things such as age and how well the
-    kidneys and liver work, also bear on the choice and the dose. Any change to what you take is your prescriber's to
-    make; nothing here is a reason to change or stop a medicine on your own.
+    it down into less active forms. Paroxetine also blocks that same enzyme, but the guideline says this adds little
+    where the enzyme already does no work. The markers in your file fit these two versions: a version (*4) that makes
+    no working enzyme, and a version (*6) that makes no working enzyme. This test cannot count gene copies or detect
+    all rearranged versions of the gene. So this reading should be confirmed by a test that counts the gene's copies
+    before anyone acts on it. CPIC, the body that writes these prescribing guidelines, counts this pair as a poor
+    metabolizer: neither copy makes working enzyme. So paroxetine is expected to be cleared much more slowly and to
+    reach a higher level in the blood, which may make side effects more likely. The 2023 CPIC guideline suggests the
+    prescriber consider half the recommended starting dose, raising it more slowly than usual, and a long-term dose
+    half the usual one. It calls this advice moderate, the middle of its three grades. The guideline adds that other
+    medicines a person takes, and things such as age and how well the kidneys and liver work, also bear on the choice
+    and the dose. Any change to what you take is your prescriber's to make; nothing here is a reason to change or stop
+    a medicine on your own.
 studies:
 - note: pmid-37032427
   quote: q31

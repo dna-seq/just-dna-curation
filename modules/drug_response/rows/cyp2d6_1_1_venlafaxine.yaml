@@ -36,18 +36,18 @@ contexts:
   conclusion: >-
     Venlafaxine is an antidepressant used for depression and anxiety disorders. The enzyme the gene CYP2D6 makes turns
     it into another active form, desvenlafaxine. So when the enzyme does less work, more of the drug stays as
-    venlafaxine and less becomes that form. At the places this test reads, the markers in your file match the common
-    form (*1). This test cannot tell how many copies of the gene you have, nor detect all rearranged versions of it.
-    So this reading should be confirmed by a test that counts the gene's copies before anyone acts on it. Extra copies
-    can matter, depending on which version you carry: more of the drug may be turned into its active form. For a
-    result that predicts unusually fast enzyme work the guideline recommends no action, because it found minimal
-    evidence that the difference matters. If you carry two copies of that version, one from each parent, CPIC, the
-    body that writes these prescribing guidelines, counts the pair as a normal metabolizer, so your body is expected
-    to turn venlafaxine into its active form at the usual rate. The 2023 CPIC guideline advises starting at the
-    recommended dose. It calls this advice strong, the highest of its three grades. The guideline adds that other
-    medicines a person takes, and things such as age and how well the kidneys and liver work, also bear on the choice
-    and the dose. Any change to what you take is your prescriber's to make; nothing here is a reason to change or stop
-    a medicine on your own.
+    venlafaxine and less becomes that form. Both are active, so less conversion alone does not predict less benefit.
+    At the places this test reads, the markers in your file match the common form (*1). This test cannot tell how many
+    copies of the gene you have, nor detect all rearranged versions of it. So this reading should be confirmed by a
+    test that counts the gene's copies before anyone acts on it. Extra copies can matter, depending on which version
+    you carry: more of the drug may be turned into its active form. For a result that predicts unusually fast enzyme
+    work the guideline recommends no action, because it found minimal evidence that the difference matters. If you
+    carry two copies of that version, one from each parent, CPIC, the body that writes these prescribing guidelines,
+    counts the pair as a normal metabolizer, so your body is expected to turn venlafaxine into its active form at the
+    usual rate. The 2023 CPIC guideline advises starting at the recommended dose. It calls this advice strong, the
+    highest of its three grades. The guideline adds that other medicines a person takes, and things such as age and
+    how well the kidneys and liver work, also bear on the choice and the dose. Any change to what you take is your
+    prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-37032427
   quote: q33
