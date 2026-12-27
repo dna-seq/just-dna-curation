@@ -47,15 +47,15 @@ contexts:
     found that this higher level does not appear to change heart rate, blood pressure or how patients fare in a way
     that matters, and that the difference is smaller than for people with no working copy. The 2024 CPIC guideline
     advises starting at the usual dose. It calls this advice moderate, the middle of its three grades. Most evidence
-    comes from adults. For children, prescribers need to use extra caution in applying it. The Dutch guideline group
-    adds a conditional step for this result, as a reference published by the US National Center for Biotechnology
-    Information summarises it. It describes the consequences as limited mainly to a slow heartbeat that causes no
-    symptoms. Where the heart rate should come down gradually, or where a slow heartbeat does cause symptoms, it
-    advises raising the dose in smaller steps, keeping to a lower top dose, or both. The guideline adds that some
-    other medicines strongly block this enzyme, and that a person who takes one may clear metoprolol as slowly as
-    someone with no working copy, whatever the genetic result says. It also says the gene result is one of several
-    things a prescriber weighs, alongside the liver, other heart conditions and diabetes. Any change to what you take
-    is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+    comes from adults. For children, prescribers need to use extra caution in applying it. The Dutch working group, as
+    summarised by NCBI (the US National Center for Biotechnology Information), adds a conditional step for this
+    result. It describes the consequences as limited mainly to a slow heartbeat that causes no symptoms. Where the
+    heart rate should come down gradually, or where a slow heartbeat does cause symptoms, it advises raising the dose
+    in smaller steps, keeping to a lower top dose, or both. The guideline adds that some other medicines strongly
+    block this enzyme, and that a person who takes one may clear metoprolol as slowly as someone with no working copy,
+    whatever the genetic result says. It also says the gene result is one of several things a prescriber weighs,
+    alongside the liver, other heart conditions and diabetes. Any change to what you take is your prescriber's to
+    make; nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-38951961
   quote: q28
