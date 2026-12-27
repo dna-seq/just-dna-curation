@@ -258,3 +258,25 @@ venlafaxine (pmid-37032427, in the corpus), nortriptyline and desipramine (pmid-
 
 Next for this gene: metoprolol (pmid-38951961). Before it: the thiopurine texts against CPIC's updated guideline
 (the model-reviewer, 655485420).
+
+## Thiopurines rewritten from the 2025 guideline (2026-12-27)
+
+All 54 rows, 45 for TPMT and 9 for NUDT15, now give CPIC's 2025 advice, which is set by both genes together
+(corpus/pmid-41618934.md, read whole; its 2026 correction, corpus/pmid-42050374.md, changes the phenotype table only
+and touches no pair of this panel; CPIC's database lines by both genes are q68 to q125 of
+corpus/db-cpic-2026-12-27.md). The model-reviewer held the 2018 texts (655485420), passed the dosing advice on all 54
+rows (655492825) and passed the wording (655493634). It checks the grades in context once a cohort report exists.
+
+- A row is one gene's pair and cannot see the other gene, so each text gives the advice for every result the other
+  gene can have: missing (named first, never taken as ordinary), ordinary, one non-working copy, two.
+- The grade a row carries is the database's for that gene's result with the other unassigned. Where the grade moves
+  with the other gene, the text keeps each grade beside its condition: azathioprine is moderate where both genes have
+  one non-working copy, thioguanine is moderate wherever a gene has one and neither has two.
+- Headlines are "<Medicine>, usual / reduced / little or no <gene> activity".
+- Azathioprine's advice covers conditions that are not cancers, thioguanine's covers cancers, mercaptopurine's both.
+- Grades as exported: mercaptopurine and azathioprine strong on all 18 pairs each; thioguanine moderate on 5 pairs
+  (the four TPMT and one NUDT15 pair with one non-working copy) and strong on 13.
+- For the module seat: the README still names the 2018 guideline for this section (its drug paragraph, its table row,
+  its count of strong and moderate answers, and its list of sources).
+
+Next for CYP2D6: metoprolol (pmid-38951961).
