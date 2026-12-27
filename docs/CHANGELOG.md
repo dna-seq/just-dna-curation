@@ -1,5 +1,17 @@
 ## 2026-12-27
 
+- **A genotype may say whether a reader can act on it, and the export writes it.** A row's genotype takes
+  `actionability`, one of the words the installed just-dna-format lists (read from the library, never copied), and
+  `conclusion_concise`, the step to take. Both go to that genotype's line of `variants.csv` and to no other; the list
+  of results to confirm with a doctor in just-dna-lite's report reads them there. A genotype marked `actionable` with
+  no step fails `check rows`, because the report would list it with nothing to do. Where a module's seed has no
+  `conclusion_concise` column, the export adds it at the end of the header and counts that; a module whose rows write
+  neither field is exported byte for byte as before.
+- Three tests of the export had been failing on main since coronary gained rows named by position (26 Dec): each
+  expected every exported line to carry an rs number. The code was right and the tests are corrected.
+- **A declared gap that the panel defines fails `check panel`.** `panel_additions/UNDEFINABLE.csv` already lets an
+  allele be declared beyond any definition (a deletion, or a name its source retired, as CPIC retired NUDT15 `*2`).
+  One declared there and also defined by a haplotype line now fails, because the two files then contradict each other.
 - **`check alleles` and `check indels` hold a row against the assembly it stands on.** Both read the spec's
   `genome_build` alone, so a module that publishes on a newer assembly than its rows are written on (D44) had every
   row read on the wrong one: a wrong base, or "not held on this machine". They now read `rows_genome_build` from the

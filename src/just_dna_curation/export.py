@@ -132,6 +132,7 @@ class Gap(StrEnum):
     UNIT_CITE_STRIPPED = "effect_unit naming its cites: the cites left in the row, the unit written without them (the report prints it)"
     ANCESTRY_FROM_VOCAB = "study line without ancestry: its paper's codes for that population from vocab.yaml study_ancestry written on it"
     UNIT_CARRIED = "anchor study without effect_unit: the row's effect_unit written on it (same allele, same effect size)"
+    COLUMN_ADDED = "column the seed's header lacks, added at its end because a row writes it"
     HERITABILITY_NO_VOCAB = "no heritability table: the module has no row and no vocabulary to read one from"
     HERITABILITY_WHY = "report section with no heritability figure whose vocabulary reason says neither 'not yet found' nor 'not applicable': written as unknown"
 
@@ -326,6 +327,27 @@ def _anchor(row: dict, trait: str | None) -> dict | None:
     return next((s for s in row.get("studies") or [] if s.get("role") == "anchor" and s.get("trait") == trait), None)
 
 
+# what a genotype may state of itself beyond its result: whether a reader can act on it, and the step to take.
+# just-dna-lite's list of results to confirm with a doctor reads both from the variant line.
+OWN_COLUMNS = ("actionability", "conclusion_concise")
+
+
+def grow_header(header: list[str], seed: list[list[str]], rows: dict, out) -> None:
+    """A column of OWN_COLUMNS that a kept row writes and the seed's header lacks, added at the header's end with an
+    empty cell on every seed line, and counted. The seed's own columns keep their order; a module whose rows write
+    neither is exported byte for byte as before."""
+    for column in OWN_COLUMNS:
+        if column in header:
+            continue
+        if any(isinstance(g, dict) and g.get(column) is not None
+               for _, row in rows.values() if row.get("verdict") != "dropped"
+               for g in row.get("genotypes") or []):
+            header.append(column)
+            for line in seed:
+                line.append("")
+            out.gap(Gap.COLUMN_ADDED, f"variants.csv {column}")
+
+
 def variant_lines(row: dict, path: Path, seed_for: list[dict[str, str]], ctx: _Context) -> list[dict[str, str]]:
     """The row's genotypes as variants.csv lines (column -> cell), sorted by genotype."""
     out, vocab = ctx.out, ctx.vocab
@@ -397,6 +419,9 @@ def variant_lines(row: dict, path: Path, seed_for: list[dict[str, str]], ctx: _C
             weight = genotype_weight(scale, w, g["genotype"].split("/").count(allele))
         values = {**shared, "genotype": g["genotype"], "weight": weight, "state": g["state"],
                   "direction": g["state"], "phenotype": g.get("phenotype") or genotype_headline(row, g, ctx.vocab), "conclusion": " ".join(str(g["conclusion"]).split())}
+        for key in OWN_COLUMNS:  # written only where the genotype states it; the format's own list checks the first
+            if g.get(key) is not None:
+                values[key] = " ".join(str(g[key]).split())
         if "effect_size" in g:  # this genotype's own figure in place of the row's (check.own_figure_problems)
             values["effect_size"] = _number(g["effect_size"])
         elif g.get("phenotype") and NO_ESTIMATE.search(str(g["phenotype"])):
@@ -923,6 +948,8 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
     seed_by_rsid: dict[str, list[dict[str, str]]] = defaultdict(list)
     for d in v_dicts:
         seed_by_rsid[d["rsid"]].append(d)
+    v_header = list(v_header)
+    grow_header(v_header, v_seed, rows, out)
     built_v: dict[str, list[list[str]]] = {}
     built_s: dict[str, list[list[str]]] = {}
     for key, (path, row) in rows.items():

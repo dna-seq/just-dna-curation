@@ -197,6 +197,14 @@ def test_a_declared_gap_is_reported_with_its_reason_rather_than_passing_silently
     assert "structural_variant" in found(folder, Kind.COMPUTED)[f"CYP2C19 {gone} undefinable"]
 
 
+def test_an_allele_declared_undefinable_that_the_panel_defines_is_refused(folder: Path) -> None:
+    """A declaration and a definition of the same allele say opposite things, so one of them is wrong."""
+    still_defined = rows(folder / "seed" / "haplotypes.csv")[-1]["haplotype_name"]
+    assert found(folder, Kind.RULE) == {}
+    declare(folder, still_defined)
+    assert "one of the two is wrong" in found(folder, Kind.RULE)[f"CYP2C19 {still_defined}"]
+
+
 def test_a_reason_the_vocabulary_does_not_hold_is_refused(folder: Path) -> None:
     gone = undefine(folder)
     declare(folder, gone, reason="we_gave_up")

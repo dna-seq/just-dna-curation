@@ -721,7 +721,8 @@ STUDY_FIELDS = frozenset({"note", "quote", "quote_absent", "role", "trait", "pop
                           "proxy_rsid", "sample_size", "sample_unit", "n_cases", "curator"})
 EFFECT_FIELDS = frozenset({"effect_allele", "effect_size", "effect_measure", "effect_unit", "effect_model",
                            "oriented_from", "direction", "weight_scale", "cites"})
-GENOTYPE_FIELDS = frozenset({"genotype", "state", "phenotype", "conclusion", "weight", "effect_size"})
+GENOTYPE_FIELDS = frozenset({"genotype", "state", "phenotype", "conclusion", "weight", "effect_size",
+                             "actionability", "conclusion_concise"})
 # a diplotype row (docs/FORMATS.md): keyed on gene, allele pair and drug, one entry per clinical context
 DIPLOTYPE_ROW_FIELDS = (ROW_FIELDS - {"rsid", "effect", "genotypes", "clinvar"}) | {"diplotype", "drug", "phenotype_call", "contexts"}
 CONTEXT_FIELDS = frozenset({"clinical_context", "recommendation_strength", "state", "phenotype", "conclusion", "response"})
@@ -1598,6 +1599,12 @@ def check_panel(folder: Path, module: str) -> list[Finding]:
             findings.append(Finding(Kind.RULE, module, dip, f"{gene} {name}",
                                     f"named by {used[(gene, name)]} line(s) of {dip.name} and defined by no line of "
                                     f"{hap.name}: a pair naming it can never be matched"))
+    for gene, name in sorted(undefinable):
+        if name in defined.get(gene, {}):
+            # the two files say opposite things of one allele, and the declaration would hide whichever is wrong
+            findings.append(Finding(Kind.RULE, module, additions / UNDEFINABLE, f"{gene} {name}",
+                                    f"declared undefinable ({undefinable[(gene, name)]}) and defined by a line of "
+                                    f"{hap.name} or of panel_additions: one of the two is wrong"))
     never = sorted((g, a) for g, alleles in defined.items() for a in alleles if (g, a) not in used)
     if never:
         findings.append(Finding(Kind.COMPUTED, module, hap, "defined and never paired",
@@ -1812,6 +1819,14 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
                     c.add(Kind.RULE, f"{where}phenotype", detail)
                 for field, detail in mirror_letter_problems(phenotype, state, row, gt):
                     c.add(Kind.RULE, f"{where}{field}", detail)
+                # a report lists a result marked actionable among those to confirm with a doctor, and the step it
+                # prints there is this genotype's conclusion_concise: a marked result with no step is listed with nothing
+                concise = g.get("conclusion_concise")
+                if concise is not None and not (isinstance(concise, str) and concise.strip()):
+                    c.add(Kind.RULE, f"{where}conclusion_concise", "the step a reader is to take, in words; or leave it out")
+                if g.get("actionability") == "actionable" and not (isinstance(concise, str) and concise.strip()):
+                    c.add(Kind.RULE, f"{where}conclusion_concise",
+                          "required beside actionability: actionable (the report prints it as the step to take)")
                 conclusion = c.need(g, "conclusion", where)
                 for field, text in (("phenotype", phenotype), ("conclusion", conclusion)):
                     if isinstance(text, str):

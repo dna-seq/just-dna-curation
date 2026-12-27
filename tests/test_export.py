@@ -463,7 +463,7 @@ def test_a_weightless_vocabulary_blanks_the_seed_lines_weights_too(tree: Path) -
     curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
     after = table(export_module(tree, MODULE).variants)
     seeded = [r for r in seed(tree) if r["rsid"] not in curated]
-    kept = [r for r in after if r["rsid"] not in curated]
+    kept = [r for r in after if r["rsid"] and r["rsid"] not in curated]  # no rs number: a row named by position
     assert any(r["weight"] for r in seeded)  # the fixture's seed carries hand weights to blank
     assert [r["weight"] for r in kept] == [""] * len(kept)
     assert [{**r, "weight": ""} for r in seeded] == kept
@@ -497,7 +497,8 @@ def test_a_tier_priority_in_the_vocabulary_is_written_over_the_seed_convention(t
     for x in after:
         if x["rsid"] in rows and rows[x["rsid"]]["verdict"] != "dropped":
             assert x["priority"] == pick[rows[x["rsid"]]["tier"]["value"]]
-    assert [x for x in after if x["rsid"] not in rows] == [x for x in before if x["rsid"] not in rows]
+    seeds = lambda lines: [x for x in lines if x["rsid"] and x["rsid"] not in rows]  # noqa: E731  (no rs number: a row named by position)
+    assert seeds(after) == seeds(before)
     mutate_vocab(tree, lambda v: v["tiers"][0].update(priority="urgent"))
     with pytest.raises(Refused):
         export_module(tree, MODULE)
@@ -518,8 +519,9 @@ def _record(resolution: list[dict[str, str]], rsid: str) -> set[str]:
 def test_alleles_unchecked_without_a_resolution(tree: Path) -> None:
     result = export_module(tree, MODULE)
     reasons = {r: details for r, _, details in result.by_reason()}
-    exported = {r["rsid"] for r in table(result.variants) if r["genotype"]}
-    assert set(reasons[Gap.ALLELES_UNCHECKED]) == exported  # unknown, said per rsid, never a pass
+    # a line named by position has no rsid to look up: its own letters are its record, and `check indels` holds them
+    exported = {r["rsid"] for r in table(result.variants) if r["genotype"] and r["rsid"]}
+    assert exported and set(reasons[Gap.ALLELES_UNCHECKED]) == exported  # unknown, said per rsid, never a pass
 
 
 def test_a_seed_allele_off_the_record_is_reported_and_a_rows_refuses(tree: Path) -> None:

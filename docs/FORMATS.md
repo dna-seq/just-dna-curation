@@ -116,6 +116,12 @@ One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`).
   `state` (`risk`, `protective`, `neutral`), `phenotype` (the reader's headline, at most six words),
   `conclusion` (plain words, every claim about the effect resting on a cite of the row), and `weight` only on a
   `legacy` row: the seed's hand-set weight, as the requirements keep it.
+  `actionability`, optional, says whether a reader can act on this genotype's result: one of the words the
+  installed just-dna-format lists for it (`actionable`, `preventable`, `pharmacogenomic`, `incurable`, `reproductive`,
+  `descriptive`, `modifiable` as this line is written; the check reads the library's list, not this one).
+  just-dna-lite's report lists a genotype marked `actionable` among the results to confirm with a doctor and prints
+  its `conclusion_concise` as the step, so that field is required beside `actionable` and is worded as what to do.
+  Mark the genotypes the step applies to and no other: a genotype with no copy of the studied version is not marked.
   `effect_size` is written on a genotype only where a study gives that genotype a figure of its own, as two copies of
   factor V Leiden have (11.45, where one copy has 4.22). The export then writes it on that line in place of the row's. A
   study of the row must state the same figure, allele and measure with its `effect_unit`, and the row's scale must weigh nothing.
@@ -282,6 +288,9 @@ the module still fails; the row exists to record what was tried and when, and th
 The first two stop the failure and are reported as `computed`, with the reason named, so a cleared gap is visible
 rather than silent. A declaration states `detail` and `source` or it is refused: it is a claim about a source, so it
 says which source and what that source says.
+A declaration of an allele that a haplotype line defines, the panel's or one of ours, fails: the two files then say
+opposite things of one allele. The file serves a name its source retired as well as a deletion: NUDT15 `*2`, which
+CPIC made a sub-allele of `*3` and no longer defines, is `source_defines_none`.
 
 **A published multi-SNP prediction model** is carried by the format since 0.12 and checked here since RM34.
 `meta.csv` declares the model and its `link` (`identity` or `multinomial_logit`, and `versus` names the reference
