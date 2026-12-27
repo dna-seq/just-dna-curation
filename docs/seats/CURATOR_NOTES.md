@@ -29,6 +29,12 @@ waits on me.**
   `git status index/` shows changes, check them and commit "Joint index: ..." alone.
 - **Blood clot note** (13f4d495e): the paper's own workbook names ARHGAP42 in two cells of the row and ARHGAP4 in two
   others; the supplement is in the cache now.
+- **22:55 UTC:** the keratoconus row and note corrected (7d4655fe9: the main text does name chr21q2, my search
+  missed it) and the joint index committed (f0e25667d); nothing of the index is left to do. Two lessons: search a
+  cached text for the rs number itself before saying a paper does not name something; a reading heading is exactly
+  `## Reading YYYY-MM-DD, <depth>, <module>`, and the note's `depth` line follows its deepest reading.
+- **DPYD waits on the lead** (the module seat, 655573963): the export does not know the `pharm_variants` table; the
+  lead chooses between teaching it that table and a plain variants table. No DPYD row before that.
 - Phenytoin stays held (the roadmap's first item). The older blocks below still give the scripts and the facts.
 
 ## State (2026-12-27, 20:45 UTC, before a reset; superseded by the block above)
