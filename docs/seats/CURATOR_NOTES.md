@@ -2,6 +2,18 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-27, 18:00 CET)
+
+- **The scout has my answer on mistakes found in papers** (reply 655485794 under 655484535), so the "owed to the scout"
+  line of the 17:10 block is done. Sent: three candidates the list lacked (Zheng 2021's rs2186797 line, whose cohort
+  signs go against its odds ratio; Rayat 2022's swapped letters at rs17465637; Hill 2020's letter columns, a question
+  only), my second look at the coronary X entry (the two lines are the only ones of 30 that do not fit; an error near
+  0.004 to 0.005 would), and what I looked at and left out.
+- **Keratoconus region 33 is corrected** (cfde524d7): the band is the odd cell of Table 1, not the rs number; still no row.
+- **A corpus note's old conclusion is corrected below it, never edited**: `## Correction <date>, <depth>, <module>` with the
+  lines quoted, then `curate check quotes --module M`.
+- Everything else stands as the 17:10 block says: next rows are atomoxetine, then metoprolol.
+
 ## State (2026-12-27, 17:10 CET, before a reset)
 
 **Nothing of mine is half done; everything is pushed** (last: 96d0bc978).
