@@ -4,13 +4,14 @@ module:
   title: Medicines
   description: 'How inherited differences in genes that switch medicines on or clear them change what a named medicine
     does, read as pairs of gene versions and the guideline of the international group that writes prescribing
-    guidelines (CPIC). First release: clopidogrel and CYP2C19. Each
+    guidelines (CPIC). It covers clopidogrel, four stomach-acid blockers,
+    citalopram and escitalopram, all through the gene CYP2C19. Each
     medicine is its own answer; nothing here tells anyone to start, stop or change a medicine.'
   report_title: Medicines
   icon: pills
   color: '#6435c9'
   icon_set: fomantic
-  version: 0.1.3
+  version: 0.2.0
 defaults:
   curator: just-dna-seq
   method: clinical-guideline
