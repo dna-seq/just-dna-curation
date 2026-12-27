@@ -2,7 +2,10 @@
 #
 # Started 2026-12-26 with the pilot's one section, alcohol use disorder as doctors diagnose it. A trait is added here
 # in the commit of its first row. A screening questionnaire's score is not a diagnosis: a result that pools the two
-# (Zhou 2023's "problematic alcohol use") is no source for this section (REQUIREMENTS.md, order of curation, step 2).
+# (Zhou 2023's "problematic alcohol use") is no source for that section (REQUIREMENTS.md, order of curation, step 2).
+# Since 2026-12-27 the pooled measure has a section of its own, the habits trait "problematic alcohol use" of
+# REQUIREMENTS.md's table, on the model-reviewer's recommendation (655591457): the diagnosis-only pilot is held
+# because its source prints no direction for any variant, and this section goes first.
 
 traits:
   # A diagnosis of alcohol abuse or dependence. The EFO search (OLS4, 2026-12-26) returns no one current term for
@@ -11,6 +14,9 @@ traits:
   # "alcohol use disorder measurement" (EFO_0009458) is the questionnaire score this section leaves out. The source
   # is not in the GWAS Catalog, so no deposit settles it. Null until a term fits.
   alcohol_use_disorder: null
+  # Diagnosis or a questionnaire's problem score, counted together. No EFO term covers the pair: "alcohol use disorder
+  # measurement" (EFO_0009458) is the questionnaire half alone. Null until a term fits.
+  problematic_alcohol_use: null
 
 tiers:
   - name: A
@@ -45,6 +51,13 @@ groups:
       Icick 2025 (PMID 40322774), Supplementary Table 2: the independent genome-wide significant variants of its
       pooled analysis of diagnosed cases, by ancestry
 
+  problematic_alcohol_use_lead:
+    method: gwas-lead
+    category: "Problem drinking: a doctor's diagnosis of alcohol use disorder or problems caused by drinking, counted together"
+    source: >-
+      Zhou 2023 (PMID 38062264), Supplementary Table 1, European block: the independent genome-wide significant
+      variants of its pooled analysis of diagnosed cases and a questionnaire's problem score
+
 directions: [higher, lower, unknown]
 
 orientation: >-
@@ -52,11 +65,12 @@ orientation: >-
 
 headline:
   alcohol_use_disorder: {name: "Alcohol use disorder", higher: "Alcohol use disorder", lower: "Alcohol use disorder"}
+  problematic_alcohol_use: {name: "Problem drinking", higher: "More problem drinking", lower: "Less problem drinking"}
 
 weight_scales:
   none:
     compute: none
-    groups: [alcohol_use_disorder_lead]
+    groups: [alcohol_use_disorder_lead, problematic_alcohol_use_lead]
 
 significance:
   significant: 5.0e-8
@@ -84,3 +98,17 @@ heritability:
     groups: [alcohol_use_disorder_lead]
     short: "Alcohol use disorder, everything inherited"
     note: "About 50 %, as the study's introduction gives it from an earlier twin study this module has not read itself"
+  - trait: "Problem drinking"
+    kind: snp
+    value: "0.124–0.162"
+    cites: ["pmid-38062264#q7"]
+    groups: [problematic_alcohol_use_lead]
+    short: "Problem drinking, from common spots"
+    note: "Between about 12 % and 16 % of the differences between people in whether they develop problem drinking, as the study these rows come from estimates it for people of European, African and Latin American ancestry: what common spots across the genome explain together"
+  - trait: "Problem drinking"
+    kind: twin
+    value: "0.50"
+    cites: ["pmid-38062264#q1"]
+    groups: [problematic_alcohol_use_lead]
+    short: "Problem drinking, everything inherited"
+    note: "About 50 % for alcohol use disorder, as the study's introduction gives it from an earlier twin study this module has not read itself"

@@ -4,6 +4,14 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **Six rows written from Zhou 2023 (2026-12-27)**, after the model-reviewer approved the switch (655591457): ADH1B
+  rs1229984 at tier A (replicated in the African, Latin American and East Asian samples), and KLB, GCKR, SLC39A8, FTO and
+  BDNF at tier B. One section, problem drinking, every genotype neutral, no weights. Zhou's beta is a Z-score put on a
+  standard scale, not odds, so each row gives the direction only and prints no multiple. The planned seventh, rs61687445,
+  is left out: it lies 91 kb from DRD2 and the paper's gene label for it is uncertain. `check rows`, `check quotes`,
+  `check reader` and `check alleles` pass. REQUIREMENTS.md still names Icick's endpoint; changing its line is the
+  person's (the file is not the curator's). Next: the module seat's export and the reviewer's reading of the section.
+
 - **The pilot paper's supplement is read (2026-12-27) and holds no direction for any variant**: its table of independent
   leads (Supplementary Table 1 in PMC's author-manuscript copy) gives the locus, the probability and the heterogeneity, and
   no effect allele, Z-score or effect size. Facts: the note pmid-40322774, reading of 2026-12-27. So Icick 2025 cannot carry
