@@ -65,7 +65,7 @@ The curator's order of work for this module, and why that order.
 - Held: two glaucoma indels, rs200621439 (study frequency 0.32, Ensembl 0.125: maybe another variant) and rs59101260 (a run of 18 A with 17 recorded lengths, often misread).
 - **Added 2026-12-27: keratoconus region 33 is a row, `rs76747345`, tier B** (asked again by the scout, 655566371).
   Table 1's band 20q13.31 is read as the slip: the chromosome, position, rs number, effect and error are this
-  variant's, Supplementary Data 2 places it at 21q, and its three results pooled give the printed effect. Written
+  variant's, the main text and Supplementary Data 2 place it at chr21q2, and its three results pooled give the printed effect. Written
   for the less common G (1.72 times the odds per copy, about 1.5 % of European chromosomes). Not confirmed by the
   South Asian group, and the European replication was too small to tell; the African group has no result. What
   Supplementary Data 4's 20:55336460 is stays unexplained and is said in the row's reason. The hold as it stood:

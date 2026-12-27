@@ -4,6 +4,15 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **The pilot paper's supplement is read (2026-12-27) and holds no direction for any variant**: its table of independent
+  leads (Supplementary Table 1 in PMC's author-manuscript copy) gives the locus, the probability and the heterogeneity, and
+  no effect allele, Z-score or effect size. Facts: the note pmid-40322774, reading of 2026-12-27. So Icick 2025 cannot carry
+  a row on its own. **Proposed to the model-reviewer** (the module's topic): the pilot takes its rows from Zhou 2023
+  (pmid-38062264, problematic alcohol use, 1.08 million people, already in the corpus at full text), whose Supplementary Table 1
+  gives each lead's effect allele, Z-score, beta and P (seen 2026-12-27; the beta's unit still to be read in its Methods), and Icick's P stays as a cross-check where both name the same lead. Its cost: the endpoint
+  widens from diagnosed alcohol use disorder to problematic alcohol use (diagnoses plus a questionnaire's problem
+  subscale), which REQUIREMENTS.md's line and the section's text must then say. Default until the reviewer answers: no row.
+
 - **The pilot, alcohol use disorder as doctors diagnose it (Icick 2025, pmid-40322774), started 2026-12-26.** The main text is
   read and noted. What holds the rows is the paper's Supplementary Table 2, the independent variants by ancestry, which no route
   served that night: PMC asks a captcha before any supplementary file, Europe PMC refuses them (the article is not open access

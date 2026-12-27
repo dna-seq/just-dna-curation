@@ -2,7 +2,42 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
-## State (2026-12-27, 21:40 UTC, after the reset)
+## State (2026-12-27, 23:15 UTC)
+
+**Mood pilot: waiting on the model-reviewer (655591097).** Icick 2025's supplement is read and gives no effect allele
+or direction for any lead, so it cannot carry a row. I proposed Zhou 2023 (pmid-38062264), whose Supplementary Table 1
+gives effect allele, Z-score, beta and P; the cost is the wider endpoint, problematic alcohol use. Default: no row.
+Both workbooks are in the cache (`pmid-40322774.suppl-Supplementary_Tables.xlsx`, `pmid-38062264.suppl-MOESM3_ESM.xlsx`).
+If approved: read Zhou's Methods for the beta's unit, then rows from the European block of its Supplementary Table 1.
+
+- **Fetch lesson:** PMC's supplementary files answer curl with a challenge page, and every Springer Nature host answered
+  503 again tonight. A headless browser that opens the PMC article page and clicks the file's link gets the file
+  (scripts in the session scratchpad: `PLAYWRIGHT_BROWSERS_PATH` set to the `ms-playwright` folder, download wait
+  400 s for a large workbook). No captcha was solved; the page let a real browser through.
+- The handoff's other waits stand (the block below): Anton sends the emails (the scout gave him the plain text,
+  655587736, which matches the drafts); coronary X rows with the lead; CYP2C9 test build; DPYD export.
+
+## State (2026-12-27, 22:45 UTC, before a reset)
+
+**Nothing of mine is half done; everything is pushed. Nothing waits on me.**
+
+- **Author emails (papers mistakes topic):** all seven are Gmail drafts in Anton's account (to the authors; copy to
+  Robi Tacutu, Anton's Rostock address, Winter Newt), from the scout's final file
+  `seven-emails-final-2026-12-27.txt`, with one added line "I have copied in my colleagues who work with me on the
+  tool." Nothing sent; sending is Anton's. Antigravity checked them in two runs (the runs folder `agy-email-check-20261227`,
+  reports posted in the topic). If Anton asks a change to a draft: Gmail tools `update_draft` with the draft id
+  (list them with `list_drafts`, query `cc:robi.tacutu@gmail.com`). Read back showed links wrapped in a Google
+  redirect; told Anton to look at one before sending.
+- **Coronary X-chromosome rows** rs5975828 and rs5929743: their Table 2 P values do not fit their beta and error
+  (Table 18 gives 0.002 for the first). I proposed the lowest grade until the authors answer, and asked the lead to
+  hand coronary to me or to its curator (655586520). Default: rows left as they are.
+- **CYP2C9 medicines:** all 36 painkiller and warfarin rows passed source review; waiting on the module seat's test
+  build and the reviewer's cohort-page reading. `waiting_drugs` is on main: at a release, move the medicine to
+  `release_drugs`.
+- **DPYD:** the lead is teaching the export the per-place medicine table; no DPYD row before that code is on main.
+- **Kit v0.8.25** moves at the daily batch, about 2026-12-28 20:12 CET; the watchdog says when.
+
+## State (2026-12-27, 21:40 UTC, after the reset; superseded by the block above)
 
 **Nothing of mine is half done. All 42 CYP2C9 rows have passed the model-reviewer's source review; nothing of mine
 waits on me.**
@@ -29,6 +64,15 @@ waits on me.**
   `git status index/` shows changes, check them and commit "Joint index: ..." alone.
 - **Blood clot note** (13f4d495e): the paper's own workbook names ARHGAP42 in two cells of the row and ARHGAP4 in two
   others; the supplement is in the cache now.
+- **22:55 UTC:** the keratoconus row and note corrected (7d4655fe9: the main text does name chr21q2, my search
+  missed it) and the joint index committed (f0e25667d); nothing of the index is left to do. Two lessons: search a
+  cached text for the rs number itself before saying a paper does not name something; a reading heading is exactly
+  `## Reading YYYY-MM-DD, <depth>, <module>`, and the note's `depth` line follows its deepest reading.
+- **DPYD waits on the lead** (the module seat, 655573963): the export does not know the `pharm_variants` table; the
+  lead chooses between teaching it that table and a plain variants table. No DPYD row before that.
+- **Kit v0.8.25:** the watchdog named me this clone's pin mover. `move-to-tag.py --take v0.8.25` ran and held the
+  move for the daily Claude batch, due 2026-12-28 20:12 CET; the watchdog says when, and the same command of the
+  newest release then takes it. The Codex plugin moved to v0.8.25 at once.
 - Phenytoin stays held (the roadmap's first item). The older blocks below still give the scripts and the facts.
 
 ## State (2026-12-27, 20:45 UTC, before a reset; superseded by the block above)

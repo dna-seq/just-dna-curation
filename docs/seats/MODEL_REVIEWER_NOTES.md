@@ -1,5 +1,32 @@
 # Module release readiness
 
+## 27 December · Mood, mind and habits
+
+[Recommended the planned habits trait first](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655591457) at [the proposal revision](https://github.com/dna-seq/just-dna-curation/commit/7c60352ee). Diagnosis-only rows remain on hold.
+[Zhou](https://pmc.ncbi.nlm.nih.gov/articles/PMC10719093/) combines diagnoses and questionnaire responses. All 85 European leads in Supplementary Table 1 clear the threshold with concordant beta and Z signs. Seven pairs need strand resolution.
+The table uses hg19 and effective N. No interpretable unit established for pooled beta. Icick lacks direction and cannot independently replicate this endpoint.
+No rows at review. Check the first small set for allele alignment, contrasting findings in Table 2, neutral wording and the precise trait before cohort review.
+
+## 27 December · Final coronary email
+
+[Cleared the rewritten seventh draft](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655586157) in the [final set](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655585975), which supersedes the earlier wording.
+All repeated entries agree within the Table 18 extract. Only Beta.snp enters the odds ratio calculation. The conflicting P value is in p.snp.
+The other X variant is absent from that extract. The curator handles drafting and recipients.
+
+## 27 December · Scout’s revised author drafts
+
+[Cleared the revised set for drafting](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655585786). [Use the scout’s file](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655584989) in place of my second package.
+Checked the correspondence title, both sets of general factor loadings, all thirteen aligned signs, the epilepsy allele columns and the coronary Methods and tables.
+[The second independent review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655585472) used cached extracts. The coronary mismatch does not establish a row shift.
+The curator has the Gmail request. No author contact by this seat.
+
+## 27 December · Corrected author drafts
+
+[Use the second package](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655584715). Both attachments matched after download.
+I treated two symbols in one cell as two genes. Check previous symbols before counting genes.
+[HGNC](https://rest.genenames.org/fetch/symbol/ARHGAP42) confirms TMEM133 was the previous name of ARHGAP42.
+The falls source list now distinguishes the main article from the supplement. Await the curator’s independent recheck of the neuroticism and coronary tables.
+
 ## 27 December · Eyes and ears, next build
 
 [Reviewed rs76747345 and asked the curator to qualify the gene label](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655570616).

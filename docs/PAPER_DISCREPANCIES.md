@@ -383,7 +383,7 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Where:** Supplementary Table 2, rs5929743 and rs5975828
 - **Printed:** 4.91e-9 and 9.40e-9
 - **Probably should say:** Unknown. The authors may have used another test.
-- **How we know:** The printed effects and errors give 0.021 and 0.0014 in a standard two-sided test. The other 31 lines of the table differ from this test by a factor of 20 at most, these two by more than 100,000.
+- **How we know:** The printed effects and errors give 0.021 and 0.0014 in a standard two-sided test. The other 31 lines of the table differ from this test by a factor of 20 at most, these two by more than 100,000. For rs5975828, Supplementary Table 18 gives the same effect and error with P = 0.002055.
 - **Our results it touches:** rs5929743 and rs5975828 in Coronary, whose texts say that the size is uncertain
 - **Class:** would change a result
 - **Second check:** the curator, 2026-12-27, repeated the sum; the exact test used is unknown
@@ -454,8 +454,8 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Paper:** Tcheandjieu 2022, Nature Medicine, PMID 35915156, DOI 10.1038/s41591-022-01891-3
 - **Where:** Supplementary Table 2, rs1867073, rs1223583 and rs7177107
 - **Printed:** Odds ratios 0.97, 1.02 and 1.03 beside logarithms of 0.0239, 0.0392 and 0.0561
-- **Probably should say:** Unknown. The authors must say which column is right.
-- **How we know:** The logarithms give odds ratios of about 1.02, 1.04 and 1.06. At rs1867073 the two columns point in opposite directions.
+- **Probably should say:** Probably the figures of Supplementary Table 18: 0.0239, −0.0294 and 0.0303 for rs1223583, rs1867073 and rs7177107.
+- **How we know:** The logarithms give odds ratios of about 1.02, 1.04 and 1.06. At rs1867073 the two columns point in opposite directions. The logarithms in Supplementary Table 18 fit the printed odds ratios.
 - **Our results it touches:** rs7177107 in Coronary, carried from the older version of the module
 - **Class:** would change a result
 - **Second check:** the model-reviewer, 2026-12-27, confirms what is printed; the explanation is open

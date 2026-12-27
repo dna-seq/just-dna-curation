@@ -95,6 +95,28 @@ Three things for whoever builds the next rung (RM47):
 
 ## Where it stands, 2026-12-27 16:20 CET by the machine's clock — start here (the sections below are older)
 
+**Added 2026-12-27 at 23:30 CET by the machine's clock: read this block first.**
+- **Anton's order tonight: a cat module, and the dog module far wider than ten places** (655579118, 655580416; my
+  answer 655593623, the seats' orders 655593651). `modules/cat_traits` exists with its requirements; the curator
+  writes 33 variants from `scout/leads/rm48-cat-candidates.tsv`, illness first, then widens dog_traits from the dog
+  table. I gave just-dna-lite's lead the evening of 29 Dec as my estimate for a first cat build it can run on six real
+  cats. **Check on 28 Dec that the curator started; say so early if the estimate will not hold.** The newest cat
+  assembly is in the assemblies folder (a link to kron-fm's copy, with NCBI's report). Board posts p26 and p27 are current.
+  OMIA still names no licence; https://github.com/longevity-genie/desk/issues/244 is open and would let us carry hundreds.
+- **My open plan item: the export and the checks learn `pharm_variants.csv` for DPYD** (estimate 30 Dec). Not started.
+  Design notes: the pulled DPYD panel is that table (30 lines, 3 places); the format's `PharmVariantRow` has `drug`
+  and `conclusion` required, with genotype, phenotype_category, evidence_level, response, conclusion_concise, and no
+  state, strength or context column. A row kind keyed on place and drug with one entry per genotype is what I meant
+  to write; `release_drugs` and `waiting_drugs` apply to it as to a pair row.
+- **Format 0.15:** branch `lead/format-015` in the worktree `.worktrees/lead-ins`, pins at 0.15, environment built.
+  The suite on it (array 7056311) shows failures in `tests/test_check_quotes.py` (seven tests) and one in
+  `tests/test_own_figure.py`; **not read yet**. First find out whether they fail on main too (the corpus moved
+  tonight) before blaming the libraries. Production moves to 0.15 once just-dna-lite 0.3.28 is out (Anton approved
+  its publish tonight) or on 5 Jan; then our pins and the plugin pin move.
+- The curator holds the two heart disease rows on the X chromosome for one change (lower their grade), on my word.
+- The emails to authors are Anton's to send; the scout, curator and model-reviewer prepared and checked them.
+- No retro was run again. The kit is at v0.8.24 in this session; v0.8.25 is out and the machine's batch takes it.
+
 **Added 2026-12-27 at 21:10 CET by the machine's clock.**
 - **The intelligence score check is done and told to Anton** (655566621): we could not tell; `docs/SCORES_RESULT.md`. The
   read is made (`read.started` exists) and is never run again. just-dna-lite's lead has the files' place (655563471).

@@ -31,6 +31,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 23 | smell | | not assessed: antonkulaga/smell 0.1.3 |
 | 24 | statin_response | curator | 0.3.8 in production (just-dna-seq, 26 Dec); next: the direction of the SLCO1B1 medicine rows |
 | 25 | drug_response | curator | 0.2.1 in production (27 Dec): seven medicines through CYP2C19; 0.3.1 on the test registry adds thirteen through TPMT, NUDT15 and CYP2D6 and waits for its page and review; the curator is writing the CYP2C9 anti-inflammatory medicines |
-| 26 | dog_traits | curator | ten rows, never published; the spec states its species since 26 Dec. It compiles on ROS_Cfam_1.0 in a rehearsal; the switch waits for two checks to read the rows' own assembly, and a publish for the run on a real dog |
+| 26 | dog_traits | curator | curating: widened on Anton's word (27 Dec), inherited illness first, from the scout's 36 candidates; the first ten rows compile on ROS_Cfam_1.0 and ran on six real dogs |
+| 27 | cat_traits | curator | ready: requirements written 27 Dec; 33 candidates in the scout's table; just-dna-lite's lead holds six real cats to run it on. Written before the dog widening, because no cat module exists at all |
 
 States: `waits for REQUIREMENTS.md`, `ready`, `curating`, `blocked: <why>`, `done <version>`.
