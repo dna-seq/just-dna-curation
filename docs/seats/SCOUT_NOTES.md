@@ -375,4 +375,8 @@ mood_mind_habits:
   on one flank only, AMHR2 on none. Papers were read as abstracts; the flag names each row whose abstract does not say
   the inheritance (22) or whose treatment remark still needs a source (9). Left for later: VWF type 1's discovery paper,
   VWF types 2 and 3, SLC7A9, GAA, RYR1, ATP7B, CNGB3, BCAN, and the large insertions and deletions, FGF4 among them.
-  Tool: `catpos.py` takes `SP=dog` too.
+  Tool: `catpos.py` takes `SP=dog` too. The same night the lead
+  allowed rows resting on OMIA's record alone (no licence stated), and `omiaplace.py` then `newplace.py` (beside
+  `catpos.py`) placed OMIA's whole dog list: 622 records, 373 more variants, 158 not placeable by script (mostly large
+  insertions and deletions). Rows marked "no, settle first" are those where the gene model and OMIA disagree. Breed,
+  trait and paper there are OMIA's words; no paper of them was read. The cat list can go through the same two scripts.
