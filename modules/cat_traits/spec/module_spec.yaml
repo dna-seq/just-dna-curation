@@ -1,0 +1,10 @@
+schema_version: '1.0'
+module:
+  name: cat_traits
+  title: Cat traits
+  report_title: Cat traits
+  description: What a cat's DNA says about its coat, its build and some inherited
+    illnesses
+  version: 0.1.0
+genome_build: F.catus_Fca126_mat1.0
+species: 9685

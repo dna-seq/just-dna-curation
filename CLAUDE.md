@@ -661,3 +661,9 @@ machine and this project that reading the code does not reveal.
   to use what they did in our genetic modules and ambiguity blocks us, maybe they will be more motivated to answer,
   as usually it implies potential citations". A letter opens with what we want to use from the paper and what the
   unclear point stops us from doing; it promises no citation in an article of ours, which is his to decide.
+- Anton, 2026-12-27, reading that the dog module reads ten places where the public catalogue lists hundreds: "There
+  are startups providing gene variants on cats and dogs. I believe there must be way more information than we provide
+  in a module", and "How did it happen? What blocked the most obvious OMIA check?" Nothing blocked it: the first
+  version was a proof and the lead never widened it, though the scout's checked tables had waited two days. **A module
+  built to prove a pipeline goes straight into the queue for its real size once the proof works**, and a scout's
+  finished candidate table is assigned the day it lands.
