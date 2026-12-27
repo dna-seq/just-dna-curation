@@ -1,6 +1,11 @@
 ## 2026-12-27
 
 - **dog_traits' spec names the assembly it publishes on, ROS_Cfam_1.0** (D44); its rows stay on CanFam3.1, which the vocabulary names. A scratch export carries all ten positions across with the reference base confirmed where each lands. At two of them the newer assembly reads differently from the older (5:63922309, where it carries the other letter, and the deletion at 16:57082945, three letters along), and the export rewrites the letters there; `check alleles` says unknown for those two, because it looks for no record where a plain lift does not match. Nothing is built yet.
+- Four more tests that the repository's real rows had outgrown are corrected; the code was right in each. Two of the
+  export's tests took a line with no rs number for a seed line, where it is a curated row named by position. One
+  looked a row's study lines up by article alone, where one article now gives a row two; and it expected a number of
+  people where the article states none and the cell is rightly empty. The diplotype release test narrowed the
+  release to one drug and kept the rows of the others, which `check rows` refuses; its fixture now takes them out.
 - The module-creator plugin's pin moves from v0.48.63 to v0.48.64, the tag whose version this machine's project
   record and marketplace clone hold since the module seat's update of this morning (read 27 Dec: both say 0.48.64).
   The pin follows what runs; what produced an artifact is still read from `spec/verification.json`.

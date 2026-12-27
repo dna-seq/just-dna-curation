@@ -197,8 +197,11 @@ def test_the_export_command_writes_a_panel_module(tree: Path) -> None:
 
 # ---- release_drugs: a seed of several panels, of which a release writes only the listed drugs' genes
 
-def merged_tree(tree: Path, release: list[str] | None) -> Path:
-    """The fixture's module re-seeded from the CYP2C19 and CYP2C9 panels merged, with `release_drugs` set."""
+def merged_tree(tree: Path, release: list[str] | None, *, rows_of_release_only: bool = False) -> Path:
+    """The fixture's module re-seeded from the CYP2C19 and CYP2C9 panels merged, with `release_drugs` set.
+
+    The module's real rows cover every drug it has released, and a row of a drug outside the list is refused, so a
+    test that narrows the list and still wants an export asks for the other drugs' rows to be taken out."""
     m = tree / "modules" / MODULE
     shutil.rmtree(m / "seed")
     for t in PANEL_TABLES:
@@ -210,11 +213,18 @@ def merged_tree(tree: Path, release: list[str] | None) -> Path:
     if release is not None:
         vocab["release_drugs"] = release
     (m / "vocab.yaml").write_text(yaml.safe_dump(vocab, sort_keys=False, allow_unicode=True))
+    if rows_of_release_only:
+        assert release is not None
+        rows = sorted((m / "rows").glob("*.yaml"))
+        gone = [p for p in rows if yaml.safe_load(p.read_text()).get("drug") not in release]
+        assert gone and len(gone) < len(rows)  # some rows leave and some stay, or the test below proves nothing
+        for p in gone:
+            p.unlink()
     return tree
 
 
 def test_a_release_writes_only_its_drugs_and_their_genes(tree: Path) -> None:
-    merged_tree(tree, ["clopidogrel"])
+    merged_tree(tree, ["clopidogrel"], rows_of_release_only=True)
     out = export_module(tree, MODULE)
     seed = table((tree / "modules" / MODULE / "seed" / "diplotypes.csv").read_text())
     got = table(out.diplotypes)

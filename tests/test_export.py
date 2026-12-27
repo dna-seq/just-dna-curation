@@ -282,15 +282,18 @@ def test_study_cells_carry_the_note_and_its_quote(tree: Path) -> None:
     result = export_module(tree, MODULE)
     studies = [r for r in table(result.studies) if r["rsid"] == FDB]
     assert len(studies) == len(row["studies"])
-    by_pmid = {r["pmid"]: r for r in studies}  # the export sorts a row's studies by pmid, not in the row's order
-    assert len(by_pmid) == len(studies)
+    # the export sorts a row's studies by pmid, not in the row's order, and one article may give a row two study
+    # lines (two quotes of it), so a line is found by its article and its quote together
+    by_key = {(r["pmid"], r["provenance_quote"]): r for r in studies}
+    assert len(by_key) == len(studies)
     for s in row["studies"]:
-        r = by_pmid[s["note"].removeprefix("pmid-")]
         note = load_note(tree / "corpus" / f"{s['note']}.md")
-        assert r["provenance_quote"] == note.quotes[s["quote"]].text
+        r = by_key[s["note"].removeprefix("pmid-"), note.quotes[s["quote"]].text]
         assert r["pmid"] == s["note"].removeprefix("pmid-")
         assert r["ancestry"].split(";") == s["ancestry"]
-        assert int(r["sample_size"]) == s["sample_size"] and r["curator"] == s["curator"]
+        # a study whose article states no number of people leaves the cell empty, never a zero
+        assert r["sample_size"] == ("" if s.get("sample_size") is None else str(s["sample_size"]))
+        assert r["curator"] == s["curator"]
     assert result.by_reason()[0][0] is Gap.STUDY_CI  # the interval has no column: reported, not dropped silently
 
 
@@ -562,7 +565,9 @@ def test_a_seed_text_fix_rewrites_the_kept_seed_lines_only(tree: Path) -> None:
     result = export_module(tree, MODULE)
     after = table(result.variants)
     for b, a in zip(before, after):
-        want = b["conclusion"].replace(words, "REPLACED") if b["rsid"] not in curated else b["conclusion"]
+        # a line with no rs number is a curated row named by position: it is no seed line either
+        seed_line = b["rsid"] and b["rsid"] not in curated
+        want = b["conclusion"].replace(words, "REPLACED") if seed_line else b["conclusion"]
         assert a["conclusion"] == want and {k: v for k, v in a.items() if k != "conclusion"} == \
             {k: v for k, v in b.items() if k != "conclusion"}
     assert result.counts["seed text fixes applied"] == sum(words in r["conclusion"] for r in kept)
@@ -617,7 +622,7 @@ def test_seed_values_write_each_kept_seed_line_headline_and_sentence_from_its_ow
     after = table(result.variants)
     written = none = 0
     for b, a in zip(before, after, strict=True):
-        if b["rsid"] in curated:
+        if not b["rsid"] or b["rsid"] in curated:  # no rs number: a curated row named by position
             assert a == b
             continue
         e = b["effect_allele"]

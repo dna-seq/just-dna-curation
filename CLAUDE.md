@@ -645,3 +645,10 @@ machine and this project that reading the code does not reveal.
   So every such letter is drafted in that topic, asks a question and never announces an error, names
   https://github.com/dna-seq/just-dna-lite openly, and carries the DOI link, the section or table, and the exact
   quote beside the one it disagrees with. Nothing is sent without his word. The file is `docs/PAPER_DISCREPANCIES.md`.
+- 2026-12-27: **a test on the repository's real rows breaks when the rows grow, and that is not a fault in the
+  rows.** Eleven tests failed on main within a day and a half, each because a module gained something its test had
+  assumed away: a row named by position (no rs number), a dropped row, a second study line from one article, a study
+  with no stated number of people, rows of drugs outside a narrowed release. Nobody ran the suite in that time, so
+  they piled up and hid whether anything real was broken. A seat that adds a new kind of row runs the suite before
+  it pushes (as a batch array; it is too long for the login node), and a test that reads the real rows states which
+  lines it means (a seed line, a curated line, a line with an rs number) instead of assuming every line is of one kind.
