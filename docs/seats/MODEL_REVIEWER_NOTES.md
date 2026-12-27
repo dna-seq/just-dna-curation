@@ -10,9 +10,10 @@ It reported no match for changes at rs7900194 or rs28371685, ambiguity for a mis
 and a common pair for missing rs7900194 with other sites at reference. Real file handling and display remain unverified.
 [Rechecked all 54 contexts at f476a6954](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655561254).
 The five painkillers pass source review again. The two-site and fallback claims are gone.
-Recheck two warfarin edits before build. The calculation estimates a stable daily dose (CPIC 2017, q29).
-The expanded-test contexts must distinguish inability to identify an allele from ignoring the site.
-Rendered results still need review.
+[Warfarin passed source review at ac77f6391](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655562338).
+All twelve contexts now describe the eventual daily dose. All six expanded contexts explain the need for separate testing.
+Compared the parsed rows with the parent commit. Only the requested sentences changed.
+Next, check the cohort page after the test build, including grade placement and ambiguous or missing results.
 Warfarin at e55aa35a3 passed the conditional grade and phenotype review in all twelve contexts.
 Keep the INR target and individual finding near the top. Check that the page places each grade beside its conditions.
 No warfarin lines were in the exported diplotypes. The separate phenytoin hold still applies.
