@@ -1679,3 +1679,5 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   Two lessons: `readme_on_page.py` cut a section's text at the next bullet only, so the last section of a group read "intro False"; fixed, and a "missing text" is searched on the page by eye before a readme says so. A study's
   heterogeneity column is read against the threshold the study states (Tcheandjieu: 0.0007), never 0.05. Just-dna-lite is fixing tables that stay wide when a phone view is widened.
 - 06:20: **drug_response 0.2.1 (469dfd79eb9d, content 78fd39e97fea) and coronary 2.4.16 (f40e21f14e4e, content 55af3a725873) are on the test registry**, pages asked of just-dna-lite/report-ui-builder. Then the usual: `page_check.sh`, review, scratch compile, production.
+- 06:35: **coronary 2.4.17 (ba5f56b39a43, content c84aaa71ce4e) replaces 2.4.16**, stopped in 655423777; its page is asked for in 655426157's thread. Just-dna-lite's wide-table fault is fixed (b9600ae3 there). The curator is adding
+  the thiopurine medicines to drug_response, so 0.2.1's `spec/` must be released before anything is exported into it again.

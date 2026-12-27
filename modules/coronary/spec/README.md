@@ -1,4 +1,4 @@
-# Coronary Artery Disease (coronary) — version 2.4.16
+# Coronary Artery Disease (coronary) — version 2.4.17
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
@@ -39,11 +39,13 @@ differ where you live. Do not multiply a percentage here by the odds of a DNA sp
 |---|---|---|---|
 | Coronary artery disease | From age 40 on, 49 in 100 men and 32 in 100 women get it | Framingham, United States: people examined in the 1970s, an older generation. Chest pain from the heart counts | PMID 10023892 |
 
-## What changed in 2.4.16
+## What changed in 2.4.17
 
-- **Two results on the X chromosome now say that their size is less certain:** rs5929743 and rs5975828. The uncertainty the study prints for them does not fit
-  the probability it prints. The study's own test found no disagreement between the groups that it pooled.
+- **Two results on the X chromosome now say that the size of their effect is uncertain:** rs5929743 and rs5975828. Two figures in the study's table do not agree with each other there:
+  the uncertainty it prints does not fit the probability it prints.
 - No spot, figure or direction of a result changed.
+
+Version 2.4.16 was a test build and was never released.
 
 ## What changed in 2.4.15
 

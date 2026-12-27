@@ -1,5 +1,7 @@
 ## 2026-12-27
 
+- **coronary 2.4.17 is on the test registry** (ba5f56b39a43) in place of 2.4.16, which the model-reviewer stopped: "found no disagreement" could read as proof that the study's groups agree. The two texts
+  (rs5929743, rs5975828) now say only that two figures in the study's table do not agree, so the size of the effect is uncertain.
 - **drug_response 0.2.1 and coronary 2.4.16 are on the test registry** (469dfd79eb9d, f40e21f14e4e): clopidogrel's results stand in plain words in the comparison table, and rs5929743 and rs5975828
   say that their size is less certain. Only those cells changed (63 and 6); both wait for a page and a review.
 - **Seven corrected modules are in production** (just-dna-seq), each with the digest that the model-reviewer cleared: gut_liver_teeth 0.3.14 (7b639a9bd7a7), big_five_personality_snps 3.2.20
