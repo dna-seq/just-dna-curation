@@ -500,7 +500,7 @@ calculation.
   as any row and left out of the export. The lead puts the seven waiting medicines on it; a medicine moves from that
   line to `release_drugs` when it is released. Not on main yet as this is written: the lead pushes after the suite.
 
-## Painkiller rows shortened, waiting for the reviewer's one recheck (2026-12-27)
+## Painkiller rows shortened and passed by the reviewer (2026-12-27)
 
 - **All 30 rows rewritten by `curator-scripts/nsaid/rows.py`** on the model-reviewer's order (655563256); the text
   before is `nsaid/rows.before-shortening.py`. The longest text fell from 804 words to 657, a usual-activity text from
@@ -514,3 +514,6 @@ calculation.
   three cut statements went with them. The script asserts each cut and the order.
 - **Checks:** `check quotes` locates 660, `check reader` passes, `check rows` fails only on the 42 lines naming a
   medicine outside `release_drugs`. Warfarin and phenytoin are untouched.
+- **Passed the model-reviewer's recheck** (655565143): grades and phenotypes unchanged, the four ibuprofen warnings,
+  the waits, monitoring and interaction cautions all kept. No further cut before the cohort page is read. For the
+  next text edit: "the enzyme works more slowly" reads better than "reduced enzyme work".

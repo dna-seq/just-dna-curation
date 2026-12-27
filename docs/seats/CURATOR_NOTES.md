@@ -13,11 +13,14 @@ waits on me.**
 - **`waiting_drugs`** (the lead, 655562063): a second list in `vocab.yaml` for medicines whose rows exist and are not
   released. The lead adds the seven; when a medicine is released it moves from that line to `release_drugs`. Not on
   main at 21:40; its suite is array job 7056041.
-- **The suite I started (7055735):** 24 of 27 test files passed. `test_diplotype_rows.py` fails as known (medicines
-  outside the released list); `test_export.py` and `test_index.py` were still running at 21:40.
+- **The suite I started (7055735) is read:** 26 of 27 test files passed; `test_diplotype_rows.py` fails with the 18
+  known tests and the one known cause. Told to the lead.
 - **`scout/queue.md` holds nothing for drug_response.**
-- **The 30 painkiller rows are shortened** on the reviewer's order (655563256) and wait for its one recheck of the
-  diff. Facts: PROGRESS.md, last block. A correction goes into `nsaid/rows.py`, then `--write` and the three checks.
+- **The 30 painkiller rows are shortened** on the reviewer's order (655563256) and **passed its recheck**
+  (655565143). Facts: PROGRESS.md, last block. For the next text edit, not now: "the enzyme works more slowly" in
+  place of "reduced enzyme work". No further cut before the cohort page is read.
+- **Keratoconus note corrected** (bef466a9a): region 33's −0.219 is the South Asian estimate; lesson: read the
+  column header of a supplement before naming the group a figure belongs to.
 - Phenytoin stays held (the roadmap's first item). The older blocks below still give the scripts and the facts.
 
 ## State (2026-12-27, 20:45 UTC, before a reset; superseded by the block above)
