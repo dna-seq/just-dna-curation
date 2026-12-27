@@ -93,33 +93,30 @@ Three things for whoever builds the next rung (RM47):
 - **The ladder's rungs are now: Europe PMC's archive, the publisher's own host, the browser, a person.** The
   browser rung is still there and still needed for a publisher whose files are not numbered on a static host.
 
-## Where it stands, 2026-12-27 16:10 CET — start here (the sections below are older)
+## Where it stands, 2026-12-27 16:20 CET by the machine's clock — start here (the sections below are older)
 
-- **The day's branch is on main** (ee206a934, pushed 16:00 CET; told in `#just-dna-curation > drug_response`,
-  655487976): the assembly a row stands on in `check alleles` and `check indels`, `actionability` and
-  `conclusion_concise` from a genotype to its variant line, the declared-and-defined guard in `check panel`, the
-  insertion reading in `check alleles`, D47, the plugin pin at v0.48.64, the score check's rules and script. The
-  worktree `.worktrees/lead-checks` (branch `lead/checks`) equals main and has its own `.venv`; `.worktrees/lead-ins`
-  is merged and can go (`git worktree remove`, `git branch -d lead/ins`).
-- **First thing: four tests still fail on main, and I told both seats I am on them next.** Suite 7052731, all other
-  569 pass. Each runs on the real rows and the rows outgrew it; none is a fault in a row or in the export:
-  1. `tests/test_diplotype_rows.py::test_a_release_writes_only_its_drugs_and_their_genes`: the test sets
-     `release_drugs` to clopidogrel alone, and `check rows` now refuses the rows of every other drug
-     ("citalopram is not in vocab.yaml release_drugs"). The fixture must drop or mark the rows of other drugs.
-  2. `tests/test_export.py::test_a_seed_text_fix_rewrites_the_kept_seed_lines_only` (line 566): a kept seed line's
-     conclusion no longer opens with the text the test replaces ("Well established..." against "REPLACED eff...").
-  3. `tests/test_export.py::test_seed_values_write_each_kept_seed_line_headline_and_sentence_from_its_own_effect`
-     (line 639): a kept line's sentence opens " About 55 in 100 people..." where the test expects " In the study,
-     each copy of TA went with ".
-  4. `tests/test_export.py::test_study_cells_carry_the_note_and_its_quote` (line 286): rs5742904 has four study
-     lines and three distinct pmids, so a map keyed by pmid loses one.
-  Seven of the same kind were corrected today. Run a single test on the login node with
-  `nice -n 15 timeout 110 uv run pytest FILE::TEST -q --tb=short` from the worktree; the whole suite goes as a batch
-  array (`lead-checks.sbatch` in the suite's run folder, `--array=0-19`, 2 cores each, `--nice=50`), and other users
-  hold most of the account's cores, so it takes about forty minutes. **Count failures with `grep -h '^FAILED'`**, never
-  by counting lines that say "passed in": "1 failed, 30 passed in" matches that too, and I misread 19 passes from it.
-  The lesson to write into CLAUDE.md with the fix: tests on the repository's real rows break when the rows grow, and
-  nobody ran the suite for a day; ask the curator and the module seat to run the suite, or have a nightly run.
+- **The clock times in the sections below were written about three hours ahead of the machine's clock.** Read the
+  time with `date` before writing one.
+- **Main is green as of ac959de18** (suite 7052990, 607 tests in 20 parts, no failure; the metoprolol rows landed
+  after it and the three tests they touch were rerun). The four tests are corrected (dfb48ebf6), both seats told
+  (655498229). The worktree `.worktrees/lead-checks` equals main. `.worktrees/lead-ins` is detached at a main commit
+  and merged: it can go (`git worktree remove`, `git branch -d lead/ins`).
+- **D48, Anton, 27 Dec:** a letter to a paper's authors only where the mistake changes a result; a finding left out
+  over a paper's contradiction counts; a letter names ROGEN. The scout and the model-reviewer run that work in
+  `#just-dna-curation > papers mistakes`; nothing there waits on this seat.
+- **The dog module:** the curator named the rows' assembly in the vocabulary, the module seat switched the spec to
+  ROS_Cfam_1.0 (ca4acc6a5). Its first build waits on the module seat's plugin reload. `check alleles` says unknown
+  for two rows where a carried-across position does not read as the row's; told the module seat that this stays
+  (655494770). **Unattended, mine:** let that record lookup (`_species_record` in `alleles.py`) reuse the export's
+  whole-change comparison at such places, so the record is found after all.
+- **The curator's and the module seat's shells have no `CURATION_ASSEMBLIES`**; both name the folder by hand. Not a
+  fault, a fact: say the folder by direct message when a new session of theirs asks.
+- **The board:** superhuman and lactose tolerance are at the registry's versions (both only recompiled by the
+  registry, the rows unchanged). Still not checked: which cohort report is the latest shared for heart and vessels
+  and brain ageing; what longevity 3.0.4 changed.
+- **The filling runs one chromosome at a time** behind the account's core limit: chromosome 1 took a little over an
+  hour and is written, chromosome 2 was running at 16:15. At that rate the 22 end around midday on 28 Dec. If they
+  have not ended by the evening of 28 Dec, tell Anton in words what is done and what waits.
 - **The intelligence score check, promised for 28 Dec.** Rules: `docs/SCORES_VALIDATION.md`, amended once before
   anything was summed. Script: `scripts/score_check/read.py` (steps `people`, `coverage`, `read`), its tests beside it
   (`uv run --no-project --python 3.13 --with numpy --with pytest pytest scripts/score_check/test_read.py`). Run folder:
