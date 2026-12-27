@@ -1,5 +1,11 @@
 ## 2026-12-27
 
+- **The libraries move to the 0.15 series, because both registries did.** Production and the test registry each
+  answered format 0.15.0 on their version page at 23:40 CET and refuse a 0.14 client, so nothing built, rehearsed or
+  published until this landed. `pyproject.toml` asks for just-dna-format and just-dna-compiler from 0.15.0 and
+  just-dna-enricher from 0.15.1, the release that keeps CPIC's HLA-B advice for phenytoin; the module-creator plugin
+  pin moves to v0.48.67, whose own lock still holds enricher 0.15.0. A first test run on these libraries failed
+  fourteen tests, all through one article note with a malformed reading heading, not through the libraries.
 - **drug_response 0.3.1 is not released: on the seven cohort genomes it gives no result for TPMT, NUDT15 or CYP2D6** (just-dna-lite's count, 655583219). NUDT15 fails on two `*1` lines with no reference letter (rs1457579126, rs761191455), which are ours to fill; TPMT is ambiguous in six genomes because rs1142345 has no reading; CYP2D6 has 941 of 973 place readings missing, in a stretch short reads cannot place. Asked of the curator (the two letters) and of just-dna-lite (why rs1142345 is not taken as reference, and whether CYP2D6 can be read at all).
 - `vocab.yaml` takes `waiting_drugs`: medicines whose rows are written and wait for a later release. `curate check
   rows` reads their rows and `curate export` leaves them out, counting each by drug. Until now a row had to be
