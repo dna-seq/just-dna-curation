@@ -8,12 +8,12 @@ the just-dna-seq paper (Anton, 2026-12-27; D47).
 
 | What | How many |
 |---|---|
-| Papers | 21 |
-| Entries | 31 |
+| Papers | 22 |
+| Entries | 32 |
 | Checked a second time against the paper | 19 |
-| Candidates, waiting for that second check or for the authors' explanation | 10 |
+| Candidates, waiting for that second check or for the authors' explanation | 11 |
 | Withdrawn, no mistake shown | 2 |
-| Change a result: checked, and candidates | 6, and 8 |
+| Change a result: checked, and candidates | 6, and 9 |
 | Sent | 0 |
 | Confirmed by the authors | 0 |
 
@@ -64,7 +64,8 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 | 28 | [Zheng 2021](https://pubmed.ncbi.nlm.nih.gov/33888516/) | The cohorts point up and the pooled result points down | would change a result | candidate |
 | 29 | [Rayat 2022](https://pubmed.ncbi.nlm.nih.gov/35768776/) | The two versions of rs17465637 may be swapped | would change a result | candidate |
 | 30 | [Hill 2020](https://pubmed.ncbi.nlm.nih.gov/30867560/) | The two letter columns may be exchanged | would change a result | candidate |
-| 31 | [Epilepsy consortium (ILAE) 2023](https://pubmed.ncbi.nlm.nih.gov/37653029/) | The frequency of one epilepsy variant is about ten times too low | would change a result | candidate |
+| 31 | [Epilepsy consortium (ILAE) 2023](https://pubmed.ncbi.nlm.nih.gov/37653029/) | The printed frequency of one epilepsy variant is far from reference data | would change a result | candidate |
+| 32 | [Aragam 2022](https://pubmed.ncbi.nlm.nih.gov/36474045/) | A heart disease variant is common in the study and almost absent in sequenced genomes | would change a result | candidate |
 | 19 | [Riesmeijer 2024](https://pubmed.ncbi.nlm.nih.gov/38172110/) | Two variants carry a letter from the opposite strand | minor | withdrawn |
 | 25 | [Patel 2022](https://pubmed.ncbi.nlm.nih.gov/36043126/) | The number of patients may be counted two ways | minor | withdrawn |
 
@@ -93,6 +94,7 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 | [Schunkert 2008](https://doi.org/10.1161/CIRCULATIONAHA.107.730614) | Circulation | Heribert Schunkert | Circulation editorial office, address not verified yet | none listed in PubMed |
 | [Zheng 2021](https://doi.org/10.1136/gutjnl-2020-323868) | Gut | Mauro D'Amato, Andre Franke | Gut editorial office, address not verified yet | none listed in PubMed |
 | [Rayat 2022](https://doi.org/10.1186/s12872-022-02695-6) | BMC Cardiovascular Disorders | Saeid Morovvati | BMC Cardiovascular Disorders editorial office, address not verified yet | none listed in PubMed |
+| [Aragam 2022](https://doi.org/10.1038/s41588-022-01233-6) | Nature Genetics | Krishna Aragam, Adam Butterworth | [Nature Genetics](https://www.nature.com/ng/contact) | none listed in PubMed |
 
 ## Checked a second time
 
@@ -380,7 +382,7 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Where:** Supplementary Table 2, rs5929743 and rs5975828
 - **Printed:** 4.91e-9 and 9.40e-9
 - **Probably should say:** Unknown. The authors may have used another test.
-- **How we know:** The printed effects and errors give 0.021 and 0.0014 in a standard two-sided test. The curator compared 28 other lines of the table, and those fit.
+- **How we know:** The printed effects and errors give 0.021 and 0.0014 in a standard two-sided test. The other 31 lines of the table differ from this test by a factor of 20 at most, these two by more than 100,000.
 - **Our results it touches:** rs5929743 and rs5975828 in Coronary, whose texts say that the size is uncertain
 - **Class:** would change a result
 - **Second check:** the curator, 2026-12-27, repeated the sum; the exact test used is unknown
@@ -434,16 +436,28 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Second check:** the model-reviewer, 2026-12-27, confirms all 14; the explanation is open
 - **State:** candidate
 
-### 31. The frequency of one epilepsy variant is about ten times too low
+### 31. The printed frequency of one epilepsy variant is far from reference data
 
 - **Paper:** Epilepsy consortium (ILAE) 2023, Nature Genetics, PMID 37653029, DOI 10.1038/s41588-023-01485-w
 - **Where:** Table 1, 16p13.3, rs62014006 (T:G)
 - **Printed:** 0.05
-- **Probably should say:** Perhaps 0.5
-- **How we know:** The 1000 Genomes has T at 49 % in Europeans and gnomAD at 45 %. The paper's own supplement (the table of candidate variants) gives a minor frequency of 0.4371.
+- **Probably should say:** Unknown. The authors must say which sample and which version the figure describes.
+- **How we know:** The 1000 Genomes has T at 49 % in Europeans and gnomAD at 45 %. The paper's own supplement (the table of candidate variants) gives 0.4371, taken from the 1000 Genomes.
 - **Our results it touches:** none: we wrote no row, because it was unclear which version the result counts
 - **Class:** would change a result
-- **Second check:** found by the scout, 2026-12-27; waits for the model-reviewer
+- **Second check:** the model-reviewer, 2026-12-27, confirms what is printed; the explanation is open
+- **State:** candidate
+
+### 32. A heart disease variant is common in the study and almost absent in sequenced genomes
+
+- **Paper:** Aragam 2022, Nature Genetics, PMID 36474045, DOI 10.1038/s41588-022-01233-6
+- **Where:** Supplementary Table 10, rs527052, 10:44740010 A/G
+- **Printed:** A at 90.2 %, so G at 9.8 %
+- **Probably should say:** Unknown. The measured change may be another one close by.
+- **How we know:** gnomAD has G on 0.05 % of European chromosomes and on 0.7 % at most in the groups we looked at. The place lies in a stretch of repeated letters, where changes are easily confused.
+- **Our results it touches:** rs527052 in Coronary, a row we dropped because of this
+- **Class:** would change a result
+- **Second check:** found by the curator, repeated by the scout, 2026-12-27; waits for the model-reviewer
 - **State:** candidate
 
 ## Withdrawn: looked at, and no mistake shown
