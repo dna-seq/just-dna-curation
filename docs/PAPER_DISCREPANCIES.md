@@ -9,11 +9,11 @@ the just-dna-seq paper (Anton, 2026-12-27; D47).
 | What | How many |
 |---|---|
 | Papers | 21 |
-| Entries | 30 |
+| Entries | 31 |
 | Checked a second time against the paper | 19 |
-| Candidates, waiting for that second check or for the authors' explanation | 9 |
+| Candidates, waiting for that second check or for the authors' explanation | 10 |
 | Withdrawn, no mistake shown | 2 |
-| Change a result: checked, and candidates | 6, and 7 |
+| Change a result: checked, and candidates | 6, and 8 |
 | Sent | 0 |
 | Confirmed by the authors | 0 |
 
@@ -24,8 +24,8 @@ one of: candidate, checked, sent, confirmed by the authors, withdrawn. An entry 
 **What is left out:** our own copying mistakes, disagreements between two guidelines, rounding differences, positions on an older genome
 version, and mistakes the journal has already corrected.
 
-**Two classes.** An entry "changes a result" when it decides the direction or the size of an effect, which variant or gene is meant, or whether
-an association holds. Everything else is "minor": counts, shares, labels, spelling, a number that another table of the paper gives right.
+**Two classes.** An entry "changes a result" when it decides the direction or the size of an effect, which variant or gene is meant, whether
+an association holds, or when the conflict made us leave a result out. Everything else is "minor": counts, shares, labels, spelling, a number that another table of the paper gives right.
 Only entries that change a result are written to the authors (Anton, 2026-12-27). The minor ones stay in this list.
 
 **Where a correction goes.** First a question to the corresponding author, whose address is on the article's page. Then, if the
@@ -64,6 +64,7 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 | 28 | [Zheng 2021](https://pubmed.ncbi.nlm.nih.gov/33888516/) | The cohorts point up and the pooled result points down | would change a result | candidate |
 | 29 | [Rayat 2022](https://pubmed.ncbi.nlm.nih.gov/35768776/) | The two versions of rs17465637 may be swapped | would change a result | candidate |
 | 30 | [Hill 2020](https://pubmed.ncbi.nlm.nih.gov/30867560/) | The two letter columns may be exchanged | would change a result | candidate |
+| 31 | [Epilepsy consortium (ILAE) 2023](https://pubmed.ncbi.nlm.nih.gov/37653029/) | The frequency of one epilepsy variant is about ten times too low | would change a result | candidate |
 | 19 | [Riesmeijer 2024](https://pubmed.ncbi.nlm.nih.gov/38172110/) | Two variants carry a letter from the opposite strand | minor | withdrawn |
 | 25 | [Patel 2022](https://pubmed.ncbi.nlm.nih.gov/36043126/) | The number of patients may be counted two ways | minor | withdrawn |
 
@@ -431,6 +432,18 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Our results it touches:** 14 rows in Big Five, where this study carries no effect
 - **Class:** would change a result
 - **Second check:** the model-reviewer, 2026-12-27, confirms all 14; the explanation is open
+- **State:** candidate
+
+### 31. The frequency of one epilepsy variant is about ten times too low
+
+- **Paper:** Epilepsy consortium (ILAE) 2023, Nature Genetics, PMID 37653029, DOI 10.1038/s41588-023-01485-w
+- **Where:** Table 1, 16p13.3, rs62014006 (T:G)
+- **Printed:** 0.05
+- **Probably should say:** Perhaps 0.5
+- **How we know:** The 1000 Genomes has T at 49 % in Europeans and gnomAD at 45 %. The paper's own supplement (the table of candidate variants) gives a minor frequency of 0.4371.
+- **Our results it touches:** none: we wrote no row, because it was unclear which version the result counts
+- **Class:** would change a result
+- **Second check:** found by the scout, 2026-12-27; waits for the model-reviewer
 - **State:** candidate
 
 ## Withdrawn: looked at, and no mistake shown
