@@ -33,9 +33,6 @@ contexts:
   recommendation_strength: strong
   state: neutral
   phenotype: 'Clopidogrel switched on: usual or more'
-  response: >-
-    Normal or increased clopidogrel active metabolite formation; normal or lower on-treatment platelet reactivity;
-    no association with higher bleeding risk
   conclusion: >-
     Clopidogrel arrives switched off and your body has to switch it on; the gene CYP2C19 does most of that work.
     You carry one version of CYP2C19 that works harder than the common one (*17). The other (*38) is a less common
@@ -49,9 +46,6 @@ contexts:
   recommendation_strength: none
   state: neutral
   phenotype: 'Clopidogrel switched on: usual or more'
-  response: >-
-    Normal or increased clopidogrel active metabolite formation; normal or lower on-treatment platelet reactivity;
-    no association with higher bleeding risk
   conclusion: >-
     Clopidogrel arrives switched off and your body has to switch it on; the gene CYP2C19 does most of that work.
     You carry one version of CYP2C19 that works harder than the common one (*17). The other (*38) is a less common
@@ -65,9 +59,6 @@ contexts:
   recommendation_strength: none
   state: neutral
   phenotype: 'Clopidogrel switched on: usual or more'
-  response: >-
-    Normal or increased clopidogrel active metabolite formation; normal or lower on-treatment platelet reactivity;
-    no association with higher bleeding risk
   conclusion: >-
     Clopidogrel arrives switched off and your body has to switch it on; the gene CYP2C19 does most of that work.
     You carry one version of CYP2C19 that works harder than the common one (*17). The other (*38) is a less common

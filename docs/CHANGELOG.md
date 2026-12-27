@@ -1,5 +1,8 @@
 ## 2026-12-27
 
+- **Clopidogrel's results read like the new drugs' in the comparison table**: the guideline's own sentence ("reduced clopidogrel
+  active metabolite formation; increased on-treatment platelet reactivity") is no longer carried into the reader's table, which now
+  shows the plain headline. The sentence stays in the article note. Asked by the module seat (655418391).
 - **drug_response's new rows cite the advice they give.** The six new drugs' rows cited the guidelines' phenotype definitions
   table for the advice and its grade; the dosing rows of Table 2 and Table 3a are now quoted and cited for those claims, and the
   definitions stay where they belong, on the phenotype. Found by the model-reviewer (655418887).

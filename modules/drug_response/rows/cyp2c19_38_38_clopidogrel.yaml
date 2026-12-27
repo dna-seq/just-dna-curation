@@ -33,8 +33,6 @@ contexts:
   recommendation_strength: strong
   state: neutral
   phenotype: Clopidogrel switched on as usual
-  response: >-
-    Normal clopidogrel active metabolite formation; normal on-treatment platelet reactivity
   conclusion: >-
     Clopidogrel arrives switched off and your body has to switch it on; the gene CYP2C19 does most of that work.
     Your file carries none of the four changes this test looks for, and one more place it reads shows a less
@@ -49,8 +47,6 @@ contexts:
   recommendation_strength: strong
   state: neutral
   phenotype: Clopidogrel switched on as usual
-  response: >-
-    Normal clopidogrel active metabolite formation; normal on-treatment platelet reactivity
   conclusion: >-
     Clopidogrel arrives switched off and your body has to switch it on; the gene CYP2C19 does most of that work.
     Your file carries none of the four changes this test looks for, and one more place it reads shows a less
@@ -66,8 +62,6 @@ contexts:
   recommendation_strength: strong
   state: neutral
   phenotype: Clopidogrel switched on as usual
-  response: >-
-    Normal clopidogrel active metabolite formation; normal on-treatment platelet reactivity
   conclusion: >-
     Clopidogrel arrives switched off and your body has to switch it on; the gene CYP2C19 does most of that work.
     Your file carries none of the four changes this test looks for, and one more place it reads shows a less

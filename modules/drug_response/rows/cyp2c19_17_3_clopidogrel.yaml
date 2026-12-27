@@ -35,9 +35,6 @@ contexts:
   recommendation_strength: strong
   state: risk
   phenotype: Clopidogrel switched on less than usual
-  response: >-
-    Reduced clopidogrel active metabolite formation; increased on-treatment platelet reactivity; increased risk
-    for adverse cardiac and cerebrovascular events
   conclusion: >-
     Clopidogrel arrives switched off and your body has to switch it on; the gene CYP2C19 does most of that work.
     One of your two copies carries a version (*3) that does not do it, and the other (*17) carries a version that
@@ -57,9 +54,6 @@ contexts:
   recommendation_strength: none
   state: risk
   phenotype: Clopidogrel switched on less than usual
-  response: >-
-    Reduced clopidogrel active metabolite formation; increased on-treatment platelet reactivity; increased risk
-    for adverse cardiac and cerebrovascular events
   conclusion: >-
     Clopidogrel arrives switched off and your body has to switch it on; the gene CYP2C19 does most of that work.
     One of your two copies carries a version (*3) that does not do it, and the other (*17) carries a version that
@@ -78,9 +72,6 @@ contexts:
   recommendation_strength: moderate
   state: risk
   phenotype: Clopidogrel switched on less than usual
-  response: >-
-    Reduced clopidogrel active metabolite formation; increased on-treatment platelet reactivity; increased risk
-    for adverse cardiac and cerebrovascular events
   conclusion: >-
     Clopidogrel arrives switched off and your body has to switch it on; the gene CYP2C19 does most of that work.
     One of your two copies carries a version (*3) that does not do it, and the other (*17) carries a version that
