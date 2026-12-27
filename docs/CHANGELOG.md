@@ -1,5 +1,9 @@
 ## 2026-12-27
 
+- **The two reasoning scores were read once on people who published their genome, and we could not tell whether
+  either points the right way** (`docs/SCORES_RESULT.md`). 175 European people of openSNP stated their schooling; the
+  height score on the same people points the right way, so the method sees a score that works. The roadmap item is
+  closed; a second public set would be a second read.
 - **dog_traits 0.1.0 is built and closed, and is on no registry.** The export wrote 30 variant and 13 study lines on ROS_Cfam_1.0, and a strict compile passes (the enricher asks no human source for a dog module, by design, so nothing was looked up). The test registry refused the publish: it moved to just-dna-format 0.15.0 this evening, while production still serves 0.14.2 and our pins and the plugin are on 0.14.
 - The refitted eye and hair colour models are written as model terms, `modules/skin_looks/colour_model/model_terms.csv`
   (`scripts/colour_model/terms.py`). The table stays outside `spec/`, so no build publishes a colour class before the
