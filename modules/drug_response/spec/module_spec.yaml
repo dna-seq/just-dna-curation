@@ -4,10 +4,10 @@ module:
   title: Medicines
   description: 'How inherited differences in genes that switch medicines on or clear them change what a named medicine
     does, read as pairs of gene versions and the guideline of the international group that writes prescribing
-    guidelines (CPIC). It covers clopidogrel, four stomach-acid blockers,
-    citalopram and escitalopram through the gene CYP2C19, and the thiopurine medicines mercaptopurine,
-    azathioprine and thioguanine through the gene TPMT, and codeine, tramadol, hydrocodone and tamoxifen through the gene
-    CYP2D6. A second gene for the thiopurines, NUDT15, is not read, and the number of copies of CYP2D6 cannot be counted. Each
+    guidelines (CPIC). It covers clopidogrel, four stomach-acid blockers, citalopram and escitalopram
+    through the gene CYP2C19; the thiopurine medicines mercaptopurine, azathioprine and thioguanine through
+    the genes TPMT and NUDT15; and codeine, tramadol, hydrocodone, tamoxifen, nortriptyline, desipramine,
+    paroxetine, venlafaxine and atomoxetine through the gene CYP2D6, whose number of copies this test cannot count. Each
     medicine is its own answer; nothing here tells anyone to start, stop or change a medicine.'
   report_title: Medicines
   icon: pills
