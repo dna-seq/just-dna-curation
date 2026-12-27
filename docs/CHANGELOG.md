@@ -1,5 +1,8 @@
 ## 2026-12-27
 
+- **thrombophilia 3.0.12 is in production** (just-dna-seq, 4886b7335a03, the reviewed digest), cleared by the model-reviewer: five X-chromosome results no longer tell men that they carry two
+  copies, factor V Leiden and prothrombin G20210A name the contraceptives that matter, and rs3002416's second figure is for the C version. The other corrected modules (gut_liver_teeth 0.3.14,
+  big_five_personality_snps 3.2.20, eyes_ears 0.3.11, drug_response 0.2.0, coronary 2.4.15, bones_joints_pain 0.1.9, sleep_rhythm_quirks 1.0.18) are on the test registry and wait for their pages and a review.
 - **drug_response answers four stomach-acid blockers and two antidepressants**: omeprazole, lansoprazole, pantoprazole and
   dexlansoprazole from CPIC's 2020 guideline, citalopram and escitalopram from its 2023 one, for all 21 CYP2C19 pairs the test
   reads. Each text gives the guideline's step for that result (twice the starting dose, halving a long-term dose once it works, a

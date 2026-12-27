@@ -1672,3 +1672,5 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   copies"; `anc2.py` finds no ancestry code that a guideline line adds. Next for each: the page from just-dna-lite/report-ui-builder (asked in 655405738, Clots by about 05:08, then in the order above), `page_check.sh`, the model-reviewer,
   a scratch compile, production. Sleep 1.0.18 (two X spots) is there too since 04:46;
   its export takes over two minutes, so run it in the background.
+- 05:10: **thrombophilia 3.0.12 is in production** (4886b7335a03), cleared by the model-reviewer in 655411079. Seven pages are to come from report-ui-builder, waiting for cluster cores; for each: `page_check.sh`, a review request in the module's
+  topic, `compile_module` to a scratch folder (compare `content_signature`), then `registry_publish` to prod. `curate index --check` is current (exit 0; over two minutes, so in the background).
