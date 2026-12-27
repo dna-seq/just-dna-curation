@@ -217,3 +217,44 @@ def test_a_defining_allele_that_is_an_indels_deleted_sequence_is_read_as_the_rec
     short = {"alleles": ["AA", "A", "AAA"], "eur": {}}
     assert not [f for f in haplotype_findings("CYP2C9", "*6", "rs9332131", "A", short, "m", Path("p"))
                 if f.kind is Kind.RULE]
+
+
+# the five frozen `*1` lines of CYP2D6 at places where a rare version repeats a short stretch, with the records as
+# Ensembl holds them (read from the cache 2026-12-27): what the panel writes, then the record's alleles
+REPEATS = [
+    ("rs72549346", "AC", ["CAC", "CACAC"]),
+    ("rs72549354", "C", ["CCC", "CCCC"]),
+    ("rs763609904", "C", ["CC", "CCC"]),
+    ("rs765776661", "AGTGGGCAC", ["CAGTGGGCAC", "CAGTGGGCACAGTGGGCAC"]),
+    ("rs72549356", "AAAGGGGCG", ["GGGGCGAAAGGGGCG", "GGGGCGAAAGGGGCGAAAGGGGCG", "GGGGCGAAAGGGGCGAAAGGGGCGAAAGGGGCG",
+                                 "GGGGCGAAAGGGGCGAAAGGGGCGAAAGGGGCGAAAGGGGCG"]),
+]
+
+
+@pytest.mark.parametrize(("rsid", "stretch", "alleles"), REPEATS)
+def test_a_panel_line_writing_the_stretch_an_insertion_repeats_is_read_as_the_record_spells_it(
+        rsid: str, stretch: str, alleles: list[str]) -> None:
+    from just_dna_curation.alleles import filled_ref_findings, haplotype_findings
+    record = {"alleles": alleles, "eur": {}}
+    assert not [f for f in haplotype_findings("CYP2D6", "*1", rsid, stretch, record, "m", Path("p")) if f.kind is Kind.RULE]
+    assert [f.kind for f in filled_ref_findings(f"CYP2D6 *1 {rsid}", stretch, record, "m", Path("p"))] == [Kind.ROW]
+
+
+@pytest.mark.parametrize(("rsid", "stretch", "alleles"), REPEATS)
+def test_a_stretch_one_letter_out_or_one_the_reference_does_not_end_with_still_fails(
+        rsid: str, stretch: str, alleles: list[str]) -> None:
+    from just_dna_curation.alleles import filled_ref_findings, haplotype_findings
+    record = {"alleles": alleles, "eur": {}}
+    other = "G" if stretch[-1] != "G" else "T"
+    for wrong in (stretch[:-1] + other, other + stretch):
+        assert [f for f in haplotype_findings("CYP2D6", "*1", rsid, wrong, record, "m", Path("p")) if f.kind is Kind.RULE], wrong
+        assert [f.kind for f in filled_ref_findings("w", wrong, record, "m", Path("p"))] == [Kind.RULE], wrong
+
+
+def test_added_letters_that_are_not_whole_copies_of_what_the_reference_ends_with_name_no_stretch() -> None:
+    from just_dna_curation.alleles import _repeated_sequences
+    assert _repeated_sequences(["CAC", "CACAC"]) == {"AC"}
+    assert _repeated_sequences(["CC", "CCCC"]) == {"C", "CC"}  # two more copies of C, or one of CC: both end the reference
+    assert _repeated_sequences(["CAC", "CACGT"]) == set()      # the reference does not end with what was added
+    assert _repeated_sequences(["CAC", "CA"]) == set() == _repeated_sequences([])  # a deletion, and no record
+

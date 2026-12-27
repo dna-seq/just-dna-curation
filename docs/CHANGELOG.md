@@ -1,5 +1,9 @@
 ## 2026-12-27
 
+- **`check alleles` reads an insertion as it reads a deletion.** At a place where a rare version repeats a short
+  stretch, a panel's reference line writes the stretch and the genome record writes it with its neighbouring letters.
+  Five frozen `*1` lines of CYP2D6 failed for that alone. A stretch now passes where the record's reference ends with
+  it and a longer spelling adds whole copies of it; one letter out still fails. Asked by the curator.
 - **How the intelligence scores will be checked is written down before any score is summed**
   (`docs/SCORES_VALIDATION.md`): the classes of schooling, what counts as a typed IQ, the measure, the three
   verdicts, and a height score read the same way first, so that "we could not tell" is known to come from a method

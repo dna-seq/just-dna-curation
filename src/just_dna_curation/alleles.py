@@ -242,13 +242,37 @@ def _deleted_sequences(alleles: list[str]) -> set[str]:
             if 0 < len(alt) < len(reference) and reference.startswith(alt)}
 
 
+def _repeated_sequences(alleles: list[str]) -> set[str]:
+    """The stretch each insertion in the record repeats: for a record spelled as the reference against a longer
+    allele that is the reference plus whole copies of a stretch the reference itself ends with (`CAC/CACAC`,
+    `CC/CCC`), that stretch (`AC`, `C`).
+
+    The mirror of `_deleted_sequences`. A panel's reference line at such a place writes the stretch that a rare
+    version repeats; Ensembl writes the place with its neighbouring letters. Five frozen `*1` lines of CYP2D6 failed
+    for that alone (the curator, 2026-12-27). The match stays exact: the stretch must end the reference and the
+    added letters must be whole copies of it, so one letter out still fails."""
+    if not alleles:
+        return set()
+    reference = alleles[0]
+    out: set[str] = set()
+    for alt in alleles[1:]:
+        if len(alt) <= len(reference) or not alt.startswith(reference):
+            continue
+        added = alt[len(reference):]
+        for size in range(1, len(added) + 1):
+            unit = added[:size]
+            if len(added) % size == 0 and unit * (len(added) // size) == added and reference.endswith(unit):
+                out.add(unit)
+    return out
+
+
 def filled_ref_findings(where: str, ref: str, rec: dict | None, module: str, path: Path) -> list[Finding]:
     """One filled reference base against its site's GRCh38 record (None: unknown, never a pass)."""
     if rec is None:
         return [Finding(Kind.NO_RECORD, module, path, where,
                         f"the filled reference base {ref} could not be checked: no GRCh38 record: unknown")]
     actual = rec["alleles"][0] if rec["alleles"] else ""
-    if ref == actual or ref in _deleted_sequences(rec["alleles"]):
+    if ref == actual or ref in _deleted_sequences(rec["alleles"]) or ref in _repeated_sequences(rec["alleles"]):
         return [Finding(Kind.ROW, module, path, where)]
     return [Finding(Kind.RULE, module, path, where,
                     f"the filled reference base {ref} is not GRCh38's at that site ({actual}; the record reads "
@@ -267,6 +291,8 @@ def haplotype_findings(gene: str, name: str, rsid: str, allele: str, rec: dict |
         return out  # a line naming no base claims nothing about the site; the panel check reads its reference
     if allele in set(rec["alleles"]) or allele in _deleted_sequences(rec["alleles"]):
         return out  # a deletion: the panel writes the bases removed, the record the whole reference (RM30)
+    if allele in _repeated_sequences(rec["alleles"]):
+        return out  # an insertion: the panel writes the stretch that repeats, the record its neighbours too
     if len(allele) == 1 and allele.translate(COMPLEMENT) in set(rec["alleles"]):
         out.append(Finding(Kind.RULE, module, path, where, f"the defining base {allele} is printed on the reverse "
                            f"strand: the record holds {allele.translate(COMPLEMENT)} ({'/'.join(rec['alleles'])})"))
