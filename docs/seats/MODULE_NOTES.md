@@ -1719,3 +1719,24 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - 22:15: **production stays on format 0.14.2 until just-dna-lite 0.3.28 is out or 5 January 2027**, whichever is first (the registry's side, relayed in 655567636), so drug_response 0.3.1 can go to production with the 0.14 client until then; the lead keeps the 0.14 pins until production moves or 0.3.1 is released. `waiting_drugs` is on main (a94b5ab90): the export leaves a waiting medicine's rows out and counts them, so a build no longer needs a worktree while the curator writes the next medicine. Still nothing from the cohort page for 0.3.1.
 - 23:10: **DPYD: the lead decided (655576046) to teach the export and checks the `pharm_variants` table**, so that DPYD stands beside the medicines read by pairs. Until that code is on main this seat adds nothing to the spec; then: the table into `spec/`, `curate seed drug_response --add`, and the curator writes the rows. The curator's first request (655430040) is answered.
 - 00:20 (28 Dec): **do not release drug_response 0.3.1.** Its page (`drug_response-0.3.1.html` in the hand-over folder) shows no called pair for any new gene in seven genomes: TPMT 7 ambiguous, NUDT15 7 none, CYP2D6 7 none. Said in the module's topic (655593060) and asked of just-dna-lite (655593143). Next build: NUDT15's two letters from the curator, then **have the genes counted on real genomes before any review, for every new gene from now on**; `call_gene.py` fed the caller directly and could not see what the files lack. Whether to release the TPMT and NUDT15 medicines without CYP2D6, or to keep CYP2D6's rows waiting, depends on just-dna-lite's answer.
+
+## 2026-12-28, ~00:45 by the machine's clock — just-dna-lite's answer on TPMT and CYP2D6; the cat module's icon
+
+- **Why Medicines 0.3.1 gave no result, from just-dna-lite's lead (655593759).** The app never assumes the reference
+  letter inside its map of hard-to-read stretches. TPMT's rs1142345 lies in one (chr6 18,129,715 to 18,130,781), so a
+  file with no record there leaves the place unread; a passing record there is still read. One such stretch
+  (chr22 42,123,192 to 42,132,193) covers the whole of CYP2D6, so an ordinary short-read VCF cannot answer it. No app
+  change is planned. They ask: fill the reference letters anyway, say in the module that CYP2D6 usually cannot be read
+  and that TPMT's one place is often unread, and add no more CYP2D6 medicines.
+- **My proposal for the next build (0.3.2), posted in the module's topic:** the ten CYP2D6 medicines move from
+  `release_drugs` to `waiting_drugs` (the vocabulary is the curator's); the thiopurines stay, with NUDT15's two letters
+  filled and a sentence that TPMT's place is often unread. The count per gene on the cohort, CYP2C19 as the control,
+  goes to the reviewer before any review (655593265).
+- **Both registries serve format 0.15.0 now** (production read 00:40). The lead moves the pins and the plugin pin to
+  v0.48.67 once the suite passes, then asks me for `uv sync` in the shared clone and the plugin reload. Nothing builds
+  or publishes before that.
+- **Phenytoin:** the drafting hold ended upstream (enricher 0.15.1), but our twelve seed lines predate the fix and
+  phenytoin stays in `waiting_drugs` until the lead says the redraft can run.
+- **cat_traits:** `spec/logo.png` drawn (`module_seat_scripts/logo/mk_cat.py`). The spec is built as rows arrive; the
+  lead's estimate for a first build is the evening of 29 Dec. Rows on Felis_catus_9.0, published on
+  F.catus_Fca126_mat1.0, both in the assemblies folder. Export `CURATION_ASSEMBLIES` by hand first.
