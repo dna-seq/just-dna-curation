@@ -2,32 +2,36 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
-## State (2026-12-27, 19:15 UTC)
+## State (2026-12-27, 20:45 UTC, before a reset)
 
-**The six warfarin rows are written and pushed (e55aa35a3) and are with the model-reviewer for its recheck
-(655555915). Nothing of mine is half done.**
+**Nothing of mine is half done; everything is pushed (2586345f1). Waiting: the model-reviewer's recheck of the 42
+CYP2C9 texts (asked in 655560943).**
 
-- **20:25 UTC: the panel wording is corrected in all 42 CYP2C9 rows (f476a6954)** at the reviewer's ask (655556440):
-  the panel defines `*1` over 88 positions, so no text says "reads two places" or promises a fallback to `*1`. The
-  warfarin texts were reordered (finding first). Sent back for recheck; PROGRESS.md's last block has the facts.
-- **Facts:** PROGRESS.md, blocks "Warfarin: source read, plan sent" and "Warfarin: six rows written". Script
-  `curator-scripts/warf/rows.py` (`--write`, `--show`); note script `warf/notes.py` (52 quotes, keys in `warf/q.json`;
-  Figure 2 is described in the note's body, read from CPIC's PDF). A correction goes into the script, then `--write`.
-- **The reviewer's conditions (655550933)** are held by assertions: the opening sentence, no milligrams or percent,
-  the grade tied to complete testing, the other-blood-thinner sentence only on `*2/*3` and `*3/*3`.
-- **Not for export:** warfarin stays out of `release_drugs` until the reviewer's recheck and until the rendered page
-  is read for whether the grade looks like a grade of the CYP2C9 result itself; if it does, hold and tell the lead.
-- **VKORC1 is not curated here:** its 15 panel lines are a copy of production pharmgkb 1.0.3.
-- **Tests:** 18 tests of `tests/test_diplotype_rows.py` fail on main since the anti-inflammatory rows, all because
-  rows name medicines outside `release_drugs`; told to the lead with a tool ask (a parked list). The whole suite is
-  queued as array job 7055735, logs under the runs folder `curation-suite-20261227T1848`; read them and report
-  anything beyond that one cause.
-- The leak gate matches the public CPIC PDF address in the note (its path holds the word "data"); the commit was
-  waived for that one line with `LEAK_ALLOW`, the reason logged.
-- The plugin's registry download is refused (its format library is one minor behind the registry's); production's
-  files were fetched from the registry's own download listing and the digest compared.
-- Still held: phenytoin's six rows (roadmap's first item). Still deferred: the editing pass on the anti-inflammatory
-  rows.
+- **Read `docs/ROADMAP.md` first after a reset**; its first item still holds phenytoin and fosphenytoin.
+- **Warfarin: 6 rows, two contexts each, written and pushed.** Plan approved with one change (655550933): a grade
+  only on a context that names the complete testing. Facts: PROGRESS.md, the three warfarin blocks. Scripts:
+  `curator-scripts/warf/rows.py` (`--write`, `--show`), `warf/notes.py` (52 quotes, keys in `warf/q.json`; Figure 2
+  described in the note's body from CPIC's PDF). VKORC1 is not curated here: a copy of production pharmgkb 1.0.3.
+- **All 42 CYP2C9 rows carry the corrected panel wording** (f476a6954; the reviewer, 655556440): the panel defines
+  `*1` over 88 positions, so no text says "reads two places" or promises a fallback to `*1`. The reviewer withdrew
+  that part of its painkiller clearance; no CYP2C9 medicine has release clearance until its recheck. A correction
+  goes into `nsaid/rows.py`, `phen/rows.py` or `warf/rows.py`, then `--write`.
+- **After the recheck:** the reviewer reads the cohort page for where the grade is printed beside a warfarin row; if
+  it looks like a grade of the CYP2C9 result itself, the export is held and the lead told.
+- **Panel additions (2586345f1):** the two CYP2C9 `*36` lines were mine by mistake (they are statin_response's) and
+  are removed. The ten `*1` letters stand as a block at the end of `panel_additions/SOURCES.md`; the module seat
+  pastes them into `fills/haplotypes.csv` in the commit that releases the first CYP2C9 medicine (told in
+  655561371). If the enricher wants another spelling for the deletion at 94949163, write it.
+- **Tests:** 18 tests of `tests/test_diplotype_rows.py` fail on main, all because rows name medicines outside
+  `release_drugs`; told to the lead with a tool ask for a parked list (655555989). The whole suite runs as array job
+  7055735, two parts at a time; logs in the runs folder `curation-suite-20261227T1848`, one `<n>.out` per test file.
+  Parts 0 to 4 passed. Read the rest and tell the lead anything beyond that one cause.
+- The leak gate matches the public CPIC PDF address in the warfarin note; that commit was waived for the one line
+  with `LEAK_ALLOW`. The commit hook's remarks that `--write` and `--show` are in none of the texts are false alarms.
+- The plugin's registry download is refused (format library behind the registry's); production's files come from
+  the registry's own download listing, digest compared.
+- Deferred, not holding a build: the editing pass on the painkiller rows (repeated study methods, lists of other
+  medicines out of the main result). The atomoxetine `*41/*41` recheck is still the reviewer's.
 
 ## State (2026-12-27, 18:40 UTC, before a reset; superseded by the block above)
 
