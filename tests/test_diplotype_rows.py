@@ -233,7 +233,11 @@ def test_without_a_release_list_every_seed_line_is_written(tree: Path) -> None:
     out = export_module(tree, MODULE)
     for t in PANEL_TABLES[1:]:
         assert out.carried[t] == (tree / "modules" / MODULE / "seed" / t).read_bytes()
-    assert {d["gene"] for d in table(out.diplotypes)} == {"CYP2C19", "CYP2C9"}
+    seed_genes = {d["gene"] for d in table((tree / "modules" / MODULE / "seed" / "diplotypes.csv").read_text(newline=""))}
+    written = {d["gene"] for d in table(out.diplotypes)}
+    row_genes = {r["diplotype"]["gene"] for r in (yaml.safe_load(p.read_text()) for p in (tree / "modules" / MODULE / "rows").glob("*.yaml"))
+                 if isinstance(r.get("diplotype"), dict) and r.get("verdict") != "dropped"}
+    assert {"CYP2C19", "CYP2C9"} <= seed_genes and written == seed_genes | row_genes  # the seed's genes and the rows' own
 
 
 def test_a_row_for_a_drug_outside_the_release_fails_and_is_refused(tree: Path) -> None:

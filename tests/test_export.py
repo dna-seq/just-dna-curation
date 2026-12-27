@@ -223,7 +223,9 @@ def test_a_dropped_row_removes_its_rsid_and_its_studies(tree: Path) -> None:
 
 def test_a_row_not_in_the_seed_is_added_after_the_seed(tree: Path) -> None:
     seeded = {r["rsid"] for r in seed(tree)}
-    new = next(f"rs{n}" for n in range(1, 10**6) if f"rs{n}" not in seeded)
+    # an added row stands after the seed's lines in rs-number order, so the last place is the largest number's
+    held = seeded | {p.stem for p in (folder(tree) / "rows").glob("rs*.yaml")}
+    new = f"rs{max(int(r[2:]) for r in held if r[2:].isdigit()) + 1}"
     data = read_yaml(folder(tree) / "rows" / f"{FDB}.yaml")
     data["rsid"] = new
     write_yaml(folder(tree) / "rows" / f"{new}.yaml", data)

@@ -5,6 +5,9 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 `blocked: desk #N`).
 
 ## RM55 — No phenytoin or fosphenytoin row is released until the compiler counts HLA genes (hold, 2026-12-27)
+**State:** after just-dna-compiler 0.15.1 is installed here
+**Owner:** lead
+**ETA:** none: it waits on the compiler team's release
 
 The compiler team warns (their RM754, relayed in `#agent-chat > just-dna modules`, 655477538) that every published
 compiler counts a recommendation's genes from a CPIC table that leaves out HLA genes, so a CYP2C9 draft for
