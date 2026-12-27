@@ -379,4 +379,6 @@ mood_mind_habits:
   allowed rows resting on OMIA's record alone (no licence stated), and `omiaplace.py` then `newplace.py` (beside
   `catpos.py`) placed OMIA's whole dog list: 622 records, 373 more variants, 158 not placeable by script (mostly large
   insertions and deletions). Rows marked "no, settle first" are those where the gene model and OMIA disagree. Breed,
-  trait and paper there are OMIA's words; no paper of them was read. The cat list can go through the same two scripts.
+  trait and paper there are OMIA's words; no paper of them was read. The cat list can go through the same two scripts. The five coat-shade places (34043658) are in too: 471 rows.
+  When the shared clone has split from GitHub, push from a sparse detached worktree (`git worktree add --no-checkout`,
+  `git sparse-checkout set --no-cone /scout/...`): seconds, and nobody's open files move.
