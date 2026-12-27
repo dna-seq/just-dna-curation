@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 27 December · CYP2D6 recheck
+
+Opioid wording passed. Check unresolved calls in the cohort report. All 21 tamoxifen rows need the treatment context in the comparison and conclusions. Limit advice to treatment after surgery for early breast cancer that responds to oestrogen. The four pairs at score one without *10 correctly use optional per CPIC Table 2 (PMID 29385237).
+
 ## 27 December · CYP2D6 opioid rows
 
 [Requested corrections](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655476269) on d26333f80. All 63 drug and pair combinations match the seed for metabolizer class and recommendation strength. Qualify 21 ordinary headlines. Remove the deletion claim from 42 mixed pairs and the assertion of two copies from 18 identical pairs. Recheck revised text, then verify the unresolved state in the report. This hold applies only to the opioid rows.
