@@ -1,5 +1,11 @@
 ## 2026-12-27
 
+- **The scout's last three specific steps are in the rows.** The APOE result in cognitive_intelligence says that the US
+  recommendations of 2023 advise reading the APOE type before a first dose of lecanemab, and that it asks nothing of a well
+  person. The MYOC result in eyes_ears gives the reason for booking an eye examination with no symptoms: of 177 carriers in UK
+  Biobank, about one in four already showed glaucoma and about seven in ten of those had never been diagnosed; relatives may
+  carry it too. The MITF result in skin_looks says that regular skin checks and a genetic counsellor are worth raising where
+  melanoma, kidney or pancreatic cancer runs in the family, and that the evidence behind it is thin.
 - **drug_response 0.2.1 is in production** (just-dna-seq, 469dfd79eb9d, the reviewed digest), cleared by the model-reviewer: clopidogrel's results stand in plain words in the comparison table.
 - **drug_response answers the thiopurine medicines for TPMT** (mercaptopurine, azathioprine, thioguanine): 45 rows over the 15 pairs
   the test reads, from CPIC's 2018 guideline. Each text gives the dose step for that pair — the usual start, 30 to 80 per cent of it,

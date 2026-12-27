@@ -42,7 +42,11 @@ genotypes:
     glaucoma. The study gives no separate figure for two copies. Since you carry it, book an eye examination with
     pressure and optic nerve checks, tell the eye doctor about this result, and have it confirmed by a clinical
     test. This is not a diagnosis: an eye pressure and optic nerve check finds glaucoma early whatever your
-    result.
+    result. Of 177 carriers of this change in UK Biobank whose eye photographs could be graded, about one in four
+    already showed glaucoma in at least one eye, and about seven in ten of those had never been diagnosed. That is
+    why the examination is worth booking while nothing hurts and nothing looks wrong. The change is inherited, so
+    a parent, a brother or sister, or a child may carry it too and has the same reason to have their eyes
+    examined.
 - genotype: A/G
   state: risk
   phenotype: 'Higher glaucoma odds: 1 A (×5.47)'
@@ -57,7 +61,11 @@ genotypes:
     not mean you will get glaucoma. The study gives no separate figure for two copies. Since you carry it, book an
     eye examination with pressure and optic nerve checks, tell the eye doctor about this result, and have it
     confirmed by a clinical test. This is not a diagnosis: an eye pressure and optic nerve check finds glaucoma
-    early whatever your result.
+    early whatever your result. Of 177 carriers of this change in UK Biobank whose eye photographs could be
+    graded, about one in four already showed glaucoma in at least one eye, and about seven in ten of those had
+    never been diagnosed. That is why the examination is worth booking while nothing hurts and nothing looks
+    wrong. The change is inherited, so a parent, a brother or sister, or a child may carry it too and has the same
+    reason to have their eyes examined.
 - genotype: G/G
   state: neutral
   phenotype: 'Glaucoma odds: 0 A copies'
@@ -98,3 +106,29 @@ studies:
   sample_unit: individuals
   n_cases: 34179
   curator: claude-opus-5-5
+- note: pmid-33713785
+  quote: q1
+  role: other
+  trait: glaucoma
+  population: >-
+    UK Biobank participants carrying one copy of the MYOC p.Gln368Ter change, with gradable photographs of the back of the eye
+  ancestry:
+  - EUR
+  study_design: cohort_study
+  analysis_note: "how often a carrier already had glaucoma, and how often it was undiagnosed"
+  statistical_test: >-
+    The cohort's own count of carriers with graded glaucoma, and the share undiagnosed
+  curator: claude-opus-5
+- note: pmid-33713785
+  quote: q2
+  role: other
+  trait: glaucoma
+  population: >-
+    UK Biobank participants carrying one copy of the MYOC p.Gln368Ter change, with gradable photographs of the back of the eye
+  ancestry:
+  - EUR
+  study_design: cohort_study
+  analysis_note: "how often a carrier already had glaucoma, and how often it was undiagnosed"
+  statistical_test: >-
+    The cohort's own count of carriers with graded glaucoma, and the share undiagnosed
+  curator: claude-opus-5
