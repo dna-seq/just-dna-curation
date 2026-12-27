@@ -891,7 +891,7 @@ These judgments do not measure demand or clinical importance.
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | sleep_rhythm_quirks | Published 1.0.18 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632710) | Recheck resizing after the Lite fix. |
-| coronary | Cleared 2.4.17 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632726) | Verify the production digest and replacement attachment after publication. |
+| coronary | Published 2.4.17 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632726) | Production digest verified. [Cohort report](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655437954) downloaded and matched byte for byte. |
 | big_five_personality_snps | Published 3.2.20 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632727) | Monitor the next revision. |
 
 ## Existing modules awaiting re-curation
