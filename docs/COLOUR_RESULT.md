@@ -247,3 +247,28 @@ Ancestry: {"AFR": {"people": 7, "untested": "under 30 held-out people"}, "AMR": 
 
 Published places among the held-out people: {"rs1042602": {"read": 247, "filled_in": 25, "given_the_mean": 0}, "rs1110400": {"read": 269, "filled_in": 3, "given_the_mean": 0}, "rs11547464": {"read": 224, "filled_in": 0, "given_the_mean": 48}, "rs12203592": {"read": 246, "filled_in": 0, "given_the_mean": 26}, "rs12821256": {"read": 247, "filled_in": 25, "given_the_mean": 0}, "rs12913832": {"read": 247, "filled_in": 25, "given_the_mean": 0}, "rs16891982": {"read": 212, "filled_in": 60, "given_the_mean": 0}, "rs1800407": {"read": 269, "filled_in": 3, "given_the_mean": 0}, "rs1805005": {"read": 269, "filled_in": 3, "given_the_mean": 0}, "rs1805006": {"read": 235, "filled_in": 0, "given_the_mean": 37}, "rs1805007": {"read": 218, "filled_in": 54, "given_the_mean": 0}, "rs1805008": {"read": 270, "filled_in": 2, "given_the_mean": 0}, "rs1805009": {"read": 55, "filled_in": 0, "given_the_mean": 217}, "rs2228479": {"read": 269, "filled_in": 3, "given_the_mean": 0}, "rs2378249": {"read": 193, "filled_in": 79, "given_the_mean": 0}, "rs2402130": {"read": 239, "filled_in": 33, "given_the_mean": 0}, "rs28777": {"read": 239, "filled_in": 33, "given_the_mean": 0}, "rs4959270": {"read": 271, "filled_in": 1, "given_the_mean": 0}, "rs683": {"read": 270, "filled_in": 2, "given_the_mean": 0}, "rs885479": {"read": 254, "filled_in": 18, "given_the_mean": 0}}; not in the table at all, counted as no copies: ['rs201326893', 'rs312262906'].
 
+## The refitted models as a table, written 2026-12-27
+
+`modules/skin_looks/colour_model/model_terms.csv` holds the two refitted models in the shape just-dna-format reads
+as model terms: one line per place per colour class, per copy of a named letter, and one constant per class. Blue
+eyes and blond hair are the classes the others stand against, so they carry no lines. `scripts/colour_model/terms.py`
+writes it from the models kept by the choice, which were fitted on the training people only; no person is read to
+write it, and the held-out people stay read once.
+
+What a reader of the table should know:
+
+- **It is not in the module's `spec/`, on purpose.** A build would compile it, and a version that returns a colour
+  class is not published before the legal reading the roadmap names.
+- **It has fewer places than the published model.** The eye model stands on five of the published six, and the hair
+  model on sixteen of the published twenty-two. The others were not typed or not filled in well enough in these
+  people, and the script prints which.
+- **A place is named by its rs number alone.** The fit's positions are the older genome build's, as openSNP's files
+  are, and a module here states GRCh38; a position copied across would be a silent mislabel.
+- **The letters are the forward strand's**, which at some places is the mirror of the letter the published table
+  prints. The frequency beside a line is that letter's share in the training people.
+- **A missing place took the training people's mean in the fit.** A reader of the table that treats a missing place
+  another way gives other probabilities than the ones measured above.
+- **The script checks its own table.** It runs the written lines against the fitted model on 2,000 drawn genotypes,
+  one place in ten missing, and stops when a probability differs. A table and a fitted model that agree say the
+  rewriting is right, and nothing about whether the model is.
+

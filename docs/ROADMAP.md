@@ -295,6 +295,8 @@ claims no improvement over the published model anywhere.
 1. The refitted eye and hair models written as `model_terms.csv` and `score_references.csv` in `skin_looks` or
    `eyes_ears`, which is the item "A published model carried as model terms" below (RM34): its writer now has
    something to write.
+   **Written 2026-12-27** as `modules/skin_looks/colour_model/model_terms.csv`, outside `spec/` until step 2 is
+   settled; what is left of this step is to move it into `spec/` and compile it, which the module seat does then.
 2. **Before a version that returns a colour class is published, an hour from someone who gives legal opinions, on
    what the model outputs.** EP2195448B1 claims taking a HERC2 genotype and returning an iris colour, and runs to
    2027-08-20 where it is still alive; our register read found it lapsed in Germany and eleven other states, which
