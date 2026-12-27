@@ -30,7 +30,7 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Corneal cushioning 2 G (+0.0707 mmHg/copy)'
+  phenotype: "Corneal cushioning: G/G (+0.0707 mmHg/copy)"
   conclusion: >-
     This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that
     one copy. At this spot near the BGN gene you carry two copies of the G version. The cornea is the clear front

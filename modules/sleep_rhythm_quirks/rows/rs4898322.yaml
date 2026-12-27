@@ -49,7 +49,7 @@ genotypes:
     any one person's sense of rhythm, and this result says nothing useful about you on its own.
 - genotype: T/T
   state: neutral
-  phenotype: "Keeping time: 2 T (0.95× odds/copy)"
+  phenotype: "Keeping time: T/T (0.95× odds/copy)"
   conclusion: >-
     This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for
     that one copy. At this spot, whose nearest gene is SAT1, you carry two copies of the T version. In a study

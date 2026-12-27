@@ -1,5 +1,8 @@
 ## 2026-12-27
 
+- **Every curated result on the X chromosome counts copies a man can have**: the 24 rows in six modules write two equal letters
+  as the letters ("A/A") in the headline, not as "2 A", since a man's file shows his one copy twice; the eight in gut_liver_teeth and
+  bones_joints_pain also gained the sentence for men that the other sixteen carry. Coronary's eight X spots are seed lines and wait for rows.
 - **coronary 2.4.14 is in production** (just-dna-seq, 517f4391c76a, the reviewed digest), cleared by a substitute reviewer (D32): rs527052, whose result misled people, is left out, ten spots
   are new, and the APOB and lipoprotein(a) results name a guideline step. The registry's listing line no longer says "27 curated loci".
 - thrombophilia 3.0.11 is held by its substitute reviewer: the contraception guidance lines carry ancestry codes that the guidance does not state. Public 3.0.10 stays.
