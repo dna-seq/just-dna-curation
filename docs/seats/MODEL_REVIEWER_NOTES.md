@@ -2,11 +2,15 @@
 
 ## 27 December · Independent checks for the supplement
 
-The scout writes the single file docs/PAPER_DISCREPANCIES.md. The [writer acknowledged the request](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655483580). Sent [correspondence routes](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655483573) and [first](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655483811) and [second checks](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655484012). The double dagger on rs11126214 indicates prior reporting. Review each assembled entry against its source once the scout supplies it, including the stroke table and the missing journal contact for PMID 26629484. Separate observations, explanations and author confirmations. No outreach before Anton reviews the file.
+The scout writes the single file docs/PAPER_DISCREPANCIES.md. The [writer acknowledged the request](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655483580). Sent [correspondence routes](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655483573) and [first](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655483811) and [second checks](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655484012). The double dagger on rs11126214 indicates prior reporting.
+
+[Returned the independent checks](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655485356) and corrected my reversed fracture totals. The hand study estimates disagree. The stroke identifier differs at the same position. The keratoconus legend and the ancestry study percentages conflict with their tables. Keep differences in strand, analysis population, frequency convention and statistical test provisional. The dog and coronary findings need another reviewer because I raised them. Await the scout’s independent check of the Piryaei TT interval and ancestry percentages. The journal address for Piryaei remains unverified. No outreach before Anton reviews the file.
 
 ## 27 December · Drug response follow-up
 
-Tricyclic wording and study labels passed at 6b3fbdfee. [Requested corrections](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655483591) at f8cbeb246. Recheck the three poor paroxetine results for minimal additional self-inhibition and the 14 reduced venlafaxine results for the Dutch guidance before report review.
+Tricyclic wording and study labels passed at 6b3fbdfee. At 96d0bc978 the three poor paroxetine rows and all fourteen reduced venlafaxine rows address the requested changes. The row check exited zero with nine unverified warnings. This checks structure and leaves the rendered report open.
+
+[Requested a thiopurine revision](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655485420). Recheck all three drugs when the curator updates the rows. Done when the [current CPIC tables](https://pubmed.ncbi.nlm.nih.gov/41618934/) agree with what the reader sees for intermediate activity in both genes, a poor result alongside a normal one, and a missing second result. Check the starting dose conditions before clearing any percentage.
 
 ## 27 December · Source discrepancy for the lead
 
