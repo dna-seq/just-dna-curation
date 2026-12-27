@@ -2,6 +2,26 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, 00:05 UTC, before a reset)
+
+**Mood and coronary are pushed; the CYP2D6 move is the last thing of mine in flight. Next: the cat pilot.**
+
+- **Mood:** six problem-drinking rows from Zhou 2023 (02e96fed4): ADH1B tier A, KLB, GCKR, SLC39A8, FTO, BDNF tier B,
+  direction only (the beta is a standardized Z). rs61687445 left out (gene label uncertain, 91 kb from DRD2). All four
+  checks pass. Told the reviewer and the module seat (655598389). REQUIREMENTS.md still names Icick's endpoint: not mine.
+  `curator-scripts/mood/rows.py --write` appends quotes again: never rerun it.
+- **Coronary X rows** at tier C (9fca25242). Supplementary Table 12 gives rs5975828 P 8.19e-09, agreeing with Table 2;
+  told the lead (655598413). Possible later: one sentence about Table 12 for Anton's draft letter, through the scout;
+  and `docs/PAPER_DISCREPANCIES.md`'s entry could gain the Table 12 figure (ask the lead whose file it is).
+- **CYP2D6:** the ten medicines moved from `release_drugs` to `waiting_drugs` in drug_response's vocab.yaml (the module
+  seat, 655596285). Commit after `check rows drug_response` passes, then reply to 655596285 (NUDT15 letters were 9781bf5fd).
+- **Cat pilot (the lead's order, 655593651; ETA first build evening 29 Dec):** rows from
+  `scout/leads/rm48-cat-candidates.tsv` (72 entries), illness first, `vocab.yaml` with `rows_genome_build`
+  Felis_catus_9.0, the "reference swapped" places last. The reviewer's advice (655596504): small illness-first pilot,
+  start with PKD1 and the LPAR6 curl for contrast; defer disputed coordinates and FGF5; survey genotypes (doi
+  10.1371/journal.pgen.1009804.s003) cannot alone confirm illness, tier S needs separate cats with phenotype evidence;
+  untested sites are not zero copies. OMIA may be carried (no licence stated, Anton D49).
+
 ## State (2026-12-27, 23:15 UTC)
 
 **Mood pilot: waiting on the model-reviewer (655591097).** Icick 2025's supplement is read and gives no effect allele
