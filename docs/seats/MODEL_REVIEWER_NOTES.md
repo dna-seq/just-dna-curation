@@ -1,5 +1,15 @@
 # Module release readiness
 
+## 28 December · Corrected cohort pages, pending index and destination checks
+
+[Heart and vessels replacement](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655764941) c1c277c19f23, same 0.1.6 digest. The estimate now reads 62% with the right interval. Matched 1,038 findings to the source by genotype. Asked lead to replace the Drive copy and update the board.
+
+[Metabolism and kidneys review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655765110) 0.1.5 at 97791e76c, sha256:9aaa719ef9d98f1e18391120900bd17d121556066f040dc3d3b7d337ef82cce8, page a0e0606b4cb2. Both diabetes figures now display correctly. Matched 2,957 findings including the insertions by resolution.csv. There were 101 missing cells and one genotype outside the spec correctly shown without a result. Rows passed. Four significance warnings reflect precision limits. Both indexes stale, missing all 40 diabetes additions. Independent scan found seven shared sites with different endpoints in coronary, lipidmetabolism, bodybuilding and big_five_personality_snps.
+
+Both pages fit five widths. Opened all row details on phone and desktop. Checked filters, sorting, help, folds and internal targets, including deferred targets after loading. External clicks were intercepted and destinations sampled only. Recheck desktop detail overflow and outstanding destinations before written clearance. Await lead’s refreshed index for both.
+
+[Prostate README review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655764317) at 7ec842aeb. Requested a sentence explaining the PSA exclusion and its limit. Await the page.
+
 ## 28 December · Check both rebuilt tables
 
 [Builder confirmed the parser error](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655756760). Await corrected HTML. For type 2 diabetes I checked the README and heritability.csv. Expect the family estimate of 69% for ages 35 to 60 and about 19% for common variants. The ages must never appear as an estimate. Both sources are secondary. The curator filed the [Ghouse paper request](https://github.com/longevity-genie/desk/issues/284).
