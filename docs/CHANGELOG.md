@@ -16,6 +16,12 @@
   for cystine bladder stones, one for an anaemia and one for late blindness are new. Not yet run on a real cat's file.
   `check alleles` is unknown for two rows, which have no Ensembl cat record.
 
+- **One table per condition for the chart of risks by age: `index/condition_facts.csv`.** `curate index` joins
+  the scout's table of how common each condition is, by sex and age band, and the age at which it is first recorded,
+  to our own counts of rows with odds, how many are per copy, and the largest. `scout/leads/condition-traits.tsv`
+  says which module traits a condition takes; a stroke from a clot takes three, coronary heart disease two modules.
+  A name one file has and the other lacks stops the index. The scout's own row count is left out of the joined
+  file, because it was true only on the day it was written.
 - **Heart and vessels 0.1.6 and Metabolism and kidneys 0.1.5 are in production.** Heart and vessels gains a section on
   atrial fibrillation, 40 places in the DNA from a study of about 1.8 million people. Metabolism and kidneys gains a
   section on type 2 diabetes, 40 places from a study of about 2.5 million people. No earlier spot or result changed in

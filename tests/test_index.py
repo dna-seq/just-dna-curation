@@ -157,3 +157,48 @@ def test_a_kept_row_that_names_no_trait_still_counts_under_its_module(tree: Path
         counted[line["module"]] = counted.get(line["module"], 0) + int(line["rows"])
     assert counted == kept
     assert any(not line["trait"] for line in lines), "no row without a trait: unread"
+
+
+def scout_tables(root: Path) -> None:
+    (root / "scout" / "leads").mkdir(parents=True)
+    for name in (index.FACTS, index.NAMES):
+        shutil.copy(REPO / name, root / name)
+
+
+def test_every_condition_of_the_scouts_table_is_one_line_with_our_counts_summed(tmp_path: Path) -> None:
+    scout_tables(tmp_path)
+    lines = index.conditions(REPO)
+    by_key = {(c["module"], c["trait"]): c for c in lines}
+    header, facts = index.condition_facts(tmp_path, lines)
+    with (REPO / index.FACTS).open(encoding="utf-8", newline="") as fh:
+        theirs = list(csv.DictReader(fh, delimiter="\t"))
+    assert [f["condition"] for f in facts] == [t["condition"] for t in theirs] and len({f["condition"] for f in facts}) == len(facts)
+    assert any("|" in f["traits"] for f in facts), "no condition of several traits: the sum is unread"
+    for f, t in zip(facts, theirs):
+        ours = [by_key[tuple(k.split("/", 1))] for k in f["traits"].split("|")]
+        assert f["rows_with_odds"] == sum(int(c["rows_with_odds"]) for c in ours) == f["per_copy"] + f["other_model"]
+        sizes = [float(c["largest_odds"]) for c in ours if c["largest_odds"]]
+        assert (f["largest_odds"] == "") == (not sizes)
+        if sizes:
+            got = float(f["largest_odds"])
+            assert max(got, 1 / got) == max(max(s, 1 / s) for s in sizes)
+        assert all(f[c] == t[c] for c in header if c in t and c not in ("modules", "rows_with_odds"))
+
+
+def test_a_name_one_table_has_and_the_other_lacks_is_an_error_and_never_a_line_left_out(tmp_path: Path) -> None:
+    assert index.condition_facts(tmp_path, []) is None                      # a tree with neither table
+    scout_tables(tmp_path)
+    with (tmp_path / index.NAMES).open(encoding="utf-8", newline="") as fh:
+        names = list(csv.DictReader(fh, delimiter="\t"))
+    lines = [{"module": n["module"], "trait": n["trait"] or "", "rows_with_odds": 1, "per_copy": 1, "other_model": 0,
+              "measures": "OR", "largest_odds": "1.5", "largest_odds_row": "rs1"} for n in names]
+    assert len(index.condition_facts(tmp_path, lines)[1]) == len({n["condition"] for n in names})
+    with pytest.raises(ValueError, match="no row has it"):
+        index.condition_facts(tmp_path, lines[1:])
+    text = (tmp_path / index.NAMES).read_text(encoding="utf-8").splitlines(keepends=True)
+    (tmp_path / index.NAMES).write_text("".join(text[:-1]), encoding="utf-8")   # the last condition loses its trait
+    with pytest.raises(ValueError, match="gives no trait"):
+        index.condition_facts(tmp_path, lines)
+    (tmp_path / index.NAMES).write_text("".join(text) + "A condition nobody tabled\tcoronary\t\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="does not hold"):
+        index.condition_facts(tmp_path, lines)

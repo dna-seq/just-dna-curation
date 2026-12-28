@@ -1,0 +1,48 @@
+condition	module	trait
+Osteoarthritis	bones_joints_pain	osteoarthritis
+Osteoarthritis of the hip	bones_joints_pain	hip_osteoarthritis
+Osteoarthritis of the knee	bones_joints_pain	knee_osteoarthritis
+Long-lasting back pain	bones_joints_pain	chronic_back_pain
+Migraine	bones_joints_pain	migraine
+Carpal tunnel syndrome	bones_joints_pain	carpal_tunnel_syndrome
+Breaking any bone	bones_joints_pain	fracture
+Broken wrist or forearm	bones_joints_pain	forearm_fracture
+Broken hip	bones_joints_pain	hip_fracture
+Weak grip in later life	bones_joints_pain	muscle_weakness
+Trigger finger	bones_joints_pain	trigger_finger
+Dupuytren's disease	bones_joints_pain	dupuytren_disease
+Alzheimer's disease	brain_ageing	alzheimers_disease
+Parkinson's disease	brain_ageing	parkinsons_disease
+Stroke, any kind	brain_ageing	any_stroke
+Stroke from a clot	brain_ageing	ischaemic_stroke
+Stroke from a clot	brain_ageing	large_artery_stroke
+Stroke from a clot	brain_ageing	small_vessel_stroke
+Stroke from a clot in the heart	brain_ageing	cardioembolic_stroke
+Glaucoma	eyes_ears	glaucoma
+Keratoconus	eyes_ears	keratoconus
+Fuchs corneal dystrophy	eyes_ears	fuchs_dystrophy
+Otosclerosis	eyes_ears	otosclerosis
+Vertigo	eyes_ears	vertigo
+Barrett's oesophagus	gut_liver_teeth	barretts
+Eosinophilic oesophagitis	gut_liver_teeth	eoe
+Gallstones	gut_liver_teeth	gallstones
+Diverticular disease	gut_liver_teeth	diverticular_disease
+Haemorrhoids	gut_liver_teeth	haemorrhoids
+Groin hernia	gut_liver_teeth	inguinal_hernia
+Irritable bowel syndrome	gut_liver_teeth	ibs
+Primary biliary cholangitis	gut_liver_teeth	pbc
+Liver scarring from alcohol	gut_liver_teeth	alcohol_cirrhosis
+Kidney stones	metabolism_kidneys	kidney_stones
+Acne	skin_looks	acne
+Eczema (atopic dermatitis)	skin_looks	atopic_dermatitis
+Hand eczema	skin_looks	hand_eczema
+Rough sun patches (actinic keratosis)	skin_looks	actinic_keratosis
+Melanoma	skin_looks	melanoma
+Insomnia	sleep_rhythm_quirks	insomnia
+Restless legs	sleep_rhythm_quirks	restless_legs
+Prostate cancer	cancer_risk	prostate_cancer
+Coronary heart disease	coronary	
+Coronary heart disease	lipidmetabolism	coronary
+Atrial fibrillation	heart_vessels	atrial_fibrillation
+Blood clots in the veins	thrombophilia	
+Type 2 diabetes	metabolism_kidneys	type_2_diabetes

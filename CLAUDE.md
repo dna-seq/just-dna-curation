@@ -160,7 +160,11 @@ verdicts only.
   seed and rows and the corpus, and `index/conditions.csv`, one line per module and trait: how many rows it has, how
   many state odds, how many of those say per copy, and its largest odds. A chart of conditions draws from the last;
   a trait whose rows state no odds is listed with a zero and never left out, and the rows of a module of one
-  condition, which name no trait, stand on a line whose trait is empty. `--check` exits 1 when the committed
+  condition, which name no trait, stand on a line whose trait is empty. **`index/condition_facts.csv` joins that to
+  how common a condition is and at what age**: one line per condition of `scout/leads/condition-age-sex.tsv`, with
+  our odds counts summed over the traits `scout/leads/condition-traits.tsv` gives it. A name one of those two files
+  has and the other lacks, or a trait no row has, stops the index with an error: a condition silently missing from
+  a chart reads as one nobody studied. `--check` exits 1 when the committed
   copy is stale.
 - `uv run curate export MODULE [--out DIR]`: the rows and the seed written as `variants.csv` and `studies.csv`
   (default the module's `spec/`), and a panel module's diplotype rows as `diplotypes.csv` with its other two tables carried, every line parsed by the installed just-dna-format (exit 1 refused, nothing written); and

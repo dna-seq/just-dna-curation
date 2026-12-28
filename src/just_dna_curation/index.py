@@ -95,8 +95,63 @@ def build(root: Path) -> dict[str, str]:
             "curated_in": "|".join(sorted(c["curated"])), "seed_cites_in": "|".join(sorted(c["seed"])),
             "rsids": "|".join(sorted(c["rsids"], key=_rsid_key)),
         })
-    return {"variants.csv": _csv(VARIANT_COLUMNS, variants), "studies.csv": _csv(STUDY_COLUMNS, studies),
-            "conditions.csv": _csv(CONDITION_COLUMNS, conditions(root))}
+    lines = conditions(root)
+    out = {"variants.csv": _csv(VARIANT_COLUMNS, variants), "studies.csv": _csv(STUDY_COLUMNS, studies),
+           "conditions.csv": _csv(CONDITION_COLUMNS, lines)}
+    facts = condition_facts(root, lines)
+    if facts is not None:
+        out["condition_facts.csv"] = _csv(*facts)
+    return out
+
+
+FACTS, NAMES = "scout/leads/condition-age-sex.tsv", "scout/leads/condition-traits.tsv"
+OURS = ("rows_with_odds", "per_copy", "other_model", "measures", "largest_odds", "largest_odds_row")
+
+
+def condition_facts(root: Path, lines: list[dict]) -> tuple[tuple[str, ...], list[dict]] | None:
+    """One line per condition a reader would name: how common it is and at what age, as the scout's table holds
+    it, beside what our rows say of its odds. None where the tree holds neither table (a module tree in a test).
+
+    The scout's table names a condition in a reader's words and ours names a trait per module, so a third file
+    says which traits a condition takes; one condition may take several (a stroke from a clot is three traits) and
+    in several modules. The scout's own count of rows is left out, since it was true the day it was written.
+    **A name in either file that the other side does not have is an error, never a line left out**: a condition
+    silently missing from a chart reads as one nobody studied."""
+    import csv
+    facts_path, names_path = root / FACTS, root / NAMES
+    if not facts_path.is_file() and not names_path.is_file():
+        return None
+    with facts_path.open(encoding="utf-8", newline="") as fh:
+        facts = list(csv.DictReader(fh, delimiter="\t"))
+    with names_path.open(encoding="utf-8", newline="") as fh:
+        names = list(csv.DictReader(fh, delimiter="\t"))
+    by_key = {(c["module"], c["trait"]): c for c in lines}
+    takes: dict[str, list[tuple[str, str]]] = {}
+    for n in names:
+        takes.setdefault(n["condition"], []).append((n["module"], n["trait"] or ""))
+    wrong = [f"{NAMES} names {m}/{t or '(no trait)'} for {c}, and no row has it"
+             for c, keys in sorted(takes.items()) for m, t in keys if (m, t) not in by_key]
+    wrong += [f"{NAMES} names {c}, which {FACTS} does not hold" for c in sorted(set(takes) - {f["condition"] for f in facts})]
+    wrong += [f"{FACTS} holds {f['condition']}, which {NAMES} gives no trait" for f in facts if f["condition"] not in takes]
+    if wrong:
+        raise ValueError("; ".join(wrong))
+    theirs = tuple(c for c in (facts[0] if facts else {}) if c not in ("condition", "modules", "rows_with_odds"))
+    out = []
+    for f in facts:
+        ours = [by_key[k] for k in sorted(takes[f["condition"]])]
+        far = max((c for c in ours if c["largest_odds"]),
+                  key=lambda c: max(float(c["largest_odds"]), 1 / float(c["largest_odds"])), default=None)
+        line = {"condition": f["condition"], "modules": "|".join(sorted({c["module"] for c in ours})),
+                "traits": "|".join(f"{c['module']}/{c['trait']}" for c in ours),
+                "rows_with_odds": sum(int(c["rows_with_odds"]) for c in ours),
+                "per_copy": sum(int(c["per_copy"]) for c in ours),
+                "other_model": sum(int(c["other_model"]) for c in ours),
+                "measures": "|".join(sorted({m for c in ours for m in str(c["measures"]).split("|") if m})),
+                "largest_odds": far["largest_odds"] if far else "",
+                "largest_odds_row": f"{far['module']}/{far['largest_odds_row']}" if far else ""}
+        line.update({c: f[c] for c in theirs})
+        out.append(line)
+    return ("condition", "modules", "traits", *OURS, *theirs), out
 
 
 def _ratio(row: dict) -> tuple[str, float, str] | None:
