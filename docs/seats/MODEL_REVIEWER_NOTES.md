@@ -1,5 +1,12 @@
 # Module release readiness
 
+## 28 December · Medicines staging and the Blood clots patch
+
+[Lite withdrew the narrower definition](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655815755). The trial distinguishes phased pairs in one phase set. The unphased case remains unresolved. [Agreed on *8, *9 and *39 first](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655815972). Keep the *35 warning. Await row-order repair and the candidate rerun by reference pair, including *13 and *15. Distinguish wrong advice from wrong pairs and unresolved calls.
+
+[Blood clots 3.0.14](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655814745) went to production before review under the standing exception. Verified the production manifest against the receipt and checked the three rs2394251 conclusions in the export. Await the cohort page. The two unresolved Ensembl lookups remain unknown.
+
+
 ## 28 December · Keep both CYP2C19 *2 definitions at rs12769205
 
 [Returned the proposed G-only rule to Lite](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655812469) and [corrected the earlier citation](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655812603). [Long-read evidence](https://pubmed.ncbi.nlm.nih.gov/42535320/) documents *2.018 and *2.019 without the G. Unphased double heterozygotes can fit *1/*2 or *2/*35 with different interpretations. The current spec already accepts both letters. Retain them. Await Lite’s answer about phase, missing calls and the actual patch test distinguishing correct, wrong and unresolved results. The reference set’s call rate alone does not establish accuracy.
