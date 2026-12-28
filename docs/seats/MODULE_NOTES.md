@@ -1947,3 +1947,22 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - **When the rows land:** export, checks, enrich, close, test registry as **0.1.2** (delete nothing), README for the
   new texts; then just-dna-lite/lead reruns the ten real cats with the split and missing cases and sends the six-cat page.
 - Kit v0.8.27 is out; this repository has no tooling seat, so the first seat in table order (the lead) moves the pin.
+
+## 2026-12-28, ~20:30 — Medicines 0.3.4 on the test registry (CYP2C19 *8, *9, *39); cat 0.1.2 waits on the export
+
+- **drug_response 0.3.4 is on the test registry** (0c19fd1e8aa1, content 3596ced7bbe9), from 8e0771f01: seven
+  medicines as in production, nine CYP2C19 versions, 45 pairs each (420 pair lines). For the 21 earlier pairs only
+  "six versions" became "nine versions" in each text (compared line by line with 0.2.1's table, commit 502d89aa4).
+  README rebuilt from production's 0.2.2 README; *35 named as the one version not read; the heritability table keeps
+  a row for every vocabulary section, waiting ones too, or `check rows` fails. Rows, reader, quotes exit 0; alleles
+  exit 4 (7 seed haplotype records not read). The enrichment dropped the 62 recorded places of TPMT, NUDT15 and
+  CYP2D6 from `resolution.csv`: they resolve again when those medicines return. Backup: `bak/drug_response_034`.
+- **"CYP2C19 placeable 4 of 9 alleles, reaching 0 pair(s)" is the check's fault, not the build's**: `check panel`
+  reads `panel_additions/allele_function.csv` as haplotype lines (it globs `*.csv`), which makes an empty site that
+  only the added versions own. All eleven real sites have a reference letter in `resolution.csv`. Told the lead.
+- **Next for Medicines:** just-dna-lite/lead reruns the 101 people; the reviewer checks the rendered advice and a
+  missing-site case; the page; then production as 0.3.4 (read the live version first; production holds 0.2.2).
+- **cat_traits 0.1.2:** the repaired rows are on main (5a4a003cc); the export refuses a place with two other
+  versions; the lead is fixing the export (655863469) and says when it passes. Then build as in the earlier entry.
+- **FinnGen pair:** the curator read both rows against their papers; neither changes (655862098).
+- Context passed 300,000 tokens at ~20:15: reset after the Medicines posts, with these notes as the state.

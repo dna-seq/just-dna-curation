@@ -1,11 +1,9 @@
-# Medicines (version 0.3.3)
+# Medicines (version 0.3.4)
 
 How inherited differences in the genes that switch a medicine on, or clear it away, change what that medicine does.
-This version answers for ten medicines. Seven are handled with the help of the gene CYP2C19: the anti-clotting medicine **clopidogrel**, the stomach-acid
-blockers **omeprazole, lansoprazole, pantoprazole and dexlansoprazole**, and the antidepressants **citalopram and escitalopram**. Three are the thiopurine
-medicines **mercaptopurine, azathioprine and thioguanine**, used against leukaemia and to damp down the immune system; two genes, TPMT and NUDT15, set how much of them
-the body can take.
-The module says what this test can tell about each of them, and what is worth discussing with whoever prescribes it.
+This version answers for seven medicines that one gene, CYP2C19, helps to handle: the anti-clotting medicine **clopidogrel**, the stomach-acid
+blockers **omeprazole, lansoprazole, pantoprazole and dexlansoprazole**, and the antidepressants **citalopram and escitalopram**. It says what this
+test can tell about each of them, and what is worth discussing with whoever prescribes it.
 
 **Not medical advice.** Nothing here decides whether somebody takes, changes or stops a medicine. That is the
 prescriber's to decide, with the whole picture in front of them. Nothing here is added up: each medicine, and each
@@ -28,14 +26,6 @@ reason a medicine is given, is its own separate answer.
   depends on the reason, such as treating the stomach bacterium H. pylori.
 - **Citalopram and escitalopram: how fast your body clears them:** CYP2C19 breaks these antidepressants down too. The section gives CPIC's advice of 2023
   for each pair, among them when the prescriber may consider another antidepressant or a lower dose. Each result is answered once.
-- **Thiopurine medicines: how much your body can take:** mercaptopurine, azathioprine and thioguanine slow down cells that divide fast, the blood-forming
-  cells among them. Two enzymes, made by the genes TPMT and NUDT15, inactivate part of what the body turns each dose into. When either enzyme is less active, more of the
-  active medicine builds up in the cells, and an ordinary dose can push the blood counts dangerously low. CPIC's guideline, in its 2025 update, sets the starting dose by
-  both genes together. So this section gives each gene its own result, and each result says what the advice is when the other gene's result is ordinary, when it is
-  also changed, and when it is missing. **A missing result for either gene must not be taken as ordinary.** This test reads three places in TPMT and one place in
-  NUDT15, and a laboratory can test both genes more fully before one of these medicines is started. **For many genome files the TPMT result stays open:** one of its
-  three places lies in a stretch of DNA that is hard to read, and a file with no reading there cannot give an ordinary result (see "What this test cannot see").
-
 
 ## How heritable is it
 
@@ -62,27 +52,29 @@ people comes from genes. This one gives none, and the reason is not a gap in the
 
 | Section | Gene | Versions of the gene this test can tell apart | Pairs answered | Evidence |
 |---|---|---|---|---|
-| Clopidogrel: how well your body switches it on | CYP2C19 | *1, *2, *3, *4, *17, *38 | 21 | the CPIC guideline for CYP2C19 and clopidogrel, 2022 update (PMID 35034351) |
-| Stomach-acid blockers: how fast your body clears them | CYP2C19 | *1, *2, *3, *4, *17, *38 | 21 for each medicine | the CPIC guideline for CYP2C19 and the acid blockers, 2020 (PMID 32770672) |
-| Citalopram and escitalopram: how fast your body clears them | CYP2C19 | *1, *2, *3, *4, *17, *38 | 21 for each medicine | the CPIC guideline for these antidepressants, 2023 update (PMID 37032427) |
-| Thiopurine medicines: how much your body can take | TPMT | *1, *2, *3A, *3B, *3C | 15 for each medicine | the CPIC guideline for thiopurine dosing, 2025 update (PMID 41618934), with its 2026 correction (PMID 42050374) |
-| Thiopurine medicines: how much your body can take | NUDT15 | *1, *3 | 3 for each medicine | the same guideline |
+| Clopidogrel: how well your body switches it on | CYP2C19 | *1, *2, *3, *4, *8, *9, *17, *38, *39 | 45 | the CPIC guideline for CYP2C19 and clopidogrel, 2022 update (PMID 35034351) |
+| Stomach-acid blockers: how fast your body clears them | CYP2C19 | *1, *2, *3, *4, *8, *9, *17, *38, *39 | 45 for each medicine | the CPIC guideline for CYP2C19 and the acid blockers, 2020 (PMID 32770672) |
+| Citalopram and escitalopram: how fast your body clears them | CYP2C19 | *1, *2, *3, *4, *8, *9, *17, *38, *39 | 45 for each medicine | the CPIC guideline for these antidepressants, 2023 update (PMID 37032427) |
 
-For clopidogrel, each of the twenty-one pairs is answered in all three clinical settings, so that section holds sixty-three answers:
-twenty-seven where the guideline's advice is strong, twenty-one where it is moderate, and fifteen where the guideline
-gives no advice at all and says why. The six other CYP2C19 medicines have twenty-one answers each, and the guideline gives advice for every one of them.
-The three thiopurine medicines have fifteen answers each for TPMT and three each for NUDT15, fifty-four in all. The grade shown with each is the guideline's for
-that gene's result taken alone: strong for forty-nine and moderate for five.
+For clopidogrel, each of the forty-five pairs is answered in all three clinical settings, so that section holds 135 answers:
+forty-two where the guideline's advice is strong, forty-four where it is moderate, and forty-nine with no advice. The guideline
+gives none for one of the settings and says why, and none is given for a pair with *39, whose effect is not known.
+The six other medicines have forty-five answers each. Thirty-six of each carry the guideline's advice. The nine pairs with *39
+name the pair and say that its effect is unknown, with no advice.
 
-## What changed in 0.3.3
+## What changed in 0.3.4
 
-- **Three more medicines are answered,** through two genes the module did not read before, TPMT and NUDT15: mercaptopurine, azathioprine and thioguanine. Each gene
-  has its own result, with the starting dose the guideline advises by both genes together.
-- For many genome files the TPMT result will stay open, because one of its three places is often not read. The result then says so and gives no advice.
-- No answer for the seven earlier medicines changed.
+- **Three more versions of the gene CYP2C19 are read: *8, *9 and *39.** Earlier versions of this module could not see them, and gave a
+  person who carries one the result of the ordinary version *1 in its place, which could be too favourable.
+- Version *8 does not work, so a pair with it gets the result and the advice of the same pair with another version that does not work.
+- Version *9 works less. The guideline calls such a pair a likely result and gives it the same advice as the definite one, and the text says "probably".
+- What version *39 does is not known. Its pairs are named, and no advice is given for them.
+- That makes twenty-four new pairs for each of the seven medicines. No answer for the twenty-one earlier pairs changed.
+- One version that matters is still not read: *35, described under "What this test cannot see".
 
-Versions 0.3.0, 0.3.1 and 0.3.2 were test builds and were never released. They held ten medicines that depend on the gene CYP2D6. On real genome files none of
-them could be answered, so they are left out until a kind of file that reads this gene is supported.
+Versions 0.3.0 to 0.3.3 were test builds and were never released. They held medicines that depend on the genes CYP2D6, TPMT and NUDT15.
+On real genome files most of those results could not be given, so these medicines are left out until they can be. Version 0.2.2 was made
+by the registry itself when its file format changed. It has the same content as 0.2.1.
 
 ## What changed in 0.2.1
 
@@ -112,16 +104,22 @@ them could be answered, so they are left out until a kind of file that reads thi
 
 ## What this test cannot see
 
-This test reads seven places in CYP2C19 and can tell apart six versions of the gene: *1, *2, *3, *4, *17 and *38. Five
+This test reads eleven places in CYP2C19 and can tell apart nine versions of the gene: *1, *2, *3, *4, *8, *9, *17, *38 and *39. Nine
 of the places tell the versions apart. The other two are read because the *2 version may hold either letter there. Other
 versions exist, including rare ones that stop the gene working, and this test cannot see any of them.
 
 So a result of *1/*1 means **none of the tested changes was found**, not that the gene is known to work normally.
 Every such result says that in those words.
 
-A genome file usually lists only the places where a person differs from the reference genome. So when one of those five
+**One version that matters is not tested: *35.** It does not work. It is defined at a place where the version *2 may hold
+either letter, so from these places alone a carrier of *35 cannot be told from a carrier of *2 with certainty, and this test does not
+try. A person who carries *35 may get the result of another pair, or no result. In a comparison of the released version 0.2.1 with laboratory
+consensus results for 101 people from public genome collections, five people carried *35 and got no result. A laboratory test that
+covers *35 is the way to be sure before a medicine is chosen on this result.
+
+A genome file usually lists only the places where a person differs from the reference genome. So when one of those nine
 places is missing from a file, it may hold the reference letter, or it may not have been read at all. The tables here mark
-all five as places that must be shown to have been read, and the report software handles a missing one as follows:
+all nine as places that must be shown to have been read, and the report software handles a missing one as follows:
 
 - In a whole-genome file, where other DNA close by was read and the place is not in a stretch that is hard to read, the
   place is taken to hold the reference letter. The report marks it **assumed**, says so beside the result, and says that
@@ -129,33 +127,17 @@ all five as places that must be shown to have been read, and the report software
   less active one, and for a heart attack or a stent the guideline's advice would be different.
 - Otherwise the result is **unknown**, and no pair of versions and no advice is given.
 
-One of the five places, rs3758581, is a spot where most people differ from the reference genome, which is why "missing"
+One of the nine places, rs3758581, is a spot where most people differ from the reference genome, which is why "missing"
 is never simply read as "ordinary".
-
-**For TPMT** this test tells five versions apart, *1, *2, *3A, *3B and *3C, by three places: rs1800462, rs1800460 and rs1142345. Other versions exist that it
-cannot see, and a result of *1/*1 again means that none of the tested changes was found.
-
-The version *3A holds two changes at once, the one of *3B and the one of *3C. A person with one changed copy at both places most often carries *3A beside an
-ordinary copy, but may instead carry *3B on one copy and *3C on the other, which would leave no working copy. A genome file usually cannot tell these two apart, and
-a laboratory test of the enzyme itself settles it.
-
-One of the three places, rs1142345, lies in a stretch of DNA that the report software treats as hard to read. There it never takes a missing place to hold the
-reference letter. So in a genome file that has no reading at rs1142345 the place stays unread, more than one pair of versions fits, and the report gives no single pair
-and no advice. **An unread place is not an ordinary result.** A file that does hold a reading there is answered as usual.
-
-**For NUDT15** this test reads one place, rs116855232, and tells two versions apart, *1 and *3. Other versions that do not work exist, and this test cannot see them.
-
-**CYP2D6 is not read in this version.** The whole gene lies in a stretch of DNA that is hard to read from the short pieces most genome files are built from, so the
-codeine, tramadol, tamoxifen and other medicines that depend on it are not answered here.
 
 ## Where the evidence comes from
 
 - **The prescribing advice** is CPIC's, quoted in each row's source note. It is read from the 2022 update of the guideline for clopidogrel, by clinical
-  setting, from the 2020 guideline for the acid blockers, from the 2023 update of the guideline for the antidepressants and from the 2025 update of the guideline for the thiopurine medicines.
+  setting, from the 2020 guideline for the acid blockers, and from the 2023 update of the guideline for the antidepressants.
 - **The gene version definitions and the pair-to-result tables** are CPIC's and PharmVar's, as published.
 - No finding here is this project's own measurement.
 
 ## What it does not cover
 
-Two other acid blockers, esomeprazole and rabeprazole, depend less on this gene, and the guideline gives no advice by genotype for them. Medicines that depend on the gene CYP2D6, such as codeine and tamoxifen, are not answered, because this gene usually cannot be read from a genome file. Statins are answered in the separate statin response module, and SLCO1B1 is not read here. Other medicines and other
+Two other acid blockers, esomeprazole and rabeprazole, depend less on this gene, and the guideline gives no advice by genotype for them. Statins are answered in the separate statin response module, and SLCO1B1 is not read here. Other medicines and other
 genes follow in later versions, each added only once its evidence has been read whole.
