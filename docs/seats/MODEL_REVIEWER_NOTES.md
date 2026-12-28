@@ -1,5 +1,10 @@
 # Module release readiness
 
+## 28 December · Prostate pilot and revised condition labels
+
+[Prostate review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655689633). Reproduced the selection from Wang S4, S6 and S7. Check direct rounding of rs1861270 to 1.05 before export. The README needs the heritability entry and the limits of the PSA filter. Check applicability and the empty view on the pilot.
+[Report recheck](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655689994). Tested all top tabs at 1400 and 390 px, mixed inheritance details, susceptibility display and population sources. Targeted fixes pass. Await evidence for missing frequency and cutoff handling, pathogenic susceptibility names and mixed assertions. Counts, all remaining interactions and external destinations are unverified.
+
 ## 28 December · Condition column browser checks
 
 [Requested corrections on both pages](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655681690). Clicked all tabs and tested mixed ClinVar and Dupuytren rows at 1400 and 390 px. The population sources remain separate. The individual Finding appends unlabelled terms and the comparison shows a general risk label above distinct conditions. Hold for the revised pages and IL10. Full controls and external destinations remain unchecked. The individual Dupuytren check used RSPO2 because searching for SFRP4 did not expose a row.
