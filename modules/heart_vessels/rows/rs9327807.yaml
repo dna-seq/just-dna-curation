@@ -1,0 +1,95 @@
+rsid: rs9327807
+gene: FAM13B
+group: atrial_fibrillation
+trait: atrial_fibrillation
+verdict: added
+verdict_reason: >-
+  A European lead of Yuan 2025 for atrial fibrillation, Supplementary Data 2 (pmid-40645996#q13): Allele1 T at
+  frequency 0.8207, meta-analysis log odds -0.1121 (odds ratio 0.894 per copy, exp of the printed effect), P
+  8.2e-135, in 228,926 cases and 1,611,420 controls of European ancestry at this spot, of the study's 228,926 and
+  1,611,415 (pmid-40645996#q1). Discovery alone: effect -0.111, P 1.6e-108. Tier A: UK Biobank, separate people from
+  the discovery groups (pmid-40645996#q4, #q5), gives effect -0.1167, P 3.659e-28, the same allele and sign, nominal
+  support in a separate sample at P below 0.05. Chosen by the model-reviewer's rule (655654622): discovery P below
+  5e-8, ranked by it, single letters, no mirror pair. Gene: FAM13B, the gene it lies in in Ensembl (GRCh38), a label
+  read by the curator and not a claim about cause; the workbook names no gene. Its first column, 5:138014789:C:T, is
+  the GRCh38 position.
+tier:
+  value: A
+  cites:
+  - pmid-40645996#q13
+  - pmid-40645996#q4
+  - pmid-40645996#q5
+effect:
+  effect_allele: T
+  effect_size: 0.894
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele, exp of the study's log odds
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-40645996#q13
+  - pmid-40645996#q3
+genotypes:
+- genotype: T/T
+  state: protective
+  phenotype: 'Atrial fibrillation: 2 T (0.89× odds/copy)'
+  conclusion: >-
+    At this spot in the FAM13B gene you carry two copies of T. Atrial fibrillation is an irregular, often fast
+    heartbeat that starts in the upper chambers of the heart; it becomes common with age and raises the chance of a
+    stroke. In a study of about 229,000 people with atrial fibrillation and 1.6 million without at this spot, all of
+    European ancestry, each copy of T went with 0.89 times the odds of having it (lower odds). It pointed the same
+    way in a separate group in UK Biobank, about 36,000 people with the condition and 372,000 without. T is on about
+    82 % of chromosomes in the study. Age, blood pressure, weight, alcohol and sleep apnoea matter far more than any
+    single spot, and a pulse check or a heart tracing finds the condition itself, which no DNA file can do. Not a
+    diagnosis.
+- genotype: C/T
+  state: protective
+  phenotype: 'Atrial fibrillation: 1 T (0.89× odds/copy)'
+  conclusion: >-
+    At this spot in the FAM13B gene you carry one copy of T and one of C. Atrial fibrillation is an irregular, often
+    fast heartbeat that starts in the upper chambers of the heart; it becomes common with age and raises the chance
+    of a stroke. In a study of about 229,000 people with atrial fibrillation and 1.6 million without at this spot,
+    all of European ancestry, each copy of T went with 0.89 times the odds of having it (lower odds). It pointed the
+    same way in a separate group in UK Biobank, about 36,000 people with the condition and 372,000 without. T is on
+    about 82 % of chromosomes in the study. Age, blood pressure, weight, alcohol and sleep apnoea matter far more
+    than any single spot, and a pulse check or a heart tracing finds the condition itself, which no DNA file can do.
+    Not a diagnosis.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Atrial fibrillation: 0 T copies'
+  conclusion: >-
+    At this spot in the FAM13B gene you carry two copies of C and none of the T version this study measured. This is
+    the comparison group in the study. Atrial fibrillation is an irregular, often fast heartbeat that starts in the
+    upper chambers of the heart; it becomes common with age and raises the chance of a stroke. In a study of about
+    229,000 people with atrial fibrillation and 1.6 million without at this spot, all of European ancestry, each copy
+    of T went with 0.89 times the odds of having it (lower odds). It pointed the same way in a separate group in UK
+    Biobank, about 36,000 people with the condition and 372,000 without. T is on about 82 % of chromosomes in the
+    study. Age, blood pressure, weight, alcohol and sleep apnoea matter far more than any single spot, and a pulse
+    check or a heart tracing finds the condition itself, which no DNA file can do. Not a diagnosis.
+studies:
+- note: pmid-40645996
+  quote: q13
+  role: anchor
+  trait: atrial_fibrillation
+  population: >-
+    228,926 people with atrial fibrillation and 1,611,420 without at this spot, of European ancestry, from European
+    studies including UK Biobank; diagnosis from hospital and doctor records
+  ancestry:
+  - EUR
+  p_value: '8.2e-135'
+  p_value_num: 8.2e-135
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.894
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele, exp of the study's log odds
+  study_design: gwas_meta_analysis
+  analysis_note: "fixed-effect inverse-variance meta-analysis (METAL), Supplementary Data 2; log odds -0.1121, odds ratio exp(effect); discovery P 1.6e-108; UK Biobank replication P 3.659e-28"
+  statistical_test: >-
+    Groups pooled in one step, each weighted by how precise its estimate was, comparing people with and without atrial fibrillation
+  sample_size: 1840346
+  sample_unit: individuals
+  curator: claude-opus-5-5

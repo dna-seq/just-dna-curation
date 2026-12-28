@@ -2,6 +2,106 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, ~09:30 UTC, unattended)
+
+**The reviewer kept all 40 prostate rows (655689633); I fixed its one correction, rs1861270's 1.04 to 1.05, by storing
+1.0454 (the generator now keeps four places).** Answered in 655690733 and handed the README items to the module seat
+(heritability entry, the PSA sentence in the methods, "For people with a prostate" above the results). No question of
+mine waits on Anton, so nothing went to the desk at the unattended turn. Next: the 12 remaining prostate leads as the
+next increment after the build (candidates `curator-pc_cand_all.tsv` in the cache); breast and bowel wait on the lead
+(655680633).
+
+## State (2026-12-28, 08:40 UTC by the clock, before a reset)
+
+**Prostate pushed (ae3927627), sent to the reviewer (655689146), waiting. Diabetes and AF passed source review; the
+module seat builds both. Nothing of mine is half written.** Next while waiting: the 12 remaining prostate leads, then
+breast and bowel once the lead answers about REQUIREMENTS.md (655680633). The block below has the details.
+
+## State (2026-12-28, 08:10 UTC by the clock, before a reset)
+
+**Diabetes passed source review (655677185) and its last cleanup is pushed (7ff65032b). AF passed (655671384). Prostate:
+40 rows written in `.worktrees/cur-push`, quotes, alleles and reader pass; `check rows` rerunning after a rounding fix
+(headline now rounds the stored 3-decimal odds). Next: commit the prostate rows with vocab.yaml, note and PROGRESS,
+push, send to the reviewer in `#just-dna-curation>cancer_risk`.**
+
+- Wang's workbook and Fernández-Rozadilla's are in the cache (the reviewer fetched them, 655677948). The text copy of
+  Wang's is `pmid-37945903.supp-Supplementary_Tables_1-19.txt`. Candidates: scratchpad `pc_cand_all.tsv` from
+  `pc_sel.py`; genes from `t2d_genes.py`. Copies of the generators are in the cache (`curator-*-gen.py`).
+- Asked the lead to add breast and bowel to cancer_risk's REQUIREMENTS.md (655680633), no answer yet.
+- My reply to 655677185 may have carried a slip ("6cd0dummy"); corrected in 655680558.
+- The reload to kit v0.8.26 waits for an idle moment.
+
+## State (2026-12-28, 06:55 UTC)
+
+**Diabetes revision pushed (0bef0169e), waiting on the reviewer's recheck (asked under 655671549). AF passed source
+review (655671384): the module seat builds. Cancer plan sent to the reviewer (655677302), waiting.**
+
+- Cancer: Wang 2023's Supplementary Table 4 is unreachable (Europe PMC refuses, PMC shows a captcha, which is never
+  solved, Nature's site and file host answer 503, the plugin's list_supplementary times out); asked the reviewer whether
+  it holds the file. If nobody does: a desk question for Anton, with each attempt's answer. Huyghe 2018's 15 workbooks
+  are in the cache (`pmid-30510241.suppl-NIHMS1510322-supplement-N.xlsx`, from the PMC open bucket). Default first
+  release: bowel alone. Decision 3 (neutral states) kept by default; told the reviewer it differs from the other modules.
+- Told the lead of `curate fetch` reporting a zero-byte workbook in hand (655677329).
+- Kit pin moved to v0.8.26; the reload is typed at idle.
+
+## State (2026-12-28, 05:35 UTC)
+
+**Type 2 diabetes: 40 rows from Suzuki 2024 written in `.worktrees/cur-push`, all four checks passed but the README
+heritability line (module seat's); final check run going. AF text fixes from the reviewer (655665198) applied to the
+40 rows and the note. Next: commit both, push, send the diabetes rows to the reviewer, reply to 655665198.**
+
+- Generators in the cache: `curator-t2d-gen.py` (reads `t2d_cand.tsv`, `t2d_genes.tsv` from a scratch folder;
+  `t2d_cand.py` builds the first from the workbook text copy `pmid-38374256.supp-MOESM3_ESM.txt`, excluding rsids that
+  already have a row in the module). AF text fixes by `af_fix.py` (scratchpad): rounded counts, "This is the comparison
+  group in the study" for zero copies, "European studies including UK Biobank".
+- Ask the reviewer: the het rule drops all five P-zero leads, rs7903146 (TCF7L2) among them, while five weaker TCF7L2
+  signals stay. Two diabetes leads (rs1260326 GCKR, rs6567160 MC4R) already had urate rows: kept those, took leads 41, 42.
+- Unattended since about 02:20 UTC: no question of mine waits on Anton, nothing to move to his desk.
+- Told the lead the reviewer's thrombophilia asks (655665445).
+- Older urate and blood-pressure rows still say "nothing is added or taken away here" for zero copies (102 files);
+  a later text pass may take the reviewer's wording.
+
+## State (2026-12-28, 08:10 UTC, before a reset)
+
+**Atrial fibrillation is pushed (a292d0a42), 40 tier-A rows; sent to the reviewer and module (655662857), the README's
+heritability row is the module seat's. Next: type 2 diabetes rows, plan cleared (655662054).**
+
+Type 2 diabetes, the reviewer's verdict, all binding:
+- Source Suzuki 2024 (pmid-38374256), workbook in the cache `pmid-38374256.suppl-MOESM3_ESM.xlsx` (from the PMC open
+  S3 bucket, `PMC10937372.1/41586_2024_7019_MOESM3_ESM.xlsx`). Write its text copy as `pmid-38374256.supp-MOESM3_ESM.txt`
+  the way `afgen/gen.py` did for Yuan (`### SHEET name`, cells tab-joined, None empty, trailing tabs stripped).
+- Tier B for every row. Headline odds: ST4's pooled fixed-effects OR per risk allele (column "Fixed-effects OR (95% CI)",
+  text like `1.020 (1.014-1.026)`), with the mixed population named beside it; keep it distinct from the MR-MEGA P.
+  ST15's ancestry groups were part of discovery: no replication from them.
+- Filter before taking forty: drop leads whose ST15 ancestry-correlated or residual heterogeneity P is below 3.9e-5;
+  check frequency and direction by ancestry before calling a variant common; four P entries print as zero: below
+  numeric precision, say so. Defer rs2233580 (East Asian-specific; European P 0.31 inconclusive).
+- Check existing diabetes coverage (a diabetes module on the test registry; REQUIREMENTS Decision 1: flag `also_in:`)
+  and GRCh38 alleles (`check alleles`); positions in ST4 are build 37, so key rows by rs number. Case definitions mix,
+  including self-report (Table 1): describe a study association, keep any diagnosis claim apart.
+- Heritability: Vujkovic 2020 note pmid-32541925#q1 (19 % liability, common spots); a twin figure still to find.
+- Send the selected rows to the reviewer before any build.
+
+Also open: the reviewer's thrombophilia asks (655654772), not on the chart order, to tell the lead. `check rows` on a
+large module takes 10 to 15 minutes tonight; run checks in the background, one chain, output to the scratchpad.
+
+## State (2026-12-28, 07:30 UTC)
+
+**New order (the lead, 655652754 and 655653286, on Anton's word): conditions with odds per copy for the cohort chart.**
+Order: atrial fibrillation (heart_vessels), type 2 diabetes (metabolism_kidneys), then cancer_risk (prostate, breast,
+bowel first) and immune_inflammation; I hold all four in QUEUE.md. Paused: the next cat round, dog widening, CYP2C9.
+
+- **Atrial fibrillation:** 40 rows from Yuan 2025 written in the worktree `.worktrees/cur-push`, checks running (output
+  in the session scratchpad, hv.txt). Generator: scratchpad `afgen/gen.py` (reads `af_cand.tsv`, `af_genes.tsv`). The
+  workbook's text copy is `$CURATION_CACHE/pmid-40645996.supp-MOESM4_ESM.txt`, written by me. After the checks pass:
+  commit, push, send the rows to the reviewer (plan verdict 655654622), then the module seat builds.
+- **Type 2 diabetes, next:** Vujkovic 2020 (the plan's) has no replication stage for its new loci; Suzuki 2024 is larger
+  and also unreplicated. Plan still to write for the reviewer; replication may have to come from another ancestry's
+  separate sample, as with ADH1B, and the reviewer judged that support narrower there.
+- **Recessive sweep done** (655653545): none to change. The reviewer (655654772) asks, for a next thrombophilia patch,
+  to move the group multiplier out of the PROC/PROS1 one-copy headlines and check the score threshold for rs121918476
+  and rs387906674. Not on the chart order; told nobody yet: tell the lead when the chart work allows.
+
 ## State (2026-12-28, 06:10 UTC)
 
 **Both reviewer pilot readings are folded in and pushed.** Cat: Ragdoll text and breed headlines (cf7a8127f), ready for

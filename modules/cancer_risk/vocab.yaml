@@ -1,0 +1,74 @@
+# Cancer risk: the module's own vocabulary.
+#
+# Started 2026-12-28 with prostate cancer (REQUIREMENTS.md, first release), on the model-reviewer's plan verdict
+# (655677948): Wang 2023's common leads for overall diagnosis that stayed leads from Conti 2021. Every genotype state
+# is neutral (REQUIREMENTS Decision 3): the texts say the direction in plain words, and no score is computed.
+
+traits:
+  # Prostate cancer (MONDO); Wang 2023's endpoint, diagnosed cases against controls.
+  prostate_cancer: MONDO_0008315
+
+tiers:
+  - name: A
+    priority: high
+    holds: >-
+      a lead of the source scan that replicated in the paper's own independent replication sample, or genome-wide
+      significant in a later scan of the same cancer whose sample is independent of the source's, same allele and
+      direction
+  - name: B
+    priority: medium
+    holds: >-
+      a lead of the source scan, genome-wide significant there only; a lead found before and confirmed by a larger
+      scan that reuses the earlier scan's people stays here, since reused cohorts never count as replication
+  - name: C
+    priority: low
+    holds: >-
+      not genome-wide significant for the cancer overall: a suggestive lead, a subtype-only or multi-trait signal, a
+      small study's finding. Kept in a research queue, not in a release
+  - name: D
+    priority: low
+    holds: >-
+      contradicted convincingly: the opposite direction, or a well-powered null, in a larger study of the same cancer,
+      after alleles, endpoint, ancestry and shared participants are aligned
+
+neutral_tiers: [C, D]
+
+groups:
+  prostate_cancer_lead:
+    method: gwas-lead
+    category: "Prostate cancer: cancer of the prostate gland, for anyone who has a prostate"
+    source: >-
+      Wang 2023 (PMID 37945903), Supplementary Table 4: the multi-ancestry marginal odds ratio per risk allele of the
+      leads known before it that it kept as leads (not replaced), with Supplementary Table 6's heterogeneity between
+      ancestry groups and Supplementary Table 7's flag for spots also tied to PSA levels
+
+directions: [higher, lower, unknown]   # the odds of the cancer
+
+orientation: >-
+  the risk allele exactly as Wang 2023 prints it in Supplementary Table 4; direction says the printed risk allele goes
+  with higher odds
+
+weight_scales:
+  none:
+    compute: none
+    groups: [prostate_cancer_lead]
+
+significance:
+  significant: 5.0e-8
+  suggestive: 1.0e-5
+
+flags:
+  - "also_in:"
+  - "locus_overlap:"
+  - eur_only_evidence
+  - single_study
+  - strand_unconfirmed
+
+heritability:
+  - trait: "Prostate cancer"
+    kind: twin
+    value: "0.57"
+    cites: ["pmid-26746459#q1"]
+    groups: [prostate_cancer_lead]
+    short: "Prostate cancer, twins"
+    note: "57 %, between 51 % and 63 %, in Nordic twins followed for decades (Mucci 2016). A twin estimate of everything inherited, not the share these spots explain"

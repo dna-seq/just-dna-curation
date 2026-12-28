@@ -1,0 +1,113 @@
+rsid: rs4929965
+gene: TH
+group: type_2_diabetes_lead
+trait: type_2_diabetes
+verdict: added
+verdict_reason: >-
+  A lead of Suzuki 2024 for type 2 diabetes, Supplementary Table 4 (pmid-38374256#q31, header #q10): risk allele A,
+  other G, risk allele frequency 0.34548999999999996, MR-MEGA P 2.63682067499328e-99, fixed-effects odds ratio 1.071
+  (1.064 to 1.078) per risk allele, effective sample size 1240322.84, locus named INS, IGF2, KCNQ1, TH by the paper,
+  previously reported: Yes. Supplementary Table 15 (pmid-38374256#q32, header #q12, #q13): heterogeneity P
+  ancestry-correlated 0.000177, residual 0.289, both above the 3.9e-5 of the reviewer's rule (655662054), the paper's
+  own Bonferroni bound; per-group log odds give odds ratios African American 1.08 (P 2.356e-16); East Asian 1.12 (P
+  4.5e-20); European 1.06 (P 5e-56); Hispanic 1.08 (P 2.3e-10); South African 1.26 (P 0.018361); South Asian 1.09 (P
+  6.1e-06) (the curator's exp); the European group's P is 5e-56. Tier B: genome-wide significant in one pooled scan
+  with no separate replication sample; the ancestry groups were part of discovery and are not counted as replication.
+  Mixed case definitions, some self-reported (pmid-38374256#q14): a study association, not a diagnosis. Additive
+  dosage (pmid-38374256#q4), so the odds ratio is per copy. Chosen by the reviewer's rule: single letters, no mirror
+  pair, both heterogeneity P above 3.9e-5, ranked by MR-MEGA P, the first 40. Gene: TH, the nearest protein-coding
+  gene, 4,088 letters away in Ensembl (GRCh38), a label read by the curator and not a claim about cause. Positions in
+  the table are GRCh37 (11:2197286); the row is keyed by rs number.
+tier:
+  value: B
+  cites:
+  - pmid-38374256#q31
+  - pmid-38374256#q32
+effect:
+  effect_allele: A
+  effect_size: 1.071
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the risk allele, fixed-effects pooled across six ancestry groups, 95 per cent confidence
+    interval 1.064 to 1.078
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-38374256#q31
+  - pmid-38374256#q4
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Type-2 diabetes: 2 A (1.07× odds/copy)'
+  conclusion: >-
+    At this spot near the TH gene you carry two copies of A. Type 2 diabetes is the common kind of diabetes, in which
+    the body stops responding well to insulin and blood sugar stays too high; it becomes more common with age and
+    weight. In a study of about 2.5 million people from six ancestry groups, about 428,000 of them with type 2
+    diabetes, each copy of A went with 1.07 times the odds of having it, pooled across the groups. Looking at the six
+    ancestry groups one at a time, each group's own estimate pointed to higher odds with clear support in the African
+    American, East Asian, European, Hispanic, South African and South Asian groups. A is on about 38 % of chromosomes
+    in the European group and 35 % across the whole study. How a person counted as having diabetes differed between
+    the studies, and in some it was the person's own report of a doctor's diagnosis. Weight, exercise, diet and age
+    matter far more than any single spot, and a blood sugar test finds the condition itself, which no DNA file can
+    do. This is an average difference between large groups, not a diagnosis.
+- genotype: A/G
+  state: risk
+  phenotype: 'Type-2 diabetes: 1 A (1.07× odds/copy)'
+  conclusion: >-
+    At this spot near the TH gene you carry one copy of A and one of G. Type 2 diabetes is the common kind of
+    diabetes, in which the body stops responding well to insulin and blood sugar stays too high; it becomes more
+    common with age and weight. In a study of about 2.5 million people from six ancestry groups, about 428,000 of
+    them with type 2 diabetes, each copy of A went with 1.07 times the odds of having it, pooled across the groups.
+    Looking at the six ancestry groups one at a time, each group's own estimate pointed to higher odds with clear
+    support in the African American, East Asian, European, Hispanic, South African and South Asian groups. A is on
+    about 38 % of chromosomes in the European group and 35 % across the whole study. How a person counted as having
+    diabetes differed between the studies, and in some it was the person's own report of a doctor's diagnosis.
+    Weight, exercise, diet and age matter far more than any single spot, and a blood sugar test finds the condition
+    itself, which no DNA file can do. This is an average difference between large groups, not a diagnosis.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Type-2 diabetes: 0 A copies'
+  conclusion: >-
+    At this spot near the TH gene you carry two copies of G and none of the A version this study measured. This is
+    the comparison group in the study. Type 2 diabetes is the common kind of diabetes, in which the body stops
+    responding well to insulin and blood sugar stays too high; it becomes more common with age and weight. In a study
+    of about 2.5 million people from six ancestry groups, about 428,000 of them with type 2 diabetes, each copy of A
+    went with 1.07 times the odds of having it, pooled across the groups. Looking at the six ancestry groups one at a
+    time, each group's own estimate pointed to higher odds with clear support in the African American, East Asian,
+    European, Hispanic, South African and South Asian groups. A is on about 38 % of chromosomes in the European group
+    and 35 % across the whole study. How a person counted as having diabetes differed between the studies, and in
+    some it was the person's own report of a doctor's diagnosis. Weight, exercise, diet and age matter far more than
+    any single spot, and a blood sugar test finds the condition itself, which no DNA file can do. This is an average
+    difference between large groups, not a diagnosis.
+studies:
+- note: pmid-38374256
+  quote: q31
+  role: anchor
+  trait: type_2_diabetes
+  population: >-
+    2,535,601 people, 428,452 with type 2 diabetes, from six ancestry groups (African American, East Asian, European,
+    Hispanic, South African, South Asian), 39.7 % not of European ancestry; how a case was defined differed between
+    studies and sometimes included the person's own report
+  ancestry:
+  - AFR
+  - AMR
+  - EAS
+  - EUR
+  - SAS
+  study_design: gwas_meta_analysis
+  p_value: '2.63682067499328e-99'
+  p_value_num: 2.63682067499328e-99
+  stat_significance: significant
+  sample_size: 2535601
+  sample_unit: individuals
+  n_cases: 428452
+  effect_allele: A
+  effect_size: 1.071
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the risk allele, fixed-effects pooled across six ancestry groups
+  analysis_note: "MR-MEGA meta-regression P (discovery) beside a fixed-effects inverse-variance meta-analysis (METAL) odds ratio, Supplementary Table 4; effective sample size 1240322.84; the sample size is the analysis's whole, not this variant's own"
+  statistical_test: >-
+    Results from many studies in six ancestry groups pooled, each weighted by how precise its estimate was, comparing people with and without type 2 diabetes
+  curator: claude-opus-5-5

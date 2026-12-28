@@ -1,0 +1,106 @@
+rsid: rs381331
+gene: GMEB2
+group: prostate_cancer_lead
+trait: prostate_cancer
+verdict: added
+verdict_reason: >-
+  A lead of Wang 2023 for prostate cancer, Supplementary Table 4 (pmid-37945903#q70, header #q4, #q5): risk allele A,
+  reference G, a lead of Conti 2021 that Wang kept as a lead (not replaced); multi-ancestry marginal odds ratio
+  1.05622370003067 (1.05 - 1.07), P 2.26e-26, conditional P 5.34e-13. Each group's own odds ratio: European 1.066 (P
+  8.345e-28); African 1.033 (P 0.02121); Asian 1.019 (P 0.3291); Hispanic 1.012 (P 0.685); European risk allele
+  frequency 0.6026. Supplementary Table 6 (pmid-37945903#q71, header #q7): heterogeneity P between groups 0.161, not
+  below 0.05/451. Supplementary Table 7 (pmid-37945903#q72, header #q9) names GMEB2 as the nearest gene and no PSA
+  association. Tier B: found before Wang, whose samples include the earlier scans' people, so Wang is no replication
+  here (the model-reviewer, 655677948). Per-allele model (pmid-37945903#q2). The odds ratio is the marginal one, not
+  adjusted for neighbouring leads. Gene: GMEB2, the gene it lies in in Ensembl (GRCh38), a label read by the curator
+  and not a claim about cause. Positions in the table are GRCh37 (20:62229989); the row is keyed by rs number.
+tier:
+  value: B
+  cites:
+  - pmid-37945903#q70
+  - pmid-37945903#q71
+effect:
+  effect_allele: A
+  effect_size: 1.056
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the risk allele, marginal (not adjusted for neighbouring leads), fixed-effects pooled
+    across four ancestry groups, 95 per cent confidence interval 1.05 to 1.07
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-37945903#q70
+  - pmid-37945903#q2
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Prostate cancer: 2 A (1.06× odds/copy)'
+  conclusion: >-
+    At this spot in the GMEB2 gene you carry two copies of A, the version that went with higher odds. Prostate cancer
+    is cancer of the prostate gland; this result applies only to someone who has a prostate. In a study of about
+    156,000 men with prostate cancer and 788,000 without, of European, African, Asian and Hispanic ancestry, each
+    copy of A went with 1.06 times the odds of having it, pooled across the groups. Looking at the four ancestry
+    groups one at a time, each group's own estimate pointed to higher odds with clear support in the European and
+    African groups; in the Asian and Hispanic groups the study had too little evidence to tell. A is on about 60 % of
+    chromosomes in the European group. This spot was linked to prostate cancer in earlier studies, and this larger
+    study kept it. Age, ancestry and family history matter far more than any single spot, and no single spot says
+    whether a person will get the cancer. This is not a test for inherited cancer syndromes and gives no advice on
+    screening. It is an average difference between large groups, not a diagnosis.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Prostate cancer: 1 A (1.06× odds/copy)'
+  conclusion: >-
+    At this spot in the GMEB2 gene you carry one copy of A, the version that went with higher odds, and one of G.
+    Prostate cancer is cancer of the prostate gland; this result applies only to someone who has a prostate. In a
+    study of about 156,000 men with prostate cancer and 788,000 without, of European, African, Asian and Hispanic
+    ancestry, each copy of A went with 1.06 times the odds of having it, pooled across the groups. Looking at the
+    four ancestry groups one at a time, each group's own estimate pointed to higher odds with clear support in the
+    European and African groups; in the Asian and Hispanic groups the study had too little evidence to tell. A is on
+    about 60 % of chromosomes in the European group. This spot was linked to prostate cancer in earlier studies, and
+    this larger study kept it. Age, ancestry and family history matter far more than any single spot, and no single
+    spot says whether a person will get the cancer. This is not a test for inherited cancer syndromes and gives no
+    advice on screening. It is an average difference between large groups, not a diagnosis.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Prostate cancer: 0 A copies'
+  conclusion: >-
+    At this spot in the GMEB2 gene you carry two copies of G and none of the A version this study measured. This is
+    the comparison group in the study. Prostate cancer is cancer of the prostate gland; this result applies only to
+    someone who has a prostate. In a study of about 156,000 men with prostate cancer and 788,000 without, of
+    European, African, Asian and Hispanic ancestry, each copy of A went with 1.06 times the odds of having it, pooled
+    across the groups. Looking at the four ancestry groups one at a time, each group's own estimate pointed to higher
+    odds with clear support in the European and African groups; in the Asian and Hispanic groups the study had too
+    little evidence to tell. A is on about 60 % of chromosomes in the European group. This spot was linked to
+    prostate cancer in earlier studies, and this larger study kept it. Age, ancestry and family history matter far
+    more than any single spot, and no single spot says whether a person will get the cancer. This is not a test for
+    inherited cancer syndromes and gives no advice on screening. It is an average difference between large groups,
+    not a diagnosis.
+studies:
+- note: pmid-37945903
+  quote: q70
+  role: anchor
+  trait: prostate_cancer
+  population: >-
+    156,319 men with prostate cancer and 788,443 without, of European, African, Asian and Hispanic ancestry
+  ancestry:
+  - AFR
+  - AMR
+  - EAS
+  - EUR
+  study_design: gwas_meta_analysis
+  p_value: '2.26e-26'
+  p_value_num: 2.26e-26
+  stat_significance: significant
+  sample_size: 944762
+  sample_unit: individuals
+  n_cases: 156319
+  effect_allele: A
+  effect_size: 1.056
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the risk allele, marginal, fixed-effects pooled across four ancestry groups
+  analysis_note: "fixed-effects inverse-variance meta-analysis (METAL) within and across four ancestry groups, Supplementary Table 4, multi-ancestry marginal estimate; the sample size is the analysis's whole, not this variant's own"
+  statistical_test: >-
+    Results from many studies in four ancestry groups pooled, each weighted by how precise its estimate was, comparing men with and without prostate cancer
+  curator: claude-opus-5-5
