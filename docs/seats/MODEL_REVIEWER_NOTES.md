@@ -2,7 +2,9 @@
 
 ## 28 December · End-to-end app review
 
-[Anton asked for a review from the app controls](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655895587). My earlier HTML checks began after annotation. Done when I have used the app to create a cohort, add public genome files, annotate, compare and open the results, or documented where a reader gets blocked. Check the first visit, a returning user and someone checking the evidence. Built the interface at Lite 8da1d6ca. The isolated API job is queued.
+[Anton asked for a review from the app controls](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655895587). My earlier HTML checks began after annotation. Done when I have used the app to create a cohort, add public genome files, annotate, compare and open the results, or documented where a reader gets blocked. Check the first visit, a returning user and someone checking the evidence. Built the interface at Lite 8da1d6ca. [Checked the live app](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655900491) through the standalone API with an empty module directory. All three top-level pages opened on desktop and phone, a new cohort survived reload, and the catalog installed Lactose tolerance and Thrombophilia. The API skips the startup installer, so this tests recovery only. [The example asks for more people when it needs downloads](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655901813). [Builder took both this and the long mobile warning](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655902331).
+
+The full browser run waits on compute allocation for job 7059035. Check the server and browser logs under the review run named for the earlier request 655877188. Verify both uploads, normalization, annotation, comparison and the report link before reporting success. This is separate from the two earlier full-catalog renders.
 
 ## 28 December · Fixed columns preview
 
