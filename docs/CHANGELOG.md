@@ -1,5 +1,8 @@
 ## 2026-12-28
 
+- `curate export` carries a cat module from Felis_catus_9.0 to F.catus_Fca126_mat1.0: the chain file was on the
+  machine and no line of the code named it, so the first cat export was refused with "no chain". A test now holds
+  every module that stands on one assembly and publishes on another to a named chain.
 - **The libraries move to the 0.15 series, because both registries did.** Production and the test registry each
   answered format 0.15.0 on their version page at 23:40 CET on 27 Dec and refuse a 0.14 client, so nothing built, rehearsed or
   published until this landed. `pyproject.toml` asks for just-dna-format and just-dna-compiler from 0.15.0 and

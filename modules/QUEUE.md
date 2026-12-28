@@ -16,9 +16,9 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 8 | heart_vessels | curator | 0.1.4 in production, its first public version (just-dna-seq, 26 Dec): blood pressure only; the other traits follow |
 | 9 | brain_ageing | curator | 0.1.4 in production (26 Dec) |
 | 10 | mood_mind_habits | curator | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
-| 11 | immune_inflammation | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
+| 11 | immune_inflammation | curator | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 12 | metabolism_kidneys | curator | 0.1.3 in production (just-dna-seq, 26 Dec): urate and kidney stones; the other traits follow |
-| 13 | cancer_risk | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
+| 13 | cancer_risk | curator | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 14 | lipidmetabolism | | 3.0.14 in production; 3.0.15 on the test registry (26 Dec), waits for its page and review |
 | 15 | thrombophilia | | 3.0.12 in production (just-dna-seq, 27 Dec), cleared by the model-reviewer; 3.0.11 was a test build |
 | 16 | vo2max | | 3.0.7 in production (just-dna-seq, 26 Dec), the three deletions written backwards corrected; 152 variants, weak evidence flagged |
@@ -33,5 +33,6 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 25 | drug_response | curator | 0.2.1 in production (27 Dec): seven medicines through CYP2C19; 0.3.1 on the test registry adds thirteen through TPMT, NUDT15 and CYP2D6 and waits for its page and review; the curator is writing the CYP2C9 anti-inflammatory medicines |
 | 26 | dog_traits | curator | curating: widened on Anton's word (27 Dec), inherited illness first, from the scout's 36 candidates; the first ten rows compile on ROS_Cfam_1.0 and ran on six real dogs |
 | 27 | cat_traits | curator | ready: requirements written 27 Dec; 33 candidates in the scout's table; just-dna-lite's lead holds six real cats to run it on. Written before the dog widening, because no cat module exists at all |
+| 28 | reproductive_health | | waits for REQUIREMENTS.md: endometriosis, uterine fibroids, polycystic ovary syndrome, heavy periods, prolapse and enlarged prostate fit no module (the scout, 28 Dec); studies in `scout/leads/largest-study-per-illness.tsv`; the name is a working one |
 
 States: `waits for REQUIREMENTS.md`, `ready`, `curating`, `blocked: <why>`, `done <version>`.
