@@ -19,6 +19,8 @@ tier:
   cites:
   - pmid-37945903#q85
   - pmid-37945903#q86
+flags:
+- token: study_estimate_only
 effect:
   effect_allele: C
   effect_size: 1.071

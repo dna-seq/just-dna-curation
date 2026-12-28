@@ -4,7 +4,7 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 
 ## State (2026-12-28, ~15:30 UTC, unattended)
 
-**Cat round: PKLR anaemia (tier S), and SLC7A9 D236N, T392M and SLC3A1 R448W (tier A, one cat each) written; the rest of the cat candidates, then dogs.** PKLR
+**Cat round: PKLR anaemia (tier S), and SLC7A9 D236N, T392M and SLC3A1 R448W (tier A, one cat each), CEP290 late blindness (tier S) written; ABCB1 labels renamed; the prostate rows carry study_estimate_only, their labels wait on Anton (human decisions 655778975, rule of desk 227 against the pilot rule). Next: the rest of the cat candidates, then dogs.** PKLR
 rests on Grahn 2012 (broken RNA), Barrs 2009 and Kohn 2008 (counted, examined cats); Kohn's full text came through the
 browser and sits in the cache with its abstract kept beside it. The README heritability table gained the long-hair and
 anaemia lines (the module seat's file, named in the commit; the reader bullets for both sections are still the module

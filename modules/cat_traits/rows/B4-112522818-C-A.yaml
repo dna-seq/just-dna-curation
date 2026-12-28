@@ -1,0 +1,87 @@
+gene: CEP290
+group: retina_loss_lead
+trait: retina_loss
+verdict: added
+verdict_reason: >-
+  The change in intron 50 of CEP290 that makes a new splice site, IVS50+9T>G in the gene's own letters, found by
+  Menotti-Raymond 2007 in an Abyssinian pedigree with late-onset loss of the retina: the RNA gains four letters and the
+  protein stops early (pmid-17507457#q1, #q2). Tier S: linkage in the mapped pedigree (pmid-17507457#q1), and a second,
+  independently sampled set whose eyes were examined by a specialist blind to the genotype, in which all 27 cats of six
+  breeds matched: the seven with two copies had signs of the disease and the 20 with one copy or none had none
+  (pmid-19747862#q2, #q3, #q4, #q5). Not tier F: the paper that shows the broken RNA is held as its abstract only, so its
+  counts are unknown here and the counted cats are the 2010 survey's. Recessive. The letters: the gene runs on the reverse
+  strand, so the gene's T>G is A to C on the forward strand, and the assembly, Felis_catus_9.0, reads C at B4:112522818:
+  it carries the blindness letter itself. So the row's reference letter, C, is the blindness version, and the risk
+  genotype is C/C. The position: the 2022 survey's S2 Table gives B4:112522818 with the gene's letters T and G
+  (pmid-35709088#q23), and the curator counted it on the RefSeq transcript NM_001101658.1: exon 50 ends at B4:112522827,
+  so the intron's ninth letter is B4:112522818, and with C there the intron reads GCAAGTAAG on the gene, the strong
+  splice donor four letters in that the paper describes.
+tier:
+  value: S
+  cites:
+  - pmid-19747862#q3
+  - pmid-19747862#q4
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-17507457#q2
+- token: 'counted_elsewhere'
+  cites:
+  - pmid-19747862#q3
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-35709088#q23
+genotypes:
+- genotype: C/C
+  state: risk
+  phenotype: 'Retina loss, late blindness: two copies'
+  conclusion: >-
+    Your cat carries two copies of the C version at this spot in the gene CEP290, the change that makes the cells of
+    the retina, the light-sensing layer at the back of the eye, slowly die. (The cat genome used here was read from an
+    Abyssinian that carries this change, so here the change is the genome's own letter.) In the study that checked cats'
+    eyes without knowing their genes, all seven cats with two copies had signs of the disease, and cats with two copies
+    are expected to see very poorly by about five to six years of age. There is no cure. Tell your vet: an eye
+    examination shows how far it has gone, and a cat losing its sight copes best in a home kept the same.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Retina loss, late blindness: one copy'
+  conclusion: >-
+    Your cat carries one copy of the C version in the gene CEP290 and one of the ordinary A. Cats with one copy had
+    healthy eyes in the study, so one copy is a carrier. A cat with one copy passes it to about half of its kittens.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Retina loss, late blindness: no copies'
+  conclusion: >-
+    Your cat carries two copies of the ordinary A version in the gene CEP290, and none of this change. Other changes
+    and other illnesses can harm the retina, so a cat that seems to see less still needs a vet.
+studies:
+- note: pmid-19747862
+  quote: q3
+  role: anchor
+  trait: retina_loss
+  population: >-
+    846 breed cats of 41 breeds and 92 cats of no breed, 27 of them given an eye examination
+  study_design: cohort
+  statistical_test: >-
+    Comparing each examined cat's genotype with what a specialist, not told the genotype, saw in its eyes
+  curator: claude-opus-5-5
+- note: pmid-17507457
+  quote: q2
+  role: other
+  trait: retina_loss
+  population: >-
+    An Abyssinian family with the disease, and 136 cats of several breeds
+  study_design: segregation
+  statistical_test: >-
+    Linkage in the family, then reading genes in affected and unaffected cats
+  curator: claude-opus-5-5
+- note: pmid-35709088
+  quote: q23
+  role: other
+  trait: retina_loss
+  population: >-
+    11,036 cats tested by a commercial laboratory, of many breeds and countries
+  study_design: survey
+  statistical_test: >-
+    Testing each cat for the change at the place the table gives on the cat genome
+  curator: claude-opus-5-5

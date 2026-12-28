@@ -33,6 +33,10 @@ The curator's order of work for this module, and why that order.
 - **SLC3A1 R448W, one row written 2026-12-28, tier A** (Mizukami 2015: one kitten with two copies, no other cat tested
   carrying it; the same change causes cystinuria in people). No survey line; the place comes from codon 448 on
   XM_003983937.5 (the other transcript numbers differently).
+- **Late blindness, CEP290, one row written 2026-12-28, tier S** (Menotti-Raymond 2007, abstract only, with the masked eye
+  examinations of Menotti-Raymond 2010: 27 of 27 matched). Felis_catus_9.0 carries the blindness letter itself, so the
+  row's reference C is the risk version (C/C risk); counted on NM_001101658.1, intron 50 +9.
+- **ABCB1 labels** now read "ABCB1 deletion: N copies", the heading carrying the medicine context (the reviewer, 655774505).
 - **Order of work from 2026-12-28 (Anton through the lead, 655721183):** cats and dogs up to a build on real animals,
   one module at a time. **Next cat round:** the rest of `scout/leads/rm48-cat-candidates.tsv`,
   illness first. Deferred on the reviewer's advice: the places with disputed coordinates.
