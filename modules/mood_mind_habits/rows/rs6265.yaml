@@ -1,0 +1,109 @@
+rsid: rs6265
+gene: BDNF
+group: problematic_alcohol_use_lead
+trait: problematic_alcohol_use
+verdict: added
+verdict_reason: >-
+  Not in any seed (the module has none): a European lead of Zhou 2023 for problematic alcohol use, Supplementary
+  Table 1 (pmid-38062264#q24), taken on the model-reviewer's plan (655591457) as one of a first small set of
+  independent, single-letter, non-mirror leads. Effect allele T, beta -0.0143, Z -5.573, P 2.5e-08; the table's
+  beta is the Z-score on a standardized scale (sample-size weighted pooling, pmid-38062264#q6), so no
+  reader-facing unit exists and the text gives direction only. Supplementary Table 2 (pmid-38062264#q25): African
+  the spot itself, beta -0.0232, P 0.04563; Latin American the spot itself, beta -0.0059, P 0.17; East Asian the
+  spot itself, beta -0.0295, P 0.07948; South Asian the spot itself, beta -0.0075, P 0.8639. Tier B: genome-wide
+  significant in this study only; no lookup in another ancestry passes the paper's bar.
+tier:
+  value: B
+  cites:
+  - pmid-38062264#q24
+  - pmid-38062264#q12
+effect:
+  effect_allele: T
+  effect_size: -0.0142595832914229
+  effect_measure: beta
+  effect_unit: >-
+    standardized score per copy of the effect allele, the pooled Z-score converted by the study; the study gives
+    no unit a reader can picture
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-38062264#q24
+  - pmid-38062264#q6
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: "Study: less problem drinking, 2 T"
+  conclusion: >-
+    At this spot in the BDNF gene, you carry two copies of the T version, the less common one (about 19 % of
+    copies in the study's European participants). The study, of about 900,000 people of European ancestry, counted
+    a doctor's diagnosis of alcohol use disorder and answers to a questionnaire about problems caused by drinking
+    together, as one measure of problem drinking. Each copy of the T version went with less problem drinking than
+    the C version, on average. The study gives the size of that difference on a scale of its own, so this text
+    gives the direction only. This spot changes one building block of the protein that the BDNF gene makes. In the
+    same study's much smaller groups of other ancestries, it pointed the same way in the African, Latin American,
+    East Asian and South Asian groups, without passing the bar for a finding in any of them. Upbringing,
+    circumstances and chance matter far more than any single DNA spot. This result is no reassurance: it does not
+    mean you cannot develop a drinking problem, and it says nothing about how much alcohol is safe for you. If you
+    are worried about your drinking, talk to a doctor. Not a diagnosis.
+- genotype: C/T
+  state: neutral
+  phenotype: "Study: less problem drinking, 1 T"
+  conclusion: >-
+    At this spot in the BDNF gene, you carry one copy of the less common T version (about 19 % of copies in the
+    study's European participants) and one of the common C version. The study, of about 900,000 people of European
+    ancestry, counted a doctor's diagnosis of alcohol use disorder and answers to a questionnaire about problems
+    caused by drinking together, as one measure of problem drinking. Each copy of the T version went with less
+    problem drinking than the C version, on average. The study gives the size of that difference on a scale of its
+    own, so this text gives the direction only. This spot changes one building block of the protein that the BDNF
+    gene makes. In the same study's much smaller groups of other ancestries, it pointed the same way in the
+    African, Latin American, East Asian and South Asian groups, without passing the bar for a finding in any of
+    them. Upbringing, circumstances and chance matter far more than any single DNA spot. This result is no
+    reassurance: it does not mean you cannot develop a drinking problem, and it says nothing about how much
+    alcohol is safe for you. If you are worried about your drinking, talk to a doctor. Not a diagnosis.
+- genotype: C/C
+  state: neutral
+  phenotype: "Study: common version, no T"
+  conclusion: >-
+    At this spot in the BDNF gene, you carry two copies of the C version, the more common one. The study, of about
+    900,000 people of European ancestry, counted a doctor's diagnosis of alcohol use disorder and answers to a
+    questionnaire about problems caused by drinking together, as one measure of problem drinking. Each copy of the
+    less common T version (about 19 % of copies) went with less problem drinking than the C version, on average;
+    you have no T copy. The study gives the size of that difference on a scale of its own, so this text gives the
+    direction only. This spot changes one building block of the protein that the BDNF gene makes. In the same
+    study's much smaller groups of other ancestries, it pointed the same way in the African, Latin American, East
+    Asian and South Asian groups, without passing the bar for a finding in any of them. Upbringing, circumstances
+    and chance matter far more than any single DNA spot, and this result does not say that you have or will have a
+    drinking problem, or how much alcohol is safe for you. If you are worried about your drinking, talk to a
+    doctor. Not a diagnosis.
+flags:
+- token: single_study
+  cites:
+  - pmid-38062264#q24
+studies:
+- note: pmid-38062264
+  quote: q24
+  role: anchor
+  trait: problematic_alcohol_use
+  population: >-
+    people of European ancestry: 113,325 with a diagnosis of alcohol use disorder or dependence, 639,923 without,
+    and 149,899 who answered the problems part of a drinking questionnaire (903,147 in all)
+  ancestry:
+  - EUR
+  p_value: '2.5e-08'
+  p_value_num: 2.5e-08
+  stat_significance: significant
+  effect_allele: T
+  effect_size: -0.0142595832914229
+  effect_measure: beta
+  effect_unit: >-
+    standardized score per copy of the effect allele, the pooled Z-score converted by the study; the study gives
+    no unit a reader can picture
+  study_design: gwas_meta_analysis
+  analysis_note: "sample-size weighted meta-analysis (METAL), European block of Supplementary Table 1; Z -5.573, SE 0.00255869070364667, effective N 502107; effect-allele frequency 0.1871"
+  statistical_test: >-
+    Groups of European ancestry pooled, each weighted by its effective number of participants; the pooled result
+    is a Z-score
+  sample_size: 903147
+  sample_unit: individuals
+  curator: claude-opus-5-5

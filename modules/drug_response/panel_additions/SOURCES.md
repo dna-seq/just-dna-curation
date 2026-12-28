@@ -262,3 +262,19 @@ the enricher cannot place `*2` and `*3` beside them (the module seat, 655559705)
 *1,,10,94972183,CYP2C9,A
 *1,,10,94981199,CYP2C9,G
 ```
+
+## Reference bases for two NUDT15 lines at a deletion and an insertion (2026-12-27)
+
+The cohort count for 0.3.1 found NUDT15 unread in all seven genomes (the module seat, 655593060): two `*1` lines have
+an rs number and no reference base, at places that a genome record and the panel spell differently.
+
+- **What is filled:** `ref` on two lines of `fills/haplotypes.csv`: chromosome 13 at 48040982 (`A`, rs1457579126) and
+  at 48041104 (`G`, rs761191455). Both target cells of `spec/haplotypes.csv` were verified empty.
+- **Where each value comes from:** CPIC's database, read 2026-12-27 through its public interface. Its `*1` record for
+  NUDT15 (allele definition 779064) holds `A` at 48040982 and `G` at 48041104. CPIC's genomic names for the two
+  changes are `g.48040982del` and `g.48041104dup`, each naming the reference base at that very position as the one
+  deleted or doubled. The panel's `allele` cell on each line agrees, 2 of 2.
+- **What checks them:** `curate check alleles` holds a filled base against Ensembl's record. Ensembl spells the first
+  as `GA` to `G` at 48040977 and the second as `T` to `TG` at 48041103 (`spec/resolution.csv`), shifted left as
+  callers write it; the check reads the deleted and the repeated base from that spelling.
+- **What this does not claim:** that NUDT15 is then read in anyone's file. That is read from the next cohort count.

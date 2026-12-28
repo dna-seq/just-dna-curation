@@ -174,8 +174,8 @@ answered `unknown`, which is honest but meaningless — a European-ancestry ques
 for a non-human module it should say so rather than leave a reader of our own checks to interpret an unknown.
 
 **No licence question blocks this.** Rows are curated from the primary papers, read, as they are for humans; OMIA
-is used to find the papers. Desk https://github.com/longevity-genie/desk/issues/244 still decides whether we may
-carry OMIA's own records, which is a different and larger thing.
+is used to find the papers. Whether we may carry OMIA's own records was a different and larger thing, and Anton
+answered it on 2026-12-27: a source that states no licence is treated as open source, so we may.
 
 **The whole producer side was run on the preview lane, 2026-12-24, and a dog module compiles.** Anton, the same
 evening, on being told 0.14 is not released: "For 0.14 there must be at least preview branch". There is one, and
@@ -399,10 +399,13 @@ PMC's archive broke off three times and then answered 500. Its place is between 
 host. It does not help with a paywalled paper.
 
 ## RM37 — Other species, from what the evidence actually supports rather than from the species list
-**State:** blocked: desk #244 for the licence (https://github.com/longevity-genie/desk/issues/244); the parts that
-do not need it are unattended
-**Owner:** lead
-**ETA:** parked until https://github.com/longevity-genie/desk/issues/244 is answered; the desk secretary's nightly sweep checks it, and the lead posts on it each day it stays open
+**State:** building
+**Owner:** lead (the plan), curator (the rows), scout (the candidate tables)
+**ETA:** a first cat build 2026-12-29 (lead's estimate); the dog module widened after it; cattle and horse not dated
+
+**The licence question is answered, 2026-12-27** (`docs/DECISIONS.md`, the decision on sources that state no
+licence): OMIA states none, so its records are carried, named and cited, with the licence recorded as "none stated".
+The paragraphs below that call it a block are the history of the item.
 
 Anton, 2026-12-23: "I remember I had a plan to add other species: cow, mice, cat, dog, horse whenever we have
 enough annotations. The work must be done ... to prepare both UI, backend and curation for them. Also, the curator

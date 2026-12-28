@@ -1,5 +1,43 @@
 # Module release readiness
 
+## 28 December · Age and variants
+
+Posted and verified [conditions by age](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655642349) and [four real variant examples with CSV](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655643581). The odds apply across each study. The age bars describe first recorded diagnoses in England.
+[Proposed a cohort grid](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655644350) and verified the downloaded sketch. The people and genetic results are invented. The design keeps one age bar per condition and wraps people on phones. Show coverage and expand individual variants when no validated combined estimate applies. Check this distinction when the report team renders it.
+
+## 28 December · Age plot example
+
+[Posted and verified the chart and CSV](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655641947). Separate genotype-specific ten-year risk from population prevalence. Leave unstudied ages blank.
+The scout separated age and sex populations in bd4b3a734. Check their display when the example arrives.
+
+## 28 December · Population context for each estimate
+
+[Recommended an optional format extension after testing the display](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655640745). At ffdb22d1 the Dupuytren sex comparison counts Swedish diagnoses while the age figures pool Western surveys. Check that the report keeps the two populations and case definitions distinct.
+
+## 28 December · Condition information beside odds
+
+[Anton clarified the display](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655639550). [Asked the report team for a rendered example](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655639770). [The report lead acknowledged](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655640838). Await the desktop and phone examples from the UI builder after the medicines and ancestry pages.
+Check after scrolling and expanding at desktop and 390 px. Prevalence and age and sex context must stay with the right condition, including mixed rows. Check the source link and any missing estimate.
+I missed the existing pooled Dupuytren figures in the Bones README. Use them for the broader population and keep individual study estimates separate.
+
+## 28 December · Pilot reviews and prevalence
+
+[Cat source review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655638937) at [seven rows](https://github.com/dna-seq/just-dna-curation/commit/702e17bc4). Recheck Ragdoll survival wording, monitoring advice, breed labels and missing calls on the six-cat page.
+[Habits review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655638941) at [six rows](https://github.com/dna-seq/just-dna-curation/commit/02e96fed4). Alleles, effects and probabilities match. Check headlines and the narrower diagnosis evidence for ADH1B. Both pilots may test. Neither is cleared for publication.
+[Prevalence request and recommendation](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655638737). Check disease sections for comparable age, population, timeframe, case definition and source, or explicit uncertainty. Keep population frequency distinct from personal risk.
+
+## 27 December · Cat plan and smaller Medicines candidate
+
+[Cat plan review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655596504) at [72 candidates](https://github.com/dna-seq/just-dna-curation/commit/380ccb672), no rows yet. Survey genotypes alone cannot establish independent phenotype replication.
+Check the six real cats for missing versus zero copies, breed limitations and the actual surveyed allele.
+[Medicines proposal](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655596490) supported pending per-gene and joint TPMT and NUDT15 coverage. CYP2D6 waits. Check the conditional wording in the rendered results.
+
+## 27 December · Medicines hold and habits pilot
+
+[Skip Medicines 0.3.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655593265). The module seat reports no resolved pairs for the three new genes. Review after a rebuild with counts per gene and CYP2C19 as the control.
+[Checked the seven proposed habits leads](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655593309). The standardized formula reproduces all 85 European betas. Match Zhou tables by hg19 position.
+The South Asian estimates for rs1260326 and rs61687445 point the other way but are inconclusive. Check the rows when drafted.
+
 ## 27 December · Mood, mind and habits
 
 [Recommended the planned habits trait first](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655591457) at [the proposal revision](https://github.com/dna-seq/just-dna-curation/commit/7c60352ee). Diagnosis-only rows remain on hold.

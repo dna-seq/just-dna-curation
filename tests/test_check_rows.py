@@ -122,6 +122,26 @@ def test_a_row_without_rsid_is_named_by_position(tree: Path) -> None:
     assert (Kind.MISNAMED, "rsid") in failing(findings, tree / "modules" / MODULE / "rows" / "not-a-position.yaml")
 
 
+def test_a_row_of_another_species_is_named_by_its_own_chromosome(tree: Path) -> None:
+    """A cat's chromosomes run A1 to F2 and a dog's to 38: the six cat pilot rows were all refused as misnamed. The
+    same name in a human module is still a mistake, and so is a name that is no position on any assembly."""
+    m = tree / "modules" / MODULE
+    data = read(row_path(tree))
+    del data["rsid"]
+    row_path(tree).unlink()
+    names = ["E3-42858112-C-A.yaml", "38-1000-G-T.yaml", "not-a-position.yaml"]
+    for n in names:
+        write(m / "rows" / n, data)
+    human = check_rows(tree, [MODULE])
+    assert all((Kind.MISNAMED, "rsid") in failing(human, m / "rows" / n) for n in names)
+    vocab = yaml.safe_load((m / "vocab.yaml").read_text())
+    (m / "vocab.yaml").write_text(yaml.safe_dump({**vocab, "rows_genome_build": "Felis_catus_9.0"}, sort_keys=False,
+                                                 allow_unicode=True))
+    cat = check_rows(tree, [MODULE])
+    assert all((Kind.MISNAMED, "rsid") not in failing(cat, m / "rows" / n) for n in names[:2])
+    assert (Kind.MISNAMED, "rsid") in failing(cat, m / "rows" / names[2])
+
+
 def test_unparsable_row_is_malformed(tree: Path) -> None:
     row_path(tree).write_text("rsid: [unclosed\n")
     assert (Kind.MALFORMED, "") in failing(check_rows(tree, [MODULE]), row_path(tree))

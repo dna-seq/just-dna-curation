@@ -1,0 +1,63 @@
+gene: F11
+group: slow_clotting_lead
+trait: slow_clotting
+verdict: added
+verdict_reason: >-
+  The change in the clotting factor XI gene that makes Maine Coons bleed after injury or surgery, c.1546G>A, V516M
+  (pmid-35627175#q1). Tier F: all 13 cats of a Maine Coon family with factor XI under 30% of normal carried two
+  copies (pmid-35627175#q1), and the changed protein made in the laboratory keeps about 4% of normal activity
+  (pmid-35627175#q2). Counts from the paper's Table 1: in the family, 12 cats with no copy, 14 with one and 13 with two
+  (pmid-35627175#q3); among 263 Maine Coons in Europe, 152, 100 and 11 (pmid-35627175#q4); none in 100 cats of other
+  breeds (pmid-35627175#q5). Recessive: one copy gives normal or mildly lower factor XI and no clinical bleeding
+  (pmid-35627175#q9, #q10). How much an affected cat bleeds varies and follows the factor level poorly
+  (pmid-35627175#q8). The gene is named LOC101094340 on Felis_catus_9.0. No paper prints the genomic position; the
+  curator translated the gene from the assembly's annotation (XM_003984601.4): codon 516 reads GTG, valine, at
+  B1:17176154 to 17176156 on the forward strand, and G to A at its first letter makes ATG, methionine, as the paper
+  says. The scout reached the same place by the same route.
+tier:
+  value: F
+  cites:
+  - pmid-35627175#q1
+  - pmid-35627175#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-35627175#q5
+- token: 'position_from_codon'
+  cites:
+  - pmid-35627175#q1
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Slow clotting: two copies'
+  conclusion: >-
+    Your cat carries two copies of the A version in the gene F11, the change that lowers the clotting protein factor
+    XI. In the family of Maine Coons where it was found, every cat with very low factor XI carried two copies, and the
+    changed protein keeps only about 4% of its normal work. Affected cats can bleed too much after an injury or an
+    operation, mostly in the mouth, nose and urinary tract, though how much varies a great deal from cat to cat. Tell
+    your vet before any surgery or dental work: a clotting test beforehand lets them plan for it.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Slow clotting: one copy'
+  conclusion: >-
+    Your cat carries one copy of the A version in the gene F11. The condition needs two copies: cats with one copy had
+    normal or slightly lower factor XI and did not bleed abnormally. A cat with one copy passes it to about half of
+    its kittens; it was common in the Maine Coons studied, carried once by 100 of 263 cats in Europe.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Slow clotting: no copies'
+  conclusion: >-
+    Your cat carries two copies of the G version in the gene F11, the ordinary pair, and none of the change that lowers
+    factor XI in Maine Coons. Bleeding problems have other causes, so a cat that bleeds unusually still needs a vet.
+studies:
+- note: pmid-35627175
+  quote: q1
+  role: anchor
+  trait: slow_clotting
+  population: >-
+    39 Maine Coons of one family in the USA with clotting tests, 263 Maine Coons in Europe, and 100 cats of 17 other
+    breeds
+  study_design: segregation
+  statistical_test: >-
+    Measuring factor XI in the family's cats and reading the gene, then testing the changed protein in the laboratory
+  curator: claude-opus-5-5

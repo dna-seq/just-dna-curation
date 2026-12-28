@@ -1,0 +1,121 @@
+# Cat: vocabulary (docs/FORMATS.md), written from REQUIREMENTS.md and docs/NON_HUMAN_MODULES.md, on the dog module's
+# model. The tiers are the non-human ladder's, not the human one's: they ask how much of the cat's own trait a change is
+# shown to explain, and in which cats. Illness comes first (REQUIREMENTS.md); the curl is the pilot's one visible trait,
+# kept as a contrast a reader can check against the cat (the model-reviewer, 655596504).
+
+# The assembly these rows' positions are written on, as their papers and the 2022 survey's S2 Table state them. The spec
+# names the assembly the module publishes on; the export carries each position across and checks the base where it lands.
+rows_genome_build: Felis_catus_9.0
+
+traits:
+  # No ontology term names these conditions in the cat, so each trait is null and the row's words carry it.
+  kidney_cysts: null           # fluid-filled cysts in the kidneys, growing with age (polycystic kidney disease)
+  heart_muscle_thickening: null  # the heart's wall thickening and stiffening (hypertrophic cardiomyopathy)
+  parasite_medicine_poisoning: null  # nerve poisoning by some flea, worm and heartworm medicines
+  slow_clotting: null          # bleeding after injury or surgery, from low clotting factor XI
+  cystine_stones: null         # stones of cystine in the bladder, from a leak the kidney cannot stop
+  curly_coat: null             # the Cornish Rex curl
+
+tiers:
+  - name: F
+    priority: high
+    holds: >-
+      the change is shown to do something in function, in protein, expression or an animal, and it travels with
+      the trait in the cats the paper reports
+  - name: S
+    priority: high
+    holds: >-
+      it travels with the trait in the mapped cats, with the genotype counts given, and holds in a second,
+      independently sampled set of cats whose condition was examined
+  - name: A
+    priority: medium
+    holds: >-
+      one study with the genotype counts given, and no independent set
+  - name: B
+    priority: low
+    holds: >-
+      association only, or no genotype counts, or a comparison across breeds where the breed itself could carry
+      the signal
+  - name: D
+    priority: low
+    holds: >-
+      contradicted: a later study finds it in unaffected cats at an appreciable rate, or absent in affected ones
+neutral_tiers: [B, D]
+
+groups:
+  kidney_cysts_lead:
+    method: expert-curated
+    category: "Kidney cysts: fluid-filled sacs that grow in both kidneys with age and can lead to kidney failure"
+    source: >-
+      Lyons 2004 (PMID 15466259), with the position and a second set of cats from Shitamori 2023 (PMID 37489504)
+  heart_muscle_lead:
+    method: expert-curated
+    category: "Thickened heart muscle: the heart's wall grows thick and stiff, which can cause heart failure or sudden death"
+    source: >-
+      Meurs 2005 (PMID 16236761) and Meurs 2007 (PMID 17521870), with the counted cats from Godiksen 2011 (PMID
+      21306647) and Borgeat 2014 (PMID 24906243), and the positions from Anderson 2022 (PMID 35709088)
+  medicine_poisoning_lead:
+    method: expert-curated
+    category: "Poisoning by some parasite medicines: the pump that keeps certain medicines out of the brain is missing"
+    source: >-
+      Mealey 2015 (PMID 25660379), Mealey 2021 (PMID 34125616) and Mealey 2024 (PMID 38366723), with the position
+      from Anderson 2022 (PMID 35709088)
+  slow_clotting_lead:
+    method: expert-curated
+    category: "Bleeding after injury or surgery, from too little of the clotting protein factor XI"
+    source: "the factor XI paper of 2022 on Maine Coons (PMID 35627175)"
+  cystine_stones_lead:
+    method: expert-curated
+    category: "Bladder stones made of cystine, from a building block of protein the kidney fails to take back"
+    source: "Mizukami 2016 (PMID 27404572), with the position from Anderson 2022 (PMID 35709088)"
+  curly_coat_lead:
+    method: expert-curated
+    category: "Curly coat: the soft, wavy coat of the Cornish Rex"
+    source: "Gandolfi 2013 (PMID 23826204), with the position from Anderson 2022 (PMID 35709088)"
+
+directions: [higher, lower, unknown]
+
+orientation: >-
+  the version as the genome of Felis_catus_9.0 reads it on its forward strand; where a paper writes the gene's own
+  letters on a gene that runs the other way, the row says which is which
+
+weight_scales:
+  none:
+    compute: none
+    groups: [kidney_cysts_lead, heart_muscle_lead, medicine_poisoning_lead, slow_clotting_lead, cystine_stones_lead, curly_coat_lead]
+
+significance:
+  # Not the human bars: these papers test one change in tens or hundreds of cats. A row carries a label only where its
+  # paper states one (docs/NON_HUMAN_MODULES.md, "No borrowed threshold"); the format requires this block.
+  significant: 0.05
+  suggestive: 0.1
+
+flags:
+  - breed_limited          # the evidence comes from one breed, which is a closed population
+  - counted_elsewhere      # the genotype counts a reader meets come from a later study, not the one that found the change
+  - position_from_elsewhere  # the position comes from a paper other than the one that did the work
+  - position_from_codon    # no paper prints the position; it was worked out from the codon the paper names, on the row's build
+  - abstract_only          # the paper that found the change is held as its abstract only, so the tier is the lower one
+
+heritability: []
+
+heritability_unknown:
+  kidney_cysts_lead: >-
+    Not applicable. This is a single change that a cat either carries or does not, so there is no share of the
+    differences between cats to divide up, and no study of cats has measured one
+  heart_muscle_lead: >-
+    Not applicable. Each of these is a single change that a cat carries none, one or two copies of, so there is no
+    share of the differences between cats to divide up; other causes of the disease exist, and no study has measured
+    how much they add
+  medicine_poisoning_lead: >-
+    Not applicable. This is a single change that a cat carries none, one or two copies of, so there is no share of the
+    differences between cats to divide up
+  slow_clotting_lead: >-
+    Not applicable. This is a single change that a cat carries none, one or two copies of, so there is no share of the
+    differences between cats to divide up
+  cystine_stones_lead: >-
+    Not applicable. This is a single change that a cat carries none, one or two copies of, so there is no share of the
+    differences between cats to divide up
+  curly_coat_lead: >-
+    Not applicable. This is a single change that sets the coat by itself, so there is no share of the differences
+    between cats to divide up

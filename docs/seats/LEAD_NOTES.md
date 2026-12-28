@@ -103,10 +103,32 @@ Three things for whoever builds the next rung (RM47):
   When it passes: changelog line, plugin pin to v0.48.67 in `.claude/settings.json`, fast-forward main, refresh the
   marketplace clone and read what it holds, then ask the module seat for `uv sync` in the shared clone (dry run first)
   and its plugin reload. Said to both seats in 655595112.
+- **Landed after midnight, 28 Dec, each with a test seen to fail on the old code but without a whole-suite run:** the
+  export skips and counts a fill of a gene the release leaves out (8e2baf705, unblocks Medicines 0.3.2), and `check rows`
+  accepts a row of another species named by its own chromosome (unblocks the six cat pilot rows, which pass). **Run the
+  suite on main once the 0.15 run has gone through**, since two code changes rode in without it.
+- A plain-sum model cannot state its starting value on compiler 0.15.0: https://github.com/dna-seq/just-dna-compiler/issues/65.
+  The dog coat shade table carries its five places without the 1.012; the report adds it until that is answered.
+- A probe of mine left the stash entry `lead-fill-probe-3299375`; it duplicates committed work and is not dropped (the rule).
+- **Mine, before the cat row of FGF5's long-hair deletion is exported:** on the newest cat assembly it must come out as
+  `B1:139634260 GA>T`, because that assembly's own cat carries another change on the next letter (the scout,
+  655596270). Run the export's whole-change comparison on that row and see what it writes; `GA>G` is wrong. The
+  model-reviewer asked to defer FGF5 from the first pilot, so this does not block the 29 Dec build.
+- **Anton's idea, 27 Dec:** a dog's coat shade from deep red to pale yellow shown as a bar, as eye colour is. Asked the
+  scout for the places that set the shade, the curator for one scale, just-dna-lite's lead for the bar (655598350).
+  Owed to just-dna-lite's lead: how many variants OMIA's own records add, once the scout has counted.
+- **Medicines 0.3.2** (the module seat's proposal, agreed 655598368): the ten CYP2D6 medicines move to the waiting list,
+  thiopurines stay unless TPMT calls nobody on the recount. It builds once the pins are on 0.15.
 - **Medicines 0.3.1 is not released** (the module seat, 655593060): no result for TPMT, NUDT15 or CYP2D6 on the seven
   cohort genomes. NUDT15's two reference letters are the curator's; the rest waits on just-dna-lite.
 - **The phenytoin hold:** the fix is out as enricher 0.15.1; the roadmap item says what still holds. Phenytoin stays in
   `waiting_drugs` until the twelve seed lines are drafted again and read against the guideline.
+- **The pharm-variant table, read on format 0.15.0 before any code** (`just_dna_format.meta.PharmVariantRow`): `drug` and
+  `conclusion` are required; optional are `conclusion_lay`, `conclusion_concise`, `rsid`, `chrom`, `start`, `ref`, `alts`,
+  `gene`, `requires_callable`, `genotype`, `variant_key`, `authored_ident`, `phenotype_category`, `annotation_id`,
+  `response`, `evidence_level`, `pmid`, `doi`, `trait_efo_id`. No direction, strength or context column. The pulled DPYD
+  panel has 30 lines over rs3918290 (12), rs55886062 (9) and rs67376798 (9), two medicines, genotype spelled `A/C`,
+  and leaves `chrom`, `start`, `ref` empty. Not started beyond this; `docs/FORMATS.md`'s diplotype section is the model.
 - The shared clone's `main` is one commit ahead and three behind `origin/main` (the module seat's f37e1cdae, unpushed
   when read at 23:30 CET). Not touched by me.
 
@@ -117,7 +139,8 @@ Three things for whoever builds the next rung (RM47):
   table. I gave just-dna-lite's lead the evening of 29 Dec as my estimate for a first cat build it can run on six real
   cats. **Check on 28 Dec that the curator started; say so early if the estimate will not hold.** The newest cat
   assembly is in the assemblies folder (a link to kron-fm's copy, with NCBI's report). Board posts p26 and p27 are current.
-  OMIA still names no licence; https://github.com/longevity-genie/desk/issues/244 is open and would let us carry hundreds.
+  **OMIA is settled (D49, Anton, 27 Dec): no licence stated means open source.** Its records are carried, cited, the
+  licence written "none stated"; the answer is relayed on https://github.com/longevity-genie/desk/issues/244.
 - **My open plan item: the export and the checks learn `pharm_variants.csv` for DPYD** (estimate 30 Dec). Not started.
   Design notes: the pulled DPYD panel is that table (30 lines, 3 places); the format's `PharmVariantRow` has `drug`
   and `conclusion` required, with genotype, phenotype_category, evidence_level, response, conclusion_concise, and no

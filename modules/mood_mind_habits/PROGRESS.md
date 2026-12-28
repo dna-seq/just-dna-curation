@@ -4,6 +4,21 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **The reviewer's pilot reading (655638941, 2026-12-28) is folded into the rows**: every headline now says what the study
+  found ("Study: less problem drinking, 2 T", the version that went with less problem drinking in the study) instead of a claim about the reader; ADH1B moved
+  from tier A to B, because its replication in the African, Latin American and East Asian samples counted diagnosed
+  alcohol use disorder only and the report shows one tier for the combined measure; its text names that support as
+  for the diagnosis alone. Icick adds no replication (already so in the row). REQUIREMENTS.md's "Order of curation" item 2
+  still describes the diagnosis-only pilot: asked the lead to change it, the file not being the curator's. Next: test build.
+
+- **Six rows written from Zhou 2023 (2026-12-27)**, after the model-reviewer approved the switch (655591457): ADH1B
+  rs1229984 at tier A (replicated in the African, Latin American and East Asian samples), and KLB, GCKR, SLC39A8, FTO and
+  BDNF at tier B. One section, problem drinking, every genotype neutral, no weights. Zhou's beta is a Z-score put on a
+  standard scale, not odds, so each row gives the direction only and prints no multiple. The planned seventh, rs61687445,
+  is left out: it lies 91 kb from DRD2 and the paper's gene label for it is uncertain. `check rows`, `check quotes`,
+  `check reader` and `check alleles` pass. REQUIREMENTS.md still names Icick's endpoint; changing its line is the
+  person's (the file is not the curator's). Next: the module seat's export and the reviewer's reading of the section.
+
 - **The pilot paper's supplement is read (2026-12-27) and holds no direction for any variant**: its table of independent
   leads (Supplementary Table 1 in PMC's author-manuscript copy) gives the locus, the probability and the heterogeneity, and
   no effect allele, Z-score or effect size. Facts: the note pmid-40322774, reading of 2026-12-27. So Icick 2025 cannot carry

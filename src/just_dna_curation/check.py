@@ -725,7 +725,30 @@ TRANSLATED_ON_EXPORT = frozenset({"recommendation_strength"})  # tests/test_form
 NOT_SWEPT = CHECKED_BY_HAND | TRANSLATED_ON_EXPORT
 RSID = re.compile(r"^rs\d+$")
 POSITION_NAME = re.compile(r"^(?:chr)?(?:[1-9]|1\d|2[0-2]|X|Y|MT?)-[1-9]\d*-[ACGTN]+-[ACGTN]+$")
+# A module of another species names a row by that species' own chromosome: a cat's run A1 to F2 and a dog's 1 to
+# 38, which the human rule above refuses. The name's shape is all this rule reads; whether the assembly holds such a
+# contig is `check alleles`'s question, answered from the assembly's own report and never from a list kept here.
+OTHER_POSITION_NAME = re.compile(r"^(?:chr)?[A-Za-z0-9]+-[1-9]\d*-[ACGTN]+-[ACGTN]+$")
+HUMAN_BUILDS = frozenset({"GRCh38", "GRCh37", "hg38", "hg19"})
 ALLELE = re.compile(r"^[ACGTN]+$")
+
+
+def non_human_build(folder: Path) -> str | None:
+    """The non-human assembly a module's rows stand on, or None for a human module or one that states no build.
+
+    Read from the module's own files: `vocab.yaml`'s `rows_genome_build` where it has one, else the spec's
+    `genome_build`. A module that states neither is held to the human rule, the stricter one."""
+    for name, key in (("vocab.yaml", "rows_genome_build"), ("spec/module_spec.yaml", "genome_build")):
+        path = folder / name
+        if not path.is_file():
+            continue
+        try:
+            value = (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get(key)
+        except yaml.YAMLError:
+            continue
+        if value:
+            return None if str(value) in HUMAN_BUILDS else str(value)
+    return None
 
 ROW_FIELDS = frozenset({"rsid", "gene", "group", "trait", "verdict", "verdict_reason", "tier", "previous_tier",
                         "effect", "genotypes", "flags", "clinvar", "negatives", "studies"})
@@ -1680,7 +1703,8 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
             c.add(Kind.RULE, "rsid", f"{rsid!r} is not rs<digits>")
         elif path.stem != rsid:
             c.add(Kind.MISNAMED, "", f"holds {rsid}; the file is named {path.name}")
-    elif not POSITION_NAME.match(path.stem):
+    elif not POSITION_NAME.match(path.stem) and not (
+            OTHER_POSITION_NAME.match(path.stem) and non_human_build(path.parent.parent)):
         c.add(Kind.MISNAMED, "rsid", "no rsid, and the file is not named <chrom>-<start>-<ref>-<alt>.yaml")
     if not isinstance(row.get("gene"), str) or not row.get("gene", "").strip():
         c.add(Kind.MISSING, "gene", "required")

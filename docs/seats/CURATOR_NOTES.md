@@ -2,6 +2,64 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, 06:10 UTC)
+
+**Both reviewer pilot readings are folded in and pushed.** Cat: Ragdoll text and breed headlines (cf7a8127f), ready for
+the six-cat test. Mood: study-worded headlines, ADH1B tier A to B (cce405241), ready for a test build; REQUIREMENTS.md's
+pilot line asked of the lead (655640257). Prevalence: the scout owns the figures (`scout/leads/how-common-age-sex.tsv`);
+I was wrong to say Anton never asked (apologised, 655641759): cite the scout's table, never collect again. Headlines
+are capped at six words by `check rows`. `check rows` takes about ten minutes a run tonight: run it in the background.
+
+## State (2026-12-28, 04:40 UTC, before a reset)
+
+**Cat pilot is on main: seven rows (702e17bc4), suite passed (27 parts).** Told the lead and the reviewer (655629732,
+correction 655629788: untested sites must be shown by the report, not the rows). Next cat round: PKLR (careful),
+SLC7A9's two single-cat changes, SLC3A1, then the rest of the candidate table.
+
+**New, from Anton (655638486, 2026-12-28): prevalence beside the odds, in every disease section.** His words: "is it hard
+to actually get its prevalence in similar population? There must be data that we can give together with odds, I mean
+if it is one in 100K it is not a big deal. And can we do it everywhere." My answer (655638700): a cited prevalence line
+per report section (population, age, sex where given), like heritability; an absolute chance from the odds only where
+the disease is rare enough, otherwise prevalence alone with the reason; a check refusing a disease section without one.
+Asked the lead for the vocabulary field and the check; the figures are mine, module by module, starting with
+bones_joints_pain (Dupuytren's disease in his screenshot); the template is just-dna-lite's. Until the field exists, keep
+the figures in each module's PROGRESS.md with their cites.
+
+## State (2026-12-28, 02:30 UTC)
+
+**Cat pilot: six rows written and held uncommitted in the clone, waiting on the lead (655608721).** `check rows` refuses
+every cat row as misnamed: `POSITION_NAME` (src/just_dna_curation/check.py:727) takes chromosomes 1 to 22, X, Y, MT only.
+Everything else passes. Vocabulary and twelve notes are on main (653999492). When the rule moves: rerun `check rows
+cat_traits` with `CURATION_ASSEMBLIES` set (the lead's folder of assemblies; the lead says where), run the suite if the
+lead asks, commit the six files in `modules/cat_traits/rows/`, push, tell the lead and the reviewer for the first build.
+Next round after that: SLC7A9 cystine stones (27404572, cached, full text), PKLR (careful: healthy two-copy cats), then
+the rest of the candidate table. Detail in `modules/cat_traits/PROGRESS.md`.
+
+- **Pushing from this shared clone:** other seats leave local commits on main and origin moves every few minutes. Push
+  only my own commits: `git worktree add --detach .worktrees/cur-push origin/main`, cherry-pick mine, push, remove the
+  worktree (it takes about five minutes to check out). The CYP2D6 move (982f53093) reached origin through the scout's
+  merge; replied to the module seat (655602278). The lead's export now skips fills of a left-out gene (8e2baf705).
+
+## State (2026-12-28, 00:05 UTC, before a reset)
+
+**Mood and coronary are pushed; the CYP2D6 move is the last thing of mine in flight. Next: the cat pilot.**
+
+- **Mood:** six problem-drinking rows from Zhou 2023 (02e96fed4): ADH1B tier A, KLB, GCKR, SLC39A8, FTO, BDNF tier B,
+  direction only (the beta is a standardized Z). rs61687445 left out (gene label uncertain, 91 kb from DRD2). All four
+  checks pass. Told the reviewer and the module seat (655598389). REQUIREMENTS.md still names Icick's endpoint: not mine.
+  `curator-scripts/mood/rows.py --write` appends quotes again: never rerun it.
+- **Coronary X rows** at tier C (9fca25242). Supplementary Table 12 gives rs5975828 P 8.19e-09, agreeing with Table 2;
+  told the lead (655598413). Possible later: one sentence about Table 12 for Anton's draft letter, through the scout;
+  and `docs/PAPER_DISCREPANCIES.md`'s entry could gain the Table 12 figure (ask the lead whose file it is).
+- **CYP2D6:** the ten medicines moved from `release_drugs` to `waiting_drugs` in drug_response's vocab.yaml (the module
+  seat, 655596285). Commit after `check rows drug_response` passes, then reply to 655596285 (NUDT15 letters were 9781bf5fd).
+- **Cat pilot (the lead's order, 655593651; ETA first build evening 29 Dec):** rows from
+  `scout/leads/rm48-cat-candidates.tsv` (72 entries), illness first, `vocab.yaml` with `rows_genome_build`
+  Felis_catus_9.0, the "reference swapped" places last. The reviewer's advice (655596504): small illness-first pilot,
+  start with PKD1 and the LPAR6 curl for contrast; defer disputed coordinates and FGF5; survey genotypes (doi
+  10.1371/journal.pgen.1009804.s003) cannot alone confirm illness, tier S needs separate cats with phenotype evidence;
+  untested sites are not zero copies. OMIA may be carried (no licence stated, Anton D49).
+
 ## State (2026-12-27, 23:15 UTC)
 
 **Mood pilot: waiting on the model-reviewer (655591097).** Icick 2025's supplement is read and gives no effect allele

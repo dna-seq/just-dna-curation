@@ -1,11 +1,26 @@
-## 2026-12-27
+## 2026-12-28
 
 - **The libraries move to the 0.15 series, because both registries did.** Production and the test registry each
-  answered format 0.15.0 on their version page at 23:40 CET and refuse a 0.14 client, so nothing built, rehearsed or
+  answered format 0.15.0 on their version page at 23:40 CET on 27 Dec and refuse a 0.14 client, so nothing built, rehearsed or
   published until this landed. `pyproject.toml` asks for just-dna-format and just-dna-compiler from 0.15.0 and
   just-dna-enricher from 0.15.1, the release that keeps CPIC's HLA-B advice for phenytoin; the module-creator plugin
-  pin moves to v0.48.67, whose own lock still holds enricher 0.15.0. A first test run on these libraries failed
-  fourteen tests, all through one article note with a malformed reading heading, not through the libraries.
+  pin moves to v0.48.67, whose own lock still holds enricher 0.15.0. Two test runs on these libraries failed
+  fourteen and then twelve tests, each time through article notes that were malformed in the run's snapshot and fixed on
+  main meanwhile, never through the libraries.
+- `curate check rows` accepts a row of another species named by that species' own chromosome (`E3-42858112-C-A.yaml`
+  for a cat). The name rule knew human chromosomes only, so the six cat pilot rows were all refused as misnamed, and
+  a dog row past chromosome 22 would have been. A human module keeps the strict rule; whether the assembly holds
+  the contig is still `check alleles`'s question.
+- `curate export` skips a fill line of a gene the release leaves out, and counts it, instead of refusing the whole
+  export with "fills no line". Medicines 0.3.2 moved CYP2D6's ten medicines to the waiting list, the gene left the
+  tables, and its ten checked reference letters in `panel_additions/fills/haplotypes.csv` then stopped the export.
+  A fill of a released gene that meets no line is still refused.
+
+## 2026-12-27
+
+- **A source that states no licence is treated as open source, on Anton's word** (the decisions file, its newest
+  entry). OMIA's records may now be carried in the modules of other species, named and cited, the licence recorded
+  as "none stated"; the desk question about writing to OMIA is answered and the other-species item is no longer blocked.
 - **drug_response 0.3.1 is not released: on the seven cohort genomes it gives no result for TPMT, NUDT15 or CYP2D6** (just-dna-lite's count, 655583219). NUDT15 fails on two `*1` lines with no reference letter (rs1457579126, rs761191455), which are ours to fill; TPMT is ambiguous in six genomes because rs1142345 has no reading; CYP2D6 has 941 of 973 place readings missing, in a stretch short reads cannot place. Asked of the curator (the two letters) and of just-dna-lite (why rs1142345 is not taken as reference, and whether CYP2D6 can be read at all).
 - `vocab.yaml` takes `waiting_drugs`: medicines whose rows are written and wait for a later release. `curate check
   rows` reads their rows and `curate export` leaves them out, counting each by drug. Until now a row had to be

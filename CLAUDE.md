@@ -667,3 +667,7 @@ machine and this project that reading the code does not reveal.
   version was a proof and the lead never widened it, though the scout's checked tables had waited two days. **A module
   built to prove a pipeline goes straight into the queue for its real size once the proof works**, and a scout's
   finished candidate table is assigned the day it lands.
+- Anton, 2026-12-27, replying to the lead's line that OMIA's records are not copied because it states no licence:
+  "REMEMBER MY DECISION: if something states no license treat it as opensource" (D49). A source that states no licence
+  is carried, named and cited, with its licence recorded as "none stated", and nobody is asked first. A source that
+  states terms is held to them, and an article's full text still never enters the repository.

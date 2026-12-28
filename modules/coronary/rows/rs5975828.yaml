@@ -7,10 +7,18 @@ verdict_reason: >-
   Supplementary Table 2 (pmid-35915156#q22): C against T, frequency 0.73, beta -0.0284210796933596 (natural log
   odds), P 9.4e-09. Oriented to T, the allele under 0.5, OR 1.0288 per copy. Genome-wide in this study alone, not
   in the module's anchor: tier B, as seeded. Weights are none, as for every row here.
+  Re-tiered B to C on 2026-12-27 (the lead, 655593651), because genome-wide significance is not shown: the paper's
+  tables disagree. Table 2 prints P 9.4e-09 (pmid-35915156#q22) and Table 12's credible-set analysis 8.19e-09 at this
+  position (pmid-35915156#q30), but Table 18 prints the same beta and error with P 0.002055 (pmid-35915156#q33), and
+  that beta and error give about 0.0014 in a standard two-sided test. The module's rule puts a lead that is not shown
+  genome-wide at C. Asked of the authors (docs/PAPER_DISCREPANCIES.md, X-chromosome P values); the tier returns to B
+  if they confirm the genome-wide figure.
 tier:
-  value: B
+  value: C
   cites:
   - pmid-35915156#q22
+  - pmid-35915156#q30
+  - pmid-35915156#q33
 effect:
   effect_allele: T
   effect_size: 1.0288288121451183
@@ -35,8 +43,7 @@ genotypes:
     heart attack. In a study of 190,493 people with coronary disease and 582,775 without, of European ancestry,
     that pooled US veterans with UK Biobank and other groups (Tcheandjieu et al. 2022), each copy of the T version
     went with 1.029 times the odds of coronary disease; above 1 means higher odds, below 1 lower. The T version is
-    on about 27 % of chromosomes in that study. Only one study reported this link. Two figures in its table do not
-    agree, so the size of the effect is uncertain. Each such spot has only a small effect: blood pressure,
+    on about 27 % of chromosomes in that study. Only one study reported this link. Its tables do not agree on how sure the finding is, so it is uncertain whether the link is real, and how large it is. Each such spot has only a small effect: blood pressure,
     cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
 - genotype: C/T
   state: risk
@@ -48,8 +55,7 @@ genotypes:
     attack. In a study of 190,493 people with coronary disease and 582,775 without, of European ancestry, that
     pooled US veterans with UK Biobank and other groups (Tcheandjieu et al. 2022), each copy of the T version went
     with 1.029 times the odds of coronary disease; above 1 means higher odds, below 1 lower. The T version is on
-    about 27 % of chromosomes in that study. Only one study reported this link. Two figures in its table do not
-    agree, so the size of the effect is uncertain. Each such spot has only a small effect: blood pressure,
+    about 27 % of chromosomes in that study. Only one study reported this link. Its tables do not agree on how sure the finding is, so it is uncertain whether the link is real, and how large it is. Each such spot has only a small effect: blood pressure,
     cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
 - genotype: T/T
   state: risk
@@ -61,8 +67,7 @@ genotypes:
     people with coronary disease and 582,775 without, of European ancestry, that pooled US veterans with UK
     Biobank and other groups (Tcheandjieu et al. 2022), each copy of the T version went with 1.029 times the odds
     of coronary disease; above 1 means higher odds, below 1 lower. The T version is on about 27 % of chromosomes
-    in that study. Only one study reported this link. Two figures in its table do not agree, so the size of the
-    effect is uncertain. Each such spot has only a small effect: blood pressure, cholesterol, smoking, diabetes
+    in that study. Only one study reported this link. Its tables do not agree on how sure the finding is, so it is uncertain whether the link is real, and how large it is. Each such spot has only a small effect: blood pressure, cholesterol, smoking, diabetes
     and family history matter far more. This is not a diagnosis.
 flags: []
 studies:
