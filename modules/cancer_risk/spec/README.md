@@ -16,6 +16,13 @@ no advice on screening. Not a diagnosis.
 Curated in just-dna-curation from `modules/cancer_risk/`: what the module reports and what counts as evidence are in its
 `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`.
 
+## Who this applies to
+
+Prostate cancer associations in research. Applies only to people with a prostate.
+
+Each result gives what one large study found for a version of a DNA spot, per copy. It is not a personal risk, and the
+figures of different spots are not combined.
+
 ## What each trait is
 
 - **Prostate cancer: cancer of the prostate gland, for anyone who has a prostate:** the prostate is a small gland below
