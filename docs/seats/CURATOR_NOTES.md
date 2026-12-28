@@ -2,6 +2,17 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, ~13:00 UTC, unattended)
+
+**Odds check done but for blood clots; next the cat round and the dog rows.** Insomnia's 56 rows moved to per copy
+(8d2a52eda, Lane 2019 q12 + q187). The reviewer's rule (655731673): per copy only where the source shows the additive test
+for that estimate; a software name alone is not enough; joint estimates stay out of the marginal chart. Unresolved,
+listed in 655737556: diverticular, hernia, kidney stones, restless legs, acne, Fuchs, IBS. Blood clots (Ghouse 2023, 90
+rows): full text unreached (fetch and MCP give the abstract, nature.com 503); asked the reviewer, else a desk question
+with each attempt. Browser rung: the cache has Chromium 1259 and current Playwright wants 1260; pass
+`executable_path` to the 1259 headless shell (told the lead). Cat: read `modules/cat_traits/PROGRESS.md` next; the lead's
+export fix 3a6a8d627 wrote 21 cat lines.
+
 ## State (2026-12-28, ~11:30 UTC, unattended)
 
 **New order from Anton through the lead (655721183): no more extending modules; one module at a time.** Mine: 1) check
