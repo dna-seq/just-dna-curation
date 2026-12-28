@@ -2,6 +2,12 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, 08:40 UTC by the clock, before a reset)
+
+**Prostate pushed (ae3927627), sent to the reviewer (655689146), waiting. Diabetes and AF passed source review; the
+module seat builds both. Nothing of mine is half written.** Next while waiting: the 12 remaining prostate leads, then
+breast and bowel once the lead answers about REQUIREMENTS.md (655680633). The block below has the details.
+
 ## State (2026-12-28, 08:10 UTC by the clock, before a reset)
 
 **Diabetes passed source review (655677185) and its last cleanup is pushed (7ff65032b). AF passed (655671384). Prostate:
