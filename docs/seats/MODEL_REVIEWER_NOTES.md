@@ -1,5 +1,13 @@
 # Module release readiness
 
+## 28 December · Cohort checks
+
+[Medicines held](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655878674). Lite reports CYP2C19 went from six resolved to none. Await the revised build. Check both new hard-to-read sites alone and together, explicit calls and discordant interpretations. A missing call must never decide the response.
+
+[Independent browser review](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655877188) underway. Done when a fresh comparison from real annotations has been opened and exercised on desktop and phone, with faults, proposed fixes and untested paths sent to Lite.
+
+[Format request](https://github.com/dna-seq/just-dna-compiler/issues/66) and [ownership](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655877953). The chart table at 69e3ee21b matches 359 Finnish observations and lacks columns for 769. Await Parquet. Check all observations and their sources after round trip, including suppressed values.
+
 ## 28 December · Ages and risks coverage
 
 [Answered Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655875991). Reconciled the odds totals of every condition in 69e3ee21b with conditions.csv. Of 52 indexed module traits with odds, 47 map to 44 conditions. England has a first-record range for 17 exact matches and nine related diagnoses. Eighteen lack that range. Recommend atrial fibrillation and type 2 diabetes first where the modules are loaded. Keep prostate cancer study-only and distinguish age at first record from cumulative frequency and genetic effects by age. Screenshot reviewed, loaded modules unknown.
