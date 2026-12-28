@@ -16,6 +16,16 @@ versions, 34 new pairs x 7 medicines, ~240 rows, and every "six versions" text c
 `cpic/star38.py` and `drugs/rows.py` in the curator scripts folder beside the cache; the CPIC record goes in a new corpus note
 `db-cpic-2026-12-28` with the definitions, functions and pair phenotypes quoted. SOURCES.md gets a section.
 
+**CPIC pair results, read 2026-12-28** (`dip_all.json`, 666 CYP2C19 pairs, in the `cpic/c19new` folder of the curator
+scripts): of the 34 new pairs, 15 are Intermediate or Poor, the same results existing rows carry (reuse that twin's
+text per medicine, as `star38.py` did, changing the sentences that name the versions); 9 are "Likely Intermediate"
+or "Likely Poor" (every *9 pair: *1/*9, *17/*9, *38/*9, *9/*9 likely IM; *2, *3, *4, *8, *35 with *9 likely PM),
+which need a quote from each guideline that the advice is the one for the definite result (clopidogrel 2022
+pmid-35034351, the proton-pump 2020 and the antidepressant 2023 guidelines), read before reuse; 10 are Indeterminate
+(every *39 pair): new text, pair named, effect uncertain, no advice. Seven medicines each. Order: write the corpus note
+`db-cpic-2026-12-28` first, then *8 (15 IM/PM-type rows across 7 medicines are mostly *8 and *35), then *9, then *39.
+*35 rows can be written but its haplotype lines wait on the lead's matcher answer.
+
 ## State (2026-12-28, ~17:00 UTC, Anton present earlier)
 
 **Urgent next: Medicines (drug_response) in production misreads CYP2C19 *8, *9, *35** (module seat, 655790979;
