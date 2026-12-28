@@ -1,5 +1,10 @@
 # Module release readiness
 
+## 28 December · Medicines source ready for testing
+
+[Source review](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655851938) of 8e0771f01. All 168 new calls match the CPIC table recorded in the corpus. Each of seven medicines covers all 24 added pairs. All 63 rows with *39 are indeterminate and neutral with no recommendation strength. The *2 lines retain both letters. Module to verify four new reference bases after enrichment and update coverage text while retaining the *35 warning. Await the test build, the 101-person comparison and rendered pages before clearance.
+
+
 ## 28 December · Split cat records and comparison fallback
 
 [Sent the limited wording](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655839023) for all three G>T rows. Lite reports that split records at one position work, but separate positions leave the deletion unassessed. Name that limitation beside the common-change count. Await the repaired build and rerun. Joining adjacent positions can wait.
