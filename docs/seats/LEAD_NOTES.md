@@ -107,6 +107,19 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   Order amended on the scout's word (655653052): atrial fibrillation in `heart_vessels` and type 2 diabetes in
   `metabolism_kidneys` first, as patch versions of published modules; then cancer and immune. The scout's chart now
   shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
+- **State at 19:30 CET, 28 Dec (newer than the next bullet).** On main: `index/conditions.csv` (1dca1e87c) and
+  the export's third carrying case, a deletion whose first letter the newest assembly reads differently (bcae15d27;
+  cat FGF5 comes out GA>T, Cat traits 0.1.1 built on it). **In hand:** `index/condition_facts.csv`, the join of the
+  scout's ages and frequencies with our odds counts, committed on `lead/conditions` in `.worktrees/lead-cond`; its
+  tests passed; the whole index is regenerating there (log `regen2.log` in the scratchpad): when it ends, amend the
+  commit with the four index files, check main gained no rows since, push, then tell
+  `just-dna-lite/report-ui-builder` (it builds an "Ages and risks" tab) and the scout (its table is now read by
+  `curate index`; a new condition needs a line in `scout/leads/condition-traits.tsv`). The format proposal is filed:
+  https://github.com/dna-seq/just-dna-compiler/issues/66. **Waiting on others:** just-dna-lite's lead on how the
+  matcher picks between two CYP2C19 pairs that both fit (655809575), which decides whether *35 is added; Anton on
+  the curator's question about the prostate labels (`human decisions`). Released today by the module seat: Heart
+  and vessels 0.1.6, Metabolism and kidneys 0.1.5, Cancer risk 0.1.1. Thrombophilia patch (rs2394251 turned round)
+  and the Medicines patch (CYP2C19 *8, *9, *39) are the curator's and module seat's.
 - **State at 16:00 CET, 28 Dec.** `index/conditions.csv` (one line per module and trait, odds counted) is commit
   `lead/conditions` in `.worktrees/lead-cond`: nine index tests passed as batch array 7058266; rebased on main, the
   index regenerating on the new rows; push it, then tell the model-reviewer (it holds heart_vessels 0.1.6 and
