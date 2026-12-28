@@ -33,5 +33,6 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 25 | drug_response | curator | 0.2.1 in production (27 Dec): seven medicines through CYP2C19; 0.3.1 on the test registry adds thirteen through TPMT, NUDT15 and CYP2D6 and waits for its page and review; the curator is writing the CYP2C9 anti-inflammatory medicines |
 | 26 | dog_traits | curator | curating: widened on Anton's word (27 Dec), inherited illness first, from the scout's 36 candidates; the first ten rows compile on ROS_Cfam_1.0 and ran on six real dogs |
 | 27 | cat_traits | curator | ready: requirements written 27 Dec; 33 candidates in the scout's table; just-dna-lite's lead holds six real cats to run it on. Written before the dog widening, because no cat module exists at all |
+| 28 | reproductive_health | | waits for REQUIREMENTS.md: endometriosis, uterine fibroids, polycystic ovary syndrome, heavy periods, prolapse and enlarged prostate fit no module (the scout, 28 Dec); studies in `scout/leads/largest-study-per-illness.tsv`; the name is a working one |
 
 States: `waits for REQUIREMENTS.md`, `ready`, `curating`, `blocked: <why>`, `done <version>`.

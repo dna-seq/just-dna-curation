@@ -416,3 +416,28 @@ def test_one_pass_reads_what_one_pass_per_contig_reads(assemblies: Path) -> None
             "1": (["NC_006583.3"], {5, 6}), "9": (["NC_000000.1"], {5})}
     want = {(key, p): b for key, (names, places) in asks.items() for p, b in bases_at(build.sequence, names, places).items()}
     assert bases_in_one_pass(build.sequence, asks) == want and len(want) == 7
+
+
+def test_every_module_carried_to_another_assembly_has_a_chain_named_for_its_pair() -> None:
+    """A module whose rows stand on one assembly and publish on another is carried by a named chain; the first
+    cat export was refused for want of the line, with the file on disk."""
+    from just_dna_curation.species import CHAINS, chain_for
+    modules = Path(__file__).resolve().parents[1] / "modules"
+    pairs = set()
+    for vocab in sorted(modules.glob("*/vocab.yaml")):
+        stands = (yaml.safe_load(vocab.read_text()) or {}).get("rows_genome_build")
+        publishes = module_build(vocab.parent)
+        if stands and publishes and stands != publishes:
+            pairs.add((stands, publishes))
+    assert pairs, "no module is carried between assemblies: the test reads nothing"
+    assert pairs <= set(CHAINS), sorted(pairs - set(CHAINS))
+
+
+def test_a_named_chain_is_found_where_its_file_is_and_nowhere_else(tmp_path: Path) -> None:
+    from just_dna_curation.species import CHAINS, chain_for
+    (tmp_path / "chains").mkdir()
+    for (stands, publishes), name in sorted(CHAINS.items()):
+        assert chain_for(tmp_path, stands, publishes) is None
+        (tmp_path / "chains" / name).write_bytes(b"")
+        assert chain_for(tmp_path, stands, publishes) == tmp_path / "chains" / name
+    assert chain_for(tmp_path, "Felis_catus_9.0", "ROS_Cfam_1.0") is None

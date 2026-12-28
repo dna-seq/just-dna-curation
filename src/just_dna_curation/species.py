@@ -42,6 +42,7 @@ ENSEMBL = {
 CHAINS = {
     ("CanFam3.1", "ROS_Cfam_1.0"): "canFam3ToGCF_014441545.1.over.chain.gz",
     ("UU_Cfam_GSD_1.0", "ROS_Cfam_1.0"): "canFam4ToGCF_014441545.1.over.chain.gz",
+    ("Felis_catus_9.0", "F.catus_Fca126_mat1.0"): "felCat9ToGCF_018350175.1.over.chain.gz",
 }
 
 # which species an assembly belongs to, for deciding **which database to ask** when nothing else states it. A
