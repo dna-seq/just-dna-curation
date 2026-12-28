@@ -1850,3 +1850,21 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   at least one copy of TPMT that does not work"); I confirmed it against `allele_function.csv` and agreed to the badge
   counting only places that tell versions apart.
 - cat_traits 0.1.0: still waits for the six-cat run.
+
+## 2026-12-28, ~17:20 — a fault in released Medicines; cat 0.1.1 refused at export; cancer 0.1.1 exporting
+
+- **Medicines in production (0.2.2 = 0.2.1's content) misses CYP2C19 *8, *9, *35 and *39** (just-dna-lite/lead's
+  comparison with GeT-RM on 101 people, 655788373: 89 of 89 known pairs right; 2 people *8/*17 read *1/*17, 1 person
+  *1/*9 read *1/*1, 5 with *2/*35 no result, 2 with *1/*39 read ordinary). Done: README of prod 0.2.2 replaced with a
+  paragraph naming the four (`registry_amend_readme`, digest unchanged, read back). **The repo's `spec/README.md` does not
+  carry that paragraph yet**: add it at the next Medicines build unless the versions are in by then. Waiting: the
+  curator's panel additions and pairs (*39 detected, its medicine text withheld as "effect uncertain", per the
+  reviewer 655791295). Then build, test registry, mention just-dna-lite/lead for the rerun on all 101, reviewer checks
+  the rendered advice and a missing-site test, then release.
+- **cat_traits 0.1.1**: export refused, row `B1-142165952-TA-T` lands on GA at B1:139634260 (told curator and lead,
+  655791118). README for sixteen places and `version: 0.1.1` are in the working tree, uncommitted; backup `cat_traits_011`.
+  The corrected six-cat page of 0.1.0 passed the reviewer's key check.
+- **cancer_risk 0.1.1**: flag `study_estimate_only` on main (ae7806090); labels keep "odds/copy" (reviewer accepts,
+  655784097). The revised template passed the reviewer on a local preview; they want the real 0.1.1 page, and "This does
+  not rule out prostate cancer" on the empty state (the builder's). Export started ~17:05; README and spec say 0.1.1,
+  uncommitted. Next: copy, checks, enrich, close, publish test 0.1.1, ask the builder for the page.

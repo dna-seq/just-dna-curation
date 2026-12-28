@@ -1,5 +1,14 @@
 ## 2026-12-28
 
+- **The released Medicines module misses four CYP2C19 versions, and its README now says so.** just-dna-lite's lead compared
+  the version in production with the CDC's laboratory consensus results for 101 people of public genome collections. For
+  the 89 who carry versions the module knows, it gave the same pair. Two people with *8/*17 were read as *1/*17 and one with
+  *1/*9 as *1/*1, which is too favourable; five with *2/*35 got no result; two with *1/*39 were read as ordinary, though
+  that version's function is uncertain. The frozen panel never held these versions. The README of the released version was
+  replaced on production with a paragraph naming them (no new version, no result changed). The curator adds *8, *9, *35 and
+  *39 to the panel; the patch is counted on the same 101 people before it is released. just-dna-lite adds a sentence beside
+  every medicine result saying which versions a test knows.
+
 - **Medicines gets no new release: the thiopurine medicines wait too.** just-dna-lite counted the 0.3.3 test build on
   the seven cohort genomes. NUDT15 now gives a called pair in all seven, after its two reference letters were filled.
   TPMT gives one in none: six files have no reading at rs1142345, which lies in a stretch the app never assumes to hold
