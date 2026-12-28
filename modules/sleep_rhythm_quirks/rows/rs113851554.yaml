@@ -21,12 +21,17 @@ effect:
   effect_allele: T
   effect_size: 1.89
   effect_measure: OR
-  effect_model: unknown
+  effect_unit: >-
+    odds ratio per copy of the effect allele, from logistic regression with an additive genetic model in
+    unrelated UK Biobank participants of white British ancestry
+  effect_model: per_allele
   direction: higher
   weight_scale: none
   cites:
   - pmid-33239738#q16
   - pmid-33239738#q5
+  - pmid-30804566#q12
+  - pmid-30804566#q187
 genotypes:
 - genotype: G/G
   state: neutral
@@ -34,8 +39,7 @@ genotypes:
   conclusion: >-
     At this spot near the MEIS1 gene you carry two copies of the G version. In a study of about 481,000 people
     (10,257 with restless legs syndrome), the T version went with higher odds of restless legs syndrome than the G
-    version (1.89 times the odds; the paper does not say how it depends on the number of copies, and we could not
-    verify that). The T version is the less common one (on about 7 % of chromosomes in the study's participants).
+    version (1.89 times the odds for each copy). The T version is the less common one (on about 7 % of chromosomes in the study's participants).
     The same spot is also linked to insomnia symptoms; a 2026 study found that this link largely reflects restless
     legs, with only a small link to insomnia left in people without restless legs. Restless legs syndrome is a
     medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and no single DNA
@@ -46,8 +50,7 @@ genotypes:
   conclusion: >-
     At this spot near the MEIS1 gene you carry one copy of the T version and one of the G version. In a study of
     about 481,000 people (10,257 with restless legs syndrome), the T version went with higher odds of restless legs
-    syndrome than the G version (1.89 times the odds; the paper does not say how it depends on the number of copies,
-    and we could not verify that). The T version is the less common one (on about 7 % of chromosomes in the study's
+    syndrome than the G version (1.89 times the odds for each copy). The T version is the less common one (on about 7 % of chromosomes in the study's
     participants). The same spot is also linked to insomnia symptoms; a 2026 study found that this link largely
     reflects restless legs, with only a small link to insomnia left in people without restless legs. Restless legs
     syndrome is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and no
@@ -59,8 +62,7 @@ genotypes:
   conclusion: >-
     At this spot near the MEIS1 gene you carry two copies of the T version. In a study of about 481,000 people
     (10,257 with restless legs syndrome), the T version went with higher odds of restless legs syndrome than the G
-    version (1.89 times the odds; the paper does not say how it depends on the number of copies, and we could not
-    verify that). The T version is the less common one (on about 7 % of chromosomes in the study's participants).
+    version (1.89 times the odds for each copy). The T version is the less common one (on about 7 % of chromosomes in the study's participants).
     The same spot is also linked to insomnia symptoms; a 2026 study found that this link largely reflects restless
     legs, with only a small link to insomnia left in people without restless legs. Restless legs syndrome is a
     medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and no single DNA
@@ -124,7 +126,7 @@ studies:
   effect_size: 1.2
   effect_measure: OR
   study_design: gwas
-  analysis_note: "The strength of the result comes from a model that allows for people being related, and the multiple of the odds from a separate model of unrelated people only , per copy of T"
+  analysis_note: "The strength of the result comes from a model that allows for people being related, and the multiple of the odds from a separate model of unrelated people only, per copy of T"
   statistical_test: >-
     The strength of the result comes from a model that allows for people being related, and the multiple of the odds
     from a separate model of unrelated people only

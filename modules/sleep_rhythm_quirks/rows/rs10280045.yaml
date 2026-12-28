@@ -20,11 +20,16 @@ effect:
   effect_allele: G
   effect_size: 1.04
   effect_measure: OR
-  effect_model: unknown
+  effect_unit: >-
+    odds ratio per copy of the effect allele, from logistic regression with an additive genetic model in
+    unrelated UK Biobank participants of white British ancestry
+  effect_model: per_allele
   direction: higher
   weight_scale: none
   cites:
   - pmid-30804566#q16
+  - pmid-30804566#q12
+  - pmid-30804566#q187
 genotypes:
 - genotype: C/C
   state: neutral
@@ -34,22 +39,19 @@ genotypes:
     the two strands of DNA and both are common, so which of them the study counted cannot be matched to your
     file with certainty. This result therefore says nothing about your own odds. For reference only: in a
     study of about 238,000 people, the G version went with higher odds of frequent insomnia symptoms than the
-    C version (1.04 times the odds; the paper does not say how it depends on the number of copies, and we
-    could not verify that). The strength of the result was measured in the study's main analysis, and the
+    C version (1.04 times the odds for each copy). The strength of the result was measured in the study's main analysis, and the
     multiple of the odds comes from a separate one that used unrelated participants only. The C version is the
     less common one (on about 43 % of chromosomes in the UK Biobank participants). Sleep is shaped far more by
     habits, stress, health and surroundings than by any single DNA spot, and this result says nothing useful
     about your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: C/G
   state: neutral
-  phenotype: 'Insomnia: 1 G (1.04× odds)'
+  phenotype: 'Insomnia: 1 G (1.04× odds/copy)'
   conclusion: >-
     At this spot near the FOXP2 gene your genome file shows C/G. The two versions here are mirror letters on
     the two strands of DNA, so files can show either letter for the same version. You have one of each, so you
     carry one copy of the version the study counted, whichever way your file is written. In a study of about
-    238,000 people, the G version went with higher odds of frequent insomnia symptoms than the C version (1.04
-    times the odds; the paper does not say how it depends on the number of copies, and we could not verify
-    that). The strength of the result was measured in the study's main analysis, and the multiple of the odds
+    238,000 people, the G version went with higher odds of frequent insomnia symptoms than the C version (1.04 times the odds for each copy). The strength of the result was measured in the study's main analysis, and the multiple of the odds
     comes from a separate one that used unrelated participants only. The C version is the less common one (on
     about 43 % of chromosomes in the UK Biobank participants). Sleep is shaped far more by habits, stress,
     health and surroundings than by any single DNA spot, and this result says nothing useful about your sleep
@@ -62,8 +64,7 @@ genotypes:
     the two strands of DNA and both are common, so which of them the study counted cannot be matched to your
     file with certainty. This result therefore says nothing about your own odds. For reference only: in a
     study of about 238,000 people, the G version went with higher odds of frequent insomnia symptoms than the
-    C version (1.04 times the odds; the paper does not say how it depends on the number of copies, and we
-    could not verify that). The strength of the result was measured in the study's main analysis, and the
+    C version (1.04 times the odds for each copy). The strength of the result was measured in the study's main analysis, and the
     multiple of the odds comes from a separate one that used unrelated participants only. The C version is the
     less common one (on about 43 % of chromosomes in the UK Biobank participants). Sleep is shaped far more by
     habits, stress, health and surroundings than by any single DNA spot, and this result says nothing useful
@@ -89,7 +90,7 @@ studies:
   effect_size: 1.04
   effect_measure: OR
   study_design: gwas
-  analysis_note: "The strength of the result comes from a model that allows for people being related, and the multiple of the odds from a separate model of unrelated people only , per copy of G"
+  analysis_note: "The strength of the result comes from a model that allows for people being related, and the multiple of the odds from a separate model of unrelated people only, per copy of G"
   statistical_test: >-
     The strength of the result comes from a model that allows for people being related, and the multiple of the odds
     from a separate model of unrelated people only

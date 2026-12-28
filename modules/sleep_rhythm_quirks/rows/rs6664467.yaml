@@ -20,21 +20,24 @@ effect:
   effect_allele: A
   effect_size: 0.95
   effect_measure: OR
-  effect_model: unknown
+  effect_unit: >-
+    odds ratio per copy of the effect allele, from logistic regression with an additive genetic model in
+    unrelated UK Biobank participants of white British ancestry
+  effect_model: per_allele
   direction: lower
   oriented_from: G
   weight_scale: none
   cites:
   - pmid-30804566#q163
+  - pmid-30804566#q12
+  - pmid-30804566#q187
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Insomnia: 2 A (0.95× odds)"
+  phenotype: "Insomnia: 2 A (0.95× odds/copy)"
   conclusion: >-
     At this spot near the OAZ3 gene you carry two copies of the A version. In a study of about 238,000 people,
-    the A version went with lower odds of frequent insomnia symptoms than the G version (0.95 times the odds,
-    the study's figure for G turned over; the paper does not say how it depends on the number of copies, and
-    we could not verify that). The strength of the result was measured in the study's main analysis, and the
+    the A version went with lower odds of frequent insomnia symptoms than the G version (0.95 times the odds for each copy, the study's figure for G turned over). The strength of the result was measured in the study's main analysis, and the
     multiple of the odds comes from a separate one that used unrelated participants only. The A version is the
     less common one (on about 14 % of chromosomes in the UK Biobank participants). Most people carry two
     copies of G, so two copies of A are uncommon. Sleep is shaped far more by habits, stress, health and
@@ -42,12 +45,11 @@ genotypes:
     Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: A/G
   state: neutral
-  phenotype: "Insomnia: 1 A (0.95× odds)"
+  phenotype: "Insomnia: 1 A (0.95× odds/copy)"
   conclusion: >-
     At this spot near the OAZ3 gene you carry one copy of the G version and one of the A version. In a study
     of about 238,000 people, the A version went with lower odds of frequent insomnia symptoms than the G
-    version (0.95 times the odds, the study's figure for G turned over; the paper does not say how it depends
-    on the number of copies, and we could not verify that). The strength of the result was measured in the
+    version (0.95 times the odds for each copy, the study's figure for G turned over). The strength of the result was measured in the
     study's main analysis, and the multiple of the odds comes from a separate one that used unrelated
     participants only. The A version is the less common one (on about 14 % of chromosomes in the UK Biobank
     participants). Most people carry two copies of G, so one copy of A is less common. Sleep is shaped far
@@ -59,9 +61,7 @@ genotypes:
   phenotype: "Insomnia: 0 A copies"
   conclusion: >-
     At this spot near the OAZ3 gene you carry two copies of the G version. In a study of about 238,000 people,
-    the A version went with lower odds of frequent insomnia symptoms than the G version (0.95 times the odds,
-    the study's figure for G turned over; the paper does not say how it depends on the number of copies, and
-    we could not verify that). The strength of the result was measured in the study's main analysis, and the
+    the A version went with lower odds of frequent insomnia symptoms than the G version (0.95 times the odds for each copy, the study's figure for G turned over). The strength of the result was measured in the study's main analysis, and the
     multiple of the odds comes from a separate one that used unrelated participants only. The A version is the
     less common one (on about 14 % of chromosomes in the UK Biobank participants). Most people carry two
     copies of G, as you do. Sleep is shaped far more by habits, stress, health and surroundings than by any
@@ -84,7 +84,7 @@ studies:
   effect_size: 1.05
   effect_measure: OR
   study_design: gwas
-  analysis_note: "The strength of the result comes from a model that allows for people being related, and the multiple of the odds from a separate model of unrelated people only , per copy of G"
+  analysis_note: "The strength of the result comes from a model that allows for people being related, and the multiple of the odds from a separate model of unrelated people only, per copy of G"
   statistical_test: >-
     The strength of the result comes from a model that allows for people being related, and the multiple of the odds
     from a separate model of unrelated people only
