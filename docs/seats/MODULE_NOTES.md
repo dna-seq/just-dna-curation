@@ -1813,3 +1813,18 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   close, publish test as 0.1.0 unless the registry holds one, ask for the page.
 - Then: the gene-validity pass for the ClinVar modules (just-dna-lite/lead, 655684966), tried on one on the test registry.
 - Medicines: `spec/` still holds the 0.3.3 tables; all thirteen new medicines are in `waiting_drugs` (9b5bb27cd).
+
+## 2026-12-28, ~13:50 — four test builds out; heart_vessels held for a corrected page
+
+- **cancer_risk 0.1.0** on the test registry (digest 899f258d2dad), commit 7ec842aeb; page asked (after metabolism).
+  Its README is new and unreviewed: asked the reviewer to read it with the page.
+- **heart_vessels 0.1.6: held by the reviewer** (655753720): the page printed "at least 62 %" because the report read
+  the word "least" in "where at least one had it" as a bound. The report builder fixes the parser and re-renders the
+  same digest. I also reworded the README cell ("in which one or both had it") and replaced the README on the test
+  registry with `registry_amend_readme` (no new version, digest unchanged, 5f3d1a994). **A heritability table cell must
+  carry no bound word (least, most, under, over, up to) that is not about the figure.**
+- The reviewer also found both joint indexes stale (655754947): the lead regenerates them; the module's digest stays.
+- just-dna-lite's lead put the Heart and vessels page into Anton's REPORTS folder on Drive (655755181) and lands the
+  board link once I send the final commit after release.
+- cat_traits: the curator added four FGF5 long-hair rows (31ecd99b6) for the next cat build, 0.1.1, after the six-cat
+  run of 0.1.0 comes back.
