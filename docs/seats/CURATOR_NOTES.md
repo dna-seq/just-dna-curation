@@ -2,6 +2,24 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, ~11:30 UTC, unattended)
+
+**New order from Anton through the lead (655721183): no more extending modules; one module at a time.** Mine: 1) check
+that each condition's odds are per copy and comparable, 2) then the next cat round and the dog rows, up to a build on
+real animals. The 12 extra prostate rows and further cancers are stopped. Thiopurines moved to `waiting_drugs`
+(9b5bb27cd).
+
+- **Odds check, first list sent (655729040)** with the file `odds-per-condition-2026-12-28.tsv` (scratchpad; scripts
+  `odds2.py`, `anc.py`, `papers.py` there too). 35 conditions per copy and stated. "Copies not stated" rows come from 17
+  sources (`papers.tsv`): diverticular 37492107 (133), blood clots 36658437 (90) and 36154123 (27), hernia 35680855
+  (71), insomnia 30804566 (56), kidney stones 37980427 (42), restless legs 33239738, acne 36922633, Fuchs 38582945 and
+  others. Carrier rows: blood clot deficiencies (72, gene-level), Factor V Leiden, prothrombin, APOC3, 2 coronary.
+  PCSK9: hazard ratios.
+- **Doing now (default, lead may say cats first):** read each source's methods and quote its model. Found so far:
+  hernia 35680855 ran SAIGE and then COJO; check whether our odds are the SAIGE marginal or COJO's joint ones.
+  Diverticular 37492107: no model sentence found in the main text yet; read its Methods and supplement.
+- The OMIA count for the dog (scout, 655723604) is for after the odds check.
+
 ## State (2026-12-28, ~09:30 UTC, unattended)
 
 **The reviewer kept all 40 prostate rows (655689633); I fixed its one correction, rs1861270's 1.04 to 1.05, by storing
