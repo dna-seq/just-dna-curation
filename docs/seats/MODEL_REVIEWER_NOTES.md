@@ -1,5 +1,10 @@
 # Module release readiness
 
+## 28 December · Diabetes plan and medicines
+
+[Sent the diabetes plan review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655662054). Suzuki Table 4 gives pooled odds. Table 15 subgroups contributed to discovery. Among the first forty non-mirror single-letter rs leads ranked by Table 4 significance, thirteen show significant ancestry-related differences. Keep rs2233580 for an ancestry-specific reading. Check mixed ascertainment, allele matching, group frequencies and the selected tier B rows when supplied.
+[Medicines 0.3.3](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655661098) awaits the cohort count before page review. Reproductive health awaits draft requirements.
+
 ## 28 December · Cohort coverage
 
 [Reviewed the full chart](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655651895) and [sent recommendations](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655652514). Recheck the next design for a visible warning over the people that each tile selects one variant, a single numeric prevalence column with its age group, and explicit missing data. Examples from the specs and scout tables include inguinal hernia without matching diagnosis ages and epilepsy without comparable genetic odds.
