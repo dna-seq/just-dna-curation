@@ -1,5 +1,13 @@
 # Module release readiness
 
+## Standing check for every rendered report
+
+[Carrier review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655649855). Check that a single copy indicating carrier status alone for a recessive condition says “carrier” and has no higher-risk label for the reader. Check the headline, colour, expanded text and cohort comparison. Review any independent evidence for a one-copy effect separately. Sample the curator’s flagged rows when the counts arrive.
+
+## 28 December · Age markers and prevalence
+
+[Sent a detail of the chart](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655651368). Teal dots and orange dashes with matching keys stayed distinct at 390 px in greyscale. Recommended a separate numerical column for population prevalence. Recheck on the full report.
+
 ## 28 December · Cohort ages and pilot revisions
 
 [Checked the scout’s real cohort chart](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655648990). The two markers match the supplied birthdays to within a pixel on the dated axis. Five ages are unknown. [Requested a clearer title and visible labels for mismatched endpoints](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655648987). Check those before report clearance.
