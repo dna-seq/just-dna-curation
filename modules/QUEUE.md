@@ -16,7 +16,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 8 | heart_vessels | curator | 0.1.4 in production, its first public version (just-dna-seq, 26 Dec): blood pressure only; the other traits follow |
 | 9 | brain_ageing | curator | 0.1.4 in production (26 Dec) |
 | 10 | mood_mind_habits | curator | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
-| 11 | immune_inflammation | curator | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
+| 11 | immune_inflammation | curator | on hold on Anton's word (28 Dec: the chart's figures and the cat and dog reports come first); was ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 12 | metabolism_kidneys | curator | 0.1.3 in production (just-dna-seq, 26 Dec): urate and kidney stones; the other traits follow |
 | 13 | cancer_risk | curator | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 14 | lipidmetabolism | | 3.0.14 in production; 3.0.15 on the test registry (26 Dec), waits for its page and review |
@@ -33,6 +33,6 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 25 | drug_response | curator | seven medicines through CYP2C19 in production (0.2.1 of 27 Dec, republished by the registry as 0.2.2); no new release: on seven real genomes CYP2D6 cannot be read and TPMT gives no called pair, so their thirteen medicines wait (0.3.3 on the test registry is the record) |
 | 26 | dog_traits | curator | curating: widened on Anton's word (27 Dec), inherited illness first, from the scout's 36 candidates; the first ten rows compile on ROS_Cfam_1.0 and ran on six real dogs |
 | 27 | cat_traits | curator | ready: requirements written 27 Dec; 33 candidates in the scout's table; just-dna-lite's lead holds six real cats to run it on. Written before the dog widening, because no cat module exists at all |
-| 28 | reproductive_health | | waits for REQUIREMENTS.md: endometriosis, uterine fibroids, polycystic ovary syndrome, heavy periods, prolapse and enlarged prostate fit no module (the scout, 28 Dec); studies in `scout/leads/largest-study-per-illness.tsv`; the name is a working one |
+| 28 | reproductive_health | | on hold on Anton's word (28 Dec: the chart's figures and the cat and dog reports come first); then waits for REQUIREMENTS.md: endometriosis, uterine fibroids, polycystic ovary syndrome, heavy periods, prolapse and enlarged prostate fit no module (the scout, 28 Dec); studies in `scout/leads/largest-study-per-illness.tsv`; the name is a working one |
 
 States: `waits for REQUIREMENTS.md`, `ready`, `curating`, `blocked: <why>`, `done <version>`.
