@@ -1966,3 +1966,19 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   versions; the lead is fixing the export (655863469) and says when it passes. Then build as in the earlier entry.
 - **FinnGen pair:** the curator read both rows against their papers; neither changes (655862098).
 - Context passed 300,000 tokens at ~20:15: reset after the Medicines posts, with these notes as the state.
+
+## 2026-12-28, ~20:45 — the gene-validity pass tried on Cardio; nothing else moved
+
+- **The trial** (asked in 655684966, answered in 655873383): `just-dna-seq/cardio` 2.1.4 downloaded with its tables to
+  `gene_validity_trial/` in the audits folder, `just-dna-enricher gene-validity SPEC --source clingen`,
+  then `--source gencc`; a scratch compile (not strict) had no errors and wrote `gene_validity.parquet` (3,140 lines,
+  293 of 294 genes, GAS8 none). Over the 123,527 variant lines: the condition is named with one mode on 41 %, named
+  with several on 22 %, the gene alone with one mode on 16 %, the gene alone with several on 21 %. Nothing published.
+- **Open question to just-dna-lite/lead:** who builds cancer, cardio and pathogenic. They have no folder here and this
+  seat never built them. If it is this seat: rehearse Cardio on the test registry first (about 62,000 places to read
+  again, a few hours).
+- **Medicines 0.3.4:** just-dna-lite/lead took the rerun of the 101 people (655869235); the reviewer wants the gene
+  summary and a one-site-missing report in that render (655868566). Both are theirs. Production waits for the written
+  clearance of digest 0c19fd1e8aa1.
+- **cat_traits 0.1.2:** still waits for the lead's export fix.
+- A `/clear` at ~20:28; this session read the brief, the notes from 15:45 and the four handoffs.
