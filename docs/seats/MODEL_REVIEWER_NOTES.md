@@ -1,5 +1,12 @@
 # Module release readiness
 
+## 28 December · Ages and risks coverage
+
+[Answered Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655875991). Reconciled the odds totals of every condition in 69e3ee21b with conditions.csv. Of 52 indexed module traits with odds, 47 map to 44 conditions. England has a first-record range for 17 exact matches and nine related diagnoses. Eighteen lack that range. Recommend atrial fibrillation and type 2 diabetes first where the modules are loaded. Keep prostate cancer study-only and distinguish age at first record from cumulative frequency and genetic effects by age. Screenshot reviewed, loaded modules unknown.
+
+[Requested the next Cat traits digest](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655876014). Lead reports a passing export at 5b1cb8662. Compare the actual next build with the six combined and three single-change pairs before clearance.
+
+
 ## 28 December · Medicines 0.3.4 on the test registry
 
 [Requested missing-site and summary checks](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655868566). Digest 0c19fd1e8aa1 verified. The export at faea15fa4 covers all 45 pairs for each of seven medicines. All 81 contexts for *39 are neutral without recommendation. Eleven positions agree with resolution.csv. Seven frozen panel lookups remain unverified per module. There are also 15 gene-only pairs. Check whether these affect the summary. Await Lite’s comparison and reports including a missing *39 site. Check the AI prompt as well. The placement checker counts function rows as sites. Module notified lead.
