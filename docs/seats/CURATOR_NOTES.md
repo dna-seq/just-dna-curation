@@ -2,6 +2,14 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, 06:10 UTC)
+
+**Both reviewer pilot readings are folded in and pushed.** Cat: Ragdoll text and breed headlines (cf7a8127f), ready for
+the six-cat test. Mood: study-worded headlines, ADH1B tier A to B (cce405241), ready for a test build; REQUIREMENTS.md's
+pilot line asked of the lead (655640257). Prevalence: the scout owns the figures (`scout/leads/how-common-age-sex.tsv`);
+I was wrong to say Anton never asked (apologised, 655641759): cite the scout's table, never collect again. Headlines
+are capped at six words by `check rows`. `check rows` takes about ten minutes a run tonight: run it in the background.
+
 ## State (2026-12-28, 04:40 UTC, before a reset)
 
 **Cat pilot is on main: seven rows (702e17bc4), suite passed (27 parts).** Told the lead and the reviewer (655629732,

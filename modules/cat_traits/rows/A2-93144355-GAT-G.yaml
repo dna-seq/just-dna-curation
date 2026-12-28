@@ -1,0 +1,97 @@
+gene: ABCB1
+group: medicine_poisoning_lead
+trait: parasite_medicine_poisoning
+verdict: added
+verdict_reason: >-
+  The deletion in ABCB1 that leaves a cat without the pump that keeps certain medicines out of the brain, found by
+  Mealey 2015 in one cat poisoned by ivermectin that carried two copies (pmid-25660379#q1, #q2). Tier S: in a counted
+  set, four of five cats with nerve signs after a parasite medicine carried two copies, against none of 1,006 banked
+  cats (pmid-34125616#q1, #q2); and it held in a second, independently gathered set, 14 cats poisoned by eprinomectin
+  at the label dose, eight of them with two copies (pmid-38366723#q1). Not tier D although six of those 14 carried no
+  copy: the same paper says other medicines that block the pump can poison any cat (pmid-38366723#q3), so no copy is
+  not safety, and the text says so. Not tier F: no function was measured in cats. All three papers are held as their
+  abstracts, which state the counts. The position: the 2022 survey's S2 Table gives the deleted letters at A2:93144356
+  to 93144357 on FelCat9 (pmid-35709088#q5); a caller writes the deletion from the letter before, A2:93144355 GAT to G.
+  The authors advise avoiding eprinomectin products in cats with two copies (pmid-38366723#q2). One copy: nothing
+  measured links it to poisoning, so it is neutral.
+tier:
+  value: S
+  cites:
+  - pmid-34125616#q1
+  - pmid-34125616#q2
+  - pmid-38366723#q1
+flags:
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-35709088#q5
+- token: 'abstract_only'
+  cites:
+  - pmid-25660379#q1
+genotypes:
+- genotype: G/G
+  state: risk
+  phenotype: 'Parasite medicine poisoning: two copies'
+  conclusion: >-
+    Your cat carries two copies of a deletion in the gene ABCB1, which leaves it without the pump that keeps certain
+    medicines out of the brain. Cats with two copies have been poisoned by flea, worm and heartworm medicines used at
+    the dose on the label, most of all spot-on products containing eprinomectin: four of five poisoned cats in one
+    study, and eight of 14 in another, carried two copies, while none of 1,006 other cats did. The authors advise
+    avoiding eprinomectin products in such cats. Tell your vet about this result before any parasite treatment, and
+    keep it in your cat's records. Nerve signs after a parasite treatment need a vet at once.
+- genotype: G/GAT
+  state: neutral
+  phenotype: 'Parasite medicine poisoning: one copy'
+  conclusion: >-
+    Your cat carries one copy of a deletion in the gene ABCB1, the change that leaves cats with two copies without the
+    pump that keeps certain medicines out of the brain. The poisoned cats in the studies carried two copies, and
+    nothing measured so far links one copy to poisoning. A cat with one copy passes it to about half of its kittens.
+    Mention it to your vet before parasite treatment.
+- genotype: GAT/GAT
+  state: neutral
+  phenotype: 'Parasite medicine poisoning: no copies'
+  conclusion: >-
+    Your cat carries none of the deletion in the gene ABCB1. This is not a guarantee of safety: six of 14 cats
+    poisoned by eprinomectin products in one study carried no copy, and other medicines given at the same time can
+    block the same pump in any cat. Tell your vet what else your cat takes before a parasite treatment.
+studies:
+- note: pmid-34125616
+  quote: q1
+  role: anchor
+  trait: parasite_medicine_poisoning
+  population: >-
+    5 cats with nerve signs after a parasite medicine and 1,006 banked cat samples, mostly of no breed
+  study_design: case series
+  statistical_test: >-
+    Testing poisoned cats and banked samples for the deletion and comparing how often each carried it
+  curator: claude-opus-5-5
+- note: pmid-38366723
+  quote: q1
+  role: replication
+  trait: parasite_medicine_poisoning
+  independent_of_anchor: true
+  population: >-
+    14 cats poisoned by eprinomectin products at the label dose, reported by their vets
+  study_design: case series
+  statistical_test: >-
+    Testing each poisoned cat for the deletion and comparing how often it was found with how often it occurs in cats
+  curator: claude-opus-5-5
+- note: pmid-25660379
+  quote: q1
+  role: other
+  trait: parasite_medicine_poisoning
+  population: >-
+    8 cats that reacted badly to parasite medicines, of mixed breeds, and 4 untreated cats
+  study_design: case series
+  statistical_test: >-
+    Reading the whole gene in cats that had reacted to parasite medicines
+  curator: claude-opus-5-5
+- note: pmid-35709088
+  quote: q5
+  role: other
+  trait: parasite_medicine_poisoning
+  population: >-
+    11,036 cats tested by a commercial laboratory, of many breeds and countries
+  study_design: survey
+  statistical_test: >-
+    Testing each cat for the change at the place the table gives on the cat genome
+  curator: claude-opus-5-5

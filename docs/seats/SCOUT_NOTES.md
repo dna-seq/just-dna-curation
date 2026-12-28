@@ -382,3 +382,11 @@ mood_mind_habits:
   trait and paper there are OMIA's words; no paper of them was read. The cat list can go through the same two scripts. The five coat-shade places (34043658) are in too: 471 rows.
   When the shared clone has split from GitHub, push from a sparse detached worktree (`git worktree add --no-checkout`,
   `git sparse-checkout set --no-cone /scout/...`): seconds, and nobody's open files move.
+- 2026-12-28, how common, again (Anton, 655638486): the figures of 2026-12-26 stand in ten READMEs and the report prints them once above the table; I asked just-dna-lite/lead
+  to repeat them in the opened row. For rare conditions: `scout/leads/rare-condition-frequency.tsv`, built by `build.py` in scout-tools/orphanet (seconds). Still to find by
+  literature: Lynch syndrome, inherited breast and ovarian cancer, one-copy inherited high cholesterol, inherited thick heart muscle.
+- 2026-12-28, Anton wants how common, age and sex shown the same way in every module, in few words: `scout/leads/how-common-age-sex.tsv`, built by `strip.py`
+  in scout-tools/common, which stops on a quote not in its abstract. The display is just-dna-lite's. Lines saying "not found" are the next gaps to search.
+- 2026-12-28, Anton asked for a chart of risks by age, age across and conditions down: drawn by `plot.py` in scout-tools/ages from Kuan 2019 and Orphanet, posted in general chat.
+- 2026-12-28, Anton asked for the DNA spots on that chart, then for the whole cohort: a grid, one row per condition and one column per person, posted in general chat twice (against people without the version, then against the average European; the second is the one proposed). Built in scout-tools/ages: `orrows.py` (odds from the rows), `people.py` (seven annotated genomes), `avg.py` (1000 Genomes European frequency, Hardy-Weinberg average), `grid2.py`. A tile is one spot, never a total risk; spots with an unmatched strand or no frequency (100 of 2,543) are left out. Waiting: just-dna-lite/lead on putting it in the cohort report; model-reviewer on whether it reads as total risk.
+  It replaces nothing yet: Figure S1 of the manuscript is the hand-drawn version he remembers. Next, if he wants it: his own flagged conditions marked on it (just-dna-lite's).

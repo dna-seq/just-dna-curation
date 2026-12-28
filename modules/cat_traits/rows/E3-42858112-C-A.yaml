@@ -1,0 +1,92 @@
+gene: PKD1
+group: kidney_cysts_lead
+trait: kidney_cysts
+verdict: added
+verdict_reason: >-
+  The change behind inherited kidney cysts in cats, found by Lyons 2004 (pmid-15466259#q2). Tier S, the ladder of
+  docs/NON_HUMAN_MODULES.md: one copy was carried by every one of 48 affected cats, 41 of them Persians, it travelled
+  with the disease in every family available, and no unaffected cat carried it (pmid-15466259#q3, #q4); and it held
+  in a second, independently sampled set whose kidneys were examined, 1,281 cats in Tokyo, where 16 of the 23 carriers
+  had cysts on ultrasound, three were not scanned and two of the four without cysts were under a year old
+  (pmid-37489504#q4, #q5, #q6). Cysts grow with age, so a young carrier with clear kidneys is not a contradiction.
+  Lyons 2004 is held as its abstract only, and the abstract itself states the counts the tier needs. Not tier F: the
+  change ends the protein early, but no function was measured. The position, E3:42858112 C to A on Felis_catus_9.0,
+  is printed by Shitamori 2023, which maps to felCat9 (pmid-37489504#q1, #q2), and the 2022 survey's S2 Table gives
+  the same place (pmid-35709088#q2). Dominant (pmid-15466259#q1); no cat with two copies has been found, which the
+  authors read as lethal before birth (pmid-15466259#q5). Cats without the change can still have kidney cysts
+  (pmid-37489504#q7). No weight: one change a cat carries or does not.
+tier:
+  value: S
+  cites:
+  - pmid-15466259#q3
+  - pmid-15466259#q4
+  - pmid-37489504#q5
+flags:
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-37489504#q1
+- token: 'abstract_only'
+  cites:
+  - pmid-15466259#q3
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Kidney cysts: two copies'
+  conclusion: >-
+    Your cat carries two copies of the A version in the gene PKD1, the change that causes inherited kidney cysts. No
+    cat with two copies has ever been found alive in the studies, and the authors think two copies stop a kitten
+    developing before birth, so this result is unexpected and is worth confirming with a laboratory test. With even
+    one copy, cysts grow in both kidneys with age and can lead to kidney failure. Ask your vet for a kidney ultrasound
+    and blood tests of kidney function.
+- genotype: A/C
+  state: risk
+  phenotype: 'Kidney cysts: one copy'
+  conclusion: >-
+    Your cat carries one copy of the A version in the gene PKD1, the change that causes inherited kidney cysts. One
+    copy is enough: the disease is dominant. In the study that found it, every one of 48 cats with the disease
+    carried one copy, and no healthy cat did. In a later study of 1,281 cats in Tokyo, 16 of the 23 carriers had
+    cysts on ultrasound; of the four without, two were under a year old, because the cysts grow with age. Cysts can
+    lead to kidney failure. Tell your vet: a kidney
+    ultrasound shows the cysts, and regular blood and urine tests follow how the kidneys work, which lets the vet
+    adjust diet and treatment early. A cat with this change passes it to about half of its kittens.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Kidney cysts: no copies'
+  conclusion: >-
+    Your cat carries two copies of the C version in the gene PKD1, the ordinary pair, and none of the change that
+    causes most inherited kidney cysts in cats. Cats without this change can still develop kidney cysts from other
+    causes, so a cat that drinks more, loses weight or goes off its food still needs a vet.
+studies:
+- note: pmid-15466259
+  quote: q3
+  role: anchor
+  trait: kidney_cysts
+  population: >-
+    48 cats with kidney cysts, 41 of them Persians, with a Siamese and cats of breeds crossed with Persians, and the
+    families they came from
+  study_design: segregation
+  statistical_test: >-
+    Counting which cats carried the change and which had kidney cysts, in affected cats and their families
+  curator: claude-opus-5-5
+- note: pmid-37489504
+  quote: q5
+  role: replication
+  trait: kidney_cysts
+  independent_of_anchor: true
+  population: >-
+    1,281 cats seen at a university animal hospital in Tokyo, of many breeds, 23 of them carrying the change and
+    examined by kidney ultrasound
+  study_design: cohort
+  statistical_test: >-
+    Testing every cat for the change, then reading the carriers' kidney ultrasound and blood tests
+  curator: claude-opus-5-5
+- note: pmid-35709088
+  quote: q2
+  role: other
+  trait: kidney_cysts
+  population: >-
+    11,036 cats tested by a commercial laboratory, of many breeds and countries
+  study_design: survey
+  statistical_test: >-
+    Testing each cat for the change at the place the table gives on the cat genome
+  curator: claude-opus-5-5

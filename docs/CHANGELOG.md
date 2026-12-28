@@ -1,5 +1,9 @@
 ## 2026-12-28
 
+- `curate check rows` accepts a row of another species named by that species' own chromosome (`E3-42858112-C-A.yaml`
+  for a cat). The name rule knew human chromosomes only, so the six cat pilot rows were all refused as misnamed, and
+  a dog row past chromosome 22 would have been. A human module keeps the strict rule; whether the assembly holds
+  the contig is still `check alleles`'s question.
 - `curate export` skips a fill line of a gene the release leaves out, and counts it, instead of refusing the whole
   export with "fills no line". Medicines 0.3.2 moved CYP2D6's ten medicines to the waiting list, the gene left the
   tables, and its ten checked reference letters in `panel_additions/fills/haplotypes.csv` then stopped the export.

@@ -1,0 +1,68 @@
+gene: SLC7A9
+group: cystine_stones_lead
+trait: cystine_stones
+verdict: added
+verdict_reason: >-
+  The change in SLC7A9 that lets cystine leak into a cat's urine and form stones, V294E, found by Mizukami 2016
+  (pmid-27404572#q2). Tier A: one study with the genotype counts given, three cats with cystine in their urine carrying
+  two copies, a Maine Coon, a Sphynx and a cat of no breed (pmid-27404572#q2, #q3), and none of 150 healthy cats
+  carrying any (pmid-27404572#q4). No independent set, and three cats is a small number, which the text says. Not tier
+  F: the paper shows the valine is conserved (pmid-27404572#q5) and measures no function. Recessive: every affected
+  cat carried two copies. The position: the paper worked on Felis catus 6.2 (pmid-27404572#q8) and prints none; the 2022
+  survey's S2 Table places it at E2:20219555 T to A on FelCat9 (pmid-35709088#q10), and the curator translated SLC7A9
+  from the assembly's annotation (XM_003997953.4): codon 294 reads GTG, valine, with its middle letter at E2:20219555 on
+  the forward strand, and T to A makes GAG, glutamic acid. The other two changes the paper found were each in one cat
+  and are not written yet.
+tier:
+  value: A
+  cites:
+  - pmid-27404572#q3
+  - pmid-27404572#q4
+flags:
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-35709088#q10
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Cystine bladder stones: two copies'
+  conclusion: >-
+    Your cat carries two copies of the A version in the gene SLC7A9, the change that lets cystine, a building block of
+    protein, leak into the urine, where it can form stones. In the study that found it, the three cats with two copies
+    all had cystine in their urine, and none of 150 healthy cats carried the change. Only three cats were studied, so
+    how often it causes stones is not known. Stones of cystine can block the urinary tract. Tell your vet: a urine test
+    shows the crystals, and a cat straining to pass urine, or passing none, needs a vet at once.
+- genotype: A/T
+  state: neutral
+  phenotype: 'Cystine bladder stones: one copy'
+  conclusion: >-
+    Your cat carries one copy of the A version in the gene SLC7A9. The cats with cystine stones in the study carried two
+    copies, so one copy is a carrier. A cat with one copy passes it to about half of its kittens.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Cystine bladder stones: no copies'
+  conclusion: >-
+    Your cat carries two copies of the T version in the gene SLC7A9, the ordinary pair, and none of this change. Cats
+    can form cystine stones from other changes, and bladder stones of other kinds are common, so a cat that strains to
+    pass urine still needs a vet.
+studies:
+- note: pmid-27404572
+  quote: q3
+  role: anchor
+  trait: cystine_stones
+  population: >-
+    7 cats with cystine in their urine, of several breeds and none, and 150 healthy cats in the USA
+  study_design: segregation
+  statistical_test: >-
+    Reading the gene in cats with cystine in their urine, then testing healthy cats for the same changes
+  curator: claude-opus-5-5
+- note: pmid-35709088
+  quote: q10
+  role: other
+  trait: cystine_stones
+  population: >-
+    11,036 cats tested by a commercial laboratory, of many breeds and countries
+  study_design: survey
+  statistical_test: >-
+    Testing each cat for the change at the place the table gives on the cat genome
+  curator: claude-opus-5-5
