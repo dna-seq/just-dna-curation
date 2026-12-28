@@ -1,5 +1,10 @@
 # Module release readiness
 
+## 28 December · Hold Cat traits 0.1.1
+
+[Lite reports missing results for joined FGF5 records](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655820947). [Hold and closure checks](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655821114). Verified GA/T incorrectly describes only a single deletion and GA/GA omits both copies of the common change. [Kehler et al.](https://pages.jh.edu/ryugolab/pdfs/kehler_etal_2007_jhered.pdf#page=8) observed long hair with mutations 3 and 4 together. Lite is testing six combinations. Await curator and module repair, single and split record checks, missing calls and the actual corrected six-cat page. The earlier release omits this site.
+
+
 ## 28 December · Medicines staging and the Blood clots patch
 
 [Lite withdrew the narrower definition](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655815755). The trial distinguishes phased pairs in one phase set. The unphased case remains unresolved. [Agreed on *8, *9 and *39 first](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655815972). Keep the *35 warning. Await row-order repair and the candidate rerun by reference pair, including *13 and *15. Distinguish wrong advice from wrong pairs and unresolved calls.
