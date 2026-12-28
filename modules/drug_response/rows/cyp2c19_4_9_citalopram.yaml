@@ -1,0 +1,68 @@
+diplotype:
+  gene: CYP2C19
+  haplotype_a: '*4'
+  haplotype_b: '*9'
+gene: CYP2C19
+drug: citalopram
+group: citalopram_cpic
+verdict: added
+verdict_reason: >-
+  The pulled panel had no *9, so a carrier was read as carrying the common form in its place (just-dna-lite's
+  comparison with people whose pair is known, 655788373). CPIC defines *9 by A at rs17884712
+  (db-cpic-2026-12-28#q7) and assigns it decreased function (db-cpic-2026-12-28#q5). CPIC calls this pair a likely
+  poor metabolizer (db-cpic-2026-12-28#q34). The 2023 guideline defines the likely result (pmid-37032427#q37) and
+  gives it, line for line, the advice and the strength of the definite one (pmid-37032427#q40), so the advice, its
+  strength and the contexts are those of the *2/*4 row, and each text says that the result is likely rather than
+  certain. The panel reads a few sites, so this is not a reading of the whole gene (flag limited_panel).
+tier:
+  value: S
+  cites:
+  - pmid-37032427#q40
+  - pmid-37032427#q14
+flags:
+- token: limited_panel
+  cites:
+  - pmid-37032427#q14
+phenotype_call:
+  phenotype: Likely Poor Metabolizer
+  cites:
+  - db-cpic-2026-12-28#q34
+contexts:
+- clinical_context: any_use
+  recommendation_strength: strong
+  state: risk
+  phenotype: Citalopram probably cleared much more slowly
+  conclusion: >-
+    Citalopram is an antidepressant, and the enzyme the gene CYP2C19 makes does most of the work of breaking it
+    down into less active forms. One of your two copies carries a version (*9) that makes an enzyme working less
+    well than usual; the other carries a version (*4) that makes no working enzyme. So the drug is likely cleared
+    much more slowly than usual: more of it stays in the blood, which may make side effects more likely. The 2023
+    CPIC guideline advises the prescriber to consider another antidepressant that does not depend mainly on this
+    gene. If citalopram is still the right choice, it suggests a lower starting dose, raised more slowly, and a
+    maintenance dose half the usual one. It calls this advice strong, the highest of its three grades. For
+    citalopram the US drug agency also advises a lower dose with this result, because of a risk to the heart's
+    rhythm. CPIC calls this result likely rather than certain, because little is known about *9; its advice for
+    the likely result is the same as for the certain one. This test reads only a few places in the gene and can
+    tell apart nine versions of CYP2C19; others exist that it cannot see. Any change to what you take is your
+    prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+studies:
+- note: pmid-37032427
+  quote: q14
+  role: anchor
+  population: >-
+    People given citalopram or escitalopram in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 3a, 2023 update"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for citalopram and escitalopram, as it stood in 2023
+  curator: claude-opus-5-5
+- note: pmid-37032427
+  quote: q8
+  role: other
+  population: >-
+    People with a poor CYP2C19 result given citalopram or escitalopram
+  study_design: clinical_guideline
+  analysis_note: "The US drug label's advice on dose and heart rhythm, as the guideline reports it, 2023"
+  statistical_test: >-
+    The prescribing guideline's report of the US drug label, 2023
+  curator: claude-opus-5-5

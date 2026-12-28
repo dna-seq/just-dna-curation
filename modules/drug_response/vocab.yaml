@@ -98,6 +98,12 @@ phenotypes:
   Ultrarapid Metabolizer:    {says: "the enzyme works on this drug faster than usual"}
   Intermediate Metabolizer:  {says: "the enzyme works on this drug less than usual"}
   Poor Metabolizer:          {says: "the enzyme works on this drug much less than usual"}
+# CPIC's "likely" results are for a pair with a version of decreased function, on limited evidence; each guideline gives
+# them the advice of the definite result, and a row says "probably". Indeterminate is for a pair with a version whose
+# function CPIC calls uncertain (CYP2C19 *39), and for nothing else: such a row names the pair and gives no advice.
+  Likely Intermediate Metabolizer:  {says: "the enzyme probably works on this drug less than usual"}
+  Likely Poor Metabolizer:          {says: "the enzyme probably works on this drug much less than usual"}
+  Indeterminate:             {says: "how much work the enzyme does on this drug cannot be predicted"}
 
 # Why the guideline is being read. A recommendation belongs to one of these and is never carried to
 # another (REQUIREMENTS, "What counts as evidence").

@@ -1,0 +1,59 @@
+diplotype:
+  gene: CYP2C19
+  haplotype_a: '*17'
+  haplotype_b: '*39'
+gene: CYP2C19
+drug: escitalopram
+group: citalopram_cpic
+verdict: added
+verdict_reason: >-
+  The pulled panel had no *39, so a carrier was read as carrying another version in its place (just-dna-lite's
+  comparison with people whose pair is known, 655788373). CPIC defines *39 by C at both rs17882687 and rs17885179
+  (db-cpic-2026-12-28#q11, db-cpic-2026-12-28#q12) and assigns it uncertain function (db-cpic-2026-12-28#q9). CPIC
+  calls this pair indeterminate (db-cpic-2026-12-28#q17), the result the 2023 guideline keeps for one or two
+  versions of uncertain function (pmid-37032427#q38), and its table of advice says no recommendation
+  (pmid-37032427#q41). So the row names the pair, says that its effect is not known and gives no advice in any
+  setting, as the model-reviewer asked (655791295, 655806770): recommendation strength none, state neutral. Tier
+  C, the tier for a published finding with no prescribing recommendation: the finding is that the laboratory
+  results on *39 do not agree. The panel reads a few sites, so this is not a reading of the whole gene (flag
+  limited_panel).
+tier:
+  value: C
+  cites:
+  - db-cpic-2026-12-28#q9
+  - pmid-37032427#q41
+flags:
+- token: limited_panel
+  cites:
+  - pmid-37032427#q38
+phenotype_call:
+  phenotype: Indeterminate
+  cites:
+  - db-cpic-2026-12-28#q17
+contexts:
+- clinical_context: any_use
+  recommendation_strength: none
+  state: neutral
+  phenotype: 'Escitalopram: effect of this pair unknown'
+  conclusion: >-
+    Escitalopram is an antidepressant and a close relative of citalopram; the enzyme the gene CYP2C19 makes does
+    most of the work of breaking it down into less active forms. One of your two copies carries a version (*17)
+    that makes more of the enzyme than usual; the other carries a version (*39) whose effect on the enzyme is not
+    known. The experts whose guidelines this report follows could not agree on how *39 works, because the
+    laboratory results are few and differ from one drug to another. So no result can be predicted for this pair,
+    and the 2023 CPIC guideline gives no advice for it: its table of advice says "no recommendation" for a pair
+    whose result cannot be predicted. This is not the same as a usual result, and it is not a sign that anything
+    is wrong: your data do not answer this question for escitalopram. This test reads only a few places in the
+    gene and can tell apart nine versions of CYP2C19; others exist that it cannot see. Any change to what you take
+    is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+studies:
+- note: pmid-37032427
+  quote: q41
+  role: anchor
+  population: >-
+    People given citalopram or escitalopram in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that it gives no recommendation for the indeterminate result, 2023"
+  statistical_test: >-
+    The prescribing guideline's own table of advice, which gives none for this result, as it stood in 2023
+  curator: claude-fable-5-2

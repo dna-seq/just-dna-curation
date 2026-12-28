@@ -10,10 +10,10 @@ verdict_reason: >-
   The pulled panel had no *38, so a person with A at rs3758581 and none of the other changes got no result for
   escitalopram (https://github.com/dna-seq/just-dna-lite/issues/52). CPIC defines *38 as the version matching the
   reference sequence (db-cpic-2026-12-25#q2) with normal function (db-cpic-2026-12-25#q1) and calls this pair a
-  intermediate metabolizer (db-cpic-2026-12-25#q6). The advice and its strength are the intermediate metabolizer's in
-  the 2023 guideline for the antidepressants (pmid-37032427#q13). Compared against production just-dna-seq/pharmgkb
-  1.0.3 on drug, clinical context and claim: it holds no CYP2C19 row at all, so this answer repeats nothing in
-  production.
+  intermediate metabolizer (db-cpic-2026-12-25#q6). The advice and its strength are the intermediate metabolizer's
+  in the 2023 guideline for the antidepressants (pmid-37032427#q13). Compared against production
+  just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it holds no CYP2C19 row at all, so this answer
+  repeats nothing in production.
 tier:
   value: A
   cites:
@@ -32,15 +32,15 @@ contexts:
   state: risk
   phenotype: Escitalopram cleared more slowly than usual
   conclusion: >-
-    Escitalopram is an antidepressant and a close relative of citalopram; the enzyme the gene CYP2C19 makes does most
-    of the work of breaking it down into less active forms. One of your two copies carries a version (*2) that makes
-    no working enzyme; the other carries a less common form (*38) that works as the common one does. So the drug is
-    likely cleared more slowly than usual: more of it stays in the blood, which may make side effects more likely. The
-    2023 CPIC guideline advises the usual starting dose, raised more slowly than usual, and a lower maintenance dose
-    than for people whose enzyme works as usual. It calls this advice moderate, the middle of its three grades. This
-    test reads only a few places in the gene and can tell apart six versions of CYP2C19; others exist that it cannot
-    see. Any change to what you take is your prescriber's to make; nothing here is a reason to change or stop a
-    medicine on your own.
+    Escitalopram is an antidepressant and a close relative of citalopram; the enzyme the gene CYP2C19 makes does
+    most of the work of breaking it down into less active forms. One of your two copies carries a version (*2)
+    that makes no working enzyme; the other carries a less common form (*38) that works as the common one does. So
+    the drug is likely cleared more slowly than usual: more of it stays in the blood, which may make side effects
+    more likely. The 2023 CPIC guideline advises the usual starting dose, raised more slowly than usual, and a
+    lower maintenance dose than for people whose enzyme works as usual. It calls this advice moderate, the middle
+    of its three grades. This test reads only a few places in the gene and can tell apart nine versions of
+    CYP2C19; others exist that it cannot see. Any change to what you take is your prescriber's to make; nothing
+    here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-37032427
   quote: q13

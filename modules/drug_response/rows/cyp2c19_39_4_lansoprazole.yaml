@@ -1,0 +1,59 @@
+diplotype:
+  gene: CYP2C19
+  haplotype_a: '*39'
+  haplotype_b: '*4'
+gene: CYP2C19
+drug: lansoprazole
+group: acid_blocker_cpic
+verdict: added
+verdict_reason: >-
+  The pulled panel had no *39, so a carrier was read as carrying another version in its place (just-dna-lite's
+  comparison with people whose pair is known, 655788373). CPIC defines *39 by C at both rs17882687 and rs17885179
+  (db-cpic-2026-12-28#q11, db-cpic-2026-12-28#q12) and assigns it uncertain function (db-cpic-2026-12-28#q9). CPIC
+  calls this pair indeterminate (db-cpic-2026-12-28#q30), the result the 2020 guideline keeps for one or two
+  versions of uncertain function (pmid-32770672#q20), and its tables of advice hold no line for it. So the row
+  names the pair, says that its effect is not known and gives no advice in any setting, as the model-reviewer
+  asked (655791295, 655806770): recommendation strength none, state neutral. Tier C, the tier for a published
+  finding with no prescribing recommendation: the finding is that the laboratory results on *39 do not agree. The
+  panel reads a few sites, so this is not a reading of the whole gene (flag limited_panel).
+tier:
+  value: C
+  cites:
+  - db-cpic-2026-12-28#q9
+  - pmid-32770672#q20
+flags:
+- token: limited_panel
+  cites:
+  - pmid-32770672#q20
+phenotype_call:
+  phenotype: Indeterminate
+  cites:
+  - db-cpic-2026-12-28#q30
+contexts:
+- clinical_context: any_use
+  recommendation_strength: none
+  state: neutral
+  phenotype: 'Lansoprazole: effect of this pair unknown'
+  conclusion: >-
+    Lansoprazole is a stomach-acid blocker, and the enzyme the gene CYP2C19 makes does most of the work of
+    breaking it down into forms that no longer block acid. One of your two copies carries a version (*4) that
+    makes no working enzyme; the other carries a version (*39) whose effect on the enzyme is not known. The
+    experts whose guidelines this report follows could not agree on how *39 works, because the laboratory results
+    are few and differ from one drug to another. So no result can be predicted for this pair, and the 2020 CPIC
+    guideline gives no advice for it: its tables of advice have no line for a pair whose result cannot be
+    predicted. This is not the same as a usual result, and it is not a sign that anything is wrong: your data do
+    not answer this question for lansoprazole. This test reads only a few places in the gene and can tell apart
+    nine versions of CYP2C19; others exist that it cannot see. Any change to what you take is your prescriber's to
+    make; nothing here is a reason to change or stop a medicine on your own.
+studies:
+- note: pmid-32770672
+  quote: q20
+  role: anchor
+  population: >-
+    People given omeprazole, lansoprazole, pantoprazole or dexlansoprazole, adults and children, in the studies
+    the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's definition of the indeterminate result, 2020"
+  statistical_test: >-
+    The prescribing guideline's own definition of the result its tables of advice leave out, as it stood in 2020
+  curator: claude-fable-5-2

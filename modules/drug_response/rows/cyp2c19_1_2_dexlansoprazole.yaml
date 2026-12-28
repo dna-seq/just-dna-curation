@@ -30,25 +30,25 @@ contexts:
   state: neutral
   phenotype: Dexlansoprazole cleared more slowly than usual
   conclusion: >-
-    Dexlansoprazole is a stomach-acid blocker. It has been studied less than the older ones, but it seems to be broken
-    down the same way as lansoprazole, mostly by the enzyme the gene CYP2C19 makes. One of your two copies carries the
-    common form (*1); the other carries a version (*2) that makes no working enzyme. So the drug is likely cleared
-    more slowly than usual: more of it stays in the blood, which makes it more likely to work and may also raise the
-    chance of side effects. The 2020 CPIC guideline advises the usual starting dose. If the drug is taken for more
-    than 12 weeks and it works, it suggests the prescriber consider halving the daily dose, to lower the risks of
-    strong acid suppression kept up for a long time, and keep checking that it still works. It calls this advice
-    optional, the lowest of its three grades because few studies have looked at dexlansoprazole and this gene. Two
-    other acid blockers, esomeprazole and rabeprazole, depend less on this gene, and the guideline gives no advice by
-    genotype for them. This test reads only a few places in the gene and can tell apart six versions of CYP2C19;
-    others exist that it cannot see. Any change to what you take is your prescriber's to make; nothing here is a
-    reason to change or stop a medicine on your own.
+    Dexlansoprazole is a stomach-acid blocker. It has been studied less than the older ones, but it seems to be
+    broken down the same way as lansoprazole, mostly by the enzyme the gene CYP2C19 makes. One of your two copies
+    carries the common form (*1); the other carries a version (*2) that makes no working enzyme. So the drug is
+    likely cleared more slowly than usual: more of it stays in the blood, which makes it more likely to work and
+    may also raise the chance of side effects. The 2020 CPIC guideline advises the usual starting dose. If the
+    drug is taken for more than 12 weeks and it works, it suggests the prescriber consider halving the daily dose,
+    to lower the risks of strong acid suppression kept up for a long time, and keep checking that it still works.
+    It calls this advice optional, the lowest of its three grades because few studies have looked at
+    dexlansoprazole and this gene. Two other acid blockers, esomeprazole and rabeprazole, depend less on this
+    gene, and the guideline gives no advice by genotype for them. This test reads only a few places in the gene
+    and can tell apart nine versions of CYP2C19; others exist that it cannot see. Any change to what you take is
+    your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-32770672
   quote: q16
   role: anchor
   population: >-
-    People given omeprazole, lansoprazole, pantoprazole or dexlansoprazole, adults and children, in the studies the
-    guideline reviews
+    People given omeprazole, lansoprazole, pantoprazole or dexlansoprazole, adults and children, in the studies
+    the guideline reviews
   study_design: clinical_guideline
   analysis_note: "CPIC's graded recommendation, Table 2, 2020"
   statistical_test: >-

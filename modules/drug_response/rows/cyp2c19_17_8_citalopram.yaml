@@ -1,0 +1,54 @@
+diplotype:
+  gene: CYP2C19
+  haplotype_a: '*17'
+  haplotype_b: '*8'
+gene: CYP2C19
+drug: citalopram
+group: citalopram_cpic
+verdict: added
+verdict_reason: >-
+  The pulled panel had no *8, so a carrier was read as carrying the common form in its place (just-dna-lite's
+  comparison with people whose pair is known, 655788373). CPIC defines *8 by C at rs41291556
+  (db-cpic-2026-12-28#q3) and assigns it no function (db-cpic-2026-12-28#q1). CPIC calls this pair a intermediate
+  metabolizer (db-cpic-2026-12-28#q18), the result of *17/*2. The advice, its strength and the contexts are those
+  of the *17/*2 row, from the same quotes of the 2023 guideline (pmid-37032427). The panel reads a few sites, so
+  this is not a reading of the whole gene (flag limited_panel).
+tier:
+  value: A
+  cites:
+  - pmid-37032427#q13
+flags:
+- token: limited_panel
+  cites:
+  - pmid-37032427#q13
+phenotype_call:
+  phenotype: Intermediate Metabolizer
+  cites:
+  - db-cpic-2026-12-28#q18
+contexts:
+- clinical_context: any_use
+  recommendation_strength: moderate
+  state: risk
+  phenotype: Citalopram cleared more slowly than usual
+  conclusion: >-
+    Citalopram is an antidepressant, and the enzyme the gene CYP2C19 makes does most of the work of breaking it
+    down into less active forms. One of your two copies carries a version (*17) that makes more of the enzyme than
+    usual; the other carries a version (*8) that makes no working enzyme. These do not balance out: the guideline
+    counts the pair as breaking the drug down more slowly than usual. So the drug is likely cleared more slowly
+    than usual: more of it stays in the blood, which may make side effects more likely. The 2023 CPIC guideline
+    advises the usual starting dose, raised more slowly than usual, and a lower maintenance dose than for people
+    whose enzyme works as usual. It calls this advice moderate, the middle of its three grades. This test reads
+    only a few places in the gene and can tell apart nine versions of CYP2C19; others exist that it cannot see.
+    Any change to what you take is your prescriber's to make; nothing here is a reason to change or stop a
+    medicine on your own.
+studies:
+- note: pmid-37032427
+  quote: q13
+  role: anchor
+  population: >-
+    People given citalopram or escitalopram in the studies the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 3a, 2023 update"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for citalopram and escitalopram, as it stood in 2023
+  curator: claude-opus-5-5

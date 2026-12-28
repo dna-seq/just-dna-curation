@@ -29,14 +29,14 @@ contexts:
   state: risk
   phenotype: Citalopram cleared more slowly than usual
   conclusion: >-
-    Citalopram is an antidepressant, and the enzyme the gene CYP2C19 makes does most of the work of breaking it down
-    into less active forms. One of your two copies carries the common form (*1); the other carries a version (*4) that
-    makes no working enzyme. So the drug is likely cleared more slowly than usual: more of it stays in the blood,
-    which may make side effects more likely. The 2023 CPIC guideline advises the usual starting dose, raised more
-    slowly than usual, and a lower maintenance dose than for people whose enzyme works as usual. It calls this advice
-    moderate, the middle of its three grades. This test reads only a few places in the gene and can tell apart six
-    versions of CYP2C19; others exist that it cannot see. Any change to what you take is your prescriber's to make;
-    nothing here is a reason to change or stop a medicine on your own.
+    Citalopram is an antidepressant, and the enzyme the gene CYP2C19 makes does most of the work of breaking it
+    down into less active forms. One of your two copies carries the common form (*1); the other carries a version
+    (*4) that makes no working enzyme. So the drug is likely cleared more slowly than usual: more of it stays in
+    the blood, which may make side effects more likely. The 2023 CPIC guideline advises the usual starting dose,
+    raised more slowly than usual, and a lower maintenance dose than for people whose enzyme works as usual. It
+    calls this advice moderate, the middle of its three grades. This test reads only a few places in the gene and
+    can tell apart nine versions of CYP2C19; others exist that it cannot see. Any change to what you take is your
+    prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-37032427
   quote: q13

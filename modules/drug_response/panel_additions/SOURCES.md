@@ -278,3 +278,25 @@ an rs number and no reference base, at places that a genome record and the panel
   as `GA` to `G` at 48040977 and the second as `T` to `TG` at 48041103 (`spec/resolution.csv`), shifted left as
   callers write it; the check reads the deleted and the repeated base from that spelling.
 - **What this does not claim:** that NUDT15 is then read in anyone's file. That is read from the next cohort count.
+
+## CYP2C19 `*8`, `*9` and `*39`, 2026-12-28
+
+- **Why:** just-dna-lite's lead compared the released module with 101 people whose CYP2C19 pair is known (655788373). The wrong
+  answers were carriers of versions the panel does not list: a `*8` or `*9` carrier was read as carrying `*1` in its place.
+- **Written as:** seven lines. `*8` is C at rs41291556, `*9` is A at rs17884712, `*39` is C at both rs17882687 and rs17885179, and each
+  also has G at rs3758581, as `*1` has. `allele_function.csv` gains `no_function`, `decreased_function` and `uncertain_function`.
+- **Source:** CPIC's allele definitions, version 190, and its tables of allele function and of pair results, read 2026-12-28
+  (`corpus/db-cpic-2026-12-28.md`).
+- **The pairs:** 24 new pairs for each of the seven released medicines, 168 rows. A pair with `*8` has the result of the same pair with
+  another no-function version. A pair with `*9` is "likely" intermediate or "likely" poor; each guideline gives the likely result the
+  advice of the definite one, and each text says "probably". Every pair with `*39` is indeterminate: the row names the pair, says its
+  effect is not known and gives no advice (the model-reviewer, 655791295 and 655806770).
+- **`ref` is left empty** and `requires_callable` is True on every line, as for `*38`: a file that did not read a site proves nothing
+  about the version it defines.
+- **`*35` is not added.** CPIC defines it by G at rs12769205 with G at rs3758581, and leaves rs17882687 open. `*2` is open at rs12769205
+  here, so an unphased file with one copy of each change fits both `*1/*2` and `*2/*35`, and the matcher then gives no result: on the
+  101 people every known `*1/*2` lost its answer (just-dna-lite's lead, 655815755). Narrowing `*2` to one letter was refused, because
+  long reads show `*2` without that G (the model-reviewer, 655812469). `*35` therefore waits for a decision of its own, and the
+  module's page keeps its warning that `*35` is not read.
+- **`*39` shares rs17882687 with `*35`'s open site.** A `*35` carrier with C there and the reference letter at rs17885179 does not fit
+  `*39`, which needs both letters, so that person still gets no result rather than a wrong one.

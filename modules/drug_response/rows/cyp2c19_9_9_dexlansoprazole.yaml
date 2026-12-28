@@ -1,0 +1,92 @@
+diplotype:
+  gene: CYP2C19
+  haplotype_a: '*9'
+  haplotype_b: '*9'
+gene: CYP2C19
+drug: dexlansoprazole
+group: acid_blocker_cpic
+verdict: added
+verdict_reason: >-
+  The pulled panel had no *9, so a carrier was read as carrying the common form in its place (just-dna-lite's
+  comparison with people whose pair is known, 655788373). CPIC defines *9 by A at rs17884712
+  (db-cpic-2026-12-28#q7) and assigns it decreased function (db-cpic-2026-12-28#q5). CPIC calls this pair a likely
+  intermediate metabolizer (db-cpic-2026-12-28#q37). The 2020 guideline defines the likely result
+  (pmid-32770672#q18) and gives it, line for line, the advice and the strength of the definite one
+  (pmid-32770672#q21), so the advice, its strength and the contexts are those of the *1/*2 row, and each text says
+  that the result is likely rather than certain. The panel reads a few sites, so this is not a reading of the
+  whole gene (flag limited_panel).
+tier:
+  value: A
+  cites:
+  - pmid-32770672#q21
+  - pmid-32770672#q16
+  - pmid-32770672#q5
+flags:
+- token: limited_panel
+  cites:
+  - pmid-32770672#q16
+phenotype_call:
+  phenotype: Likely Intermediate Metabolizer
+  cites:
+  - db-cpic-2026-12-28#q37
+contexts:
+- clinical_context: any_use
+  recommendation_strength: optional
+  state: neutral
+  phenotype: Dexlansoprazole probably cleared more slowly
+  conclusion: >-
+    Dexlansoprazole is a stomach-acid blocker. It has been studied less than the older ones, but it seems to be
+    broken down the same way as lansoprazole, mostly by the enzyme the gene CYP2C19 makes. Both your copies carry
+    a version (*9) that makes an enzyme working less well than usual. So the drug is likely cleared more slowly
+    than usual: more of it stays in the blood, which makes it more likely to work and may also raise the chance of
+    side effects. The 2020 CPIC guideline advises the usual starting dose. If the drug is taken for more than 12
+    weeks and it works, it suggests the prescriber consider halving the daily dose, to lower the risks of strong
+    acid suppression kept up for a long time, and keep checking that it still works. It calls this advice
+    optional, the lowest of its three grades because few studies have looked at dexlansoprazole and this gene. Two
+    other acid blockers, esomeprazole and rabeprazole, depend less on this gene, and the guideline gives no advice
+    by genotype for them. CPIC calls this result likely rather than certain, because little is known about *9; its
+    advice for the likely result is the same as for the certain one. This test reads only a few places in the gene
+    and can tell apart nine versions of CYP2C19; others exist that it cannot see. Any change to what you take is
+    your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+studies:
+- note: pmid-32770672
+  quote: q16
+  role: anchor
+  population: >-
+    People given omeprazole, lansoprazole, pantoprazole or dexlansoprazole, adults and children, in the studies
+    the guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 2, 2020"
+  statistical_test: >-
+    The prescribing guideline's own graded advice for the acid blockers, as it stood in 2020
+  curator: claude-opus-5-5
+- note: pmid-32770672
+  quote: q6
+  role: other
+  population: >-
+    People with a reduced CYP2C19 result taking an acid blocker for more than 12 weeks
+  study_design: clinical_guideline
+  analysis_note: "CPIC's reason for halving a long-term dose once the drug works, 2020"
+  statistical_test: >-
+    The prescribing guideline's reasoning for its long-term dose advice, 2020
+  curator: claude-opus-5-5
+- note: pmid-32770672
+  quote: q3
+  role: other
+  population: >-
+    People given esomeprazole or rabeprazole
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that these two depend less on CYP2C19, 2020"
+  statistical_test: >-
+    The prescribing guideline's statement on which acid blockers its advice covers, 2020
+  curator: claude-opus-5-5
+- note: pmid-32770672
+  quote: q5
+  role: other
+  population: >-
+    People given dexlansoprazole
+  study_design: clinical_guideline
+  analysis_note: "CPIC's reason for grading all dexlansoprazole advice optional, 2020"
+  statistical_test: >-
+    The prescribing guideline's statement on the evidence for dexlansoprazole, 2020
+  curator: claude-opus-5-5

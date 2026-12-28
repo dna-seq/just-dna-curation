@@ -29,15 +29,15 @@ contexts:
   state: risk
   phenotype: Escitalopram cleared much faster than usual
   conclusion: >-
-    Escitalopram is an antidepressant and a close relative of citalopram; the enzyme the gene CYP2C19 makes does most
-    of the work of breaking it down into less active forms. Both your copies carry a version (*17) that makes more of
-    the enzyme than usual. So the drug is likely cleared much faster than usual: less of it stays in the blood, which
-    makes it less likely to help. The 2023 CPIC guideline advises the prescriber to consider another antidepressant
-    that does not depend mainly on this gene. If escitalopram is still the right choice and the usual maintenance dose
-    does not help enough, it suggests considering a higher maintenance dose. It calls this advice strong, the highest
-    of its three grades. This test reads only a few places in the gene and can tell apart six versions of CYP2C19;
-    others exist that it cannot see. Any change to what you take is your prescriber's to make; nothing here is a
-    reason to change or stop a medicine on your own.
+    Escitalopram is an antidepressant and a close relative of citalopram; the enzyme the gene CYP2C19 makes does
+    most of the work of breaking it down into less active forms. Both your copies carry a version (*17) that makes
+    more of the enzyme than usual. So the drug is likely cleared much faster than usual: less of it stays in the
+    blood, which makes it less likely to help. The 2023 CPIC guideline advises the prescriber to consider another
+    antidepressant that does not depend mainly on this gene. If escitalopram is still the right choice and the
+    usual maintenance dose does not help enough, it suggests considering a higher maintenance dose. It calls this
+    advice strong, the highest of its three grades. This test reads only a few places in the gene and can tell
+    apart nine versions of CYP2C19; others exist that it cannot see. Any change to what you take is your
+    prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-37032427
   quote: q10

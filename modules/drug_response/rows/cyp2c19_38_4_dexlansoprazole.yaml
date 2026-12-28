@@ -8,12 +8,12 @@ group: acid_blocker_cpic
 verdict: added
 verdict_reason: >-
   The pulled panel had no *38, so a person with A at rs3758581 and none of the other changes got no result for
-  dexlansoprazole (https://github.com/dna-seq/just-dna-lite/issues/52). CPIC defines *38 as the version matching the
-  reference sequence (db-cpic-2026-12-25#q2) with normal function (db-cpic-2026-12-25#q1) and calls this pair a
-  intermediate metabolizer (db-cpic-2026-12-25#q8). The advice and its strength are the intermediate metabolizer's in
-  the 2020 guideline for the acid blockers (pmid-32770672#q16). Compared against production just-dna-seq/pharmgkb
-  1.0.3 on drug, clinical context and claim: it holds no CYP2C19 row at all, so this answer repeats nothing in
-  production.
+  dexlansoprazole (https://github.com/dna-seq/just-dna-lite/issues/52). CPIC defines *38 as the version matching
+  the reference sequence (db-cpic-2026-12-25#q2) with normal function (db-cpic-2026-12-25#q1) and calls this pair
+  a intermediate metabolizer (db-cpic-2026-12-25#q8). The advice and its strength are the intermediate
+  metabolizer's in the 2020 guideline for the acid blockers (pmid-32770672#q16). Compared against production
+  just-dna-seq/pharmgkb 1.0.3 on drug, clinical context and claim: it holds no CYP2C19 row at all, so this answer
+  repeats nothing in production.
 tier:
   value: A
   cites:
@@ -33,25 +33,26 @@ contexts:
   state: neutral
   phenotype: Dexlansoprazole cleared more slowly than usual
   conclusion: >-
-    Dexlansoprazole is a stomach-acid blocker. It has been studied less than the older ones, but it seems to be broken
-    down the same way as lansoprazole, mostly by the enzyme the gene CYP2C19 makes. One of your two copies carries a
-    less common form (*38) that works as the common one does; the other carries a version (*4) that makes no working
-    enzyme. So the drug is likely cleared more slowly than usual: more of it stays in the blood, which makes it more
-    likely to work and may also raise the chance of side effects. The 2020 CPIC guideline advises the usual starting
-    dose. If the drug is taken for more than 12 weeks and it works, it suggests the prescriber consider halving the
-    daily dose, to lower the risks of strong acid suppression kept up for a long time, and keep checking that it still
-    works. It calls this advice optional, the lowest of its three grades because few studies have looked at
-    dexlansoprazole and this gene. Two other acid blockers, esomeprazole and rabeprazole, depend less on this gene,
-    and the guideline gives no advice by genotype for them. This test reads only a few places in the gene and can tell
-    apart six versions of CYP2C19; others exist that it cannot see. Any change to what you take is your prescriber's
-    to make; nothing here is a reason to change or stop a medicine on your own.
+    Dexlansoprazole is a stomach-acid blocker. It has been studied less than the older ones, but it seems to be
+    broken down the same way as lansoprazole, mostly by the enzyme the gene CYP2C19 makes. One of your two copies
+    carries a less common form (*38) that works as the common one does; the other carries a version (*4) that
+    makes no working enzyme. So the drug is likely cleared more slowly than usual: more of it stays in the blood,
+    which makes it more likely to work and may also raise the chance of side effects. The 2020 CPIC guideline
+    advises the usual starting dose. If the drug is taken for more than 12 weeks and it works, it suggests the
+    prescriber consider halving the daily dose, to lower the risks of strong acid suppression kept up for a long
+    time, and keep checking that it still works. It calls this advice optional, the lowest of its three grades
+    because few studies have looked at dexlansoprazole and this gene. Two other acid blockers, esomeprazole and
+    rabeprazole, depend less on this gene, and the guideline gives no advice by genotype for them. This test reads
+    only a few places in the gene and can tell apart nine versions of CYP2C19; others exist that it cannot see.
+    Any change to what you take is your prescriber's to make; nothing here is a reason to change or stop a
+    medicine on your own.
 studies:
 - note: pmid-32770672
   quote: q16
   role: anchor
   population: >-
-    People given omeprazole, lansoprazole, pantoprazole or dexlansoprazole, adults and children, in the studies the
-    guideline reviews
+    People given omeprazole, lansoprazole, pantoprazole or dexlansoprazole, adults and children, in the studies
+    the guideline reviews
   study_design: clinical_guideline
   analysis_note: "CPIC's graded recommendation, Table 2, 2020"
   statistical_test: >-

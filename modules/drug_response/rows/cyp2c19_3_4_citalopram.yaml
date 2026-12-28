@@ -29,16 +29,17 @@ contexts:
   state: risk
   phenotype: Citalopram cleared much more slowly
   conclusion: >-
-    Citalopram is an antidepressant, and the enzyme the gene CYP2C19 makes does most of the work of breaking it down
-    into less active forms. One of your two copies carries a version (*3) that makes no working enzyme; the other
-    carries a version (*4) that makes no working enzyme. So the drug is likely cleared much more slowly than usual:
-    more of it stays in the blood, which may make side effects more likely. The 2023 CPIC guideline advises the
-    prescriber to consider another antidepressant that does not depend mainly on this gene. If citalopram is still the
-    right choice, it suggests a lower starting dose, raised more slowly, and a maintenance dose half the usual one. It
-    calls this advice strong, the highest of its three grades. For citalopram the US drug agency also advises a lower
-    dose with this result, because of a risk to the heart's rhythm. This test reads only a few places in the gene and
-    can tell apart six versions of CYP2C19; others exist that it cannot see. Any change to what you take is your
-    prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+    Citalopram is an antidepressant, and the enzyme the gene CYP2C19 makes does most of the work of breaking it
+    down into less active forms. One of your two copies carries a version (*3) that makes no working enzyme; the
+    other carries a version (*4) that makes no working enzyme. So the drug is likely cleared much more slowly than
+    usual: more of it stays in the blood, which may make side effects more likely. The 2023 CPIC guideline advises
+    the prescriber to consider another antidepressant that does not depend mainly on this gene. If citalopram is
+    still the right choice, it suggests a lower starting dose, raised more slowly, and a maintenance dose half the
+    usual one. It calls this advice strong, the highest of its three grades. For citalopram the US drug agency
+    also advises a lower dose with this result, because of a risk to the heart's rhythm. This test reads only a
+    few places in the gene and can tell apart nine versions of CYP2C19; others exist that it cannot see. Any
+    change to what you take is your prescriber's to make; nothing here is a reason to change or stop a medicine on
+    your own.
 studies:
 - note: pmid-37032427
   quote: q14

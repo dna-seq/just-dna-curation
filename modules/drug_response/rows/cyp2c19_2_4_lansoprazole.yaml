@@ -29,24 +29,25 @@ contexts:
   state: neutral
   phenotype: Lansoprazole cleared much more slowly
   conclusion: >-
-    Lansoprazole is a stomach-acid blocker, and the enzyme the gene CYP2C19 makes does most of the work of breaking it
-    down into forms that no longer block acid. One of your two copies carries a version (*2) that makes no working
-    enzyme; the other carries a version (*4) that makes no working enzyme. So the drug is likely cleared much more
-    slowly than usual: more of it stays in the blood, which makes it more likely to work and may also raise the chance
-    of side effects. The 2020 CPIC guideline advises the usual starting dose. If the drug is taken for more than 12
-    weeks and it works, it suggests the prescriber consider halving the daily dose, to lower the risks of strong acid
-    suppression kept up for a long time, and keep checking that it still works. It calls this advice moderate, the
-    middle of its three grades. Two other acid blockers, esomeprazole and rabeprazole, depend less on this gene, and
-    the guideline gives no advice by genotype for them. This test reads only a few places in the gene and can tell
-    apart six versions of CYP2C19; others exist that it cannot see. Any change to what you take is your prescriber's
-    to make; nothing here is a reason to change or stop a medicine on your own.
+    Lansoprazole is a stomach-acid blocker, and the enzyme the gene CYP2C19 makes does most of the work of
+    breaking it down into forms that no longer block acid. One of your two copies carries a version (*2) that
+    makes no working enzyme; the other carries a version (*4) that makes no working enzyme. So the drug is likely
+    cleared much more slowly than usual: more of it stays in the blood, which makes it more likely to work and may
+    also raise the chance of side effects. The 2020 CPIC guideline advises the usual starting dose. If the drug is
+    taken for more than 12 weeks and it works, it suggests the prescriber consider halving the daily dose, to
+    lower the risks of strong acid suppression kept up for a long time, and keep checking that it still works. It
+    calls this advice moderate, the middle of its three grades. Two other acid blockers, esomeprazole and
+    rabeprazole, depend less on this gene, and the guideline gives no advice by genotype for them. This test reads
+    only a few places in the gene and can tell apart nine versions of CYP2C19; others exist that it cannot see.
+    Any change to what you take is your prescriber's to make; nothing here is a reason to change or stop a
+    medicine on your own.
 studies:
 - note: pmid-32770672
   quote: q17
   role: anchor
   population: >-
-    People given omeprazole, lansoprazole, pantoprazole or dexlansoprazole, adults and children, in the studies the
-    guideline reviews
+    People given omeprazole, lansoprazole, pantoprazole or dexlansoprazole, adults and children, in the studies
+    the guideline reviews
   study_design: clinical_guideline
   analysis_note: "CPIC's graded recommendation, Table 2, 2020"
   statistical_test: >-

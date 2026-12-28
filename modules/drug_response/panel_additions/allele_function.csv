@@ -1,2 +1,5 @@
 gene,allele,activity_value,function_status,suballele,copy_number,sv_type,hybrid_orientation
 CYP2C19,*38,,normal_function,,,,
+CYP2C19,*8,,no_function,,,,
+CYP2C19,*9,,decreased_function,,,,
+CYP2C19,*39,,uncertain_function,,,,

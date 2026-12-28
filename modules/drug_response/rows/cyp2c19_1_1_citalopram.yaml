@@ -29,12 +29,13 @@ contexts:
   state: neutral
   phenotype: Citalopram cleared at the usual rate
   conclusion: >-
-    Citalopram is an antidepressant, and the enzyme the gene CYP2C19 makes does most of the work of breaking it down
-    into less active forms. Your file shows the common form (*1) on both copies at the places this test reads. So the
-    drug is likely cleared at the usual rate. The 2023 CPIC guideline advises the usual starting dose. It calls this
-    advice strong, the highest of its three grades. This does not mean the gene is normal: this test reads only a few
-    places in the gene and can tell apart six versions of CYP2C19; others exist that it cannot see. Any change to what
-    you take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+    Citalopram is an antidepressant, and the enzyme the gene CYP2C19 makes does most of the work of breaking it
+    down into less active forms. Your file shows the common form (*1) on both copies at the places this test
+    reads. So the drug is likely cleared at the usual rate. The 2023 CPIC guideline advises the usual starting
+    dose. It calls this advice strong, the highest of its three grades. This does not mean the gene is normal:
+    this test reads only a few places in the gene and can tell apart nine versions of CYP2C19; others exist that
+    it cannot see. Any change to what you take is your prescriber's to make; nothing here is a reason to change or
+    stop a medicine on your own.
 studies:
 - note: pmid-37032427
   quote: q12
