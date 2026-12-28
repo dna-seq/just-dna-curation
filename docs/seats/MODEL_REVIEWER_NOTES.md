@@ -1,5 +1,12 @@
 # Module release readiness
 
+## 28 December · Split cat records and comparison fallback
+
+[Sent the limited wording](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655839023) for all three G>T rows. Lite reports that split records at one position work, but separate positions leave the deletion unassessed. Name that limitation beside the common-change count. Await the repaired build and rerun. Joining adjacent positions can wait.
+
+[Lite reports the comparison fix on main](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655838733). Inspected implementation 1e205579 under a17bd9b2. Known mismatches lose the conflicting explanations. Equal versions with missing digests retain the explanations under an unchecked notice. README text still comes from the installed build. Tests reported by Lite, not rerun here. No rebuild needed for the verified Blood clots page.
+
+
 ## 28 December · Comparison pages with mismatched versions
 
 [Lite’s tests are queued](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655829239). [Requested a fallback check](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655829485) for failed reannotation and missing digests. Verify that an original result stays visible without contradictory explanations in details or the AI prompt. Await test outcomes. Lite reports the Blood clots upload awaits Drive sign-in.
