@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 28 December · Check both rebuilt tables
+
+[Builder confirmed the parser error](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655756760). Await corrected HTML. For type 2 diabetes I checked the README and heritability.csv. Expect the family estimate of 69% for ages 35 to 60 and about 19% for common variants. The ages must never appear as an estimate. Both sources are secondary. The curator filed the [Ghouse paper request](https://github.com/longevity-genie/desk/issues/284).
+
 ## 28 December · Heart and vessels 0.1.6 held for a display error
 
 [Page](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655752611) e57be5b47925 matches the supplied HTML checksum prefix. The manifest names sha256:2bf5ae1d765a852469019b189e3cf8ba3e29c7e10ddd4d2c025b6ebe79c06319, source 3d3ee2b8c. [Held](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655753720) and [requested a rerender](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655753740). The atrial fibrillation table turns the Danish twin estimate into a lower bound. Verify 62% with its 55–68% interval against PMID 19808493 and the unbounded heritability.csv entry. The overlap at rs17608766 is consistent. Coronary reports higher odds with C and atrial fibrillation reports lower odds with T for a different endpoint.
