@@ -10,6 +10,7 @@ traits:
   diastolic_blood_pressure: EFO_0006336   # diastolic blood pressure (EFO); Keaton 2024
   pulse_pressure: EFO_0005763             # pulse pressure measurement (EFO), the difference between the two;
                                           # Keaton 2024
+  atrial_fibrillation: MONDO_0004981      # atrial fibrillation (MONDO), the successor EFO_0000275 names; Yuan 2025
 
 tiers:
   - {name: S, priority: high, holds: "an effect large enough to read on its own, robustly replicated; no blood pressure spot comes near it, the largest here moving a reading by about half a millimetre of mercury per copy"}
@@ -32,18 +33,23 @@ groups:   # one per section, so the export's category names it
     method: gwas-lead
     category: "Blood pressure: the gap between the two numbers"
     source: "Keaton 2024, PMID 38689001, Table 3 (the new loci whose strongest trait is the gap)"
+  atrial_fibrillation:
+    method: gwas-lead
+    category: "Atrial fibrillation: an irregular, often fast heartbeat that raises the chance of a stroke"
+    source: "Yuan 2025, PMID 40645996, Supplementary Data 2 (European leads, discovery and UK Biobank replication)"
 
-directions: [higher, lower, unknown]   # the reading, in millimetres of mercury
+directions: [higher, lower, unknown]   # the reading, in millimetres of mercury; for atrial fibrillation, the odds
 
 orientation: "the effect allele exactly as Keaton 2024 prints it in the A1 column of Tables 1 to 3, with the
   frequency the study itself reports. It is not re-oriented to the less common European allele: `curate check
   alleles` checks rows against Ensembl, so orienting by Ensembl would fill a value from the source that checks it.
-  direction says whether that printed allele goes with a higher or a lower reading"
+  direction says whether that printed allele goes with a higher or a lower reading. Atrial fibrillation rows take
+  Allele1 of Yuan 2025's Supplementary Data 2 as printed, and direction says whether it goes with higher or lower odds"
 
 weight_scales:
   none:
     compute: none
-    groups: [blood_pressure_systolic, blood_pressure_diastolic, blood_pressure_pulse]
+    groups: [blood_pressure_systolic, blood_pressure_diastolic, blood_pressure_pulse, atrial_fibrillation]
 
 significance:
   significant: 5.0e-8
@@ -68,6 +74,8 @@ heritability:
   - {trait: "systolic blood pressure", kind: "snp", value: "0.174", cites: ["pmid-38689001#q125"], groups: [blood_pressure_systolic], short: "Top blood pressure number, common spots", note: "what common spots explain together, measured in 10,210 Dutch adults by the study these rows come from; it is not the share of the spots in this section alone"}
   - {trait: "diastolic blood pressure", kind: "snp", value: "0.188", cites: ["pmid-38689001#q125"], groups: [blood_pressure_diastolic], short: "Bottom blood pressure number, common spots", note: "what common spots explain together, measured in 10,210 Dutch adults by the study these rows come from; it is not the share of the spots in this section alone"}
   - {trait: "pulse pressure", kind: "snp", value: "0.161", cites: ["pmid-38689001#q125"], groups: [blood_pressure_pulse], short: "Gap between the two numbers, common spots", note: "what common spots explain together, measured in 10,210 Dutch adults by the study these rows come from; it is not the share of the spots in this section alone"}
+  - {trait: "atrial fibrillation", kind: "twin", value: "0.62", cites: ["pmid-19808493#q1", "pmid-19808493#q2"], groups: [atrial_fibrillation], short: "Irregular heartbeat, twins", note: "62 %, between 55 % and 68 %, in 1,137 pairs of Danish twins where at least one had it (Christophersen 2009), the same in women and men. A twin estimate of everything inherited, not the share these spots explain"}
+  - {trait: "atrial fibrillation", kind: "snp", value: "0.221", cites: ["pmid-29237688#q1"], groups: [atrial_fibrillation], short: "Irregular heartbeat, common spots", note: "22.1 %, between 15.6 % and 28.5 %, explained by common and less common spots together in unrelated UK Biobank participants of European ancestry (Weng 2017); not the share of the spots in this section alone"}
 
 # The inherited share of the gap between the two blood-pressure numbers, as a range, and why a range.
 # Our copy of Snieder 2003 is its abstract alone: `curate fetch` returns the abstract, the paper is open at no

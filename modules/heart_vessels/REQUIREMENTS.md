@@ -14,7 +14,7 @@ trait the scout found. Coronary artery disease, coronary calcium and blood lipid
 | Section | Trait | Source GWAS (scout plan; each PMID taken from a search when the trait is curated) |
 |---|---|---|
 | pressure | systolic, diastolic and pulse pressure | Keaton 2024, PMID 38689001 (scout queue, PMC11096100) |
-| rhythm | atrial fibrillation | Miyazawa 2023 |
+| rhythm | atrial fibrillation | Yuan 2025 (swapped for Miyazawa 2023, 2026-12-28; see below) |
 | rhythm | resting heart rate | van de Vegte 2023 |
 | rhythm | heart rate variability | Tegegne 2023 |
 | rhythm | QT interval (long QT) | Lahrouchi 2020 |
@@ -101,6 +101,12 @@ its tables or supplement, never from memory or the GWAS Catalog alone. Every row
   Lahrouchi kept for the syndrome only.
 - The traits table has 13 rows for 15 endpoints (blood pressure's three); each later source is checked against newer
   studies as its trait opens.
+
+**Swap, 2026-12-28 (D28):** atrial fibrillation reads Yuan 2025 (PMID 40645996, 252,438 cases in all, 228,926 in the
+European analysis) instead of Miyazawa 2023 (145,554 cases in the GWAS Catalog). Same trait, larger, and replicated:
+its UK Biobank set is separate people from its discovery groups, because its AFGen data is Christophersen 2017's
+discovery set alone (the scout, `scout/queue.md`, 2026-12-23). The model-reviewer approved the plan (655654622). The
+cohort chart's need for conditions with odds per copy is why this section opened now (the lead, 655653286).
 
 ## Order of curation
 

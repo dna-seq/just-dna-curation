@@ -2,6 +2,23 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, 07:30 UTC)
+
+**New order (the lead, 655652754 and 655653286, on Anton's word): conditions with odds per copy for the cohort chart.**
+Order: atrial fibrillation (heart_vessels), type 2 diabetes (metabolism_kidneys), then cancer_risk (prostate, breast,
+bowel first) and immune_inflammation; I hold all four in QUEUE.md. Paused: the next cat round, dog widening, CYP2C9.
+
+- **Atrial fibrillation:** 40 rows from Yuan 2025 written in the worktree `.worktrees/cur-push`, checks running (output
+  in the session scratchpad, hv.txt). Generator: scratchpad `afgen/gen.py` (reads `af_cand.tsv`, `af_genes.tsv`). The
+  workbook's text copy is `$CURATION_CACHE/pmid-40645996.supp-MOESM4_ESM.txt`, written by me. After the checks pass:
+  commit, push, send the rows to the reviewer (plan verdict 655654622), then the module seat builds.
+- **Type 2 diabetes, next:** Vujkovic 2020 (the plan's) has no replication stage for its new loci; Suzuki 2024 is larger
+  and also unreplicated. Plan still to write for the reviewer; replication may have to come from another ancestry's
+  separate sample, as with ADH1B, and the reviewer judged that support narrower there.
+- **Recessive sweep done** (655653545): none to change. The reviewer (655654772) asks, for a next thrombophilia patch,
+  to move the group multiplier out of the PROC/PROS1 one-copy headlines and check the score threshold for rs121918476
+  and rs387906674. Not on the chart order; told nobody yet: tell the lead when the chart work allows.
+
 ## State (2026-12-28, 06:10 UTC)
 
 **Both reviewer pilot readings are folded in and pushed.** Cat: Ragdoll text and breed headlines (cf7a8127f), ready for

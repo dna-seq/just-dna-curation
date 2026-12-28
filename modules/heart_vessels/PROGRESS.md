@@ -2,6 +2,16 @@
 
 The curator's order of work for this module, and why that order.
 
+
+## Atrial fibrillation (2026-12-28)
+
+- **40 rows written from Yuan 2025**, tier A each, on the model-reviewer's rule (655654622): discovery P below 5e-8 and
+  UK Biobank P below 0.05 with the same allele and sign, single letters, no A/T or C/G pairs, the 40 strongest by
+  discovery P of 271. Odds ratio per copy is exp of the printed log odds; each row uses its own case and control counts.
+  Gene labels are the nearest protein-coding gene in Ensembl (the workbook names none). Heritability: twins 62 %
+  (Christophersen 2009), common spots 22.1 % (Weng 2017). Next: the reviewer reads the rows, then the module seat
+  builds a patch; later, the other 231 replicated leads.
+
 ## Next
 
 - **Done 2026-12-26, from the review of 0.1.2 (`curator-scripts/heart/review_0_1_2b.py`):** every text says that the paper
