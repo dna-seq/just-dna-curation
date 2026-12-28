@@ -107,6 +107,29 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   Order amended on the scout's word (655653052): atrial fibrillation in `heart_vessels` and type 2 diabetes in
   `metabolism_kidneys` first, as patch versions of published modules; then cancer and immune. The scout's chart now
   shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
+- **State at 21:15 CET, 28 Dec: read this bullet first; the two below it are older and mostly done.**
+  **Anton's order of 28 Dec stands** (figures for the chart of risks by age, then cats and dogs to reports on real
+  animals, one module at a time; `reproductive_health` and `immune_inflammation` on hold).
+  **Done and on main:** `index/conditions.csv` and `index/condition_facts.csv` (69e3ee21b; 44 conditions, 32 wholly
+  per copy, five lacking an age or a frequency), told to just-dna-lite's report builder and writer (655841523) and
+  the scout (655841568); the format proposal https://github.com/dna-seq/just-dna-compiler/issues/66; the cat
+  export's neighbouring-letter case, **corrected** in 5b1cb8662 after my first shape (bcae15d27) renamed TA to GA
+  in every genotype and the reviewer caught it on six cats in the test build 0.1.1: nothing is renamed now, the
+  place comes out reference GA, alternatives T and TA. The kit pin is v0.8.27.
+  **Waiting on others, check each at the next start:** the module seat builds the next Cat traits on 5b1cb8662 and
+  the reviewer reads its six long-hair lines against my table (655874432); Medicines 0.3.4 (CYP2C19 *8, *9, *39)
+  is on the test registry and just-dna-lite's lead counts the 101 people again; *35 waits by design (the app
+  reports nothing when two pairs fit). Anton has not answered the curator's question about the prostate labels
+  (`human decisions`); they keep the odds meanwhile. The curator's desk question for the Ghouse 2023 full text is
+  https://github.com/longevity-genie/desk/issues/284.
+  **Mine, not started:** the dog rows are the curator's next work after the cat round, and I owe just-dna-lite's
+  lead a date for the first dog batch (655759701); the whole suite has not run on today's main (the batch queue was
+  at its cap: submit `main.sbatch` from the suite's run folder when it frees); upstream 0.15.2 of format, compiler
+  and enricher was published 28 Dec 15:16Z and is not looked at; `check rows` carrier rule once the format has an
+  inheritance field; the three "no 0.11 column" gap lines in export.py still name a literal version; worktrees
+  `lead-checks`, `lead-ins`, `lead-cond`, `lead-anchor` and the two format ones are landed and can be removed.
+  **Lesson of the day:** a test I wrote from my own reading of a case passes on my own mistake; for a carrying
+  rule, write out every genotype pair and what a real animal with it is, before the code.
 - **State at 19:30 CET, 28 Dec (newer than the next bullet).** On main: `index/conditions.csv` (1dca1e87c) and
   the export's third carrying case, a deletion whose first letter the newest assembly reads differently (bcae15d27;
   cat FGF5 comes out GA>T, Cat traits 0.1.1 built on it). **In hand:** `index/condition_facts.csv`, the join of the
