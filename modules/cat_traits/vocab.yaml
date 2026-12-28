@@ -13,6 +13,7 @@ traits:
   heart_muscle_thickening: null  # the heart's wall thickening and stiffening (hypertrophic cardiomyopathy)
   parasite_medicine_poisoning: null  # nerve poisoning by some flea, worm and heartworm medicines
   slow_clotting: null          # bleeding after injury or surgery, from low clotting factor XI
+  cystine_stones: null         # stones of cystine in the bladder, from a leak the kidney cannot stop
   curly_coat: null             # the Cornish Rex curl
 
 tiers:
@@ -63,6 +64,10 @@ groups:
     method: expert-curated
     category: "Bleeding after injury or surgery, from too little of the clotting protein factor XI"
     source: "the factor XI paper of 2022 on Maine Coons (PMID 35627175)"
+  cystine_stones_lead:
+    method: expert-curated
+    category: "Bladder stones made of cystine, from a building block of protein the kidney fails to take back"
+    source: "Mizukami 2016 (PMID 27404572), with the position from Anderson 2022 (PMID 35709088)"
   curly_coat_lead:
     method: expert-curated
     category: "Curly coat: the soft, wavy coat of the Cornish Rex"
@@ -77,7 +82,7 @@ orientation: >-
 weight_scales:
   none:
     compute: none
-    groups: [kidney_cysts_lead, heart_muscle_lead, medicine_poisoning_lead, slow_clotting_lead, curly_coat_lead]
+    groups: [kidney_cysts_lead, heart_muscle_lead, medicine_poisoning_lead, slow_clotting_lead, cystine_stones_lead, curly_coat_lead]
 
 significance:
   # Not the human bars: these papers test one change in tens or hundreds of cats. A row carries a label only where its
@@ -106,6 +111,9 @@ heritability_unknown:
     Not applicable. This is a single change that a cat carries none, one or two copies of, so there is no share of the
     differences between cats to divide up
   slow_clotting_lead: >-
+    Not applicable. This is a single change that a cat carries none, one or two copies of, so there is no share of the
+    differences between cats to divide up
+  cystine_stones_lead: >-
     Not applicable. This is a single change that a cat carries none, one or two copies of, so there is no share of the
     differences between cats to divide up
   curly_coat_lead: >-
