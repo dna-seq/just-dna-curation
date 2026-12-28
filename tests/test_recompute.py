@@ -89,18 +89,25 @@ def test_every_letter_of_a_deletion_is_checked(tmp_path: Path, monkeypatch: pyte
 
 def test_a_deletion_written_from_a_letter_the_new_assembly_reads_differently(tmp_path: Path,
                                                                              monkeypatch: pytest.MonkeyPatch) -> None:
-    """The newest cat reads G where the older reads T beside FGF5's deleted A. Letter by letter that is GA>G, a cat
-    nobody described; the paper's cat is the older letter with the deletion, GA>T."""
+    """The newest cat reads G where the older reads T beside FGF5's deleted A. The letters a cat carries are the same
+    on both assemblies, so every genotype keeps its letters and its text; only the reference moves, and the older
+    reference becomes an alternative."""
     pos = 138
     ref = SEQ3[pos - 1:pos + 1]                                     # the anchor and the one deleted letter
-    here = _other(ref[0]) if _other(ref[0]) != ref[1] else next(b for b in "ACGT" if b not in ref)
-    _world(tmp_path, monkeypatch, new=NEW[:pos - 1 + SHIFT] + here + NEW[pos + SHIFT:])
-    v, s = [_v(pos, ref, ref[0])], [["", "3", str(pos), ref, "1"]]
+    third = next(b for b in "ACGT" if b not in ref) + ref[1]        # what the new assembly reads there
+    _world(tmp_path, monkeypatch, new=NEW[:pos - 1 + SHIFT] + third[0] + NEW[pos + SHIFT:])
+    pairs = [(ref, ref), (ref, ref[0]), (ref[0], ref[0]), (third, ref), (third, ref[0]), (third, third)]
+    v = [["", "3", str(pos), ref, ref[0], "/".join(pair), ref[0], "risk"] for pair in pairs]
+    s = [["", "3", str(pos), ref, "1"]]
     refusals, out = _run(v, s)
     assert refusals == []
-    assert v[0][1:5] == ["3", str(pos + SHIFT), here + ref[1], ref[0]] and s[0][1:4] == v[0][1:4]
-    assert v[0][5:] == [f"{here + ref[1]}/{ref[0]}", ref[0], "risk"]
+    for line, pair in zip(v, pairs):
+        assert line[1:5] == ["3", str(pos + SHIFT), third, ",".join(sorted({ref, ref[0]}))]
+        assert line[5] == "/".join(sorted(pair)) and line[6:] == [ref[0], "risk"]   # no letter renamed
+    assert s[0][1:4] == ["3", str(pos + SHIFT), third]
     assert any("beside the change" in name for name in out.counts)
+    refusals, _ = _run([["", "3", str(pos), ref, ref[0], f"{ref}/{ref[0] * 3}", ref[0], "risk"]], [])
+    assert len(refusals) == 1 and "neither letter" in refusals[0]   # letters nobody carries there still refuse
 
 
 def test_two_variants_at_one_position_are_two_sites(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:

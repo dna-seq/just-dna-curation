@@ -191,8 +191,10 @@ verdicts only.
   side are compared whole and the letters rewritten in every cell that names one; a reader's sentence naming a letter
   that is different there refuses the export.
   **Where the newest assembly reads another letter on the very letter a deletion or insertion is written from, and
-  nothing else differs, the change is written as the paper's stretch against the new letters** (the cat's FGF5
-  deletion `TA>T` comes out `GA>T`): carried letter by letter it would say `GA>G`, an animal nobody described.
+  nothing else differs, only the reference moves** (the cat's FGF5 deletion `TA>T` comes out with reference `GA`
+  and alternatives `T` and `TA`): the letters an animal carries there are the same on both assemblies, so no
+  genotype is respelled and each keeps its text. Renaming the older reference to the newer one gave an ordinary
+  cat's text to a cat with two copies of the neighbouring change, caught on six real cats before any release.
   Any other difference in the stretch still refuses the row.
   `check alleles` and `check indels` read the same line, so a row is held against the assembly it stands on and
   never against the one the spec publishes on.

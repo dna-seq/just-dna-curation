@@ -1,5 +1,12 @@
 ## 2026-12-28
 
+- **Corrected the same day: where the newest assembly reads another letter beside a deletion, no genotype is
+  renamed.** The first shape of that case (above, bcae15d27) rewrote the older reference `TA` as the newer `GA` in
+  every genotype, so the text for an ordinary cat stood on `GA/GA`, which on the newest assembly is a cat with two
+  copies of the neighbouring long-hair change. The reviewer found it on six real cats in Cat traits 0.1.1, which
+  never left the test registry. The letters a cat carries are the same on both assemblies; only the reference moves
+  (`GA`), and the older reference joins the alternatives (`T`, `TA`). A row may now name the third version in its
+  genotypes, as the cat row does with six pairs.
 - **Thrombophilia 3.0.14 is in production and corrects one result that pointed the wrong way.** At rs2394251, near the
   HCG9 gene, the released module said that the C version went with slightly higher odds of a clot, 1.04. The study
   prints its figure for G on the other strand, which is C on the strand a person's file uses, so C goes with slightly

@@ -760,9 +760,9 @@ def _carried_whole(asks: dict[tuple[str, str, str], str], old: "Build", target: 
         start = news[key][1]
         here = text[low - start:]
         if here not in both.values():
-            beside = _beside(here, both[ref], both[alt], len(ref)) if strand == "+" and len(ref) != len(alt) else None
+            beside = _beside(here, both[ref], alt, ref) if strand == "+" and len(ref) != len(alt) else None
             if beside is not None:
-                found[key] = (place, low + beside[0], beside[1], beside[2], {ref: beside[1], alt: beside[2]}, False)
+                found[key] = (place, low + beside[0], beside[1], beside[2], beside[3], False)
             continue
         same = here == both[ref]
         held, other = (ref, alt) if same else (alt, ref)
@@ -774,24 +774,23 @@ def _carried_whole(asks: dict[tuple[str, str, str], str], old: "Build", target: 
     return found
 
 
-def _beside(here: str, whole_ref: str, whole_alt: str, width: int) -> tuple[int, str, str] | None:
+def _beside(here: str, whole_ref: str, alt: str, ref: str) -> tuple[int, str, str, dict[str, str]] | None:
     """A deletion or insertion whose first letter the target assembly reads differently, and nothing else.
 
     Two assemblies are two individuals, and the newer one may carry another change on the very letter a deletion is
     written from: the newest cat reads G where the older reads T beside FGF5's deleted A, because that cat carries the
-    neighbouring long-hair change. Carried letter by letter the row would say GA>G, a cat nobody described; the
-    paper's cat has the older letter and the deletion together, which against the newer letters is GA>T. So the
-    change is written as the paper's whole stretch against the target's, cut down to the letters that differ.
-    Returns the offset into `here`, the reference and the alternative; None where more than that one letter differs."""
+    neighbouring long-hair change. **The letters an animal carries there are the same on both assemblies; only which
+    of them is called the reference moves.** So no genotype is respelled: the reference becomes what the target
+    reads (GA), and the older reference (TA) joins the alternatives beside the change (T). The first shape of this
+    renamed the older reference to the newer one, which gave an ordinary cat's text to a cat with two copies of the
+    neighbouring change; the reviewer caught it on six real cats before any release.
+    Returns the offset into `here`, the reference, the alternatives and the letters a cell may hold; None where
+    more than that one letter differs."""
     differs = [i for i, (x, y) in enumerate(zip(here, whole_ref)) if x != y]
-    if len(here) != len(whole_ref) or differs != [FLANK] or width < 1:
+    if len(here) != len(whole_ref) or differs != [FLANK]:
         return None
-    ref, alt, at = here, whole_alt, 0
-    while len(ref) > 1 and len(alt) > 1 and ref[-1] == alt[-1]:
-        ref, alt = ref[:-1], alt[:-1]
-    while len(ref) > 1 and len(alt) > 1 and ref[0] == alt[0]:
-        ref, alt, at = ref[1:], alt[1:], at + 1
-    return (at, ref, alt) if ref[0] != alt[0] else None
+    reads = here[FLANK:FLANK + len(ref)]
+    return FLANK, reads, ",".join(sorted({alt, ref})), {x: x for x in (ref, alt, reads)}
 
 
 def recompute_positions(v_header: list[str], v_lines: list[list[str]], s_header: list[str],
@@ -904,9 +903,9 @@ def recompute_positions(v_header: list[str], v_lines: list[list[str]], s_header:
         out.counts[f"of those, re-expressed because {build} carries the other allele"] = traded
     if turned:
         out.counts["of those, letters rewritten from the whole stretch around the change"] = len(turned)
-    beside = sum(1 for k, t in turned.items() if len(t[2]) > 1 and len(t[3]) >= 1 and t[2][0] != t[3][0])
+    beside = sum(1 for t in turned.values() if "," in t[3])
     if beside:
-        out.counts[f"of those, written with the letter beside the change that {build} reads differently"] = beside
+        out.counts[f"of those, given a new reference because {build} reads another letter beside the change"] = beside
     return []
 
 
