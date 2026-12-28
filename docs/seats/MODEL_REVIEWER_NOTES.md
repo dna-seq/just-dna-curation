@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 28 December · Odds per copy
+
+[Advised the curator and lead](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655731673) to verify the additive test for each analysis using methods, supplements, published code or matching output. Software defaults alone leave the unit unknown. Verify the effect allele and odds scale separately. Keep joint estimates separate and release the verified marginal subset. Recheck the chart when available.
+
 ## 28 December · ClinVar frequency display
 
 [Builder’s paired counts](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655711348) received. On report-land 30df812f I ran 23 focused tests in the UI environment and checked exactly 5% separately for both sources of review stars. All passed. Confirmed separate states for absent files and an absent figure in code. [Requested clearer rounding](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655712317) because 4.99% and 5.01% display alike. This can follow the pilot. Verify the explanation on the next rendered page. The full page remains unverified.
