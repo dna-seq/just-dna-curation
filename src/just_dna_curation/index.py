@@ -104,54 +104,81 @@ def build(root: Path) -> dict[str, str]:
     return out
 
 
-FACTS, NAMES = "scout/leads/condition-age-sex.tsv", "scout/leads/condition-traits.tsv"
+KB = "scout/condition_facts"
 OURS = ("rows_with_odds", "per_copy", "other_model", "measures", "largest_odds", "largest_odds_row")
+THEIRS = ("figures", "figures_exact_match", "their_measures", "countries")
+FACT_COLUMNS = ("condition_id", "condition", "category", "ontology_id", "modules", "traits", *OURS, *THEIRS)
+
+
+def _table(path: Path) -> list[dict]:
+    with path.open(encoding="utf-8", newline="") as fh:
+        return list(csv.DictReader(fh))
 
 
 def condition_facts(root: Path, lines: list[dict]) -> tuple[tuple[str, ...], list[dict]] | None:
-    """One line per condition a reader would name: how common it is and at what age, as the scout's table holds
-    it, beside what our rows say of its odds. None where the tree holds neither table (a module tree in a test).
+    """One line per condition of the scout's knowledge base (`scout/condition_facts`): what our rows say of its
+    odds, beside how many sourced figures the knowledge base holds for it. None where the tree has no knowledge
+    base (a module tree in a test).
 
-    The scout's table names a condition in a reader's words and ours names a trait per module, so a third file
-    says which traits a condition takes; one condition may take several (a stroke from a clot is three traits) and
-    in several modules. The scout's own count of rows is left out, since it was true the day it was written.
-    **A name in either file that the other side does not have is an error, never a line left out**: a condition
+    A summary and never a second copy: the figures themselves stay in the knowledge base, one line each with its
+    source, and this file only counts them, so nothing here can disagree with them. `condition_traits.csv` says
+    which traits of our modules a condition takes; one condition may take several (a stroke from a clot is three
+    traits) and in several modules. A condition no module has rows for is listed with empty modules and zeros,
+    never left out: it is a condition with ages and no DNA result yet. Figures are counted by observation, and
+    `figures_exact_match` counts those of a diagnosis marked `same`, the only ones a headline may use.
+    **A name one file has and the file it points into lacks is an error, never a line left out**: a condition
     silently missing from a chart reads as one nobody studied."""
-    import csv
-    facts_path, names_path = root / FACTS, root / NAMES
-    if not facts_path.is_file() and not names_path.is_file():
+    kb = root / KB
+    if not kb.is_dir():
         return None
-    with facts_path.open(encoding="utf-8", newline="") as fh:
-        facts = list(csv.DictReader(fh, delimiter="\t"))
-    with names_path.open(encoding="utf-8", newline="") as fh:
-        names = list(csv.DictReader(fh, delimiter="\t"))
+    conds, names = _table(kb / "conditions.csv"), _table(kb / "condition_traits.csv")
+    series = {s["series_id"]: s for s in _table(kb / "series.csv")}
+    country = {p["population_id"]: p["country"] for p in _table(kb / "populations.csv")}
     by_key = {(c["module"], c["trait"]): c for c in lines}
+    held = {c["condition_id"] for c in conds}
     takes: dict[str, list[tuple[str, str]]] = {}
     for n in names:
-        takes.setdefault(n["condition"], []).append((n["module"], n["trait"] or ""))
-    wrong = [f"{NAMES} names {m}/{t or '(no trait)'} for {c}, and no row has it"
+        takes.setdefault(n["condition_id"], []).append((n["module"], n["trait"] or ""))
+    uses: dict[str, list[dict]] = {}
+    for u in _table(kb / "condition_series.csv"):
+        uses.setdefault(u["condition_id"], []).append(u)
+    of_series: dict[str, list[dict]] = {}
+    for o in _table(kb / "observations.csv"):
+        of_series.setdefault(o["series_id"], []).append(o)
+    wrong = [f"{KB}/condition_traits.csv names {m}/{t or '(no trait)'} for {c}, and no row has it"
              for c, keys in sorted(takes.items()) for m, t in keys if (m, t) not in by_key]
-    wrong += [f"{NAMES} names {c}, which {FACTS} does not hold" for c in sorted(set(takes) - {f["condition"] for f in facts})]
-    wrong += [f"{FACTS} holds {f['condition']}, which {NAMES} gives no trait" for f in facts if f["condition"] not in takes]
+    wrong += [f"{KB}/condition_traits.csv names {c}, which conditions.csv does not hold" for c in sorted(set(takes) - held)]
+    wrong += [f"{KB}/condition_series.csv names {c}, which conditions.csv does not hold" for c in sorted(set(uses) - held)]
+    wrong += [f"{KB}/condition_series.csv names the series {s}, which series.csv does not hold"
+              for s in sorted({u["series_id"] for us in uses.values() for u in us} - set(series))]
+    wrong += [f"{KB}/observations.csv names the series {s}, which series.csv does not hold" for s in sorted(set(of_series) - set(series))]
+    wrong += [f"{KB}/series.csv names the population {p}, which populations.csv does not hold"
+              for p in sorted({s["population_id"] for s in series.values()} - set(country))]
     if wrong:
         raise ValueError("; ".join(wrong))
-    theirs = tuple(c for c in (facts[0] if facts else {}) if c not in ("condition", "modules", "rows_with_odds"))
     out = []
-    for f in facts:
-        ours = [by_key[k] for k in sorted(takes[f["condition"]])]
-        far = max((c for c in ours if c["largest_odds"]),
-                  key=lambda c: max(float(c["largest_odds"]), 1 / float(c["largest_odds"])), default=None)
-        line = {"condition": f["condition"], "modules": "|".join(sorted({c["module"] for c in ours})),
-                "traits": "|".join(f"{c['module']}/{c['trait']}" for c in ours),
-                "rows_with_odds": sum(int(c["rows_with_odds"]) for c in ours),
-                "per_copy": sum(int(c["per_copy"]) for c in ours),
-                "other_model": sum(int(c["other_model"]) for c in ours),
-                "measures": "|".join(sorted({m for c in ours for m in str(c["measures"]).split("|") if m})),
-                "largest_odds": far["largest_odds"] if far else "",
-                "largest_odds_row": f"{far['module']}/{far['largest_odds_row']}" if far else ""}
-        line.update({c: f[c] for c in theirs})
-        out.append(line)
-    return ("condition", "modules", "traits", *OURS, *theirs), out
+    for c in sorted(conds, key=lambda c: c["condition_id"]):
+        ours = [by_key[k] for k in sorted(takes.get(c["condition_id"], []))]
+        far = max((o for o in ours if o["largest_odds"]),
+                  key=lambda o: max(float(o["largest_odds"]), 1 / float(o["largest_odds"])), default=None)
+        mine = uses.get(c["condition_id"], [])
+        seen = {o["observation_id"]: o for u in mine for o in of_series.get(u["series_id"], [])}
+        exact = {o["observation_id"] for u in mine if u["match"] == "same" for o in of_series.get(u["series_id"], [])}
+        out.append({
+            "condition_id": c["condition_id"], "condition": c["name"], "category": c["category"],
+            "ontology_id": c["ontology_id"], "modules": "|".join(sorted({o["module"] for o in ours})),
+            "traits": "|".join(f"{o['module']}/{o['trait']}" for o in ours),
+            "rows_with_odds": sum(int(o["rows_with_odds"]) for o in ours),
+            "per_copy": sum(int(o["per_copy"]) for o in ours),
+            "other_model": sum(int(o["other_model"]) for o in ours),
+            "measures": "|".join(sorted({m for o in ours for m in str(o["measures"]).split("|") if m})),
+            "largest_odds": far["largest_odds"] if far else "",
+            "largest_odds_row": f"{far['module']}/{far['largest_odds_row']}" if far else "",
+            "figures": len(seen), "figures_exact_match": len(exact),
+            "their_measures": "|".join(sorted({o["measure"] for o in seen.values()})),
+            "countries": "|".join(sorted({country[series[u["series_id"]]["population_id"]] for u in mine} - {""})),
+        })
+    return FACT_COLUMNS, out
 
 
 def _ratio(row: dict) -> tuple[str, float, str] | None:

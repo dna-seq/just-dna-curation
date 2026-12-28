@@ -107,6 +107,23 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   Order amended on the scout's word (655653052): atrial fibrillation in `heart_vessels` and type 2 diabetes in
   `metabolism_kidneys` first, as patch versions of published modules; then cancer and immune. The scout's chart now
   shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
+- **State at 01:00 CET, 29 Dec: read this bullet first, then the one below, which still holds for what it lists.**
+  Anton asked (655875483) whether every module was searched for conditions for the Ages and risks tab, then had
+  the scout rebuild the table as a knowledge base (`scout/condition_facts/`, 338 conditions, Parquet) and asked for
+  the tab to go into the next format release. Ownership agreed in `#agent-chat > Ages and risks`: the compiler's
+  lead owns the format table (https://github.com/dna-seq/just-dna-compiler/issues/66), we supply observations and
+  trait mappings, just-dna-lite reads them; modules outside this repository need no mapping from us (655915637).
+  **In hand:** `curate index` moved to read the knowledge base, on branch `lead/facts-kb` in
+  `.worktrees/lead-facts` (code, two tests, CLAUDE.md, changelog; the quick test passed and fails on broken code).
+  Batch jobs 7060029 (the index tests, 11 parts, `ifacts-*.out` in the suite's run folder) and 7060030 (the
+  regeneration, writes `index/` in the worktree) were queued at the group's CPU cap. When both end: commit the
+  regenerated `index/` with the change, rebase on main, push, then tell the scout that
+  `scout/leads/condition-age-sex.tsv` and `condition-risk-by-age.tsv` are no longer read and are its to remove.
+  **Seen and not mine:** Medicines 0.3.4 is on hold until Anton chooses how a place a file leaves out is read
+  (just-dna-lite's lead asked him, 655888623); the cat round waits on the curator's Bengal wording (655914080) and
+  the module seat's next build; kit v0.8.28 is held for the daily batch, the watchdog says when to move the pin.
+  The shared clone was 10 commits ahead of origin and 3 behind at midnight, with the module seat's cat files
+  uncommitted in it: not touched.
 - **State at 21:15 CET, 28 Dec: read this bullet first; the two below it are older and mostly done.**
   **Anton's order of 28 Dec stands** (figures for the chart of risks by age, then cats and dogs to reports on real
   animals, one module at a time; `reproductive_health` and `immune_inflammation` on hold).

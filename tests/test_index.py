@@ -159,46 +159,70 @@ def test_a_kept_row_that_names_no_trait_still_counts_under_its_module(tree: Path
     assert any(not line["trait"] for line in lines), "no row without a trait: unread"
 
 
-def scout_tables(root: Path) -> None:
-    (root / "scout" / "leads").mkdir(parents=True)
-    for name in (index.FACTS, index.NAMES):
-        shutil.copy(REPO / name, root / name)
+def knowledge_base(root: Path) -> Path:
+    shutil.copytree(REPO / index.KB, root / index.KB)
+    return root / index.KB
 
 
-def test_every_condition_of_the_scouts_table_is_one_line_with_our_counts_summed(tmp_path: Path) -> None:
-    scout_tables(tmp_path)
+def kb_table(name: str, root: Path = REPO) -> list[dict]:
+    with (root / index.KB / name).open(encoding="utf-8", newline="") as fh:
+        return list(csv.DictReader(fh))
+
+
+def test_every_condition_of_the_knowledge_base_is_one_line_with_our_counts_and_its_figures(tmp_path: Path) -> None:
+    knowledge_base(tmp_path)
     lines = index.conditions(REPO)
     by_key = {(c["module"], c["trait"]): c for c in lines}
     header, facts = index.condition_facts(tmp_path, lines)
-    with (REPO / index.FACTS).open(encoding="utf-8", newline="") as fh:
-        theirs = list(csv.DictReader(fh, delimiter="\t"))
-    assert [f["condition"] for f in facts] == [t["condition"] for t in theirs] and len({f["condition"] for f in facts}) == len(facts)
+    theirs = kb_table("conditions.csv")
+    assert sorted(f["condition_id"] for f in facts) == sorted(t["condition_id"] for t in theirs)
+    assert [f["condition_id"] for f in facts] == sorted(f["condition_id"] for f in facts)
+    assert all(set(f) == set(header) for f in facts)
+    linked = {n["condition_id"] for n in kb_table("condition_traits.csv")}
+    assert {f["condition_id"] for f in facts if f["traits"]} == linked and linked != {f["condition_id"] for f in facts}
     assert any("|" in f["traits"] for f in facts), "no condition of several traits: the sum is unread"
-    for f, t in zip(facts, theirs):
-        ours = [by_key[tuple(k.split("/", 1))] for k in f["traits"].split("|")]
+    for f in facts:
+        ours = [by_key[tuple(k.split("/", 1))] for k in f["traits"].split("|")] if f["traits"] else []
         assert f["rows_with_odds"] == sum(int(c["rows_with_odds"]) for c in ours) == f["per_copy"] + f["other_model"]
         sizes = [float(c["largest_odds"]) for c in ours if c["largest_odds"]]
         assert (f["largest_odds"] == "") == (not sizes)
         if sizes:
             got = float(f["largest_odds"])
             assert max(got, 1 / got) == max(max(s, 1 / s) for s in sizes)
-        assert all(f[c] == t[c] for c in header if c in t and c not in ("modules", "rows_with_odds"))
+    # the figures, counted another way: observations joined to the conditions that use their series
+    of_series: dict[str, set[str]] = {}
+    for o in kb_table("observations.csv"):
+        of_series.setdefault(o["series_id"], set()).add(o["observation_id"])
+    counted: dict[str, set[str]] = {}
+    exact: dict[str, set[str]] = {}
+    for u in kb_table("condition_series.csv"):
+        counted.setdefault(u["condition_id"], set()).update(of_series.get(u["series_id"], set()))
+        if u["match"] == "same":
+            exact.setdefault(u["condition_id"], set()).update(of_series.get(u["series_id"], set()))
+    assert {f["condition_id"]: f["figures"] for f in facts} == {t["condition_id"]: len(counted.get(t["condition_id"], ())) for t in theirs}
+    assert {f["condition_id"]: f["figures_exact_match"] for f in facts} == {t["condition_id"]: len(exact.get(t["condition_id"], ())) for t in theirs}
+    assert any(0 < f["figures_exact_match"] < f["figures"] for f in facts), "no condition with a looser match: the split is unread"
+    assert all(f["figures_exact_match"] <= f["figures"] for f in facts)
 
 
-def test_a_name_one_table_has_and_the_other_lacks_is_an_error_and_never_a_line_left_out(tmp_path: Path) -> None:
-    assert index.condition_facts(tmp_path, []) is None                      # a tree with neither table
-    scout_tables(tmp_path)
-    with (tmp_path / index.NAMES).open(encoding="utf-8", newline="") as fh:
-        names = list(csv.DictReader(fh, delimiter="\t"))
+def test_a_name_one_file_has_and_the_file_it_points_into_lacks_is_an_error_never_a_line_left_out(tmp_path: Path) -> None:
+    assert index.condition_facts(tmp_path, []) is None                      # a tree with no knowledge base
+    kb = knowledge_base(tmp_path)
+    names = kb_table("condition_traits.csv")
     lines = [{"module": n["module"], "trait": n["trait"] or "", "rows_with_odds": 1, "per_copy": 1, "other_model": 0,
               "measures": "OR", "largest_odds": "1.5", "largest_odds_row": "rs1"} for n in names]
-    assert len(index.condition_facts(tmp_path, lines)[1]) == len({n["condition"] for n in names})
+    assert len(index.condition_facts(tmp_path, lines)[1]) == len(kb_table("conditions.csv"))
     with pytest.raises(ValueError, match="no row has it"):
         index.condition_facts(tmp_path, lines[1:])
-    text = (tmp_path / index.NAMES).read_text(encoding="utf-8").splitlines(keepends=True)
-    (tmp_path / index.NAMES).write_text("".join(text[:-1]), encoding="utf-8")   # the last condition loses its trait
-    with pytest.raises(ValueError, match="gives no trait"):
-        index.condition_facts(tmp_path, lines)
-    (tmp_path / index.NAMES).write_text("".join(text) + "A condition nobody tabled\tcoronary\t\n", encoding="utf-8")
-    with pytest.raises(ValueError, match="does not hold"):
-        index.condition_facts(tmp_path, lines)
+    for name, line, said in (
+        ("condition_traits.csv", "a_condition_nobody_tabled,coronary,,\n", "condition_traits.csv names a_condition_nobody_tabled"),
+        ("condition_series.csv", "a_condition_nobody_tabled,kuan2019:abdominal_hernia,same,\n", "condition_series.csv names a_condition_nobody_tabled"),
+        ("condition_series.csv", "acne,a_series_nobody_holds,same,\n", "names the series a_series_nobody_holds"),
+    ):
+        text = (kb / name).read_text(encoding="utf-8")
+        (kb / name).write_text(text + line, encoding="utf-8")
+        with pytest.raises(ValueError, match=said):
+            index.condition_facts(tmp_path, lines)
+        (kb / name).write_text(text, encoding="utf-8")
+
+

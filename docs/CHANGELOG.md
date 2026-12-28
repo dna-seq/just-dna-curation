@@ -1,3 +1,15 @@
+## 2026-12-29
+
+- **The joint index reads the scout's knowledge base of conditions, and the two older tables are no longer read.**
+  `index/condition_facts.csv` now has one line for each of the knowledge base's conditions, where it had one for each
+  of 44. A line gives our odds counts for the condition and how many sourced figures the knowledge base holds for it,
+  and how many of those come from a diagnosis that matches exactly. It no longer copies the figures into columns named
+  after a country: a program that draws ages or frequencies reads `scout/condition_facts/`, where each figure is a line
+  with its source. A condition with no rows of ours is listed with zeros. The index stops on a trait no row has, and on
+  a condition, a series or a population that one file names and the file it points into lacks. The map from conditions
+  to traits is the knowledge base's `condition_traits.csv`; `scout/leads/condition-traits.tsv` held the same 47 lines
+  and is removed.
+
 ## 2026-12-28
 
 - **Cat traits gains six inherited illnesses and one harmless test result, in eight new rows.** The recessive ones are
