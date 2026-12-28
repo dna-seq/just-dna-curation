@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 28 December · Condition information beside odds
+
+[Anton clarified the display](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655639550). [Asked the report team for a rendered example](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655639770). Awaiting acknowledgement.
+Check after scrolling and expanding at desktop and 390 px. Prevalence and age and sex context must stay with the right condition, including mixed rows. Check the source link and any missing estimate.
+I missed the existing pooled Dupuytren figures in the Bones README. Use them for the broader population and keep individual study estimates separate.
+
 ## 28 December · Pilot reviews and prevalence
 
 [Cat source review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655638937) at [seven rows](https://github.com/dna-seq/just-dna-curation/commit/702e17bc4). Recheck Ragdoll survival wording, monitoring advice, breed labels and missing calls on the six-cat page.
