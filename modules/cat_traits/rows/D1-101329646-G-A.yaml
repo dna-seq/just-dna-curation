@@ -6,8 +6,8 @@ verdict_reason: >-
   The heart-muscle change found in Ragdolls by Meurs 2007, R820W (pmid-17521870#q1). Tier A: one study with the
   genotype counts given, Borgeat 2014, owners' answers about 236 genotyped Ragdolls, 156 with no copy, 68 with one and
   12 with two (pmid-24906243#q1). Cats with two copies lived a median 5.65 years against more than 15 for the others
-  and were more likely to die of heart disease (pmid-24906243#q2, #q3); one copy showed no shortening there. Not tier
-  S: Meurs 2007 is held as its abstract only, with no count of cats. Not tier F: no function was measured. Both papers
+  and were more likely to die of heart disease (pmid-24906243#q2, #q3). The study did not show shorter
+  survival with one copy; its median for one copy, like that for none, is given only as a lower bound. Not tier S: Meurs 2007 is held as its abstract only, with no count of cats. Not tier F: no function was measured. Both papers
   are held as abstracts, so survival comes from questionnaires and not from heart examinations. The position: the
   2022 survey's S2 Table places it at D1:101329646 on FelCat9 and prints the gene's letters, C to T
   (pmid-35709088#q4); the gene runs on the reverse strand, so on the genome it is G to A. The curator translated
@@ -34,23 +34,23 @@ flags:
 genotypes:
 - genotype: A/A
   state: risk
-  phenotype: 'Thickened heart muscle: two copies'
+  phenotype: 'Ragdoll change R820W: two copies'
   conclusion: >-
     Your cat carries two copies of the A version in the gene MYBPC3, the change found in Ragdolls that thickens the
     heart muscle. In a survey of 236 Ragdolls, the 12 cats with two copies lived a median of 5.65 years, against more
-    than 15 years for the others, and were more likely to die of heart disease. Tell your vet: a heart ultrasound by a
-    vet who specialises in hearts finds the disease before signs show, and treatment can then start early.
+    than 15 years for the others, and were more likely to die of heart disease. Ask your vet whether a heart
+    ultrasound and follow-up checks are appropriate.
 - genotype: A/G
   state: neutral
-  phenotype: 'Thickened heart muscle: one copy'
+  phenotype: 'Ragdoll change R820W: one copy'
   conclusion: >-
     Your cat carries one copy of the A version in the gene MYBPC3, the change found in Ragdolls that thickens the
-    heart muscle. In a survey of 236 Ragdolls, the 68 cats with one copy lived as long as cats with none. That survey
+    heart muscle. A survey of 236 Ragdolls did not show shorter survival in the 68 cats with one copy. That survey
     asked owners rather than examining hearts, so a heart check by your vet as the cat ages is still reasonable. A cat
     with one copy passes it to about half of its kittens.
 - genotype: G/G
   state: neutral
-  phenotype: 'Thickened heart muscle: no copies'
+  phenotype: 'Ragdoll change R820W: no copies'
   conclusion: >-
     Your cat carries two copies of the G version in the gene MYBPC3, the ordinary pair, and none of the change found
     in Ragdolls. The disease has other causes too, so this result does not rule it out.

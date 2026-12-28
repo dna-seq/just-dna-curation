@@ -37,7 +37,7 @@ flags:
 genotypes:
 - genotype: G/G
   state: risk
-  phenotype: 'Thickened heart muscle: two copies'
+  phenotype: 'Maine Coon change A31P: two copies'
   conclusion: >-
     Your cat carries two copies of the G version in the gene MYBPC3, the change found in Maine Coons that thickens the
     heart muscle. In a study of 332 Maine Coons, cats with two copies had 21.6 times the odds of the disease of cats
@@ -46,7 +46,7 @@ genotypes:
     heart ultrasound by a vet who specialises in hearts, repeated as the cat ages, is how it is found and followed.
 - genotype: C/G
   state: neutral
-  phenotype: 'Thickened heart muscle: one copy'
+  phenotype: 'Maine Coon change A31P: one copy'
   conclusion: >-
     Your cat carries one copy of the G version in the gene MYBPC3, the change found in Maine Coons that thickens the
     heart muscle. In a study of 332 mostly young Maine Coons, one copy did not clearly raise the chance of the
@@ -55,7 +55,7 @@ genotypes:
     and a cat with one copy passes it to about half of its kittens.
 - genotype: C/C
   state: neutral
-  phenotype: 'Thickened heart muscle: no copies'
+  phenotype: 'Maine Coon change A31P: no copies'
   conclusion: >-
     Your cat carries two copies of the C version in the gene MYBPC3, the ordinary pair, and none of the change found
     in Maine Coons. This does not rule the disease out: in the study of 332 Maine Coons, 10 of the 21 cats with
