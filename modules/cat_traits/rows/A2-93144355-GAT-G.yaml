@@ -30,7 +30,7 @@ flags:
 genotypes:
 - genotype: G/G
   state: risk
-  phenotype: 'Parasite medicine poisoning: two copies'
+  phenotype: 'ABCB1 deletion: two copies'
   conclusion: >-
     Your cat carries two copies of a deletion in the gene ABCB1, which leaves it without the pump that keeps certain
     medicines out of the brain. Cats with two copies have been poisoned by flea, worm and heartworm medicines used at
@@ -40,7 +40,7 @@ genotypes:
     keep it in your cat's records. Nerve signs after a parasite treatment need a vet at once.
 - genotype: G/GAT
   state: neutral
-  phenotype: 'Parasite medicine poisoning: one copy'
+  phenotype: 'ABCB1 deletion: one copy'
   conclusion: >-
     Your cat carries one copy of a deletion in the gene ABCB1, the change that leaves cats with two copies without the
     pump that keeps certain medicines out of the brain. The poisoned cats in the studies carried two copies, and
@@ -48,7 +48,7 @@ genotypes:
     Mention it to your vet before parasite treatment.
 - genotype: GAT/GAT
   state: neutral
-  phenotype: 'Parasite medicine poisoning: no copies'
+  phenotype: 'ABCB1 deletion: no copies'
   conclusion: >-
     Your cat carries none of the deletion in the gene ABCB1. This is not a guarantee of safety: six of 14 cats
     poisoned by eprinomectin products in one study carried no copy, and other medicines given at the same time can

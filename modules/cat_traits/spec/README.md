@@ -25,7 +25,7 @@ Curated in just-dna-curation from `modules/cat_traits/`: what the module reports
   changes in the gene MYBPC3, one found in Maine Coons and one in Ragdolls. Two copies carry the clear risk. In 332 Maine
   Coons, half of the 18 cats with two copies already had the disease, though most were young. What one copy does in an
   older cat is not well measured. The disease has other causes too, so a cat with neither change can still have it.
-- **Poisoning by some parasite medicines: the pump that keeps certain medicines out of the brain is missing:** a pump in
+- **Poisoning by some parasite medicines: with two copies of a deletion in the gene ABCB1, the pump that keeps certain medicines out of the brain is missing:** a pump in
   the walls of the brain's blood vessels keeps many medicines out. A cat with two copies of a deletion in the gene ABCB1
   does not build it. Such cats have been poisoned by flea, worm and heartworm medicines used at the dose on the label,
   most of all spot-on products that contain eprinomectin. A cat without the deletion is not guaranteed safe.
@@ -47,12 +47,13 @@ divide up.
 |---|---|---|---|
 | Kidney cysts: fluid-filled sacs that grow in both kidneys with age and can lead to kidney failure | not applicable | not applicable | One copy of one change causes the disease; cysts have other causes too |
 | Thickened heart muscle: the heart's wall grows thick and stiff, which can cause heart failure or sudden death | not applicable | not applicable | Each change acts by itself; other causes of the disease exist and nobody has measured how much they add |
-| Poisoning by some parasite medicines: the pump that keeps certain medicines out of the brain is missing | not applicable | not applicable | One change decides whether the pump is built |
+| Poisoning by some parasite medicines: with two copies of a deletion in the gene ABCB1, the pump that keeps certain medicines out of the brain is missing | not applicable | not applicable | One change decides whether the pump is built |
 | Bleeding after injury or surgery, from too little of the clotting protein factor XI | not applicable | not applicable | One change lowers the clotting protein when a cat carries it twice |
 | Bladder stones made of cystine, from a building block of protein the kidney fails to take back | not applicable | not applicable | One change causes the leak when a cat carries it twice |
 | Curly coat: the soft, wavy coat of the Cornish Rex | not applicable | not applicable | One change curls the coat by itself when a cat carries it twice |
 | Long hair: a long coat, which a cat has when both its copies of the gene FGF5 are broken | not applicable | not applicable | Two broken copies of one gene make the coat long; how long it grows differs by breed, and nobody has measured what adds to that |
 | Anaemia from pyruvate kinase deficiency: red blood cells short of energy break down early, in bouts that can be mild or severe | not applicable | not applicable | One change breaks the enzyme when a cat carries it twice; how ill the cat becomes varies, and nobody has measured why |
+| Late blindness: the light-sensing layer at the back of the eye slowly dies, and sight fades by middle age | not applicable | not applicable | One change kills the retina slowly when a cat carries it twice; other changes and illnesses also harm it |
 
 ## What this module cannot tell you
 

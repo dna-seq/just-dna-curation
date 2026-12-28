@@ -17,6 +17,7 @@ traits:
   curly_coat: null             # the Cornish Rex curl
   long_hair: null              # a long coat, from two broken copies of FGF5
   pk_anaemia: null             # red cells that break down early, from too little pyruvate kinase
+  retina_loss: null            # the retina slowly dying, ending in blindness (progressive retinal atrophy)
 
 tiers:
   - name: F
@@ -58,7 +59,7 @@ groups:
       21306647) and Borgeat 2014 (PMID 24906243), and the positions from Anderson 2022 (PMID 35709088)
   medicine_poisoning_lead:
     method: expert-curated
-    category: "Poisoning by some parasite medicines: the pump that keeps certain medicines out of the brain is missing"
+    category: "Poisoning by some parasite medicines: with two copies of a deletion in the gene ABCB1, the pump that keeps certain medicines out of the brain is missing"
     source: >-
       Mealey 2015 (PMID 25660379), Mealey 2021 (PMID 34125616) and Mealey 2024 (PMID 38366723), with the position
       from Anderson 2022 (PMID 35709088)
@@ -87,6 +88,12 @@ groups:
     source: >-
       Grahn 2012 (PMID 23110753), with the counted cats of Barrs 2009 (PMID 19178476) and Kohn 2008 (PMID 18077199), and
       the position from Anderson 2022 (PMID 35709088)
+  retina_loss_lead:
+    method: expert-curated
+    category: "Late blindness: the light-sensing layer at the back of the eye slowly dies, and sight fades by middle age"
+    source: >-
+      Menotti-Raymond 2007 (PMID 17507457) and Menotti-Raymond 2010 (PMID 19747862), with the position from Anderson
+      2022 (PMID 35709088)
 directions: [higher, lower, unknown]
 
 orientation: >-
@@ -96,7 +103,7 @@ orientation: >-
 weight_scales:
   none:
     compute: none
-    groups: [kidney_cysts_lead, heart_muscle_lead, medicine_poisoning_lead, slow_clotting_lead, cystine_stones_lead, curly_coat_lead, long_hair_lead, pk_anaemia_lead]
+    groups: [kidney_cysts_lead, heart_muscle_lead, medicine_poisoning_lead, slow_clotting_lead, cystine_stones_lead, curly_coat_lead, long_hair_lead, pk_anaemia_lead, retina_loss_lead]
 
 significance:
   # Not the human bars: these papers test one change in tens or hundreds of cats. A row carries a label only where its
@@ -141,3 +148,6 @@ heritability_unknown:
     Not applicable. This is a single change that a cat carries none, one or two copies of, so there is no share of the
     differences between cats to divide up; how ill a cat with two copies becomes varies a great deal, and no study has
     measured what adds to it
+  retina_loss_lead: >-
+    Not applicable. This is a single change that a cat carries none, one or two copies of, so there is no share of the
+    differences between cats to divide up; other changes and illnesses also harm the retina

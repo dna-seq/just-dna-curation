@@ -63,6 +63,7 @@ flags:
   - eur_only_evidence
   - single_study
   - strand_unconfirmed
+  - study_estimate_only   # the report shows the study's odds per copy once per place, and no bar, colour or ranking per person (the reviewer, the prostate pilot)
 
 heritability:
   - trait: "Prostate cancer"

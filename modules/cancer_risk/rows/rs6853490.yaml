@@ -20,6 +20,8 @@ tier:
   cites:
   - pmid-37945903#q31
   - pmid-37945903#q32
+flags:
+- token: study_estimate_only
 effect:
   effect_allele: G
   effect_size: 1.080
