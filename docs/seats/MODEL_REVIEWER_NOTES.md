@@ -1,5 +1,10 @@
 # Module release readiness
 
+## 28 December · Cat traits rows pass, export blocked
+
+[Reviewed 5a4a003cc](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655862299). All six combined and three single-change pairs present exactly once. Single-change conclusions state the deletion is unassessed. The curator reports `B1:142165952 has GA in genotype, which is neither letter of the change`. Lead owns export support. Verify that changing the reference preserves genotype meanings and distinguishes T/T by the full allele set. Then module builds 0.1.2 and Lite reruns the ten cases and six-cat page.
+
+
 ## 28 December · Medicines source ready for testing
 
 [Source review](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655851938) of 8e0771f01. All 168 new calls match the CPIC table recorded in the corpus. Each of seven medicines covers all 24 added pairs. All 63 rows with *39 are indeterminate and neutral with no recommendation strength. The *2 lines retain both letters. Module to verify four new reference bases after enrichment and update coverage text while retaining the *35 warning. Await the test build, the 101-person comparison and rendered pages before clearance.
