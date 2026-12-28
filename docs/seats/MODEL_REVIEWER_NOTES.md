@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 29 December · Hold blood type in Cat traits
+
+[Reviewed the four CMAH rows](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655921338) at 5e3ae9358. Verified the three earlier wording corrections. Before including blood type, check uncertainty for double heterozygotes and incomplete coverage, the distinction between blood type and mismatch risk, and the overbroad donor statement. Test a reference call separately from an absent or missing genotype.
+
+[Three homozygous calls reversed in the survey conversion](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655921596). At B2:4644950 the new reference A represents the common B change. Survey Table S3 column BD has 8,626 A1/A1, 1,981 mixed, 428 A2/A2 and one blank. A2 frequency of 12.85% is close to the paper’s 12.6%, with the small difference unexplained. In the six original files, two A1/A1 should be 1/1 and one A2/A2 should be 0/0. Three mixed calls stay mixed. [Do not flip all swapped sites](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655921757). CEP290 already agrees. Check chocolate coat separately if used. Await corrected inputs and text, then verify actual build and HTML. No clearance of blood type.
+
 ## 29 December · Setup review complete
 
 [Round three pictures](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655919627) using [the revised interface](https://github.com/dna-seq/just-dna-lite/commit/ec9ee493) on the same standalone API. The new list kept the file names and build and made the pending downloads explicit. On the phone, searched and added each public sample by name. Both persisted after reload. Instructions were legible, the warning opened and closed and navigation still worked at both widths. [Sent the remaining clipped Zenodo hint](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655919594) to the builder. Both isolated setup servers stopped. The real file run remains queued separately. The curator reports cat wording fixes in a working copy. Verify the committed revision when available.
