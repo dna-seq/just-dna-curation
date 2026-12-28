@@ -44,6 +44,9 @@ tiers:
 neutral_tiers: [A, B, C, D]
 
 groups:
+  # Holds no row: the first plan's group. Icick 2025 prints no effect allele or direction for any lead (note
+  # pmid-40322774), so the first release reads Zhou 2023's combined measure instead (REQUIREMENTS.md, item 2's
+  # amendment of 2026-12-28). Kept for a later diagnosed-only section, should a source with directions appear.
   alcohol_use_disorder_lead:
     method: gwas-lead
     category: "Alcohol use disorder: drinking that a doctor has diagnosed as harmful or as dependence"
