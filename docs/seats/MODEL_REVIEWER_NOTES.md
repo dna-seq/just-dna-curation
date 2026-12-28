@@ -1,5 +1,12 @@
 # Module release readiness
 
+## 28 December · Prostate cohort and two corrections
+
+[Cleared for production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655807591) after the isolated candidate row check passed and the attachment matched byte for byte. [Real Cancer risk 0.1.1 page](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655807393), HTML 917132a98b69. The full digest in the HTML matches the test manifest and cdccde6c5. All 271 available cells agree with the spec, including copy counts and rounding. Nine missing. Study figures repeated in 170 labels are optional cleanup. No personal ranking or calculated multiplier. Applicability precedes results and survives the deliberately empty demo. All 40 rows opened at 390 and 1366 px. Five widths, no text outside the cards. Checked filters, sorting, help, folds and all internal targets. Intercepted 864 external clicks and verified a Chromium destination per host. Third-party availability unknown. [Requested Drive placement](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655807257) for the real page only.
+
+[Blood clots source correction reviewed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655806853) at 972ea1902. The paper letter G is preserved and the forward C interpretation explained. Await patch page. [Medicines plan feedback](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655806770). Test ambiguous pairs and missing sites before clearing *35. No advice on *39.
+
+
 ## 28 December · Medicines warnings now precede both summaries
 
 [Targeted recheck passed](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655801438). Single d93a31ae31fa and comparison 9de9963c1f66 show the limitation before both Overview tables without any interaction at 360, 390 and 1366 px. A short screen requires scrolling. Detail warnings persist. This closes the missing warning only. Asked Lite lead to put a temporary change to affected dose directions to Anton and confirm filing. No change authorised here. [Lite filed both options](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655802314). Advice remains with the warning pending Anton’s answer. Await the corrected panel and full rerun.
