@@ -24,6 +24,7 @@ traits:
   stiff_muscles: null          # muscles slow to relax after they tighten (myotonia congenita)
   fold_joint_disease: null     # folded ears with diseased cartilage and bone (osteochondrodysplasia)
   long_clotting_test: null     # a long clotting time in the laboratory without bleeding (factor XII deficiency)
+  blood_type: null             # blood type A, B or AB (called A, B or C in some papers)
 
 tiers:
   - name: F
@@ -130,6 +131,12 @@ groups:
     source: >-
       Bender 2015 (PMID 24793828), Maruyama 2017 (PMID 28392508) and Maruyama 2019 (PMID 31022435), with a position from
       Anderson 2022 (PMID 35709088)
+  blood_type_lead:
+    method: expert-curated
+    category: "Blood type: A, B or the rare AB, which decides what blood a cat can be given and which cats can safely have kittens together"
+    source: >-
+      Kehl 2018 (PMID 30235335) and Gandolfi 2016 (PMID 27171395), with Omi 2016 (PMID 27755584), Kehl 2019 (PMID 30854707)
+      and Anderson 2022 (PMID 35709088)
 directions: [higher, lower, unknown]
 
 orientation: >-
@@ -141,7 +148,7 @@ weight_scales:
     compute: none
     groups: [kidney_cysts_lead, heart_muscle_lead, medicine_poisoning_lead, slow_clotting_lead, cystine_stones_lead, curly_coat_lead, long_hair_lead, pk_anaemia_lead, retina_loss_lead,
       early_blindness_lead, nerve_muscle_weakness_lead, low_potassium_weakness_lead, stiff_muscles_lead,
-      fold_joint_disease_lead, long_clotting_test_lead]
+      fold_joint_disease_lead, long_clotting_test_lead, blood_type_lead]
 
 significance:
   # Not the human bars: these papers test one change in tens or hundreds of cats. A row carries a label only where its
@@ -208,3 +215,7 @@ heritability_unknown:
   long_clotting_test_lead: >-
     Not applicable. Each of these is a single change that a cat carries none, one or two copies of, so there is no share of the
     differences between cats to divide up
+  blood_type_lead: >-
+    Not applicable. Each of these is a single change that a cat carries none, one or two copies of, and together they set the
+    blood type, so there is no share of the differences between cats to divide up; a few cats have type B or AB for reasons not
+    yet found

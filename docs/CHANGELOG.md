@@ -4,9 +4,13 @@
   weak muscles from kittenhood in Sphynx and Devon Rex cats (COLQ), attacks of weakness from low potassium in Burmese
   (WNK4), muscles that are slow to relax (CLCN1), and early blindness in Persians (AIPL1) and in Bengals (KIF3B). A
   cat needs two copies to be ill with these. The low-potassium weakness can be treated, and its text says so. The
-  Bengal row says that only two blind cats were tested for the change itself. The change that folds a Scottish Fold's
+  Bengal row says that only two of the 195 cats read carried two copies, both blind. The change that folds a Scottish Fold's
   ears also harms its joints, and there one copy is enough (TRPV4). Two changes in F12 make a clotting test come out
   long and harm no cat, which a vet should know before surgery. The rows are not in any published version yet.
+- **Cat traits gains blood type, in four rows of the gene CMAH.** Three changes give type B: the common one, one of Turkish
+  breeds and one of Ragdolls. A fourth gives the rare type AB. A type B cat can be made very ill by type A blood, and a type
+  B mother can lose kittens fathered by a type A male, so two copies are marked as a risk. The four results have to be read
+  together, because one copy each of two changes also gives type B or AB, and each text says so.
 - **Corrected the same day: where the newest assembly reads another letter beside a deletion, no genotype is
   renamed.** The first shape of that case (above, bcae15d27) rewrote the older reference `TA` as the newer `GA` in
   every genotype, so the text for an ordinary cat stood on `GA/GA`, which on the newest assembly is a cat with two

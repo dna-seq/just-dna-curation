@@ -40,7 +40,8 @@ genotypes:
     with one copy showed signs, and in another their X-rays were on average a little worse than those of straight-eared
     cats. Watch for a stiff walk, a stiff tail, less jumping or sore paws, and tell your vet, because pain can be
     treated. In short-legged cats this change can cause severe pain. Ears of another shape can hide it. Two cats with
-    this change should not have kittens together: about a quarter would carry two copies, which is severe.
+    this change should not have kittens together: when each parent has exactly one copy, about a quarter of the kittens
+    carry two, which is severe.
 - genotype: C/C
   state: neutral
   phenotype: 'Folded-ear joint disease: no copies'

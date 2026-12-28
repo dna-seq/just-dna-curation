@@ -1,0 +1,89 @@
+gene: CMAH
+group: blood_type_lead
+trait: blood_type
+verdict: added
+verdict_reason: >-
+  The common change behind blood type B in cats, CMAH c.268T>A, tyrosine 90 to asparagine. Tier S: of 110 type B cats
+  95 had two copies (pmid-30235335#q2) and none of 241 type A cats did (pmid-30235335#q3), and in an independent
+  Japanese set 24 of 34 type B cats had two (pmid-27755584#q1, #q2). Later blood tests agree with the four changes read
+  together, in 37 of 37 cats (pmid-30854707#q1) and in 218 of 220 (pmid-35709088#q37). Not tier F: nobody tested the
+  change in cells (pmid-30235335#q12). Type B is no illness. Two copies are marked risk because of what follows from
+  it, a reaction to type A blood (pmid-27171395#q6) and the loss of kittens (pmid-35709088#q39). One copy is neutral,
+  but beside one copy of another type B change it gives type B (pmid-30235335#q7), which the text says. The position is
+  the codon's, on NM_001244985.1, forward strand: codon 90 reads TAC and starts at B2:4938728. The newest assembly,
+  F.catus_Fca126_mat1.0, carries the A itself.
+tier:
+  value: S
+  cites:
+  - pmid-30235335#q2
+  - pmid-30235335#q3
+  - pmid-27755584#q1
+flags:
+- token: 'position_from_codon'
+  cites:
+  - pmid-30235335#q2
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Blood type B (common): two copies'
+  conclusion: >-
+    Your cat carries two copies of the A version in the gene CMAH, so it almost certainly has blood type B. In one
+    study 95 of 110 type B cats had this pair, and none of 241 type A cats did. A type B cat has strong antibodies
+    against type A blood, so a transfusion of type A blood can make it very ill. Tell your vet, who can confirm the
+    type with a quick blood test before any transfusion. If a type B female has kittens with a type A male, her
+    antibodies can destroy the kittens' blood soon after birth. A type B male is a safe match for her.
+- genotype: A/T
+  state: neutral
+  phenotype: 'Blood type B (common): one copy'
+  conclusion: >-
+    Your cat carries one copy of the A version in the gene CMAH. If the other blood type results here show no copies,
+    its blood type is most likely A, and about half its kittens inherit this copy. If one of them also shows one copy,
+    the type is B, or AB when it is the type AB result. A quick blood test at the vet settles it.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Blood type B (common): no copies'
+  conclusion: >-
+    Your cat carries two copies of the T version in the gene CMAH, the ordinary pair, and none of the common change
+    behind blood type B. Unless another blood type result here shows two copies, or two of them show one each, its type
+    is most likely A. A vet still tests the blood before a transfusion.
+studies:
+- note: pmid-30235335
+  quote: q2
+  role: anchor
+  trait: blood_type
+  population: >-
+    421 cats of 16 breeds and of no breed, sent to a laboratory in Germany, 146 of them of type B and 20 of type AB
+  study_design: case-control
+  statistical_test: >-
+    Finding each cat's blood type with three blood tests and comparing it with its DNA
+  curator: claude-opus-5-6
+- note: pmid-27755584
+  quote: q1
+  role: replication
+  trait: blood_type
+  population: >-
+    34 type B cats in Japan
+  study_design: case series
+  statistical_test: >-
+    Reading the whole gene in each cat and comparing it with a blood test on a card
+  curator: claude-opus-5-6
+- note: pmid-35709088
+  quote: q37
+  role: other
+  trait: blood_type
+  population: >-
+    220 cats with a blood test, of 11,036 cats tested by a commercial laboratory
+  study_design: cohort
+  statistical_test: >-
+    Comparing the blood test with the type the DNA gives
+  curator: claude-opus-5-6
+- note: pmid-30854707
+  quote: q1
+  role: other
+  trait: blood_type
+  population: >-
+    37 cats with a blood test, of 2,145 cats of 31 breeds tested for DNA
+  study_design: cohort
+  statistical_test: >-
+    Comparing the blood test with the type the DNA gives
+  curator: claude-opus-5-6

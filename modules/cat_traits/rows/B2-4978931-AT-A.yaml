@@ -1,0 +1,79 @@
+gene: CMAH
+group: blood_type_lead
+trait: blood_type
+verdict: added
+verdict_reason: >-
+  The Ragdoll's own change behind blood type B, a deleted letter in CMAH, c.1322delT, which stops the protein at codon
+  441. Tier A: in one study 12 type B Ragdolls had two copies, six sequenced and six tested later (pmid-30235335#q5,
+  #q4), and the same laboratory's later cats with a blood test all agreed with their DNA, with no count for this change
+  (pmid-30854707#q1). Both large surveys found it in Ragdolls and their mixes alone (pmid-35709088#q41;
+  pmid-30854707#q3); the first study's Table 4 also lists one Scottish Fold with one copy. Risk and neutral are marked
+  as on the common change's row (pmid-27171395#q6; pmid-35709088#q39). The position is the codon's, on NM_001244985.1,
+  forward strand: c.1322 is the middle letter of codon 441, TTG, in a run of three T's, so the leftmost spelling is
+  B2:4978931 AT to A.
+tier:
+  value: A
+  cites:
+  - pmid-30235335#q4
+  - pmid-30235335#q5
+flags:
+- token: 'position_from_codon'
+  cites:
+  - pmid-30235335#q5
+- token: 'breed_limited'
+  cites:
+  - pmid-35709088#q41
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Blood type B (Ragdoll): two copies'
+  conclusion: >-
+    Your cat carries two copies of a one-letter deletion in the gene CMAH, so it most likely has blood type B. All 12
+    Ragdolls with this pair in one study did. A type B cat has strong antibodies against type A blood, so a transfusion
+    of type A blood can make it very ill. Tell your vet, who can confirm the type with a quick blood test before any
+    transfusion. If a type B female has kittens with a type A male, her antibodies can destroy the kittens' blood soon
+    after birth. A type B male is a safe match for her.
+- genotype: A/AT
+  state: neutral
+  phenotype: 'Blood type B (Ragdoll): one copy'
+  conclusion: >-
+    Your cat carries one copy of a one-letter deletion in the gene CMAH, which is found almost only in Ragdolls. If the
+    other blood type results here show no copies, its blood type is most likely A. If one of them also shows one copy,
+    the type is B, or AB when it is the type AB result. A quick blood test at the vet settles it.
+- genotype: AT/AT
+  state: neutral
+  phenotype: 'Blood type B (Ragdoll): no copies'
+  conclusion: >-
+    Your cat has the ordinary pair here in the gene CMAH, and none of the deletion that gives some Ragdolls blood type
+    B. The other blood type results here say whether another change gives your cat type B or AB.
+studies:
+- note: pmid-30235335
+  quote: q5
+  role: anchor
+  trait: blood_type
+  population: >-
+    421 cats of 16 breeds and of no breed, sent to a laboratory in Germany, 146 of them of type B and 20 of type AB
+  study_design: case-control
+  statistical_test: >-
+    Finding each cat's blood type with three blood tests and comparing it with its DNA
+  curator: claude-opus-5-6
+- note: pmid-30854707
+  quote: q1
+  role: other
+  trait: blood_type
+  population: >-
+    37 cats with a blood test, of 2,145 cats of 31 breeds tested for DNA
+  study_design: cohort
+  statistical_test: >-
+    Comparing the blood test with the type the DNA gives
+  curator: claude-opus-5-6
+- note: pmid-35709088
+  quote: q41
+  role: other
+  trait: blood_type
+  population: >-
+    220 cats with a blood test, of 11,036 cats tested by a commercial laboratory
+  study_design: cohort
+  statistical_test: >-
+    Comparing the blood test with the type the DNA gives
+  curator: claude-opus-5-6

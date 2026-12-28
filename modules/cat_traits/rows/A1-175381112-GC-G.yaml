@@ -36,9 +36,10 @@ genotypes:
   state: neutral
   phenotype: 'Long clotting test, deletion: one copy'
   conclusion: >-
-    Your cat carries one copy of a one-letter deletion in the gene F12, which lowers clotting factor XII. Cats with
-    this deletion have so far always carried the other F12 change too, so read that result with this one. If a clotting
-    test before an operation comes out long, tell your vet about both.
+    Your cat carries one copy of a one-letter deletion in the gene F12, which lowers clotting factor XII. It is not
+    known to harm a cat. If this report also shows a result for the other F12 change, read the two together, because
+    cats with this deletion have so far always carried that one too. If a clotting test before an operation comes out
+    long, tell your vet about this result.
 - genotype: GC/GC
   state: neutral
   phenotype: 'Long clotting test, deletion: no copies'

@@ -43,19 +43,25 @@ The curator's order of work for this module, and why that order.
   - WNK4 Q967*, tier A: attacks of weakness from low potassium in Burmese, treatable (Gandolfi 2012);
   - AIPL1 R193*, tier A: early blindness in Persians (Lyons 2016);
   - KIF3B A334T, tier A: early blindness in Bengals (Cogné 2020, its article through the headless browser and its counts from
-    the supplement). Only two blind cats were typed for the change itself, which the text says; the course comes from Ofri
+    the supplement). Of 195 cats read, only two had two copies, both blind, which the text says; the course comes from Ofri
     2015.
 - **Three more the same night:**
   - TRPV4 V342F, tier F: folded ears and joint disease in Scottish Folds (Gandolfi 2016). One copy is marked risk; three
     later sets of one-copy cats say how much it varies. The 2022 survey's place for it is wrong, so the place is the codon's.
   - F12 c.1631G>C, tier F, and F12 c.1321delC, tier B: low clotting factor XII. Every result is neutral, because no cat bled;
     the rows exist so that a long clotting test before surgery is not misread.
-- The README needs a heritability line for each of the six new sections (the module seat's; wording sent).
+- **Blood type, four CMAH rows written the same night**, to be read together:
+  - c.268T>A, tier S: the common type B change (Kehl 2018; Omi 2016 is the independent set). The newest assembly carries it.
+  - c.179G>T, tier A: type B in Turkish breeds. No independent set has a cat with two copies; one later cat typed unclearly.
+  - c.1322delT, tier A: type B in Ragdolls.
+  - c.364C>T, tier S: type AB in Ragdolls (Gandolfi 2016). One copy is not settled, and the text says so.
+  - Two copies of a type B change are marked risk, for the transfusion and the kittens; type AB is neutral. One copy each of
+    two changes gives type B or AB, which no single row can show, so each one-copy text says to read the others.
+- The README needs a heritability line for each of the seven new sections (the module seat's; wording sent).
 - **ABCB1 labels** now read "ABCB1 deletion: N copies", the heading carrying the medicine context (the reviewer, 655774505).
 - **Order of work from 2026-12-28 (Anton through the lead, 655721183):** cats and dogs up to a build on real animals,
   one module at a time. **Next cat round:** what is left of
-  `scout/leads/rm48-cat-candidates.tsv`: blood type B (CMAH, which a vet needs before a transfusion or a mating), then the
-  storage diseases of kittens, illness first. UROS c.140C>T and ARSB D520N get no row alone: the 2022 survey found both
+  `scout/leads/rm48-cat-candidates.tsv`: the storage diseases of kittens, illness first. UROS c.140C>T and ARSB D520N get no row alone: the 2022 survey found both
   harmless by themselves. Deferred on the reviewer's advice: the places with disputed coordinates.
 - **Dogs after this round** (the scout, 655723604): `scout/leads/rm48-dog-candidates.tsv`, 416 ready; start with the 84
   where the large survey found a dog with two copies (SOD1, PRCD, SLC2A9, DNM1, ABCB1 first). A row resting on OMIA
