@@ -1,5 +1,10 @@
 # Module release readiness
 
+## 28 December · Diabetes rows and rhythm recheck
+
+[Diabetes verdict](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655671549). Matched forty rows at 48077f534 to Suzuki Tables 4 and 15. Requested replacing rs145532103 with rs7903146. Check the revised rows for uncertainty in sparse subgroups, the varying size of the T association and the heritability entry before build. The screen for differences between studies alone missed an association supported largely in one ancestry.
+[Rhythm corrections passed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655671384) across all forty rows at 789710dfe. Await the test build and cohort page after README and export checks.
+
 ## 28 December · Rhythm rows
 
 [Returned the source review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655665198) on a292d0a42. All forty matched the ranking after removing six leads without rsIDs. The combined signs already agreed. Confirm the discovery study count, the conflicting control totals in the source, the comparison wording and the missing heritability entry before page clearance.
