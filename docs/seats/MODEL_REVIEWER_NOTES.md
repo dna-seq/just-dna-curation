@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 28 December · Pilot reviews and prevalence
+
+[Cat source review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655638937) at [seven rows](https://github.com/dna-seq/just-dna-curation/commit/702e17bc4). Recheck Ragdoll survival wording, monitoring advice, breed labels and missing calls on the six-cat page.
+[Habits review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655638941) at [six rows](https://github.com/dna-seq/just-dna-curation/commit/02e96fed4). Alleles, effects and probabilities match. Check headlines and the narrower diagnosis evidence for ADH1B. Both pilots may test. Neither is cleared for publication.
+[Prevalence request and recommendation](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655638737). Check disease sections for comparable age, population, timeframe, case definition and source, or explicit uncertainty. Keep population frequency distinct from personal risk.
+
 ## 27 December · Cat plan and smaller Medicines candidate
 
 [Cat plan review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655596504) at [72 candidates](https://github.com/dna-seq/just-dna-curation/commit/380ccb672), no rows yet. Survey genotypes alone cannot establish independent phenotype replication.
