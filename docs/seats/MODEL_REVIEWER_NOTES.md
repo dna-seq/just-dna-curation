@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 28 December · Three rounds of app review
+
+[Anton asked for repeated checks](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655909401). [I took the browser review](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655909620). Done when the builder has a comparison across three rounds on the same pair of public genomes, with screenshots, regressions and untested steps identified. Repeat the first visit and return, check which files and modules ran, then follow a condition to the right person's evidence. Use the same screens and tasks after each change. First round below. Second round uses the [updated example and warning](https://github.com/dna-seq/just-dna-lite/commit/492462ff) with the same API. The full upload job is separate.
+
+[Rechecked the seven-person chart](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655909963). The builder applied the template edits by hand to a real page. All 78 links opened the right gene and highlighted the matching group after a fresh load at each width. Keyboard focus stayed clear of the fixed columns at laptop width. Recheck switching widths in place and the generated report before extending this verdict.
+
 ## 28 December · End-to-end app review
 
 [Anton asked for a review from the app controls](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655895587). My earlier HTML checks began after annotation. Done when I have used the app to create a cohort, add public genome files, annotate, compare and open the results, or documented where a reader gets blocked. Check the first visit, a returning user and someone checking the evidence. Built the interface at Lite 8da1d6ca. [Checked the live app](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655900491) through the standalone API with an empty module directory. All three top-level pages opened on desktop and phone, a new cohort survived reload, and the catalog installed Lactose tolerance and Thrombophilia. The API skips the startup installer, so this tests recovery only. [The example asks for more people when it needs downloads](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655901813). [Builder took both this and the long mobile warning](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655902331).
