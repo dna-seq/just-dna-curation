@@ -969,3 +969,18 @@ def test_out_moves_the_spec_tables_and_leaves_the_two_source_files_with_the_modu
         assert (folder(tree) / name).is_file(), name
         assert not (out / name).exists(), name
         assert str(folder(tree) / name) in res.output, f"{name}: the path it was written to is not printed"
+
+
+def test_a_row_named_by_position_gives_its_place_whatever_its_species_calls_the_chromosome() -> None:
+    """The first cat export wrote every line with no place: the pattern knew human chromosome names only, and a
+    cat's are A1 to F2."""
+    from just_dna_curation.export import POSITION
+    stems = sorted(p.stem for p in (REPO / "modules").glob("*/rows/*.yaml")
+                   if not p.stem.startswith("rs") and p.stem.count("-") == 3 and p.stem.split("-")[1].isdigit())
+    assert any(s[0].isalpha() and s[0] not in "XYM" for s in stems), "no row of a lettered chromosome is read"
+    for stem in stems:
+        chrom, start, ref, alt = stem.split("-")
+        m = POSITION.match(stem)
+        assert m is not None, stem
+        assert (m["chrom"], m["start"], m["ref"], m["alt"]) == (chrom.removeprefix("chr"), start, ref, alt)
+    assert POSITION.match("rs123") is None and POSITION.match("A1-0-C-T") is None

@@ -13,6 +13,10 @@
 - **Cat traits has its icon and README**; its first tables wait on the export, which does not yet read a cat's
   chromosome names.
 
+- `curate export` gives a row named by its position its place whatever the species calls the chromosome. The
+  export's own pattern knew human names only, so all seven cat rows (A1, B1, D1, E2, E3) were written with no
+  chromosome, start or letters and the format refused every line; the cat export now writes 21 lines. A refusal by
+  the format names the installed version, where two texts still said 0.11.
 - `curate export` carries a cat module from Felis_catus_9.0 to F.catus_Fca126_mat1.0: the chain file was on the
   machine and no line of the code named it, so the first cat export was refused with "no chain". A test now holds
   every module that stands on one assembly and publishes on another to a named chain.
