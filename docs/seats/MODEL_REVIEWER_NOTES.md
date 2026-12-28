@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 28 December · Prostate pilot held for personal odds
+
+[Candidate](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655769936) cancer_risk 0.1.0 at 7ec842aeb, README revised in 4f2d3151c. HTML 44b1d5a2b346 names sha256:899f258d2dad90ef50259c0286edabcc53b472cb9e96226771892903b8912621. [Hold](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655770429). [Requested](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655770444) study odds once per variant, genotype columns intact, no personal multipliers, coloured bars or rankings. Check the research label and applicability before summaries and in an empty report. Never infer anatomy from column labels.
+
+Rows passed. Both indexes stale with all 40 additions absent. A direct scan found only rs9275160 shared with frailty, a different endpoint. Checked five widths, opened all 40 details on desktop and phone, matched 271 findings and counted nine missing cells. Internal targets present. External clicks intercepted, destinations unverified. Await rebuilt report and index refresh.
+
 ## 28 December · Corrected cohort pages, pending index and destination checks
 
 [Heart and vessels replacement](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655764941) c1c277c19f23, same 0.1.6 digest. The estimate now reads 62% with the right interval. Matched 1,038 findings to the source by genotype. Asked lead to replace the Drive copy and update the board.
