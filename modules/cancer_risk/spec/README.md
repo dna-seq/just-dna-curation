@@ -1,4 +1,4 @@
-# Cancer risk, version 0.1.0
+# Cancer risk, version 0.1.1
 
 A module about common DNA spots tied to cancer. This first version covers one cancer, prostate cancer, with 40 places
 in the DNA. Each row says which version of a spot was slightly more common among men who had prostate cancer than among
@@ -53,9 +53,15 @@ means that no DNA spots were found.
 - **A result is weaker for some ancestries.** For many spots the Asian and Hispanic groups were too small to give a clear
   result of their own, and each text says so.
 
+## What changed in 0.1.1
+
+- **Each result is marked as a study's estimate,** so a report gives the study's odds per copy once for each place and works out
+  no figure for a person.
+- No spot was added or removed, and no figure or direction changed.
+
 ## What changed in 0.1.0
 
-The first version: 40 places in the DNA, in one section, from one study. No polygenic score.
+The first version: 40 places in the DNA, in one section, from one study. No polygenic score. It was a test version and was not released.
 
 ## How the rows were chosen, for anyone checking the module's work
 

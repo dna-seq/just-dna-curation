@@ -8,5 +8,5 @@ module:
   icon: ribbon
   color: '#8a63b5'
   icon_set: fomantic
-  version: 0.1.0
+  version: 0.1.1
 genome_build: GRCh38
