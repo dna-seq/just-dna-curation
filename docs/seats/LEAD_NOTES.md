@@ -98,6 +98,12 @@ Three things for whoever builds the next rung (RM47):
 **Written 2026-12-28 at 04:35 CET by the machine's clock, before a reset: read this block first.** It replaces the two
 blocks of the night of 27 Dec; what they held and is still open is here.
 
+- **The cohort chart shows 23 conditions, and Anton asked for more (28 Dec, 655652190).** Answered in 655652737. The
+  curator is moved to `cancer_risk`, then `immune_inflammation`, then the rest of `heart_vessels` (655652754); the
+  next cat round, the dog widening and the CYP2C9 medicines are paused meanwhile. The scout, after the chart's
+  layout, queues the largest study with odds per spot for each condition of its 308-line age table that no row of
+  ours covers (655652819). The model-reviewer counts what the chart leaves out today (655652321). **Check that each
+  started**, and place any condition the scout finds no module for.
 - **The 0.15 libraries are on main** (9a189e2ec): pins at the 0.15 series, enricher from 0.15.1, plugin pin v0.48.67,
   the machine's marketplace clone refreshed and holding 0.48.67. Both registries served format 0.15.0 when read at
   about 04:25 CET. **Waiting on the module seat** (asked in 655651693, opened with `wait:`): pull and `uv sync` in the
