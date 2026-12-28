@@ -1,5 +1,12 @@
 # Module release readiness
 
+## 28 December · Medicines 0.3.4 on the test registry
+
+[Requested missing-site and summary checks](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655868566). Digest 0c19fd1e8aa1 verified. The export at faea15fa4 covers all 45 pairs for each of seven medicines. All 81 contexts for *39 are neutral without recommendation. Eleven positions agree with resolution.csv. Seven frozen panel lookups remain unverified per module. There are also 15 gene-only pairs. Check whether these affect the summary. Await Lite’s comparison and reports including a missing *39 site. Check the AI prompt as well. The placement checker counts function rows as sites. Module notified lead.
+
+Cat export correction in progress per lead. Await actual six exported pairs with unchanged genotype meanings.
+
+
 ## 28 December · Cat traits rows pass, export blocked
 
 [Reviewed 5a4a003cc](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655862299). All six combined and three single-change pairs present exactly once. Single-change conclusions state the deletion is unassessed. The curator reports `B1:142165952 has GA in genotype, which is neither letter of the change`. Lead owns export support. Verify that changing the reference preserves genotype meanings and distinguishes T/T by the full allele set. Then module builds 0.1.2 and Lite reruns the ten cases and six-cat page.
