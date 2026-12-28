@@ -104,6 +104,9 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   layout, queues the largest study with odds per spot for each condition of its 308-line age table that no row of
   ours covers (655652819). The model-reviewer counts what the chart leaves out today (655652321). **Check that each
   started**, and place any condition the scout finds no module for.
+  Order amended on the scout's word (655653052): atrial fibrillation in `heart_vessels` and type 2 diabetes in
+  `metabolism_kidneys` first, as patch versions of published modules; then cancer and immune. The scout's chart now
+  shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
 - **The 0.15 libraries are on main** (9a189e2ec): pins at the 0.15 series, enricher from 0.15.1, plugin pin v0.48.67,
   the machine's marketplace clone refreshed and holding 0.48.67. Both registries served format 0.15.0 when read at
   about 04:25 CET. **Waiting on the module seat** (asked in 655651693, opened with `wait:`): pull and `uv sync` in the
