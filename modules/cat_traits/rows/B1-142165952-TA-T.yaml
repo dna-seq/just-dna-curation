@@ -6,22 +6,26 @@ verdict_reason: >-
   FGF5 Mutation 3, a deleted letter in exon 3 (c.474delT) that garbles the rest of the protein, one of the four
   changes that give cats long hair, found by Kehler 2007 in Maine Coons and a Ragdoll (pmid-17767004#q12, #q22).
   Long hair needs two broken copies of the gene, the same change twice or two different ones (pmid-17767004#q6).
-  Tier S: a Maine Coon carried two copies and three long-haired cats carried it with Mutation 4 (pmid-17767004#q13),
-  and in the second colony of cats of no breed, a set that does not overlap with the breed cats, the long-haired
-  cats carried it with Mutation 4 while the short-haired cats carried one copy at most (pmid-17767004#q5).
-  Drögemüller 2007, held as its abstract, found it often in long-haired Maine Coons (pmid-17433015#q2). Not tier F:
-  the protein was not tested (pmid-17767004#q18). Recessive (pmid-17767004#q19). The position: the 2022 survey's S2
-  Table prints B1:142185528 (pmid-35709088#q13), which is not this letter: it lies 118 letters from c.356, the
-  distance counted as if exon 1 ran straight into exon 3, and falls in the intron. The curator translated FGF5 from
-  the assembly's annotation (NM_001114546.1, reverse strand): codon 158 reads TTT at B1:142165955 to 142165953, so
-  c.474 is B1:142165953, and a deletion of one T from TTT, A from AAA on the forward strand, is written by a caller
-  from the letter before, B1:142165952 TA to T. That letter is Mutation 4's (pmid-17767004#q15), and the two were
-  never on the same chromosome (pmid-17767004#q14). Two consequences. On F.catus_Fca126_mat1.0, whose reference
-  carries Mutation 4, a cat with this deletion differs from the reference at both letters, so the row must come out
-  there as GA to T, never GA to G. And a cat with this deletion on one copy and Mutation 4 on the other has two
-  different changes at one place; a caller writes that as two alternative versions, which this row's one-copy pair
-  does not name, so such a cat may read as unknown here while the Mutation 4 row reads one copy. State is neutral
-  throughout.
+  Tier S: a Maine Coon carried two copies and three long-haired cats carried it with Mutation 4
+  (pmid-17767004#q13), and in the second colony of cats of no breed, a set that does not overlap with the breed
+  cats, the long-haired cats carried it with Mutation 4 while the short-haired cats carried one copy at most
+  (pmid-17767004#q5). Drögemüller 2007, held as its abstract, found it often in long-haired Maine Coons
+  (pmid-17433015#q2). Not tier F: the protein was not tested (pmid-17767004#q18). Recessive (pmid-17767004#q19).
+  The position: the 2022 survey's S2 Table prints B1:142185528 (pmid-35709088#q13), which is not this letter: it
+  lies 118 letters from c.356, the distance counted as if exon 1 ran straight into exon 3, and falls in the
+  intron. The curator translated FGF5 from the assembly's annotation (NM_001114546.1, reverse strand): codon 158
+  reads TTT at B1:142165955 to 142165953, so c.474 is B1:142165953, and a deletion of one T from TTT, A from AAA
+  on the forward strand, is written by a caller from the letter before, B1:142165952 TA to T. That letter is
+  Mutation 4's (pmid-17767004#q15), and the two were never on the same chromosome (pmid-17767004#q14). Two
+  consequences. On F.catus_Fca126_mat1.0, whose reference carries Mutation 4, a cat with this deletion differs
+  from the reference at both letters, so the row must come out there as GA to T, never GA to G. And a cat with
+  this deletion on one copy and Mutation 4 on the other has two different changes at one place; a caller writes
+  that as one record with two alternative versions, and a reader joins the two records where a file writes them
+  apart. So this row names all six pairs of the three versions at the place, written on the deletion's two
+  letters: TA the ordinary letters, GA Mutation 4, T the deletion (just-dna-lite's lead found the gap, 655820947,
+  and tried the six pairs on ten surveyed cats, 655826004). GA/T is two broken copies, the pair Kehler's
+  long-haired cats carried (pmid-17767004#q13). TA/TA says neither change and predicts no coat, since two more
+  changes sit elsewhere in the gene. State is neutral throughout.
 tier:
   value: S
   cites:
@@ -35,28 +39,55 @@ flags:
   cites:
   - pmid-17767004#q12
 genotypes:
+- genotype: GA/GA
+  state: neutral
+  phenotype: 'Long hair: common change twice'
+  conclusion: >-
+    Your cat carries two copies of the commonest change in the gene FGF5 that gives cats long hair, and none of
+    the deleted letter beside it. Two copies are enough for long hair: in the study that found these changes,
+    every long-haired cat carried two broken copies of the gene, and no short-haired cat did. A long coat is
+    expected.
+- genotype: GA/T
+  state: neutral
+  phenotype: 'Long hair: two different changes'
+  conclusion: >-
+    Your cat has two different changes in FGF5, and both of its copies of the gene are broken: one carries the
+    commonest change that gives cats long hair, the other a deleted letter found in Maine Coons and Ragdolls. A
+    long coat is expected. In the study that found them, long-haired cats carried exactly this pair, and no
+    short-haired cat carried two broken copies. Each kitten receives one of the two changes.
 - genotype: T/T
   state: neutral
-  phenotype: 'Long hair: two copies'
+  phenotype: 'Long hair: deleted letter twice'
   conclusion: >-
     Your cat carries two copies of a deleted letter in the gene FGF5, found in long-haired Maine Coons and
     Ragdolls. Two copies are enough for long hair: in the study that found it, every long-haired cat carried two
-    broken copies of the gene, and no short-haired cat did. If your cat has a long coat, this is likely why.
+    broken copies of the gene, and no short-haired cat did. A long coat is expected.
+- genotype: GA/TA
+  state: neutral
+  phenotype: 'Long hair: common change once'
+  conclusion: >-
+    Your cat carries one copy of the commonest change in the gene FGF5 that gives cats long hair, and none of the
+    deleted letter beside it. One copy alone does not give long hair: short-haired cats of several breeds carried
+    one. Long hair needs two broken copies of FGF5: the same change twice, or two different ones. If this report
+    finds one copy of another FGF5 change in your cat, it likely has long hair. A cat with one copy passes it to
+    about half of its kittens.
 - genotype: T/TA
   state: neutral
-  phenotype: 'Long hair: one copy'
+  phenotype: 'Long hair: deleted letter once'
   conclusion: >-
-    Your cat carries one copy of a deleted letter in the gene FGF5, found in Maine Coons and Ragdolls, that gives
-    long hair when both copies are broken. One copy alone does not. Long hair needs two broken copies of FGF5: the
-    same change twice, or two different ones. If this report finds one copy of another FGF5 change in your cat, it
-    likely has long hair. A cat with one copy passes it to about half of its kittens.
+    Your cat carries one copy of a deleted letter in the gene FGF5, found in Maine Coons and Ragdolls, and none of
+    the commonest change beside it. One copy alone does not give long hair. Long hair needs two broken copies of
+    FGF5: the same change twice, or two different ones. If this report finds one copy of another FGF5 change in
+    your cat, it likely has long hair. A cat with one copy passes it to about half of its kittens.
 - genotype: TA/TA
   state: neutral
-  phenotype: 'Long hair: no copies'
+  phenotype: 'Long hair: neither change found'
   conclusion: >-
-    Your cat carries none of the deleted letter in the gene FGF5 found in Maine Coons and Ragdolls. Long hair
-    needs two broken copies of FGF5: the same change twice, or two different ones. Other FGF5 changes, which this
-    report reads separately, are the commoner cause.
+    Your cat carries neither of the two FGF5 changes read at this place: not the commonest change that gives cats
+    long hair, and not the deleted letter found in Maine Coons and Ragdolls. This is not a prediction of a short
+    coat. Long hair needs two broken copies of FGF5: the same change twice, or two different ones. Other FGF5
+    changes exist, found in Ragdolls, Norwegian Forest Cats and Maine Coons; this report reads those it can
+    separately.
 studies:
 - note: pmid-17767004
   quote: q12

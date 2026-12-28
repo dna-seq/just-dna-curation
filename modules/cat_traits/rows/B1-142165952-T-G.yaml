@@ -3,23 +3,27 @@ group: long_hair_lead
 trait: long_hair
 verdict: added
 verdict_reason: >-
-  FGF5 Mutation 4, threonine 159 to proline (c.475A>C), the commonest of the four changes that give cats long hair,
-  found by Kehler 2007 in every long-haired breed it sampled (pmid-17767004#q15). Long hair needs two broken copies
-  of the gene, the same change twice or two different ones: all 85 long-haired cats carried two and none of 296
-  short-haired cats did (pmid-17767004#q6). Tier S: it travels with long hair in the colony that was mapped
+  FGF5 Mutation 4, threonine 159 to proline (c.475A>C), the commonest of the four changes that give cats long
+  hair, found by Kehler 2007 in every long-haired breed it sampled (pmid-17767004#q15). Long hair needs two broken
+  copies of the gene, the same change twice or two different ones: all 85 long-haired cats carried two and none of
+  296 short-haired cats did (pmid-17767004#q6). Tier S: it travels with long hair in the colony that was mapped
   (pmid-17767004#q3, #q4) and holds in two sets that do not overlap with it, the second colony (pmid-17767004#q5)
   and unrelated cats of 26 breeds (pmid-17767004#q2). Not tier F: the protein was not tested (pmid-17767004#q18).
   Not tier D: Drögemüller 2007, held as its abstract, doubted it because one short-haired cat carried two copies
   (pmid-17433015#q3), while none of Kehler's 296 short-haired cats did (pmid-17767004#q17); one cat, in a study of
   the same year, is not a later study finding it in unaffected cats at an appreciable rate. Short-haired cats of
   four breeds carried one copy (pmid-17767004#q16). Recessive (pmid-17767004#q19). The position: the 2022 survey's
-  S2 Table gives B1:142165952 T to G on FelCat9 (pmid-35709088#q11); the curator translated FGF5 from the assembly's
-  annotation (NM_001114546.1, reverse strand): codon 159 reads ACC, threonine, its first letter at B1:142165952, so
-  the gene's A to C is T to G on the forward strand. On F.catus_Fca126_mat1.0 the reference letter is already G,
-  this change, so the export must read the row the other way round there. Mutation 3, a deleted letter, sits on the
-  next letter, B1:142165953, and was never on the same chromosome as this one (pmid-17767004#q14): a cat with one of
-  each carries this change once and reads as one copy here. State is neutral throughout: a coat is neither good nor
-  bad for the cat.
+  S2 Table gives B1:142165952 T to G on FelCat9 (pmid-35709088#q11); the curator translated FGF5 from the
+  assembly's annotation (NM_001114546.1, reverse strand): codon 159 reads ACC, threonine, its first letter at
+  B1:142165952, so the gene's A to C is T to G on the forward strand. On F.catus_Fca126_mat1.0 the reference
+  letter is already G, this change, so the export must read the row the other way round there. Mutation 3, a
+  deleted letter, sits on the next letter, B1:142165953, and was never on the same chromosome as this one
+  (pmid-17767004#q14): a cat with one of each carries this change once and reads as one copy here. That reading is
+  right and incomplete, so each result of this row says that it covers this change alone and does not check the
+  deletion beside it (the model-reviewer's wording, 655839023): a file that writes the two changes as one record,
+  or as two records a reader joins, is answered by the deletion's row, which names all six pairs, and this row
+  answers a file that holds only the T to G record. State is neutral throughout: a coat is neither good nor bad
+  for the cat.
 tier:
   value: S
   cites:
@@ -33,28 +37,32 @@ flags:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Long hair: two copies'
+  phenotype: 'Common change only: two copies'
   conclusion: >-
     Your cat carries two copies of a change in the gene FGF5, the commonest cause of long hair in cats, found in
     every long-haired breed studied. Two copies are enough for long hair: in the study that found it, every
-    long-haired cat carried two broken copies of the gene, and no short-haired cat did. If your cat has a long
-    coat, this is likely why.
+    long-haired cat carried two broken copies of the gene, and no short-haired cat did. A long coat is expected.
+    This result covers only the common FGF5 change. It does not check the nearby deletion, even if your file lists
+    it separately.
 - genotype: G/T
   state: neutral
-  phenotype: 'Long hair: one copy'
+  phenotype: 'Common change only: one copy'
   conclusion: >-
-    Your cat carries one copy of the commonest change in the gene FGF5 that gives cats long hair. One copy alone
-    does not: short-haired cats of several breeds carried one. Long hair needs two broken copies of FGF5: the same
-    change twice, or two different ones. If this report finds one copy of another FGF5 change in your cat, it
-    likely has long hair. A cat with one copy passes it to about half of its kittens.
+    One copy of the common change. This result covers only the common FGF5 change. It does not check the nearby
+    deletion, even if your file lists it separately. Your cat carries one copy of the commonest change in the gene
+    FGF5 that gives cats long hair. Long hair needs two broken copies of FGF5: the same change twice, or two
+    different ones. Short-haired cats of several breeds carried one copy, so one copy on its own does not say
+    which coat your cat has: that depends on whether the other copy carries a different FGF5 change, such as the
+    deletion not checked here. A cat with one copy passes it to about half of its kittens.
 - genotype: T/T
   state: neutral
-  phenotype: 'Long hair: no copies'
+  phenotype: 'Common change only: no copies'
   conclusion: >-
-    Your cat carries none of the commonest change in the gene FGF5 that gives cats long hair. Long hair needs two
-    broken copies of FGF5: the same change twice, or two different ones. A long-haired cat without this one
-    carries one of the other three, found in Ragdolls, Norwegian Forest Cats and Maine Coons, which this report
-    reads separately.
+    No copies of the common change. This result covers only the common FGF5 change. It does not check the nearby
+    deletion, even if your file lists it separately. Long hair needs two broken copies of FGF5: the same change
+    twice, or two different ones. A long-haired cat without the common change carries other FGF5 changes, found in
+    Ragdolls, Norwegian Forest Cats and Maine Coons, so this result on its own does not say which coat your cat
+    has.
 studies:
 - note: pmid-17767004
   quote: q15
