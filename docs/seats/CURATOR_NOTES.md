@@ -34,7 +34,7 @@ full reference set is compared before release; while *35 waits, its warning stay
 with *2 open at rs12769205 drops 15 ordinary *1/*2 people to undecided (96 to 81 of 101); narrowing *2 to G gives
 101. **The reviewer refused the narrowing (655812469)**: long reads show *2.018 and *2.019 without that G; keep both
 letters, require both sites, withhold the direction on disagreement, test cis, trans, unphased, missing and
-contradictory. So *35 still waits; *8, *9, *39 go on.
+contradictory. So *35 still waits; *8, *9, *39 go on. When *35 is written, SOURCES.md cites PMID 42535320 (the updated *2 definition and the long-read evidence; reviewer 655812603; title-check it first).
 **After CYP2C19 (module, 655808013):** read rs1801133 A in Thrombophilia (ours odds 1.38; FinnGen lower, P = 0.007) and
 rs17340879 C in Eyes and ears, keratoconus (ours 1.64; FinnGen lower, P = 0.04) against the papers each row cites; no
 strand problem in either. The Thibord note's heading was fixed (cccb09af2) after it broke the parser: a reading heading
