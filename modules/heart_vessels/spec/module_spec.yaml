@@ -3,8 +3,8 @@ module:
   name: heart_vessels
   title: Heart and vessels
   report_title: Heart and vessels
-  description: Spots in the DNA tied to blood pressure, read as its two numbers and the gap between them,
-    from a very large study of blood pressure, about a million people. Every effect is tiny,
-    under half a millimetre of mercury per copy, and a cuff tells a person far more than any spot here.
-  version: 0.1.4
+  description: Spots in the DNA tied to blood pressure, read as its two numbers and the gap between them, and to
+    atrial fibrillation, an irregular heartbeat that raises the chance of a stroke. Every effect is small, and a cuff
+    or a heart tracing tells a person far more than any spot here.
+  version: 0.1.6
 genome_build: GRCh38

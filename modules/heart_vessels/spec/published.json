@@ -58,5 +58,17 @@
     "content_signature": "sha256:813afb15b24f90b597803adb09d5a3d29754690489ebefd33b43f7dcc1138f26",
     "registry_url": "https://module-registry.just-dna.life",
     "published_at": "2026-12-26T04:28:39+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/heart_vessels@0.1.6",
+    "namespace": "test-just-dna-curation",
+    "name": "heart_vessels",
+    "version": "0.1.6",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:2bf5ae1d765a852469019b189e3cf8ba3e29c7e10ddd4d2c025b6ebe79c06319",
+    "content_signature": "sha256:64dfd9d4df3fbe61d351f4ed5ec88114f9f4269f668f8fc08bb88b2ba011f6ec",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-28T10:02:04+00:00"
   }
 ]

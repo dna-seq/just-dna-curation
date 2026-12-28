@@ -1,16 +1,17 @@
-# Heart and vessels, version 0.1.4
+# Heart and vessels, version 0.1.6
 
-A module about blood pressure: the upper number of a reading, the lower number, and the gap between them. Each row
-says which version of a DNA spot went, on average, with a slightly higher or lower reading among the participants of
-one very large study. **Every effect here is tiny.** The largest moves a reading by about a third of a millimetre of
-mercury per copy, while a reading itself changes by more than that from one minute to the next. Nothing in this
-module tells a person what their blood pressure is or will be. Not a diagnosis. A blood pressure cuff tells a reader
-where they stand in a minute, and weight, salt, alcohol and exercise move blood pressure far more than any spot
-listed here.
+A module about two things: blood pressure, and atrial fibrillation, an irregular and often fast heartbeat. Each row
+says which version of a DNA spot went, on average, with a slightly higher or lower blood pressure reading, or with
+slightly higher or lower odds of atrial fibrillation, among the participants of one very large study.
 
-This module reports blood pressure only for now. Its plan also covers heart rhythm, the heart
-muscle and its valves, and the blood vessels; those sections wait for their studies to be read, and will arrive in
-later versions.
+**Every effect here is small.** The largest blood pressure effect moves a reading by about a third of a millimetre of
+mercury per copy, while a reading itself changes by more than that from one minute to the next. For atrial fibrillation,
+most spots change the odds by a few percent per copy. Nothing in this module tells a person what their blood pressure
+is, or whether they have or will have atrial fibrillation. Not a diagnosis. A blood pressure cuff tells a reader where
+they stand in a minute, and a pulse check or a heart tracing finds atrial fibrillation itself.
+
+The module's plan also covers the heart muscle and its valves, and the blood vessels; those sections wait for their
+studies to be read, and will arrive in later versions.
 
 Curated in just-dna-curation from `modules/heart_vessels/`: what the module reports and what counts as evidence are
 in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`.
@@ -28,11 +29,18 @@ per entry.
 - **Blood pressure: the gap between the two numbers:** the upper number minus the lower one. A wider gap usually
   means stiffer arteries, which is common with age. From the same study; 31 of its new places are listed here.
 
-The study ran no separate replication of its own, so every row rests on that one study, and the module grades all
+- **Atrial fibrillation: an irregular, often fast heartbeat that raises the chance of a stroke:** the upper chambers of
+  the heart stop beating in step and quiver. It becomes common with age, and many people do not feel it. Its main danger is a
+  stroke, which treatment can largely prevent once the condition is found. The rows come from a study of about 229,000 people with
+  atrial fibrillation and 1.6 million without, all of European ancestry; 40 of its strongest places are listed here. Each copy
+  of a listed version went with between 0.71 and 1.19 times the odds. Every one of the 40 pointed the same way in a separate
+  group of UK Biobank participants. Age, blood pressure, weight, alcohol and sleep apnoea matter far more than any single spot.
+
+The blood pressure study ran no separate replication of its own, so every blood pressure row rests on that one study, and the module grades all
 of them as single-study findings. A spot that also moves one of the other two numbers is listed once, under the number
 it is most clearly linked to, and its row says which other number it touches.
 
-Everyone in that study was of European ancestry. The authors also compared their new spots in about 145,000 Japanese people and in
+Everyone in the blood pressure study was of European ancestry. The authors also compared their new spots in about 145,000 Japanese people and in
 83,890 people of African ancestry: 70 % and 66 % of them pointed the same way. They give no such result for each single spot.
 
 ## How heritable is it
@@ -47,10 +55,19 @@ that exact measure: it never means that no DNA spots were found.
 |---|---|---|---|
 | Blood pressure: the upper number | 44 to 57 % (daytime readings worn on the arm, in 535 twins and 257 of their siblings) | 17.4 % (10,210 Dutch adults) | Moderate: about half of the differences between people in this number come from genes |
 | Blood pressure: the lower number | 46 to 63 % (the same twins and siblings) | 18.8 % (the same adults) | Moderate to high |
+| Atrial fibrillation: an irregular, often fast heartbeat that raises the chance of a stroke | 62 % (between 55 and 68 %, in 1,137 pairs of Danish twins where at least one had it) | 22.1 % (between 15.6 and 28.5 %, in unrelated UK Biobank participants of European ancestry) | High: well over half of the differences between people in who gets it come from genes, and common spots see about a third of that |
 | Blood pressure: the gap between the two numbers | 50 to 64 % (534 pairs of twins about fifteen years old; the study's summary says only that the figure lies between these two) | 16.1 % (the same adults) | Moderate to high, in young people |
 
 The first column is about everything inherited, the second about all common spots together. Neither is the share that the 113 spots of
-this module explain: in the same 10,210 people that was less than a tenth of one percent for each number.
+this module explain: in the same 10,210 people that was less than a tenth of one percent for each blood pressure number.
+For atrial fibrillation, the share that the 40 spots listed here explain has not been measured.
+
+## What changed in 0.1.6
+
+- **A new section: atrial fibrillation,** with 40 places in the DNA from a study of about 1.8 million people.
+- No blood pressure spot was added or removed, and no blood pressure result changed.
+
+Version 0.1.5 was made by the registry itself when its file format changed. It has the same content as 0.1.4.
 
 ## What changed in 0.1.4
 
@@ -100,9 +117,13 @@ ancestry only, so they say less about anyone else. The gap between the two numbe
 
 - **Source.** Keaton 2024 (PMID 38689001), the main-text Tables 1 to 3: the 113 loci the paper reports as new,
   each under the trait it calls primary. The 1,723 signals it reports as known (Supplementary Table 4) wait for a
-  later version.
+  later version. For atrial fibrillation: Yuan 2025 (PMID 40645996), Supplementary Data 2, its European leads; the 40 with
+  the smallest discovery P among single-letter changes that are not an A/T or C/G pair. Heritability: Christophersen 2009
+  (PMID 19808493) and Weng 2017 (PMID 29237688).
 - **Tiers.** The letter says how well a spot's link to blood pressure is supported, never how large its effect is. **B**: found in
-  one very large study, which did not test its spots again in a separate group of people. Every result in this module has the letter B.
+  one very large study, which did not test its spots again in a separate group of people. Every blood pressure result has the letter B.
+  **A**: found in one very large study and pointing the same way, with support, in a separate group of people. Every atrial fibrillation
+  result has the letter A.
 - **Stricter line.** The flag `stricter_threshold` marks the spots that also clear the paper's own stricter line for a
   single-stage study.
 - **Effect alleles are not re-oriented.** The effect allele is exactly the one the paper prints. Re-orienting by an
