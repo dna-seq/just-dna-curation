@@ -1900,3 +1900,21 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   lead's export fix (README and `version: 0.1.1` uncommitted in the tree, backup `cat_traits_011`); Medicines waits for
   the curator's CYP2C19 additions, and its repo README lacks the paragraph production's README carries.
 - After a `/clear` at ~15:40 this session reread the brief and these notes' tail only.
+
+## 2026-12-28, ~16:20 — cancer_risk 0.1.1 in production; cat_traits 0.1.1 on test; the clots patch is held
+
+- **cancer_risk 0.1.1 is public** (just-dna-seq, new module there; digest 91ae15363c47, content cb8f368c894f, read back
+  live: 40 places, one section). Cleared in 655807591 as a prostate-only research report: keep the applicability
+  statement and the single-study limits visible in every later version. The reviewer's wish for the builder: the
+  per-copy figure once per position.
+- **cat_traits 0.1.1 on the test registry** (897d3bf1607b, content a538dc8aa85d), sixteen places; rows, reader, indels,
+  quotes exit 0; alleles exit 4 (two rows, no Ensembl cat record). Six-cat run asked of just-dna-lite/lead (655808599);
+  then the HTML in the topic and the reviewer. `CURATION_ASSEMBLIES` is not in `~/.bashrc`: the curator's notes say
+  where the folder is; export it in the command.
+- **Thrombophilia 3.0.14 (rs2394251 turned, 972ea1902): held** by the reviewer (655807973). A heading in
+  `corpus/pmid-36154123.md` (line 126) does not parse, so `check rows` and the export refuse. When the curator fixes
+  it: export (takes about 20 minutes now), checks, enrich, close, test registry as 3.0.14 (both registries hold
+  3.0.13, the registry's recompile of 3.0.12; `spec/` says 3.0.12), README "What changed", page, reviewer, production.
+- **FinnGen comparison** (just-dna-lite/lead, 655802402): rs1801133 A in Thrombophilia and rs17340879 C in Eyes and
+  ears point the other way there; passed to the curator (655808013). No build until a row changes.
+- **Medicines:** the curator writes *8, *9 and *39 first; *35 waits on how the matcher picks between two fitting pairs.
