@@ -1,0 +1,309 @@
+condition	median_age	quarter_younger_than	quarter_older_than	source
+AAA	74.0	66.0	81.0	31650125 table S7A
+AKI	79.0	68.0	87.0	31650125 table S7A
+AV Block, first degree	80.0	71.0	86.0	31650125 table S7A
+AV Block, second	76.0	65.0	83.0	31650125 table S7A
+AV Block, third degree	77.0	68.0	84.0	31650125 table S7A
+Abdominal Hernia	46.0	23.0	62.0	31650125 table S7A
+Acne	18.0	15.0	26.0	31650125 table S7A
+Actinic keratosis	68.0	59.0	76.0	31650125 table S7A
+Agranulocytosis	54.0	36.0	67.0	31650125 table S7A
+Alcohol Misuse	41.0	30.0	53.0	31650125 table S7A
+Alcoholic Liver Disease	52.0	43.0	61.0	31650125 table S7A
+Allergic/chronic Rhinitis	27.0	13.0	44.0	31650125 table S7A
+Alopecia Areata	30.0	18.0	42.0	31650125 table S7A
+Anaemia – other	57.0	35.0	76.0	31650125 table S7A
+Anal Fissure	34.0	23.0	47.0	31650125 table S7A
+Angiodysplasia of colon	70.0	61.0	79.0	31650125 table S7A
+Ankylosing Spondylosis	37.0	28.0	52.0	31650125 table S7A
+Anorectal Fistula	40.0	30.0	51.0	31650125 table S7A
+Anorectal Prolapse	60.0	40.0	75.0	31650125 table S7A
+Anterior Uveitis	45.0	32.0	60.0	31650125 table S7A
+Anxiety	38.0	27.0	51.0	31650125 table S7A
+Aplastic Anaemia	64.0	45.0	77.0	31650125 table S7A
+Appendicitis	19.0	13.0	30.0	31650125 table S7A
+Asbestosis	70.0	63.0	78.0	31650125 table S7A
+Aspiration Pneumonitis	78.0	62.0	87.0	31650125 table S7A
+Asthma	19.0	6.0	42.0	31650125 table S7A
+Atrial Fibrillation	74.0	65.0	82.0	31650125 table S7A
+Autism	9.0	5.0	15.0	31650125 table S7A
+Autoimmune liver	57.0	45.0	68.0	31650125 table S7A
+Autonomic Neuropathy	54.0	40.0	67.0	31650125 table S7A
+B12 def anaemia	64.0	46.0	77.0	31650125 table S7A
+BPH	66.0	59.0	74.0	31650125 table S7A
+Barretts Oesophagus	64.0	54.0	74.0	31650125 table S7A
+Bells Syndrome	42.0	27.0	58.0	31650125 table S7A
+Benign Neo – Brain	55.0	41.0	69.0	31650125 table S7A
+Benign Neo – Colon	63.0	52.0	72.0	31650125 table S7A
+Benign Neo – Ovary	36.0	27.0	47.0	31650125 table S7A
+Benign Neo – Stomach	66.0	56.0	75.0	31650125 table S7A
+Benign Neo – Uterus	52.0	44.0	61.0	31650125 table S7A
+Bifascicular Block	82.0	73.0	87.0	31650125 table S7A
+Bipolar Affective	39.0	29.0	51.0	31650125 table S7A
+Blindness	68.0	44.0	81.0	31650125 table S7A
+Bronchiectasis	64.0	48.0	75.0	31650125 table S7A
+CHD – nos	70.0	60.0	79.0	31650125 table S7A
+CIN	31.0	26.0	39.0	31650125 table S7A
+CKD	74.0	68.0	81.0	31650125 table S7A
+COPD	66.0	57.0	76.0	31650125 table S7A
+Cardiomyopathy – other	61.0	49.0	72.0	31650125 table S7A
+Carpal Tunnel Syndrome	50.0	39.0	62.0	31650125 table S7A
+Cataract	74.0	66.0	80.0	31650125 table S7A
+Cerebral Palsy	3.0	1.0	16.0	31650125 table S7A
+Cholangitis	70.0	55.0	81.0	31650125 table S7A
+Cholecystitis	53.0	40.0	67.0	31650125 table S7A
+Cholelithiasis	55.0	41.0	68.0	31650125 table S7A
+Chronic Cystitis	59.0	41.0	72.0	31650125 table S7A
+Chronic Fatigue	42.0	31.0	53.0	31650125 table S7A
+Chronic Hepatitis	38.0	30.0	47.0	31650125 table S7A
+Chronic Sinusitis	42.0	31.0	55.0	31650125 table S7A
+Cirrhosis	54.0	44.0	64.0	31650125 table S7A
+Coeliac Disease	41.0	23.0	57.0	31650125 table S7A
+Collapsed Vertebra	74.0	62.0	83.0	31650125 table S7A
+Congenital Septal Defect	2.0	0.0	22.0	31650125 table S7A
+Crohns Disease	35.0	24.0	52.0	31650125 table S7A
+Cystic Fibrosis	30.0	2.0	45.0	31650125 table S7A
+DM – other or nos	57.0	41.0	71.0	31650125 table S7A
+Deafness	52.0	23.0	70.0	31650125 table S7A
+Delirium	83.0	74.0	88.0	31650125 table S7A
+Dementia	83.0	77.0	88.0	31650125 table S7A
+Depression	37.0	27.0	50.0	31650125 table S7A
+Dermatitis	24.0	3.0	47.0	31650125 table S7A
+Diabetic Eye Disease	64.0	52.0	73.0	31650125 table S7A
+Diabetic Neuropathy	66.0	56.0	76.0	31650125 table S7A
+Diaphragmatic Hernia	60.0	47.0	71.0	31650125 table S7A
+Dilated cardiomyopathy	60.0	49.0	70.0	31650125 table S7A
+Diverticular Disease	67.0	57.0	75.0	31650125 table S7A
+Downs Syndrome	0.0	0.0	13.0	31650125 table S7A
+Dysmenorrhoea	25.0	17.0	37.0	31650125 table S7A
+Eating Disorders	21.0	17.0	28.0	31650125 table S7A
+Encephalitis	45.0	19.0	67.0	31650125 table S7A
+End Stage Renal Disease	64.0	45.0	78.0	31650125 table S7A
+Endometrial Hyperplasia	48.0	41.0	55.0	31650125 table S7A
+Endometriosis	35.0	29.0	43.0	31650125 table S7A
+Enteropathic	47.5	34.0	62.0	31650125 table S7A
+Enthesopathy	48.0	38.0	59.0	31650125 table S7A
+Epilepsy	25.0	12.0	48.0	31650125 table S7A
+Erectile Dysfunction	56.0	46.0	64.0	31650125 table S7A
+Essential Tremor	65.0	46.0	74.0	31650125 table S7A
+Fatty Liver	54.0	43.0	64.0	31650125 table S7A
+Female Infertility	31.0	27.0	35.0	31650125 table S7A
+Fibromatosis	62.0	53.0	69.0	31650125 table S7A
+Folate Def Anaemia	72.0	52.0	84.0	31650125 table S7A
+Fracture – Hip	80.0	68.0	87.0	31650125 table S7A
+Fracture – Wrist	29.0	12.0	60.0	31650125 table S7A
+GORD	50.0	34.0	64.0	31650125 table S7A
+Gastritis	51.0	35.0	66.0	31650125 table S7A
+Giant Cell Arteritis	71.0	63.0	78.0	31650125 table S7A
+Glaucoma	68.0	58.0	77.0	31650125 table S7A
+Glomerulonephritis	67.0	40.0	81.0	31650125 table S7A
+Gout	59.0	47.0	71.0	31650125 table S7A
+HIV	36.0	29.0	43.0	31650125 table S7A
+HOCM	57.0	43.0	70.0	31650125 table S7A
+Haemangioma	34.0	3.0	53.0	31650125 table S7A
+Heart Failure	76.0	66.0	84.0	31650125 table S7A
+Hidradenitis	34.0	26.0	44.0	31650125 table S7A
+High Birth Weight	0.0	0.0	0.0	31650125 table S7A
+Hodgkins Lymphoma	34.0	23.0	53.0	31650125 table S7A
+Hydrocele	19.0	2.0	54.0	31650125 table S7A
+Hyperkinetic Disorders	10.0	7.0	14.0	31650125 table S7A
+Hyperparathyroidism	67.0	54.0	77.5	31650125 table S7A
+Hypersplenism	47.0	26.0	64.0	31650125 table S7A
+Hypertension	59.0	49.0	69.0	31650125 table S7A
+Hypertroph Nasal Turbs	34.0	21.0	47.0	31650125 table S7A
+Hyposplenism	35.0	19.0	58.0	31650125 table S7A
+IBS	37.0	27.0	51.0	31650125 table S7A
+ID-Bacterial	51.0	29.0	74.0	31650125 table S7A
+ID-Fungal	58.0	29.0	76.0	31650125 table S7A
+ID-Parasitic	34.0	13.0	54.0	31650125 table S7A
+ID-Viral	3.0	1.0	29.0	31650125 table S7A
+ID–Anorectal	38.0	28.0	50.0	31650125 table S7A
+ID–Bone	56.0	36.0	73.0	31650125 table S7A
+ID–Digestive	46.0	6.0	72.0	31650125 table S7A
+ID–Eye	3.0	0.0	60.0	31650125 table S7A
+ID–Heart	54.0	36.0	70.0	31650125 table S7A
+ID–Liver	43.0	33.0	55.0	31650125 table S7A
+ID–Male GU	37.0	18.0	58.0	31650125 table S7A
+ID–Other GU	30.0	23.0	40.0	31650125 table S7A
+ID–Other nervous sys	57.0	36.0	73.0	31650125 table S7A
+ID–Other organisms	38.0	5.0	70.0	31650125 table S7A
+ID–Other organs	28.0	3.0	58.0	31650125 table S7A
+ID–Skin	48.0	26.0	71.0	31650125 table S7A
+Idiopathic Intracranial	27.0	20.0	38.0	31650125 table S7A
+Immunodeficiency	35.0	7.0	62.0	31650125 table S7A
+Intellectual Disability	19.0	8.0	38.0	31650125 table S7A
+Intervertebral Disc	46.0	37.0	59.0	31650125 table S7A
+Intracerebral	70.0	56.0	81.0	31650125 table S7A
+Intrauterine Hypoxia	0.0	0.0	0.0	31650125 table S7A
+Iron Def Anaemia	48.0	32.0	72.0	31650125 table S7A
+Ischaemic Stroke	74.0	63.0	83.0	31650125 table S7A
+Juvenile Arthritis	11.0	5.0	15.0	31650125 table S7A
+Keratitis	44.0	29.0	61.0	31650125 table S7A
+LBBB	77.0	67.0	85.0	31650125 table S7A
+LRTI	63.0	28.0	80.0	31650125 table S7A
+Leiomyoma	46.0	40.0	51.0	31650125 table S7A
+Leukaemia	64.0	47.0	76.0	31650125 table S7A
+Lichen Planus	53.0	39.5	64.0	31650125 table S7A
+Liver Failure	57.0	45.0	69.75	31650125 table S7A
+Low Birth Weight	0.0	0.0	0.0	31650125 table S7A
+Low HDL	57.0	46.0	67.0	31650125 table S7A
+Lupus Erythematosus	43.0	32.0	56.0	31650125 table S7A
+MGUS	72.0	63.0	80.0	31650125 table S7A
+Macular Degeneration	77.0	69.0	84.0	31650125 table S7A
+Male infertility	34.0	29.0	38.0	31650125 table S7A
+Menieres Disease	55.0	44.0	67.0	31650125 table S7A
+Meningitis	26.0	9.0	38.0	31650125 table S7A
+Menorrhagia	39.0	29.0	45.0	31650125 table S7A
+Migraine	32.0	20.0	44.0	31650125 table S7A
+Motor Neurone Disease	67.0	53.0	76.0	31650125 table S7A
+Multiple Sclerosis	40.0	31.0	50.0	31650125 table S7A
+Multiple valve disorder	77.0	67.0	84.0	31650125 table S7A
+Myasthenia Gravis	58.0	36.0	71.0	31650125 table S7A
+Myelodysplastic	76.0	66.0	83.0	31650125 table S7A
+Myocardial Infarction	65.0	55.0	76.0	31650125 table S7A
+Nasal Polyps	46.0	33.0	58.0	31650125 table S7A
+Neonatal Jaundice	0.0	0.0	0.0	31650125 table S7A
+Neuropahtic Bladder	56.0	41.0	69.0	31650125 table S7A
+Non Hodgkins	62.0	48.0	73.0	31650125 table S7A
+Non-rheum Aortic valve	74.0	63.0	82.0	31650125 table S7A
+Non-rheum Mitral valve	68.0	53.0	78.0	31650125 table S7A
+OCD	29.0	21.0	40.0	31650125 table S7A
+Obesity	45.0	33.0	58.0	31650125 table S7A
+Obstruct/reflux uropathy	49.0	20.0	70.0	31650125 table S7A
+Oesophageal Ulcer	53.0	40.0	66.0	31650125 table S7A
+Oesophageal Varices	57.0	47.0	67.0	31650125 table S7A
+Osteoarthritis	61.0	53.0	71.0	31650125 table S7A
+Osteoporosis	71.0	61.0	80.0	31650125 table S7A
+Other haemolytic	29.0	5.0	55.0	31650125 table S7A
+PAD	68.0	59.0	77.0	31650125 table S7A
+PCOS	27.0	22.0	32.0	31650125 table S7A
+PID	37.0	29.0	46.0	31650125 table S7A
+Pancreatitis	53.0	38.0	67.0	31650125 table S7A
+Parkinsons Disease	74.0	66.0	81.0	31650125 table S7A
+Patent Ductus Arteriosus	0.0	0.0	1.0	31650125 table S7A
+Peptic Ulcer	51.0	36.0	67.0	31650125 table S7A
+Pericardial Effusion	66.0	50.25	77.0	31650125 table S7A
+Peripheral Neuropathy	55.0	43.0	67.0	31650125 table S7A
+Peritonitis	52.0	32.0	69.0	31650125 table S7A
+Personality Disorder	30.0	22.0	41.0	31650125 table S7A
+Pilonidal cyst/sinus	25.0	20.0	34.0	31650125 table S7A
+Plasma Cell Ca	70.0	61.0	79.0	31650125 table S7A
+Pleural Effusion	72.0	57.0	83.0	31650125 table S7A
+Pleural Plaque	73.0	65.0	81.0	31650125 table S7A
+Pneumothorax	31.0	21.0	56.0	31650125 table S7A
+Polycythaemia vera	58.0	47.0	69.0	31650125 table S7A
+Polymyalgia Rheumatica	72.0	64.0	78.0	31650125 table S7A
+Portal Hypertension	56.0	46.0	66.0	31650125 table S7A
+Post-term Delivery	0.0	0.0	0.0	31650125 table S7A
+Postcoital Bleeding	34.0	26.0	42.0	31650125 table S7A
+Posterior Uveitis	40.0	26.0	56.0	31650125 table S7A
+Postmenopausal	57.0	53.0	64.0	31650125 table S7A
+Premature Delivery	0.0	0.0	0.0	31650125 table S7A
+Pri Ca – Biliary	72.0	63.0	81.0	31650125 table S7A
+Pri Ca – Bladder	71.0	62.0	78.0	31650125 table S7A
+Pri Ca – Bone	49.0	25.0	69.0	31650125 table S7A
+Pri Ca – Bowel	69.0	60.0	78.0	31650125 table S7A
+Pri Ca – Brain	52.0	28.0	68.0	31650125 table S7A
+Pri Ca – Breast	59.0	50.0	68.0	31650125 table S7A
+Pri Ca – Cervix	41.0	34.0	54.0	31650125 table S7A
+Pri Ca – Kidney	67.0	57.0	76.0	31650125 table S7A
+Pri Ca – Liver	69.0	60.0	77.0	31650125 table S7A
+Pri Ca – Lung	71.0	64.0	79.0	31650125 table S7A
+Pri Ca – Melanoma	57.0	42.75	70.0	31650125 table S7A
+Pri Ca – Mesothelioma	72.0	65.0	79.0	31650125 table S7A
+Pri Ca – Multiple Sites	74.0	66.0	83.0	31650125 table S7A
+Pri Ca – Oesophageal	70.0	62.0	79.0	31650125 table S7A
+Pri Ca – Oropharyngeal	61.0	51.0	71.0	31650125 table S7A
+Pri Ca – Ovary	61.0	49.0	71.0	31650125 table S7A
+Pri Ca – Pancreas	72.0	63.0	81.0	31650125 table S7A
+Pri Ca – Prostate	71.0	64.0	77.0	31650125 table S7A
+Pri Ca – Skin	68.0	57.0	77.0	31650125 table S7A
+Pri Ca – Stomach	72.0	62.0	79.0	31650125 table S7A
+Pri Ca – Testis	34.0	28.0	42.0	31650125 table S7A
+Pri Ca – Thyroid	47.0	35.0	61.0	31650125 table S7A
+Pri Ca – Uterus	64.0	57.0	72.0	31650125 table S7A
+Pri Ca – other	65.0	51.0	76.0	31650125 table S7A
+Pri Pulmonary HTN	74.0	60.0	82.0	31650125 table S7A
+Pri thrombocytopaenia	38.0	13.0	64.0	31650125 table S7A
+Prolapse	57.0	46.0	67.0	31650125 table S7A
+Psoriasis	37.0	23.0	54.0	31650125 table S7A
+Psoriatic Arthritis	46.0	36.0	57.0	31650125 table S7A
+Ptosis	55.0	24.0	71.0	31650125 table S7A
+Pulmonary Collapse	67.0	50.0	79.0	31650125 table S7A
+Pulmonary Embolism	62.0	46.0	75.0	31650125 table S7A
+Pulmonary Fibrosis	74.0	64.0	82.0	31650125 table S7A
+RBBB	75.0	61.0	84.0	31650125 table S7A
+Raised LDL	57.0	48.0	66.0	31650125 table S7A
+Raised Total Cholesterol	56.0	47.0	65.0	31650125 table S7A
+Raised Triglycerides	57.0	48.0	66.0	31650125 table S7A
+Raynauds Disease	44.0	29.0	60.0	31650125 table S7A
+Reactive Arthritis	34.0	22.0	47.0	31650125 table S7A
+Resp Distress Newborn	0.0	0.0	0.0	31650125 table S7A
+Respiratory Failure	73.0	61.0	82.0	31650125 table S7A
+Retinal Detachment	58.0	44.0	67.0	31650125 table S7A
+Retinal Vascular	69.0	60.0	78.0	31650125 table S7A
+Rheum Valve dz	70.0	54.0	80.0	31650125 table S7A
+Rheumatic Fever	44.0	12.0	73.0	31650125 table S7A
+Rheumatoid Arthritis	58.0	45.0	70.0	31650125 table S7A
+Rosacea	45.0	33.0	58.0	31650125 table S7A
+SIADH	78.0	67.0	85.0	31650125 table S7A
+SVT	57.0	39.0	71.0	31650125 table S7A
+Sarcoidosis	40.0	31.0	51.0	31650125 table S7A
+Scelroderma	53.0	39.0	65.0	31650125 table S7A
+Schizophrenia	34.0	25.0	48.0	31650125 table S7A
+Scleritis	45.0	34.0	57.0	31650125 table S7A
+Scoliosis	35.0	16.0	66.0	31650125 table S7A
+Seborrheic Dermatitis	33.0	13.0	53.0	31650125 table S7A
+Sec Ca – Adrenal	69.0	61.0	77.0	31650125 table S7A
+Sec Ca – Bone	71.0	62.0	80.0	31650125 table S7A
+Sec Ca – Bowel	68.0	60.0	77.0	31650125 table S7A
+Sec Ca – Brain	67.0	57.0	76.0	31650125 table S7A
+Sec Ca – Liver	70.0	61.0	79.0	31650125 table S7A
+Sec Ca – Lung	70.0	60.0	79.0	31650125 table S7A
+Sec Ca – Lymph Nodes	63.0	53.0	73.0	31650125 table S7A
+Sec Ca – Peritoneum	68.0	59.0	76.0	31650125 table S7A
+Sec Ca – Pleura	70.0	61.0	79.0	31650125 table S7A
+Sec Ca – other	70.0	60.0	80.0	31650125 table S7A
+Sec Polycythaemia	57.0	46.0	67.0	31650125 table S7A
+Sec Pulmonary HTN	77.0	65.0	84.0	31650125 table S7A
+Sec Thrombocytopaenia	56.0	34.0	72.0	31650125 table S7A
+Sepsis	64.0	23.0	79.0	31650125 table S7A
+Sepsis of the Newborn	0.0	0.0	0.0	31650125 table S7A
+Sick Sinus Syndrome	75.0	65.0	83.0	31650125 table S7A
+Sickle Cell Disease	18.0	1.0	34.0	31650125 table S7A
+Sickle Cell Trait	27.0	7.0	36.0	31650125 table S7A
+Sjogren Syndrome	58.0	48.0	67.0	31650125 table S7A
+Sleep apnoea	48.0	33.0	59.0	31650125 table S7A
+Spina Bifida	18.0	2.0	33.0	31650125 table S7A
+Spinal Stenosis	67.0	57.0	76.0	31650125 table S7A
+Spondylolisthesis	59.0	43.0	72.0	31650125 table S7A
+Spondylosis	57.0	47.0	68.0	31650125 table S7A
+Stable Angina	64.0	55.0	73.0	31650125 table S7A
+Stroke – nos	72.0	61.0	81.0	31650125 table S7A
+Subarach Haemorrhage	51.0	40.0	65.0	31650125 table S7A
+Subdural haematoma	76.0	61.0	84.0	31650125 table S7A
+Substance Misuse	28.0	21.0	39.0	31650125 table S7A
+T1DM	23.0	12.0	37.0	31650125 table S7A
+T2DM	61.0	51.0	70.0	31650125 table S7A
+TIA	70.0	61.0	79.0	31650125 table S7A
+Thalassaemia	29.0	16.0	39.0	31650125 table S7A
+Thalassaemia Trait	29.0	18.0	40.0	31650125 table S7A
+Thrombophilia	38.0	29.0	51.0	31650125 table S7A
+Thyroid Disease	52.0	39.0	66.0	31650125 table S7A
+Tinnitus	53.0	41.0	64.0	31650125 table S7A
+Trifascicular Block	82.0	76.0	87.0	31650125 table S7A
+Trigeminal Neuralgia	55.0	43.0	67.0	31650125 table S7A
+Tuberculosis	24.0	15.0	36.0	31650125 table S7A
+Tubulo-interstitial	33.0	22.0	54.0	31650125 table S7A
+URTI	6.0	2.0	23.0	31650125 table S7A
+UTI	71.0	44.0	83.0	31650125 table S7A
+Ulcerative Colitis	41.0	29.0	57.0	31650125 table S7A
+Undescended Testis	3.0	1.0	9.0	31650125 table S7A
+Unstable Angina	66.0	57.0	76.0	31650125 table S7A
+Urinary Incontinence	52.0	40.0	69.0	31650125 table S7A
+Urolithiasis	45.0	33.0	58.0	31650125 table S7A
+Urticaria	28.0	8.0	47.0	31650125 table S7A
+VTE (Excl PE)	58.0	41.0	72.0	31650125 table S7A
+Ventricular Tachycardia	66.0	54.0	76.0	31650125 table S7A
+Vitiligo	33.0	17.0	48.0	31650125 table S7A
+Volvulus	65.0	48.0	78.0	31650125 table S7A

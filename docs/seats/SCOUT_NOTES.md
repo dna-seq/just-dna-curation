@@ -387,3 +387,5 @@ mood_mind_habits:
   literature: Lynch syndrome, inherited breast and ovarian cancer, one-copy inherited high cholesterol, inherited thick heart muscle.
 - 2026-12-28, Anton wants how common, age and sex shown the same way in every module, in few words: `scout/leads/how-common-age-sex.tsv`, built by `strip.py`
   in scout-tools/common, which stops on a quote not in its abstract. The display is just-dna-lite's. Lines saying "not found" are the next gaps to search.
+- 2026-12-28, Anton asked for a chart of risks by age, age across and conditions down: drawn by `plot.py` in scout-tools/ages from Kuan 2019 and Orphanet, posted in general chat.
+  It replaces nothing yet: Figure S1 of the manuscript is the hand-drawn version he remembers. Next, if he wants it: his own flagged conditions marked on it (just-dna-lite's).
