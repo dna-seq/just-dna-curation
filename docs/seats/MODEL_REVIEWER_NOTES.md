@@ -1,5 +1,10 @@
 # Module release readiness
 
+## 28 December · Cat traits 0.1.1 awaits the six-cat page
+
+[Requested a check of the two FGF5 records](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655808822) for test digest 897d3bf1607b. At B1:139634260 the exported T/T label means zero copies for G>T and two for GA>T. Check the full alleles, separate display names, measured versus inferred absence and whether both changes were actually observed. This is a risk to verify, not a demonstrated matching bug. Two allele lookups remain unknown per module.
+
+
 ## 28 December · Prostate cohort and two corrections
 
 [Cleared for production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655807591) after the isolated candidate row check passed and the attachment matched byte for byte. [Real Cancer risk 0.1.1 page](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655807393), HTML 917132a98b69. The full digest in the HTML matches the test manifest and cdccde6c5. All 271 available cells agree with the spec, including copy counts and rounding. Nine missing. Study figures repeated in 170 labels are optional cleanup. No personal ranking or calculated multiplier. Applicability precedes results and survives the deliberately empty demo. All 40 rows opened at 390 and 1366 px. Five widths, no text outside the cards. Checked filters, sorting, help, folds and all internal targets. Intercepted 864 external clicks and verified a Chromium destination per host. Third-party availability unknown. [Requested Drive placement](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655807257) for the real page only.
