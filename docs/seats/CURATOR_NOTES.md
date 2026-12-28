@@ -30,6 +30,10 @@ matcher is tested with both sites called and each missing in turn; where compati
 uncertainty and no direction; a tie broken by row order is a blocker; *1/*2 and *2/*35 go in the regression check and the
 full reference set is compared before release; while *35 waits, its warning stays. PharmVar's CYP2C19 gene document
 (page 7) names c.681G>A (rs4244285) as what sets *2 apart.
+**After CYP2C19 (module, 655808013):** read rs1801133 A in Thrombophilia (ours odds 1.38; FinnGen lower, P = 0.007) and
+rs17340879 C in Eyes and ears, keratoconus (ours 1.64; FinnGen lower, P = 0.04) against the papers each row cites; no
+strand problem in either. The Thibord note's heading was fixed (cccb09af2) after it broke the parser: a reading heading
+is exactly `## Reading YYYY-MM-DD, <depth>, <module>`.
 
 ## State (2026-12-28, ~17:00 UTC, Anton present earlier)
 
