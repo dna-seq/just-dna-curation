@@ -34,17 +34,18 @@ genotypes:
   state: neutral
   phenotype: 'Blood type AB: one copy'
   conclusion: >-
-    Your cat carries one copy of the T version in the gene CMAH, the change behind the rare blood type AB. If a type B
-    result here also shows one copy, the type is most likely AB. If none does, it should be A, but in one study 27 type
-    AB cats had one copy and no type B change known at the time. Ask the vet for a blood test before a transfusion. A
-    quick card test can wrongly call a type AB cat type B.
+    Your cat carries one copy of the T version in the gene CMAH, the change behind the rare blood type AB. What one
+    copy means is not settled: many cats with it had type AB, and 27 of those had no type B change known at the time.
+    If a type B result in this report also shows one copy, the type could be AB. A quick card test can wrongly call a
+    type AB cat type B. Tell your vet about this result so they can check the blood type and compatibility before a
+    transfusion.
 - genotype: T/T
   state: neutral
   phenotype: 'Blood type AB: two copies'
   conclusion: >-
     Your cat carries two copies of the T version in the gene CMAH, so it most likely has the rare blood type AB, which
-    some vets call type C. All 25 cats with this pair in one study did. A type AB cat can be given type AB or type A
-    blood, but type B blood can make it ill. Tell your vet, who can confirm the type before any transfusion.
+    some vets call type C. All 25 cats with this pair in one study did. Blood of the wrong type can make a cat ill.
+    Tell your vet about this result so they can check the blood type and compatibility before a transfusion.
 studies:
 - note: pmid-27171395
   quote: q2

@@ -9,8 +9,9 @@ commit after it, with the model-reviewer's three wording corrections, 655914080)
 needs seven heritability lines; their wording is in `#just-dna-curation>cat_traits`. With those lines the row check and the
 export passed here. `check alleles` on all 28 rows found no mismatch and ended at exit 4: Ensembl's cat records for two rows
 could not be read. No build and no real cat yet.
-**Blood type is read across four rows:** one copy each of two changes gives type B or AB, which no single row shows. The newest
-assembly carries the common type B letter, so a cat's file silent at B2:4644950 there means two copies, not none.
+**Blood type is read across four rows:** one copy each of two changes could give type B or AB, if they sit on different copies.
+The newest assembly carries the common type B letter at B2:4644950, so its reference pair is two copies. A file silent there is
+unknown unless it shows the place was read (a covered reference block): silence is never two copies and never none.
 **Medicines 0.3.4 is on hold, and nothing in it is mine to do:** an ordinary genome file is silent at the *8 and *39 places,
 and Anton is asked how the app treats silence (just-dna-lite/lead, 655888623). *13 and *15 are not in the module (NA19239,
 NA19917; 655879649): candidates for the next pairs after *35.

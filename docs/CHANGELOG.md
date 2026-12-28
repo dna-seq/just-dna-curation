@@ -9,8 +9,8 @@
   long and harm no cat, which a vet should know before surgery. The rows are not in any published version yet.
 - **Cat traits gains blood type, in four rows of the gene CMAH.** Three changes give type B: the common one, one of Turkish
   breeds and one of Ragdolls. A fourth gives the rare type AB. A type B cat can be made very ill by type A blood, and a type
-  B mother can lose kittens fathered by a type A male, so two copies are marked as a risk. The four results have to be read
-  together, because one copy each of two changes also gives type B or AB, and each text says so.
+  B mother can lose kittens fathered by a type A male, which the texts say. A blood type is no illness, so every result is
+  neutral. The four results are read together, because one copy each of two changes could also give type B or AB.
 - **Cat traits 0.1.2 is on the test registry**, with the long-hair place read as one. The commonest FGF5 change and
   the deleted letter beside it share a place, so a file that reports both gets one of six results for the pair, and a
   cat with one copy of each is told that both copies are broken. A result for the commonest change alone says that it

@@ -8,9 +8,9 @@ verdict_reason: >-
   (pmid-30235335#q6), as had two of the three tested later (pmid-30235335#q4). No independent set has counted cats with
   two copies: the Japanese one held none (pmid-27755584#q2). One later cat with two copies gave no clear blood type in
   the strip test (pmid-37921544#q1, #q3), which the text says. One copy was also found in seven type AB cats
-  (pmid-30235335#q10), which is the authors' proposal and is given as such. Risk and neutral are marked as on the
-  common change's row (pmid-27171395#q6; pmid-35709088#q39). The position is the codon's, on NM_001244985.1, forward
-  strand: codon 60 reads GGC with its middle letter at B2:4935385.
+  (pmid-30235335#q10), which is the authors' proposal and is given as such. Every result is neutral, as on the common
+  change's row (pmid-27171395#q6; pmid-35709088#q39). The position is the codon's, on NM_001244985.1, forward strand:
+  codon 60 reads GGC with its middle letter at B2:4935385.
 tier:
   value: A
   cites:
@@ -26,25 +26,27 @@ genotypes:
   phenotype: 'Blood type B (Turkish): no copies'
   conclusion: >-
     Your cat carries two copies of the G version in the gene CMAH, the ordinary pair, and none of this change, the main
-    one behind blood type B in Turkish Angora and Turkish Van cats. The other blood type results here say whether
-    another change gives your cat type B or AB.
+    one behind blood type B in Turkish Angora and Turkish Van cats. Other changes in this gene can also give type B or
+    AB, so this result alone does not say which type your cat has.
 - genotype: G/T
   state: neutral
   phenotype: 'Blood type B (Turkish): one copy'
   conclusion: >-
-    Your cat carries one copy of the T version in the gene CMAH. If the other blood type results here show no copies,
-    its blood type is most likely A, though seven type AB cats in one study also had just this one copy. If the common
-    type B result also shows one copy, the type is B. A quick blood test at the vet settles it.
+    Your cat carries one copy of the T version in the gene CMAH, a change behind blood type B. One copy alone is not
+    known to give type B, but seven type AB cats in one study had just this one copy. If another blood type result in
+    this report also shows one copy, the type could be B, or AB when it is the type AB result. That depends on whether
+    the two changes sit on different copies of the gene, which this test does not show. Tell your vet about this result
+    so they can check the blood type and compatibility before a transfusion.
 - genotype: T/T
-  state: risk
+  state: neutral
   phenotype: 'Blood type B (Turkish): two copies'
   conclusion: >-
     Your cat carries two copies of the T version in the gene CMAH, so it most likely has blood type B. All six cats
     with this pair in one study did. In one other cat the quick blood test showed no clear type, so ask the vet for a
-    fuller test if that happens. A type B cat has strong antibodies against type A blood, so a transfusion of type A
-    blood can make it very ill. Tell your vet, who can confirm the type with a quick blood test before any transfusion.
-    If a type B female has kittens with a type A male, her antibodies can destroy the kittens' blood soon after birth.
-    A type B male is a safe match for her.
+    fuller test if that happens. Blood type B is no illness, but such a cat has strong antibodies against type A blood,
+    so a transfusion of type A blood can make it very ill. Tell your vet about this result so they can check the blood
+    type and compatibility before a transfusion. If a type B female has kittens with a type A male, her antibodies can
+    destroy the kittens' blood soon after birth.
 studies:
 - note: pmid-30235335
   quote: q6

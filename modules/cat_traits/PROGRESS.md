@@ -55,8 +55,9 @@ The curator's order of work for this module, and why that order.
   - c.179G>T, tier A: type B in Turkish breeds. No independent set has a cat with two copies; one later cat typed unclearly.
   - c.1322delT, tier A: type B in Ragdolls.
   - c.364C>T, tier S: type AB in Ragdolls (Gandolfi 2016). One copy is not settled, and the text says so.
-  - Two copies of a type B change are marked risk, for the transfusion and the kittens; type AB is neutral. One copy each of
-    two changes gives type B or AB, which no single row can show, so each one-copy text says to read the others.
+  - Every result is neutral, since a blood type is no illness; the text and the section title name the transfusion and the
+    kittens (the model-reviewer, 655921338). One copy each of two changes could give type B or AB, if they sit on different
+    copies of the gene, which a genotype does not show.
 - The README needs a heritability line for each of the seven new sections (the module seat's; wording sent).
 - **ABCB1 labels** now read "ABCB1 deletion: N copies", the heading carrying the medicine context (the reviewer, 655774505).
 - **Order of work from 2026-12-28 (Anton through the lead, 655721183):** cats and dogs up to a build on real animals,

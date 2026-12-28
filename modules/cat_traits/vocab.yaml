@@ -133,7 +133,7 @@ groups:
       Anderson 2022 (PMID 35709088)
   blood_type_lead:
     method: expert-curated
-    category: "Blood type: A, B or the rare AB, which decides what blood a cat can be given and which cats can safely have kittens together"
+    category: "Blood type: A, B or the rare AB; blood of the wrong type can make a cat very ill, and some pairs of parents can lose kittens"
     source: >-
       Kehl 2018 (PMID 30235335) and Gandolfi 2016 (PMID 27171395), with Omi 2016 (PMID 27755584), Kehl 2019 (PMID 30854707)
       and Anderson 2022 (PMID 35709088)
