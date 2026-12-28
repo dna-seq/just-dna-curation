@@ -1776,3 +1776,22 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - **just-dna-lite's lead asks** (655684966) for the enricher's gene-validity pass at the next build of the three
   ClinVar modules, so each gene and condition carries its mode of inheritance. Try it on one on the test registry first.
 - Kit v0.8.26 is installed by the client; the reload is typed when this pane is idle.
+
+## 2026-12-28, ~11:50 — heart_vessels 0.1.6 on the test registry; where the other builds stand
+
+- **heart_vessels 0.1.6** is on the test registry (digest 2bf5ae1d765a, content 64dfd9d4df3f), committed and pushed. Adds
+  atrial fibrillation (120 variant lines, 40 study lines), nothing else changed. Checks: rows, reader, alleles, scores,
+  quotes exit 0; indels exit 4 because the module has no indel row. Cohort page asked of just-dna-lite's report builder
+  in `#agent-chat>cohort pages`. **Release only on the reviewer's written clearance of that digest**, then: scratch
+  strict compile, publish to prod, read back, changelog, QUEUE, tell just-dna-lite/lead and writer.
+- **metabolism_kidneys 0.1.5** (type 2 diabetes): README and description are written in `spec/`, uncommitted; backup in
+  `metabolism_kidneys_015`. Export started 11:50 into the scratchpad folder `mk`. Next: compare with `spec/` (expect 120
+  new variant lines, 40 study lines, nothing changed), copy, six checks, enrich, close, publish test as 0.1.5 (the
+  registry holds 0.1.4), commit, ask for the page.
+- **cat_traits 0.1.0**: the lead fixed the export (3a6a8d627); export started 11:50 into `cat`. `spec/README.md` is
+  written and uncommitted. Next: copy tables, `check alleles` and `check indels` with `CURATION_ASSEMBLIES` exported,
+  enrich (the enricher declines every source for another species, by design), close, publish test, commit, then
+  just-dna-lite's lead runs it on the six cats.
+- **cancer_risk** (40 prostate rows, source review passed): first tables ever; no README yet. After the two above.
+- The pattern that works for a build now: one background command that copies the tables, starts the six checks in
+  parallel and enriches meanwhile; then close and publish in a second command.
