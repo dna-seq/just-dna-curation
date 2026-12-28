@@ -146,12 +146,13 @@ recommendation_strengths: [strong, moderate, optional, none]
 # 653155453). A curated row for a drug not named here is refused, so nothing is dropped in silence.
 # Each later gene adds one line here rather than a re-seed. REQUIREMENTS decision 1 sets the first
 # release at clopidogrel and CYP2C19 alone.
-release_drugs: [mercaptopurine, azathioprine, thioguanine, clopidogrel, omeprazole, lansoprazole, pantoprazole, dexlansoprazole, citalopram, escitalopram]
+release_drugs: [clopidogrel, omeprazole, lansoprazole, pantoprazole, dexlansoprazole, citalopram, escitalopram]
 # Rows written and not yet released: `check rows` reads them and the export leaves them out, counting each. The five
 # anti-inflammatory medicines move up after 0.3.1; phenytoin waits on the roadmap's hold (the compiler must count
 # HLA genes first); warfarin waits on the model-reviewer's recheck. The ten CYP2D6 medicines wait for a smaller
-# release first (the module seat, 655596285; the model-reviewer agreed, 655596490); their rows stay as written.
-waiting_drugs: [celecoxib, flurbiprofen, ibuprofen, meloxicam, piroxicam, phenytoin, warfarin, codeine, tramadol, hydrocodone, tamoxifen, nortriptyline, desipramine, paroxetine, venlafaxine, atomoxetine, metoprolol]
+# release first (the module seat, 655596285; the model-reviewer agreed, 655596490); their rows stay as written. The three
+# thiopurines wait because TPMT is called for none of the seven cohort genomes (the module seat, 655722091).
+waiting_drugs: [mercaptopurine, azathioprine, thioguanine, celecoxib, flurbiprofen, ibuprofen, meloxicam, piroxicam, phenytoin, warfarin, codeine, tramadol, hydrocodone, tamoxifen, nortriptyline, desipramine, paroxetine, venlafaxine, atomoxetine, metoprolol]
 
 heritability:
 heritability_unknown:

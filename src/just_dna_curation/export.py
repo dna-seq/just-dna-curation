@@ -72,7 +72,8 @@ HERITABILITY_KIND = {"twin": "twin_or_family", "family": "twin_or_family", "snp"
 HERITABILITY_SEP = "|"  # a list cell: the groups a line covers, the pmids that state it
 # the two absences the README wording rule already separates, as a status a report can branch on
 NOT_FOUND_STATUS, NOT_APPLICABLE_STATUS = "not_yet_found", "not_applicable"
-POSITION = re.compile(r"^(?:chr)?(?P<chrom>[0-9XYMT]+)-(?P<start>\d+)-(?P<ref>[ACGTN]+)-(?P<alt>[ACGTN]+)$")
+# the chromosome is whatever the species calls it (a cat's run A1 to F2); `check rows` holds a human module to human names
+POSITION = re.compile(r"^(?:chr)?(?P<chrom>[A-Za-z0-9]+)-(?P<start>[1-9]\d*)-(?P<ref>[ACGTN]+)-(?P<alt>[ACGTN]+)$")
 
 
 UNIT_CITE = re.compile(r"(?:pmid|doi|db)-[^#\s,;()]+#q\d+")
@@ -1078,7 +1079,7 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
         out.counts["variants.csv lines"], out.counts["studies.csv lines"] = len(v_lines), len(s_lines)
         errors = _validate(out.variants, out.studies, build)
         if errors:
-            raise Refused([f"just-dna-format 0.11 refuses {e}" for e in errors])
+            raise Refused([f"just-dna-format {format_version()} refuses {e}" for e in errors])
         marked = markdown_in_reader_text(out.variants, "variants.csv")
         if marked:
             raise Refused(marked)
@@ -1096,7 +1097,7 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
         out.diplotypes = diplotypes_table(d_header, d_seed, drows, ctx, out)
         errors = _validate_table(out.diplotypes, "diplotypes.csv", DiplotypeRow, build)
         if errors:
-            raise Refused([f"just-dna-format 0.11 refuses {e}" for e in errors])
+            raise Refused([f"just-dna-format {format_version()} refuses {e}" for e in errors])
         marked = markdown_in_reader_text(out.diplotypes, "diplotypes.csv")
         if marked:
             raise Refused(marked)
