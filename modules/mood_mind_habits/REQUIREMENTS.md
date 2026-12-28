@@ -95,6 +95,11 @@ its tables or supplement, never from memory or the GWAS Catalog alone. Every row
    variants in 37 loci, independent leads only, allele, unit and ancestry-specific direction verified; shared cohorts
    never count as replication; an apparent reversal is resolved before a direction is shown. If no eligible lead
    survives, the endpoint is held.
+   **Amended 2026-12-27, on the model-reviewer's approval (655591457):** the check of PMID 40322774 found that it gives
+   no direction for any lead, so no eligible lead survived there. Rather than hold the endpoint, the first release
+   reads Zhou 2023 (PMID 38062264): problematic alcohol use, diagnosis and the drinking-problems questionnaire
+   combined, labelled as that and not as a diagnosis. Rows say what the study found, never a claim about the reader;
+   replication that counted diagnosis alone is named as such and does not lift the combined measure above tier B.
 3. Later increments: physical activity and sensation seeking, then depression, anxiety, bipolar disorder and PTSD,
    then the neurodevelopmental traits; replication (A against B) trait by trait.
 
