@@ -1868,3 +1868,21 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   655784097). The revised template passed the reviewer on a local preview; they want the real 0.1.1 page, and "This does
   not rule out prostate cancer" on the empty state (the builder's). Export started ~17:05; README and spec say 0.1.1,
   uncommitted. Next: copy, checks, enrich, close, publish test 0.1.1, ask the builder for the page.
+
+## 2026-12-28, ~18:10 — cancer_risk 0.1.1 out; a reversed row in released Thrombophilia
+
+- **cancer_risk 0.1.1** on the test registry (digest 91ae15363c47, commit cdccde6c5): only the flag
+  `study_estimate_only` differs from 0.1.0. Real page and no-results example asked of the report builder (655799493);
+  their display change is on their main (eb671e84). The reviewer clears on that page.
+- **Thrombophilia 3.0.13, rs2394251 (C/G): the row says C raises the odds 1.04; the paper's effect allele "G" at 0.7331
+  is forward C (Ensembl: C 0.74 in Europeans), so C lowers them, 0.96.** Found by just-dna-lite/lead's FinnGen
+  comparison (655796854); reported to curator, lead, reviewer (655799428). The row is the curator's; then a patch build.
+  Asked the lead whether `check alleles` compares a turned row's frequency with Ensembl's. 66 rows there carry
+  `oriented_from`.
+- **Skin and looks rs9808396 (acne, A/T):** already `strand_unconfirmed`; frequencies lean towards the paper's T being
+  forward A, too near one half to call. Nothing shown is wrong.
+- **cat_traits 0.1.1:** the lead says the FGF5 row is right and the export lacked a case (the newest assembly's own cat
+  carries the neighbouring change); their fix is coming. Do not drop the row. Then export again.
+- **Joint index regenerated** by the lead (1dca1e87c): heart_vessels 0.1.6 and metabolism_kidneys 0.1.5 now wait only
+  on the reviewer's recheck and written clearance.
+- The curator's seat was stopped at an account menu from ~15:05 (frida told the lead); CYP2C19 additions wait on it.
