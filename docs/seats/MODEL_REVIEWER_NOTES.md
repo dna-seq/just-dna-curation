@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 29 December · Blood type wording ready for test build
+
+[Rechecked 7ecb9381b](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655926739). All twelve CMAH conclusions are neutral. The text now leaves phase and incomplete calls uncertain and omits the donor list. Check the exported text and missing cases on the next build. No production clearance.
+
+For the separate Cat traits 0.1.2 run, matched the eleven original VCFs to survey S3 columns CC and CB. All agree. Pay particular attention to the two T/T results in the long-hair set. One is two deletions, the other has no deletion reading. The report must distinguish them. Lite’s comparison progress and phone legend changes are reported in [the builder’s update](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655924399). Check them in a fresh run of that revision. Repeated ancestry downloads remain open.
+
 ## 29 December · Cat traits test artifact and paper review
 
 [Checked Cat traits 0.1.2 on Polygon](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655924232). Source 5b1cb8662, export cd405b45c, digest sha256:964993ef0cca626a8555218d3a767dc995a3549ab85ca62a304e0c28f766b3f3. The registry digest matched the publication record and each downloaded file matched its checksum. Compared 51 exported rows against weights and annotations. The six combined and three common-only pairs are complete. T/T means two deletions for the combined record and no common change for the single record. Check these meanings, split and missing cases in the real report once Lite delivers it. Blood type is outside this version.
