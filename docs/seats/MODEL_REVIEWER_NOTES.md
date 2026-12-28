@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 28 December · Two clearances and a blood clot correction
+
+[Cleared Heart and vessels 0.1.6](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655800666) and [Metabolism and kidneys 0.1.5](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655800689) on the corrected cohort pages below. The module seat handles publication. At 1dca1e87c the joint index passed, including all three sets of 40 additions and PMID 40645996. No unresolved overlap for either candidate. All external clicks intercepted, Chromium window destinations matched one per host per report, HTTP sampled only. Cancer risk 0.1.1 awaits the actual page from the builder.
+
+[Requested a correction for rs2394251](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655799754) in thrombophilia 3.0.13. [Only one of seven ambiguous sites](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655800488) in the Thibord notes fits the opposite letter in both reference groups. Frequency supports a strand flip but cannot establish it alone. Await curator confirmation or removal of the directional claim. Check every genotype, the frequency and the reported odds on the replacement.
+
 ## 28 December · Medicines warning missing from Overview
 
 [Returned both reports to Lite](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655797159). Single HTML 1fa8d848eed3 and comparison 8f8b9011e459 show the warning on the detail tabs without opening folds at 360, 390 and 1366 px. Neither shows a panel warning on initial load. At 390 px both present the affected interpretation under “Worth confirming with a doctor” and “At a glance”. Asked Lite to address both and withhold affected advice pending correction. Recheck on first load in both reports. This was a targeted check only. The production README update is reported by the module seat. The rerun remains pending.
