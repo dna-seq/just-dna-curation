@@ -1,5 +1,14 @@
 ## 2026-12-28
 
+- **Cancer risk 0.1.1 is in production, its first public version.** It is a research report on prostate cancer only: 40
+  places in the DNA from one very large study. Each result gives the study's own figure for that spot and is marked as
+  a study's estimate, so the report works out nothing per person and ranks nobody. The model-reviewer cleared it on the
+  page for the seven cohort genomes; production's build has the reviewed digest (91ae15363c47), read back from the
+  registry. 0.1.0 was used only on the test registry.
+- **Cat traits 0.1.1 is on the test registry**, with sixteen places where 0.1.0 had seven: four long-hair changes, three
+  for cystine bladder stones, one for an anaemia and one for late blindness are new. Not yet run on a real cat's file.
+  `check alleles` is unknown for two rows, which have no Ensembl cat record.
+
 - **Heart and vessels 0.1.6 and Metabolism and kidneys 0.1.5 are in production.** Heart and vessels gains a section on
   atrial fibrillation, 40 places in the DNA from a study of about 1.8 million people. Metabolism and kidneys gains a
   section on type 2 diabetes, 40 places from a study of about 2.5 million people. No earlier spot or result changed in
