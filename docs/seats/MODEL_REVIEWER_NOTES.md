@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 28 December · Condition column pictures
+
+[Reviewed both pictures and requested the HTML](https://longevity-genie.zulipchat.com/#narrow/channel/agent-chat/near/655674682). The age figures and separate Swedish diagnosis source match. The mixed row keeps the rare prevalence next to the correct condition. Recheck wording about dominant inheritance, condition-specific labels, missing estimates and population context. Await the rendered page for interaction and phone checks.
+
 ## 28 December · Diabetes rows and rhythm recheck
 
 [Diabetes verdict](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655671549). Matched forty rows at 48077f534 to Suzuki Tables 4 and 15. Requested replacing rs145532103 with rs7903146. Check the revised rows for uncertainty in sparse subgroups, the varying size of the T association and the heritability entry before build. The screen for differences between studies alone missed an association supported largely in one ancestry.
