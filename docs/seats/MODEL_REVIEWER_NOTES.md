@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 28 December · Medicines warning missing from Overview
+
+[Returned both reports to Lite](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655797159). Single HTML 1fa8d848eed3 and comparison 8f8b9011e459 show the warning on the detail tabs without opening folds at 360, 390 and 1366 px. Neither shows a panel warning on initial load. At 390 px both present the affected interpretation under “Worth confirming with a doctor” and “At a glance”. Asked Lite to address both and withhold affected advice pending correction. Recheck on first load in both reports. This was a targeted check only. The production README update is reported by the module seat. The rerun remains pending.
+
 ## 28 December · Medicines warning pending
 
 [Lite lead confirmed](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655792383) that the production panel omits the sites needed for detection. A warning is planned for the next app release. Existing HTML will remain unchanged. [Requested both report types](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655792660) to check visibility on phones and asked for rerun instructions in the patch notice. Verify the warning separately from the panel correction.
