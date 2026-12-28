@@ -11,6 +11,11 @@
   breeds and one of Ragdolls. A fourth gives the rare type AB. A type B cat can be made very ill by type A blood, and a type
   B mother can lose kittens fathered by a type A male, so two copies are marked as a risk. The four results have to be read
   together, because one copy each of two changes also gives type B or AB, and each text says so.
+- **Cat traits 0.1.2 is on the test registry**, with the long-hair place read as one. The commonest FGF5 change and
+  the deleted letter beside it share a place, so a file that reports both gets one of six results for the pair, and a
+  cat with one copy of each is told that both copies are broken. A result for the commonest change alone says that it
+  does not cover the deleted letter. The places are the same sixteen as in 0.1.1, which stays a test version. Not yet
+  run on a real cat.
 - **Corrected the same day: where the newest assembly reads another letter beside a deletion, no genotype is
   renamed.** The first shape of that case (above, bcae15d27) rewrote the older reference `TA` as the newer `GA` in
   every genotype, so the text for an ordinary cat stood on `GA/GA`, which on the newest assembly is a cat with two

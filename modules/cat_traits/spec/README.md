@@ -1,4 +1,4 @@
-# Cat traits, version 0.1.1
+# Cat traits, version 0.1.2
 
 A module about one cat, for the person who lives with it. It reads sixteen places in the cat's DNA, in ten genes.
 Eleven of them are changes that can make a cat ill: kidney cysts, a thickened heart muscle (two changes, each found in its
@@ -50,7 +50,9 @@ Curated in just-dna-curation from `modules/cat_traits/`: what the module reports
 - **Long hair: a long coat, which a cat has when both its copies of the gene FGF5 are broken:** four different changes break
   this gene, each found in its own breeds. A cat has long hair when both copies are broken, by the same change twice or by two
   different ones, so the four results are read together. One broken copy leaves the coat short. A long coat is neither good nor
-  bad for the cat.
+  bad for the cat. Two of the four changes sit at the same place in the gene, the commonest one and a deleted letter found in
+  Maine Coons and Ragdolls. A file that reports both gets one result for the pair: a cat with one copy of each has both
+  copies broken. A file that reports only the commonest change gets a result that says it covers that change alone.
 - **Curly coat: the soft, wavy coat of the Cornish Rex:** a deletion in the gene LPAR6. Two copies curl the coat: all 39
   Cornish Rex tested carried two. One copy leaves the hair straight. A curly coat is neither good nor bad for the cat.
 
@@ -82,6 +84,14 @@ divide up.
   reference cat, and a place that was never tested looks the same as one that reads as ordinary.
 - **A cat of another breed.** Each change was studied in the breeds its result names. For a cat of another breed, or of no
   breed, the change means the same thing in the body, but how often it leads to illness there has not been measured.
+
+## What changed in 0.1.2
+
+- **The two long-hair changes that share one place are read together.** In 0.1.1 a cat with the commonest change on one
+  copy and the deleted letter on the other was told it had one broken copy. It has two, and the result now says so.
+- A result for the commonest change alone now says that it does not cover the deleted letter beside it.
+- No result says that a cat's coat is short because neither change was found.
+- The places are the same sixteen. Version 0.1.1 was a test version and was not released.
 
 ## What changed in 0.1.1
 

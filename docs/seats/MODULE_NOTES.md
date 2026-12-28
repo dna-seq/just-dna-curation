@@ -1982,3 +1982,22 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   clearance of digest 0c19fd1e8aa1.
 - **cat_traits 0.1.2:** still waits for the lead's export fix.
 - A `/clear` at ~20:28; this session read the brief, the notes from 15:45 and the four handoffs.
+
+## 2026-12-29, ~00:40 — cat_traits 0.1.2 on the test registry; Cardio rehearsal agreed; Medicines held
+
+- **cat_traits 0.1.2 is on the test registry** (`test-just-dna-curation`, digest 964993ef0cca, content 184f44de70c9),
+  from rows at 5b1cb8662: the same sixteen places, the long-hair place with six pairs. Checked on a clean worktree at
+  that commit, since the shared clone held the curator's uncommitted rows: its export is byte-equal to `spec/`; rows,
+  reader, indels, quotes exit 0; alleles exit 4 (two rows, no Ensembl cat record). Enrich declines species 9685.
+  **Never built from the dirty clone again: a worktree at the row commit, `.venv/bin/curate` of the main clone run there.**
+- **Next for cats:** just-dna-lite/lead reruns the real cats and sends the page; the reviewer reads the six pairs and
+  the three single-change lines (655876014). The fourteen later rows (f28d46fab, 5e3ae9358: six illnesses, a clotting
+  test, blood type) are not in 0.1.2; blood type is held by the reviewer (655921338). They make 0.1.3, with the six
+  README heritability lines the curator wrote in 655913831.
+- **Cardio rehearsal** agreed by just-dna-lite/lead (655882031): build with their `uv run pipelines v1-port clinvar`
+  (just-dna-lite, `v1_port/clinvar_panel.py`), gene-validity for clingen then gencc after its enrichment and before
+  the compile, test registry only. Keep ClinVar's MONDO identifiers on the lines if the draft can; pick no winner
+  where submitters differ. Not started.
+- **Medicines 0.3.4 is held** (655878491 and after): the places of *8 and *39 lie in a stretch the app treats as
+  unread in an ordinary file, so nobody gets a CYP2C19 result. just-dna-lite/lead asked Anton to choose the rule.
+  Nothing is owed from this seat until then; 0.2.2 stays released.
