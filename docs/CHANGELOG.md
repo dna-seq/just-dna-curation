@@ -1,5 +1,18 @@
 ## 2026-12-28
 
+- **Medicines gets no new release: the thiopurine medicines wait too.** just-dna-lite counted the 0.3.3 test build on
+  the seven cohort genomes. NUDT15 now gives a called pair in all seven, after its two reference letters were filled.
+  TPMT gives one in none: six files have no reading at rs1142345, which lies in a stretch the app never assumes to hold
+  the reference letter, and the seventh is the two-way case only a laboratory settles. The guideline's advice needs
+  both genes, so the group is held, as agreed with the reviewer and the lead. With CYP2D6 already out (no ordinary
+  short-read file can read it), what remains is the content in production, so nothing is published. The control
+  behaved: CYP2C19 was called in six of seven, the seventh set aside for low read quality.
+- **The registries republished every module when they moved to format 0.15.** Production shows Medicines 0.2.2 with the
+  content signature of 0.2.1, and the test registry held a 0.3.2 that was 0.3.1 rebuilt, so our build took 0.3.3. The
+  live version is read before each build from now on; a queue line's version may be one behind.
+- **Cat traits has its icon and README**; its first tables wait on the export, which does not yet read a cat's
+  chromosome names.
+
 - `curate export` carries a cat module from Felis_catus_9.0 to F.catus_Fca126_mat1.0: the chain file was on the
   machine and no line of the code named it, so the first cat export was refused with "no chain". A test now holds
   every module that stands on one assembly and publishes on another to a named chain.

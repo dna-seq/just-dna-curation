@@ -1751,3 +1751,28 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   `panel_additions/fills/haplotypes.csv` "fills no line of haplotypes.csv" once the gene is left out. Reported to the
   lead; the export is theirs. `check rows drug_response` exits 0. Backup of the 0.3.1 spec: `drug_response_032`.
 - The export takes more than two minutes now: run it in the background with a log.
+
+## 2026-12-28, ~10:30 — Medicines: no new release; the toolchain on 0.15; the cat export; three builds waiting
+
+- **Medicines: nothing is released.** Count of 0.3.3 on the cohort (655663687): CYP2C19 6 called / 1 none (low quality,
+  as designed), NUDT15 7 called, TPMT 0 called / 7 ambiguous, both thiopurine genes together 0. Thiopurines come out;
+  I asked the curator to move the three to `waiting_drugs`. **`spec/` on main still holds the 0.3.3 tables with the
+  thiopurines**: at the next Medicines build, export first and expect the tables of 0.2.1. 0.3.3 stays on the test
+  registry (digest 04038b75d682, content de89313bc583) as the record. Asked just-dna-lite whether an ambiguous result
+  may say what all fitting pairs share (Anton's TPMT: both mean lowered activity).
+- **The registries republished every module at the format move** (prod Medicines 0.2.2 = 0.2.1's content). Read the
+  live `latest_version` before choosing a version number.
+- **Toolchain:** the shared clone's environment is on format 0.15.0, compiler 0.15.0, enricher 0.15.1. The project's
+  plugin install is 0.48.67, but **my pane's plugin server still answers 0.14.1** (a reload does not restart a connected
+  server). Until it does, every enrich, close and publish goes through
+  `<0.48.64 plugin>/.venv/bin/python module_seat_scripts/mcp_call.py <0.48.67 plugin folder> TOOL 'JSON'`. The 0.48.67
+  folder has no `.venv` of its own; the script starts the server with `uv run`.
+- **Exports take five to ten minutes now**: always in the background with a log, never under a short timeout.
+- **cat_traits:** export refused, `export.py` line 75 `POSITION` reads no chromosome named A1…E3 (told the lead,
+  655722063). README and icon are in `spec/`; README not committed until the first tables are.
+- **Waiting for a test build, source review passed:** heart_vessels (40 atrial fibrillation rows), metabolism_kidneys
+  (40 type 2 diabetes rows), cancer_risk (40 prostate rows; first tables ever). Each needs its README heritability
+  entry. One module at a time (Anton, via the lead, 655721183).
+- **just-dna-lite's lead asks** (655684966) for the enricher's gene-validity pass at the next build of the three
+  ClinVar modules, so each gene and condition carries its mode of inheritance. Try it on one on the test registry first.
+- Kit v0.8.26 is installed by the client; the reload is typed when this pane is idle.
