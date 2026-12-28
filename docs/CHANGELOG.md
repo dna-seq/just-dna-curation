@@ -1,5 +1,12 @@
 ## 2026-12-28
 
+- **Cat traits gains six inherited illnesses and one harmless test result, in eight new rows.** The recessive ones are
+  weak muscles from kittenhood in Sphynx and Devon Rex cats (COLQ), attacks of weakness from low potassium in Burmese
+  (WNK4), muscles that are slow to relax (CLCN1), and early blindness in Persians (AIPL1) and in Bengals (KIF3B). A
+  cat needs two copies to be ill with these. The low-potassium weakness can be treated, and its text says so. The
+  Bengal row says that only two blind cats were tested for the change itself. The change that folds a Scottish Fold's
+  ears also harms its joints, and there one copy is enough (TRPV4). Two changes in F12 make a clotting test come out
+  long and harm no cat, which a vet should know before surgery. The rows are not in any published version yet.
 - **Corrected the same day: where the newest assembly reads another letter beside a deletion, no genotype is
   renamed.** The first shape of that case (above, bcae15d27) rewrote the older reference `TA` as the newer `GA` in
   every genotype, so the text for an ordinary cat stood on `GA/GA`, which on the newest assembly is a cat with two

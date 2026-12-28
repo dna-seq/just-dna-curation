@@ -36,10 +36,27 @@ The curator's order of work for this module, and why that order.
 - **Late blindness, CEP290, one row written 2026-12-28, tier S** (Menotti-Raymond 2007, abstract only, with the masked eye
   examinations of Menotti-Raymond 2010: 27 of 27 matched). Felis_catus_9.0 carries the blindness letter itself, so the
   row's reference C is the risk version (C/C risk); counted on NM_001101658.1, intron 50 +9.
+- **Five more illness rows written 2026-12-28**, all recessive, all counted on Felis_catus_9.0's own annotation:
+  - COLQ C397Y, tier F: weak muscles from kittenhood in Sphynx and Devon Rex (Abitbol 2015);
+  - CLCN1 c.1930+1G>T, tier F: stiff muscles that relax slowly, in cats of no breed (Gandolfi 2014; the 2022 survey's one
+    cat with two copies had the same signs);
+  - WNK4 Q967*, tier A: attacks of weakness from low potassium in Burmese, treatable (Gandolfi 2012);
+  - AIPL1 R193*, tier A: early blindness in Persians (Lyons 2016);
+  - KIF3B A334T, tier A: early blindness in Bengals (Cogné 2020, its article through the headless browser and its counts from
+    the supplement). Only two blind cats were typed for the change itself, which the text says; the course comes from Ofri
+    2015.
+- **Three more the same night:**
+  - TRPV4 V342F, tier F: folded ears and joint disease in Scottish Folds (Gandolfi 2016). One copy is marked risk; three
+    later sets of one-copy cats say how much it varies. The 2022 survey's place for it is wrong, so the place is the codon's.
+  - F12 c.1631G>C, tier F, and F12 c.1321delC, tier B: low clotting factor XII. Every result is neutral, because no cat bled;
+    the rows exist so that a long clotting test before surgery is not misread.
+- The README needs a heritability line for each of the six new sections (the module seat's; wording sent).
 - **ABCB1 labels** now read "ABCB1 deletion: N copies", the heading carrying the medicine context (the reviewer, 655774505).
 - **Order of work from 2026-12-28 (Anton through the lead, 655721183):** cats and dogs up to a build on real animals,
-  one module at a time. **Next cat round:** the rest of `scout/leads/rm48-cat-candidates.tsv`,
-  illness first. Deferred on the reviewer's advice: the places with disputed coordinates.
+  one module at a time. **Next cat round:** what is left of
+  `scout/leads/rm48-cat-candidates.tsv`: blood type B (CMAH, which a vet needs before a transfusion or a mating), then the
+  storage diseases of kittens, illness first. UROS c.140C>T and ARSB D520N get no row alone: the 2022 survey found both
+  harmless by themselves. Deferred on the reviewer's advice: the places with disputed coordinates.
 - **Dogs after this round** (the scout, 655723604): `scout/leads/rm48-dog-candidates.tsv`, 416 ready; start with the 84
   where the large survey found a dog with two copies (SOD1, PRCD, SLC2A9, DNM1, ABCB1 first). A row resting on OMIA
   alone needs its paper's abstract read first. The dog module's own PROGRESS.md takes this line when work starts.

@@ -1,0 +1,72 @@
+gene: WNK4
+group: low_potassium_weakness_lead
+trait: low_potassium_weakness
+verdict: added
+verdict_reason: >-
+  The change behind attacks of weakness from low blood potassium in Burmese cats, c.2899C>T, which stops the protein
+  early (pmid-23285264#q1). Tier A: one study with the genotype counts given. Every affected cat carried two copies: 34
+  mapped cats, 32 of them Burmese from Asia, Europe and Australia (pmid-23285264#q2), and nine of one family
+  (pmid-23285264#q3). No unaffected cat did, neither the family's 26 (pmid-23285264#q4) nor the unaffected Burmese
+  (pmid-23285264#q2) nor 33 cats of other breeds or none (pmid-23285264#q5). Not tier S: all of these are one paper's
+  cats, and the mapped cats and the family overlap. Not tier F: no function is measured, and the paper says the
+  mechanism is not determined (pmid-23285264#q9). The position: the 2022 survey's S2 Table places it at E1:43304422, C
+  to T (pmid-35709088#q25). The curator translated WNK4 from the assembly's annotation, forward strand: the codon that
+  starts there reads CAG, glutamine, number 967 on XM_019817922.2 as the paper counts it, and the change makes TAG, a
+  stop.
+tier:
+  value: A
+  cites:
+  - pmid-23285264#q2
+  - pmid-23285264#q4
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-23285264#q5
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-35709088#q25
+genotypes:
+- genotype: T/T
+  state: risk
+  phenotype: 'Weakness from low potassium: two copies'
+  conclusion: >-
+    Your cat carries two copies of the T version in the gene WNK4, the change that causes attacks of muscle weakness in
+    Burmese cats when potassium in the blood falls too low. All 43 affected cats in the study had two copies, and none
+    of the unaffected cats did. The first attack usually comes between two and six months of age. The cat may be weak
+    all over, or may only be unable to hold its head up. It can be treated: cats given potassium by mouth became
+    clearly stronger, and some need it for life. Tell your vet: a blood test for potassium, best during an attack,
+    shows it. Do not give potassium without a vet, because too much is dangerous.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Weakness from low potassium: one copy'
+  conclusion: >-
+    Your cat carries one copy of the T version in the gene WNK4. Cats with one copy were unaffected in the study, so
+    one copy is a carrier. A cat with one copy passes it to about half of its kittens, and two carriers can have
+    kittens with two copies.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Weakness from low potassium: no copies'
+  conclusion: >-
+    Your cat carries two copies of the C version in the gene WNK4, the ordinary pair, and none of this change.
+    Potassium can fall for other reasons, kidney disease among them, so a weak cat still needs a vet.
+studies:
+- note: pmid-23285264
+  quote: q2
+  role: anchor
+  trait: low_potassium_weakness
+  population: >-
+    43 affected cats, mostly Burmese, and 91 unaffected cats, from Asia, Australia, Europe and the USA
+  study_design: case-control
+  statistical_test: >-
+    Comparing the whole genome of affected and unaffected Burmese, then testing cats for the change
+  curator: claude-opus-5-6
+- note: pmid-35709088
+  quote: q25
+  role: other
+  trait: low_potassium_weakness
+  population: >-
+    11,036 cats tested by a commercial laboratory, of many breeds and countries
+  study_design: survey
+  statistical_test: >-
+    Testing each cat for the change at the place the table gives on the cat genome
+  curator: claude-opus-5-6

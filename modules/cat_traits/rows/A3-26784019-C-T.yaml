@@ -1,0 +1,80 @@
+gene: KIF3B
+group: early_blindness_lead
+trait: early_blindness
+verdict: added
+verdict_reason: >-
+  The likely cause of early blindness in Bengal cats, KIF3B c.1000G>A, alanine 334 to threonine (pmid-32386558#q2).
+  Tier A: one study with the genotype counts given. Among 195 cats whose whole genome was read, the two with two copies
+  were both blind and nine carried one, eight of them known carriers by pedigree (pmid-32386558#q4, #q5, #q6). A scan
+  of 98 Bengals, 44 of them affected, pointed to the same chromosome (pmid-32386558#q1), but those cats were not typed
+  for the change itself, so the text gives the two. The two blind cats also shared a change in CHD6 (pmid-32386558#q7).
+  Not tier F: the breakdown of the retina in kittens with two copies is shown (pmid-32386558#q8), and the change's
+  effect on the protein is left to further study (pmid-32386558#q9). The course and the recessive inheritance come from
+  the earlier study of the same disease (pmid-26258614#q1, #q3, #q5, #q6). The position is the paper's own, A3:26784019
+  C to T on Felis_catus_9.0 (pmid-32386558#q4), and the 2022 survey's the same in the gene's letters
+  (pmid-35709088#q28). The curator translated KIF3B from the assembly's annotation (XM_003983627.5, reverse strand):
+  codon 334 reads GCC, alanine, and starts there, and the change makes ACC, threonine.
+tier:
+  value: A
+  cites:
+  - pmid-32386558#q4
+  - pmid-32386558#q6
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-32386558#q1
+genotypes:
+- genotype: T/T
+  state: risk
+  phenotype: 'Early blindness, Bengal change: two copies'
+  conclusion: >-
+    Your cat carries two copies of the T version in the gene KIF3B, the likely cause of early blindness in Bengal cats.
+    In the study that found it, the two cats with two copies were both blind. Only two were tested for the change
+    itself, so how surely it leads to blindness is not measured. In Bengals with this disease the light-sensing layer
+    at the back of the eye starts to die at about two months of age. Failing sight usually shows only at about one year
+    or later. There is no cure. Tell your vet: an eye examination shows how far it has gone.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Early blindness, Bengal change: one copy'
+  conclusion: >-
+    Your cat carries one copy of the T version in the gene KIF3B. The disease needs two copies, so one copy is a
+    carrier. A cat with one copy passes it to about half of its kittens, and two carriers can have kittens with two
+    copies.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Early blindness, Bengal change: no copies'
+  conclusion: >-
+    Your cat carries two copies of the C version in the gene KIF3B, the ordinary pair, and none of this change. Other
+    changes and other illnesses can harm a cat's sight, so a cat that seems to see less still needs a vet.
+studies:
+- note: pmid-32386558
+  quote: q4
+  role: anchor
+  trait: early_blindness
+  population: >-
+    98 Bengal cats, 44 of them with the disease, and 195 cats of many breeds whose whole genome was read
+  study_design: case-control
+  statistical_test: >-
+    Comparing affected and unaffected Bengals across the genome, then reading the whole genome of a family of three and
+    of other cats
+  curator: claude-opus-5-6
+- note: pmid-26258614
+  quote: q1
+  role: other
+  trait: early_blindness
+  population: >-
+    A family of Bengal cats with the disease, 33 of them followed by eye examination
+  study_design: cohort
+  statistical_test: >-
+    Following the eyes of kittens from planned matings
+  curator: claude-opus-5-6
+- note: pmid-35709088
+  quote: q28
+  role: other
+  trait: early_blindness
+  population: >-
+    11,036 cats tested by a commercial laboratory, of many breeds and countries
+  study_design: survey
+  statistical_test: >-
+    Testing each cat for the change at the place the table gives on the cat genome
+  curator: claude-opus-5-6

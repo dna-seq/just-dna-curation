@@ -18,6 +18,12 @@ traits:
   long_hair: null              # a long coat, from two broken copies of FGF5
   pk_anaemia: null             # red cells that break down early, from too little pyruvate kinase
   retina_loss: null            # the retina slowly dying, ending in blindness (progressive retinal atrophy)
+  early_blindness: null        # the retina dying in the first months of life (early progressive retinal atrophy)
+  nerve_muscle_weakness: null  # muscles that tire quickly from kittenhood (congenital myasthenic syndrome)
+  low_potassium_weakness: null # attacks of weakness when potassium in the blood falls (hypokalaemic polymyopathy)
+  stiff_muscles: null          # muscles slow to relax after they tighten (myotonia congenita)
+  fold_joint_disease: null     # folded ears with diseased cartilage and bone (osteochondrodysplasia)
+  long_clotting_test: null     # a long clotting time in the laboratory without bleeding (factor XII deficiency)
 
 tiers:
   - name: F
@@ -94,6 +100,36 @@ groups:
     source: >-
       Menotti-Raymond 2007 (PMID 17507457) and Menotti-Raymond 2010 (PMID 19747862), with the position from Anderson
       2022 (PMID 35709088)
+  early_blindness_lead:
+    method: expert-curated
+    category: "Early blindness: the light-sensing layer at the back of the eye dies in the first months of life"
+    source: >-
+      Lyons 2016 (PMID 27030474) for the Persian change, and Cogné 2020 (PMID 32386558) with Ofri 2015 (PMID 26258614) for
+      the Bengal change, with positions from Anderson 2022 (PMID 35709088)
+  nerve_muscle_weakness_lead:
+    method: expert-curated
+    category: "Weak muscles from kittenhood: the signal from nerve to muscle goes wrong, so the muscles tire quickly"
+    source: "Abitbol 2015 (PMID 26327126), with the position from Anderson 2022 (PMID 35709088)"
+  low_potassium_weakness_lead:
+    method: expert-curated
+    category: "Attacks of weakness from low potassium: when potassium in the blood falls too low, the muscles give way"
+    source: "Gandolfi 2012 (PMID 23285264), with the position from Anderson 2022 (PMID 35709088)"
+  stiff_muscles_lead:
+    method: expert-curated
+    category: "Stiff muscles: after tightening, the muscles are slow to relax, which stiffens the walk and the jaw"
+    source: "Gandolfi 2014 (PMID 25356766), with the position from Anderson 2022 (PMID 35709088)"
+  fold_joint_disease_lead:
+    method: expert-curated
+    category: "Folded ears and joint disease: the change that folds a Scottish Fold's ears also harms its cartilage and bone"
+    source: >-
+      Gandolfi 2016 (PMID 27063440), with Rorden 2021 (PMID 34406467), Sartore 2023 (PMID 38055304) and Anderson 2022 (PMID
+      35709088) on cats with one copy
+  long_clotting_test_lead:
+    method: expert-curated
+    category: "A long clotting test without bleeding: too little clotting factor XII, which matters only for reading a blood test"
+    source: >-
+      Bender 2015 (PMID 24793828), Maruyama 2017 (PMID 28392508) and Maruyama 2019 (PMID 31022435), with a position from
+      Anderson 2022 (PMID 35709088)
 directions: [higher, lower, unknown]
 
 orientation: >-
@@ -103,7 +139,9 @@ orientation: >-
 weight_scales:
   none:
     compute: none
-    groups: [kidney_cysts_lead, heart_muscle_lead, medicine_poisoning_lead, slow_clotting_lead, cystine_stones_lead, curly_coat_lead, long_hair_lead, pk_anaemia_lead, retina_loss_lead]
+    groups: [kidney_cysts_lead, heart_muscle_lead, medicine_poisoning_lead, slow_clotting_lead, cystine_stones_lead, curly_coat_lead, long_hair_lead, pk_anaemia_lead, retina_loss_lead,
+      early_blindness_lead, nerve_muscle_weakness_lead, low_potassium_weakness_lead, stiff_muscles_lead,
+      fold_joint_disease_lead, long_clotting_test_lead]
 
 significance:
   # Not the human bars: these papers test one change in tens or hundreds of cats. A row carries a label only where its
@@ -151,3 +189,22 @@ heritability_unknown:
   retina_loss_lead: >-
     Not applicable. This is a single change that a cat carries none, one or two copies of, so there is no share of the
     differences between cats to divide up; other changes and illnesses also harm the retina
+  early_blindness_lead: >-
+    Not applicable. Each of these is a single change that a cat carries none, one or two copies of, so there is no share of the
+    differences between cats to divide up; other changes and illnesses also harm the retina
+  nerve_muscle_weakness_lead: >-
+    Not applicable. This is a single change that a cat carries none, one or two copies of, so there is no share of the
+    differences between cats to divide up
+  low_potassium_weakness_lead: >-
+    Not applicable. This is a single change that a cat carries none, one or two copies of, so there is no share of the
+    differences between cats to divide up
+  stiff_muscles_lead: >-
+    Not applicable. This is a single change that a cat carries none, one or two copies of, so there is no share of the
+    differences between cats to divide up
+  fold_joint_disease_lead: >-
+    Not applicable. This is a single change that a cat carries none, one or two copies of, so there is no share of the
+    differences between cats to divide up; how ill a cat with
+    one copy becomes varies, and no study has measured what adds to it
+  long_clotting_test_lead: >-
+    Not applicable. Each of these is a single change that a cat carries none, one or two copies of, so there is no share of the
+    differences between cats to divide up

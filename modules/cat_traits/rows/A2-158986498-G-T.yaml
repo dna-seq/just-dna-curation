@@ -1,0 +1,68 @@
+gene: CLCN1
+group: stiff_muscles_lead
+trait: stiff_muscles
+verdict: added
+verdict_reason: >-
+  The change behind muscles that relax too slowly (myotonia congenita) in cats, c.1930+1G>T, the first letter after
+  exon 16 (pmid-25356766#q2). Tier F: affected cats' own RNA lacks exons 15 and 16 (pmid-25356766#q3), and the change
+  travels with the illness: five affected cats, all with two copies (pmid-25356766#q1, #q8), and no healthy cat with
+  two, three of 35 from the same population carrying one (pmid-25356766#q4) and none in 26 breeds (pmid-25356766#q5). A
+  sixth cat with two copies, found in another country by the 2022 survey, had the same signs by its owner's account
+  (pmid-35709088#q29, #q30). Recessive (pmid-25356766#q6). The position: the survey's S2 Table places it at
+  A2:158986498, G to T (pmid-35709088#q26). The curator counted it on the assembly's annotation (NM_001305027.1,
+  forward strand): the exon that ends at c.1930 ends at A2:158986497, so the next letter is the place, and the assembly
+  reads G.
+tier:
+  value: F
+  cites:
+  - pmid-25356766#q3
+  - pmid-25356766#q4
+flags:
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-35709088#q26
+genotypes:
+- genotype: T/T
+  state: risk
+  phenotype: 'Stiff muscles: two copies'
+  conclusion: >-
+    Your cat carries two copies of the T version in the gene CLCN1, the change that makes muscles slow to relax after
+    they tighten. All five affected cats in the study had two copies, and no healthy cat did. They had a tongue that
+    stuck out, a jaw that opened only a little, drooling, bulky neck and upper-leg muscles and a short, stiff stride. A
+    sixth cat, found later, also fainted when startled. There is no cure, but knowing the cause helps a vet give the
+    right care: that sixth cat was first treated for something else. Tell your vet about this result.
+- genotype: G/T
+  state: neutral
+  phenotype: 'Stiff muscles: one copy'
+  conclusion: >-
+    Your cat carries one copy of the T version in the gene CLCN1. Cats with one copy were healthy in the study, so one
+    copy is a carrier. A cat with one copy passes it to about half of its kittens, and two carriers can have kittens
+    with two copies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Stiff muscles: no copies'
+  conclusion: >-
+    Your cat carries two copies of the G version in the gene CLCN1, the ordinary pair, and none of this change. A stiff
+    walk has many other causes, so a stiff cat still needs a vet.
+studies:
+- note: pmid-25356766
+  quote: q4
+  role: anchor
+  trait: stiff_muscles
+  population: >-
+    5 affected cats and 35 healthy cats of one stray population in Canada, and other cats of 26 breeds and of no breed
+  study_design: segregation
+  statistical_test: >-
+    Reading the gene and its RNA in affected cats, then testing healthy cats for the change
+  curator: claude-opus-5-6
+- note: pmid-35709088
+  quote: q29
+  role: other
+  trait: stiff_muscles
+  population: >-
+    11,036 cats tested by a commercial laboratory, of many breeds and countries
+  study_design: survey
+  statistical_test: >-
+    Testing each cat for the change at the place the table gives on the cat genome, and asking the owner of the one cat
+    with two copies about its health
+  curator: claude-opus-5-6

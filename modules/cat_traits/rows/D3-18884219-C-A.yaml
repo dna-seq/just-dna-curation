@@ -1,0 +1,92 @@
+gene: TRPV4
+group: fold_joint_disease_lead
+trait: fold_joint_disease
+verdict: added
+verdict_reason: >-
+  The change behind the folded ears and the bone disease of Scottish Fold cats, c.1024G>T, valine 342 to phenylalanine
+  (pmid-27063440#q2). Tier F: in cells the changed channel behaves differently (pmid-27063440#q4, #q5), and the change
+  travels with the trait: a scan of 44 folds and 54 controls led to it (pmid-27063440#q1), and none of 648 unaffected
+  cats carried it (pmid-27063440#q3). Later sets agree, every fold with one copy and no straight-eared cat with any: 85
+  against 75 (pmid-35709088#q31), 12 against 5 (pmid-38055304#q1, #q2) and 10 against 12 (pmid-34406467#q1). Dominant,
+  and dose matters. Two copies cripple (pmid-38055304#q6; pmid-34406467#q3). One copy varies: 1 of 12 folds showed
+  signs (pmid-38055304#q3) and blinded X-rays were on average worse but mild (pmid-34406467#q2). One copy is marked
+  risk all the same, because it gives the disease as well as the ears. The position is the curator's and the scout's,
+  from the codon: on XM_023241517.1, reverse strand, codon 342 reads GTC and starts at D3:18884219, and C to A on the
+  genome makes TTC, phenylalanine. The 2022 survey's S2 Table prints D3:18884250, which lies in another codon, so it is
+  not used.
+tier:
+  value: F
+  cites:
+  - pmid-27063440#q3
+  - pmid-27063440#q4
+flags:
+- token: 'position_from_codon'
+  cites:
+  - pmid-27063440#q2
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Folded-ear joint disease: two copies'
+  conclusion: >-
+    Your cat carries two copies of the A version in the gene TRPV4, the change that folds the ears of Scottish Fold
+    cats and also harms their cartilage and bone. With two copies the disease is severe: the joints get worse until the
+    cat cannot walk. Tell your vet soon. X-rays of the legs and tail show how far it has gone, and pain can be treated.
+- genotype: A/C
+  state: risk
+  phenotype: 'Folded-ear joint disease: one copy'
+  conclusion: >-
+    Your cat carries one copy of the A version in the gene TRPV4, the change that folds the ears of Scottish Fold cats.
+    The same change can harm cartilage and bone, and one copy is enough. How much varies: in one study 1 of 12 cats
+    with one copy showed signs, and in another their X-rays were on average a little worse than those of straight-eared
+    cats. Watch for a stiff walk, a stiff tail, less jumping or sore paws, and tell your vet, because pain can be
+    treated. In short-legged cats this change can cause severe pain. Ears of another shape can hide it. Two cats with
+    this change should not have kittens together: about a quarter would carry two copies, which is severe.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Folded-ear joint disease: no copies'
+  conclusion: >-
+    Your cat carries two copies of the C version in the gene TRPV4, the ordinary pair, and none of the change that
+    folds the ears of Scottish Fold cats and harms their joints. Older cats often get stiff joints for other reasons,
+    so a stiff or lame cat still needs a vet.
+studies:
+- note: pmid-27063440
+  quote: q2
+  role: anchor
+  trait: fold_joint_disease
+  population: >-
+    44 Scottish Fold cats and 54 control cats, then 648 unaffected cats
+  study_design: case-control
+  statistical_test: >-
+    Comparing the whole genome of folds and control cats, then testing unaffected cats, and the changed protein in
+    cells
+  curator: claude-opus-5-6
+- note: pmid-38055304
+  quote: q3
+  role: other
+  trait: fold_joint_disease
+  population: >-
+    12 Scottish Fold and 5 Scottish Straight cats of two Italian catteries
+  study_design: cohort
+  statistical_test: >-
+    Reading the change in each cat, then examining the folds, some of them again a year and a half later
+  curator: claude-opus-5-6
+- note: pmid-34406467
+  quote: q2
+  role: other
+  trait: fold_joint_disease
+  population: >-
+    22 cats from Scottish Fold breeding, 10 with folded ears and 12 with straight ears
+  study_design: cohort
+  statistical_test: >-
+    Four readers scoring X-rays without knowing which cats had folded ears
+  curator: claude-opus-5-6
+- note: pmid-35709088
+  quote: q31
+  role: other
+  trait: fold_joint_disease
+  population: >-
+    85 Scottish Fold and 75 Scottish Straight cats, of 11,036 cats tested by a commercial laboratory
+  study_design: survey
+  statistical_test: >-
+    Testing each cat for the change and comparing it with the shape of its ears
+  curator: claude-opus-5-6

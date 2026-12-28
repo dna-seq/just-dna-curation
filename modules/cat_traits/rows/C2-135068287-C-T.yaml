@@ -1,0 +1,73 @@
+gene: COLQ
+group: nerve_muscle_weakness_lead
+trait: nerve_muscle_weakness
+verdict: added
+verdict_reason: >-
+  The change behind the inherited muscle weakness of Sphynx and Devon Rex cats, c.1190G>A, cysteine 397 to tyrosine
+  (pmid-26327126#q2). Tier F: it travels with the illness and is shown in the cat's own tissue. All three affected
+  cats, two Sphynx and one unrelated Devon Rex, carried two copies, and all 24 healthy relatives carried one or none
+  (pmid-26327126#q3, #q4, #q5); none of 306 control cats of 14 breeds carried two, and 3 of 81 unrelated Sphynx carried
+  one (pmid-26327126#q6). In an affected kitten's muscle, the enzyme that this gene's protein holds in place was
+  scattered and faint where her healthy littermate's was not (pmid-26327126#q7). That tissue is one cat's, and three
+  affected cats is a small number, which the text says. Recessive (pmid-26327126#q3). The position: the 2022 survey's
+  S2 Table places it at C2:135068287 and prints the gene's letters, G to A (pmid-35709088#q24); the gene runs on the
+  reverse strand, so on the genome it is C to T. The curator translated COLQ from the assembly's annotation
+  (XM_003992132.3): codon 397 reads TGC, cysteine, with its middle letter at C2:135068287, and the change makes TAC,
+  tyrosine.
+tier:
+  value: F
+  cites:
+  - pmid-26327126#q3
+  - pmid-26327126#q7
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-26327126#q6
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-35709088#q24
+genotypes:
+- genotype: T/T
+  state: risk
+  phenotype: 'Weak muscles from kittenhood: two copies'
+  conclusion: >-
+    Your cat carries two copies of the T version in the gene COLQ, the change that causes an inherited muscle weakness
+    in Sphynx and Devon Rex cats. The signal from nerve to muscle does not end properly, so the muscles tire quickly.
+    All three affected cats in the study had two copies, and none of the healthy cats did. Signs start in the first
+    months of life: weakness, a drooping head and shoulder blades held high. Swallowing can be hard, and a cat can
+    choke on its food. Tell your vet, and ask how to feed the cat safely; the breeder in the study put the food on a
+    raised platform and watched the cat eat.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Weak muscles from kittenhood: one copy'
+  conclusion: >-
+    Your cat carries one copy of the T version in the gene COLQ. Cats with one copy were healthy in the study, so one
+    copy is a carrier. A cat with one copy passes it to about half of its kittens, and two carriers can have kittens
+    with two copies.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Weak muscles from kittenhood: no copies'
+  conclusion: >-
+    Your cat carries two copies of the C version in the gene COLQ, the ordinary pair, and none of this change. Muscle
+    weakness has other causes, so a weak cat still needs a vet.
+studies:
+- note: pmid-26327126
+  quote: q3
+  role: anchor
+  trait: nerve_muscle_weakness
+  population: >-
+    3 affected cats and 24 healthy relatives, and 306 other cats of 14 breeds in Europe
+  study_design: segregation
+  statistical_test: >-
+    Reading the gene in affected cats, then testing their relatives and unrelated cats for the change
+  curator: claude-opus-5-6
+- note: pmid-35709088
+  quote: q24
+  role: other
+  trait: nerve_muscle_weakness
+  population: >-
+    11,036 cats tested by a commercial laboratory, of many breeds and countries
+  study_design: survey
+  statistical_test: >-
+    Testing each cat for the change at the place the table gives on the cat genome
+  curator: claude-opus-5-6

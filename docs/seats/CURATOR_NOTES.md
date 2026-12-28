@@ -2,6 +2,21 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, ~22:00 UTC, unattended, before a reset)
+
+**Cat traits: eight new rows** (COLQ, WNK4, CLCN1, AIPL1, KIF3B, TRPV4, two of F12), twelve corpus notes, six new sections. They
+need six README heritability lines from the module seat; the wording was sent to `#just-dna-curation>cat_traits` and passed
+the row check and the export here. `check alleles` on all 24 rows found no mismatch and ended at exit 4: Ensembl's
+cat records for two rows could not be read, so those two stay unknown there.
+**Medicines 0.3.4 is on hold, and nothing in it is mine to do:** an ordinary genome file is silent at the *8 and *39 places,
+and Anton is asked how the app treats silence (just-dna-lite/lead, 655888623). *13 and *15 are not in the module (NA19239,
+NA19917; 655879649): candidates for the next pairs after *35.
+**Next:** cat blood type B (CMAH), then kittens' storage diseases, then dogs (PROGRESS.md of cat_traits says the order).
+**How the round ran:** generators `notes_r2/r3.py`, `rows_r2/r3.py`, `codon2.py` in `curator-scripts/cat`; r3 takes `TREE`, the
+tree to write into. Work in the `cur-push` worktree, never the shared clone, where another seat's unpushed commits sit. PMC's
+page through the headless browser (`PLAYWRIGHT_BROWSERS_PATH` = the cache's `ms-playwright`) gives texts Europe PMC refuses.
+`check rows` and `export` read every module's files and take ten minutes on a cold disk: start them detached and go on.
+
 ## State (2026-12-28, ~19:45 UTC, unattended, now on Fable 5.2)
 
 **Medicines CYP2C19 *8, *9, *39 are pushed (8e0771f01) and announced (655851480 in `#agent-chat>drug response`): 168 rows,

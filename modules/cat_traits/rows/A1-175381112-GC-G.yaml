@@ -1,0 +1,78 @@
+gene: F12
+group: long_clotting_test_lead
+trait: long_clotting_test
+verdict: added
+verdict_reason: >-
+  The other of two changes that lower clotting factor XII in cats, a deleted letter in F12, c.1321delC, which shifts
+  the frame at codon 441 and stops the protein early (pmid-24793828#q2, #q3, #q4). Tier B: the paper is held as its
+  abstract only, which names 4 normal and 8 deficient cats and gives no count by the number of copies
+  (pmid-24793828#q1). A second laboratory found it often among 26 cats low in factor XII, again with no count by
+  genotype (pmid-31022435#q1, #q3). Every result is neutral, because this is a laboratory finding and no illness: none
+  of those 26 cats had bled abnormally (pmid-31022435#q2). It has always been seen together with the other change in
+  this gene, c.1631G>C (pmid-35709088#q35), which the text says. The position: on NM_001168212.2, forward strand,
+  c.1321 is A1:175381114, the second of two C's, so the leftmost spelling is A1:175381112 GC to G.
+tier:
+  value: B
+  cites:
+  - pmid-24793828#q1
+  - pmid-31022435#q2
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-24793828#q1
+- token: 'position_from_codon'
+  cites:
+  - pmid-24793828#q3
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Long clotting test, deletion: two copies'
+  conclusion: >-
+    Your cat carries two copies of a one-letter deletion in the gene F12, which lowers clotting factor XII. This is not
+    known to harm a cat: none of 26 cats low in this factor had bled abnormally. It can make one blood clotting test,
+    the aPTT, come out much too long. Tell your vet before any operation, so that a long result is not mistaken for a
+    bleeding disease. The vet can still check for the other causes, because a cat can have both.
+- genotype: G/GC
+  state: neutral
+  phenotype: 'Long clotting test, deletion: one copy'
+  conclusion: >-
+    Your cat carries one copy of a one-letter deletion in the gene F12, which lowers clotting factor XII. Cats with
+    this deletion have so far always carried the other F12 change too, so read that result with this one. If a clotting
+    test before an operation comes out long, tell your vet about both.
+- genotype: GC/GC
+  state: neutral
+  phenotype: 'Long clotting test, deletion: no copies'
+  conclusion: >-
+    Your cat has the ordinary pair here in the gene F12, and none of this deletion. If a clotting test comes out long,
+    the vet should look for another cause.
+studies:
+- note: pmid-24793828
+  quote: q1
+  role: anchor
+  trait: long_clotting_test
+  population: >-
+    12 cats of one colony of domestic shorthairs in the USA, 8 of them low in factor XII
+  study_design: case-control
+  statistical_test: >-
+    Reading the gene and its RNA in deficient and normal cats
+  curator: claude-opus-5-6
+- note: pmid-31022435
+  quote: q2
+  role: other
+  trait: long_clotting_test
+  population: >-
+    26 cats low in factor XII, of several breeds, sent to a laboratory in the USA
+  study_design: case series
+  statistical_test: >-
+    Reading the gene in cats low in factor XII and comparing it with how low the factor was
+  curator: claude-opus-5-6
+- note: pmid-35709088
+  quote: q35
+  role: other
+  trait: long_clotting_test
+  population: >-
+    11,036 cats tested by a commercial laboratory, of many breeds and countries
+  study_design: survey
+  statistical_test: >-
+    Testing each cat for the change at the place the table gives on the cat genome
+  curator: claude-opus-5-6

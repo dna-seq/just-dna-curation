@@ -1,0 +1,70 @@
+gene: AIPL1
+group: early_blindness_lead
+trait: early_blindness
+verdict: added
+verdict_reason: >-
+  The change behind early blindness in Persian cats, c.577C>T, which stops the protein at codon 193 (pmid-27030474#q1).
+  Tier A: one study with the genotype counts given. In a research colony of 85 cats, the 26 blind cats all carried two
+  copies, each confirmed by an eye specialist, and the 59 sighted cats carried one or none (pmid-27030474#q2, #q5).
+  Among 1,044 cats sent in for other tests, 24 carried one copy and none two (pmid-27030474#q3). No independent set of
+  blind cats: the colony is one family. Not tier F: no function is measured. Recessive, by those counts. The position:
+  the 2022 survey's S2 Table places it at E1:940445, C to T (pmid-35709088#q27). The curator translated AIPL1 from the
+  assembly's annotation (XM_023243858.1, forward strand): codon 193 reads CGA, arginine, and starts there, and the
+  change makes TGA, a stop.
+tier:
+  value: A
+  cites:
+  - pmid-27030474#q2
+  - pmid-27030474#q5
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-27030474#q4
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-35709088#q27
+genotypes:
+- genotype: T/T
+  state: risk
+  phenotype: 'Early blindness, Persian change: two copies'
+  conclusion: >-
+    Your cat carries two copies of the T version in the gene AIPL1, the change that makes Persian cats go blind early
+    in life. In the study, all 26 blind cats of one family had two copies, and none of its 59 sighted cats did. The
+    light-sensing layer at the back of the eye dies quickly. There is no cure. Tell your vet: an eye examination shows
+    how far it has gone. A blind cat can live well indoors when its food, litter tray and furniture stay where they
+    are.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Early blindness, Persian change: one copy'
+  conclusion: >-
+    Your cat carries one copy of the T version in the gene AIPL1. Cats with one copy could see in the study, so one
+    copy is a carrier. A cat with one copy passes it to about half of its kittens, and two carriers can have kittens
+    with two copies.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Early blindness, Persian change: no copies'
+  conclusion: >-
+    Your cat carries two copies of the C version in the gene AIPL1, the ordinary pair, and none of this change. Other
+    changes and other illnesses can harm a cat's sight, so a cat that seems to see less still needs a vet.
+studies:
+- note: pmid-27030474
+  quote: q2
+  role: anchor
+  trait: early_blindness
+  population: >-
+    85 Persian cats of one research family, 26 of them blind, and more than 1,600 other cats of 40 breeds and of no
+    breed
+  study_design: segregation
+  statistical_test: >-
+    Reading the whole genome of three cats of the family, then testing the family and other cats for the change
+  curator: claude-opus-5-6
+- note: pmid-35709088
+  quote: q27
+  role: other
+  trait: early_blindness
+  population: >-
+    A part of 11,036 cats tested by a commercial laboratory, of many breeds and countries
+  study_design: survey
+  statistical_test: >-
+    Testing each cat for the change at the place the table gives on the cat genome
+  curator: claude-opus-5-6
