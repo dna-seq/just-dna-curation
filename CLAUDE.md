@@ -186,6 +186,10 @@ verdicts only.
   Where the newest assembly itself carries the change, or runs the other way there, the change and ten letters either
   side are compared whole and the letters rewritten in every cell that names one; a reader's sentence naming a letter
   that is different there refuses the export.
+  **Where the newest assembly reads another letter on the very letter a deletion or insertion is written from, and
+  nothing else differs, the change is written as the paper's stretch against the new letters** (the cat's FGF5
+  deletion `TA>T` comes out `GA>T`): carried letter by letter it would say `GA>G`, an animal nobody described.
+  Any other difference in the stretch still refuses the row.
   `check alleles` and `check indels` read the same line, so a row is held against the assembly it stands on and
   never against the one the spec publishes on.
   The rows do not move — they keep the position their paper states, which is what a reviewer follows back to a

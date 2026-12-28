@@ -87,6 +87,22 @@ def test_every_letter_of_a_deletion_is_checked(tmp_path: Path, monkeypatch: pyte
     assert len(refusals) == 1 and "neither" in refusals[0]
 
 
+def test_a_deletion_written_from_a_letter_the_new_assembly_reads_differently(tmp_path: Path,
+                                                                             monkeypatch: pytest.MonkeyPatch) -> None:
+    """The newest cat reads G where the older reads T beside FGF5's deleted A. Letter by letter that is GA>G, a cat
+    nobody described; the paper's cat is the older letter with the deletion, GA>T."""
+    pos = 138
+    ref = SEQ3[pos - 1:pos + 1]                                     # the anchor and the one deleted letter
+    here = _other(ref[0]) if _other(ref[0]) != ref[1] else next(b for b in "ACGT" if b not in ref)
+    _world(tmp_path, monkeypatch, new=NEW[:pos - 1 + SHIFT] + here + NEW[pos + SHIFT:])
+    v, s = [_v(pos, ref, ref[0])], [["", "3", str(pos), ref, "1"]]
+    refusals, out = _run(v, s)
+    assert refusals == []
+    assert v[0][1:5] == ["3", str(pos + SHIFT), here + ref[1], ref[0]] and s[0][1:4] == v[0][1:4]
+    assert v[0][5:] == [f"{here + ref[1]}/{ref[0]}", ref[0], "risk"]
+    assert any("beside the change" in name for name in out.counts)
+
+
 def test_two_variants_at_one_position_are_two_sites(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     pos = 138
     ref, alt = SEQ3[pos - 1], _other(SEQ3[pos - 1])
