@@ -19,19 +19,23 @@ effect:
   effect_allele: T
   effect_size: 1.03
   effect_measure: OR
-  effect_model: unknown
+  effect_unit: >-
+    odds ratio per copy of the effect allele, from logistic regression with an additive genetic model in
+    unrelated UK Biobank participants of white British ancestry
+  effect_model: per_allele
   direction: higher
   weight_scale: none
   cites:
   - pmid-30804566#q70
+  - pmid-30804566#q12
+  - pmid-30804566#q187
 genotypes:
 - genotype: C/C
   state: neutral
   phenotype: "Insomnia: 0 T copies"
   conclusion: >-
     At this spot near the HNRNPA1L3 gene you carry two copies of the C version. In a study of about 238,000 people,
-    the T version went with higher odds of frequent insomnia symptoms than the C version (1.03 times the odds; the
-    paper does not say how it depends on the number of copies, and we could not verify that). The strength of the
+    the T version went with higher odds of frequent insomnia symptoms than the C version (1.03 times the odds for each copy). The strength of the
     result was measured in the study's main analysis, and the multiple of the odds comes from a separate one that
     used unrelated participants only. The T version is the less common one (on about 49 % of chromosomes in the UK
     Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings than by any single
@@ -39,11 +43,10 @@ genotypes:
     sleeping is for a doctor to assess.
 - genotype: C/T
   state: neutral
-  phenotype: "Insomnia: 1 T (1.03× odds)"
+  phenotype: "Insomnia: 1 T (1.03× odds/copy)"
   conclusion: >-
     At this spot near the HNRNPA1L3 gene you carry one copy of the T version and one of the C version. In a study of
-    about 238,000 people, the T version went with higher odds of frequent insomnia symptoms than the C version (1.03
-    times the odds; the paper does not say how it depends on the number of copies, and we could not verify that).
+    about 238,000 people, the T version went with higher odds of frequent insomnia symptoms than the C version (1.03 times the odds for each copy).
     The strength of the result was measured in the study's main analysis, and the multiple of the odds comes from a
     separate one that used unrelated participants only. The T version is the less common one (on about 49 % of
     chromosomes in the UK Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings
@@ -51,11 +54,10 @@ genotypes:
     persistent trouble sleeping is for a doctor to assess.
 - genotype: T/T
   state: neutral
-  phenotype: "Insomnia: 2 T (1.03× odds)"
+  phenotype: "Insomnia: 2 T (1.03× odds/copy)"
   conclusion: >-
     At this spot near the HNRNPA1L3 gene you carry two copies of the T version. In a study of about 238,000 people,
-    the T version went with higher odds of frequent insomnia symptoms than the C version (1.03 times the odds; the
-    paper does not say how it depends on the number of copies, and we could not verify that). The strength of the
+    the T version went with higher odds of frequent insomnia symptoms than the C version (1.03 times the odds for each copy). The strength of the
     result was measured in the study's main analysis, and the multiple of the odds comes from a separate one that
     used unrelated participants only. The T version is the less common one (on about 49 % of chromosomes in the UK
     Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings than by any single
@@ -78,7 +80,7 @@ studies:
   effect_size: 1.03
   effect_measure: OR
   study_design: gwas
-  analysis_note: "The strength of the result comes from a model that allows for people being related, and the multiple of the odds from a separate model of unrelated people only , per copy of T"
+  analysis_note: "The strength of the result comes from a model that allows for people being related, and the multiple of the odds from a separate model of unrelated people only, per copy of T"
   statistical_test: >-
     The strength of the result comes from a model that allows for people being related, and the multiple of the odds
     from a separate model of unrelated people only
