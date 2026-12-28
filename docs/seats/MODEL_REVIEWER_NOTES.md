@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 28 December · End-to-end app review
+
+[Anton asked for a review from the app controls](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655895587). My earlier HTML checks began after annotation. Done when I have used the app to create a cohort, add public genome files, annotate, compare and open the results, or documented where a reader gets blocked. Check the first visit, a returning user and someone checking the evidence. Built the interface at Lite 8da1d6ca. The isolated API job is queued.
+
 ## 28 December · Fixed columns preview
 
 [Posted a browser preview](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655891997) using the real focused report. The first three column positions stayed fixed at both ends of a horizontal scroll at 901 and 1366 px. At 390 px the cards fit. [Lite accepted the change](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655891985). Verify the actual build, keyboard focus and every variant destination once ready. The preview changes no released code. [Medicines tests reported by Lite](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655891084) still leave the rule for silent files open.
