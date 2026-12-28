@@ -9,6 +9,12 @@
   *39 to the panel; the patch is counted on the same 101 people before it is released. just-dna-lite adds a sentence beside
   every medicine result saying which versions a test knows.
 
+- **`curate index` writes one line per condition, `index/conditions.csv`.** For each module and trait it counts the
+  rows, the rows that state odds, how many of those say per copy and how many use another model, and names the row
+  whose odds lie furthest from 1. The cohort chart and the paper's figure need these beside how common a condition is
+  and at what age, which the scout's table holds; this is the half that comes from our rows. A dropped row counts for
+  nothing, a trait measured only in betas is listed with zero rows of odds, and the rows of a module of one condition
+  (blood clots, coronary disease), which name no trait, stand on a line whose trait is empty.
 - **Medicines gets no new release: the thiopurine medicines wait too.** just-dna-lite counted the 0.3.3 test build on
   the seven cohort genomes. NUDT15 now gives a called pair in all seven, after its two reference letters were filled.
   TPMT gives one in none: six files have no reading at rs1142345, which lies in a stretch the app never assumes to hold

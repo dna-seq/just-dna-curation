@@ -157,7 +157,11 @@ verdicts only.
   it lacks is copied in, every table it holds is left untouched (a module that gains a kind of table it did not have,
   as statin_response gains a gene keyed on an allele pair).
 - `uv run curate index [--check]`: the joint index, `index/variants.csv` and `index/studies.csv`, from every module's
-  seed and rows and the corpus; `--check` exits 1 when the committed copy is stale.
+  seed and rows and the corpus, and `index/conditions.csv`, one line per module and trait: how many rows it has, how
+  many state odds, how many of those say per copy, and its largest odds. A chart of conditions draws from the last;
+  a trait whose rows state no odds is listed with a zero and never left out, and the rows of a module of one
+  condition, which name no trait, stand on a line whose trait is empty. `--check` exits 1 when the committed
+  copy is stale.
 - `uv run curate export MODULE [--out DIR]`: the rows and the seed written as `variants.csv` and `studies.csv`
   (default the module's `spec/`), and a panel module's diplotype rows as `diplotypes.csv` with its other two tables carried, every line parsed by the installed just-dna-format (exit 1 refused, nothing written); and
   `modules/<name>/quote_sources.csv`, the cached file each exported quote was located in, and
