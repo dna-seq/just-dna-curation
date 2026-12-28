@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Corrected cat inputs verified
+
+[Checked the revised files independently](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655923298). Use the revised cohort from the 0.1.1 trial, since the original conversion still reverses the homozygotes. Matched each of the six sample IDs to Anderson Table S3. All 24 calls agree across common blood type B, chocolate coat, cinnamon coat and late blindness. Both omission files differ only by removal of B2:4644950. This clears the input correction only. Check the revised CMAH wording and the report on explicit calls, an absent record and an explicit no-call before clearance.
+
 ## 29 December · Hold blood type in Cat traits
 
 [Reviewed the four CMAH rows](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655921338) at 5e3ae9358. Verified the three earlier wording corrections. Before including blood type, check uncertainty for double heterozygotes and incomplete coverage, the distinction between blood type and mismatch risk, and the overbroad donor statement. Test a reference call separately from an absent or missing genotype.
