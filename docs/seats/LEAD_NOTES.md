@@ -103,6 +103,13 @@ Three things for whoever builds the next rung (RM47):
   When it passes: changelog line, plugin pin to v0.48.67 in `.claude/settings.json`, fast-forward main, refresh the
   marketplace clone and read what it holds, then ask the module seat for `uv sync` in the shared clone (dry run first)
   and its plugin reload. Said to both seats in 655595112.
+- **Landed after midnight, 28 Dec, each with a test seen to fail on the old code but without a whole-suite run:** the
+  export skips and counts a fill of a gene the release leaves out (8e2baf705, unblocks Medicines 0.3.2), and `check rows`
+  accepts a row of another species named by its own chromosome (unblocks the six cat pilot rows, which pass). **Run the
+  suite on main once the 0.15 run has gone through**, since two code changes rode in without it.
+- A plain-sum model cannot state its starting value on compiler 0.15.0: https://github.com/dna-seq/just-dna-compiler/issues/65.
+  The dog coat shade table carries its five places without the 1.012; the report adds it until that is answered.
+- A probe of mine left the stash entry `lead-fill-probe-3299375`; it duplicates committed work and is not dropped (the rule).
 - **Mine, before the cat row of FGF5's long-hair deletion is exported:** on the newest cat assembly it must come out as
   `B1:139634260 GA>T`, because that assembly's own cat carries another change on the next letter (the scout,
   655596270). Run the export's whole-change comparison on that row and see what it writes; `GA>G` is wrong. The
