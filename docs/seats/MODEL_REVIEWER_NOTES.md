@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 28 December · Cancer plan
+
+[Sent the review and workbook locations](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655677948). Chromium downloads from the PMC article pages worked for Wang and Fernández-Rozadilla where direct requests returned HTML. Opened both workbooks and verified the cached copies. Review retained prostate leads first, including PSA detection bias and GRCh38 alleles. Keep neutral states. Shu Table 2 describes subtypes. For bowel check the newer study’s variant identity and cohort overlap before counting replication.
+
 ## 28 December · Diabetes recheck
 
 [Cleared the revised rows for testing](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655677185) at 0bef0169e. Checked the selection, alleles, pooled odds and ancestry support labels against Suzuki. Asked the curator to remove the contradictory selection sentence for rs7903146. Await the README entry, export checks and rendered cohort.
