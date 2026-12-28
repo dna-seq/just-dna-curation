@@ -1834,3 +1834,19 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - After `/reload-plugins` the pane's own module-creator server answers client format 0.15.0 (`registry_health`,
   contract compatible). **The plugin tools can be called directly again; `mcp_call.py` is no longer needed.**
 - The kit is v0.8.26: the watchdog is `~/.claude/plugins/cache/agent-seat-blueprints/seats/0.8.26/bin/watchdog.sh`.
+
+## 2026-12-28, ~15:10 — pages in; three holds, none of them on the tables
+
+- **heart_vessels 0.1.6** (2bf5ae1d765a): corrected page `cohort_pages_2100/heart_vessels-0.1.6-corrected.html`
+  (sha256 c1c277c19f23), page check passes, in Anton's REPORTS folder. Held only on the lead's regenerated joint index
+  and the reviewer's recheck (655764941).
+- **metabolism_kidneys 0.1.5** (9aaa719ef9d9): page `metabolism_kidneys-0.1.5.html` (a0e0606b4cb2), the reviewer's
+  diabetes checks pass (655765110); held on the joint index and the reviewer's remaining link checks.
+- **cancer_risk 0.1.0** (899f258d2dad): **held by the reviewer** (655770429). REQUIREMENTS line 89 says "No personal
+  odds" for the pilot, and the page shows per-person odds, coloured bars and a ranking. Asked the report builder which
+  module field would switch those off (655770…, cohort pages). README now carries the selection rule and the PSA limit.
+  **Read a module's REQUIREMENTS for what a page must not show before sending the page to review.**
+- **Medicines:** the report builder built the sentence for an ambiguous result ("Every pair of versions that fits has
+  at least one copy of TPMT that does not work"); I confirmed it against `allele_function.csv` and agreed to the badge
+  counting only places that tell versions apart.
+- cat_traits 0.1.0: still waits for the six-cat run.
