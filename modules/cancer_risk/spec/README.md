@@ -55,6 +55,12 @@ The first version: 40 places in the DNA, in one section, from one study. No poly
 - **Source.** Wang 2023 (PMID 37945903), Supplementary Table 4: the multi-ancestry marginal odds ratio per risk allele of
   the leads known before it that it kept as leads. Supplementary Table 6 gives the heterogeneity between ancestry groups,
   Supplementary Table 7 the nearest gene and whether a spot is also tied to PSA levels. Heritability: Mucci 2016 (PMID 26746459).
+- **Which leads.** Of the leads known before the study that it kept, those with a single-letter change that is not an A/T or
+  C/G pair, a European frequency between 5 and 95 %, no clear difference between ancestry groups, and no flag for PSA. Fifty-two
+  pass; the 40 with the strongest result outside the X chromosome are listed. Three leads on the X chromosome are left for later,
+  because men carry one copy there.
+- **PSA.** We excluded variants flagged in the study as linked to levels of prostate-specific antigen (PSA), a blood marker used
+  in testing. That filter cannot rule out every effect of testing on who received a diagnosis.
 - **Tiers.** The letter says how well a spot's link to the cancer is supported, never how large its effect is. B: a lead
   of the source study, genome-wide significant there; a lead found earlier and confirmed by a larger study that reuses the
   earlier study's people stays B. Every result in this version has the letter B.
