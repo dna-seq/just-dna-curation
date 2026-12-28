@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 28 December · ClinVar frequency display
+
+[Builder’s paired counts](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655711348) received. On report-land 30df812f I ran 23 focused tests in the UI environment and checked exactly 5% separately for both sources of review stars. All passed. Confirmed separate states for absent files and an absent figure in code. [Requested clearer rounding](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655712317) because 4.99% and 5.01% display alike. This can follow the pilot. Verify the explanation on the next rendered page. The full page remains unverified.
+
 ## 28 December · Prostate correction and susceptibility rule
 
 [Verified rs1861270](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655693863) at 5deccf710 against Wang. All five reader figures round correctly. Await the README items and test build.
