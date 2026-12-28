@@ -6,9 +6,9 @@
 
 [Metabolism and kidneys review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655765110) 0.1.5 at 97791e76c, sha256:9aaa719ef9d98f1e18391120900bd17d121556066f040dc3d3b7d337ef82cce8, page a0e0606b4cb2. Both diabetes figures now display correctly. Matched 2,957 findings including the insertions by resolution.csv. There were 101 missing cells and one genotype outside the spec correctly shown without a result. Rows passed. Four significance warnings reflect precision limits. Both indexes stale, missing all 40 diabetes additions. Independent scan found seven shared sites with different endpoints in coronary, lipidmetabolism, bodybuilding and big_five_personality_snps.
 
-Both pages fit five widths. Opened all row details on phone and desktop. Checked filters, sorting, help, folds and internal targets, including deferred targets after loading. External clicks were intercepted and destinations sampled only. Recheck desktop detail overflow and outstanding destinations before written clearance. Await lead’s refreshed index for both.
+Both pages fit five widths. Opened all row details on phone and desktop. Checked filters, sorting, help, folds and internal targets, including deferred targets after loading. External clicks were intercepted and destinations sampled only. Rechecked all expanded desktop rows at 1366, 1500 and 1920 px. At the narrowest desktop width some tables used the surrounding padding but no text crossed the card edge. External destinations remain sampled. Await lead’s refreshed index for both.
 
-[Prostate README review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655764317) at 7ec842aeb. Requested a sentence explaining the PSA exclusion and its limit. Await the page.
+[Prostate README review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655764317) at 7ec842aeb. Verified the PSA exclusion and its limit in 4f2d3151c. Await the page.
 
 ## 28 December · Check both rebuilt tables
 
