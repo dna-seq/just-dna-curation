@@ -2,6 +2,21 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, 02:30 UTC)
+
+**Cat pilot: six rows written and held uncommitted in the clone, waiting on the lead (655608721).** `check rows` refuses
+every cat row as misnamed: `POSITION_NAME` (src/just_dna_curation/check.py:727) takes chromosomes 1 to 22, X, Y, MT only.
+Everything else passes. Vocabulary and twelve notes are on main (653999492). When the rule moves: rerun `check rows
+cat_traits` with `CURATION_ASSEMBLIES` set (the lead's folder of assemblies; the lead says where), run the suite if the
+lead asks, commit the six files in `modules/cat_traits/rows/`, push, tell the lead and the reviewer for the first build.
+Next round after that: SLC7A9 cystine stones (27404572, cached, full text), PKLR (careful: healthy two-copy cats), then
+the rest of the candidate table. Detail in `modules/cat_traits/PROGRESS.md`.
+
+- **Pushing from this shared clone:** other seats leave local commits on main and origin moves every few minutes. Push
+  only my own commits: `git worktree add --detach .worktrees/cur-push origin/main`, cherry-pick mine, push, remove the
+  worktree (it takes about five minutes to check out). The CYP2D6 move (982f53093) reached origin through the scout's
+  merge; replied to the module seat (655602278). The lead's export now skips fills of a left-out gene (8e2baf705).
+
 ## State (2026-12-28, 00:05 UTC, before a reset)
 
 **Mood and coronary are pushed; the CYP2D6 move is the last thing of mine in flight. Next: the cat pilot.**
