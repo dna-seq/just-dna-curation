@@ -1,5 +1,12 @@
 ## 2026-12-28
 
+- **The libraries move to the 0.15 series, because both registries did.** Production and the test registry each
+  answered format 0.15.0 on their version page at 23:40 CET on 27 Dec and refuse a 0.14 client, so nothing built, rehearsed or
+  published until this landed. `pyproject.toml` asks for just-dna-format and just-dna-compiler from 0.15.0 and
+  just-dna-enricher from 0.15.1, the release that keeps CPIC's HLA-B advice for phenytoin; the module-creator plugin
+  pin moves to v0.48.67, whose own lock still holds enricher 0.15.0. Two test runs on these libraries failed
+  fourteen and then twelve tests, each time through article notes that were malformed in the run's snapshot and fixed on
+  main meanwhile, never through the libraries.
 - `curate check rows` accepts a row of another species named by that species' own chromosome (`E3-42858112-C-A.yaml`
   for a cat). The name rule knew human chromosomes only, so the six cat pilot rows were all refused as misnamed, and
   a dog row past chromosome 22 would have been. A human module keeps the strict rule; whether the assembly holds
