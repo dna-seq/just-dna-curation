@@ -2,6 +2,30 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, 08:10 UTC, before a reset)
+
+**Atrial fibrillation is pushed (a292d0a42), 40 tier-A rows; sent to the reviewer and module (655662857), the README's
+heritability row is the module seat's. Next: type 2 diabetes rows, plan cleared (655662054).**
+
+Type 2 diabetes, the reviewer's verdict, all binding:
+- Source Suzuki 2024 (pmid-38374256), workbook in the cache `pmid-38374256.suppl-MOESM3_ESM.xlsx` (from the PMC open
+  S3 bucket, `PMC10937372.1/41586_2024_7019_MOESM3_ESM.xlsx`). Write its text copy as `pmid-38374256.supp-MOESM3_ESM.txt`
+  the way `afgen/gen.py` did for Yuan (`### SHEET name`, cells tab-joined, None empty, trailing tabs stripped).
+- Tier B for every row. Headline odds: ST4's pooled fixed-effects OR per risk allele (column "Fixed-effects OR (95% CI)",
+  text like `1.020 (1.014-1.026)`), with the mixed population named beside it; keep it distinct from the MR-MEGA P.
+  ST15's ancestry groups were part of discovery: no replication from them.
+- Filter before taking forty: drop leads whose ST15 ancestry-correlated or residual heterogeneity P is below 3.9e-5;
+  check frequency and direction by ancestry before calling a variant common; four P entries print as zero: below
+  numeric precision, say so. Defer rs2233580 (East Asian-specific; European P 0.31 inconclusive).
+- Check existing diabetes coverage (a diabetes module on the test registry; REQUIREMENTS Decision 1: flag `also_in:`)
+  and GRCh38 alleles (`check alleles`); positions in ST4 are build 37, so key rows by rs number. Case definitions mix,
+  including self-report (Table 1): describe a study association, keep any diagnosis claim apart.
+- Heritability: Vujkovic 2020 note pmid-32541925#q1 (19 % liability, common spots); a twin figure still to find.
+- Send the selected rows to the reviewer before any build.
+
+Also open: the reviewer's thrombophilia asks (655654772), not on the chart order, to tell the lead. `check rows` on a
+large module takes 10 to 15 minutes tonight; run checks in the background, one chain, output to the scratchpad.
+
 ## State (2026-12-28, 07:30 UTC)
 
 **New order (the lead, 655652754 and 655653286, on Anton's word): conditions with odds per copy for the cohort chart.**
