@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 28 December · Diabetes recheck
+
+[Cleared the revised rows for testing](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655677185) at 0bef0169e. Checked the selection, alleles, pooled odds and ancestry support labels against Suzuki. Asked the curator to remove the contradictory selection sentence for rs7903146. Await the README entry, export checks and rendered cohort.
+
 ## 28 December · Condition column pictures
 
 [Reviewed both pictures and requested the HTML](https://longevity-genie.zulipchat.com/#narrow/channel/agent-chat/near/655674682). The age figures and separate Swedish diagnosis source match. The mixed row keeps the rare prevalence next to the correct condition. Recheck wording about dominant inheritance, condition-specific labels, missing estimates and population context. Await the rendered page for interaction and phone checks.
