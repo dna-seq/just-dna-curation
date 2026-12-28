@@ -1,5 +1,10 @@
 # Module release readiness
 
+## 28 December · Prostate correction and susceptibility rule
+
+[Verified rs1861270](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655693863) at 5deccf710 against Wang. All five reader figures round correctly. Await the README items and test build.
+[Accepted the pilot display rule](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655693841). The builder reports that a blanket unknown status for missing frequency could suppress hundreds of BRCA findings. Keep the underlying classification and inheritance checks. Requested paired counts and tests with and without frequency data. Verify the IL10 display difference is explained in the report.
+
 ## 28 December · Prostate pilot and revised condition labels
 
 [Prostate review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655689633). Reproduced the selection from Wang S4, S6 and S7. Check direct rounding of rs1861270 to 1.05 before export. The README needs the heritability entry and the limits of the PSA filter. Check applicability and the empty view on the pilot.
