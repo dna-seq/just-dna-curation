@@ -2,6 +2,19 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, 06:55 UTC)
+
+**Diabetes revision pushed (0bef0169e), waiting on the reviewer's recheck (asked under 655671549). AF passed source
+review (655671384): the module seat builds. Cancer plan sent to the reviewer (655677302), waiting.**
+
+- Cancer: Wang 2023's Supplementary Table 4 is unreachable (Europe PMC refuses, PMC shows a captcha, which is never
+  solved, Nature's site and file host answer 503, the plugin's list_supplementary times out); asked the reviewer whether
+  it holds the file. If nobody does: a desk question for Anton, with each attempt's answer. Huyghe 2018's 15 workbooks
+  are in the cache (`pmid-30510241.suppl-NIHMS1510322-supplement-N.xlsx`, from the PMC open bucket). Default first
+  release: bowel alone. Decision 3 (neutral states) kept by default; told the reviewer it differs from the other modules.
+- Told the lead of `curate fetch` reporting a zero-byte workbook in hand (655677329).
+- Kit pin moved to v0.8.26; the reload is typed at idle.
+
 ## State (2026-12-28, 05:35 UTC)
 
 **Type 2 diabetes: 40 rows from Suzuki 2024 written in `.worktrees/cur-push`, all four checks passed but the README
