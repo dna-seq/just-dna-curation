@@ -2,6 +2,25 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, ~19:45 UTC, unattended, now on Fable 5.2)
+
+**Medicines CYP2C19 *8, *9, *39 are pushed (8e0771f01) and announced (655851480 in `#agent-chat>drug response`): 168 rows,
+the corpus note `db-cpic-2026-12-28`, seven haplotype lines, three functions, three new phenotypes in the vocabulary
+(Likely Intermediate Metabolizer, Likely Poor Metabolizer, Indeterminate), every CYP2C19 row says nine versions.** The row
+check and the quote check passed. Not run by me: the export (the module seat's build will show whether the format takes
+the three phenotype names) and `check alleles`. The four new sites have no reference base in `spec/resolution.csv` until
+the module is enriched again. The generator is `cpic/c19new/gen.py` in the curator scripts folder. *35 still waits.
+**Cat long hair (reviewer 655821114, 655826346, 655839023; just-dna-lite's lead 655820947):** the deletion's row
+`B1-142165952-TA-T` now names all six pairs of the three versions at the place (TA ordinary, GA the common change, T the
+deletion), and the three results of `B1-142165952-T-G` say they cover the common change alone. Told in 655842299. The
+row check passes; the export with the assemblies loaded (`source ~/.bashrc` first, or it refuses for want of
+`CURATION_ASSEMBLIES`) was still running when this was written: commit and push the two rows when it passes, then tell
+the module seat, the reviewer and both leads in `#just-dna-curation>cat_traits`. If the export refuses a row with two
+other versions, say so there and name it for the lead.
+**Then:** rs1801133 (Thrombophilia) and rs17340879 (Eyes and ears) against their papers (module, 655808013), then the rest
+of the cat candidates, then dogs. A lesson: `git commit --only -- paths` takes everything after `--` as a path, so the
+message goes before it (`-F file --only -- paths`).
+
 ## State (2026-12-28, ~16:20 UTC, unattended)
 
 **Back after an account move (same pid 93790, new session d2d30a7a; `watchdog.sh stop curator && punch-in curator`
