@@ -385,3 +385,5 @@ mood_mind_habits:
 - 2026-12-28, how common, again (Anton, 655638486): the figures of 2026-12-26 stand in ten READMEs and the report prints them once above the table; I asked just-dna-lite/lead
   to repeat them in the opened row. For rare conditions: `scout/leads/rare-condition-frequency.tsv`, built by `build.py` in scout-tools/orphanet (seconds). Still to find by
   literature: Lynch syndrome, inherited breast and ovarian cancer, one-copy inherited high cholesterol, inherited thick heart muscle.
+- 2026-12-28, Anton wants how common, age and sex shown the same way in every module, in few words: `scout/leads/how-common-age-sex.tsv`, built by `strip.py`
+  in scout-tools/common, which stops on a quote not in its abstract. The display is just-dna-lite's. Lines saying "not found" are the next gaps to search.
