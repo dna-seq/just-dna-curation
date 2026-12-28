@@ -1,0 +1,1129 @@
+condition	sex	by_age	percent_diagnosed	endpoint	release
+Osteoarthritis	women	30	0.44	M13_ARTHROSIS	R14
+Osteoarthritis	women	35	0.86	M13_ARTHROSIS	R14
+Osteoarthritis	women	40	1.59	M13_ARTHROSIS	R14
+Osteoarthritis	women	45	3.21	M13_ARTHROSIS	R14
+Osteoarthritis	women	50	5.61	M13_ARTHROSIS	R14
+Osteoarthritis	women	55	9.51	M13_ARTHROSIS	R14
+Osteoarthritis	women	60	14.56	M13_ARTHROSIS	R14
+Osteoarthritis	women	65	19.24	M13_ARTHROSIS	R14
+Osteoarthritis	women	70	23.76	M13_ARTHROSIS	R14
+Osteoarthritis	women	75	28.64	M13_ARTHROSIS	R14
+Osteoarthritis	women	80	33.1	M13_ARTHROSIS	R14
+Osteoarthritis	women	85	36.1	M13_ARTHROSIS	R14
+Osteoarthritis	women	90	37.78	M13_ARTHROSIS	R14
+Osteoarthritis	women	95	38.61	M13_ARTHROSIS	R14
+Osteoarthritis	men	20	0.11	M13_ARTHROSIS	R14
+Osteoarthritis	men	25	0.27	M13_ARTHROSIS	R14
+Osteoarthritis	men	30	0.59	M13_ARTHROSIS	R14
+Osteoarthritis	men	35	1.25	M13_ARTHROSIS	R14
+Osteoarthritis	men	40	2.37	M13_ARTHROSIS	R14
+Osteoarthritis	men	45	3.84	M13_ARTHROSIS	R14
+Osteoarthritis	men	50	6.1	M13_ARTHROSIS	R14
+Osteoarthritis	men	55	8.82	M13_ARTHROSIS	R14
+Osteoarthritis	men	60	12.22	M13_ARTHROSIS	R14
+Osteoarthritis	men	65	15.48	M13_ARTHROSIS	R14
+Osteoarthritis	men	70	18.66	M13_ARTHROSIS	R14
+Osteoarthritis	men	75	21.73	M13_ARTHROSIS	R14
+Osteoarthritis	men	80	24.47	M13_ARTHROSIS	R14
+Osteoarthritis	men	85	26.02	M13_ARTHROSIS	R14
+Osteoarthritis	men	90	26.89	M13_ARTHROSIS	R14
+Osteoarthritis of the hip	women	20	0.03	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	women	25	0.06	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	women	30	0.1	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	women	35	0.18	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	women	40	0.28	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	women	45	0.49	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	women	50	0.91	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	women	55	1.59	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	women	60	2.64	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	women	65	4.05	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	women	70	5.94	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	women	75	8.39	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	women	80	10.87	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	women	85	12.69	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	women	90	13.52	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	women	95	13.8	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	men	20	0.02	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	men	25	0.06	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	men	30	0.1	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	men	35	0.17	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	men	40	0.31	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	men	45	0.55	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	men	50	0.97	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	men	55	1.61	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	men	60	2.64	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	men	65	3.88	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	men	70	5.45	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	men	75	7.29	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	men	80	8.83	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	men	85	9.84	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the hip	men	90	10.3	M13_ARTHTROSIS_COX	R14
+Osteoarthritis of the knee	women	25	0.07	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	women	30	0.17	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	women	35	0.37	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	women	40	0.84	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	women	45	1.77	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	women	50	3.36	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	women	55	5.84	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	women	60	8.97	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	women	65	11.88	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	women	70	14.88	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	women	75	18.42	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	women	80	21.76	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	women	85	23.84	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	women	90	24.97	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	women	95	25.36	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	men	20	0.05	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	men	25	0.13	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	men	30	0.27	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	men	35	0.57	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	men	40	1.1	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	men	45	1.99	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	men	50	3.31	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	men	55	5.04	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	men	60	7.09	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	men	65	8.93	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	men	70	10.77	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	men	75	12.65	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	men	80	14.34	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	men	85	15.43	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	men	90	15.95	M13_ARTHROSIS_KNEE	R14
+Osteoarthritis of the knee	men	95	16.16	M13_ARTHROSIS_KNEE	R14
+Long-lasting back pain	women	10	0.07	M13_LOWBACKPAIN	R14
+Long-lasting back pain	women	15	0.47	M13_LOWBACKPAIN	R14
+Long-lasting back pain	women	20	1.25	M13_LOWBACKPAIN	R14
+Long-lasting back pain	women	25	2.25	M13_LOWBACKPAIN	R14
+Long-lasting back pain	women	30	3.39	M13_LOWBACKPAIN	R14
+Long-lasting back pain	women	35	4.55	M13_LOWBACKPAIN	R14
+Long-lasting back pain	women	40	5.86	M13_LOWBACKPAIN	R14
+Long-lasting back pain	women	45	7.05	M13_LOWBACKPAIN	R14
+Long-lasting back pain	women	50	8.33	M13_LOWBACKPAIN	R14
+Long-lasting back pain	women	55	9.64	M13_LOWBACKPAIN	R14
+Long-lasting back pain	women	60	10.83	M13_LOWBACKPAIN	R14
+Long-lasting back pain	women	65	11.7	M13_LOWBACKPAIN	R14
+Long-lasting back pain	women	70	12.57	M13_LOWBACKPAIN	R14
+Long-lasting back pain	women	75	13.71	M13_LOWBACKPAIN	R14
+Long-lasting back pain	women	80	15.0	M13_LOWBACKPAIN	R14
+Long-lasting back pain	women	85	16.35	M13_LOWBACKPAIN	R14
+Long-lasting back pain	women	90	17.5	M13_LOWBACKPAIN	R14
+Long-lasting back pain	women	95	18.16	M13_LOWBACKPAIN	R14
+Long-lasting back pain	men	5	0.03	M13_LOWBACKPAIN	R14
+Long-lasting back pain	men	10	0.11	M13_LOWBACKPAIN	R14
+Long-lasting back pain	men	15	0.31	M13_LOWBACKPAIN	R14
+Long-lasting back pain	men	20	0.82	M13_LOWBACKPAIN	R14
+Long-lasting back pain	men	25	1.6	M13_LOWBACKPAIN	R14
+Long-lasting back pain	men	30	2.48	M13_LOWBACKPAIN	R14
+Long-lasting back pain	men	35	3.54	M13_LOWBACKPAIN	R14
+Long-lasting back pain	men	40	4.6	M13_LOWBACKPAIN	R14
+Long-lasting back pain	men	45	5.61	M13_LOWBACKPAIN	R14
+Long-lasting back pain	men	50	6.54	M13_LOWBACKPAIN	R14
+Long-lasting back pain	men	55	7.51	M13_LOWBACKPAIN	R14
+Long-lasting back pain	men	60	8.38	M13_LOWBACKPAIN	R14
+Long-lasting back pain	men	65	9.11	M13_LOWBACKPAIN	R14
+Long-lasting back pain	men	70	9.83	M13_LOWBACKPAIN	R14
+Long-lasting back pain	men	75	10.58	M13_LOWBACKPAIN	R14
+Long-lasting back pain	men	80	11.31	M13_LOWBACKPAIN	R14
+Long-lasting back pain	men	85	12.08	M13_LOWBACKPAIN	R14
+Long-lasting back pain	men	90	12.67	M13_LOWBACKPAIN	R14
+Long-lasting back pain	men	95	12.94	M13_LOWBACKPAIN	R14
+Migraine	women	5	0.08	G6_MIGRAINE	R14
+Migraine	women	10	0.66	G6_MIGRAINE	R14
+Migraine	women	15	1.82	G6_MIGRAINE	R14
+Migraine	women	20	3.08	G6_MIGRAINE	R14
+Migraine	women	25	4.4	G6_MIGRAINE	R14
+Migraine	women	30	5.84	G6_MIGRAINE	R14
+Migraine	women	35	7.21	G6_MIGRAINE	R14
+Migraine	women	40	8.34	G6_MIGRAINE	R14
+Migraine	women	45	9.36	G6_MIGRAINE	R14
+Migraine	women	50	10.22	G6_MIGRAINE	R14
+Migraine	women	55	10.95	G6_MIGRAINE	R14
+Migraine	women	60	11.5	G6_MIGRAINE	R14
+Migraine	women	65	11.94	G6_MIGRAINE	R14
+Migraine	women	70	12.28	G6_MIGRAINE	R14
+Migraine	women	75	12.57	G6_MIGRAINE	R14
+Migraine	women	80	12.75	G6_MIGRAINE	R14
+Migraine	women	85	12.86	G6_MIGRAINE	R14
+Migraine	women	90	12.93	G6_MIGRAINE	R14
+Migraine	men	5	0.09	G6_MIGRAINE	R14
+Migraine	men	10	0.79	G6_MIGRAINE	R14
+Migraine	men	15	1.75	G6_MIGRAINE	R14
+Migraine	men	20	2.19	G6_MIGRAINE	R14
+Migraine	men	25	2.52	G6_MIGRAINE	R14
+Migraine	men	30	2.84	G6_MIGRAINE	R14
+Migraine	men	35	3.16	G6_MIGRAINE	R14
+Migraine	men	40	3.48	G6_MIGRAINE	R14
+Migraine	men	45	3.77	G6_MIGRAINE	R14
+Migraine	men	50	4.01	G6_MIGRAINE	R14
+Migraine	men	55	4.22	G6_MIGRAINE	R14
+Migraine	men	60	4.39	G6_MIGRAINE	R14
+Migraine	men	65	4.52	G6_MIGRAINE	R14
+Migraine	men	70	4.63	G6_MIGRAINE	R14
+Migraine	men	75	4.71	G6_MIGRAINE	R14
+Migraine	men	80	4.78	G6_MIGRAINE	R14
+Migraine	men	85	4.82	G6_MIGRAINE	R14
+Carpal tunnel syndrome	women	20	0.06	G6_CARPTU	R14
+Carpal tunnel syndrome	women	25	0.27	G6_CARPTU	R14
+Carpal tunnel syndrome	women	30	0.73	G6_CARPTU	R14
+Carpal tunnel syndrome	women	35	1.39	G6_CARPTU	R14
+Carpal tunnel syndrome	women	40	2.3	G6_CARPTU	R14
+Carpal tunnel syndrome	women	45	3.45	G6_CARPTU	R14
+Carpal tunnel syndrome	women	50	4.78	G6_CARPTU	R14
+Carpal tunnel syndrome	women	55	6.5	G6_CARPTU	R14
+Carpal tunnel syndrome	women	60	8.12	G6_CARPTU	R14
+Carpal tunnel syndrome	women	65	9.12	G6_CARPTU	R14
+Carpal tunnel syndrome	women	70	9.91	G6_CARPTU	R14
+Carpal tunnel syndrome	women	75	10.81	G6_CARPTU	R14
+Carpal tunnel syndrome	women	80	11.7	G6_CARPTU	R14
+Carpal tunnel syndrome	women	85	12.43	G6_CARPTU	R14
+Carpal tunnel syndrome	women	90	12.76	G6_CARPTU	R14
+Carpal tunnel syndrome	men	20	0.04	G6_CARPTU	R14
+Carpal tunnel syndrome	men	25	0.14	G6_CARPTU	R14
+Carpal tunnel syndrome	men	30	0.33	G6_CARPTU	R14
+Carpal tunnel syndrome	men	35	0.7	G6_CARPTU	R14
+Carpal tunnel syndrome	men	40	1.17	G6_CARPTU	R14
+Carpal tunnel syndrome	men	45	1.73	G6_CARPTU	R14
+Carpal tunnel syndrome	men	50	2.42	G6_CARPTU	R14
+Carpal tunnel syndrome	men	55	3.23	G6_CARPTU	R14
+Carpal tunnel syndrome	men	60	4.06	G6_CARPTU	R14
+Carpal tunnel syndrome	men	65	4.64	G6_CARPTU	R14
+Carpal tunnel syndrome	men	70	5.15	G6_CARPTU	R14
+Carpal tunnel syndrome	men	75	5.7	G6_CARPTU	R14
+Carpal tunnel syndrome	men	80	6.22	G6_CARPTU	R14
+Carpal tunnel syndrome	men	85	6.58	G6_CARPTU	R14
+Carpal tunnel syndrome	men	90	6.77	G6_CARPTU	R14
+Broken wrist or forearm	women	5	0.55	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	women	10	2.31	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	women	15	4.12	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	women	20	4.7	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	women	25	5.15	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	women	30	5.62	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	women	35	6.09	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	women	40	6.64	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	women	45	7.22	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	women	50	7.92	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	women	55	9.04	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	women	60	10.62	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	women	65	12.34	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	women	70	14.21	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	women	75	16.09	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	women	80	18.03	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	women	85	19.97	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	women	90	21.24	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	women	95	21.89	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	men	5	0.67	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	men	10	2.79	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	men	15	6.13	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	men	20	7.4	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	men	25	7.97	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	men	30	8.48	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	men	35	8.94	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	men	40	9.43	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	men	45	10.0	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	men	50	10.51	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	men	55	11.05	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	men	60	11.59	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	men	65	12.08	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	men	70	12.59	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	men	75	12.97	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	men	80	13.33	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	men	85	13.62	ST19_FRACT_FOREA	R14
+Broken wrist or forearm	men	90	13.89	ST19_FRACT_FOREA	R14
+Broken hip	women	5	0.1	ST19_FRACT_FEMUR	R14
+Broken hip	women	10	0.15	ST19_FRACT_FEMUR	R14
+Broken hip	women	15	0.22	ST19_FRACT_FEMUR	R14
+Broken hip	women	20	0.31	ST19_FRACT_FEMUR	R14
+Broken hip	women	25	0.36	ST19_FRACT_FEMUR	R14
+Broken hip	women	30	0.4	ST19_FRACT_FEMUR	R14
+Broken hip	women	35	0.45	ST19_FRACT_FEMUR	R14
+Broken hip	women	40	0.49	ST19_FRACT_FEMUR	R14
+Broken hip	women	45	0.55	ST19_FRACT_FEMUR	R14
+Broken hip	women	50	0.64	ST19_FRACT_FEMUR	R14
+Broken hip	women	55	0.78	ST19_FRACT_FEMUR	R14
+Broken hip	women	60	1.03	ST19_FRACT_FEMUR	R14
+Broken hip	women	65	1.41	ST19_FRACT_FEMUR	R14
+Broken hip	women	70	2.11	ST19_FRACT_FEMUR	R14
+Broken hip	women	75	3.38	ST19_FRACT_FEMUR	R14
+Broken hip	women	80	5.77	ST19_FRACT_FEMUR	R14
+Broken hip	women	85	9.53	ST19_FRACT_FEMUR	R14
+Broken hip	women	90	13.79	ST19_FRACT_FEMUR	R14
+Broken hip	women	95	16.89	ST19_FRACT_FEMUR	R14
+Broken hip	men	5	0.15	ST19_FRACT_FEMUR	R14
+Broken hip	men	10	0.27	ST19_FRACT_FEMUR	R14
+Broken hip	men	15	0.44	ST19_FRACT_FEMUR	R14
+Broken hip	men	20	0.73	ST19_FRACT_FEMUR	R14
+Broken hip	men	25	0.85	ST19_FRACT_FEMUR	R14
+Broken hip	men	30	0.95	ST19_FRACT_FEMUR	R14
+Broken hip	men	35	1.05	ST19_FRACT_FEMUR	R14
+Broken hip	men	40	1.14	ST19_FRACT_FEMUR	R14
+Broken hip	men	45	1.26	ST19_FRACT_FEMUR	R14
+Broken hip	men	50	1.42	ST19_FRACT_FEMUR	R14
+Broken hip	men	55	1.65	ST19_FRACT_FEMUR	R14
+Broken hip	men	60	1.92	ST19_FRACT_FEMUR	R14
+Broken hip	men	65	2.31	ST19_FRACT_FEMUR	R14
+Broken hip	men	70	2.84	ST19_FRACT_FEMUR	R14
+Broken hip	men	75	3.67	ST19_FRACT_FEMUR	R14
+Broken hip	men	80	4.91	ST19_FRACT_FEMUR	R14
+Broken hip	men	85	6.67	ST19_FRACT_FEMUR	R14
+Broken hip	men	90	8.47	ST19_FRACT_FEMUR	R14
+Broken hip	men	95	9.55	ST19_FRACT_FEMUR	R14
+Trigger finger	women	5	0.1	M13_TRIGGERFINGER	R14
+Trigger finger	women	10	0.12	M13_TRIGGERFINGER	R14
+Trigger finger	women	15	0.14	M13_TRIGGERFINGER	R14
+Trigger finger	women	20	0.16	M13_TRIGGERFINGER	R14
+Trigger finger	women	25	0.2	M13_TRIGGERFINGER	R14
+Trigger finger	women	30	0.25	M13_TRIGGERFINGER	R14
+Trigger finger	women	35	0.33	M13_TRIGGERFINGER	R14
+Trigger finger	women	40	0.43	M13_TRIGGERFINGER	R14
+Trigger finger	women	45	0.54	M13_TRIGGERFINGER	R14
+Trigger finger	women	50	0.7	M13_TRIGGERFINGER	R14
+Trigger finger	women	55	1.05	M13_TRIGGERFINGER	R14
+Trigger finger	women	60	1.43	M13_TRIGGERFINGER	R14
+Trigger finger	women	65	1.69	M13_TRIGGERFINGER	R14
+Trigger finger	women	70	1.86	M13_TRIGGERFINGER	R14
+Trigger finger	women	75	2.02	M13_TRIGGERFINGER	R14
+Trigger finger	women	80	2.15	M13_TRIGGERFINGER	R14
+Trigger finger	women	85	2.24	M13_TRIGGERFINGER	R14
+Trigger finger	women	90	2.28	M13_TRIGGERFINGER	R14
+Trigger finger	men	5	0.1	M13_TRIGGERFINGER	R14
+Trigger finger	men	10	0.12	M13_TRIGGERFINGER	R14
+Trigger finger	men	15	0.13	M13_TRIGGERFINGER	R14
+Trigger finger	men	20	0.14	M13_TRIGGERFINGER	R14
+Trigger finger	men	25	0.16	M13_TRIGGERFINGER	R14
+Trigger finger	men	30	0.19	M13_TRIGGERFINGER	R14
+Trigger finger	men	35	0.24	M13_TRIGGERFINGER	R14
+Trigger finger	men	40	0.29	M13_TRIGGERFINGER	R14
+Trigger finger	men	45	0.37	M13_TRIGGERFINGER	R14
+Trigger finger	men	50	0.48	M13_TRIGGERFINGER	R14
+Trigger finger	men	55	0.62	M13_TRIGGERFINGER	R14
+Trigger finger	men	60	0.78	M13_TRIGGERFINGER	R14
+Trigger finger	men	65	0.91	M13_TRIGGERFINGER	R14
+Trigger finger	men	70	1.01	M13_TRIGGERFINGER	R14
+Trigger finger	men	75	1.1	M13_TRIGGERFINGER	R14
+Trigger finger	men	80	1.17	M13_TRIGGERFINGER	R14
+Trigger finger	men	85	1.22	M13_TRIGGERFINGER	R14
+Trigger finger	men	90	1.24	M13_TRIGGERFINGER	R14
+Dupuytren's disease	women	20	0.0	M13_DUPUTRYEN	R14
+Dupuytren's disease	women	30	0.01	M13_DUPUTRYEN	R14
+Dupuytren's disease	women	35	0.02	M13_DUPUTRYEN	R14
+Dupuytren's disease	women	40	0.03	M13_DUPUTRYEN	R14
+Dupuytren's disease	women	45	0.05	M13_DUPUTRYEN	R14
+Dupuytren's disease	women	50	0.08	M13_DUPUTRYEN	R14
+Dupuytren's disease	women	55	0.15	M13_DUPUTRYEN	R14
+Dupuytren's disease	women	60	0.24	M13_DUPUTRYEN	R14
+Dupuytren's disease	women	65	0.36	M13_DUPUTRYEN	R14
+Dupuytren's disease	women	70	0.49	M13_DUPUTRYEN	R14
+Dupuytren's disease	women	75	0.6	M13_DUPUTRYEN	R14
+Dupuytren's disease	women	80	0.69	M13_DUPUTRYEN	R14
+Dupuytren's disease	women	85	0.74	M13_DUPUTRYEN	R14
+Dupuytren's disease	women	90	0.76	M13_DUPUTRYEN	R14
+Dupuytren's disease	men	25	0.01	M13_DUPUTRYEN	R14
+Dupuytren's disease	men	30	0.02	M13_DUPUTRYEN	R14
+Dupuytren's disease	men	35	0.05	M13_DUPUTRYEN	R14
+Dupuytren's disease	men	40	0.09	M13_DUPUTRYEN	R14
+Dupuytren's disease	men	45	0.16	M13_DUPUTRYEN	R14
+Dupuytren's disease	men	50	0.32	M13_DUPUTRYEN	R14
+Dupuytren's disease	men	55	0.57	M13_DUPUTRYEN	R14
+Dupuytren's disease	men	60	0.94	M13_DUPUTRYEN	R14
+Dupuytren's disease	men	65	1.38	M13_DUPUTRYEN	R14
+Dupuytren's disease	men	70	1.84	M13_DUPUTRYEN	R14
+Dupuytren's disease	men	75	2.26	M13_DUPUTRYEN	R14
+Dupuytren's disease	men	80	2.51	M13_DUPUTRYEN	R14
+Dupuytren's disease	men	85	2.64	M13_DUPUTRYEN	R14
+Alzheimer's disease	women	55	0.07	G6_ALZHEIMER	R14
+Alzheimer's disease	women	60	0.2	G6_ALZHEIMER	R14
+Alzheimer's disease	women	65	0.43	G6_ALZHEIMER	R14
+Alzheimer's disease	women	70	1.03	G6_ALZHEIMER	R14
+Alzheimer's disease	women	75	2.76	G6_ALZHEIMER	R14
+Alzheimer's disease	women	80	6.66	G6_ALZHEIMER	R14
+Alzheimer's disease	women	85	13.19	G6_ALZHEIMER	R14
+Alzheimer's disease	women	90	20.33	G6_ALZHEIMER	R14
+Alzheimer's disease	women	95	24.64	G6_ALZHEIMER	R14
+Alzheimer's disease	men	50	0.02	G6_ALZHEIMER	R14
+Alzheimer's disease	men	55	0.06	G6_ALZHEIMER	R14
+Alzheimer's disease	men	60	0.14	G6_ALZHEIMER	R14
+Alzheimer's disease	men	65	0.32	G6_ALZHEIMER	R14
+Alzheimer's disease	men	70	0.83	G6_ALZHEIMER	R14
+Alzheimer's disease	men	75	2.24	G6_ALZHEIMER	R14
+Alzheimer's disease	men	80	5.02	G6_ALZHEIMER	R14
+Alzheimer's disease	men	85	9.48	G6_ALZHEIMER	R14
+Alzheimer's disease	men	90	13.44	G6_ALZHEIMER	R14
+Alzheimer's disease	men	95	15.52	G6_ALZHEIMER	R14
+Parkinson's disease	women	35	0.02	G6_PARKINSON	R14
+Parkinson's disease	women	40	0.02	G6_PARKINSON	R14
+Parkinson's disease	women	45	0.04	G6_PARKINSON	R14
+Parkinson's disease	women	50	0.07	G6_PARKINSON	R14
+Parkinson's disease	women	55	0.14	G6_PARKINSON	R14
+Parkinson's disease	women	60	0.25	G6_PARKINSON	R14
+Parkinson's disease	women	65	0.46	G6_PARKINSON	R14
+Parkinson's disease	women	70	0.81	G6_PARKINSON	R14
+Parkinson's disease	women	75	1.36	G6_PARKINSON	R14
+Parkinson's disease	women	80	2.0	G6_PARKINSON	R14
+Parkinson's disease	women	85	2.58	G6_PARKINSON	R14
+Parkinson's disease	women	90	2.89	G6_PARKINSON	R14
+Parkinson's disease	women	95	2.98	G6_PARKINSON	R14
+Parkinson's disease	men	40	0.02	G6_PARKINSON	R14
+Parkinson's disease	men	45	0.04	G6_PARKINSON	R14
+Parkinson's disease	men	50	0.09	G6_PARKINSON	R14
+Parkinson's disease	men	55	0.18	G6_PARKINSON	R14
+Parkinson's disease	men	60	0.36	G6_PARKINSON	R14
+Parkinson's disease	men	65	0.65	G6_PARKINSON	R14
+Parkinson's disease	men	70	1.14	G6_PARKINSON	R14
+Parkinson's disease	men	75	1.88	G6_PARKINSON	R14
+Parkinson's disease	men	80	2.74	G6_PARKINSON	R14
+Parkinson's disease	men	85	3.44	G6_PARKINSON	R14
+Parkinson's disease	men	90	3.77	G6_PARKINSON	R14
+Stroke, any kind	women	20	0.06	I9_STR	R14
+Stroke, any kind	women	25	0.13	I9_STR	R14
+Stroke, any kind	women	30	0.2	I9_STR	R14
+Stroke, any kind	women	35	0.32	I9_STR	R14
+Stroke, any kind	women	40	0.45	I9_STR	R14
+Stroke, any kind	women	45	0.67	I9_STR	R14
+Stroke, any kind	women	50	0.96	I9_STR	R14
+Stroke, any kind	women	55	1.51	I9_STR	R14
+Stroke, any kind	women	60	2.26	I9_STR	R14
+Stroke, any kind	women	65	3.3	I9_STR	R14
+Stroke, any kind	women	70	5.13	I9_STR	R14
+Stroke, any kind	women	75	7.71	I9_STR	R14
+Stroke, any kind	women	80	11.48	I9_STR	R14
+Stroke, any kind	women	85	16.34	I9_STR	R14
+Stroke, any kind	women	90	20.68	I9_STR	R14
+Stroke, any kind	women	95	23.39	I9_STR	R14
+Stroke, any kind	men	20	0.1	I9_STR	R14
+Stroke, any kind	men	25	0.15	I9_STR	R14
+Stroke, any kind	men	30	0.21	I9_STR	R14
+Stroke, any kind	men	35	0.33	I9_STR	R14
+Stroke, any kind	men	40	0.52	I9_STR	R14
+Stroke, any kind	men	45	0.82	I9_STR	R14
+Stroke, any kind	men	50	1.44	I9_STR	R14
+Stroke, any kind	men	55	2.26	I9_STR	R14
+Stroke, any kind	men	60	3.58	I9_STR	R14
+Stroke, any kind	men	65	5.49	I9_STR	R14
+Stroke, any kind	men	70	8.02	I9_STR	R14
+Stroke, any kind	men	75	11.4	I9_STR	R14
+Stroke, any kind	men	80	15.06	I9_STR	R14
+Stroke, any kind	men	85	18.64	I9_STR	R14
+Stroke, any kind	men	90	21.37	I9_STR	R14
+Stroke, any kind	men	95	22.72	I9_STR	R14
+Stroke from a clot in the heart	women	30	0.01	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	women	40	0.01	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	women	45	0.02	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	women	50	0.03	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	women	55	0.04	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	women	60	0.07	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	women	65	0.11	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	women	70	0.19	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	women	75	0.31	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	women	80	0.49	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	women	85	0.71	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	women	90	0.91	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	women	95	1.03	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	men	35	0.01	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	men	40	0.02	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	men	45	0.03	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	men	50	0.05	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	men	55	0.08	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	men	60	0.15	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	men	65	0.25	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	men	70	0.4	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	men	75	0.6	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	men	80	0.83	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	men	85	1.03	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	men	90	1.16	I9_STR_EMBOLIC	R14
+Stroke from a clot in the heart	men	95	1.2	I9_STR_EMBOLIC	R14
+Prostate cancer	men	45	0.02	C3_PROSTATE_EXALLC	R11
+Prostate cancer	men	50	0.09	C3_PROSTATE_EXALLC	R11
+Prostate cancer	men	55	0.42	C3_PROSTATE_EXALLC	R11
+Prostate cancer	men	60	1.38	C3_PROSTATE_EXALLC	R11
+Prostate cancer	men	65	3.1	C3_PROSTATE_EXALLC	R11
+Prostate cancer	men	70	5.61	C3_PROSTATE_EXALLC	R11
+Prostate cancer	men	75	8.59	C3_PROSTATE_EXALLC	R11
+Prostate cancer	men	80	11.53	C3_PROSTATE_EXALLC	R11
+Prostate cancer	men	85	13.71	C3_PROSTATE_EXALLC	R11
+Prostate cancer	men	90	14.91	C3_PROSTATE_EXALLC	R11
+Prostate cancer	men	95	15.25	C3_PROSTATE_EXALLC	R11
+Coronary heart disease	women	35	0.25	I9_CHD	R11
+Coronary heart disease	women	40	0.34	I9_CHD	R11
+Coronary heart disease	women	45	0.5	I9_CHD	R11
+Coronary heart disease	women	50	0.85	I9_CHD	R11
+Coronary heart disease	women	55	1.42	I9_CHD	R11
+Coronary heart disease	women	60	2.4	I9_CHD	R11
+Coronary heart disease	women	65	3.81	I9_CHD	R11
+Coronary heart disease	women	70	6.02	I9_CHD	R11
+Coronary heart disease	women	75	9.35	I9_CHD	R11
+Coronary heart disease	women	80	13.6	I9_CHD	R11
+Coronary heart disease	women	85	19.4	I9_CHD	R11
+Coronary heart disease	women	90	25.48	I9_CHD	R11
+Coronary heart disease	women	95	30.17	I9_CHD	R11
+Coronary heart disease	men	40	0.61	I9_CHD	R11
+Coronary heart disease	men	45	1.24	I9_CHD	R11
+Coronary heart disease	men	50	2.41	I9_CHD	R11
+Coronary heart disease	men	55	4.48	I9_CHD	R11
+Coronary heart disease	men	60	7.31	I9_CHD	R11
+Coronary heart disease	men	65	11.1	I9_CHD	R11
+Coronary heart disease	men	70	15.58	I9_CHD	R11
+Coronary heart disease	men	75	20.6	I9_CHD	R11
+Coronary heart disease	men	80	26.24	I9_CHD	R11
+Coronary heart disease	men	85	30.96	I9_CHD	R11
+Coronary heart disease	men	90	34.8	I9_CHD	R11
+Coronary heart disease	men	95	37.18	I9_CHD	R11
+Atrial fibrillation	women	30	0.13	I9_AF	R14
+Atrial fibrillation	women	35	0.2	I9_AF	R14
+Atrial fibrillation	women	40	0.31	I9_AF	R14
+Atrial fibrillation	women	45	0.45	I9_AF	R14
+Atrial fibrillation	women	50	0.76	I9_AF	R14
+Atrial fibrillation	women	55	1.3	I9_AF	R14
+Atrial fibrillation	women	60	2.29	I9_AF	R14
+Atrial fibrillation	women	65	3.84	I9_AF	R14
+Atrial fibrillation	women	70	6.55	I9_AF	R14
+Atrial fibrillation	women	75	11.25	I9_AF	R14
+Atrial fibrillation	women	80	17.54	I9_AF	R14
+Atrial fibrillation	women	85	24.77	I9_AF	R14
+Atrial fibrillation	women	90	31.29	I9_AF	R14
+Atrial fibrillation	women	95	34.62	I9_AF	R14
+Atrial fibrillation	men	20	0.06	I9_AF	R14
+Atrial fibrillation	men	25	0.15	I9_AF	R14
+Atrial fibrillation	men	30	0.32	I9_AF	R14
+Atrial fibrillation	men	35	0.61	I9_AF	R14
+Atrial fibrillation	men	40	1.01	I9_AF	R14
+Atrial fibrillation	men	45	1.54	I9_AF	R14
+Atrial fibrillation	men	50	2.43	I9_AF	R14
+Atrial fibrillation	men	55	3.78	I9_AF	R14
+Atrial fibrillation	men	60	5.96	I9_AF	R14
+Atrial fibrillation	men	65	8.82	I9_AF	R14
+Atrial fibrillation	men	70	12.74	I9_AF	R14
+Atrial fibrillation	men	75	17.65	I9_AF	R14
+Atrial fibrillation	men	80	22.83	I9_AF	R14
+Atrial fibrillation	men	85	27.75	I9_AF	R14
+Atrial fibrillation	men	90	31.49	I9_AF	R14
+Atrial fibrillation	men	95	33.32	I9_AF	R14
+Blood clots in the veins	women	20	0.14	I9_VTE	R14
+Blood clots in the veins	women	25	0.36	I9_VTE	R14
+Blood clots in the veins	women	30	0.64	I9_VTE	R14
+Blood clots in the veins	women	35	1.0	I9_VTE	R14
+Blood clots in the veins	women	40	1.39	I9_VTE	R14
+Blood clots in the veins	women	45	1.78	I9_VTE	R14
+Blood clots in the veins	women	50	2.27	I9_VTE	R14
+Blood clots in the veins	women	55	2.86	I9_VTE	R14
+Blood clots in the veins	women	60	3.62	I9_VTE	R14
+Blood clots in the veins	women	65	4.5	I9_VTE	R14
+Blood clots in the veins	women	70	5.63	I9_VTE	R14
+Blood clots in the veins	women	75	7.15	I9_VTE	R14
+Blood clots in the veins	women	80	8.94	I9_VTE	R14
+Blood clots in the veins	women	85	10.97	I9_VTE	R14
+Blood clots in the veins	women	90	12.62	I9_VTE	R14
+Blood clots in the veins	women	95	13.47	I9_VTE	R14
+Blood clots in the veins	men	20	0.05	I9_VTE	R14
+Blood clots in the veins	men	25	0.13	I9_VTE	R14
+Blood clots in the veins	men	30	0.26	I9_VTE	R14
+Blood clots in the veins	men	35	0.48	I9_VTE	R14
+Blood clots in the veins	men	40	0.74	I9_VTE	R14
+Blood clots in the veins	men	45	1.13	I9_VTE	R14
+Blood clots in the veins	men	50	1.64	I9_VTE	R14
+Blood clots in the veins	men	55	2.27	I9_VTE	R14
+Blood clots in the veins	men	60	3.05	I9_VTE	R14
+Blood clots in the veins	men	65	3.98	I9_VTE	R14
+Blood clots in the veins	men	70	5.14	I9_VTE	R14
+Blood clots in the veins	men	75	6.53	I9_VTE	R14
+Blood clots in the veins	men	80	7.94	I9_VTE	R14
+Blood clots in the veins	men	85	9.22	I9_VTE	R14
+Blood clots in the veins	men	90	10.13	I9_VTE	R14
+Blood clots in the veins	men	95	10.53	I9_VTE	R14
+Type 2 diabetes	women	20	0.14	T2D_WIDE	R14
+Type 2 diabetes	women	25	0.24	T2D_WIDE	R14
+Type 2 diabetes	women	30	0.37	T2D_WIDE	R14
+Type 2 diabetes	women	35	0.58	T2D_WIDE	R14
+Type 2 diabetes	women	40	0.86	T2D_WIDE	R14
+Type 2 diabetes	women	45	1.24	T2D_WIDE	R14
+Type 2 diabetes	women	50	1.82	T2D_WIDE	R14
+Type 2 diabetes	women	55	2.79	T2D_WIDE	R14
+Type 2 diabetes	women	60	4.07	T2D_WIDE	R14
+Type 2 diabetes	women	65	5.82	T2D_WIDE	R14
+Type 2 diabetes	women	70	8.15	T2D_WIDE	R14
+Type 2 diabetes	women	75	11.36	T2D_WIDE	R14
+Type 2 diabetes	women	80	15.22	T2D_WIDE	R14
+Type 2 diabetes	women	85	19.04	T2D_WIDE	R14
+Type 2 diabetes	women	90	21.91	T2D_WIDE	R14
+Type 2 diabetes	women	95	23.34	T2D_WIDE	R14
+Type 2 diabetes	men	25	0.2	T2D_WIDE	R14
+Type 2 diabetes	men	30	0.34	T2D_WIDE	R14
+Type 2 diabetes	men	35	0.55	T2D_WIDE	R14
+Type 2 diabetes	men	40	0.95	T2D_WIDE	R14
+Type 2 diabetes	men	45	1.57	T2D_WIDE	R14
+Type 2 diabetes	men	50	2.61	T2D_WIDE	R14
+Type 2 diabetes	men	55	4.23	T2D_WIDE	R14
+Type 2 diabetes	men	60	6.5	T2D_WIDE	R14
+Type 2 diabetes	men	65	9.3	T2D_WIDE	R14
+Type 2 diabetes	men	70	12.77	T2D_WIDE	R14
+Type 2 diabetes	men	75	16.36	T2D_WIDE	R14
+Type 2 diabetes	men	80	19.95	T2D_WIDE	R14
+Type 2 diabetes	men	85	22.85	T2D_WIDE	R14
+Type 2 diabetes	men	90	24.68	T2D_WIDE	R14
+Type 2 diabetes	men	95	25.39	T2D_WIDE	R14
+Kidney stones	women	10	0.01	N14_CALCUKIDUR	R14
+Kidney stones	women	15	0.02	N14_CALCUKIDUR	R14
+Kidney stones	women	20	0.1	N14_CALCUKIDUR	R14
+Kidney stones	women	25	0.25	N14_CALCUKIDUR	R14
+Kidney stones	women	30	0.45	N14_CALCUKIDUR	R14
+Kidney stones	women	35	0.65	N14_CALCUKIDUR	R14
+Kidney stones	women	40	0.83	N14_CALCUKIDUR	R14
+Kidney stones	women	45	1.03	N14_CALCUKIDUR	R14
+Kidney stones	women	50	1.23	N14_CALCUKIDUR	R14
+Kidney stones	women	55	1.45	N14_CALCUKIDUR	R14
+Kidney stones	women	60	1.65	N14_CALCUKIDUR	R14
+Kidney stones	women	65	1.86	N14_CALCUKIDUR	R14
+Kidney stones	women	70	2.06	N14_CALCUKIDUR	R14
+Kidney stones	women	75	2.25	N14_CALCUKIDUR	R14
+Kidney stones	women	80	2.4	N14_CALCUKIDUR	R14
+Kidney stones	women	85	2.52	N14_CALCUKIDUR	R14
+Kidney stones	women	90	2.6	N14_CALCUKIDUR	R14
+Kidney stones	men	15	0.03	N14_CALCUKIDUR	R14
+Kidney stones	men	20	0.09	N14_CALCUKIDUR	R14
+Kidney stones	men	25	0.25	N14_CALCUKIDUR	R14
+Kidney stones	men	30	0.49	N14_CALCUKIDUR	R14
+Kidney stones	men	35	0.78	N14_CALCUKIDUR	R14
+Kidney stones	men	40	1.15	N14_CALCUKIDUR	R14
+Kidney stones	men	45	1.55	N14_CALCUKIDUR	R14
+Kidney stones	men	50	2.03	N14_CALCUKIDUR	R14
+Kidney stones	men	55	2.53	N14_CALCUKIDUR	R14
+Kidney stones	men	60	3.03	N14_CALCUKIDUR	R14
+Kidney stones	men	65	3.51	N14_CALCUKIDUR	R14
+Kidney stones	men	70	3.98	N14_CALCUKIDUR	R14
+Kidney stones	men	75	4.41	N14_CALCUKIDUR	R14
+Kidney stones	men	80	4.7	N14_CALCUKIDUR	R14
+Kidney stones	men	85	4.91	N14_CALCUKIDUR	R14
+Kidney stones	men	90	5.0	N14_CALCUKIDUR	R14
+Glaucoma	women	10	0.04	H7_GLAUCOMA	R14
+Glaucoma	women	15	0.08	H7_GLAUCOMA	R14
+Glaucoma	women	30	0.27	H7_GLAUCOMA	R14
+Glaucoma	women	35	0.38	H7_GLAUCOMA	R14
+Glaucoma	women	40	0.56	H7_GLAUCOMA	R14
+Glaucoma	women	45	0.85	H7_GLAUCOMA	R14
+Glaucoma	women	50	1.32	H7_GLAUCOMA	R14
+Glaucoma	women	55	1.98	H7_GLAUCOMA	R14
+Glaucoma	women	60	2.88	H7_GLAUCOMA	R14
+Glaucoma	women	65	4.14	H7_GLAUCOMA	R14
+Glaucoma	women	70	6.02	H7_GLAUCOMA	R14
+Glaucoma	women	75	8.21	H7_GLAUCOMA	R14
+Glaucoma	women	80	10.61	H7_GLAUCOMA	R14
+Glaucoma	women	85	12.48	H7_GLAUCOMA	R14
+Glaucoma	women	90	13.5	H7_GLAUCOMA	R14
+Glaucoma	women	95	13.88	H7_GLAUCOMA	R14
+Glaucoma	men	10	0.05	H7_GLAUCOMA	R14
+Glaucoma	men	15	0.1	H7_GLAUCOMA	R14
+Glaucoma	men	25	0.18	H7_GLAUCOMA	R14
+Glaucoma	men	30	0.25	H7_GLAUCOMA	R14
+Glaucoma	men	35	0.36	H7_GLAUCOMA	R14
+Glaucoma	men	40	0.52	H7_GLAUCOMA	R14
+Glaucoma	men	45	0.75	H7_GLAUCOMA	R14
+Glaucoma	men	50	1.11	H7_GLAUCOMA	R14
+Glaucoma	men	55	1.55	H7_GLAUCOMA	R14
+Glaucoma	men	60	2.13	H7_GLAUCOMA	R14
+Glaucoma	men	65	3.01	H7_GLAUCOMA	R14
+Glaucoma	men	70	4.22	H7_GLAUCOMA	R14
+Glaucoma	men	75	5.7	H7_GLAUCOMA	R14
+Glaucoma	men	80	7.17	H7_GLAUCOMA	R14
+Glaucoma	men	85	8.25	H7_GLAUCOMA	R14
+Glaucoma	men	90	8.9	H7_GLAUCOMA	R14
+Glaucoma	men	95	9.09	H7_GLAUCOMA	R14
+Keratoconus	women	15	0.0	H7_CORNEALDEFORM	R14
+Keratoconus	women	20	0.01	H7_CORNEALDEFORM	R14
+Keratoconus	women	25	0.03	H7_CORNEALDEFORM	R14
+Keratoconus	women	30	0.05	H7_CORNEALDEFORM	R14
+Keratoconus	women	35	0.08	H7_CORNEALDEFORM	R14
+Keratoconus	women	40	0.11	H7_CORNEALDEFORM	R14
+Keratoconus	women	45	0.14	H7_CORNEALDEFORM	R14
+Keratoconus	women	50	0.16	H7_CORNEALDEFORM	R14
+Keratoconus	women	55	0.17	H7_CORNEALDEFORM	R14
+Keratoconus	women	60	0.19	H7_CORNEALDEFORM	R14
+Keratoconus	women	65	0.2	H7_CORNEALDEFORM	R14
+Keratoconus	women	70	0.22	H7_CORNEALDEFORM	R14
+Keratoconus	women	75	0.23	H7_CORNEALDEFORM	R14
+Keratoconus	women	80	0.24	H7_CORNEALDEFORM	R14
+Keratoconus	men	15	0.0	H7_CORNEALDEFORM	R14
+Keratoconus	men	20	0.04	H7_CORNEALDEFORM	R14
+Keratoconus	men	25	0.1	H7_CORNEALDEFORM	R14
+Keratoconus	men	30	0.18	H7_CORNEALDEFORM	R14
+Keratoconus	men	35	0.25	H7_CORNEALDEFORM	R14
+Keratoconus	men	40	0.31	H7_CORNEALDEFORM	R14
+Keratoconus	men	45	0.36	H7_CORNEALDEFORM	R14
+Keratoconus	men	50	0.4	H7_CORNEALDEFORM	R14
+Keratoconus	men	55	0.43	H7_CORNEALDEFORM	R14
+Keratoconus	men	60	0.45	H7_CORNEALDEFORM	R14
+Keratoconus	men	65	0.47	H7_CORNEALDEFORM	R14
+Keratoconus	men	70	0.48	H7_CORNEALDEFORM	R14
+Keratoconus	men	75	0.49	H7_CORNEALDEFORM	R14
+Keratoconus	men	80	0.5	H7_CORNEALDEFORM	R14
+Fuchs corneal dystrophy	women	25	0.01	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	women	30	0.01	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	women	35	0.02	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	women	40	0.03	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	women	45	0.05	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	women	50	0.07	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	women	55	0.09	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	women	60	0.12	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	women	65	0.16	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	women	70	0.22	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	women	75	0.3	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	women	80	0.37	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	women	85	0.43	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	women	90	0.47	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	women	95	0.48	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	men	5	0.0	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	men	20	0.01	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	men	30	0.02	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	men	35	0.02	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	men	40	0.03	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	men	45	0.04	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	men	50	0.05	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	men	55	0.07	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	men	60	0.08	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	men	65	0.1	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	men	70	0.13	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	men	75	0.15	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	men	80	0.18	H7_KERATOCONUS	R14
+Fuchs corneal dystrophy	men	85	0.21	H7_KERATOCONUS	R14
+Otosclerosis	women	5	0.0	H8_OTOSCLE	R14
+Otosclerosis	women	10	0.01	H8_OTOSCLE	R14
+Otosclerosis	women	15	0.03	H8_OTOSCLE	R14
+Otosclerosis	women	20	0.05	H8_OTOSCLE	R14
+Otosclerosis	women	25	0.07	H8_OTOSCLE	R14
+Otosclerosis	women	30	0.12	H8_OTOSCLE	R14
+Otosclerosis	women	35	0.18	H8_OTOSCLE	R14
+Otosclerosis	women	40	0.27	H8_OTOSCLE	R14
+Otosclerosis	women	45	0.37	H8_OTOSCLE	R14
+Otosclerosis	women	50	0.48	H8_OTOSCLE	R14
+Otosclerosis	women	55	0.59	H8_OTOSCLE	R14
+Otosclerosis	women	60	0.7	H8_OTOSCLE	R14
+Otosclerosis	women	65	0.78	H8_OTOSCLE	R14
+Otosclerosis	women	70	0.84	H8_OTOSCLE	R14
+Otosclerosis	women	75	0.88	H8_OTOSCLE	R14
+Otosclerosis	women	80	0.92	H8_OTOSCLE	R14
+Otosclerosis	women	85	0.94	H8_OTOSCLE	R14
+Otosclerosis	women	90	0.96	H8_OTOSCLE	R14
+Otosclerosis	men	5	0.0	H8_OTOSCLE	R14
+Otosclerosis	men	10	0.01	H8_OTOSCLE	R14
+Otosclerosis	men	15	0.02	H8_OTOSCLE	R14
+Otosclerosis	men	20	0.03	H8_OTOSCLE	R14
+Otosclerosis	men	25	0.04	H8_OTOSCLE	R14
+Otosclerosis	men	30	0.06	H8_OTOSCLE	R14
+Otosclerosis	men	35	0.1	H8_OTOSCLE	R14
+Otosclerosis	men	40	0.15	H8_OTOSCLE	R14
+Otosclerosis	men	45	0.21	H8_OTOSCLE	R14
+Otosclerosis	men	50	0.28	H8_OTOSCLE	R14
+Otosclerosis	men	55	0.36	H8_OTOSCLE	R14
+Otosclerosis	men	60	0.43	H8_OTOSCLE	R14
+Otosclerosis	men	65	0.48	H8_OTOSCLE	R14
+Otosclerosis	men	70	0.52	H8_OTOSCLE	R14
+Otosclerosis	men	75	0.54	H8_OTOSCLE	R14
+Otosclerosis	men	80	0.56	H8_OTOSCLE	R14
+Otosclerosis	men	85	0.57	H8_OTOSCLE	R14
+Vertigo	women	5	0.03	H8_VERTIGO	R14
+Vertigo	women	10	0.06	H8_VERTIGO	R14
+Vertigo	women	15	0.12	H8_VERTIGO	R14
+Vertigo	women	20	0.2	H8_VERTIGO	R14
+Vertigo	women	25	0.39	H8_VERTIGO	R14
+Vertigo	women	30	0.7	H8_VERTIGO	R14
+Vertigo	women	35	1.03	H8_VERTIGO	R14
+Vertigo	women	40	1.49	H8_VERTIGO	R14
+Vertigo	women	45	2.0	H8_VERTIGO	R14
+Vertigo	women	50	2.61	H8_VERTIGO	R14
+Vertigo	women	55	3.42	H8_VERTIGO	R14
+Vertigo	women	60	4.3	H8_VERTIGO	R14
+Vertigo	women	65	5.28	H8_VERTIGO	R14
+Vertigo	women	70	6.36	H8_VERTIGO	R14
+Vertigo	women	75	7.57	H8_VERTIGO	R14
+Vertigo	women	80	8.74	H8_VERTIGO	R14
+Vertigo	women	85	9.81	H8_VERTIGO	R14
+Vertigo	women	90	10.45	H8_VERTIGO	R14
+Vertigo	women	95	10.71	H8_VERTIGO	R14
+Vertigo	men	5	0.04	H8_VERTIGO	R14
+Vertigo	men	10	0.07	H8_VERTIGO	R14
+Vertigo	men	15	0.13	H8_VERTIGO	R14
+Vertigo	men	20	0.18	H8_VERTIGO	R14
+Vertigo	men	25	0.28	H8_VERTIGO	R14
+Vertigo	men	30	0.4	H8_VERTIGO	R14
+Vertigo	men	35	0.58	H8_VERTIGO	R14
+Vertigo	men	40	0.81	H8_VERTIGO	R14
+Vertigo	men	45	1.13	H8_VERTIGO	R14
+Vertigo	men	50	1.48	H8_VERTIGO	R14
+Vertigo	men	55	1.94	H8_VERTIGO	R14
+Vertigo	men	60	2.47	H8_VERTIGO	R14
+Vertigo	men	65	3.04	H8_VERTIGO	R14
+Vertigo	men	70	3.66	H8_VERTIGO	R14
+Vertigo	men	75	4.26	H8_VERTIGO	R14
+Vertigo	men	80	4.93	H8_VERTIGO	R14
+Vertigo	men	85	5.43	H8_VERTIGO	R14
+Vertigo	men	90	5.71	H8_VERTIGO	R14
+Vertigo	men	95	5.84	H8_VERTIGO	R14
+Barrett's oesophagus	women	35	0.0	K11_BARRET	R14
+Barrett's oesophagus	women	40	0.01	K11_BARRET	R14
+Barrett's oesophagus	women	45	0.02	K11_BARRET	R14
+Barrett's oesophagus	women	50	0.03	K11_BARRET	R14
+Barrett's oesophagus	women	55	0.04	K11_BARRET	R14
+Barrett's oesophagus	women	60	0.07	K11_BARRET	R14
+Barrett's oesophagus	women	65	0.1	K11_BARRET	R14
+Barrett's oesophagus	women	70	0.16	K11_BARRET	R14
+Barrett's oesophagus	women	75	0.21	K11_BARRET	R14
+Barrett's oesophagus	women	80	0.26	K11_BARRET	R14
+Barrett's oesophagus	women	85	0.29	K11_BARRET	R14
+Barrett's oesophagus	women	90	0.31	K11_BARRET	R14
+Barrett's oesophagus	men	30	0.0	K11_BARRET	R14
+Barrett's oesophagus	men	35	0.01	K11_BARRET	R14
+Barrett's oesophagus	men	40	0.02	K11_BARRET	R14
+Barrett's oesophagus	men	45	0.03	K11_BARRET	R14
+Barrett's oesophagus	men	50	0.06	K11_BARRET	R14
+Barrett's oesophagus	men	55	0.09	K11_BARRET	R14
+Barrett's oesophagus	men	60	0.14	K11_BARRET	R14
+Barrett's oesophagus	men	65	0.22	K11_BARRET	R14
+Barrett's oesophagus	men	70	0.32	K11_BARRET	R14
+Barrett's oesophagus	men	75	0.42	K11_BARRET	R14
+Barrett's oesophagus	men	80	0.5	K11_BARRET	R14
+Barrett's oesophagus	men	85	0.55	K11_BARRET	R14
+Barrett's oesophagus	men	90	0.57	K11_BARRET	R14
+Gallstones	women	15	0.04	K11_CHOLELITH	R14
+Gallstones	women	20	0.28	K11_CHOLELITH	R14
+Gallstones	women	25	0.83	K11_CHOLELITH	R14
+Gallstones	women	30	1.7	K11_CHOLELITH	R14
+Gallstones	women	35	2.93	K11_CHOLELITH	R14
+Gallstones	women	40	4.25	K11_CHOLELITH	R14
+Gallstones	women	45	5.58	K11_CHOLELITH	R14
+Gallstones	women	50	6.97	K11_CHOLELITH	R14
+Gallstones	women	55	8.57	K11_CHOLELITH	R14
+Gallstones	women	60	10.25	K11_CHOLELITH	R14
+Gallstones	women	65	11.88	K11_CHOLELITH	R14
+Gallstones	women	70	13.43	K11_CHOLELITH	R14
+Gallstones	women	75	14.99	K11_CHOLELITH	R14
+Gallstones	women	80	16.54	K11_CHOLELITH	R14
+Gallstones	women	85	17.94	K11_CHOLELITH	R14
+Gallstones	women	90	19.02	K11_CHOLELITH	R14
+Gallstones	women	95	19.5	K11_CHOLELITH	R14
+Gallstones	men	15	0.02	K11_CHOLELITH	R14
+Gallstones	men	20	0.06	K11_CHOLELITH	R14
+Gallstones	men	25	0.17	K11_CHOLELITH	R14
+Gallstones	men	30	0.36	K11_CHOLELITH	R14
+Gallstones	men	35	0.66	K11_CHOLELITH	R14
+Gallstones	men	40	1.09	K11_CHOLELITH	R14
+Gallstones	men	45	1.61	K11_CHOLELITH	R14
+Gallstones	men	50	2.27	K11_CHOLELITH	R14
+Gallstones	men	55	3.04	K11_CHOLELITH	R14
+Gallstones	men	60	3.97	K11_CHOLELITH	R14
+Gallstones	men	65	5.01	K11_CHOLELITH	R14
+Gallstones	men	70	6.24	K11_CHOLELITH	R14
+Gallstones	men	75	7.71	K11_CHOLELITH	R14
+Gallstones	men	80	9.27	K11_CHOLELITH	R14
+Gallstones	men	85	10.49	K11_CHOLELITH	R14
+Gallstones	men	90	11.25	K11_CHOLELITH	R14
+Gallstones	men	95	11.58	K11_CHOLELITH	R14
+Diverticular disease	women	30	0.09	K11_DIVERTIC	R14
+Diverticular disease	women	35	0.22	K11_DIVERTIC	R14
+Diverticular disease	women	40	0.44	K11_DIVERTIC	R14
+Diverticular disease	women	45	0.92	K11_DIVERTIC	R14
+Diverticular disease	women	50	1.69	K11_DIVERTIC	R14
+Diverticular disease	women	55	2.89	K11_DIVERTIC	R14
+Diverticular disease	women	60	4.51	K11_DIVERTIC	R14
+Diverticular disease	women	65	6.51	K11_DIVERTIC	R14
+Diverticular disease	women	70	8.77	K11_DIVERTIC	R14
+Diverticular disease	women	75	11.41	K11_DIVERTIC	R14
+Diverticular disease	women	80	14.16	K11_DIVERTIC	R14
+Diverticular disease	women	85	16.71	K11_DIVERTIC	R14
+Diverticular disease	women	90	18.44	K11_DIVERTIC	R14
+Diverticular disease	women	95	19.15	K11_DIVERTIC	R14
+Diverticular disease	men	30	0.09	K11_DIVERTIC	R14
+Diverticular disease	men	35	0.28	K11_DIVERTIC	R14
+Diverticular disease	men	40	0.58	K11_DIVERTIC	R14
+Diverticular disease	men	45	1.02	K11_DIVERTIC	R14
+Diverticular disease	men	50	1.71	K11_DIVERTIC	R14
+Diverticular disease	men	55	2.54	K11_DIVERTIC	R14
+Diverticular disease	men	60	3.62	K11_DIVERTIC	R14
+Diverticular disease	men	65	4.93	K11_DIVERTIC	R14
+Diverticular disease	men	70	6.55	K11_DIVERTIC	R14
+Diverticular disease	men	75	8.36	K11_DIVERTIC	R14
+Diverticular disease	men	80	10.34	K11_DIVERTIC	R14
+Diverticular disease	men	85	12.14	K11_DIVERTIC	R14
+Diverticular disease	men	90	13.11	K11_DIVERTIC	R14
+Diverticular disease	men	95	13.37	K11_DIVERTIC	R14
+Groin hernia	women	5	0.51	K11_HERING	R14
+Groin hernia	women	10	0.84	K11_HERING	R14
+Groin hernia	women	15	0.93	K11_HERING	R14
+Groin hernia	women	20	0.99	K11_HERING	R14
+Groin hernia	women	25	1.07	K11_HERING	R14
+Groin hernia	women	30	1.18	K11_HERING	R14
+Groin hernia	women	35	1.33	K11_HERING	R14
+Groin hernia	women	40	1.5	K11_HERING	R14
+Groin hernia	women	45	1.68	K11_HERING	R14
+Groin hernia	women	50	1.85	K11_HERING	R14
+Groin hernia	women	55	2.03	K11_HERING	R14
+Groin hernia	women	60	2.23	K11_HERING	R14
+Groin hernia	women	65	2.46	K11_HERING	R14
+Groin hernia	women	70	2.77	K11_HERING	R14
+Groin hernia	women	75	3.15	K11_HERING	R14
+Groin hernia	women	80	3.6	K11_HERING	R14
+Groin hernia	women	85	3.95	K11_HERING	R14
+Groin hernia	women	90	4.17	K11_HERING	R14
+Groin hernia	women	95	4.26	K11_HERING	R14
+Groin hernia	men	5	2.15	K11_HERING	R14
+Groin hernia	men	10	2.86	K11_HERING	R14
+Groin hernia	men	15	3.06	K11_HERING	R14
+Groin hernia	men	20	3.37	K11_HERING	R14
+Groin hernia	men	25	3.94	K11_HERING	R14
+Groin hernia	men	30	4.57	K11_HERING	R14
+Groin hernia	men	35	5.36	K11_HERING	R14
+Groin hernia	men	40	6.31	K11_HERING	R14
+Groin hernia	men	45	7.46	K11_HERING	R14
+Groin hernia	men	50	8.86	K11_HERING	R14
+Groin hernia	men	55	10.59	K11_HERING	R14
+Groin hernia	men	60	12.5	K11_HERING	R14
+Groin hernia	men	65	14.68	K11_HERING	R14
+Groin hernia	men	70	16.98	K11_HERING	R14
+Groin hernia	men	75	19.14	K11_HERING	R14
+Groin hernia	men	80	21.04	K11_HERING	R14
+Groin hernia	men	85	22.4	K11_HERING	R14
+Groin hernia	men	90	23.03	K11_HERING	R14
+Irritable bowel syndrome	women	5	0.03	K11_IBS	R14
+Irritable bowel syndrome	women	10	0.07	K11_IBS	R14
+Irritable bowel syndrome	women	15	0.13	K11_IBS	R14
+Irritable bowel syndrome	women	20	0.4	K11_IBS	R14
+Irritable bowel syndrome	women	25	0.88	K11_IBS	R14
+Irritable bowel syndrome	women	30	1.34	K11_IBS	R14
+Irritable bowel syndrome	women	35	1.76	K11_IBS	R14
+Irritable bowel syndrome	women	40	2.19	K11_IBS	R14
+Irritable bowel syndrome	women	45	2.63	K11_IBS	R14
+Irritable bowel syndrome	women	50	3.11	K11_IBS	R14
+Irritable bowel syndrome	women	55	3.54	K11_IBS	R14
+Irritable bowel syndrome	women	60	3.99	K11_IBS	R14
+Irritable bowel syndrome	women	65	4.45	K11_IBS	R14
+Irritable bowel syndrome	women	70	4.85	K11_IBS	R14
+Irritable bowel syndrome	women	75	5.21	K11_IBS	R14
+Irritable bowel syndrome	women	80	5.49	K11_IBS	R14
+Irritable bowel syndrome	women	85	5.72	K11_IBS	R14
+Irritable bowel syndrome	women	90	5.85	K11_IBS	R14
+Irritable bowel syndrome	women	95	5.91	K11_IBS	R14
+Irritable bowel syndrome	men	5	0.03	K11_IBS	R14
+Irritable bowel syndrome	men	10	0.06	K11_IBS	R14
+Irritable bowel syndrome	men	15	0.12	K11_IBS	R14
+Irritable bowel syndrome	men	20	0.24	K11_IBS	R14
+Irritable bowel syndrome	men	25	0.39	K11_IBS	R14
+Irritable bowel syndrome	men	30	0.57	K11_IBS	R14
+Irritable bowel syndrome	men	35	0.75	K11_IBS	R14
+Irritable bowel syndrome	men	40	0.94	K11_IBS	R14
+Irritable bowel syndrome	men	45	1.11	K11_IBS	R14
+Irritable bowel syndrome	men	50	1.29	K11_IBS	R14
+Irritable bowel syndrome	men	55	1.47	K11_IBS	R14
+Irritable bowel syndrome	men	60	1.64	K11_IBS	R14
+Irritable bowel syndrome	men	65	1.81	K11_IBS	R14
+Irritable bowel syndrome	men	70	1.98	K11_IBS	R14
+Irritable bowel syndrome	men	75	2.14	K11_IBS	R14
+Irritable bowel syndrome	men	80	2.28	K11_IBS	R14
+Irritable bowel syndrome	men	85	2.4	K11_IBS	R14
+Irritable bowel syndrome	men	90	2.46	K11_IBS	R14
+Primary biliary cholangitis	women	25	0.0	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	women	30	0.01	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	women	35	0.02	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	women	40	0.03	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	women	45	0.06	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	women	50	0.09	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	women	55	0.13	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	women	60	0.17	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	women	65	0.22	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	women	70	0.27	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	women	75	0.32	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	women	80	0.36	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	women	85	0.39	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	women	90	0.4	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	men	35	0.01	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	men	40	0.01	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	men	45	0.01	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	men	50	0.02	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	men	55	0.03	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	men	60	0.04	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	men	65	0.05	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	men	70	0.07	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	men	75	0.08	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	men	80	0.1	CHIRBIL_PRIM	R14
+Primary biliary cholangitis	men	85	0.1	CHIRBIL_PRIM	R14
+Liver scarring from alcohol	women	25	0.01	K11_ALCOLIV	R14
+Liver scarring from alcohol	women	30	0.02	K11_ALCOLIV	R14
+Liver scarring from alcohol	women	35	0.04	K11_ALCOLIV	R14
+Liver scarring from alcohol	women	40	0.09	K11_ALCOLIV	R14
+Liver scarring from alcohol	women	45	0.19	K11_ALCOLIV	R14
+Liver scarring from alcohol	women	50	0.34	K11_ALCOLIV	R14
+Liver scarring from alcohol	women	55	0.55	K11_ALCOLIV	R14
+Liver scarring from alcohol	women	60	0.79	K11_ALCOLIV	R14
+Liver scarring from alcohol	women	65	1.03	K11_ALCOLIV	R14
+Liver scarring from alcohol	women	70	1.21	K11_ALCOLIV	R14
+Liver scarring from alcohol	women	75	1.32	K11_ALCOLIV	R14
+Liver scarring from alcohol	women	80	1.37	K11_ALCOLIV	R14
+Liver scarring from alcohol	women	85	1.39	K11_ALCOLIV	R14
+Liver scarring from alcohol	men	25	0.02	K11_ALCOLIV	R14
+Liver scarring from alcohol	men	30	0.05	K11_ALCOLIV	R14
+Liver scarring from alcohol	men	35	0.14	K11_ALCOLIV	R14
+Liver scarring from alcohol	men	40	0.29	K11_ALCOLIV	R14
+Liver scarring from alcohol	men	45	0.58	K11_ALCOLIV	R14
+Liver scarring from alcohol	men	50	1.04	K11_ALCOLIV	R14
+Liver scarring from alcohol	men	55	1.62	K11_ALCOLIV	R14
+Liver scarring from alcohol	men	60	2.37	K11_ALCOLIV	R14
+Liver scarring from alcohol	men	65	3.13	K11_ALCOLIV	R14
+Liver scarring from alcohol	men	70	3.69	K11_ALCOLIV	R14
+Liver scarring from alcohol	men	75	3.99	K11_ALCOLIV	R14
+Liver scarring from alcohol	men	80	4.13	K11_ALCOLIV	R14
+Liver scarring from alcohol	men	85	4.2	K11_ALCOLIV	R14
+Acne	women	5	0.01	L12_ACNE	R14
+Acne	women	10	0.02	L12_ACNE	R14
+Acne	women	15	0.25	L12_ACNE	R14
+Acne	women	20	0.85	L12_ACNE	R14
+Acne	women	25	1.15	L12_ACNE	R14
+Acne	women	30	1.41	L12_ACNE	R14
+Acne	women	35	1.59	L12_ACNE	R14
+Acne	women	40	1.7	L12_ACNE	R14
+Acne	women	45	1.76	L12_ACNE	R14
+Acne	women	50	1.79	L12_ACNE	R14
+Acne	women	55	1.81	L12_ACNE	R14
+Acne	women	60	1.82	L12_ACNE	R14
+Acne	women	65	1.83	L12_ACNE	R14
+Acne	women	70	1.84	L12_ACNE	R14
+Acne	women	75	1.84	L12_ACNE	R14
+Acne	women	85	1.86	L12_ACNE	R14
+Acne	men	10	0.02	L12_ACNE	R14
+Acne	men	15	0.21	L12_ACNE	R14
+Acne	men	20	1.37	L12_ACNE	R14
+Acne	men	25	1.79	L12_ACNE	R14
+Acne	men	30	1.93	L12_ACNE	R14
+Acne	men	35	2.01	L12_ACNE	R14
+Acne	men	40	2.07	L12_ACNE	R14
+Acne	men	45	2.11	L12_ACNE	R14
+Acne	men	50	2.14	L12_ACNE	R14
+Acne	men	55	2.16	L12_ACNE	R14
+Acne	men	60	2.18	L12_ACNE	R14
+Acne	men	65	2.19	L12_ACNE	R14
+Acne	men	70	2.2	L12_ACNE	R14
+Acne	men	75	2.21	L12_ACNE	R14
+Acne	men	80	2.22	L12_ACNE	R14
+Rough sun patches (actinic keratosis)	women	45	0.04	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	women	50	0.1	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	women	55	0.21	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	women	60	0.44	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	women	65	0.9	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	women	70	1.71	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	women	75	2.9	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	women	80	4.4	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	women	85	5.98	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	women	90	7.3	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	women	95	7.97	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	men	30	0.01	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	men	40	0.02	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	men	45	0.03	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	men	50	0.06	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	men	55	0.14	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	men	60	0.29	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	men	65	0.63	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	men	70	1.29	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	men	75	2.39	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	men	80	3.72	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	men	85	4.99	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	men	90	5.85	L12_ACTINKERA	R14
+Rough sun patches (actinic keratosis)	men	95	6.19	L12_ACTINKERA	R14
+Melanoma	women	20	0.01	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	women	25	0.03	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	women	30	0.08	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	women	35	0.13	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	women	40	0.2	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	women	45	0.28	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	women	50	0.38	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	women	55	0.48	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	women	60	0.61	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	women	65	0.75	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	women	70	0.92	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	women	75	1.11	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	women	80	1.29	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	women	85	1.45	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	women	90	1.59	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	women	95	1.68	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	men	20	0.01	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	men	25	0.02	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	men	30	0.04	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	men	35	0.07	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	men	40	0.12	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	men	45	0.17	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	men	50	0.25	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	men	55	0.36	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	men	60	0.5	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	men	65	0.68	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	men	70	0.91	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	men	75	1.18	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	men	80	1.45	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	men	85	1.67	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	men	90	1.85	C3_MELANOMA_SKIN_EXALLC	R11
+Melanoma	men	95	1.91	C3_MELANOMA_SKIN_EXALLC	R11
+Insomnia	women	5	0.03	F5_INSOMNIA	R11
+Insomnia	women	10	0.04	F5_INSOMNIA	R11
+Insomnia	women	15	0.09	F5_INSOMNIA	R11
+Insomnia	women	20	0.28	F5_INSOMNIA	R11
+Insomnia	women	25	0.45	F5_INSOMNIA	R11
+Insomnia	women	30	0.65	F5_INSOMNIA	R11
+Insomnia	women	35	0.83	F5_INSOMNIA	R11
+Insomnia	women	40	1.0	F5_INSOMNIA	R11
+Insomnia	women	45	1.16	F5_INSOMNIA	R11
+Insomnia	women	50	1.32	F5_INSOMNIA	R11
+Insomnia	women	55	1.48	F5_INSOMNIA	R11
+Insomnia	women	60	1.63	F5_INSOMNIA	R11
+Insomnia	women	65	1.75	F5_INSOMNIA	R11
+Insomnia	women	70	1.88	F5_INSOMNIA	R11
+Insomnia	women	75	2.0	F5_INSOMNIA	R11
+Insomnia	women	80	2.13	F5_INSOMNIA	R11
+Insomnia	women	85	2.27	F5_INSOMNIA	R11
+Insomnia	women	90	2.37	F5_INSOMNIA	R11
+Insomnia	men	5	0.04	F5_INSOMNIA	R11
+Insomnia	men	10	0.06	F5_INSOMNIA	R11
+Insomnia	men	15	0.09	F5_INSOMNIA	R11
+Insomnia	men	20	0.22	F5_INSOMNIA	R11
+Insomnia	men	25	0.4	F5_INSOMNIA	R11
+Insomnia	men	30	0.56	F5_INSOMNIA	R11
+Insomnia	men	35	0.72	F5_INSOMNIA	R11
+Insomnia	men	40	0.87	F5_INSOMNIA	R11
+Insomnia	men	45	1.03	F5_INSOMNIA	R11
+Insomnia	men	50	1.2	F5_INSOMNIA	R11
+Insomnia	men	55	1.35	F5_INSOMNIA	R11
+Insomnia	men	60	1.49	F5_INSOMNIA	R11
+Insomnia	men	65	1.6	F5_INSOMNIA	R11
+Insomnia	men	70	1.7	F5_INSOMNIA	R11
+Insomnia	men	75	1.8	F5_INSOMNIA	R11
+Insomnia	men	80	1.9	F5_INSOMNIA	R11
+Insomnia	men	85	2.01	F5_INSOMNIA	R11
+Insomnia	men	90	2.09	F5_INSOMNIA	R11
+Restless legs	women	5	0.01	G6_RLS	R14
+Restless legs	women	10	0.01	G6_RLS	R14
+Restless legs	women	15	0.02	G6_RLS	R14
+Restless legs	women	20	0.03	G6_RLS	R14
+Restless legs	women	25	0.05	G6_RLS	R14
+Restless legs	women	30	0.08	G6_RLS	R14
+Restless legs	women	35	0.11	G6_RLS	R14
+Restless legs	women	40	0.16	G6_RLS	R14
+Restless legs	women	45	0.21	G6_RLS	R14
+Restless legs	women	50	0.27	G6_RLS	R14
+Restless legs	women	55	0.34	G6_RLS	R14
+Restless legs	women	60	0.44	G6_RLS	R14
+Restless legs	women	65	0.56	G6_RLS	R14
+Restless legs	women	70	0.73	G6_RLS	R14
+Restless legs	women	75	0.93	G6_RLS	R14
+Restless legs	women	80	1.14	G6_RLS	R14
+Restless legs	women	85	1.32	G6_RLS	R14
+Restless legs	women	90	1.45	G6_RLS	R14
+Restless legs	women	95	1.51	G6_RLS	R14
+Restless legs	men	5	0.01	G6_RLS	R14
+Restless legs	men	15	0.02	G6_RLS	R14
+Restless legs	men	20	0.02	G6_RLS	R14
+Restless legs	men	25	0.03	G6_RLS	R14
+Restless legs	men	30	0.06	G6_RLS	R14
+Restless legs	men	35	0.08	G6_RLS	R14
+Restless legs	men	40	0.1	G6_RLS	R14
+Restless legs	men	45	0.14	G6_RLS	R14
+Restless legs	men	50	0.18	G6_RLS	R14
+Restless legs	men	55	0.23	G6_RLS	R14
+Restless legs	men	60	0.29	G6_RLS	R14
+Restless legs	men	65	0.37	G6_RLS	R14
+Restless legs	men	70	0.48	G6_RLS	R14
+Restless legs	men	75	0.61	G6_RLS	R14
+Restless legs	men	80	0.73	G6_RLS	R14
+Restless legs	men	85	0.85	G6_RLS	R14
+Restless legs	men	90	0.92	G6_RLS	R14
