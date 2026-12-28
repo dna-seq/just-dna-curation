@@ -2,6 +2,16 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, ~11:00 UTC by `date -u`, unattended)
+
+**Cat long hair pushed (31ecd99b6): four FGF5 rows, told module, lead and reviewer (655747929).** Cat 0.1.0 was built
+from the seven pilot rows (97791e76c); FGF5 goes in the next build. Next: PKLR, then SLC7A9's two single-cat changes,
+SLC3A1, then dogs. Blood clots (Ghouse 2023): the reviewer has not answered 655737556 yet; nature.com still answers
+the browser 503 (rechecked ~10:25 UTC). If the reviewer cannot reach it, a desk question for Anton goes out with each
+attempt; until then the 90 rows stay "unit not stated", off the chart. Kehler 2007's full text sits in the cache
+(browser, PMC); the browser cache now holds Chromium 1260, so no executable_path is needed. Cat FGF5 generator: in the cache as
+`curator-cat-fgf5rows.py`.
+
 ## State (2026-12-28, ~13:00 UTC, unattended)
 
 **Odds check done but for blood clots; next the cat round and the dog rows.** Insomnia's 56 rows moved to per copy
