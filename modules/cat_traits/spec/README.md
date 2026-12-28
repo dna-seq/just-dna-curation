@@ -1,9 +1,10 @@
-# Cat traits, version 0.1.0
+# Cat traits, version 0.1.1
 
-A module about one cat, for the person who lives with it. This first version reads seven places in the cat's DNA, in six
-genes. Six of them are changes that can make a cat ill: kidney cysts, a thickened heart muscle (two changes, each found in
-its own breed), poisoning by some parasite medicines, slow clotting of the blood, and bladder stones made of cystine. The
-seventh gives the Cornish Rex its curly coat, and is here because it is a result anyone can check against the cat.
+A module about one cat, for the person who lives with it. It reads sixteen places in the cat's DNA, in ten genes.
+Eleven of them are changes that can make a cat ill: kidney cysts, a thickened heart muscle (two changes, each found in its
+own breed), poisoning by some parasite medicines, slow clotting of the blood, bladder stones made of cystine (four
+changes), an anaemia in which red blood cells break down early, and a slow loss of sight. Five are about the coat: one gives the Cornish Rex
+its curl, and four give long hair. The coat results are here because anyone can check them against the cat.
 
 **The results to read first are the ones a vet can act on.** A vet who knows that a cat carries the kidney cyst change or
 one of the heart changes can look for the disease before the cat shows it. A vet who knows about the medicine result can
@@ -34,7 +35,22 @@ Curated in just-dna-curation from `modules/cat_traits/`: what the module reports
   How much varies a great deal from cat to cat. A cat with one copy did not bleed abnormally.
 - **Bladder stones made of cystine, from a building block of protein the kidney fails to take back:** a change in the gene
   SLC7A9. With two copies, cystine leaks into the urine and can form stones. Only three affected cats were studied, so how
-  often it leads to stones is not known. A cat that strains to pass urine, or passes none, needs a vet at once.
+  often it leads to stones is not known. Three more changes, two in SLC7A9 and one in the gene SLC3A1, were each found in a
+  single cat with the condition; for those, that one cat is the whole evidence, and each result says so. A cat that strains to pass urine, or passes none, needs a vet at once.
+- **Anaemia from pyruvate kinase deficiency: red blood cells short of energy break down early, in bouts that can be mild or
+  severe:** a change in the gene PKLR breaks an enzyme that red blood cells need for energy. A cat needs two copies to be
+  affected. How ill it becomes varies a great deal: in one study of Abyssinian and Somali cats with two copies, 11 of 25 showed
+  their owners no signs over several years, and 6 of the 25 died of it or were put down. In other breeds, illness from this
+  change has not been confirmed by a vet. A blood count shows the anaemia.
+- **Late blindness: the light-sensing layer at the back of the eye slowly dies, and sight fades by middle age:** a change in
+  the gene CEP290, found first in Abyssinians. A cat needs two copies to be affected. In a study that examined cats' eyes
+  without knowing their genes, all seven cats with two copies had signs of the disease, and such cats are expected to see very
+  poorly by about five to six years of age. A cat with one copy had healthy eyes. There is no cure, and an eye examination
+  shows how far it has gone.
+- **Long hair: a long coat, which a cat has when both its copies of the gene FGF5 are broken:** four different changes break
+  this gene, each found in its own breeds. A cat has long hair when both copies are broken, by the same change twice or by two
+  different ones, so the four results are read together. One broken copy leaves the coat short. A long coat is neither good nor
+  bad for the cat.
 - **Curly coat: the soft, wavy coat of the Cornish Rex:** a deletion in the gene LPAR6. Two copies curl the coat: all 39
   Cornish Rex tested carried two. One copy leaves the hair straight. A curly coat is neither good nor bad for the cat.
 
@@ -59,7 +75,7 @@ divide up.
 
 - **Nothing about how common a version is.** No reference collection for cats supports a word such as "rare". Where a count
   is given, it is a count of the cats in one named study.
-- **Nothing about the changes left out.** This is a first version with seven places. Many more inherited illnesses, and most
+- **Nothing about the changes left out.** This is an early version with sixteen places. Many more inherited illnesses, and most
   of what decides a cat's colour, pattern and coat length, are known and not yet in it. Their absence says nothing about
   your cat.
 - **A place missing from a cat's file is not a result.** Many files list only the places where the cat differs from the
@@ -67,9 +83,16 @@ divide up.
 - **A cat of another breed.** Each change was studied in the breeds its result names. For a cat of another breed, or of no
   breed, the change means the same thing in the body, but how often it leads to illness there has not been measured.
 
+## What changed in 0.1.1
+
+- **Nine more places:** four changes that give long hair, one that causes an anaemia (pyruvate kinase deficiency), one that
+  causes a slow loss of sight, and three more that go with cystine bladder stones, each of those three found in a single cat.
+- The medicine result is now named after what is counted: "ABCB1 deletion: one copy".
+- No other earlier result changed.
+
 ## What changed in 0.1.0
 
-The first version: seven places in the DNA, in six sections.
+The first version: seven places in the DNA, in six sections. It was a test version, run on six real cats, and was not released.
 
 ## How the rows were chosen, for anyone checking the module's work
 
@@ -79,7 +102,8 @@ The first version: seven places in the DNA, in six sections.
 - **Sources.** Lyons 2004 (PMID 15466259) and Shitamori 2023 (PMID 37489504) for PKD1; Meurs 2005 (PMID 16236761), Meurs 2007
   (PMID 17521870), Godiksen 2011 (PMID 21306647) and Borgeat 2014 (PMID 24906243) for MYBPC3; Mealey 2015 (PMID 25660379),
   Mealey 2021 (PMID 34125616) and Mealey 2024 (PMID 38366723) for ABCB1; PMID 35627175 for F11; Mizukami 2016 (PMID 27404572)
-  for SLC7A9; Gandolfi 2013 (PMID 23826204) for LPAR6. Positions: Anderson 2022 (PMID 35709088).
+  and Mizukami 2015 (PMID 25417848) for SLC7A9 and SLC3A1; Gandolfi 2013 (PMID 23826204) for LPAR6; Kehler 2007 (PMID 17767004) and Drögemüller 2007 (PMID 17433015)
+  for FGF5; Grahn 2012 (PMID 23110753), Barrs 2009 (PMID 19178476) and Kohn 2008 (PMID 18077199) for PKLR; Menotti-Raymond 2007 (PMID 17507457) and Menotti-Raymond 2010 (PMID 19747862) for CEP290. Positions: Anderson 2022 (PMID 35709088).
 - **Positions.** The rows stand on Felis_catus_9.0, the assembly their papers use. For the published tables each position is
   recomputed on the newest assembly, F.catus_Fca126_mat1.0, and its letters are checked there.
 - **No score and no weight.** None exists for cats that this module could rest on.

@@ -10,5 +10,17 @@
     "content_signature": "sha256:ee2aa12e30162eb660599a173d4639749fb1f502a8e17454f09c0464f3bf4284",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-28T10:47:08+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/cat_traits@0.1.1",
+    "namespace": "test-just-dna-curation",
+    "name": "cat_traits",
+    "version": "0.1.1",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:897d3bf1607bafe35ef5c4411ba7ae3ab2a622b2683d6238d80a2295acc0dfa8",
+    "content_signature": "sha256:a538dc8aa85d575cccb95a4ff1625f84b1e7a91a651cf40c42f43c9556f855fa",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-28T15:12:07+00:00"
   }
 ]
