@@ -95,7 +95,8 @@ evidence. The shape:
 ## A row: `modules/<name>/rows/<rsid>.yaml`
 
 One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`). A variant with no rsid is named
-`<chrom>-<start>-<ref>-<alt>.yaml`, GRCh38, `start` the 1-based VCF position. Fields:
+`<chrom>-<start>-<ref>-<alt>.yaml`, GRCh38, `start` the 1-based VCF position (a module of another species names
+the chromosome as its own assembly does, `E3` for a cat, on the build its `vocab.yaml` states as `rows_genome_build`). Fields:
 
 - `rsid`; `gene` as the module's gene rule states it; `group` from the vocabulary; `trait`, when the vocabulary has
   `traits`: the trait the weight is scored on.
