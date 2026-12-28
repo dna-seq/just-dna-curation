@@ -18,6 +18,9 @@ from just_dna_curation.check import _load_row, load_corpus, seed_tiers
 INDEX_DIR = "index"
 VARIANT_COLUMNS = ("rsid", "module", "in_seed", "seed_tier", "curated", "verdict", "tier")
 STUDY_COLUMNS = ("key", "pmid", "doi", "title", "depth", "curated_in", "seed_cites_in", "rsids")
+CONDITION_COLUMNS = ("module", "trait", "rows", "rows_with_odds", "per_copy", "other_model", "measures",
+                     "largest_odds", "largest_odds_row")
+ODDS_MEASURES = ("OR", "HR")  # a ratio a reader's own chance can be worked out from; a beta is not one
 RSID_NUMBER = re.compile(r"^rs(\d+)$")
 
 
@@ -92,7 +95,58 @@ def build(root: Path) -> dict[str, str]:
             "curated_in": "|".join(sorted(c["curated"])), "seed_cites_in": "|".join(sorted(c["seed"])),
             "rsids": "|".join(sorted(c["rsids"], key=_rsid_key)),
         })
-    return {"variants.csv": _csv(VARIANT_COLUMNS, variants), "studies.csv": _csv(STUDY_COLUMNS, studies)}
+    return {"variants.csv": _csv(VARIANT_COLUMNS, variants), "studies.csv": _csv(STUDY_COLUMNS, studies),
+            "conditions.csv": _csv(CONDITION_COLUMNS, conditions(root))}
+
+
+def _ratio(row: dict) -> tuple[str, float, str] | None:
+    """A row's ratio as (measure, size, model), or None where it states none a chance can be worked out from."""
+    effect = row.get("effect")
+    if not isinstance(effect, dict) or effect.get("effect_measure") not in ODDS_MEASURES:
+        return None
+    try:
+        size = float(effect.get("effect_size"))
+    except (TypeError, ValueError):
+        return None
+    return (effect["effect_measure"], size, str(effect.get("effect_model") or "")) if size > 0 else None
+
+
+def conditions(root: Path) -> list[dict]:
+    """One line per module and trait: how many of its kept rows state a ratio, how many of those per copy, and the
+    one furthest from 1 in either direction.
+
+    What a chart of conditions can draw is exactly this: a trait whose rows state betas has no tile to colour, and
+    a ratio that is not per copy cannot be multiplied by a count of copies. Dropped rows are left out. The rows of
+    a module of one condition name no trait and stand on a line whose trait is empty."""
+    found: dict[tuple[str, str], dict] = {}
+    for mdir in sorted(d for d in (root / "modules").iterdir() if d.is_dir()):
+        for path in sorted((mdir / "rows").glob("*.yaml")):
+            row = _load_row(path)
+            if not isinstance(row, dict) or row.get("verdict") == "dropped":
+                continue
+            # a module of one condition writes no trait on its rows: they count under an empty one, never nowhere
+            trait = row["trait"] if isinstance(row.get("trait"), str) else ""
+            line = found.setdefault((mdir.name, trait), {
+                "module": mdir.name, "trait": trait, "rows": 0, "rows_with_odds": 0, "per_copy": 0,
+                "other_model": 0, "measures": set(), "far": 0.0, "largest_odds": "", "largest_odds_row": ""})
+            line["rows"] += 1
+            ratio = _ratio(row)
+            if ratio is None:
+                continue
+            measure, size, model = ratio
+            line["rows_with_odds"] += 1
+            line["per_copy" if model == "per_allele" else "other_model"] += 1
+            line["measures"].add(measure)
+            far = max(size, 1 / size)
+            if far > line["far"]:
+                line["far"], line["largest_odds"], line["largest_odds_row"] = far, f"{size:g}", path.stem
+    out = []
+    for key in sorted(found):
+        line = found[key]
+        line["measures"] = "|".join(sorted(line["measures"]))
+        del line["far"]
+        out.append(line)
+    return out
 
 
 def _front(path: Path) -> dict:

@@ -81,3 +81,79 @@ def test_check_says_stale_until_written_and_after_a_row_changes(tree: Path) -> N
     row_path.write_text(yaml.safe_dump(row, sort_keys=False))
     result = runner.invoke(app, ["index", "--check", "--root", str(tree)])
     assert result.exit_code == 1 and "variants.csv" in result.output
+
+
+def kept_by_trait(root: Path) -> dict[tuple[str, str], list[dict]]:
+    out: dict[tuple[str, str], list[dict]] = {}
+    for (module, _), row in real_rows(root).items():
+        if row.get("verdict") != "dropped":
+            out.setdefault((module, row["trait"] if isinstance(row.get("trait"), str) else ""), []).append(row)
+    return out
+
+
+def states_ratio(row: dict) -> bool:
+    effect = row.get("effect") or {}
+    try:
+        return effect.get("effect_measure") in ("OR", "HR") and float(effect.get("effect_size")) > 0
+    except (TypeError, ValueError):
+        return False
+
+
+def test_every_trait_with_a_kept_row_is_a_condition_line_and_its_counts_add_up(tree: Path) -> None:
+    lines = {(c["module"], c["trait"]): c for c in table(index.build(tree)["conditions.csv"])}
+    kept = kept_by_trait(tree)
+    assert set(lines) == set(kept) and lines
+    assert any(int(c["rows_with_odds"]) for c in lines.values())
+    assert any(not int(c["rows_with_odds"]) for c in lines.values()), "no trait of betas alone: the edge is unread"
+    for key, rows in kept.items():
+        line, ratios = lines[key], [r for r in rows if states_ratio(r)]
+        assert int(line["rows"]) == len(rows) and int(line["rows_with_odds"]) == len(ratios)
+        assert int(line["per_copy"]) + int(line["other_model"]) == len(ratios)
+        assert int(line["per_copy"]) == sum(r["effect"].get("effect_model") == "per_allele" for r in ratios)
+        assert (line["largest_odds"] == "") == (not ratios) == (line["largest_odds_row"] == "")
+
+
+def test_the_largest_odds_is_the_one_furthest_from_one_in_either_direction(tree: Path) -> None:
+    rows, kept = real_rows(tree), kept_by_trait(tree)
+    for line in table(index.build(tree)["conditions.csv"]):
+        if not line["largest_odds"]:
+            continue
+        sizes = [float(r["effect"]["effect_size"]) for r in kept[(line["module"], line["trait"])]
+                 if states_ratio(r)]
+        far = max(max(s, 1 / s) for s in sizes)
+        got = float(line["largest_odds"])
+        assert max(got, 1 / got) == pytest.approx(far, rel=1e-5)
+        named = [r for (m, k), r in rows.items() if m == line["module"] and k == line["largest_odds_row"]] or \
+            [yaml.safe_load((tree / "modules" / line["module"] / "rows" / f"{line['largest_odds_row']}.yaml").read_text())]
+        assert states_ratio(named[0])
+
+
+def test_a_dropped_row_and_a_beta_colour_no_condition(tmp_path: Path) -> None:
+    rows = tmp_path / "modules" / "m" / "rows"
+    rows.mkdir(parents=True)
+    (tmp_path / "corpus").mkdir()
+    def put(name: str, **row) -> None:
+        (rows / f"{name}.yaml").write_text(yaml.safe_dump({"rsid": name, "trait": "t", **row}))
+    put("rs1", verdict="kept", effect={"effect_measure": "OR", "effect_size": 0.5, "effect_model": "per_allele"})
+    put("rs2", verdict="kept", effect={"effect_measure": "OR", "effect_size": 1.8, "effect_model": "carrier"})
+    put("rs3", verdict="dropped", effect={"effect_measure": "OR", "effect_size": 9, "effect_model": "per_allele"})
+    put("rs4", verdict="kept", effect={"effect_measure": "beta", "effect_size": 3})
+    put("rs5", verdict="kept", effect={"effect_measure": "OR", "effect_size": ""})
+    (line,) = index.conditions(tmp_path)
+    assert (line["rows"], line["rows_with_odds"], line["per_copy"], line["other_model"]) == (4, 2, 1, 1)
+    assert (line["largest_odds"], line["largest_odds_row"], line["measures"]) == ("0.5", "rs1", "OR")
+
+
+def test_a_kept_row_that_names_no_trait_still_counts_under_its_module(tree: Path) -> None:
+    """A module of one condition (blood clots, coronary disease) writes no trait on its rows: skipping them left
+    its 218 rows of odds out of the table without a word."""
+    kept: dict[str, int] = {}
+    for (module, _), row in real_rows(tree).items():
+        if row.get("verdict") != "dropped":
+            kept[module] = kept.get(module, 0) + 1
+    counted: dict[str, int] = {}
+    lines = table(index.build(tree)["conditions.csv"])
+    for line in lines:
+        counted[line["module"]] = counted.get(line["module"], 0) + int(line["rows"])
+    assert counted == kept
+    assert any(not line["trait"] for line in lines), "no row without a trait: unread"
