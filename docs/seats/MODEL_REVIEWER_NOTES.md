@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 28 December · Animal evidence key approved
+
+[Approved the template correction](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655784116) subject to passing tests. Same Cat traits 0.1.0 digest, HTML 690006826b04. Five widths, F before S and A, F11 included, no reference to absent bars. Eight explanations unchanged on phone and desktop. The curator changed the ABCB1 heading and labels in ae7806090. Await the next build for review.
+
+[Clarified the prostate hold](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655784097). A clearly labelled study figure per copy is acceptable while the curator's question about repetition is pending. Check for personal multipliers, coloured bars and rankings on the new page.
+
 ## 28 December · Cat traits pilot on six cats
 
 [Reviewed Cat traits 0.1.0](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655774505) from 97791e76c, digest sha256:f05437cef819733d859e123b098b3fe011c026db46c6d9bad720345469af0b72, HTML 1ff2350adf17. Rows passed. The joint index was stale at this revision and the module seat reports one unknown allele check. All 30 displayed findings match by position, alleles and genotype. Eight distinct conclusions match the export. F11 and SLC7A9 are correctly shown as untested. Checked five widths, opened the five result rows on phone and desktop and followed all six section links. External clicks intercepted, destinations unverified.
