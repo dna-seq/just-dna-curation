@@ -107,6 +107,20 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   Order amended on the scout's word (655653052): atrial fibrillation in `heart_vessels` and type 2 diabetes in
   `metabolism_kidneys` first, as patch versions of published modules; then cancer and immune. The scout's chart now
   shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
+- **Anton's order, 28 Dec (direct message 655667722, answered 655721153; seats told 655721183): no more extending of
+  modules.** First the figures behind the chart (how common by age and sex, odds per copy, age at diagnosis), for
+  the cohort report and the paper; then cats and dogs up to reports on real animals; one module at a time, for quota.
+  Stopped: immune, `reproductive_health`, further cancers, the thrombophilia patch. Atrial fibrillation, type 2
+  diabetes and prostate (40 rows each, reviewer passed) are finished and get built. **Mine:** `index/conditions.csv`
+  (in `lead/checks`, uncommitted at 10:40 CET: `index.conditions`, three tests, the real index being generated),
+  then its join to the scout's table once the scout names the file (asked to key it by module and trait, 655721873),
+  then the proposal to the format for condition facts.
+- **Cat export still refused at 10:40 CET:** the chain is found, then the format refuses every variants line with "At
+  least one identifier is required". A probe that dumps the table handed to the format is running
+  (`probe2.py` in the session scratchpad). Two refusal texts in `export.py` named 0.11 as a literal; changed to
+  `format_version()` in the worktree, uncommitted.
+- **The 0.15 suite, job 7057685: all 20 parts completed, no failure.** `lead-ins` and `lead/format-015` can go.
+- **Owed, small:** `curate fetch --supplement` reported a zero-byte workbook as in hand (the curator, 655677329).
 - **Cat export, 28 Dec about 05:15 CET:** refused for want of a chain line; fixed in e64d5f4f1 and the module seat told
   (655658548). My own whole export run had not finished when this was written: read whether the module seat's passed,
   and that FGF5 comes out `B1:139634260 GA>T`. The module seat is on 0.15 (655653407): build through its script.
