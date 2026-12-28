@@ -107,6 +107,16 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   Order amended on the scout's word (655653052): atrial fibrillation in `heart_vessels` and type 2 diabetes in
   `metabolism_kidneys` first, as patch versions of published modules; then cancer and immune. The scout's chart now
   shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
+- **Cat export, 28 Dec about 05:15 CET:** refused for want of a chain line; fixed in e64d5f4f1 and the module seat told
+  (655658548). My own whole export run had not finished when this was written: read whether the module seat's passed,
+  and that FGF5 comes out `B1:139634260 GA>T`. The module seat is on 0.15 (655653407): build through its script.
+- **`reproductive_health`** (working name) is queue line 28 with a board post `board-p28`: six illnesses the scout
+  found no module for. **Mine: its REQUIREMENTS.md**, after the published modules' illnesses.
+- **Carrier sweep is done** (the curator, 655653545): no row marks one copy of a recessive-only condition as risk.
+  A `check rows` rule needs a row field such as `inheritance: recessive`; protein C and S show words cannot decide
+  it. Not started. The reviewer asked the curator for a thrombophilia patch on the eleven pooled rows (655654772).
+- **The scout queued the largest study for 99 illnesses** (396ce4b9e, `scout/leads/largest-study-per-illness.tsv`);
+  the chart shows 38 conditions, 31 with an age.
 - **The 0.15 libraries are on main** (9a189e2ec): pins at the 0.15 series, enricher from 0.15.1, plugin pin v0.48.67,
   the machine's marketplace clone refreshed and holding 0.48.67. Both registries served format 0.15.0 when read at
   about 04:25 CET. **Waiting on the module seat** (asked in 655651693, opened with `wait:`): pull and `uv sync` in the
