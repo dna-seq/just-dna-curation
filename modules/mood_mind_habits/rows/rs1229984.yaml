@@ -10,21 +10,17 @@ verdict_reason: >-
   beta is the Z-score on a standardized scale (sample-size weighted pooling, pmid-38062264#q6), so no
   reader-facing unit exists and the text gives direction only. Supplementary Table 2 (pmid-38062264#q15): African
   the spot itself, beta -0.1702, P 1.241e-15; Latin American the spot itself, beta -0.0865, P 2.5e-41; East Asian
-  the spot itself, beta -0.1475, P 3.352e-17; South Asian not looked up (no proxy). Tier A: the African-ancestry
-  sample, separate people from the European one, passes the paper's own multiple-testing bar of P < 6.58e-4
-  (pmid-38062264#q8), and the paper names it significant in the Latin American and East Asian samples too
-  (pmid-38062264#q9, pmid-38062264#q10). Those lookups count diagnosed alcohol use disorder, the narrower half of
-  the trait. Icick 2025 also lists it among its European leads (pmid-40322774#q11); it pools most of the same
+  the spot itself, beta -0.1475, P 3.352e-17; South Asian not looked up (no proxy). Tier B, on the model-reviewer's word (655638941): the African-ancestry sample, separate people from the
+  European one, passes the paper's own multiple-testing bar of P < 6.58e-4 (pmid-38062264#q8), and the paper names
+  it significant in the Latin American and East Asian samples too (pmid-38062264#q9, pmid-38062264#q10), but those
+  lookups count diagnosed alcohol use disorder only, the narrower half of the trait. The report shows one tier for
+  the combined measure and cannot tell that narrower finding apart, so the combined measure stays at B and the
+  reader's text names the replication as support for the diagnosis alone. It was tier A until 2026-12-28. Icick 2025 also lists it among its European leads (pmid-40322774#q11); it pools most of the same
   cohorts, so it documents overlap and is no replication.
 tier:
-  value: A
+  value: B
   cites:
   - pmid-38062264#q14
-  - pmid-38062264#q12
-  - pmid-38062264#q15
-  - pmid-38062264#q8
-  - pmid-38062264#q9
-  - pmid-38062264#q10
 effect:
   effect_allele: T
   effect_size: -0.186078639203379
@@ -41,7 +37,7 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: "Less problem drinking: 2 T"
+  phenotype: "Study: less problem drinking, 2 T"
   conclusion: >-
     At this spot in the ADH1B gene, one of the genes for the enzymes that break down alcohol, you carry two copies
     of the T version, the less common one (about 3 % of copies in the study's European participants). The study,
@@ -49,14 +45,15 @@ genotypes:
     to a questionnaire about problems caused by drinking together, as one measure of problem drinking. Each copy
     of the T version went with less problem drinking than the C version, on average. The study gives the size of
     that difference on a scale of its own, so this text gives the direction only. This spot changes one building
-    block of the protein that the ADH1B gene makes. The same version pointed the same way, clearly beyond chance,
-    in the same study's separate groups of people of African, Latin American and East Asian ancestry. Upbringing,
+    block of the protein that the ADH1B gene makes. In the same study's separate groups of people of African, Latin American and
+    East Asian ancestry, which counted only a doctor's diagnosis of alcohol use disorder, the same version pointed
+    the same way, clearly beyond chance: that supports the diagnosis alone, not the combined measure. Upbringing,
     circumstances and chance matter far more than any single DNA spot. This result is no reassurance: it does not
     mean you cannot develop a drinking problem, and it says nothing about how much alcohol is safe for you. If you
     are worried about your drinking, talk to a doctor. Not a diagnosis.
 - genotype: C/T
   state: neutral
-  phenotype: "Less problem drinking: 1 T"
+  phenotype: "Study: less problem drinking, 1 T"
   conclusion: >-
     At this spot in the ADH1B gene, one of the genes for the enzymes that break down alcohol, you carry one copy
     of the less common T version (about 3 % of copies in the study's European participants) and one of the common
@@ -64,14 +61,14 @@ genotypes:
     use disorder and answers to a questionnaire about problems caused by drinking together, as one measure of
     problem drinking. Each copy of the T version went with less problem drinking than the C version, on average.
     The study gives the size of that difference on a scale of its own, so this text gives the direction only. This
-    spot changes one building block of the protein that the ADH1B gene makes. The same version pointed the same
-    way, clearly beyond chance, in the same study's separate groups of people of African, Latin American and East
-    Asian ancestry. Upbringing, circumstances and chance matter far more than any single DNA spot. This result is
+    spot changes one building block of the protein that the ADH1B gene makes. In the same study's separate groups of people of African, Latin American and
+    East Asian ancestry, which counted only a doctor's diagnosis of alcohol use disorder, the same version pointed
+    the same way, clearly beyond chance: that supports the diagnosis alone, not the combined measure. Upbringing, circumstances and chance matter far more than any single DNA spot. This result is
     no reassurance: it does not mean you cannot develop a drinking problem, and it says nothing about how much
     alcohol is safe for you. If you are worried about your drinking, talk to a doctor. Not a diagnosis.
 - genotype: C/C
   state: neutral
-  phenotype: "Problem drinking: 0 T copies"
+  phenotype: "Study: common version, no T"
   conclusion: >-
     At this spot in the ADH1B gene, one of the genes for the enzymes that break down alcohol, you carry two copies
     of the C version, the more common one. The study, of about 900,000 people of European ancestry, counted a
@@ -79,8 +76,9 @@ genotypes:
     together, as one measure of problem drinking. Each copy of the less common T version (about 3 % of copies)
     went with less problem drinking than the C version, on average; you have no T copy. The study gives the size
     of that difference on a scale of its own, so this text gives the direction only. This spot changes one
-    building block of the protein that the ADH1B gene makes. The same version pointed the same way, clearly beyond
-    chance, in the same study's separate groups of people of African, Latin American and East Asian ancestry.
+    building block of the protein that the ADH1B gene makes. In the same study's separate groups of people of African, Latin American and
+    East Asian ancestry, which counted only a doctor's diagnosis of alcohol use disorder, the same version pointed
+    the same way, clearly beyond chance: that supports the diagnosis alone, not the combined measure.
     Upbringing, circumstances and chance matter far more than any single DNA spot, and this result does not say
     that you have or will have a drinking problem, or how much alcohol is safe for you. If you are worried about
     your drinking, talk to a doctor. Not a diagnosis.
