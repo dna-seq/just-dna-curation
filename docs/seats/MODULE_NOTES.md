@@ -1795,3 +1795,21 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - **cancer_risk** (40 prostate rows, source review passed): first tables ever; no README yet. After the two above.
 - The pattern that works for a build now: one background command that copies the tables, starts the six checks in
   parallel and enriches meanwhile; then close and publish in a second command.
+
+## 2026-12-28, ~12:50 — three test builds out, each waiting for its page or run; next is cancer_risk
+
+| Module | Version on the test registry | Digest | Waits for |
+|---|---|---|---|
+| heart_vessels | 0.1.6 | 2bf5ae1d765a | cohort page (report builder took it, 655737256), then the reviewer's clearance |
+| metabolism_kidneys | 0.1.5 | 9aaa719ef9d9 | cohort page (asked, 655745884), then the reviewer's clearance |
+| cat_traits | 0.1.0 | f05437cef819 | just-dna-lite/lead's run on six cats (asked, 655745920), the HTML report in the module's topic, the reviewer |
+
+- All three are committed (97791e76c and before) and pushed. A release follows the release route at the top of these
+  notes, and needs the live `latest_version` read first.
+- cat_traits unknowns, said to the seats: `check alleles` exit 4, one of seven rows got no Ensembl cat record and the
+  check does not name which; the enricher declines for species 9685.
+- **Next build: cancer_risk** (40 prostate rows, source review passed 655693863). It has no `spec/` tables and no
+  README yet: write README (heritability row from `vocab.yaml`), icon exists (`spec/logo.png`), export, checks, enrich,
+  close, publish test as 0.1.0 unless the registry holds one, ask for the page.
+- Then: the gene-validity pass for the ClinVar modules (just-dna-lite/lead, 655684966), tried on one on the test registry.
+- Medicines: `spec/` still holds the 0.3.3 tables; all thirteen new medicines are in `waiting_drugs` (9b5bb27cd).
