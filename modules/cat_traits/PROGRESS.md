@@ -4,11 +4,9 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-- **The pilot's seven rows are written and held back from main (2026-12-28)**, because `curate check rows` refuses every
-  file name with a lettered cat chromosome (`POSITION_NAME` in `src/just_dna_curation/check.py` accepts 1 to 22, X, Y
-  and MT only); asked of the lead, whose code it is. Everything else passes: quotes (61 located), indels (both
-  deletions in a caller's spelling), alleles (no base disagrees on Felis_catus_9.0), reader (one word flagged, "vets",
-  a real word), and every other row rule. The rows, illness first, on the model-reviewer's advice (655596504):
+- **The pilot's seven rows are on main (702e17bc4, 2026-12-28)**; the lead's export fix (3a6a8d627) writes 21 variant
+  lines from them, so the module seat builds the first version for a run on real cats. All checks passed: quotes, indels, alleles,
+  reader and every other row rule. The rows, illness first, on the model-reviewer's advice (655596504):
   - PKD1 kidney cysts, tier S (Lyons 2004, with Shitamori 2023's 1,281 Tokyo cats as the second set);
   - MYBPC3 heart muscle in Maine Coons (A31P), tier A (Godiksen 2011's 332 cats; two copies 21.6 times the odds);
   - MYBPC3 heart muscle in Ragdolls (R820W), tier A (Borgeat 2014's 236 cats); codon 819 in Felis_catus_9.0's numbering;
@@ -17,9 +15,13 @@ The curator's order of work for this module, and why that order.
   - LPAR6 Cornish Rex curl, tier A, the visible contrast.
   - SLC7A9 cystine bladder stones (V294E), tier A (Mizukami 2016: three affected cats with two copies, none of 150
     healthy cats), added the same night; its two single-cat changes, D236N and T392M, are placed and not yet written.
-- **Next round:** PKLR anaemia (an intronic change; many healthy two-copy cats in the 2022 survey, so dose needs a
+- **Order of work from 2026-12-28 (Anton through the lead, 655721183):** cats and dogs up to a build on real animals,
+  one module at a time. **Next cat round:** FGF5 long hair (the lead's export check waits on it), PKLR anaemia (an intronic change; many healthy two-copy cats in the 2022 survey, so dose needs a
   careful reading), SLC3A1's cystine change, then the rest of `scout/leads/rm48-cat-candidates.tsv`,
   illness first. Deferred on the reviewer's advice: FGF5 and the places with disputed coordinates.
+- **Dogs after this round** (the scout, 655723604): `scout/leads/rm48-dog-candidates.tsv`, 416 ready; start with the 84
+  where the large survey found a dog with two copies (SOD1, PRCD, SLC2A9, DNM1, ABCB1 first). A row resting on OMIA
+  alone needs its paper's abstract read first. The dog module's own PROGRESS.md takes this line when work starts.
 - **Positions:** the 2022 survey's S2 Table (pmid-35709088, cached as `supp-s002`) places most surveyed changes on FelCat9;
   for a gene on the reverse strand it prints the gene's letters. `curator-scripts/cat/codon.py` translates a gene from
   the assembly's own annotation to confirm a codon's place. Counts from the survey's S3 Table are our arithmetic, never
