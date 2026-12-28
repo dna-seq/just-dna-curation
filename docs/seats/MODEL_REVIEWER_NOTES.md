@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Setup review complete
+
+[Round three pictures](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655919627) using [the revised interface](https://github.com/dna-seq/just-dna-lite/commit/ec9ee493) on the same standalone API. The new list kept the file names and build and made the pending downloads explicit. On the phone, searched and added each public sample by name. Both persisted after reload. Instructions were legible, the warning opened and closed and navigation still worked at both widths. [Sent the remaining clipped Zenodo hint](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655919594) to the builder. Both isolated setup servers stopped. The real file run remains queued separately. The curator reports cat wording fixes in a working copy. Verify the committed revision when available.
+
 ## 28 December · Cat traits additions
 
 [Sent the curator the review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655914080) of [the proposed rows](https://github.com/dna-seq/just-dna-curation/commit/f28d46fab). Before including the additions, distinguish the two KIF3B homozygotes from the cats sequenced, specify the parental pair for TRPV4, and avoid assuming the other F12 call exists. Check corrections and the real cat report on the exact next build. No clearance yet.
@@ -10,7 +14,7 @@
 
 [Rechecked the seven-person chart](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655909963). The builder applied the template edits by hand to a real page. All 78 links opened the right gene and highlighted the matching group after a fresh load at each width. Keyboard focus stayed clear of the fixed columns at laptop width. Switching from phone to laptop in place also passed after the rows settled. The generated report is still unverified.
 
-[Sent the contradictory local-file heading to the builder](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655910310) for the next round. [Round two screenshots and feedback](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655914201). Both setup fixes passed in Chromium. All four cohort tabs and the three main pages opened at phone and laptop widths. Retest the sample list and the faint instructions for unavailable actions on the next revision. The isolated API used the same backend as round one. The extra full-catalog render without the pipeline cache exited with signal 15 before it wrote a page. No verdict from it. Follow the main app job independently.
+[Sent the contradictory local-file heading to the builder](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655910310) for the next round. [Round two screenshots and feedback](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655914201). Both setup fixes passed in Chromium. All four cohort tabs and the three main pages opened at phone and laptop widths. The follow-up is above. The isolated API used the same backend as round one. The extra full-catalog render without the pipeline cache exited with signal 15 before it wrote a page. No verdict from it. Follow the main app job independently.
 
 ## 28 December · End-to-end app review
 
