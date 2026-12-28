@@ -22,7 +22,7 @@ tier:
   - pmid-37945903#q119
 effect:
   effect_allele: G
-  effect_size: 1.045
+  effect_size: 1.0454
   effect_measure: OR
   effect_unit: >-
     odds ratio per copy of the risk allele, marginal (not adjusted for neighbouring leads), fixed-effects pooled
@@ -36,12 +36,12 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Prostate cancer: 2 G (1.04× odds/copy)'
+  phenotype: 'Prostate cancer: 2 G (1.05× odds/copy)'
   conclusion: >-
     At this spot in the CASP8 gene you carry two copies of G, the version that went with higher odds. Prostate cancer
     is cancer of the prostate gland; this result applies only to someone who has a prostate. In a study of about
     156,000 men with prostate cancer and 788,000 without, of European, African, Asian and Hispanic ancestry, each
-    copy of G went with 1.04 times the odds of having it, pooled across the groups. Looking at the four ancestry
+    copy of G went with 1.05 times the odds of having it, pooled across the groups. Looking at the four ancestry
     groups one at a time, each group's own estimate pointed to higher odds with clear support in the European and
     African groups; in the Asian and Hispanic groups the study had too little evidence to tell. G is on about 73 % of
     chromosomes in the European group. This spot was linked to prostate cancer in earlier studies, and this larger
@@ -50,12 +50,12 @@ genotypes:
     screening. It is an average difference between large groups, not a diagnosis.
 - genotype: A/G
   state: neutral
-  phenotype: 'Prostate cancer: 1 G (1.04× odds/copy)'
+  phenotype: 'Prostate cancer: 1 G (1.05× odds/copy)'
   conclusion: >-
     At this spot in the CASP8 gene you carry one copy of G, the version that went with higher odds, and one of A.
     Prostate cancer is cancer of the prostate gland; this result applies only to someone who has a prostate. In a
     study of about 156,000 men with prostate cancer and 788,000 without, of European, African, Asian and Hispanic
-    ancestry, each copy of G went with 1.04 times the odds of having it, pooled across the groups. Looking at the
+    ancestry, each copy of G went with 1.05 times the odds of having it, pooled across the groups. Looking at the
     four ancestry groups one at a time, each group's own estimate pointed to higher odds with clear support in the
     European and African groups; in the Asian and Hispanic groups the study had too little evidence to tell. G is on
     about 73 % of chromosomes in the European group. This spot was linked to prostate cancer in earlier studies, and
@@ -69,7 +69,7 @@ genotypes:
     At this spot in the CASP8 gene you carry two copies of A and none of the G version this study measured. This is
     the comparison group in the study. Prostate cancer is cancer of the prostate gland; this result applies only to
     someone who has a prostate. In a study of about 156,000 men with prostate cancer and 788,000 without, of
-    European, African, Asian and Hispanic ancestry, each copy of G went with 1.04 times the odds of having it, pooled
+    European, African, Asian and Hispanic ancestry, each copy of G went with 1.05 times the odds of having it, pooled
     across the groups. Looking at the four ancestry groups one at a time, each group's own estimate pointed to higher
     odds with clear support in the European and African groups; in the Asian and Hispanic groups the study had too
     little evidence to tell. G is on about 73 % of chromosomes in the European group. This spot was linked to
@@ -97,7 +97,7 @@ studies:
   sample_unit: individuals
   n_cases: 156319
   effect_allele: G
-  effect_size: 1.045
+  effect_size: 1.0454
   effect_measure: OR
   effect_unit: >-
     odds ratio per copy of the risk allele, marginal, fixed-effects pooled across four ancestry groups

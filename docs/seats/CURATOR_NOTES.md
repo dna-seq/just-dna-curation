@@ -2,6 +2,15 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, ~09:30 UTC, unattended)
+
+**The reviewer kept all 40 prostate rows (655689633); I fixed its one correction, rs1861270's 1.04 to 1.05, by storing
+1.0454 (the generator now keeps four places).** Answered in 655690733 and handed the README items to the module seat
+(heritability entry, the PSA sentence in the methods, "For people with a prostate" above the results). No question of
+mine waits on Anton, so nothing went to the desk at the unattended turn. Next: the 12 remaining prostate leads as the
+next increment after the build (candidates `curator-pc_cand_all.tsv` in the cache); breast and bowel wait on the lead
+(655680633).
+
 ## State (2026-12-28, 08:40 UTC by the clock, before a reset)
 
 **Prostate pushed (ae3927627), sent to the reviewer (655689146), waiting. Diabetes and AF passed source review; the
