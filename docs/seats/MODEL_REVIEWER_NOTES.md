@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 28 December · Population context for each estimate
+
+[Recommended an optional format extension after testing the display](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655640745). At ffdb22d1 the Dupuytren sex comparison counts Swedish diagnoses while the age figures pool Western surveys. Check that the report keeps the two populations and case definitions distinct.
+
 ## 28 December · Condition information beside odds
 
 [Anton clarified the display](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655639550). [Asked the report team for a rendered example](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655639770). Awaiting acknowledgement.
