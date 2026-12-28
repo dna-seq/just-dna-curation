@@ -4,6 +4,18 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **Type 2 diabetes, written 2026-12-28: 40 rows from Suzuki 2024 (PMID 38374256), tier B**, on the model-reviewer's
+  cleared plan (655662054). Supplementary Table 4's fixed-effects odds ratio per risk allele, pooled over six ancestry
+  groups (2,535,601 people, 428,452 with diabetes); each row names every group's own odds from Supplementary Table 15
+  and whether it points the same way. Selection: single letters, no mirror pair, both heterogeneity P above 3.9e-5,
+  ranked by MR-MEGA P, the first 40 that have no row here yet; rs1260326 (GCKR) and rs6567160 (MC4R) keep their urate
+  rows (a spot has one row), so leads 41 and 42 took their places. Generator: `t2d_gen.py` (session scratchpad, copied to
+  the cache as `curator-t2d-gen.py`). Waits for the reviewer's reading of the rows before any build.
+- **Type 2 diabetes, open for the reviewer:** the rule drops all five leads Supplementary Table 4 prints with P 0, among
+  them rs7903146 (TCF7L2, residual heterogeneity P 6.5e-22, the effect positive in every group and only its size
+  differing), while five weaker TCF7L2 signals stay. A row with each group's own odds may serve it better than none.
+  rs2233580 stays deferred. The README's heritability rows (19 % common spots, 69 % family) are the module seat's.
+
 - The model-reviewer never answered the urate plan or the pilot's; a substitute reviewer (a subagent, D32) read both on
   2026-12-25 and its seven faults are applied or answered (`kidney_review/plan_review.py`). Its unknowns stand: the allele
   behind Michigan's figure is not printed, and the supplementary note PDFs of both papers were not read.

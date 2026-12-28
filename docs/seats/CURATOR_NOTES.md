@@ -2,6 +2,23 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, 05:35 UTC)
+
+**Type 2 diabetes: 40 rows from Suzuki 2024 written in `.worktrees/cur-push`, all four checks passed but the README
+heritability line (module seat's); final check run going. AF text fixes from the reviewer (655665198) applied to the
+40 rows and the note. Next: commit both, push, send the diabetes rows to the reviewer, reply to 655665198.**
+
+- Generators in the cache: `curator-t2d-gen.py` (reads `t2d_cand.tsv`, `t2d_genes.tsv` from a scratch folder;
+  `t2d_cand.py` builds the first from the workbook text copy `pmid-38374256.supp-MOESM3_ESM.txt`, excluding rsids that
+  already have a row in the module). AF text fixes by `af_fix.py` (scratchpad): rounded counts, "This is the comparison
+  group in the study" for zero copies, "European studies including UK Biobank".
+- Ask the reviewer: the het rule drops all five P-zero leads, rs7903146 (TCF7L2) among them, while five weaker TCF7L2
+  signals stay. Two diabetes leads (rs1260326 GCKR, rs6567160 MC4R) already had urate rows: kept those, took leads 41, 42.
+- Unattended since about 02:20 UTC: no question of mine waits on Anton, nothing to move to his desk.
+- Told the lead the reviewer's thrombophilia asks (655665445).
+- Older urate and blood-pressure rows still say "nothing is added or taken away here" for zero copies (102 files);
+  a later text pass may take the reviewer's wording.
+
 ## State (2026-12-28, 08:10 UTC, before a reset)
 
 **Atrial fibrillation is pushed (a292d0a42), 40 tier-A rows; sent to the reviewer and module (655662857), the README's

@@ -1,0 +1,112 @@
+rsid: rs2203452
+gene: NYAP2
+group: type_2_diabetes_lead
+trait: type_2_diabetes
+verdict: added
+verdict_reason: >-
+  A lead of Suzuki 2024 for type 2 diabetes, Supplementary Table 4 (pmid-38374256#q23, header #q10): risk allele G,
+  other A, risk allele frequency 0.70808, MR-MEGA P 3.04406654676901e-120, fixed-effects odds ratio 1.080 (1.074 to
+  1.087) per risk allele, effective sample size 1207165.21, locus named IRS1 by the paper, previously reported: Yes.
+  Supplementary Table 15 (pmid-38374256#q24, header #q12, #q13): heterogeneity P ancestry-correlated 0.00179,
+  residual 0.304, both above the 3.9e-5 the reviewer's rule (655662054) and the paper's Bonferroni use; per-group log
+  odds give odds ratios African American 1.06; East Asian 1.05; European 1.09; Hispanic 1.06; South African 1.05;
+  South Asian 1.08 (the curator's exp); the European group's P is 1.4e-102. Tier B: genome-wide significant in one
+  pooled scan with no separate replication sample; the ancestry groups were part of discovery and are not counted as
+  replication. Mixed case definitions, some self-reported (pmid-38374256#q14): a study association, not a diagnosis.
+  Additive dosage (pmid-38374256#q4), so the odds ratio is per copy. Chosen by the reviewer's rule: single letters,
+  no mirror pair, both heterogeneity P above 3.9e-5, ranked by MR-MEGA P, the first 40. Gene: NYAP2, the nearest
+  protein-coding gene, 500,155 letters away in Ensembl (GRCh38), a label read by the curator and not a claim about
+  cause. Positions in the table are GRCh37 (2:227094758); the row is keyed by rs number.
+tier:
+  value: B
+  cites:
+  - pmid-38374256#q23
+  - pmid-38374256#q24
+effect:
+  effect_allele: G
+  effect_size: 1.080
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the risk allele, fixed-effects pooled across six ancestry groups, 95 per cent confidence
+    interval 1.074 to 1.087
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-38374256#q23
+  - pmid-38374256#q4
+genotypes:
+- genotype: G/G
+  state: risk
+  phenotype: 'Type-2 diabetes: 2 G (1.08× odds/copy)'
+  conclusion: >-
+    At this spot near the NYAP2 gene you carry two copies of G. Type 2 diabetes is the common kind of diabetes, in
+    which the body stops responding well to insulin and blood sugar stays too high; it becomes more common with age
+    and weight. In a study of about 2.5 million people from six ancestry groups, about 428,000 of them with type 2
+    diabetes, each copy of G went with 1.08 times the odds of having it, pooled across the groups. It pointed the
+    same way in all six ancestry groups that give a figure for this spot; the odds per copy by group were African
+    American 1.06; East Asian 1.05; European 1.09; Hispanic 1.06; South African 1.05; South Asian 1.08. G is on about
+    64 % of chromosomes in the European group and 71 % across the whole study. How a person counted as having
+    diabetes differed between the studies, and in some it was the person's own report of a doctor's diagnosis.
+    Weight, exercise, diet and age matter far more than any single spot, and a blood sugar test finds the condition
+    itself, which no DNA file can do. This is an average difference between large groups, not a diagnosis.
+- genotype: A/G
+  state: risk
+  phenotype: 'Type-2 diabetes: 1 G (1.08× odds/copy)'
+  conclusion: >-
+    At this spot near the NYAP2 gene you carry one copy of G and one of A. Type 2 diabetes is the common kind of
+    diabetes, in which the body stops responding well to insulin and blood sugar stays too high; it becomes more
+    common with age and weight. In a study of about 2.5 million people from six ancestry groups, about 428,000 of
+    them with type 2 diabetes, each copy of G went with 1.08 times the odds of having it, pooled across the groups.
+    It pointed the same way in all six ancestry groups that give a figure for this spot; the odds per copy by group
+    were African American 1.06; East Asian 1.05; European 1.09; Hispanic 1.06; South African 1.05; South Asian 1.08.
+    G is on about 64 % of chromosomes in the European group and 71 % across the whole study. How a person counted as
+    having diabetes differed between the studies, and in some it was the person's own report of a doctor's diagnosis.
+    Weight, exercise, diet and age matter far more than any single spot, and a blood sugar test finds the condition
+    itself, which no DNA file can do. This is an average difference between large groups, not a diagnosis.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Type-2 diabetes: 0 G copies'
+  conclusion: >-
+    At this spot near the NYAP2 gene you carry two copies of A and none of the G version this study measured. This is
+    the comparison group in the study. Type 2 diabetes is the common kind of diabetes, in which the body stops
+    responding well to insulin and blood sugar stays too high; it becomes more common with age and weight. In a study
+    of about 2.5 million people from six ancestry groups, about 428,000 of them with type 2 diabetes, each copy of G
+    went with 1.08 times the odds of having it, pooled across the groups. It pointed the same way in all six ancestry
+    groups that give a figure for this spot; the odds per copy by group were African American 1.06; East Asian 1.05;
+    European 1.09; Hispanic 1.06; South African 1.05; South Asian 1.08. G is on about 64 % of chromosomes in the
+    European group and 71 % across the whole study. How a person counted as having diabetes differed between the
+    studies, and in some it was the person's own report of a doctor's diagnosis. Weight, exercise, diet and age
+    matter far more than any single spot, and a blood sugar test finds the condition itself, which no DNA file can
+    do. This is an average difference between large groups, not a diagnosis.
+studies:
+- note: pmid-38374256
+  quote: q23
+  role: anchor
+  trait: type_2_diabetes
+  population: >-
+    2,535,601 people, 428,452 with type 2 diabetes, from six ancestry groups (African American, East Asian, European,
+    Hispanic, South African, South Asian), 39.7 % not of European ancestry; how a case was defined differed between
+    studies and sometimes included the person's own report
+  ancestry:
+  - AFR
+  - AMR
+  - EAS
+  - EUR
+  - SAS
+  study_design: gwas_meta_analysis
+  p_value: '3.04406654676901e-120'
+  p_value_num: 3.04406654676901e-120
+  stat_significance: significant
+  sample_size: 2535601
+  sample_unit: individuals
+  n_cases: 428452
+  effect_allele: G
+  effect_size: 1.080
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the risk allele, fixed-effects pooled across six ancestry groups
+  analysis_note: "MR-MEGA meta-regression P (discovery) beside a fixed-effects inverse-variance meta-analysis (METAL) odds ratio, Supplementary Table 4; effective sample size 1207165.21; the sample size is the analysis's whole, not this variant's own"
+  statistical_test: >-
+    Results from many studies in six ancestry groups pooled, each weighted by how precise its estimate was, comparing people with and without type 2 diabetes
+  curator: claude-opus-5-5

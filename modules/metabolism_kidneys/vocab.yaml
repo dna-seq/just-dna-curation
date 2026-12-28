@@ -11,6 +11,8 @@ traits:
   # A stone of the kidney or ureter. "nephrolithiasis" is the one current term the EFO search returns for the
   # word; checked 2026-12-25.
   kidney_stones: MONDO_0008171
+  # Type 2 diabetes mellitus (MONDO); Suzuki 2024's endpoint.
+  type_2_diabetes: MONDO_0005148
 
 tiers:
   - name: A
@@ -55,6 +57,14 @@ groups:
       known regions' leads sit in urate rows of the same spot. Cao 2025 (PMID 40216741), Table 1 and Supplementary
       Data 2: the leads of its 13 new regions, each with its lookup in the Million Veteran Program
 
+  type_2_diabetes_lead:
+    method: gwas-lead
+    category: "Type 2 diabetes: blood sugar that stays too high because the body stops responding well to insulin"
+    source: >-
+      Suzuki 2024 (PMID 38374256), Supplementary Table 4 (index SNVs, MR-MEGA P and the fixed-effects odds ratio per
+      risk allele) and Supplementary Table 15 (heterogeneity and each ancestry group's own estimate). The 40 strongest
+      single-letter leads without a mirror pair whose heterogeneity P are both above 3.9e-5, the model-reviewer's rule
+
 directions: [higher, lower, unknown]
 
 orientation: >-
@@ -63,11 +73,12 @@ orientation: >-
 headline:
   serum_urate: {name: "Urate", unit: "mg/dl", higher: "Higher urate", lower: "Lower urate"}
   kidney_stones: {name: "Kidney stones", higher: "Kidney stones", lower: "Kidney stones"}
+  type_2_diabetes: {name: "Type 2 diabetes", higher: "Type 2 diabetes", lower: "Type 2 diabetes"}
 
 weight_scales:
   none:
     compute: none
-    groups: [urate_lead, kidney_stone_lead]
+    groups: [urate_lead, kidney_stone_lead, type_2_diabetes_lead]
 
 significance:
   significant: 5.0e-8
@@ -112,3 +123,17 @@ heritability:
     groups: [kidney_stone_lead]
     short: "Kidney stones, everything inherited"
     note: "46 % in women and 57 % in men, from a twin study that a later paper of the same group cites; this module has not read the twin study itself"
+  - trait: "Type 2 diabetes"
+    kind: snp
+    value: "0.19"
+    cites: ["pmid-32541925#q1"]
+    groups: [type_2_diabetes_lead]
+    short: "Type 2 diabetes, from common spots"
+    note: "About 19 % of the differences between people in who gets type 2 diabetes, on the liability scale: what common spots across the genome explain together, as Vujkovic 2020 gives it from an earlier source this module has not read itself"
+  - trait: "Type 2 diabetes"
+    kind: family
+    value: "0.69"
+    cites: ["pmid-38374256#q7"]
+    groups: [type_2_diabetes_lead]
+    short: "Type 2 diabetes, everything inherited"
+    note: "69 % among people aged 35 to 60, as the study these rows come from gives it from an earlier family study this module has not read itself"
