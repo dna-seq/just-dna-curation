@@ -11,14 +11,14 @@ verdict_reason: >-
   ancestry-correlated 0.000408, residual 6.46e-22, the residual P below 3.9e-5, so the reviewer's rule would drop it;
   kept as an exception on the reviewer's word (655671549), the T allele pointing to higher odds with nominal support
   in every group, the size varying more than ancestry explains; per-group log odds give odds ratios African American
-  1.27 (P 4.86e-137); East Asian 1.33 (P 2.3e-70); European 1.32 (P 0); Hispanic 1.26 (P 2.1e-61); South African 1.43
-  (P 3.8477e-06); South Asian 1.27 (P 8.7e-55) (the curator's exp); the European group's P is 0. Tier B: genome-wide
-  significant in one pooled scan with no separate replication sample; the ancestry groups were part of discovery and
-  are not counted as replication. Mixed case definitions, some self-reported (pmid-38374256#q14): a study
-  association, not a diagnosis. Additive dosage (pmid-38374256#q4), so the odds ratio is per copy. Chosen by the
-  reviewer's rule: single letters, no mirror pair, both heterogeneity P above 3.9e-5, ranked by MR-MEGA P, the first
-  40. Gene: TCF7L2, the gene it lies in in Ensembl (GRCh38), a label read by the curator and not a claim about cause.
-  Positions in the table are GRCh37 (10:114758349); the row is keyed by rs number.
+  1.27 (P 4.86e-137); East Asian 1.33 (P 2.3e-70); European 1.32 (P printed as 0, below the precision of the table);
+  Hispanic 1.26 (P 2.1e-61); South African 1.43 (P 3.8477e-06); South Asian 1.27 (P 8.7e-55) (the curator's exp); the
+  European group's P is printed as 0, below the precision of the table. Tier B: genome-wide significant in one pooled
+  scan with no separate replication sample; the ancestry groups were part of discovery and are not counted as
+  replication. Mixed case definitions, some self-reported (pmid-38374256#q14): a study association, not a diagnosis.
+  Additive dosage (pmid-38374256#q4), so the odds ratio is per copy. Gene: TCF7L2, the gene it lies in in Ensembl
+  (GRCh38), a label read by the curator and not a claim about cause. Positions in the table are GRCh37
+  (10:114758349); the row is keyed by rs number.
 tier:
   value: B
   cites:
