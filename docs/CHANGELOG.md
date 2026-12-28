@@ -1,5 +1,12 @@
 ## 2026-12-28
 
+- **Thrombophilia 3.0.14 is in production and corrects one result that pointed the wrong way.** At rs2394251, near the
+  HCG9 gene, the released module said that the C version went with slightly higher odds of a clot, 1.04. The study
+  prints its figure for G on the other strand, which is C on the strand a person's file uses, so C goes with slightly
+  lower odds, 0.96. just-dna-lite's comparison with FinnGen found it; the model-reviewer checked the other six
+  mirror-letter spots of that study and found no such pattern. Nothing else changed. It was published before its page
+  review, as decided for this module; the review's changes, if any, ship as the next patch.
+
 - **Cancer risk 0.1.1 is in production, its first public version.** It is a research report on prostate cancer only: 40
   places in the DNA from one very large study. Each result gives the study's own figure for that spot and is marked as
   a study's estimate, so the report works out nothing per person and ranks nobody. The model-reviewer cleared it on the

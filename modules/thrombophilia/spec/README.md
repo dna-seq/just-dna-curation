@@ -1,4 +1,4 @@
-# Thrombophilia: inherited blood-clotting risk (version 3.0.12)
+# Thrombophilia: inherited blood-clotting risk (version 3.0.14)
 
 This module reads the places in your DNA that change the odds of a blood clot in a vein (venous
 thromboembolism: deep vein thrombosis or a clot in the lungs). It covers the classic inherited
@@ -9,6 +9,16 @@ spots of large genetic studies of these clots.
 Most common spots change the odds by a few percent each. A result here is not a diagnosis: age, body
 weight, surgery, long immobility, cancer, pregnancy and hormone medicines matter far more, and a clotting
 blood test, not a DNA file, confirms a deficiency.
+
+## What changed in 3.0.14
+
+- **One result pointed the wrong way and is corrected: rs2394251, near the HCG9 gene.** Earlier versions said that its C version went with
+  slightly higher odds of a clot, 1.04. The study's figure is for the other strand of the DNA: read on the strand a
+  person's file uses, C went with slightly lower odds, 0.96. The effect is small either way.
+- The other six spots of that study whose letters read the same on both strands were checked for the same fault, and none has it.
+- No other spot, figure or direction changed.
+
+Version 3.0.13 was made by the registry itself when its file format changed. It has the same content as 3.0.12.
 
 ## What changed in 3.0.12
 

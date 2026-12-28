@@ -1918,3 +1918,15 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - **FinnGen comparison** (just-dna-lite/lead, 655802402): rs1801133 A in Thrombophilia and rs17340879 C in Eyes and
   ears point the other way there; passed to the curator (655808013). No build until a row changes.
 - **Medicines:** the curator writes *8, *9 and *39 first; *35 waits on how the matcher picks between two fitting pairs.
+
+## 2026-12-28, ~16:45 — thrombophilia 3.0.14 in production, ahead of its page review
+
+- **Thrombophilia 3.0.14 is public** (b61b247b648b, content 7365ee2ade16, read back live, 222 places), on the test
+  registry too. Only rs2394251's three variant lines differ from 3.0.12. Published first under D19 as amended for this
+  module, because the released version showed the result reversed; the reviewer had checked the corrected source for
+  all three genotypes (655806853). **Owed: the cohort page (asked of the report builder) and the reviewer's page
+  review; any change ships as 3.0.15.**
+- Checks: rows, reader, quotes exit 0; alleles and indels exit 4 for the two very rare spots without an Ensembl
+  record (rs2468376955, rs2526594866), as before.
+- The export of this module takes about 20 minutes; start it on the working tree while a fix awaits its commit, and
+  compare the file's hash with the commit before building.
