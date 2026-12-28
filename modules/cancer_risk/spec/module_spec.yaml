@@ -3,6 +3,10 @@ module:
   name: cancer_risk
   title: Cancer risk
   report_title: Cancer risk
-  description: 'Source studies: scout/MODULE_IDEAS.md v6 and scout/dna-complete/sources.csv'
+  description: Common spots in the DNA tied to cancer; this first version covers prostate cancer. Every effect is small,
+    no spot says who will get cancer, and this is not a test for inherited cancer syndromes. Not a diagnosis.
+  icon: ribbon
+  color: '#8a63b5'
+  icon_set: fomantic
   version: 0.1.0
 genome_build: GRCh38
