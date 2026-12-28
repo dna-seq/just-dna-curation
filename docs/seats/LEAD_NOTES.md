@@ -95,65 +95,59 @@ Three things for whoever builds the next rung (RM47):
 
 ## Where it stands, 2026-12-27 16:20 CET by the machine's clock — start here (the sections below are older)
 
-**Added 2026-12-27 at 23:55 CET by the machine's clock, after a clear: read this block first, then the next.**
-- **Production serves format 0.15.0 since tonight** (read 23:40 CET, the polygon too), so both registries refuse our
-  0.14 libraries and the pins move now. Branch `lead/format-015` (worktree `.worktrees/lead-ins`) has main merged and
-  enricher at 0.15.1; **its suite is array job 7056803** (`f015-7056803-*.out` in the suite's run folder). The earlier
-  run's fourteen failures were all one malformed note heading, fixed by the curator at 21:33 CET; none was the libraries'.
-  When it passes: changelog line, plugin pin to v0.48.67 in `.claude/settings.json`, fast-forward main, refresh the
-  marketplace clone and read what it holds, then ask the module seat for `uv sync` in the shared clone (dry run first)
-  and its plugin reload. Said to both seats in 655595112.
-- **Landed after midnight, 28 Dec, each with a test seen to fail on the old code but without a whole-suite run:** the
-  export skips and counts a fill of a gene the release leaves out (8e2baf705, unblocks Medicines 0.3.2), and `check rows`
-  accepts a row of another species named by its own chromosome (unblocks the six cat pilot rows, which pass). **Run the
-  suite on main once the 0.15 run has gone through**, since two code changes rode in without it.
-- A plain-sum model cannot state its starting value on compiler 0.15.0: https://github.com/dna-seq/just-dna-compiler/issues/65.
-  The dog coat shade table carries its five places without the 1.012; the report adds it until that is answered.
-- A probe of mine left the stash entry `lead-fill-probe-3299375`; it duplicates committed work and is not dropped (the rule).
-- **Mine, before the cat row of FGF5's long-hair deletion is exported:** on the newest cat assembly it must come out as
-  `B1:139634260 GA>T`, because that assembly's own cat carries another change on the next letter (the scout,
-  655596270). Run the export's whole-change comparison on that row and see what it writes; `GA>G` is wrong. The
-  model-reviewer asked to defer FGF5 from the first pilot, so this does not block the 29 Dec build.
-- **Anton's idea, 27 Dec:** a dog's coat shade from deep red to pale yellow shown as a bar, as eye colour is. Asked the
-  scout for the places that set the shade, the curator for one scale, just-dna-lite's lead for the bar (655598350).
-  Owed to just-dna-lite's lead: how many variants OMIA's own records add, once the scout has counted.
-- **Medicines 0.3.2** (the module seat's proposal, agreed 655598368): the ten CYP2D6 medicines move to the waiting list,
-  thiopurines stay unless TPMT calls nobody on the recount. It builds once the pins are on 0.15.
-- **Medicines 0.3.1 is not released** (the module seat, 655593060): no result for TPMT, NUDT15 or CYP2D6 on the seven
-  cohort genomes. NUDT15's two reference letters are the curator's; the rest waits on just-dna-lite.
-- **The phenytoin hold:** the fix is out as enricher 0.15.1; the roadmap item says what still holds. Phenytoin stays in
-  `waiting_drugs` until the twelve seed lines are drafted again and read against the guideline.
-- **The pharm-variant table, read on format 0.15.0 before any code** (`just_dna_format.meta.PharmVariantRow`): `drug` and
-  `conclusion` are required; optional are `conclusion_lay`, `conclusion_concise`, `rsid`, `chrom`, `start`, `ref`, `alts`,
-  `gene`, `requires_callable`, `genotype`, `variant_key`, `authored_ident`, `phenotype_category`, `annotation_id`,
-  `response`, `evidence_level`, `pmid`, `doi`, `trait_efo_id`. No direction, strength or context column. The pulled DPYD
-  panel has 30 lines over rs3918290 (12), rs55886062 (9) and rs67376798 (9), two medicines, genotype spelled `A/C`,
-  and leaves `chrom`, `start`, `ref` empty. Not started beyond this; `docs/FORMATS.md`'s diplotype section is the model.
-- The shared clone's `main` is one commit ahead and three behind `origin/main` (the module seat's f37e1cdae, unpushed
-  when read at 23:30 CET). Not touched by me.
+**Written 2026-12-28 at 05:10 CET by the machine's clock, before a reset: read this block first.** It replaces the two
+blocks of the night of 27 Dec; what they held and is still open is here.
 
-**Added 2026-12-27 at 23:30 CET by the machine's clock: read this block first.**
-- **Anton's order tonight: a cat module, and the dog module far wider than ten places** (655579118, 655580416; my
-  answer 655593623, the seats' orders 655593651). `modules/cat_traits` exists with its requirements; the curator
-  writes 33 variants from `scout/leads/rm48-cat-candidates.tsv`, illness first, then widens dog_traits from the dog
-  table. I gave just-dna-lite's lead the evening of 29 Dec as my estimate for a first cat build it can run on six real
-  cats. **Check on 28 Dec that the curator started; say so early if the estimate will not hold.** The newest cat
-  assembly is in the assemblies folder (a link to kron-fm's copy, with NCBI's report). Board posts p26 and p27 are current.
-  **OMIA is settled (D49, Anton, 27 Dec): no licence stated means open source.** Its records are carried, cited, the
-  licence written "none stated"; the answer is relayed on https://github.com/longevity-genie/desk/issues/244.
-- **My open plan item: the export and the checks learn `pharm_variants.csv` for DPYD** (estimate 30 Dec). Not started.
-  Design notes: the pulled DPYD panel is that table (30 lines, 3 places); the format's `PharmVariantRow` has `drug`
-  and `conclusion` required, with genotype, phenotype_category, evidence_level, response, conclusion_concise, and no
-  state, strength or context column. A row kind keyed on place and drug with one entry per genotype is what I meant
-  to write; `release_drugs` and `waiting_drugs` apply to it as to a pair row.
-- **Format 0.15:** branch `lead/format-015` in the worktree `.worktrees/lead-ins`, pins at 0.15, environment built.
-  The suite on it (array 7056311) shows failures in `tests/test_check_quotes.py` (seven tests) and one in
-  `tests/test_own_figure.py`; **not read yet**. First find out whether they fail on main too (the corpus moved
-  tonight) before blaming the libraries. Production moves to 0.15 once just-dna-lite 0.3.28 is out (Anton approved
-  its publish tonight) or on 5 Jan; then our pins and the plugin pin move.
-- The curator holds the two heart disease rows on the X chromosome for one change (lower their grade), on my word.
-- The emails to authors are Anton's to send; the scout, curator and model-reviewer prepared and checked them.
-- No retro was run again. The kit is at v0.8.24 in this session; v0.8.25 is out and the machine's batch takes it.
+- **The 0.15 libraries are on main** (9a189e2ec): pins at the 0.15 series, enricher from 0.15.1, plugin pin v0.48.67,
+  the machine's marketplace clone refreshed and holding 0.48.67. Both registries served format 0.15.0 when read at
+  about 04:50 CET. **Waiting on the module seat** (asked in 655651693, opened with `wait:`): pull and `uv sync` in the
+  shared clone (dry run first), its plugin reload, and reading which version its server reports. Check that it did.
+- **The whole suite on that state is array job 7057685** (`f015-7057685-*.out` in the suite's run folder, run from
+  `.worktrees/lead-ins`, which must not change while it runs). Two earlier runs on 0.15 failed 14 and 12 tests, every
+  one through article notes malformed in the run's snapshot and fixed on main by the curator; the quote tests passed
+  on the merged branch. **Read this run and say in `#just-dna-curation > general chat` only if it finds something**;
+  if failures are again notes, name the notes to the curator. Then the worktree `lead-ins` and branch
+  `lead/format-015` can go (merged), and so can `lead/format-014`'s worktree.
+- **Landed this night, each with a test seen to fail on the old code:** the export skips and counts a fill of a gene
+  the release leaves out (Medicines 0.3.2), and `check rows` accepts a row of another species named by its own
+  chromosome (the seven cat rows, now on main; the curator's whole-suite run passed with both).
+- **Anton's decision, 27 Dec (D49):** a source that states no licence is treated as open source. OMIA's records are
+  carried, cited, the licence written "none stated". Relayed on https://github.com/longevity-genie/desk/issues/244.
+- **Cat and dog:** seven cat rows are on main and the model-reviewer said to proceed with the six-cat test; the module
+  seat builds once it is on 0.15. My estimate to just-dna-lite's lead for a first cat build is the evening of 29 Dec.
+  The scout's dog table has 93 variants or more. **Owed to just-dna-lite's lead:** how many variants OMIA's own
+  records add, once the scout has counted.
+- **Dog coat shade bar (Anton's idea):** five places from Slavney 2021, listed by just-dna-lite's lead in
+  `#agent-chat > cat and dog modules` and confirmed by the scout (7f7cac610). The curator writes the rows on one
+  scale; **I write `model_terms.csv` for the sum**, without the starting value 1.012, which compiler 0.15.0 refuses
+  under the plain-sum link (https://github.com/dna-seq/just-dna-compiler/issues/65); the report adds it until then.
+- **Mine, before the cat FGF5 long-hair row is exported:** on the newest cat assembly it must come out as
+  `B1:139634260 GA>T`, because that assembly's own cat carries another change on the next letter (the scout,
+  655596270). Run the export's whole-change comparison on that row; `GA>G` is wrong. Deferred from the first pilot.
+- **Carriers (Anton, 28 Dec):** one copy of a recessive change is no risk for the reader. I asked the curator for a
+  sweep with a count by module (655649855). **Mine after it:** a `check rows` rule, once a row states that its
+  condition is recessive; today no field says it.
+- **Prevalence, age and sex per condition, and the chart of conditions by age:** Anton's thread of 28 Dec in
+  `#just-dna-curation > general chat`. The scout collects the figures (ffdb22d1b, 63 sections) and draws the cohort
+  chart; the model-reviewer checks it; the display is just-dna-lite's. Anton asked whether we should send the format
+  a change for such condition facts; the scout and the reviewer said yes, after the display is tried. Nobody has
+  written that proposal yet: **decide who does** (the lead holds upstream tooling here).
+- **Medicines:** 0.3.1 is not released. 0.3.2 has CYP2D6's ten medicines waiting (an ordinary short-read file cannot
+  answer them) and its export passes on main. Phenytoin stays waiting: the fix is enricher 0.15.1, the plugin's lock
+  holds 0.15.0, and the twelve seed lines must be drafted again and read against the guideline (the roadmap item).
+- **Mood:** the requirements carry a dated amendment (first release reads Zhou 2023's combined measure). The curator's
+  six rows are ready for a test build.
+- **My open plan item, estimate 30 Dec, not started: the export and the checks learn `pharm_variants.csv` for DPYD.**
+  On format 0.15.0 (`just_dna_format.meta.PharmVariantRow`): `drug` and `conclusion` required; optional
+  `conclusion_lay`, `conclusion_concise`, `rsid`, `chrom`, `start`, `ref`, `alts`, `gene`, `requires_callable`,
+  `genotype`, `variant_key`, `authored_ident`, `phenotype_category`, `annotation_id`, `response`, `evidence_level`,
+  `pmid`, `doi`, `trait_efo_id`. No direction, strength or context column. The pulled DPYD panel has 30 lines over
+  three places and two medicines, genotype spelled `A/C`, `chrom`, `start`, `ref` empty. A row kind keyed on place
+  and drug with one entry per genotype; `release_drugs` and `waiting_drugs` apply as to a pair row.
+  `docs/FORMATS.md`'s diplotype section is the model. **If 30 Dec will not hold, say so on 29 Dec.**
+- The shared clone's `main` was one commit ahead and three behind `origin/main` at midnight (the module seat's). Not mine.
+- A probe of mine left the stash entry `lead-fill-probe-3299375`; it duplicates committed work and is not dropped.
+- The emails to authors are Anton's to send. No retro was run. The daily line for 27 Dec is posted.
 
 **Added 2026-12-27 at 21:10 CET by the machine's clock.**
 - **The intelligence score check is done and told to Anton** (655566621): we could not tell; `docs/SCORES_RESULT.md`. The
