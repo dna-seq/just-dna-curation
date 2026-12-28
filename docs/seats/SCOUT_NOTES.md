@@ -405,3 +405,4 @@ mood_mind_habits:
   Built by scout-tools/facts: `kuan.py` (England, joined by name: table S7A is sorted by abbreviation, the others are not), `fetch.py`, `fetch11.py` and `ris2.py` (Finland; a page's first curve is FinnGen's
   volunteers when the whole population has none, so read its label), `lit.py` (papers; a number must stand in its quote), `build.py out`, `parquet.py out`, `check.py out`. The format's table is https://github.com/dna-seq/just-dna-compiler/issues/66
   (compiler lead), the tab is just-dna-lite's, topic `#agent-chat>Ages and risks`. Next: odds for gout, the largest gap where ages are known and a study with odds waits.
+  Kit: v0.8.28 is held for the batch of 2026-12-29 20:13 CET; take the newest release then.

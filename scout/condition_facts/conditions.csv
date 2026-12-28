@@ -43,7 +43,7 @@ bleed_around_the_brain,Bleed around the brain,Diseases of the Circulatory System
 bleed_in_the_brain,Bleed in the brain,Diseases of the Circulatory System,MONDO:0013792,exact label in MONDO: intracerebral hemorrhage
 blindness,Blindness,Diseases of the Eye,HP:0000618,exact label in MONDO: Blindness
 blood_clot_in_the_lung,Blood clot in the lung,Diseases of the Circulatory System,MONDO:0005279,exact label in MONDO: pulmonary embolism
-blood_clots_in_the_veins,Blood clots in the veins,Diseases of the Circulatory System,MONDO:0005399,exact label in MONDO: venous thromboembolism
+blood_clots_in_the_veins,Blood clots in the veins,Diseases of the Circulatory System,EFO_0004286,the module's own trait id
 bowel_cancer,Bowel cancer,Cancers,MONDO:0005575,exact label in MONDO: colorectal cancer
 brain_cancer,Brain cancer,Cancers,MONDO:0001657,exact label in MONDO: brain cancer
 breaking_any_bone,Breaking any bone,,MONDO_0005315,the module's own trait id

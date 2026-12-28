@@ -37,3 +37,7 @@ for people and for reading changes:
 - Papers were read as abstracts. The licence of the Finnish site is "none stated"; England's paper is CC BY 4.0.
 - The older `scout/leads/condition-age-sex.tsv` and `condition-risk-by-age.tsv` stay until nothing reads them. All 1,128 age points of the latter
   are here unchanged.
+- **Count figures by `observation_id`.** Four diagnoses serve two conditions each, so the Parquet has 60 more lines than there are figures; its key is
+  `condition_id` with `observation_id`.
+- Only a `same` match may stand as a condition's headline figure. Any other match is shown under the source's own diagnosis, with `match_note`. England's
+  thyroid disease is never to be labelled Graves' disease or underactive thyroid, and the `unclear` ADHD match is not to be shown (the model-reviewer, 2026-12-28).
