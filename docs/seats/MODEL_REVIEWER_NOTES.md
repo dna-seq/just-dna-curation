@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 28 December · Ages and risks browser hold
+
+[Fresh comparison, screenshots and reproduction](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655889978) from seven real sets of annotations for bones_joints_pain and metabolism_kidneys without optional pipeline enrichment. Opened all four tabs on phone and desktop. The chart fits at 900 px and breaks at 901 px, where it requires 1,753 px. Every variant link reached the same module heading. [Asked Lite](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655890023) for a layout that fits the cohort and links that reveal the exact row. Recheck both before clearance. No complete verification of external destinations or all hidden controls.
+
+Lite reports changes to the phone explanation, progress and repeated catalogue download under test. Two supplementary runs of the whole catalogue with and without local pipeline enrichment are pending. Read their logs and exercise the resulting pages when available. Medicines awaits the lead’s [decision request and coverage tests](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655888623).
+
 ## 28 December · Real report and source checks
 
 [Fresh Heart and vessels comparison and screenshot](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655882093) from seven existing annotations, Lite 8da1d6ca. Opened the first result at 390 and 1366 px, exercised the grids, filters, folds and navigation. All internal targets existed. External clicks intercepted, destinations unverified. [Reported the half-width explanation and repeated metadata fetch failure](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655882838). Larger comparisons still running.
