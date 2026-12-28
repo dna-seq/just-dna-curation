@@ -2,6 +2,16 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, ~17:00 UTC, Anton present earlier)
+
+**Urgent next: Medicines (drug_response) in production misreads CYP2C19 *8, *9, *35** (module seat, 655790979;
+just-dna-lite's comparison with the CDC consensus, 655788373): *8/*17 read as *1/*17, *1/*9 as *1/*1, *2/*35 no result.
+Mine, taken in 655791291: add *8, *9, *35 to `modules/drug_response/panel_additions/` from CPIC's allele definitions
+(api.cpicpgx.org allele list; *8 and *35 no function, *9 decreased), as *38 was added, and write their pairs for the
+seven released medicines; propose that *39 pairs give no result. Then the module seat patches and just-dna-lite's lead
+reruns the 101 people. Cat round after that: the rest of `scout/leads/rm48-cat-candidates.tsv` (CEP290 done), then dogs.
+Prostate labels: question withdrawn, the reviewer accepts the study value labelled per copy (655784097).
+
 ## State (2026-12-28, ~15:30 UTC, unattended)
 
 **Cat round: PKLR anaemia (tier S), and SLC7A9 D236N, T392M and SLC3A1 R448W (tier A, one cat each), CEP290 late blindness (tier S) written; ABCB1 labels renamed; the prostate rows carry study_estimate_only, their labels wait on Anton (human decisions 655778975, rule of desk 227 against the pilot rule). Next: the rest of the cat candidates, then dogs.** PKLR
