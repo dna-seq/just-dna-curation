@@ -1,0 +1,92 @@
+gene: FGF5
+group: long_hair_lead
+trait: long_hair
+verdict: added
+verdict_reason: >-
+  FGF5 Mutation 3, a deleted letter in exon 3 (c.474delT) that garbles the rest of the protein, one of the four
+  changes that give cats long hair, found by Kehler 2007 in Maine Coons and a Ragdoll (pmid-17767004#q12, #q22).
+  Long hair needs two broken copies of the gene, the same change twice or two different ones (pmid-17767004#q6).
+  Tier S: a Maine Coon carried two copies and three long-haired cats carried it with Mutation 4 (pmid-17767004#q13),
+  and in the second colony of cats of no breed, a set that does not overlap with the breed cats, the long-haired
+  cats carried it with Mutation 4 while the short-haired cats carried one copy at most (pmid-17767004#q5).
+  Drögemüller 2007, held as its abstract, found it often in long-haired Maine Coons (pmid-17433015#q2). Not tier F:
+  the protein was not tested (pmid-17767004#q18). Recessive (pmid-17767004#q19). The position: the 2022 survey's S2
+  Table prints B1:142185528 (pmid-35709088#q13), which is not this letter: it lies 118 letters from c.356, the
+  distance counted as if exon 1 ran straight into exon 3, and falls in the intron. The curator translated FGF5 from
+  the assembly's annotation (NM_001114546.1, reverse strand): codon 158 reads TTT at B1:142165955 to 142165953, so
+  c.474 is B1:142165953, and a deletion of one T from TTT, A from AAA on the forward strand, is written by a caller
+  from the letter before, B1:142165952 TA to T. That letter is Mutation 4's (pmid-17767004#q15), and the two were
+  never on the same chromosome (pmid-17767004#q14). Two consequences. On F.catus_Fca126_mat1.0, whose reference
+  carries Mutation 4, a cat with this deletion differs from the reference at both letters, so the row must come out
+  there as GA to T, never GA to G. And a cat with this deletion on one copy and Mutation 4 on the other has two
+  different changes at one place; a caller writes that as two alternative versions, which this row's one-copy pair
+  does not name, so such a cat may read as unknown here while the Mutation 4 row reads one copy. State is neutral
+  throughout.
+tier:
+  value: S
+  cites:
+  - pmid-17767004#q13
+  - pmid-17767004#q5
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-17767004#q22
+- token: 'position_from_codon'
+  cites:
+  - pmid-17767004#q12
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Long hair: two copies'
+  conclusion: >-
+    Your cat carries two copies of a deleted letter in the gene FGF5, found in long-haired Maine Coons and
+    Ragdolls. Two copies are enough for long hair: in the study that found it, every long-haired cat carried two
+    broken copies of the gene, and no short-haired cat did. If your cat has a long coat, this is likely why.
+- genotype: T/TA
+  state: neutral
+  phenotype: 'Long hair: one copy'
+  conclusion: >-
+    Your cat carries one copy of a deleted letter in the gene FGF5, found in Maine Coons and Ragdolls, that gives
+    long hair when both copies are broken. One copy alone does not. Long hair needs two broken copies of FGF5: the
+    same change twice, or two different ones. If this report finds one copy of another FGF5 change in your cat, it
+    likely has long hair. A cat with one copy passes it to about half of its kittens.
+- genotype: TA/TA
+  state: neutral
+  phenotype: 'Long hair: no copies'
+  conclusion: >-
+    Your cat carries none of the deleted letter in the gene FGF5 found in Maine Coons and Ragdolls. Long hair
+    needs two broken copies of FGF5: the same change twice, or two different ones. Other FGF5 changes, which this
+    report reads separately, are the commoner cause.
+studies:
+- note: pmid-17767004
+  quote: q12
+  role: anchor
+  trait: long_hair
+  population: >-
+    116 unrelated cats of 26 breeds, long- and short-haired, and two colonies of cats of no breed, 225 and 40
+    cats, in the USA
+  study_design: segregation
+  statistical_test: >-
+    Mapping long hair in a colony across the genome, then reading FGF5 in every cat and counting which changes the
+    long- and short-haired cats carry
+  curator: claude-opus-5-5
+- note: pmid-17433015
+  quote: q2
+  role: other
+  trait: long_hair
+  population: >-
+    Long- and short-haired cats of several breeds and crosses, with two families; held as the abstract only
+  study_design: segregation
+  statistical_test: >-
+    Reading FGF5 in long- and short-haired cats and counting the changes each carried
+  curator: claude-opus-5-5
+- note: pmid-35709088
+  quote: q13
+  role: other
+  trait: long_hair
+  population: >-
+    11,036 cats tested by a commercial laboratory, of many breeds and countries
+  study_design: survey
+  statistical_test: >-
+    Testing each cat for the change at the place the table gives on the cat genome
+  curator: claude-opus-5-5

@@ -1,0 +1,76 @@
+gene: FGF5
+group: long_hair_lead
+trait: long_hair
+verdict: added
+verdict_reason: >-
+  FGF5 Mutation 1, an inserted letter in exon 1 (c.356insT) that garbles the rest of the protein, one of the four
+  changes that give cats long hair, found by Kehler 2007 only in Ragdolls (pmid-17767004#q7, #q22). Long hair needs
+  two broken copies of the gene, the same change twice or two different ones (pmid-17767004#q6). Tier A: one
+  long-haired Ragdoll carried two copies and two carried it with Mutation 4 (pmid-17767004#q8, #q9), and a family of
+  nine long-haired Ragdolls passed it on in every pairing with Mutation 4 (pmid-17767004#q20); no short-haired cat
+  carried it. Not tier S: the family holds no short-haired cats to show the change against, and the colonies of cats
+  of no breed did not carry it, so no second set tests it. Not tier F: the protein was not tested
+  (pmid-17767004#q18). Recessive (pmid-17767004#q19). The position: the 2022 survey's S2 Table gives B1:142185646 on
+  FelCat9 for an insertion (pmid-35709088#q14); the curator translated FGF5 from the assembly's annotation
+  (NM_001114546.1, reverse strand): codon 119 reads ATG, c.355 to 357 at B1:142185647 to 142185645, so c.356 is
+  B1:142185646, the place the table gives. An extra T beside the T at c.356 is the same sequence whichever side it
+  goes, an extra A beside B1:142185646's A on the forward strand, which a caller writes from the letter before,
+  B1:142185645 C to CA. State is neutral throughout.
+tier:
+  value: A
+  cites:
+  - pmid-17767004#q8
+  - pmid-17767004#q9
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-17767004#q22
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-35709088#q14
+genotypes:
+- genotype: CA/CA
+  state: neutral
+  phenotype: 'Long hair: two copies'
+  conclusion: >-
+    Your cat carries two copies of an inserted letter in the gene FGF5, found in long-haired Ragdolls. Two copies
+    are enough for long hair: in the study that found it, every long-haired cat carried two broken copies of the
+    gene, and no short-haired cat did. If your cat has a long coat, this is likely why.
+- genotype: C/CA
+  state: neutral
+  phenotype: 'Long hair: one copy'
+  conclusion: >-
+    Your cat carries one copy of an inserted letter in the gene FGF5, found in Ragdolls, that gives long hair when
+    both copies are broken. One copy alone does not. Long hair needs two broken copies of FGF5: the same change
+    twice, or two different ones. If this report finds one copy of another FGF5 change in your cat, it likely has
+    long hair. A cat with one copy passes it to about half of its kittens.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Long hair: no copies'
+  conclusion: >-
+    Your cat carries none of the inserted letter in the gene FGF5 found in Ragdolls. Long hair needs two broken
+    copies of FGF5: the same change twice, or two different ones. Other FGF5 changes, which this report reads
+    separately, are the commoner cause.
+studies:
+- note: pmid-17767004
+  quote: q7
+  role: anchor
+  trait: long_hair
+  population: >-
+    116 unrelated cats of 26 breeds, long- and short-haired, and two colonies of cats of no breed, 225 and 40
+    cats, in the USA
+  study_design: segregation
+  statistical_test: >-
+    Mapping long hair in a colony across the genome, then reading FGF5 in every cat and counting which changes the
+    long- and short-haired cats carry
+  curator: claude-opus-5-5
+- note: pmid-35709088
+  quote: q14
+  role: other
+  trait: long_hair
+  population: >-
+    11,036 cats tested by a commercial laboratory, of many breeds and countries
+  study_design: survey
+  statistical_test: >-
+    Testing each cat for the change at the place the table gives on the cat genome
+  curator: claude-opus-5-5

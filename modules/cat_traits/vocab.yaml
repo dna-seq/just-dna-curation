@@ -15,6 +15,7 @@ traits:
   slow_clotting: null          # bleeding after injury or surgery, from low clotting factor XI
   cystine_stones: null         # stones of cystine in the bladder, from a leak the kidney cannot stop
   curly_coat: null             # the Cornish Rex curl
+  long_hair: null              # a long coat, from two broken copies of FGF5
 
 tiers:
   - name: F
@@ -72,6 +73,12 @@ groups:
     method: expert-curated
     category: "Curly coat: the soft, wavy coat of the Cornish Rex"
     source: "Gandolfi 2013 (PMID 23826204), with the position from Anderson 2022 (PMID 35709088)"
+  long_hair_lead:
+    method: expert-curated
+    category: "Long hair: a long coat, which a cat has when both its copies of the gene FGF5 are broken"
+    source: >-
+      Kehler 2007 (PMID 17767004), with Drögemüller 2007 (PMID 17433015) and the positions from Anderson 2022 (PMID
+      35709088)
 
 directions: [higher, lower, unknown]
 
@@ -82,7 +89,7 @@ orientation: >-
 weight_scales:
   none:
     compute: none
-    groups: [kidney_cysts_lead, heart_muscle_lead, medicine_poisoning_lead, slow_clotting_lead, cystine_stones_lead, curly_coat_lead]
+    groups: [kidney_cysts_lead, heart_muscle_lead, medicine_poisoning_lead, slow_clotting_lead, cystine_stones_lead, curly_coat_lead, long_hair_lead]
 
 significance:
   # Not the human bars: these papers test one change in tens or hundreds of cats. A row carries a label only where its
@@ -119,3 +126,7 @@ heritability_unknown:
   curly_coat_lead: >-
     Not applicable. This is a single change that sets the coat by itself, so there is no share of the differences
     between cats to divide up
+  long_hair_lead: >-
+    Not applicable to long against short: in the cats studied that is set by the two copies of FGF5 alone, so there is
+    no share to divide up. How long a long coat grows differs between breeds, and other genes may add to that, but no
+    study has measured how much
