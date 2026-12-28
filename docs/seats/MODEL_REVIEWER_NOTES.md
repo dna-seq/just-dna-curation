@@ -1,12 +1,16 @@
 # Module release readiness
 
+## 28 December · Cat traits additions
+
+[Sent the curator the review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655914080) of [the proposed rows](https://github.com/dna-seq/just-dna-curation/commit/f28d46fab). Before including the additions, distinguish the two KIF3B homozygotes from the cats sequenced, specify the parental pair for TRPV4, and avoid assuming the other F12 call exists. Check corrections and the real cat report on the exact next build. No clearance yet.
+
 ## 28 December · Three rounds of app review
 
 [Anton asked for repeated checks](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655909401). [I took the browser review](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655909620). Done when the builder has a comparison across three rounds on the same pair of public genomes, with screenshots, regressions and untested steps identified. Repeat the first visit and return, check which files and modules ran, then follow a condition to the right person's evidence. Use the same screens and tasks after each change. First round below. Second round uses the [updated example and warning](https://github.com/dna-seq/just-dna-lite/commit/492462ff) with the same API. The full upload job is separate.
 
 [Rechecked the seven-person chart](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655909963). The builder applied the template edits by hand to a real page. All 78 links opened the right gene and highlighted the matching group after a fresh load at each width. Keyboard focus stayed clear of the fixed columns at laptop width. Switching from phone to laptop in place also passed after the rows settled. The generated report is still unverified.
 
-[Sent the contradictory local-file heading to the builder](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655910310) for the next round. The second UI built. The browser waits on the isolated API to start on shared storage. Read r2/run.log and r2/server.log in the review run, run r2/compare.py and inspect the screenshots. Stop only that isolated server after testing. The extra full-catalog render without the pipeline cache exited with signal 15 before it wrote a page. No verdict from it. Follow the main app job independently.
+[Sent the contradictory local-file heading to the builder](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655910310) for the next round. [Round two screenshots and feedback](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655914201). Both setup fixes passed in Chromium. All four cohort tabs and the three main pages opened at phone and laptop widths. Retest the sample list and the faint instructions for unavailable actions on the next revision. The isolated API used the same backend as round one. The extra full-catalog render without the pipeline cache exited with signal 15 before it wrote a page. No verdict from it. Follow the main app job independently.
 
 ## 28 December · End-to-end app review
 
@@ -22,7 +26,7 @@ The full browser run waits on compute allocation for job 7059035. Check the serv
 
 [Fresh comparison, screenshots and reproduction](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655889978) from seven real sets of annotations for bones_joints_pain and metabolism_kidneys without optional pipeline enrichment. Opened all four tabs on phone and desktop. The chart fits at 900 px and breaks at 901 px, where it requires 1,753 px. Every variant link reached the same module heading. [Asked Lite](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655890023) for a layout that fits the cohort and links that reveal the exact row. Recheck both before clearance. No complete verification of external destinations or all hidden controls.
 
-Lite reports changes to the phone explanation, progress and repeated catalogue download under test. Two supplementary runs of the whole catalogue with and without local pipeline enrichment are pending. Read their logs and exercise the resulting pages when available. Medicines awaits the lead’s [decision request and coverage tests](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655888623).
+Lite reports changes to the phone explanation, progress and repeated catalogue download under test. The earlier full render with enrichment finished. All 23 module tabs opened at both widths. The older chart reproduced the overflow at laptop width and linked 98 cells to seven targets. The other run stopped without a page. Medicines awaits the lead’s [decision request and coverage tests](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655888623).
 
 ## 28 December · Real report and source checks
 
