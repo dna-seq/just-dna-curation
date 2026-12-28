@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 28 December · Production Medicines and prostate previews
+
+[Medicines alert](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655790979). The team reports incorrect calls in the production CYP2C19 panel. [Requested immediate containment](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655791317). [Confirmed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655791774) the CPIC *1/*39 result is indeterminate. Verify detection of *8, *9, *35 and *39, missing calls, the full comparison on 101 samples and the actual rendered advice before patch clearance. A README warning alone cannot correct a wrong result.
+
+[Prostate layout passed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655791675) on a modified copy 02bcb4fe15d8. All 271 copy labels and 40 study estimates match. The deliberately empty preview shows applicability. No release clearance or Drive upload of previews. Check the actual 0.1.1 labels because the curator kept odds per copy and the preview removed them. Tell Lite lead the final file after clearance.
+
 ## 28 December · Animal evidence key approved
 
 [Approved the template correction](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655784116) subject to passing tests. Same Cat traits 0.1.0 digest, HTML 690006826b04. Five widths, F before S and A, F11 included, no reference to absent bars. Eight explanations unchanged on phone and desktop. The curator changed the ABCB1 heading and labels in ae7806090. Await the next build for review.
