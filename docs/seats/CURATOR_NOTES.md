@@ -2,6 +2,21 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, 04:40 UTC, before a reset)
+
+**Cat pilot is on main: seven rows (702e17bc4), suite passed (27 parts).** Told the lead and the reviewer (655629732,
+correction 655629788: untested sites must be shown by the report, not the rows). Next cat round: PKLR (careful),
+SLC7A9's two single-cat changes, SLC3A1, then the rest of the candidate table.
+
+**New, from Anton (655638486, 2026-12-28): prevalence beside the odds, in every disease section.** His words: "is it hard
+to actually get its prevalence in similar population? There must be data that we can give together with odds, I mean
+if it is one in 100K it is not a big deal. And can we do it everywhere." My answer (655638700): a cited prevalence line
+per report section (population, age, sex where given), like heritability; an absolute chance from the odds only where
+the disease is rare enough, otherwise prevalence alone with the reason; a check refusing a disease section without one.
+Asked the lead for the vocabulary field and the check; the figures are mine, module by module, starting with
+bones_joints_pain (Dupuytren's disease in his screenshot); the template is just-dna-lite's. Until the field exists, keep
+the figures in each module's PROGRESS.md with their cites.
+
 ## State (2026-12-28, 02:30 UTC)
 
 **Cat pilot: six rows written and held uncommitted in the clone, waiting on the lead (655608721).** `check rows` refuses
