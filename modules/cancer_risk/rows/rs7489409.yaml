@@ -1,0 +1,107 @@
+rsid: rs7489409
+gene: KLF5
+group: prostate_cancer_lead
+trait: prostate_cancer
+verdict: added
+verdict_reason: >-
+  A lead of Wang 2023 for prostate cancer, Supplementary Table 4 (pmid-37945903#q46, header #q4, #q5): risk allele C,
+  reference T, a lead of Conti 2021 that Wang kept as a lead (not replaced); multi-ancestry marginal odds ratio
+  1.08730265407909 (1.07 - 1.10), P 1.009e-44, conditional P 3.39e-42. Each group's own odds ratio: European 1.076 (P
+  7.129e-25); African 1.078 (P 2.443e-05); Asian 1.169 (P 3.902e-23); Hispanic 1.028 (P 0.3679); European risk allele
+  frequency 0.1911. Supplementary Table 6 (pmid-37945903#q47, header #q7): heterogeneity P between groups 0.0725, not
+  below 0.05/451. Supplementary Table 7 (pmid-37945903#q48, header #q9) names KLF5;LINC00392 as the nearest gene and
+  no PSA association. Tier B: found before Wang, whose samples include the earlier scans' people, so Wang is no
+  replication here (the model-reviewer, 655677948). Per-allele model (pmid-37945903#q2). The odds ratio is the
+  marginal one, not adjusted for neighbouring leads. Gene: KLF5, the nearest protein-coding gene, 65,138 letters away
+  in Ensembl (GRCh38), a label read by the curator and not a claim about cause. Positions in the table are GRCh37
+  (13:73716861); the row is keyed by rs number.
+tier:
+  value: B
+  cites:
+  - pmid-37945903#q46
+  - pmid-37945903#q47
+effect:
+  effect_allele: C
+  effect_size: 1.087
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the risk allele, marginal (not adjusted for neighbouring leads), fixed-effects pooled
+    across four ancestry groups, 95 per cent confidence interval 1.07 to 1.10
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-37945903#q46
+  - pmid-37945903#q2
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Prostate cancer: 2 C (1.09× odds/copy)'
+  conclusion: >-
+    At this spot near the KLF5 gene you carry two copies of C, the version that went with higher odds. Prostate
+    cancer is cancer of the prostate gland; this result applies only to someone who has a prostate. In a study of
+    about 156,000 men with prostate cancer and 788,000 without, of European, African, Asian and Hispanic ancestry,
+    each copy of C went with 1.09 times the odds of having it, pooled across the groups. Looking at the four ancestry
+    groups one at a time, each group's own estimate pointed to higher odds with clear support in the European,
+    African and Asian groups; in the Hispanic group the study had too little evidence to tell. C is on about 19 % of
+    chromosomes in the European group. This spot was linked to prostate cancer in earlier studies, and this larger
+    study kept it. Age, ancestry and family history matter far more than any single spot, and no single spot says
+    whether a person will get the cancer. This is not a test for inherited cancer syndromes and gives no advice on
+    screening. It is an average difference between large groups, not a diagnosis.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Prostate cancer: 1 C (1.09× odds/copy)'
+  conclusion: >-
+    At this spot near the KLF5 gene you carry one copy of C, the version that went with higher odds, and one of T.
+    Prostate cancer is cancer of the prostate gland; this result applies only to someone who has a prostate. In a
+    study of about 156,000 men with prostate cancer and 788,000 without, of European, African, Asian and Hispanic
+    ancestry, each copy of C went with 1.09 times the odds of having it, pooled across the groups. Looking at the
+    four ancestry groups one at a time, each group's own estimate pointed to higher odds with clear support in the
+    European, African and Asian groups; in the Hispanic group the study had too little evidence to tell. C is on
+    about 19 % of chromosomes in the European group. This spot was linked to prostate cancer in earlier studies, and
+    this larger study kept it. Age, ancestry and family history matter far more than any single spot, and no single
+    spot says whether a person will get the cancer. This is not a test for inherited cancer syndromes and gives no
+    advice on screening. It is an average difference between large groups, not a diagnosis.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Prostate cancer: 0 C copies'
+  conclusion: >-
+    At this spot near the KLF5 gene you carry two copies of T and none of the C version this study measured. This is
+    the comparison group in the study. Prostate cancer is cancer of the prostate gland; this result applies only to
+    someone who has a prostate. In a study of about 156,000 men with prostate cancer and 788,000 without, of
+    European, African, Asian and Hispanic ancestry, each copy of C went with 1.09 times the odds of having it, pooled
+    across the groups. Looking at the four ancestry groups one at a time, each group's own estimate pointed to higher
+    odds with clear support in the European, African and Asian groups; in the Hispanic group the study had too little
+    evidence to tell. C is on about 19 % of chromosomes in the European group. This spot was linked to prostate
+    cancer in earlier studies, and this larger study kept it. Age, ancestry and family history matter far more than
+    any single spot, and no single spot says whether a person will get the cancer. This is not a test for inherited
+    cancer syndromes and gives no advice on screening. It is an average difference between large groups, not a
+    diagnosis.
+studies:
+- note: pmid-37945903
+  quote: q46
+  role: anchor
+  trait: prostate_cancer
+  population: >-
+    156,319 men with prostate cancer and 788,443 without, of European, African, Asian and Hispanic ancestry
+  ancestry:
+  - AFR
+  - AMR
+  - EAS
+  - EUR
+  study_design: gwas_meta_analysis
+  p_value: '1.009e-44'
+  p_value_num: 1.009e-44
+  stat_significance: significant
+  sample_size: 944762
+  sample_unit: individuals
+  n_cases: 156319
+  effect_allele: C
+  effect_size: 1.087
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the risk allele, marginal, fixed-effects pooled across four ancestry groups
+  analysis_note: "fixed-effects inverse-variance meta-analysis (METAL) within and across four ancestry groups, Supplementary Table 4, multi-ancestry marginal estimate; the sample size is the analysis's whole, not this variant's own"
+  statistical_test: >-
+    Results from many studies in four ancestry groups pooled, each weighted by how precise its estimate was, comparing men with and without prostate cancer
+  curator: claude-opus-5-5

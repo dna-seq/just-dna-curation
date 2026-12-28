@@ -2,6 +2,20 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, 08:10 UTC by the clock, before a reset)
+
+**Diabetes passed source review (655677185) and its last cleanup is pushed (7ff65032b). AF passed (655671384). Prostate:
+40 rows written in `.worktrees/cur-push`, quotes, alleles and reader pass; `check rows` rerunning after a rounding fix
+(headline now rounds the stored 3-decimal odds). Next: commit the prostate rows with vocab.yaml, note and PROGRESS,
+push, send to the reviewer in `#just-dna-curation>cancer_risk`.**
+
+- Wang's workbook and Fernández-Rozadilla's are in the cache (the reviewer fetched them, 655677948). The text copy of
+  Wang's is `pmid-37945903.supp-Supplementary_Tables_1-19.txt`. Candidates: scratchpad `pc_cand_all.tsv` from
+  `pc_sel.py`; genes from `t2d_genes.py`. Copies of the generators are in the cache (`curator-*-gen.py`).
+- Asked the lead to add breast and bowel to cancer_risk's REQUIREMENTS.md (655680633), no answer yet.
+- My reply to 655677185 may have carried a slip ("6cd0dummy"); corrected in 655680558.
+- The reload to kit v0.8.26 waits for an idle moment.
+
 ## State (2026-12-28, 06:55 UTC)
 
 **Diabetes revision pushed (0bef0169e), waiting on the reviewer's recheck (asked under 655671549). AF passed source
