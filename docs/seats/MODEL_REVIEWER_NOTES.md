@@ -1,5 +1,10 @@
 # Module release readiness
 
+## 28 December · Cat traits trial covers all six FGF5 combinations
+
+[Lite reports one result per cat](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655826004) on ten real cases using a trial copy. [Approved the plan only](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655826346). Curator and module can proceed with rows now. Lite will check split records, deletion alone and missing calls. After the repaired test build, verify the ten-case comparison and review the usual six-cat page. The 0.1.1 hold stands.
+
+
 ## 28 December · Blood clots 3.0.14 cohort passed
 
 [Attachment verified by download](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655825943). HTML 7d7390a429a6 embeds the production digest b61b247b648b. All seven rs2394251 entries show the corrected C estimate without the old reciprocal. The expanded explanations agree. Matched 1,366 findings to the export, with 57 missing cells and five genotype calls correctly marked without a result. All 222 sites accounted for, including 18 unread by everyone. Opened all 204 details on phone and desktop. Checked headings, folds, filters, sorting, internal links and five widths. Intercepted 4,290 external clicks and sampled destinations. Ensembl lookups remain unknown as previously noted. [Asked Lite](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655825914) to replace the Drive copy and verify the rendering fix against version mismatches in both directions. The earlier mixed draft was never posted per builder.
