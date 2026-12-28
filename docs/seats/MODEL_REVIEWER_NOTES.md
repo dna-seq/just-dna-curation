@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 28 December · Cat traits pilot on six cats
+
+[Reviewed Cat traits 0.1.0](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655774505) from 97791e76c, digest sha256:f05437cef819733d859e123b098b3fe011c026db46c6d9bad720345469af0b72, HTML 1ff2350adf17. Rows passed. The joint index was stale at this revision and the module seat reports one unknown allele check. All 30 displayed findings match by position, alleles and genotype. Eight distinct conclusions match the export. F11 and SLC7A9 are correctly shown as untested. Checked five widths, opened the five result rows on phone and desktop and followed all six section links. External clicks intercepted, destinations unverified.
+
+[Requested the animal evidence key](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655774526) including F on untested sites. Check the revised key and the ABCB1 copy labels on the next six-cat page. The next build can proceed. Public clearance remains open.
+
 ## 28 December · Prostate pilot held for personal odds
 
 [Candidate](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655769936) cancer_risk 0.1.0 at 7ec842aeb, README revised in 4f2d3151c. HTML 44b1d5a2b346 names sha256:899f258d2dad90ef50259c0286edabcc53b472cb9e96226771892903b8912621. [Hold](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655770429). [Requested](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655770444) study odds once per variant, genotype columns intact, no personal multipliers, coloured bars or rankings. Check the research label and applicability before summaries and in an empty report. Never infer anatomy from column labels.
