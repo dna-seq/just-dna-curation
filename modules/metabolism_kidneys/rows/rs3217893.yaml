@@ -8,15 +8,15 @@ verdict_reason: >-
   other T, risk allele frequency 0.9265, MR-MEGA P 1.23651381941794e-51, fixed-effects odds ratio 1.107 (1.093 to
   1.121) per risk allele, effective sample size 1042363.24, locus named CCND2 by the paper, previously reported: Yes.
   Supplementary Table 15 (pmid-38374256#q82, header #q12, #q13): heterogeneity P ancestry-correlated 1, residual
-  0.195, both above the 3.9e-5 the reviewer's rule (655662054) and the paper's Bonferroni use; per-group log odds
-  give odds ratios African American 1.12; East Asian 1.16; European 1.11; Hispanic 1.10; South Asian 1.09 (the
-  curator's exp); the European group's P is 2.1e-49. Tier B: genome-wide significant in one pooled scan with no
-  separate replication sample; the ancestry groups were part of discovery and are not counted as replication. Mixed
-  case definitions, some self-reported (pmid-38374256#q14): a study association, not a diagnosis. Additive dosage
-  (pmid-38374256#q4), so the odds ratio is per copy. Chosen by the reviewer's rule: single letters, no mirror pair,
-  both heterogeneity P above 3.9e-5, ranked by MR-MEGA P, the first 40. Gene: CCND2, the gene it lies in in Ensembl
-  (GRCh38), a label read by the curator and not a claim about cause. Positions in the table are GRCh37 (12:4403876);
-  the row is keyed by rs number.
+  0.195, both above the 3.9e-5 of the reviewer's rule (655662054), the paper's own Bonferroni bound; per-group log
+  odds give odds ratios African American 1.12 (P 0.002426); East Asian 1.16 (P 0.3); European 1.11 (P 2.1e-49);
+  Hispanic 1.10 (P 0.00077); South Asian 1.09 (P 0.033) (the curator's exp); the European group's P is 2.1e-49. Tier
+  B: genome-wide significant in one pooled scan with no separate replication sample; the ancestry groups were part of
+  discovery and are not counted as replication. Mixed case definitions, some self-reported (pmid-38374256#q14): a
+  study association, not a diagnosis. Additive dosage (pmid-38374256#q4), so the odds ratio is per copy. Chosen by
+  the reviewer's rule: single letters, no mirror pair, both heterogeneity P above 3.9e-5, ranked by MR-MEGA P, the
+  first 40. Gene: CCND2, the gene it lies in in Ensembl (GRCh38), a label read by the curator and not a claim about
+  cause. Positions in the table are GRCh37 (12:4403876); the row is keyed by rs number.
 tier:
   value: B
   cites:
@@ -43,13 +43,14 @@ genotypes:
     At this spot in the CCND2 gene you carry two copies of C. Type 2 diabetes is the common kind of diabetes, in
     which the body stops responding well to insulin and blood sugar stays too high; it becomes more common with age
     and weight. In a study of about 2.5 million people from six ancestry groups, about 428,000 of them with type 2
-    diabetes, each copy of C went with 1.11 times the odds of having it, pooled across the groups. It pointed the
-    same way in all five ancestry groups that give a figure for this spot (no figure in the South African group); the
-    odds per copy by group were African American 1.12; East Asian 1.16; European 1.11; Hispanic 1.10; South Asian
-    1.09. C is on about 91 % of chromosomes in the European group and 93 % across the whole study. How a person
-    counted as having diabetes differed between the studies, and in some it was the person's own report of a doctor's
-    diagnosis. Weight, exercise, diet and age matter far more than any single spot, and a blood sugar test finds the
-    condition itself, which no DNA file can do. This is an average difference between large groups, not a diagnosis.
+    diabetes, each copy of C went with 1.11 times the odds of having it, pooled across the groups. Looking at the six
+    ancestry groups one at a time, each group's own estimate pointed to higher odds with clear support in the African
+    American, European, Hispanic and South Asian groups; in the East Asian group the study had too little evidence to
+    tell; the South African group gave no figure for this spot. C is on about 91 % of chromosomes in the European
+    group and 93 % across the whole study. How a person counted as having diabetes differed between the studies, and
+    in some it was the person's own report of a doctor's diagnosis. Weight, exercise, diet and age matter far more
+    than any single spot, and a blood sugar test finds the condition itself, which no DNA file can do. This is an
+    average difference between large groups, not a diagnosis.
 - genotype: C/T
   state: risk
   phenotype: 'Type-2 diabetes: 1 C (1.11× odds/copy)'
@@ -58,13 +59,13 @@ genotypes:
     diabetes, in which the body stops responding well to insulin and blood sugar stays too high; it becomes more
     common with age and weight. In a study of about 2.5 million people from six ancestry groups, about 428,000 of
     them with type 2 diabetes, each copy of C went with 1.11 times the odds of having it, pooled across the groups.
-    It pointed the same way in all five ancestry groups that give a figure for this spot (no figure in the South
-    African group); the odds per copy by group were African American 1.12; East Asian 1.16; European 1.11; Hispanic
-    1.10; South Asian 1.09. C is on about 91 % of chromosomes in the European group and 93 % across the whole study.
-    How a person counted as having diabetes differed between the studies, and in some it was the person's own report
-    of a doctor's diagnosis. Weight, exercise, diet and age matter far more than any single spot, and a blood sugar
-    test finds the condition itself, which no DNA file can do. This is an average difference between large groups,
-    not a diagnosis.
+    Looking at the six ancestry groups one at a time, each group's own estimate pointed to higher odds with clear
+    support in the African American, European, Hispanic and South Asian groups; in the East Asian group the study had
+    too little evidence to tell; the South African group gave no figure for this spot. C is on about 91 % of
+    chromosomes in the European group and 93 % across the whole study. How a person counted as having diabetes
+    differed between the studies, and in some it was the person's own report of a doctor's diagnosis. Weight,
+    exercise, diet and age matter far more than any single spot, and a blood sugar test finds the condition itself,
+    which no DNA file can do. This is an average difference between large groups, not a diagnosis.
 - genotype: T/T
   state: neutral
   phenotype: 'Type-2 diabetes: 0 C copies'
@@ -73,13 +74,14 @@ genotypes:
     the comparison group in the study. Type 2 diabetes is the common kind of diabetes, in which the body stops
     responding well to insulin and blood sugar stays too high; it becomes more common with age and weight. In a study
     of about 2.5 million people from six ancestry groups, about 428,000 of them with type 2 diabetes, each copy of C
-    went with 1.11 times the odds of having it, pooled across the groups. It pointed the same way in all five
-    ancestry groups that give a figure for this spot (no figure in the South African group); the odds per copy by
-    group were African American 1.12; East Asian 1.16; European 1.11; Hispanic 1.10; South Asian 1.09. C is on about
-    91 % of chromosomes in the European group and 93 % across the whole study. How a person counted as having
-    diabetes differed between the studies, and in some it was the person's own report of a doctor's diagnosis.
-    Weight, exercise, diet and age matter far more than any single spot, and a blood sugar test finds the condition
-    itself, which no DNA file can do. This is an average difference between large groups, not a diagnosis.
+    went with 1.11 times the odds of having it, pooled across the groups. Looking at the six ancestry groups one at a
+    time, each group's own estimate pointed to higher odds with clear support in the African American, European,
+    Hispanic and South Asian groups; in the East Asian group the study had too little evidence to tell; the South
+    African group gave no figure for this spot. C is on about 91 % of chromosomes in the European group and 93 %
+    across the whole study. How a person counted as having diabetes differed between the studies, and in some it was
+    the person's own report of a doctor's diagnosis. Weight, exercise, diet and age matter far more than any single
+    spot, and a blood sugar test finds the condition itself, which no DNA file can do. This is an average difference
+    between large groups, not a diagnosis.
 studies:
 - note: pmid-38374256
   quote: q81

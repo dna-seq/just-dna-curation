@@ -8,15 +8,16 @@ verdict_reason: >-
   other G, risk allele frequency 0.36468, MR-MEGA P 1.60439765248571e-279, fixed-effects odds ratio 1.117 (1.110 to
   1.124) per risk allele, effective sample size 1245933.2, locus named ABCC5, IGF2BP2, ST6GAL1, BCL6, LPP by the
   paper, previously reported: Yes. Supplementary Table 15 (pmid-38374256#q16, header #q12, #q13): heterogeneity P
-  ancestry-correlated 0.0133, residual 0.721, both above the 3.9e-5 the reviewer's rule (655662054) and the paper's
-  Bonferroni use; per-group log odds give odds ratios African American 1.12; East Asian 1.14; European 1.11; Hispanic
-  1.12; South African 1.12; South Asian 1.12 (the curator's exp); the European group's P is 7.9e-151. Tier B:
-  genome-wide significant in one pooled scan with no separate replication sample; the ancestry groups were part of
-  discovery and are not counted as replication. Mixed case definitions, some self-reported (pmid-38374256#q14): a
-  study association, not a diagnosis. Additive dosage (pmid-38374256#q4), so the odds ratio is per copy. Chosen by
-  the reviewer's rule: single letters, no mirror pair, both heterogeneity P above 3.9e-5, ranked by MR-MEGA P, the
-  first 40. Gene: IGF2BP2, the gene it lies in in Ensembl (GRCh38), a label read by the curator and not a claim about
-  cause. Positions in the table are GRCh37 (3:185514189); the row is keyed by rs number.
+  ancestry-correlated 0.0133, residual 0.721, both above the 3.9e-5 of the reviewer's rule (655662054), the paper's
+  own Bonferroni bound; per-group log odds give odds ratios African American 1.12 (P 7.663e-28); East Asian 1.14 (P
+  4.5e-79); European 1.11 (P 7.9e-151); Hispanic 1.12 (P 4.7e-19); South African 1.12 (P 0.32288); South Asian 1.12
+  (P 2.2e-14) (the curator's exp); the European group's P is 7.9e-151. Tier B: genome-wide significant in one pooled
+  scan with no separate replication sample; the ancestry groups were part of discovery and are not counted as
+  replication. Mixed case definitions, some self-reported (pmid-38374256#q14): a study association, not a diagnosis.
+  Additive dosage (pmid-38374256#q4), so the odds ratio is per copy. Chosen by the reviewer's rule: single letters,
+  no mirror pair, both heterogeneity P above 3.9e-5, ranked by MR-MEGA P, the first 40. Gene: IGF2BP2, the gene it
+  lies in in Ensembl (GRCh38), a label read by the curator and not a claim about cause. Positions in the table are
+  GRCh37 (3:185514189); the row is keyed by rs number.
 tier:
   value: B
   cites:
@@ -43,13 +44,14 @@ genotypes:
     At this spot in the IGF2BP2 gene you carry two copies of A. Type 2 diabetes is the common kind of diabetes, in
     which the body stops responding well to insulin and blood sugar stays too high; it becomes more common with age
     and weight. In a study of about 2.5 million people from six ancestry groups, about 428,000 of them with type 2
-    diabetes, each copy of A went with 1.12 times the odds of having it, pooled across the groups. It pointed the
-    same way in all six ancestry groups that give a figure for this spot; the odds per copy by group were African
-    American 1.12; East Asian 1.14; European 1.11; Hispanic 1.12; South African 1.12; South Asian 1.12. A is on about
-    31 % of chromosomes in the European group and 36 % across the whole study. How a person counted as having
-    diabetes differed between the studies, and in some it was the person's own report of a doctor's diagnosis.
-    Weight, exercise, diet and age matter far more than any single spot, and a blood sugar test finds the condition
-    itself, which no DNA file can do. This is an average difference between large groups, not a diagnosis.
+    diabetes, each copy of A went with 1.12 times the odds of having it, pooled across the groups. Looking at the six
+    ancestry groups one at a time, each group's own estimate pointed to higher odds with clear support in the African
+    American, East Asian, European, Hispanic and South Asian groups; in the South African group the study had too
+    little evidence to tell. A is on about 31 % of chromosomes in the European group and 36 % across the whole study.
+    How a person counted as having diabetes differed between the studies, and in some it was the person's own report
+    of a doctor's diagnosis. Weight, exercise, diet and age matter far more than any single spot, and a blood sugar
+    test finds the condition itself, which no DNA file can do. This is an average difference between large groups,
+    not a diagnosis.
 - genotype: A/G
   state: risk
   phenotype: 'Type-2 diabetes: 1 A (1.12× odds/copy)'
@@ -58,12 +60,13 @@ genotypes:
     diabetes, in which the body stops responding well to insulin and blood sugar stays too high; it becomes more
     common with age and weight. In a study of about 2.5 million people from six ancestry groups, about 428,000 of
     them with type 2 diabetes, each copy of A went with 1.12 times the odds of having it, pooled across the groups.
-    It pointed the same way in all six ancestry groups that give a figure for this spot; the odds per copy by group
-    were African American 1.12; East Asian 1.14; European 1.11; Hispanic 1.12; South African 1.12; South Asian 1.12.
-    A is on about 31 % of chromosomes in the European group and 36 % across the whole study. How a person counted as
-    having diabetes differed between the studies, and in some it was the person's own report of a doctor's diagnosis.
-    Weight, exercise, diet and age matter far more than any single spot, and a blood sugar test finds the condition
-    itself, which no DNA file can do. This is an average difference between large groups, not a diagnosis.
+    Looking at the six ancestry groups one at a time, each group's own estimate pointed to higher odds with clear
+    support in the African American, East Asian, European, Hispanic and South Asian groups; in the South African
+    group the study had too little evidence to tell. A is on about 31 % of chromosomes in the European group and 36 %
+    across the whole study. How a person counted as having diabetes differed between the studies, and in some it was
+    the person's own report of a doctor's diagnosis. Weight, exercise, diet and age matter far more than any single
+    spot, and a blood sugar test finds the condition itself, which no DNA file can do. This is an average difference
+    between large groups, not a diagnosis.
 - genotype: G/G
   state: neutral
   phenotype: 'Type-2 diabetes: 0 A copies'
@@ -72,13 +75,13 @@ genotypes:
     the comparison group in the study. Type 2 diabetes is the common kind of diabetes, in which the body stops
     responding well to insulin and blood sugar stays too high; it becomes more common with age and weight. In a study
     of about 2.5 million people from six ancestry groups, about 428,000 of them with type 2 diabetes, each copy of A
-    went with 1.12 times the odds of having it, pooled across the groups. It pointed the same way in all six ancestry
-    groups that give a figure for this spot; the odds per copy by group were African American 1.12; East Asian 1.14;
-    European 1.11; Hispanic 1.12; South African 1.12; South Asian 1.12. A is on about 31 % of chromosomes in the
-    European group and 36 % across the whole study. How a person counted as having diabetes differed between the
-    studies, and in some it was the person's own report of a doctor's diagnosis. Weight, exercise, diet and age
-    matter far more than any single spot, and a blood sugar test finds the condition itself, which no DNA file can
-    do. This is an average difference between large groups, not a diagnosis.
+    went with 1.12 times the odds of having it, pooled across the groups. Looking at the six ancestry groups one at a
+    time, each group's own estimate pointed to higher odds with clear support in the African American, East Asian,
+    European, Hispanic and South Asian groups; in the South African group the study had too little evidence to tell.
+    A is on about 31 % of chromosomes in the European group and 36 % across the whole study. How a person counted as
+    having diabetes differed between the studies, and in some it was the person's own report of a doctor's diagnosis.
+    Weight, exercise, diet and age matter far more than any single spot, and a blood sugar test finds the condition
+    itself, which no DNA file can do. This is an average difference between large groups, not a diagnosis.
 studies:
 - note: pmid-38374256
   quote: q15
