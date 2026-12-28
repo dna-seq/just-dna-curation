@@ -1,143 +1,143 @@
 condition_id,name,category,ontology_id,ontology_basis
-abdominal_aortic_aneurysm,Abdominal aortic aneurysm,Diseases of the Circulatory System,MONDO:0005350,exact label in MONDO: abdominal aortic aneurysm
-acid_reflux_disease,Acid reflux disease,Diseases of the Digestive System,MONDO:0007186,exact label in MONDO: gastroesophageal reflux disease
+abdominal_aortic_aneurysm,Abdominal aortic aneurysm,Diseases of the Circulatory System,MONDO_0005350,exact label in MONDO: abdominal aortic aneurysm
+acid_reflux_disease,Acid reflux disease,Diseases of the Digestive System,MONDO_0007186,exact label in MONDO: gastroesophageal reflux disease
 acne,Acne,Skin conditions,MONDO_0011438,the module's own trait id
-acute_kidney_injury,Acute Kidney Injury,Diseases of the Genitourinary system,MONDO:0002492,exact label in MONDO: acute kidney injury
-adhd,ADHD,Mental Health Disorders,MONDO:0007743,exact label in MONDO: attention deficit-hyperactivity disorder
-agranulocytosis,Agranulocytosis,Haematological/Immunological conditions,MONDO:0001609,exact label in MONDO: agranulocytosis
+acute_kidney_injury,Acute Kidney Injury,Diseases of the Genitourinary system,MONDO_0002492,exact label in MONDO: acute kidney injury
+adhd,ADHD,Mental Health Disorders,MONDO_0007743,exact label in MONDO: attention deficit-hyperactivity disorder
+agranulocytosis,Agranulocytosis,Haematological/Immunological conditions,MONDO_0001609,exact label in MONDO: agranulocytosis
 alcohol_use_disorder,Alcohol use disorder,Mental Health Disorders,,no exact match by name
 alzheimers_disease,Alzheimer's disease,Mental Health Disorders,EFO_0000249,the module's own trait id
 anaemia_other,Anaemia: other,Haematological/Immunological conditions,,no exact match by name
 anal_fissure,Anal Fissure,Diseases of the Digestive System,,no exact match by name
 angina,Angina,Diseases of the Circulatory System,,no exact match by name
 angiodysplasia_of_colon,Angiodysplasia of colon,Diseases of the Digestive System,,no exact match by name
-ankylosing_spondylitis,Ankylosing spondylitis,Musculoskeletal conditions,MONDO:0005306,exact label in MONDO: ankylosing spondylitis
-anorectal_fistula,Anorectal Fistula,Diseases of the Digestive System,MONDO:0000754,exact synonym in MONDO: anal fistula
+ankylosing_spondylitis,Ankylosing spondylitis,Musculoskeletal conditions,MONDO_0005306,exact label in MONDO: ankylosing spondylitis
+anorectal_fistula,Anorectal Fistula,Diseases of the Digestive System,MONDO_0000754,exact synonym in MONDO: anal fistula
 anorectal_prolapse,Anorectal Prolapse,Diseases of the Digestive System,,no exact match by name
-anorexia,Anorexia,Mental Health Disorders,MONDO:0005351,exact label in MONDO: anorexia nervosa
-anterior_uveitis,Anterior Uveitis,Diseases of the Eye,MONDO:0006651,exact label in MONDO: anterior uveitis
-anxiety,Anxiety,Mental Health Disorders,MONDO:0005618,exact label in MONDO: anxiety disorder
-aplastic_anaemia,Aplastic Anaemia,Haematological/Immunological conditions,MONDO:0015909,exact label in MONDO: aplastic anemia
-appendicitis,Appendicitis,Diseases of the Digestive System,MONDO:0005649,exact label in MONDO: appendicitis
-asbestosis,Asbestosis,Diseases of the Respiratory System,MONDO:0016466,exact label in MONDO: asbestosis
-aspiration_pneumonitis,Aspiration Pneumonitis,Diseases of the Respiratory System,MONDO:0002572,exact label in MONDO: aspiration pneumonitis
-asthma,Asthma,Diseases of the Respiratory System,MONDO:0004979,exact label in MONDO: asthma
+anorexia,Anorexia,Mental Health Disorders,MONDO_0005351,exact label in MONDO: anorexia nervosa
+anterior_uveitis,Anterior Uveitis,Diseases of the Eye,MONDO_0006651,exact label in MONDO: anterior uveitis
+anxiety,Anxiety,Mental Health Disorders,MONDO_0005618,exact label in MONDO: anxiety disorder
+aplastic_anaemia,Aplastic Anaemia,Haematological/Immunological conditions,MONDO_0015909,exact label in MONDO: aplastic anemia
+appendicitis,Appendicitis,Diseases of the Digestive System,MONDO_0005649,exact label in MONDO: appendicitis
+asbestosis,Asbestosis,Diseases of the Respiratory System,MONDO_0016466,exact label in MONDO: asbestosis
+aspiration_pneumonitis,Aspiration Pneumonitis,Diseases of the Respiratory System,MONDO_0002572,exact label in MONDO: aspiration pneumonitis
+asthma,Asthma,Diseases of the Respiratory System,MONDO_0004979,exact label in MONDO: asthma
 atrial_fibrillation,Atrial fibrillation,Diseases of the Circulatory System,MONDO_0004981,the module's own trait id
-atrioventricular_block_first_degree,"Atrioventricular Block, first degree",Diseases of the Circulatory System,MONDO:0000466,exact synonym in MONDO: first-degree atrioventricular block
-atrioventricular_block_second_degree,"Atrioventricular Block, second degree",Diseases of the Circulatory System,MONDO:0000467,exact synonym in MONDO: second-degree atrioventricular block
-atrioventricular_block_third_degree,"Atrioventricular Block, third degree",Diseases of the Circulatory System,MONDO:0000468,exact synonym in MONDO: third-degree atrioventricular block
-autism,Autism,Mental Health Disorders,MONDO:0005260,exact label in MONDO: autism
-autonomic_neuropathy,Autonomic Neuropathy,Neurological conditions,MONDO:0001300,exact label in MONDO: autonomic neuropathy
-bacterial_infection,Bacterial Infection,Infectious Diseases,MONDO:0005113,exact synonym in MONDO: bacterial infectious disease
+atrioventricular_block_first_degree,"Atrioventricular Block, first degree",Diseases of the Circulatory System,MONDO_0000466,exact synonym in MONDO: first-degree atrioventricular block
+atrioventricular_block_second_degree,"Atrioventricular Block, second degree",Diseases of the Circulatory System,MONDO_0000467,exact synonym in MONDO: second-degree atrioventricular block
+atrioventricular_block_third_degree,"Atrioventricular Block, third degree",Diseases of the Circulatory System,MONDO_0000468,exact synonym in MONDO: third-degree atrioventricular block
+autism,Autism,Mental Health Disorders,MONDO_0005260,exact label in MONDO: autism
+autonomic_neuropathy,Autonomic Neuropathy,Neurological conditions,MONDO_0001300,exact label in MONDO: autonomic neuropathy
+bacterial_infection,Bacterial Infection,Infectious Diseases,MONDO_0005113,exact synonym in MONDO: bacterial infectious disease
 barretts_oesophagus,Barrett's oesophagus,Diseases of the Digestive System,MONDO_0013662,the module's own trait id
-basal_cell_skin_cancer,Basal cell skin cancer,Cancers,MONDO:0005341,exact label in MONDO: skin basal cell carcinoma
+basal_cell_skin_cancer,Basal cell skin cancer,Cancers,MONDO_0005341,exact label in MONDO: skin basal cell carcinoma
 bells_palsy,Bell's palsy,Neurological conditions,,no exact match by name
-benign_neoplasm_colon,Benign Neoplasm: Colon,Benign Neoplasm/CIN,MONDO:0002278,exact synonym in MONDO: benign colon neoplasm
-benign_neoplasm_ovary,Benign Neoplasm: Ovary,Benign Neoplasm/CIN,MONDO:0000646,exact synonym in MONDO: ovarian benign neoplasm
-benign_neoplasm_stomach,Benign Neoplasm: Stomach,Benign Neoplasm/CIN,MONDO:0021449,exact label in MONDO: benign neoplasm of stomach
-benign_neoplasm_uterus,Benign Neoplasm: Uterus,Benign Neoplasm/CIN,MONDO:0000632,exact synonym in MONDO: uterine benign neoplasm
+benign_neoplasm_colon,Benign Neoplasm: Colon,Benign Neoplasm/CIN,MONDO_0002278,exact synonym in MONDO: benign colon neoplasm
+benign_neoplasm_ovary,Benign Neoplasm: Ovary,Benign Neoplasm/CIN,MONDO_0000646,exact synonym in MONDO: ovarian benign neoplasm
+benign_neoplasm_stomach,Benign Neoplasm: Stomach,Benign Neoplasm/CIN,MONDO_0021449,exact label in MONDO: benign neoplasm of stomach
+benign_neoplasm_uterus,Benign Neoplasm: Uterus,Benign Neoplasm/CIN,MONDO_0000632,exact synonym in MONDO: uterine benign neoplasm
 bifascicular_block,Bifascicular Block,Diseases of the Circulatory System,,no exact match by name
-bipolar_disorder,Bipolar disorder,Mental Health Disorders,MONDO:0004985,exact label in MONDO: bipolar disorder
+bipolar_disorder,Bipolar disorder,Mental Health Disorders,MONDO_0004985,exact label in MONDO: bipolar disorder
 bladder_cancer,Bladder cancer,Cancers,,no exact match by name
-bleed_around_the_brain,Bleed around the brain,Diseases of the Circulatory System,MONDO:0005099,exact label in MONDO: subarachnoid hemorrhage
-bleed_in_the_brain,Bleed in the brain,Diseases of the Circulatory System,MONDO:0013792,exact label in MONDO: intracerebral hemorrhage
-blindness,Blindness,Diseases of the Eye,HP:0000618,exact label in MONDO: Blindness
-blood_clot_in_the_lung,Blood clot in the lung,Diseases of the Circulatory System,MONDO:0005279,exact label in MONDO: pulmonary embolism
+bleed_around_the_brain,Bleed around the brain,Diseases of the Circulatory System,MONDO_0005099,exact label in MONDO: subarachnoid hemorrhage
+bleed_in_the_brain,Bleed in the brain,Diseases of the Circulatory System,MONDO_0013792,exact label in MONDO: intracerebral hemorrhage
+blindness,Blindness,Diseases of the Eye,HP_0000618,exact label in MONDO: Blindness
+blood_clot_in_the_lung,Blood clot in the lung,Diseases of the Circulatory System,MONDO_0005279,exact label in MONDO: pulmonary embolism
 blood_clots_in_the_veins,Blood clots in the veins,Diseases of the Circulatory System,EFO_0004286,the module's own trait id
-bowel_cancer,Bowel cancer,Cancers,MONDO:0005575,exact label in MONDO: colorectal cancer
-brain_cancer,Brain cancer,Cancers,MONDO:0001657,exact label in MONDO: brain cancer
+bowel_cancer,Bowel cancer,Cancers,MONDO_0005575,exact label in MONDO: colorectal cancer
+brain_cancer,Brain cancer,Cancers,MONDO_0001657,exact label in MONDO: brain cancer
 breaking_any_bone,Breaking any bone,,MONDO_0005315,the module's own trait id
-breast_cancer,Breast cancer,Cancers,MONDO:0007254,exact label in MONDO: breast cancer
+breast_cancer,Breast cancer,Cancers,MONDO_0007254,exact label in MONDO: breast cancer
 broken_hip,Broken hip,Musculoskeletal conditions,MONDO_0005327,the module's own trait id
 broken_wrist_or_forearm,Broken wrist or forearm,Musculoskeletal conditions,HP_0003961,the module's own trait id
-bronchiectasis,Bronchiectasis,Diseases of the Respiratory System,MONDO:0004822,exact label in MONDO: bronchiectasis
+bronchiectasis,Bronchiectasis,Diseases of the Respiratory System,MONDO_0004822,exact label in MONDO: bronchiectasis
 bunion,Bunion,,,no exact match by name
-cancer_of_the_gullet,Cancer of the gullet,Cancers,MONDO:0007576,exact label in MONDO: esophageal cancer
+cancer_of_the_gullet,Cancer of the gullet,Cancers,MONDO_0007576,exact label in MONDO: esophageal cancer
 cardiomyopathy_other,Cardiomyopathy: other,Diseases of the Circulatory System,,no exact match by name
 carpal_tunnel_syndrome,Carpal tunnel syndrome,Musculoskeletal conditions,MONDO_0007275,the module's own trait id
-cataract,Cataract,Diseases of the Eye,MONDO:0005129,exact label in MONDO: cataract
-cerebral_palsy,Cerebral Palsy,Neurological conditions,MONDO:0006497,exact label in MONDO: cerebral palsy
-cervical_cancer,Cervical cancer,Cancers,MONDO:0002974,exact label in MONDO: cervical cancer
+cataract,Cataract,Diseases of the Eye,MONDO_0005129,exact label in MONDO: cataract
+cerebral_palsy,Cerebral Palsy,Neurological conditions,MONDO_0006497,exact label in MONDO: cerebral palsy
+cervical_cancer,Cervical cancer,Cancers,MONDO_0002974,exact label in MONDO: cervical cancer
 cervical_intra_epithelial_neoplasia,Cervical Intra-epithelial Neoplasia,Benign Neoplasm/CIN,,no exact match by name
-cholangitis,Cholangitis,Diseases of the Digestive System,MONDO:0004789,exact label in MONDO: cholangitis
-cholecystitis,Cholecystitis,Diseases of the Digestive System,MONDO:0002155,exact label in MONDO: cholecystitis
-chronic_cystitis,Chronic Cystitis,Diseases of the Genitourinary system,MONDO:0006030,exact label in MONDO: chronic cystitis
-chronic_fatigue_syndrome,Chronic Fatigue Syndrome,Neurological conditions,MONDO:0005404,exact synonym in MONDO: myalgic encephalomeyelitis/chronic fatigue syndrome
-chronic_kidney_disease,Chronic kidney disease,Diseases of the Genitourinary system,MONDO:0005300,exact label in MONDO: chronic kidney disease
-chronic_lymphocytic_leukaemia,Chronic lymphocytic leukaemia,Cancers,MONDO:0004948,exact synonym in MONDO: B-cell chronic lymphocytic leukemia
-chronic_sinusitis,Chronic Sinusitis,Diseases of the Respiratory System,MONDO:0006031,exact synonym in MONDO: chronic rhinosinusitis
+cholangitis,Cholangitis,Diseases of the Digestive System,MONDO_0004789,exact label in MONDO: cholangitis
+cholecystitis,Cholecystitis,Diseases of the Digestive System,MONDO_0002155,exact label in MONDO: cholecystitis
+chronic_cystitis,Chronic Cystitis,Diseases of the Genitourinary system,MONDO_0006030,exact label in MONDO: chronic cystitis
+chronic_fatigue_syndrome,Chronic Fatigue Syndrome,Neurological conditions,MONDO_0005404,exact synonym in MONDO: myalgic encephalomeyelitis/chronic fatigue syndrome
+chronic_kidney_disease,Chronic kidney disease,Diseases of the Genitourinary system,MONDO_0005300,exact label in MONDO: chronic kidney disease
+chronic_lymphocytic_leukaemia,Chronic lymphocytic leukaemia,Cancers,MONDO_0004948,exact synonym in MONDO: B-cell chronic lymphocytic leukemia
+chronic_sinusitis,Chronic Sinusitis,Diseases of the Respiratory System,MONDO_0006031,exact synonym in MONDO: chronic rhinosinusitis
 chronic_viral_hepatitis,Chronic Viral Hepatitis,Infectious Diseases,,no exact match by name
-cirrhosis,Cirrhosis,Diseases of the Digestive System,HP:0001394,exact label in MONDO: Cirrhosis
-coeliac_disease,Coeliac disease,Diseases of the Digestive System,MONDO:0005130,exact label in MONDO: celiac disease
-collapsed_lung,Collapsed lung,Diseases of the Respiratory System,MONDO:0002076,exact label in MONDO: pneumothorax
+cirrhosis,Cirrhosis,Diseases of the Digestive System,HP_0001394,exact label in MONDO: Cirrhosis
+coeliac_disease,Coeliac disease,Diseases of the Digestive System,MONDO_0005130,exact label in MONDO: celiac disease
+collapsed_lung,Collapsed lung,Diseases of the Respiratory System,MONDO_0002076,exact label in MONDO: pneumothorax
 collapsed_vertebra,Collapsed Vertebra,Musculoskeletal conditions,,no exact match by name
-congenital_septal_defect,Congenital Septal Defect,Perinatal conditions,MONDO:0002078,exact synonym in MONDO: heart septal defect
-copd_long_term_lung_disease,COPD (long-term lung disease),Diseases of the Respiratory System,MONDO:0005002,exact label in MONDO: chronic obstructive pulmonary disease
+congenital_septal_defect,Congenital Septal Defect,Perinatal conditions,MONDO_0002078,exact synonym in MONDO: heart septal defect
+copd_long_term_lung_disease,COPD (long-term lung disease),Diseases of the Respiratory System,MONDO_0005002,exact label in MONDO: chronic obstructive pulmonary disease
 coronary_heart_disease,Coronary heart disease,Diseases of the Circulatory System,MONDO_0005010,the module's own trait id
 coronary_heart_disease_not_otherwise_specified,Coronary Heart Disease (not otherwise specified),Diseases of the Circulatory System,,no exact match by name
-crohns_disease,Crohn's disease,Diseases of the Digestive System,MONDO:0005011,exact label in MONDO: Crohn disease
-cystic_fibrosis,Cystic Fibrosis,Diseases of the Endocrine System,MONDO:0009061,exact label in MONDO: cystic fibrosis
-delirium,Delirium,Mental Health Disorders,MONDO:0045057,exact label in MONDO: delirium
-dementia,Dementia,Mental Health Disorders,MONDO:0001627,exact label in MONDO: dementia
-depression,Depression,Mental Health Disorders,MONDO:0002050,exact label in MONDO: depressive disorder
+crohns_disease,Crohn's disease,Diseases of the Digestive System,MONDO_0005011,exact label in MONDO: Crohn disease
+cystic_fibrosis,Cystic Fibrosis,Diseases of the Endocrine System,MONDO_0009061,exact label in MONDO: cystic fibrosis
+delirium,Delirium,Mental Health Disorders,MONDO_0045057,exact label in MONDO: delirium
+dementia,Dementia,Mental Health Disorders,MONDO_0001627,exact label in MONDO: dementia
+depression,Depression,Mental Health Disorders,MONDO_0002050,exact label in MONDO: depressive disorder
 diabetes_mellitus_other_or_not_specified,Diabetes Mellitus: other or not specified,Diseases of the Endocrine System,,no exact match by name
 diabetic_eye_disease,Diabetic Eye Disease,Diseases of the Eye,,no exact match by name
-diabetic_neuropathy,Diabetic Neuropathy,Neurological conditions,MONDO:0006626,exact label in MONDO: diabetic neuropathy
-dilated_heart_muscle,Dilated heart muscle,Diseases of the Circulatory System,MONDO:0005021,exact label in MONDO: dilated cardiomyopathy
+diabetic_neuropathy,Diabetic Neuropathy,Neurological conditions,MONDO_0006626,exact label in MONDO: diabetic neuropathy
+dilated_heart_muscle,Dilated heart muscle,Diseases of the Circulatory System,MONDO_0005021,exact label in MONDO: dilated cardiomyopathy
 diverticular_disease,Diverticular disease,Diseases of the Digestive System,EFO_0009959,the module's own trait id
-down_syndrome,Down Syndrome,Perinatal conditions,MONDO:0008608,exact label in MONDO: Down syndrome
+down_syndrome,Down Syndrome,Perinatal conditions,MONDO_0008608,exact label in MONDO: Down syndrome
 dupuytrens_disease,Dupuytren's disease,,EFO_0004229,the module's own trait id
 dysmenorrhoea,Dysmenorrhoea,Diseases of the Genitourinary system,,no exact match by name
 eczema_atopic_dermatitis,Eczema (atopic dermatitis),Skin conditions,MONDO_0004980,the module's own trait id
-eczema_or_dermatitis_any_kind,"Eczema or dermatitis, any kind",Skin conditions,MONDO:0002406,exact label in MONDO: dermatitis
-encephalitis,Encephalitis,Infectious Diseases,MONDO:0019956,exact label in MONDO: encephalitis
-end_stage_renal_disease,End Stage Renal Disease,Diseases of the Genitourinary system,MONDO:0004375,exact synonym in MONDO: end stage renal failure
+eczema_or_dermatitis_any_kind,"Eczema or dermatitis, any kind",Skin conditions,MONDO_0002406,exact label in MONDO: dermatitis
+encephalitis,Encephalitis,Infectious Diseases,MONDO_0019956,exact label in MONDO: encephalitis
+end_stage_renal_disease,End Stage Renal Disease,Diseases of the Genitourinary system,MONDO_0004375,exact synonym in MONDO: end stage renal failure
 endometrial_hyperplasia,Endometrial Hyperplasia,Diseases of the Genitourinary system,,no exact match by name
-endometriosis,Endometriosis,Diseases of the Genitourinary system,MONDO:0005133,exact label in MONDO: endometriosis
-enlarged_prostate,Enlarged prostate,Diseases of the Genitourinary system,MONDO:0010811,exact label in MONDO: benign prostatic hyperplasia
+endometriosis,Endometriosis,Diseases of the Genitourinary system,MONDO_0005133,exact label in MONDO: endometriosis
+enlarged_prostate,Enlarged prostate,Diseases of the Genitourinary system,MONDO_0010811,exact label in MONDO: benign prostatic hyperplasia
 enteropathic_arthropathy,Enteropathic Arthropathy,Musculoskeletal conditions,,no exact match by name
 enthesopathy_and_synovial_disorder,Enthesopathy and synovial disorder,Musculoskeletal conditions,,no exact match by name
 eosinophilic_oesophagitis,Eosinophilic oesophagitis,,MONDO_0005361,the module's own trait id
-epilepsy,Epilepsy,Neurological conditions,MONDO:0005027,exact label in MONDO: epilepsy
-erectile_dysfunction,Erectile Dysfunction,Diseases of the Genitourinary system,MONDO:0005362,exact label in MONDO: erectile dysfunction
-essential_tremor,Essential Tremor,Neurological conditions,MONDO:0003233,exact label in MONDO: essential tremor
-fatty_liver,Fatty liver,Diseases of the Digestive System,MONDO:0004790,exact label in MONDO: fatty liver disease
-fibromatosis,Fibromatosis,Musculoskeletal conditions,MONDO:0005031,exact label in MONDO: fibromatosis
-fibromyalgia,Fibromyalgia,,MONDO:0005546,exact label in MONDO: fibromyalgia
-folate_deficiency_anaemia,Folate Deficiency Anaemia,Haematological/Immunological conditions,MONDO:0001860,exact synonym in MONDO: folic acid deficiency anemia
+epilepsy,Epilepsy,Neurological conditions,MONDO_0005027,exact label in MONDO: epilepsy
+erectile_dysfunction,Erectile Dysfunction,Diseases of the Genitourinary system,MONDO_0005362,exact label in MONDO: erectile dysfunction
+essential_tremor,Essential Tremor,Neurological conditions,MONDO_0003233,exact label in MONDO: essential tremor
+fatty_liver,Fatty liver,Diseases of the Digestive System,MONDO_0004790,exact label in MONDO: fatty liver disease
+fibromatosis,Fibromatosis,Musculoskeletal conditions,MONDO_0005031,exact label in MONDO: fibromatosis
+fibromyalgia,Fibromyalgia,,MONDO_0005546,exact label in MONDO: fibromyalgia
+folate_deficiency_anaemia,Folate Deficiency Anaemia,Haematological/Immunological conditions,MONDO_0001860,exact synonym in MONDO: folic acid deficiency anemia
 frozen_shoulder,Frozen shoulder,,,no exact match by name
 fuchs_corneal_dystrophy,Fuchs corneal dystrophy,,MONDO_0005321,the module's own trait id
 fungal_infection,Fungal Infection,Infectious Diseases,,no exact match by name
 gallstones,Gallstones,Diseases of the Digestive System,MONDO_0005346,the module's own trait id
-gastritis,Gastritis,Diseases of the Digestive System,MONDO:0004966,exact label in MONDO: gastritis
-giant_cell_arteritis,Giant cell arteritis,Musculoskeletal conditions,MONDO:0008538,exact synonym in MONDO: temporal arteritis
+gastritis,Gastritis,Diseases of the Digestive System,MONDO_0004966,exact label in MONDO: gastritis
+giant_cell_arteritis,Giant cell arteritis,Musculoskeletal conditions,MONDO_0008538,exact synonym in MONDO: temporal arteritis
 glaucoma,Glaucoma,Diseases of the Eye,MONDO_0005338,the module's own trait id
-gout,Gout,Musculoskeletal conditions,MONDO:0005393,exact label in MONDO: gout
-graves_disease,Graves' disease,Diseases of the Endocrine System,MONDO:0005364,exact label in MONDO: Graves disease
+gout,Gout,Musculoskeletal conditions,MONDO_0005393,exact label in MONDO: gout
+graves_disease,Graves' disease,Diseases of the Endocrine System,MONDO_0005364,exact label in MONDO: Graves disease
 groin_hernia,Groin hernia,Diseases of the Digestive System,HP_0000023,the module's own trait id
-haemangioma,Haemangioma,Benign Neoplasm/CIN,MONDO:0006500,exact label in MONDO: hemangioma
+haemangioma,Haemangioma,Benign Neoplasm/CIN,MONDO_0006500,exact label in MONDO: hemangioma
 haemorrhoids,Haemorrhoids,,MONDO_0004872,the module's own trait id
 hand_eczema,Hand eczema,,EFO_0022959,the module's own trait id
-hay_fever,Hay fever,Diseases of the Respiratory System,MONDO:0011786,exact label in MONDO: allergic rhinitis
-hearing_loss,Hearing loss,Diseases of the Ear,MONDO:0005365,exact label in MONDO: hearing loss disorder
-heart_attack,Heart attack,Diseases of the Circulatory System,MONDO:0005068,exact label in MONDO: myocardial infarction
-heart_failure,Heart failure,Diseases of the Circulatory System,MONDO:0005252,exact label in MONDO: heart failure
-heavy_periods,Heavy periods,Diseases of the Genitourinary system,HP:0000132,exact label in MONDO: Menorrhagia
+hay_fever,Hay fever,Diseases of the Respiratory System,MONDO_0011786,exact label in MONDO: allergic rhinitis
+hearing_loss,Hearing loss,Diseases of the Ear,MONDO_0005365,exact label in MONDO: hearing loss disorder
+heart_attack,Heart attack,Diseases of the Circulatory System,MONDO_0005068,exact label in MONDO: myocardial infarction
+heart_failure,Heart failure,Diseases of the Circulatory System,MONDO_0005252,exact label in MONDO: heart failure
+heavy_periods,Heavy periods,Diseases of the Genitourinary system,HP_0000132,exact label in MONDO: Menorrhagia
 hiatus_hernia,Hiatus hernia,Diseases of the Digestive System,,no exact match by name
-hidradenitis,Hidradenitis,Skin conditions,MONDO:0006559,exact label in MONDO: hidradenitis suppurativa
+hidradenitis,Hidradenitis,Skin conditions,MONDO_0006559,exact label in MONDO: hidradenitis suppurativa
 high_birth_weight,High Birth Weight,Perinatal conditions,,no exact match by name
-high_blood_pressure,High blood pressure,Diseases of the Circulatory System,HP:0000822,exact label in MONDO: Hypertension
+high_blood_pressure,High blood pressure,Diseases of the Circulatory System,HP_0000822,exact label in MONDO: Hypertension
 hiv,HIV,Infectious Diseases,,no exact match by name
-hives_urticaria,Hives (urticaria),Skin conditions,MONDO:0005492,exact label in MONDO: urticaria
-hodgkins_lymphoma,Hodgkins Lymphoma,Cancers,MONDO:0004952,exact synonym in MONDO: Hodgkins lymphoma
-hydrocele,Hydrocele,Diseases of the Genitourinary system,MONDO:0004920,exact label in MONDO: hydrocele
-hyperparathyroidism,Hyperparathyroidism,Diseases of the Endocrine System,MONDO:0001741,exact label in MONDO: hyperparathyroidism
-hypersplenism,Hypersplenism,Haematological/Immunological conditions,MONDO:0006795,exact label in MONDO: hypersplenism
+hives_urticaria,Hives (urticaria),Skin conditions,MONDO_0005492,exact label in MONDO: urticaria
+hodgkins_lymphoma,Hodgkins Lymphoma,Cancers,MONDO_0004952,exact synonym in MONDO: Hodgkins lymphoma
+hydrocele,Hydrocele,Diseases of the Genitourinary system,MONDO_0004920,exact label in MONDO: hydrocele
+hyperparathyroidism,Hyperparathyroidism,Diseases of the Endocrine System,MONDO_0001741,exact label in MONDO: hyperparathyroidism
+hypersplenism,Hypersplenism,Haematological/Immunological conditions,MONDO_0006795,exact label in MONDO: hypersplenism
 hypertrophic_nasal_turbinates,Hypertrophic Nasal Turbinates,Diseases of the Respiratory System,,no exact match by name
 hyposplenism,Hyposplenism,Haematological/Immunological conditions,,no exact match by name
-idiopathic_intracranial_hypertension,Idiopathic Intracranial Hypertension,Neurological conditions,MONDO:0009468,exact synonym in MONDO: pseudotumor cerebri
-iga_nephropathy,IgA nephropathy,Diseases of the Genitourinary system,MONDO:0005342,exact synonym in MONDO: IgA glomerulonephritis
-immunodeficiency,Immunodeficiency,Haematological/Immunological conditions,HP:0002721,exact label in MONDO: Immunodeficiency
+idiopathic_intracranial_hypertension,Idiopathic Intracranial Hypertension,Neurological conditions,MONDO_0009468,exact synonym in MONDO: pseudotumor cerebri
+iga_nephropathy,IgA nephropathy,Diseases of the Genitourinary system,MONDO_0005342,exact synonym in MONDO: IgA glomerulonephritis
+immunodeficiency,Immunodeficiency,Haematological/Immunological conditions,HP_0002721,exact label in MONDO: Immunodeficiency
 infection_anorectal,Infection: Anorectal,Infectious Diseases,,no exact match by name
 infection_bone,Infection: Bone,Infectious Diseases,,no exact match by name
 infection_digestive_system,Infection: Digestive System,Infectious Diseases,,no exact match by name
@@ -152,123 +152,123 @@ infection_other_nervous_system,Infection: Other nervous system,Infectious Diseas
 infection_other_organisms,Infection: Other organisms,Infectious Diseases,,no exact match by name
 infection_other_organs,Infection: Other organs,Infectious Diseases,,no exact match by name
 infection_skin,Infection: Skin,Infectious Diseases,,no exact match by name
-infertility_in_women,Infertility in women,Diseases of the Genitourinary system,MONDO:0021124,exact label in MONDO: female infertility
+infertility_in_women,Infertility in women,Diseases of the Genitourinary system,MONDO_0021124,exact label in MONDO: female infertility
 insomnia,Insomnia,,EFO_0007876,the module's own trait id
-intellectual_disability,Intellectual Disability,Mental Health Disorders,MONDO:0001071,exact label in MONDO: intellectual disability
+intellectual_disability,Intellectual Disability,Mental Health Disorders,MONDO_0001071,exact label in MONDO: intellectual disability
 intrauterine_hypoxia,Intrauterine Hypoxia,Perinatal conditions,,no exact match by name
-iron_deficiency_anaemia,Iron deficiency anaemia,Haematological/Immunological conditions,MONDO:0001356,exact label in MONDO: iron deficiency anemia
+iron_deficiency_anaemia,Iron deficiency anaemia,Haematological/Immunological conditions,MONDO_0001356,exact label in MONDO: iron deficiency anemia
 irritable_bowel_syndrome,Irritable bowel syndrome,Diseases of the Digestive System,MONDO_0005052,the module's own trait id
 juvenile_arthritis,Juvenile Arthritis,Musculoskeletal conditions,,no exact match by name
-keratitis,Keratitis,Diseases of the Eye,MONDO:0003085,exact label in MONDO: keratitis
+keratitis,Keratitis,Diseases of the Eye,MONDO_0003085,exact label in MONDO: keratitis
 keratoconus,Keratoconus,,MONDO_0015486,the module's own trait id
-kidney_cancer,Kidney cancer,Cancers,MONDO:0002367,exact label in MONDO: kidney cancer
+kidney_cancer,Kidney cancer,Cancers,MONDO_0002367,exact label in MONDO: kidney cancer
 kidney_stones,Kidney stones,Diseases of the Genitourinary system,MONDO_0008171,the module's own trait id
 left_bundle_branch_block,Left Bundle Branch Block,Diseases of the Circulatory System,,no exact match by name
-lichen_planus,Lichen planus,Skin conditions,MONDO:0006572,exact label in MONDO: lichen planus
-liver_failure,Liver Failure,Diseases of the Digestive System,MONDO:0100192,exact label in MONDO: liver failure
+lichen_planus,Lichen planus,Skin conditions,MONDO_0006572,exact label in MONDO: lichen planus
+liver_failure,Liver Failure,Diseases of the Digestive System,MONDO_0100192,exact label in MONDO: liver failure
 liver_scarring_from_alcohol,Liver scarring from alcohol,Diseases of the Digestive System,MONDO_0006644,the module's own trait id
 long_lasting_back_pain,Long-lasting back pain,,EFO_0022861,the module's own trait id
 low_birth_weight,Low Birth Weight,Perinatal conditions,,no exact match by name
 low_hdl_c,Low HDL-C,Diseases of the Endocrine System,,no exact match by name
-lung_cancer,Lung cancer,Cancers,MONDO:0008903,exact label in MONDO: lung cancer
-lupus,Lupus,Musculoskeletal conditions,MONDO:0004670,exact label in MONDO: lupus erythematosus
-macular_degeneration,Macular degeneration,Diseases of the Eye,MONDO:0003004,exact label in MONDO: macular degeneration
-male_infertility,Male infertility,Diseases of the Genitourinary system,MONDO:0005372,exact label in MONDO: male infertility
+lung_cancer,Lung cancer,Cancers,MONDO_0008903,exact label in MONDO: lung cancer
+lupus,Lupus,Musculoskeletal conditions,MONDO_0004670,exact label in MONDO: lupus erythematosus
+macular_degeneration,Macular degeneration,Diseases of the Eye,MONDO_0003004,exact label in MONDO: macular degeneration
+male_infertility,Male infertility,Diseases of the Genitourinary system,MONDO_0005372,exact label in MONDO: male infertility
 melanoma,Melanoma,Cancers,MONDO_0005012,the module's own trait id
-menieres_disease,Ménière's disease,Diseases of the Ear,MONDO:0007972,exact label in MONDO: Meniere disease
-meningioma,Meningioma,Benign Neoplasm/CIN,MONDO:0016642,exact label in MONDO: meningioma
-meningitis,Meningitis,Infectious Diseases,MONDO:0021108,exact label in MONDO: meningitis
+menieres_disease,Ménière's disease,Diseases of the Ear,MONDO_0007972,exact label in MONDO: Meniere disease
+meningioma,Meningioma,Benign Neoplasm/CIN,MONDO_0016642,exact label in MONDO: meningioma
+meningitis,Meningitis,Infectious Diseases,MONDO_0021108,exact label in MONDO: meningitis
 migraine,Migraine,Neurological conditions,MONDO_0005277,the module's own trait id
-monoclonal_gammopathy_of_undetermined_significance,Monoclonal Gammopathy of Undetermined Significance,Cancers,MONDO:0004225,exact synonym in MONDO: monoclonal gammopathy of uncertain significance
-motor_neurone_disease,Motor neurone disease,Neurological conditions,MONDO:0020128,exact synonym in MONDO: motor neuron disorder
+monoclonal_gammopathy_of_undetermined_significance,Monoclonal Gammopathy of Undetermined Significance,Cancers,MONDO_0004225,exact synonym in MONDO: monoclonal gammopathy of uncertain significance
+motor_neurone_disease,Motor neurone disease,Neurological conditions,MONDO_0020128,exact synonym in MONDO: motor neuron disorder
 multiple_myeloma,Multiple myeloma,Cancers,,no exact match by name
-multiple_sclerosis,Multiple sclerosis,Neurological conditions,MONDO:0005301,exact label in MONDO: multiple sclerosis
+multiple_sclerosis,Multiple sclerosis,Neurological conditions,MONDO_0005301,exact label in MONDO: multiple sclerosis
 multiple_valve_disorder,Multiple valve disorder,Diseases of the Circulatory System,,no exact match by name
-myasthenia_gravis,Myasthenia gravis,Neurological conditions,MONDO:0009688,exact label in MONDO: myasthenia gravis
-myelodysplastic_syndrome,Myelodysplastic Syndrome,Cancers,MONDO:0018881,exact label in MONDO: myelodysplastic syndrome
-narrowed_aortic_valve,Narrowed aortic valve,Diseases of the Circulatory System,MONDO:0042981,exact label in MONDO: aortic valve stenosis
-narrowed_leg_arteries,Narrowed leg arteries,Diseases of the Circulatory System,MONDO:0005386,exact label in MONDO: peripheral arterial disease
+myasthenia_gravis,Myasthenia gravis,Neurological conditions,MONDO_0009688,exact label in MONDO: myasthenia gravis
+myelodysplastic_syndrome,Myelodysplastic Syndrome,Cancers,MONDO_0018881,exact label in MONDO: myelodysplastic syndrome
+narrowed_aortic_valve,Narrowed aortic valve,Diseases of the Circulatory System,MONDO_0042981,exact label in MONDO: aortic valve stenosis
+narrowed_leg_arteries,Narrowed leg arteries,Diseases of the Circulatory System,MONDO_0005386,exact label in MONDO: peripheral arterial disease
 nasal_polyps,Nasal polyps,Diseases of the Respiratory System,,no exact match by name
 neonatal_jaundice,Neonatal Jaundice,Perinatal conditions,,no exact match by name
 neuropathic_bladder,Neuropathic Bladder,Diseases of the Genitourinary system,,no exact match by name
-non_hodgkin_lymphoma,Non-Hodgkin lymphoma,Cancers,MONDO:0018908,exact label in MONDO: non-Hodgkin lymphoma
+non_hodgkin_lymphoma,Non-Hodgkin lymphoma,Cancers,MONDO_0018908,exact label in MONDO: non-Hodgkin lymphoma
 non_rheumatic_mitral_valve_disorder,Non-rheumatic Mitral valve disorder,Diseases of the Circulatory System,,no exact match by name
-obesity,Obesity,Diseases of the Endocrine System,HP:0001513,exact label in MONDO: Obesity
-obsessive_compulsive_disorder,Obsessive-compulsive disorder,Mental Health Disorders,MONDO:0008114,exact label in MONDO: obsessive-compulsive disorder
+obesity,Obesity,Diseases of the Endocrine System,HP_0001513,exact label in MONDO: Obesity
+obsessive_compulsive_disorder,Obsessive-compulsive disorder,Mental Health Disorders,MONDO_0008114,exact label in MONDO: obsessive-compulsive disorder
 obstructive_and_reflux_uropathy,Obstructive and reflux uropathy,Diseases of the Genitourinary system,,no exact match by name
-oesophageal_ulcer,Oesophageal Ulcer,Diseases of the Digestive System,MONDO:0044782,exact label in MONDO: esophageal ulcer
-oesophageal_varices,Oesophageal Varices,Diseases of the Digestive System,MONDO:0001221,exact label in MONDO: esophageal varices
+oesophageal_ulcer,Oesophageal Ulcer,Diseases of the Digestive System,MONDO_0044782,exact label in MONDO: esophageal ulcer
+oesophageal_varices,Oesophageal Varices,Diseases of the Digestive System,MONDO_0001221,exact label in MONDO: esophageal varices
 osteoarthritis,Osteoarthritis,Musculoskeletal conditions,MONDO_0005178,the module's own trait id
 osteoarthritis_of_the_hip,Osteoarthritis of the hip,,MONDO_0006629,the module's own trait id
 osteoarthritis_of_the_knee,Osteoarthritis of the knee,,MONDO_0005416,the module's own trait id
-osteoporosis,Osteoporosis,Musculoskeletal conditions,MONDO:0005298,exact label in MONDO: osteoporosis
+osteoporosis,Osteoporosis,Musculoskeletal conditions,MONDO_0005298,exact label in MONDO: osteoporosis
 other_haemolytic_anaemia,Other haemolytic anaemia,Haematological/Immunological conditions,,no exact match by name
 otosclerosis,Otosclerosis,,MONDO_0005349,the module's own trait id
-ovarian_cancer,Ovarian cancer,Cancers,MONDO:0008170,exact label in MONDO: ovarian cancer
+ovarian_cancer,Ovarian cancer,Cancers,MONDO_0008170,exact label in MONDO: ovarian cancer
 pancreatic_cancer,Pancreatic cancer,Cancers,,no exact match by name
-pancreatitis,Pancreatitis,Diseases of the Digestive System,MONDO:0004982,exact label in MONDO: pancreatitis
-parasitic_infection,Parasitic Infection,Infectious Diseases,MONDO:0005135,exact synonym in MONDO: parasitic infectious disease
+pancreatitis,Pancreatitis,Diseases of the Digestive System,MONDO_0004982,exact label in MONDO: pancreatitis
+parasitic_infection,Parasitic Infection,Infectious Diseases,MONDO_0005135,exact synonym in MONDO: parasitic infectious disease
 parkinsons_disease,Parkinson's disease,Neurological conditions,MONDO_0005180,the module's own trait id
-patchy_hair_loss_alopecia_areata,Patchy hair loss (alopecia areata),Skin conditions,MONDO:0005340,exact label in MONDO: alopecia areata
-patent_ductus_arteriosus,Patent Ductus Arteriosus,Perinatal conditions,MONDO:0011827,exact label in MONDO: patent ductus arteriosus
-pelvic_inflammatory_disease,Pelvic Inflammatory Disease,Infectious Diseases,MONDO:0000922,exact label in MONDO: pelvic inflammatory disease
-peptic_ulcer,Peptic ulcer,Diseases of the Digestive System,MONDO:0004247,exact synonym in MONDO: peptic ulcer disease
-pericardial_effusion,Pericardial Effusion,Diseases of the Circulatory System,MONDO:0001370,exact label in MONDO: pericardial effusion
-peripheral_neuropathy,Peripheral Neuropathy,Neurological conditions,MONDO:0005244,exact label in MONDO: peripheral neuropathy
-peritonitis,Peritonitis,Diseases of the Digestive System,MONDO:1010128,exact label in MONDO: peritonitis
-personality_disorder,Personality Disorder,Mental Health Disorders,MONDO:0002028,exact label in MONDO: personality disorder
+patchy_hair_loss_alopecia_areata,Patchy hair loss (alopecia areata),Skin conditions,MONDO_0005340,exact label in MONDO: alopecia areata
+patent_ductus_arteriosus,Patent Ductus Arteriosus,Perinatal conditions,MONDO_0011827,exact label in MONDO: patent ductus arteriosus
+pelvic_inflammatory_disease,Pelvic Inflammatory Disease,Infectious Diseases,MONDO_0000922,exact label in MONDO: pelvic inflammatory disease
+peptic_ulcer,Peptic ulcer,Diseases of the Digestive System,MONDO_0004247,exact synonym in MONDO: peptic ulcer disease
+pericardial_effusion,Pericardial Effusion,Diseases of the Circulatory System,MONDO_0001370,exact label in MONDO: pericardial effusion
+peripheral_neuropathy,Peripheral Neuropathy,Neurological conditions,MONDO_0005244,exact label in MONDO: peripheral neuropathy
+peritonitis,Peritonitis,Diseases of the Digestive System,MONDO_1010128,exact label in MONDO: peritonitis
+personality_disorder,Personality Disorder,Mental Health Disorders,MONDO_0002028,exact label in MONDO: personality disorder
 pilonidal_cyst_sinus,Pilonidal cyst/sinus,Skin conditions,,no exact match by name
-plantar_fibromatosis,Plantar fibromatosis,,MONDO:0004684,exact label in MONDO: plantar fibromatosis
-pleural_effusion,Pleural Effusion,Diseases of the Respiratory System,HP:0002202,exact label in MONDO: Pleural effusion
+plantar_fibromatosis,Plantar fibromatosis,,MONDO_0004684,exact label in MONDO: plantar fibromatosis
+pleural_effusion,Pleural Effusion,Diseases of the Respiratory System,HP_0002202,exact label in MONDO: Pleural effusion
 pleural_plaque,Pleural Plaque,Diseases of the Respiratory System,,no exact match by name
-polycystic_ovary_syndrome,Polycystic ovary syndrome,Diseases of the Endocrine System,MONDO:0008487,exact label in MONDO: polycystic ovary syndrome
-polycythaemia_vera,Polycythaemia vera,Cancers,MONDO:0009891,exact synonym in MONDO: acquired polycythemia vera
-polymyalgia_rheumatica,Polymyalgia rheumatica,Musculoskeletal conditions,MONDO:0019735,exact label in MONDO: polymyalgia rheumatica
-portal_hypertension,Portal Hypertension,Diseases of the Digestive System,MONDO:0005080,exact label in MONDO: portal hypertension
+polycystic_ovary_syndrome,Polycystic ovary syndrome,Diseases of the Endocrine System,MONDO_0008487,exact label in MONDO: polycystic ovary syndrome
+polycythaemia_vera,Polycythaemia vera,Cancers,MONDO_0009891,exact synonym in MONDO: acquired polycythemia vera
+polymyalgia_rheumatica,Polymyalgia rheumatica,Musculoskeletal conditions,MONDO_0019735,exact label in MONDO: polymyalgia rheumatica
+portal_hypertension,Portal Hypertension,Diseases of the Digestive System,MONDO_0005080,exact label in MONDO: portal hypertension
 post_term_delivery,Post-term Delivery,Perinatal conditions,,no exact match by name
 postcoital_bleeding,Postcoital Bleeding,Diseases of the Genitourinary system,,no exact match by name
-posterior_uveitis,Posterior Uveitis,Diseases of the Eye,MONDO:0006918,exact label in MONDO: posterior uveitis
+posterior_uveitis,Posterior Uveitis,Diseases of the Eye,MONDO_0006918,exact label in MONDO: posterior uveitis
 postmenopausal_bleeding,Postmenopausal Bleeding,Diseases of the Genitourinary system,,no exact match by name
 premature_delivery,Premature Delivery,Perinatal conditions,,no exact match by name
 primary_biliary_cholangitis,Primary biliary cholangitis,Diseases of the Digestive System,MONDO_0005388,the module's own trait id
 primary_malignancy_biliary,Primary Malignancy: Biliary,Cancers,,no exact match by name
-primary_malignancy_bone,Primary Malignancy: Bone,Cancers,MONDO:0002129,exact label in MONDO: bone cancer
-primary_malignancy_liver,Primary Malignancy: Liver,Cancers,MONDO:0002691,exact label in MONDO: liver cancer
+primary_malignancy_bone,Primary Malignancy: Bone,Cancers,MONDO_0002129,exact label in MONDO: bone cancer
+primary_malignancy_liver,Primary Malignancy: Liver,Cancers,MONDO_0002691,exact label in MONDO: liver cancer
 primary_malignancy_mesothelioma,Primary Malignancy: Mesothelioma,Cancers,,no exact match by name
 primary_malignancy_multiple_sites,Primary Malignancy: Multiple Sites,Cancers,,no exact match by name
 primary_malignancy_oropharyngeal,Primary Malignancy: Oropharyngeal,Cancers,,no exact match by name
 primary_malignancy_other,Primary Malignancy: other,Cancers,,no exact match by name
-primary_pulmonary_hypertension,Primary Pulmonary Hypertension,Diseases of the Circulatory System,MONDO:0001999,exact synonym in MONDO: idiopathic pulmonary arterial hypertension
+primary_pulmonary_hypertension,Primary Pulmonary Hypertension,Diseases of the Circulatory System,MONDO_0001999,exact synonym in MONDO: idiopathic pulmonary arterial hypertension
 primary_thrombocytopaenia,Primary thrombocytopaenia,Haematological/Immunological conditions,,no exact match by name
-prolapse_of_the_womb_or_vagina,Prolapse of the womb or vagina,Diseases of the Genitourinary system,HP:0000139,exact label in MONDO: Uterine prolapse
+prolapse_of_the_womb_or_vagina,Prolapse of the womb or vagina,Diseases of the Genitourinary system,HP_0000139,exact label in MONDO: Uterine prolapse
 prostate_cancer,Prostate cancer,Cancers,MONDO_0008315,the module's own trait id
-psoriasis,Psoriasis,Skin conditions,MONDO:0005083,exact label in MONDO: psoriasis
-psoriatic_arthritis,Psoriatic arthritis,Musculoskeletal conditions,MONDO:0011849,exact label in MONDO: psoriatic arthritis
-ptosis,Ptosis,Diseases of the Eye,MONDO:0000728,exact label in MONDO: ptosis
+psoriasis,Psoriasis,Skin conditions,MONDO_0005083,exact label in MONDO: psoriasis
+psoriatic_arthritis,Psoriatic arthritis,Musculoskeletal conditions,MONDO_0011849,exact label in MONDO: psoriatic arthritis
+ptosis,Ptosis,Diseases of the Eye,MONDO_0000728,exact label in MONDO: ptosis
 pulmonary_collapse,Pulmonary Collapse,Diseases of the Respiratory System,,no exact match by name
 raised_ldl_c,Raised LDL-C,Diseases of the Endocrine System,,no exact match by name
 raised_total_cholesterol,Raised Total Cholesterol,Diseases of the Endocrine System,,no exact match by name
 raised_triglycerides,Raised Triglycerides,Diseases of the Endocrine System,,no exact match by name
-raynauds_disease,Raynaud's disease,Diseases of the Circulatory System,MONDO:0008364,exact label in MONDO: Raynaud disease
-reactive_arthritis,Reactive Arthritis,Musculoskeletal conditions,MONDO:0017376,exact label in MONDO: reactive arthritis
+raynauds_disease,Raynaud's disease,Diseases of the Circulatory System,MONDO_0008364,exact label in MONDO: Raynaud disease
+reactive_arthritis,Reactive Arthritis,Musculoskeletal conditions,MONDO_0017376,exact label in MONDO: reactive arthritis
 respiratory_distress_of_the_newborn,Respiratory Distress of the Newborn,Perinatal conditions,,no exact match by name
-respiratory_failure,Respiratory Failure,Diseases of the Respiratory System,MONDO:0021113,exact label in MONDO: respiratory failure
+respiratory_failure,Respiratory Failure,Diseases of the Respiratory System,MONDO_0021113,exact label in MONDO: respiratory failure
 restless_legs,Restless legs,,MONDO_0005391,the module's own trait id
-retinal_detachment,Retinal detachment,Diseases of the Eye,MONDO:0008375,exact label in MONDO: retinal detachment
-retinal_vascular_occlusion,Retinal Vascular Occlusion,Diseases of the Eye,MONDO:0002089,exact label in MONDO: retinal vascular occlusion
-rheumatic_fever,Rheumatic Fever,Infectious Diseases,MONDO:0017767,exact label in MONDO: rheumatic fever
+retinal_detachment,Retinal detachment,Diseases of the Eye,MONDO_0008375,exact label in MONDO: retinal detachment
+retinal_vascular_occlusion,Retinal Vascular Occlusion,Diseases of the Eye,MONDO_0002089,exact label in MONDO: retinal vascular occlusion
+rheumatic_fever,Rheumatic Fever,Infectious Diseases,MONDO_0017767,exact label in MONDO: rheumatic fever
 rheumatic_valve_disorder,Rheumatic Valve Disorder,Diseases of the Circulatory System,,no exact match by name
-rheumatoid_arthritis,Rheumatoid arthritis,Musculoskeletal conditions,MONDO:0008383,exact label in MONDO: rheumatoid arthritis
+rheumatoid_arthritis,Rheumatoid arthritis,Musculoskeletal conditions,MONDO_0008383,exact label in MONDO: rheumatoid arthritis
 right_bundle_branch_block,Right Bundle Branch Block,Diseases of the Circulatory System,,no exact match by name
-rosacea,Rosacea,Skin conditions,MONDO:0006604,exact label in MONDO: rosacea
-rotator_cuff_syndrome,Rotator cuff syndrome,,MONDO:0007028,exact label in MONDO: rotator cuff syndrome
+rosacea,Rosacea,Skin conditions,MONDO_0006604,exact label in MONDO: rosacea
+rotator_cuff_syndrome,Rotator cuff syndrome,,MONDO_0007028,exact label in MONDO: rotator cuff syndrome
 rough_sun_patches_actinic_keratosis,Rough sun patches (actinic keratosis),Skin conditions,MONDO_0005173,the module's own trait id
-sarcoidosis,Sarcoidosis,Haematological/Immunological conditions,MONDO:0019338,exact label in MONDO: sarcoidosis
-scarring_of_the_lungs,Scarring of the lungs,Diseases of the Respiratory System,MONDO:0002771,exact label in MONDO: pulmonary fibrosis
-schizophrenia,Schizophrenia,Mental Health Disorders,MONDO:0005090,exact label in MONDO: schizophrenia
-scleritis,Scleritis,Diseases of the Eye,MONDO:0001718,exact label in MONDO: scleritis
-scoliosis,Scoliosis,Musculoskeletal conditions,MONDO:0005392,exact label in MONDO: scoliosis
-seborrhoeic_dermatitis,Seborrhoeic dermatitis,Skin conditions,MONDO:0006608,exact label in MONDO: seborrheic dermatitis
+sarcoidosis,Sarcoidosis,Haematological/Immunological conditions,MONDO_0019338,exact label in MONDO: sarcoidosis
+scarring_of_the_lungs,Scarring of the lungs,Diseases of the Respiratory System,MONDO_0002771,exact label in MONDO: pulmonary fibrosis
+schizophrenia,Schizophrenia,Mental Health Disorders,MONDO_0005090,exact label in MONDO: schizophrenia
+scleritis,Scleritis,Diseases of the Eye,MONDO_0001718,exact label in MONDO: scleritis
+scoliosis,Scoliosis,Musculoskeletal conditions,MONDO_0005392,exact label in MONDO: scoliosis
+seborrhoeic_dermatitis,Seborrhoeic dermatitis,Skin conditions,MONDO_0006608,exact label in MONDO: seborrheic dermatitis
 secondary_malignancy_adrenal,Secondary Malignancy: Adrenal,Cancers,,no exact match by name
 secondary_malignancy_bone,Secondary Malignancy: Bone,Cancers,,no exact match by name
 secondary_malignancy_bowel,Secondary Malignancy: Bowel,Cancers,,no exact match by name
@@ -279,23 +279,23 @@ secondary_malignancy_lymph_nodes,Secondary Malignancy: Lymph Nodes,Cancers,,no e
 secondary_malignancy_other,Secondary Malignancy: other,Cancers,,no exact match by name
 secondary_malignancy_peritoneum,Secondary Malignancy: Peritoneum,Cancers,,no exact match by name
 secondary_malignancy_pleura,Secondary Malignancy: Pleura,Cancers,,no exact match by name
-secondary_polycythaemia,Secondary Polycythaemia,Haematological/Immunological conditions,MONDO:0020115,exact label in MONDO: secondary polycythemia
+secondary_polycythaemia,Secondary Polycythaemia,Haematological/Immunological conditions,MONDO_0020115,exact label in MONDO: secondary polycythemia
 secondary_pulmonary_hypertension,Secondary Pulmonary Hypertension,Diseases of the Circulatory System,,no exact match by name
 secondary_thrombocytopaenia,Secondary Thrombocytopaenia,Haematological/Immunological conditions,,no exact match by name
 sepsis_of_the_newborn,Sepsis of the Newborn,Perinatal conditions,,no exact match by name
 septicaemia,Septicaemia,Infectious Diseases,,no exact match by name
-short_sight,Short sight,,MONDO:0001384,exact label in MONDO: myopia
-short_stroke_warning_tia,Short stroke warning (TIA),Diseases of the Circulatory System,MONDO:0005264,exact label in MONDO: transient ischemic attack
-sick_sinus_syndrome,Sick Sinus Syndrome,Diseases of the Circulatory System,MONDO:0001823,exact label in MONDO: sick sinus syndrome
-sickle_cell_disease,Sickle Cell Disease,Haematological/Immunological conditions,MONDO:0011382,exact label in MONDO: sickle cell disease
+short_sight,Short sight,,MONDO_0001384,exact label in MONDO: myopia
+short_stroke_warning_tia,Short stroke warning (TIA),Diseases of the Circulatory System,MONDO_0005264,exact label in MONDO: transient ischemic attack
+sick_sinus_syndrome,Sick Sinus Syndrome,Diseases of the Circulatory System,MONDO_0001823,exact label in MONDO: sick sinus syndrome
+sickle_cell_disease,Sickle Cell Disease,Haematological/Immunological conditions,MONDO_0011382,exact label in MONDO: sickle cell disease
 sickle_cell_trait,Sickle Cell Trait,Haematological/Immunological conditions,,no exact match by name
-sjogrens_syndrome,Sjögren's syndrome,Musculoskeletal conditions,MONDO:0010030,exact label in MONDO: Sjogren syndrome
-sleep_apnoea,Sleep apnoea,Diseases of the Respiratory System,HP:0010535,exact label in MONDO: Sleep apnea
+sjogrens_syndrome,Sjögren's syndrome,Musculoskeletal conditions,MONDO_0010030,exact label in MONDO: Sjogren syndrome
+sleep_apnoea,Sleep apnoea,Diseases of the Respiratory System,HP_0010535,exact label in MONDO: Sleep apnea
 slipped_disc,Slipped disc,Musculoskeletal conditions,,no exact match by name
-spina_bifida,Spina Bifida,Perinatal conditions,MONDO:0008449,exact label in MONDO: spina bifida
-spinal_stenosis,Spinal stenosis,Musculoskeletal conditions,MONDO:0005965,exact label in MONDO: spinal stenosis
-spondylolisthesis,Spondylolisthesis,Musculoskeletal conditions,MONDO:0008475,exact label in MONDO: spondylolisthesis
-spondylosis,Spondylosis,Musculoskeletal conditions,MONDO:0002253,exact label in MONDO: spondylosis
+spina_bifida,Spina Bifida,Perinatal conditions,MONDO_0008449,exact label in MONDO: spina bifida
+spinal_stenosis,Spinal stenosis,Musculoskeletal conditions,MONDO_0005965,exact label in MONDO: spinal stenosis
+spondylolisthesis,Spondylolisthesis,Musculoskeletal conditions,MONDO_0008475,exact label in MONDO: spondylolisthesis
+spondylosis,Spondylosis,Musculoskeletal conditions,MONDO_0002253,exact label in MONDO: spondylosis
 stomach_cancer,Stomach cancer,Cancers,,no exact match by name
 stroke_any_kind,"Stroke, any kind",,MONDO_0005098,the module's own trait id
 stroke_from_a_clot,Stroke from a clot,Diseases of the Circulatory System,EFO_1001504|MONDO_0005490|MONDO_1060198,the module's own trait id
@@ -304,36 +304,36 @@ stroke_not_otherwise_specified,Stroke: not otherwise specified,Diseases of the C
 subdural_haematoma,Subdural haematoma,Diseases of the Circulatory System,,no exact match by name
 substance_misuse,Substance Misuse,Mental Health Disorders,,no exact match by name
 supraventricular_tachycardia,Supraventricular Tachycardia,Diseases of the Circulatory System,,no exact match by name
-syndrome_of_inappropriate_antidiuretic_hormone,Syndrome of Inappropriate AntiDiuretic Hormone,Diseases of the Endocrine System,MONDO:0006802,exact synonym in MONDO: inappropriate ADH syndrome
-systemic_sclerosis,Systemic sclerosis,Musculoskeletal conditions,MONDO:0005100,exact label in MONDO: systemic sclerosis
+syndrome_of_inappropriate_antidiuretic_hormone,Syndrome of Inappropriate AntiDiuretic Hormone,Diseases of the Endocrine System,MONDO_0006802,exact synonym in MONDO: inappropriate ADH syndrome
+systemic_sclerosis,Systemic sclerosis,Musculoskeletal conditions,MONDO_0005100,exact label in MONDO: systemic sclerosis
 tennis_elbow,Tennis elbow,,,no exact match by name
-testicular_cancer,Testicular cancer,Cancers,MONDO:0005447,exact label in MONDO: testicular cancer
-thalassaemia,Thalassaemia,Haematological/Immunological conditions,MONDO:0000984,exact label in MONDO: thalassemia
+testicular_cancer,Testicular cancer,Cancers,MONDO_0005447,exact label in MONDO: testicular cancer
+thalassaemia,Thalassaemia,Haematological/Immunological conditions,MONDO_0000984,exact label in MONDO: thalassemia
 thalassaemia_trait,Thalassaemia Trait,Haematological/Immunological conditions,,no exact match by name
-thickened_heart_muscle,Thickened heart muscle,Diseases of the Circulatory System,MONDO:0005045,exact label in MONDO: hypertrophic cardiomyopathy
-thrombophilia,Thrombophilia,Haematological/Immunological conditions,MONDO:0002305,exact label in MONDO: thrombophilia
-thyroid_cancer,Thyroid cancer,Cancers,MONDO:0002108,exact label in MONDO: thyroid cancer
-tinnitus,Tinnitus,Diseases of the Ear,MONDO:0700322,exact label in MONDO: tinnitus
+thickened_heart_muscle,Thickened heart muscle,Diseases of the Circulatory System,MONDO_0005045,exact label in MONDO: hypertrophic cardiomyopathy
+thrombophilia,Thrombophilia,Haematological/Immunological conditions,MONDO_0002305,exact label in MONDO: thrombophilia
+thyroid_cancer,Thyroid cancer,Cancers,MONDO_0002108,exact label in MONDO: thyroid cancer
+tinnitus,Tinnitus,Diseases of the Ear,MONDO_0700322,exact label in MONDO: tinnitus
 trifascicular_block,Trifascicular Block,Diseases of the Circulatory System,,no exact match by name
-trigeminal_neuralgia,Trigeminal neuralgia,Neurological conditions,MONDO:0008599,exact label in MONDO: trigeminal neuralgia
+trigeminal_neuralgia,Trigeminal neuralgia,Neurological conditions,MONDO_0008599,exact label in MONDO: trigeminal neuralgia
 trigger_finger,Trigger finger,,EFO_0010822,the module's own trait id
-tuberculosis,Tuberculosis,Infectious Diseases,MONDO:0018076,exact label in MONDO: tuberculosis
+tuberculosis,Tuberculosis,Infectious Diseases,MONDO_0018076,exact label in MONDO: tuberculosis
 tubulo_interstitial_nephropathy,Tubulo-interstitial Nephropathy,Diseases of the Genitourinary system,,no exact match by name
-type_1_diabetes,Type 1 diabetes,Diseases of the Endocrine System,MONDO:0005147,exact synonym in MONDO: type 1 diabetes mellitus
+type_1_diabetes,Type 1 diabetes,Diseases of the Endocrine System,MONDO_0005147,exact synonym in MONDO: type 1 diabetes mellitus
 type_2_diabetes,Type 2 diabetes,Diseases of the Endocrine System,MONDO_0005148,the module's own trait id
-ulcerative_colitis,Ulcerative colitis,Diseases of the Digestive System,MONDO:0005101,exact label in MONDO: ulcerative colitis
+ulcerative_colitis,Ulcerative colitis,Diseases of the Digestive System,MONDO_0005101,exact label in MONDO: ulcerative colitis
 underactive_thyroid_autoimmune,Underactive thyroid (autoimmune),Diseases of the Endocrine System,,no exact match by name
-undescended_testis,Undescended Testis,Diseases of the Genitourinary system,MONDO:0009047,exact synonym in MONDO: cryptorchidism
-unstable_angina,Unstable Angina,Diseases of the Circulatory System,MONDO:0006805,exact synonym in MONDO: intermediate coronary syndrome
+undescended_testis,Undescended Testis,Diseases of the Genitourinary system,MONDO_0009047,exact synonym in MONDO: cryptorchidism
+unstable_angina,Unstable Angina,Diseases of the Circulatory System,MONDO_0006805,exact synonym in MONDO: intermediate coronary syndrome
 urinary_incontinence,Urinary Incontinence,Diseases of the Genitourinary system,,no exact match by name
-urinary_tract_infection,Urinary Tract Infection,Infectious Diseases,MONDO:0100338,exact label in MONDO: urinary tract infection
-uterine_fibroids,Uterine fibroids,Benign Neoplasm/CIN,MONDO:0007886,exact synonym in MONDO: uterine corpus leiomyoma
-varicose_veins,Varicose veins,,HP:0002619,exact label in MONDO: Varicose veins
-ventricular_tachycardia,Ventricular Tachycardia,Diseases of the Circulatory System,MONDO:0005477,exact label in MONDO: ventricular tachycardia
+urinary_tract_infection,Urinary Tract Infection,Infectious Diseases,MONDO_0100338,exact label in MONDO: urinary tract infection
+uterine_fibroids,Uterine fibroids,Benign Neoplasm/CIN,MONDO_0007886,exact synonym in MONDO: uterine corpus leiomyoma
+varicose_veins,Varicose veins,,HP_0002619,exact label in MONDO: Varicose veins
+ventricular_tachycardia,Ventricular Tachycardia,Diseases of the Circulatory System,MONDO_0005477,exact label in MONDO: ventricular tachycardia
 vertigo,Vertigo,,HP_0002321,the module's own trait id
-viral_infection,Viral Infection,Infectious Diseases,MONDO:0005108,exact synonym in MONDO: viral infectious disease
+viral_infection,Viral Infection,Infectious Diseases,MONDO_0005108,exact synonym in MONDO: viral infectious disease
 vitamin_b12_deficiency_anaemia,Vitamin B12 deficiency anaemia,Haematological/Immunological conditions,,no exact match by name
-vitiligo,Vitiligo,Skin conditions,MONDO:0008661,exact label in MONDO: vitiligo
-volvulus,Volvulus,Diseases of the Digestive System,MONDO:0004570,exact synonym in MONDO: intestinal volvulus
+vitiligo,Vitiligo,Skin conditions,MONDO_0008661,exact label in MONDO: vitiligo
+volvulus,Volvulus,Diseases of the Digestive System,MONDO_0004570,exact synonym in MONDO: intestinal volvulus
 weak_grip_in_later_life,Weak grip in later life,,HP_0033466,the module's own trait id
-womb_cancer,Womb cancer,Cancers,MONDO:0002715,exact label in MONDO: uterine cancer
+womb_cancer,Womb cancer,Cancers,MONDO_0002715,exact label in MONDO: uterine cancer
