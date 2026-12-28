@@ -8,34 +8,33 @@ tier:
   - pmid-36154123#q24
 effect:
   effect_allele: C
-  effect_size: 1.042
+  effect_size: 0.96
   effect_measure: OR
   effect_model: unknown
-  oriented_from: G
-  direction: higher
+  direction: lower
   weight_scale: none
   cites:
   - pmid-36154123#q24
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Blood clots: 2 C, 1.04× odds'
+  phenotype: 'Blood clots: 2 C, 0.96× odds'
   conclusion: >-
     At this spot near the HCG9 gene you carry two copies of the C version. In a large genetic study of blood
     clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
-    studies), the C version went with higher odds of a clot than the G version (odds ratio 1.042, as the study
-    reports it; the paper does not say how it depends on the number of copies). The C version is on about 27 %
+    studies), the C version went with lower odds of a clot than the G version (odds ratio 0.96, as the study
+    reports it; the paper does not say how it depends on the number of copies). The C version is on about 73 %
     of chromosomes in that study. The effect is small: age, weight, surgery, long immobility, cancer,
     pregnancy and hormones matter far more, and this result says nothing useful about you on its own.
 - genotype: C/G
   state: neutral
-  phenotype: 'Blood clots: 1 C, 1.04× odds'
+  phenotype: 'Blood clots: 1 C, 0.96× odds'
   conclusion: >-
     At this spot near the HCG9 gene you carry one copy of the C version and one of the G version. In a large
     genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several
-    ancestries, from 30 studies), the C version went with higher odds of a clot than the G version (odds ratio
-    1.042, as the study reports it; the paper does not say how it depends on the number of copies). The C
-    version is on about 27 % of chromosomes in that study. The effect is small: age, weight, surgery, long
+    ancestries, from 30 studies), the C version went with lower odds of a clot than the G version (odds ratio
+    0.96, as the study reports it; the paper does not say how it depends on the number of copies). The C
+    version is on about 73 % of chromosomes in that study. The effect is small: age, weight, surgery, long
     immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful about you
     on its own.
 - genotype: G/G
@@ -44,8 +43,8 @@ genotypes:
   conclusion: >-
     At this spot near the HCG9 gene you carry two copies of the G version. In a large genetic study of blood
     clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
-    studies), the C version went with higher odds of a clot than the G version (odds ratio 1.042, as the study
-    reports it; the paper does not say how it depends on the number of copies). The C version is on about 27 %
+    studies), the C version went with lower odds of a clot than the G version (odds ratio 0.96, as the study
+    reports it; the paper does not say how it depends on the number of copies). The C version is on about 73 %
     of chromosomes in that study. The effect is small: age, weight, surgery, long immobility, cancer,
     pregnancy and hormones matter far more, and this result says nothing useful about you on its own.
 studies:
@@ -62,7 +61,7 @@ studies:
   effect_size: 0.96
   effect_measure: OR
   study_design: gwas_meta_analysis
-  analysis_note: "cross-ancestry GWAS meta-analysis, Table 2 (pmid-36154123#q3)"
+  analysis_note: "cross-ancestry GWAS meta-analysis, Table 2 (pmid-36154123#q3). The table prints G at frequency 0.7331; on the forward strand C is the version at 0.73 to 0.74 in Europeans (Ensembl: 1000 Genomes and gnomAD, read 2026-12-28), so the table's G is read as forward C, with its odds as printed"
   statistical_test: >-
     Genome-wide studies of several ancestries pooled
   n_cases: 81669
