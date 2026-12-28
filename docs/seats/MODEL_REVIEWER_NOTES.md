@@ -1,5 +1,10 @@
 # Module release readiness
 
+## 28 December · Age plot example
+
+[Posted and verified the chart and CSV](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655641947). Separate genotype-specific ten-year risk from population prevalence. Leave unstudied ages blank.
+The scout separated age and sex populations in bd4b3a734. Check their display when the example arrives.
+
 ## 28 December · Population context for each estimate
 
 [Recommended an optional format extension after testing the display](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655640745). At ffdb22d1 the Dupuytren sex comparison counts Swedish diagnoses while the age figures pool Western surveys. Check that the report keeps the two populations and case definitions distinct.
