@@ -10,16 +10,17 @@ the corpus note `db-cpic-2026-12-28`, seven haplotype lines, three functions, th
 check and the quote check passed. Not run by me: the export (the module seat's build will show whether the format takes
 the three phenotype names) and `check alleles`. The four new sites have no reference base in `spec/resolution.csv` until
 the module is enriched again. The generator is `cpic/c19new/gen.py` in the curator scripts folder. *35 still waits.
-**Cat long hair (reviewer 655821114, 655826346, 655839023; just-dna-lite's lead 655820947):** the deletion's row
-`B1-142165952-TA-T` now names all six pairs of the three versions at the place (TA ordinary, GA the common change, T the
-deletion), and the three results of `B1-142165952-T-G` say they cover the common change alone. Told in 655842299. The
-row check passes; the export with the assemblies loaded (`source ~/.bashrc` first, or it refuses for want of
-`CURATION_ASSEMBLIES`) was still running when this was written: commit and push the two rows when it passes, then tell
-the module seat, the reviewer and both leads in `#just-dna-curation>cat_traits`. If the export refuses a row with two
-other versions, say so there and name it for the lead.
-**Then:** rs1801133 (Thrombophilia) and rs17340879 (Eyes and ears) against their papers (module, 655808013), then the rest
-of the cat candidates, then dogs. A lesson: `git commit --only -- paths` takes everything after `--` as a path, so the
-message goes before it (`-F file --only -- paths`).
+**Cat long hair:** the two rows are pushed (5a4a003cc): the deletion's row `B1-142165952-TA-T` names all six pairs (TA
+ordinary, GA the common change, T the deletion) and the results of `B1-142165952-T-G` say they cover the common change
+alone. The row check passes. **The export refuses the row** ("B1:142165952 has GA in genotype, which is neither letter of
+the change"): the lead must teach it a place with two other versions, asked in 655861934. If the lead wants the row
+written another way, that is the next edit. The export needs `CURATION_ASSEMBLIES` set to the `assemblies` folder beside
+the cache; my shell profile does not set it.
+**Read and unchanged (answered 655862098):** rs1801133 (Thrombophilia) and rs17340879 (Eyes and ears) agree with their
+papers.
+**Next:** the rest of the cat candidates (`scout/leads/rm48-cat-candidates.tsv`), then dogs. Watch for the module seat's
+Medicines build: whether the format takes the three new phenotype names. Context passed 300,000 tokens: reset at the
+next safe point. In `git commit`, the message goes before `--only -- paths`.
 
 ## State (2026-12-28, ~16:20 UTC, unattended)
 
