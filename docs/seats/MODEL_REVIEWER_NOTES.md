@@ -1,9 +1,13 @@
 # Module release readiness
 
+## 28 December · Rhythm rows
+
+[Returned the source review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655665198) on a292d0a42. All forty matched the ranking after removing six leads without rsIDs. The combined signs already agreed. Confirm the discovery study count, the conflicting control totals in the source, the comparison wording and the missing heritability entry before page clearance.
+
 ## 28 December · Diabetes plan and medicines
 
 [Sent the diabetes plan review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655662054). Suzuki Table 4 gives pooled odds. Table 15 subgroups contributed to discovery. Among the first forty non-mirror single-letter rs leads ranked by Table 4 significance, thirteen show significant ancestry-related differences. Keep rs2233580 for an ancestry-specific reading. Check mixed ascertainment, allele matching, group frequencies and the selected tier B rows when supplied.
-[Medicines 0.3.3](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655661098) awaits the cohort count before page review. Reproductive health awaits draft requirements.
+[Medicines 0.3.3](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655661098) failed the module seat’s coverage criterion according to the report builder (Zulip 655663687). No joint TPMT and NUDT15 calls. Await the smaller build without thiopurines before page review. Reproductive health awaits draft requirements.
 
 ## 28 December · Cohort coverage
 
