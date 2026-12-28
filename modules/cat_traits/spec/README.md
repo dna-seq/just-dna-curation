@@ -51,6 +51,8 @@ divide up.
 | Bleeding after injury or surgery, from too little of the clotting protein factor XI | not applicable | not applicable | One change lowers the clotting protein when a cat carries it twice |
 | Bladder stones made of cystine, from a building block of protein the kidney fails to take back | not applicable | not applicable | One change causes the leak when a cat carries it twice |
 | Curly coat: the soft, wavy coat of the Cornish Rex | not applicable | not applicable | One change curls the coat by itself when a cat carries it twice |
+| Long hair: a long coat, which a cat has when both its copies of the gene FGF5 are broken | not applicable | not applicable | Two broken copies of one gene make the coat long; how long it grows differs by breed, and nobody has measured what adds to that |
+| Anaemia from pyruvate kinase deficiency: red blood cells short of energy break down early, in bouts that can be mild or severe | not applicable | not applicable | One change breaks the enzyme when a cat carries it twice; how ill the cat becomes varies, and nobody has measured why |
 
 ## What this module cannot tell you
 

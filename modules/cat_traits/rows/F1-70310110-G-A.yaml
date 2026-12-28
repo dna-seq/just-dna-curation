@@ -1,0 +1,107 @@
+gene: PKLR
+group: pk_anaemia_lead
+trait: pk_anaemia
+verdict: added
+verdict_reason: >-
+  The change in intron 5 of PKLR that breaks the red-cell form of pyruvate kinase, c.693+304G>A, published by Grahn 2012
+  (pmid-23110753#q8): in carrier cats the gene's RNA comes out 13 letters short beside the normal form, which shifts the
+  frame and stops the protein early (pmid-23110753#q1, #q2, #q4). Tier S: two sets of cats with the genotype counts given
+  and their blood examined. In 60 Australian Abyssinians and Somalis, the three cats with two copies had lower red-cell
+  counts and more young red cells than cats with one copy or none, and carriers did not differ from cats with none
+  (pmid-19178476#q1, #q3, #q4). In Europe, 37 of 502 tested cats carried two copies, and of the 25 followed most had
+  anaemia or raised young-cell counts (pmid-18077199#q1, #q4). Not tier F: Grahn shows the broken RNA but genotypes no
+  sick cats itself, and its link to the disease rests on the testing laboratory's earlier unpublished work
+  (pmid-23110753#q3). Both counted studies used the Pennsylvania laboratory's test, named by the 13-letter loss
+  (pmid-19178476#q6, #q7; pmid-18077199#q2); the row ties it to c.693+304G>A because Grahn names the Australian study's
+  frequencies as this change's (pmid-23110753#q5), and they are the figures that study gives (pmid-19178476#q8). Not tier
+  D: cats with two copies and no signs are expected from a disease that comes in bouts and varies a great deal; 11 of
+  the 25 European cats showed their owners nothing over years (pmid-18077199#q3), and Grahn says so (pmid-23110753#q7).
+  The 2022 survey's interviews of two-copy Maine Coon and Bengal owners found milder episodes, unconfirmed by a blood
+  count (pmid-35709088#q16, #q17, #q18); illness outside the Abyssinian and Somali is not documented, so the row is
+  breed-limited and says so in its words. Recessive: carriers keep about half the enzyme and their blood counts are
+  normal (pmid-23110753#q10; pmid-19178476#q4). The position: the 2022 survey places it at F1:70310110 G to A on FelCat9
+  (pmid-35709088#q15, #q19), and the curator counted it on the assembly's annotation: on XM_023247386.1, forward strand,
+  exon 6 begins at F1:70310163, so c.707-53 is F1:70310110, and 304 letters after exon 5's last letter (F1:70309806)
+  is the same place; the assembly reads G there.
+tier:
+  value: S
+  cites:
+  - pmid-19178476#q3
+  - pmid-18077199#q4
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-35709088#q18
+- token: 'counted_elsewhere'
+  cites:
+  - pmid-19178476#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-35709088#q15
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Pyruvate kinase anaemia: two copies'
+  conclusion: >-
+    Your cat carries two copies of the A version in the gene PKLR. This change breaks pyruvate kinase, an enzyme red
+    blood cells need for energy, so the cells break down early and the cat can become anaemic. How ill a cat gets
+    varies a great deal. In Abyssinian and Somali cats with two copies, most had signs in their blood, such as anaemia
+    or many young red cells. In one study 11 of 25 such cats showed their owners no signs over several years, and 6 of
+    the 25 died of it or were put down. In other breeds, such as Maine Coons and Bengals, illness from this change has
+    not been confirmed by a vet; the episodes owners described were milder. Tell your vet: a blood count can show the
+    anaemia, and tiredness, poor appetite, weight loss or yellow gums are reasons to have one.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Pyruvate kinase anaemia: one copy'
+  conclusion: >-
+    Your cat carries one copy of the A version in the gene PKLR. Cats with one copy keep about half the enzyme, and
+    their blood counts were normal in the studies, so one copy is a carrier. A cat with one copy passes it to about
+    half of its kittens, and two carriers can have kittens with two copies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Pyruvate kinase anaemia: no copies'
+  conclusion: >-
+    Your cat carries two copies of the G version in the gene PKLR, the ordinary pair, and none of this change. Anaemia
+    has many other causes, so a tired or pale cat still needs a vet.
+studies:
+- note: pmid-19178476
+  quote: q3
+  role: anchor
+  trait: pk_anaemia
+  population: >-
+    60 Abyssinian and Somali cats in Australia, each tested for the change and given a blood count
+  study_design: cohort
+  statistical_test: >-
+    Comparing the blood counts of cats with two copies, one copy and none
+  curator: claude-opus-5-5
+- note: pmid-18077199
+  quote: q4
+  role: other
+  trait: pk_anaemia
+  population: >-
+    25 Abyssinian and Somali cats with two copies, of 502 tested in Europe, followed for a median of four years
+  study_design: case series
+  statistical_test: >-
+    Following the illness and blood results of cats with two copies
+  curator: claude-opus-5-5
+- note: pmid-23110753
+  quote: q1
+  role: other
+  trait: pk_anaemia
+  population: >-
+    Carrier cats for the gene's RNA, and 14,179 cats of 38 breeds tested by two laboratories in the USA and the UK
+  study_design: survey
+  statistical_test: >-
+    Reading the gene's RNA in carrier cats, then testing cats of many breeds for the change
+  curator: claude-opus-5-5
+- note: pmid-35709088
+  quote: q15
+  role: other
+  trait: pk_anaemia
+  population: >-
+    11,036 cats tested by a commercial laboratory, of many breeds and countries
+  study_design: survey
+  statistical_test: >-
+    Testing each cat for the change at the place the table gives on the cat genome, and asking the owners of some cats
+    with two copies about illness
+  curator: claude-opus-5-5

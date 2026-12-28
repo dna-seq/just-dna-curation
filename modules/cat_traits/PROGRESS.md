@@ -14,7 +14,8 @@ The curator's order of work for this module, and why that order.
   - F11 bleeding from low factor XI in Maine Coons, tier F (the 2022 paper's family and protein test);
   - LPAR6 Cornish Rex curl, tier A, the visible contrast.
   - SLC7A9 cystine bladder stones (V294E), tier A (Mizukami 2016: three affected cats with two copies, none of 150
-    healthy cats), added the same night; its two single-cat changes, D236N and T392M, are placed and not yet written.
+    healthy cats), added the same night; its two single-cat changes, D236N and T392M, written 2026-12-28 at tier A, one
+    cat each, which their conclusions say; both codons confirmed on XM_003997953.4.
 - **Long hair, FGF5, four rows written 2026-12-28** from Kehler 2007's full text (the PMC author manuscript, through the
   headless browser): Mutations 2, 3 and 4 tier S, Mutation 1 (Ragdolls only) tier A. All four places confirmed by
   translating FGF5 on Felis_catus_9.0 (NM_001114546.1). The survey's S2 place for Mutation 3 is in the intron; the row
@@ -22,9 +23,18 @@ The curator's order of work for this module, and why that order.
   with Mutation 3 on one copy and Mutation 4 on the other has two alternative versions at one place, which the Mutation 3
   row's pair does not name, so it may read unknown there; the Mutation 4 row reads it as one copy. The README needs a
   heritability line for the new section (the module seat's).
+- **Anaemia from pyruvate kinase deficiency, PKLR, one row written 2026-12-28, tier S.** The change (c.693+304G>A, the
+  survey's c.707-53, F1:70310110) is Grahn 2012's, which shows the broken RNA in carriers but genotypes no sick cats; the
+  counted cats are Barrs 2009 (60 Australian Abyssinians and Somalis, blood counts by genotype) and Kohn 2008 (25
+  European cats with two copies followed). Both used the Pennsylvania laboratory's test, named by the 13-letter loss; the
+  tie to the intronic letter is Grahn's naming of the Australian frequencies. Dose read carefully: two copies is the risk,
+  illness varies a great deal (11 of 25 showed nothing), and outside the Abyssinian and Somali no vet has confirmed it, so
+  the row is breed-limited and the conclusion says so. The place was counted on XM_023247386.1 from both ends of the intron.
+- **SLC3A1 R448W, one row written 2026-12-28, tier A** (Mizukami 2015: one kitten with two copies, no other cat tested
+  carrying it; the same change causes cystinuria in people). No survey line; the place comes from codon 448 on
+  XM_003983937.5 (the other transcript numbers differently).
 - **Order of work from 2026-12-28 (Anton through the lead, 655721183):** cats and dogs up to a build on real animals,
-  one module at a time. **Next cat round:** PKLR anaemia (an intronic change; many healthy two-copy cats in the 2022 survey, so dose needs a
-  careful reading), SLC3A1's cystine change, then the rest of `scout/leads/rm48-cat-candidates.tsv`,
+  one module at a time. **Next cat round:** the rest of `scout/leads/rm48-cat-candidates.tsv`,
   illness first. Deferred on the reviewer's advice: the places with disputed coordinates.
 - **Dogs after this round** (the scout, 655723604): `scout/leads/rm48-dog-candidates.tsv`, 416 ready; start with the 84
   where the large survey found a dog with two copies (SOD1, PRCD, SLC2A9, DNM1, ABCB1 first). A row resting on OMIA

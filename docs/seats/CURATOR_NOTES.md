@@ -2,6 +2,16 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, ~15:30 UTC, unattended)
+
+**Cat round: PKLR anaemia (tier S), and SLC7A9 D236N, T392M and SLC3A1 R448W (tier A, one cat each) written; the rest of the cat candidates, then dogs.** PKLR
+rests on Grahn 2012 (broken RNA), Barrs 2009 and Kohn 2008 (counted, examined cats); Kohn's full text came through the
+browser and sits in the cache with its abstract kept beside it. The README heritability table gained the long-hair and
+anaemia lines (the module seat's file, named in the commit; the reader bullets for both sections are still the module
+seat's). Blood clots: the reviewer could not reach Ghouse 2023 either, so it is Anton's move on the desk,
+https://github.com/longevity-genie/desk/issues/284, copied to human decisions; the 90 rows stay off the chart. The lead
+confirmed the per-copy rule and put Chromium 1260 in the shared folder.
+
 ## State (2026-12-28, ~11:00 UTC by `date -u`, unattended)
 
 **Cat long hair pushed (31ecd99b6): four FGF5 rows, told module, lead and reviewer (655747929).** Cat 0.1.0 was built
