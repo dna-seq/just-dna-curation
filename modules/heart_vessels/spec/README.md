@@ -55,7 +55,7 @@ that exact measure: it never means that no DNA spots were found.
 |---|---|---|---|
 | Blood pressure: the upper number | 44 to 57 % (daytime readings worn on the arm, in 535 twins and 257 of their siblings) | 17.4 % (10,210 Dutch adults) | Moderate: about half of the differences between people in this number come from genes |
 | Blood pressure: the lower number | 46 to 63 % (the same twins and siblings) | 18.8 % (the same adults) | Moderate to high |
-| Atrial fibrillation: an irregular, often fast heartbeat that raises the chance of a stroke | 62 % (between 55 and 68 %, in 1,137 pairs of Danish twins where at least one had it) | 22.1 % (between 15.6 and 28.5 %, in unrelated UK Biobank participants of European ancestry) | High: well over half of the differences between people in who gets it come from genes, and common spots see about a third of that |
+| Atrial fibrillation: an irregular, often fast heartbeat that raises the chance of a stroke | 62 % (between 55 and 68 %, in 1,137 pairs of Danish twins in which one or both had it) | 22.1 % (between 15.6 and 28.5 %, in unrelated UK Biobank participants of European ancestry) | High: well over half of the differences between people in who gets it come from genes, and common spots see about a third of that |
 | Blood pressure: the gap between the two numbers | 50 to 64 % (534 pairs of twins about fifteen years old; the study's summary says only that the figure lies between these two) | 16.1 % (the same adults) | Moderate to high, in young people |
 
 The first column is about everything inherited, the second about all common spots together. Neither is the share that the 113 spots of
