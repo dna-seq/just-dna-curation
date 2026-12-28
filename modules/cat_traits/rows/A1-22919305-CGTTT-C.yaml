@@ -1,0 +1,59 @@
+gene: LPAR6
+group: curly_coat_lead
+trait: curly_coat
+verdict: added
+verdict_reason: >-
+  The 4-letter deletion in LPAR6 that gives the Cornish Rex its curly coat, found by Gandolfi 2013 (pmid-23826204#q4).
+  The pilot's one visible trait, kept as a contrast a reader can check against the cat. Tier A: all 39 unrelated
+  Cornish Rex carried two copies and none of 51 cats of other breeds carried it (pmid-23826204#q1, #q3). Not tier S:
+  the German Rex cats that also carry it, two curly with two copies and two straight-haired with one
+  (pmid-23826204#q2), come from a breed bred from the Cornish Rex (pmid-23826204#q5), so they are not an independent
+  set. Not tier F: the paper saw the shortened message made in hair roots, not what it does. Recessive with complete
+  penetrance (pmid-23826204#q6). The position: the 2022 survey's S2 Table gives the deleted letters at A1:22919306 to
+  22919309 on FelCat9 (pmid-35709088#q6); a caller writes the deletion from the letter before, A1:22919305 CGTTT to
+  C. The other curly breeds tested did not carry it (pmid-23826204#q3). State is neutral throughout: a coat is neither
+  good nor bad for the cat.
+tier:
+  value: A
+  cites:
+  - pmid-23826204#q1
+  - pmid-23826204#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-23826204#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-35709088#q6
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Curly coat: two copies'
+  conclusion: >-
+    Your cat carries two copies of a deletion in the gene LPAR6, the change that gives the Cornish Rex its soft, curly
+    coat. Two copies are needed for the curl: every one of 39 Cornish Rex tested carried two, and in German Rex the
+    curly cats carried two and the straight-haired ones one. If your cat has a curly coat, this is likely why.
+- genotype: C/CGTTT
+  state: neutral
+  phenotype: 'Curly coat: one copy'
+  conclusion: >-
+    Your cat carries one copy of the deletion in the gene LPAR6 that curls the Cornish Rex coat. One copy does not curl
+    the coat: in German Rex, cats with one copy had straight hair. A cat with one copy passes it to about half of its
+    kittens.
+- genotype: CGTTT/CGTTT
+  state: neutral
+  phenotype: 'Curly coat: no copies'
+  conclusion: >-
+    Your cat carries none of the deletion in the gene LPAR6 that curls the Cornish Rex coat. If your cat has a curly
+    coat all the same, another change is the cause: cats of the other curly breeds tested did not carry this one.
+studies:
+- note: pmid-23826204
+  quote: q1
+  role: anchor
+  trait: curly_coat
+  population: >-
+    39 unrelated Cornish Rex and 51 cats of other curly, hairless and ordinary breeds, with 4 German Rex
+  study_design: segregation
+  statistical_test: >-
+    Searching the genome for a region all Cornish Rex share, then reading the genes in it and counting carriers
+  curator: claude-opus-5-5
