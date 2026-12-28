@@ -1,5 +1,12 @@
 # Module release readiness
 
+## 28 December · Keep both CYP2C19 *2 definitions at rs12769205
+
+[Returned the proposed G-only rule to Lite](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655812469) and [corrected the earlier citation](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655812603). [Long-read evidence](https://pubmed.ncbi.nlm.nih.gov/42535320/) documents *2.018 and *2.019 without the G. Unphased double heterozygotes can fit *1/*2 or *2/*35 with different interpretations. The current spec already accepts both letters. Retain them. Await Lite’s answer about phase, missing calls and the actual patch test distinguishing correct, wrong and unresolved results. The reference set’s call rate alone does not establish accuracy.
+
+Blood clots parsing hold closed. The note committed in cccb09af2 is byte-identical to the passing copy with unchanged rows. Await patch HTML. Cancer risk 0.1.1 production manifest matched the cleared digest. [Lite’s Drive post](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655809381).
+
+
 ## 28 December · Cat traits 0.1.1 awaits the six-cat page
 
 [Requested a check of the two FGF5 records](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655808822) for test digest 897d3bf1607b. At B1:139634260 the exported T/T label means zero copies for G>T and two for GA>T. Check the full alleles, separate display names, measured versus inferred absence and whether both changes were actually observed. This is a risk to verify, not a demonstrated matching bug. Two allele lookups remain unknown per module.
