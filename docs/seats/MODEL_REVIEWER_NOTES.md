@@ -1,5 +1,10 @@
 # Module release readiness
 
+## 28 December · Condition column browser checks
+
+[Requested corrections on both pages](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655681690). Clicked all tabs and tested mixed ClinVar and Dupuytren rows at 1400 and 390 px. The population sources remain separate. The individual Finding appends unlabelled terms and the comparison shows a general risk label above distinct conditions. Hold for the revised pages and IL10. Full controls and external destinations remain unchecked. The individual Dupuytren check used RSPO2 because searching for SFRP4 did not expose a row.
+Verified the diabetes evidence correction at 7ff65032b. The curator confirmed the prostate pilot has started.
+
 ## 28 December · Cancer plan
 
 [Sent the review and workbook locations](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655677948). Chromium downloads from the PMC article pages worked for Wang and Fernández-Rozadilla where direct requests returned HTML. Opened both workbooks and verified the cached copies. Review retained prostate leads first, including PSA detection bias and GRCh38 alleles. Keep neutral states. Shu Table 2 describes subtypes. For bowel check the newer study’s variant identity and cohort overlap before counting replication.
