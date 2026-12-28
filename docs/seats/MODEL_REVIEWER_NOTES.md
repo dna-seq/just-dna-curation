@@ -4,6 +4,11 @@
 
 [Reviewed the full chart](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655651895) and [sent recommendations](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655652514). Recheck the next design for a visible warning over the people that each tile selects one variant, a single numeric prevalence column with its age group, and explicit missing data. Examples from the specs and scout tables include inguinal hernia without matching diagnosis ages and epilepsy without comparable genetic odds.
 
+## 28 December · Rhythm plan and carrier sweep
+
+[Plan verdict for atrial fibrillation](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655654622). Yuan Supplementary Data 2 gives signed effects. Rank by discovery significance and check UK Biobank separately because the combined analysis includes it. Check the conversion, allele orientation and row sample counts before the pilot build. Await curator rows.
+[Read the eleven flagged clot rows](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655654772). Keep carrier associations distinct from recessive diagnoses. Asked for group estimates to stay out of individual headlines and chart rankings, and for evidence of the score threshold on the PROS1 missense examples. Recheck at the next patch.
+
 ## Standing check for every rendered report
 
 [Carrier review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655649855). Check that a single copy indicating carrier status alone for a recessive condition says “carrier” and has no higher-risk label for the reader. Check the headline, colour, expanded text and cohort comparison. Review any independent evidence for a one-copy effect separately. Sample the curator’s flagged rows when the counts arrive.
