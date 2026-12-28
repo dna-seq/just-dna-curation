@@ -15,10 +15,17 @@ The curator's order of work for this module, and why that order.
   - LPAR6 Cornish Rex curl, tier A, the visible contrast.
   - SLC7A9 cystine bladder stones (V294E), tier A (Mizukami 2016: three affected cats with two copies, none of 150
     healthy cats), added the same night; its two single-cat changes, D236N and T392M, are placed and not yet written.
+- **Long hair, FGF5, four rows written 2026-12-28** from Kehler 2007's full text (the PMC author manuscript, through the
+  headless browser): Mutations 2, 3 and 4 tier S, Mutation 1 (Ragdolls only) tier A. All four places confirmed by
+  translating FGF5 on Felis_catus_9.0 (NM_001114546.1). The survey's S2 place for Mutation 3 is in the intron; the row
+  takes c.474 from the codon. Mutation 3 must come out on Fca126 as `GA>T` (the lead's export check). Known limit: a cat
+  with Mutation 3 on one copy and Mutation 4 on the other has two alternative versions at one place, which the Mutation 3
+  row's pair does not name, so it may read unknown there; the Mutation 4 row reads it as one copy. The README needs a
+  heritability line for the new section (the module seat's).
 - **Order of work from 2026-12-28 (Anton through the lead, 655721183):** cats and dogs up to a build on real animals,
-  one module at a time. **Next cat round:** FGF5 long hair (the lead's export check waits on it), PKLR anaemia (an intronic change; many healthy two-copy cats in the 2022 survey, so dose needs a
+  one module at a time. **Next cat round:** PKLR anaemia (an intronic change; many healthy two-copy cats in the 2022 survey, so dose needs a
   careful reading), SLC3A1's cystine change, then the rest of `scout/leads/rm48-cat-candidates.tsv`,
-  illness first. Deferred on the reviewer's advice: FGF5 and the places with disputed coordinates.
+  illness first. Deferred on the reviewer's advice: the places with disputed coordinates.
 - **Dogs after this round** (the scout, 655723604): `scout/leads/rm48-dog-candidates.tsv`, 416 ready; start with the 84
   where the large survey found a dog with two copies (SOD1, PRCD, SLC2A9, DNM1, ABCB1 first). A row resting on OMIA
   alone needs its paper's abstract read first. The dog module's own PROGRESS.md takes this line when work starts.
