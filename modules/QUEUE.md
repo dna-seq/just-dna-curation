@@ -13,11 +13,11 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 5 | eyes_ears | curator | 0.3.11 in production, 642 spots (27 Dec) |
 | 6 | gut_liver_teeth | curator | 0.3.14 in production (27 Dec) |
 | 7 | bones_joints_pain | curator | 0.1.9 in production (27 Dec) |
-| 8 | heart_vessels | curator | 0.1.4 in production, its first public version (just-dna-seq, 26 Dec): blood pressure only; the other traits follow |
+| 8 | heart_vessels | curator | 0.1.6 in production (just-dna-seq, 28 Dec): blood pressure and atrial fibrillation; the other traits follow |
 | 9 | brain_ageing | curator | 0.1.4 in production (26 Dec) |
 | 10 | mood_mind_habits | curator | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 11 | immune_inflammation | curator | on hold on Anton's word (28 Dec: the chart's figures and the cat and dog reports come first); was ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
-| 12 | metabolism_kidneys | curator | 0.1.3 in production (just-dna-seq, 26 Dec): urate and kidney stones; the other traits follow |
+| 12 | metabolism_kidneys | curator | 0.1.5 in production (just-dna-seq, 28 Dec): urate, kidney stones and type 2 diabetes; the other traits follow |
 | 13 | cancer_risk | curator | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 14 | lipidmetabolism | | 3.0.14 in production; 3.0.15 on the test registry (26 Dec), waits for its page and review |
 | 15 | thrombophilia | | 3.0.12 in production (just-dna-seq, 27 Dec), cleared by the model-reviewer; 3.0.11 was a test build |

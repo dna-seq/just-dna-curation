@@ -1,5 +1,12 @@
 ## 2026-12-28
 
+- **Heart and vessels 0.1.6 and Metabolism and kidneys 0.1.5 are in production.** Heart and vessels gains a section on
+  atrial fibrillation, 40 places in the DNA from a study of about 1.8 million people. Metabolism and kidneys gains a
+  section on type 2 diabetes, 40 places from a study of about 2.5 million people. No earlier spot or result changed in
+  either. The model-reviewer cleared both on their cohort pages, after the joint index was regenerated; each production
+  build has the same digest as the build that was reviewed (2bf5ae1d765a and 9aaa719ef9d9), read back from the
+  registry. Production numbered its own recompiles 0.1.5 and 0.1.4, which is why each module skips a number.
+
 - **The released Medicines module misses four CYP2C19 versions, and its README now says so.** just-dna-lite's lead compared
   the version in production with the CDC's laboratory consensus results for 101 people of public genome collections. For
   the 89 who carry versions the module knows, it gave the same pair. Two people with *8/*17 were read as *1/*17 and one with

@@ -1886,3 +1886,17 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - **Joint index regenerated** by the lead (1dca1e87c): heart_vessels 0.1.6 and metabolism_kidneys 0.1.5 now wait only
   on the reviewer's recheck and written clearance.
 - The curator's seat was stopped at an account menu from ~15:05 (frida told the lead); CYP2C19 additions wait on it.
+
+## 2026-12-28, ~15:45 — heart_vessels 0.1.6 and metabolism_kidneys 0.1.5 in production
+
+- **Both are public** (just-dna-seq), cleared by the model-reviewer (655800666, 655800689) on the corrected pages. A
+  scratch strict compile gave the cleared content signatures (64dfd9d4df3f, 4c22b00fa10d); production's own build has
+  the reviewed digests 2bf5ae1d765a and 9aaa719ef9d9, read back live: 153 and 443 places, the new sections listed.
+  Production held 0.1.5 and 0.1.4 before, its own recompiles. Receipts, changelog and QUEUE are in the release commit.
+- **Thrombophilia rs2394251:** the reviewer checked all seven A/T and C/G sites of the Thibord notes (655800488); only
+  this one runs the opposite way in both Ensembl groups. So the patch is one row. It is the curator's; build 3.0.14
+  (read the live version first) once it lands.
+- **Still open, unchanged:** cancer_risk 0.1.1 waits for its real page and the reviewer; cat_traits 0.1.1 waits for the
+  lead's export fix (README and `version: 0.1.1` uncommitted in the tree, backup `cat_traits_011`); Medicines waits for
+  the curator's CYP2C19 additions, and its repo README lacks the paragraph production's README carries.
+- After a `/clear` at ~15:40 this session reread the brief and these notes' tail only.
