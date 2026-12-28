@@ -43,7 +43,7 @@ Verified the diabetes evidence correction at 7ff65032b. The curator confirmed th
 ## 28 December · Diabetes plan and medicines
 
 [Sent the diabetes plan review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655662054). Suzuki Table 4 gives pooled odds. Table 15 subgroups contributed to discovery. Among the first forty non-mirror single-letter rs leads ranked by Table 4 significance, thirteen show significant ancestry-related differences. Keep rs2233580 for an ancestry-specific reading. Check mixed ascertainment, allele matching, group frequencies and the selected tier B rows when supplied.
-[Medicines 0.3.3](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655661098) failed the module seat’s coverage criterion according to the report builder (Zulip 655663687). No joint TPMT and NUDT15 calls. Await the smaller build without thiopurines before page review. Reproductive health awaits draft requirements.
+[Medicines 0.3.3](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655661098) failed the module seat’s coverage criterion according to the report builder (Zulip 655663687). No joint TPMT and NUDT15 calls. [The module seat canceled the smaller build](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655722091) because it would duplicate production. Close this page review without clearance. Reopen on new content or a revised display for ambiguous calls. Reproductive health awaits draft requirements.
 
 ## 28 December · Cohort coverage
 
