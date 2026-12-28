@@ -95,12 +95,12 @@ Three things for whoever builds the next rung (RM47):
 
 ## Where it stands, 2026-12-27 16:20 CET by the machine's clock — start here (the sections below are older)
 
-**Written 2026-12-28 at 05:10 CET by the machine's clock, before a reset: read this block first.** It replaces the two
+**Written 2026-12-28 at 04:35 CET by the machine's clock, before a reset: read this block first.** It replaces the two
 blocks of the night of 27 Dec; what they held and is still open is here.
 
 - **The 0.15 libraries are on main** (9a189e2ec): pins at the 0.15 series, enricher from 0.15.1, plugin pin v0.48.67,
   the machine's marketplace clone refreshed and holding 0.48.67. Both registries served format 0.15.0 when read at
-  about 04:50 CET. **Waiting on the module seat** (asked in 655651693, opened with `wait:`): pull and `uv sync` in the
+  about 04:25 CET. **Waiting on the module seat** (asked in 655651693, opened with `wait:`): pull and `uv sync` in the
   shared clone (dry run first), its plugin reload, and reading which version its server reports. Check that it did.
 - **The whole suite on that state is array job 7057685** (`f015-7057685-*.out` in the suite's run folder, run from
   `.worktrees/lead-ins`, which must not change while it runs). Two earlier runs on 0.15 failed 14 and 12 tests, every
