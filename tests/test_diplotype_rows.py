@@ -483,6 +483,28 @@ def test_a_fill_that_matches_no_line_is_refused(tree: Path) -> None:
         export_module(tree, MODULE)
 
 
+def test_a_fill_of_a_gene_the_release_leaves_out_is_skipped_and_counted(tree: Path) -> None:
+    """Medicines 0.3.2: CYP2D6's medicines moved to the waiting list, the gene left the tables, and its ten checked
+    reference letters in the fills file then refused the whole export with "fills no line"."""
+    merged_tree(tree, ["clopidogrel"], rows_of_release_only=True)
+    m = tree / "modules" / MODULE
+    from just_dna_curation.export import ADDITIONS
+    shutil.rmtree(m / ADDITIONS, ignore_errors=True)
+    seed = [r for r in table((m / "seed" / "haplotypes.csv").read_text()) if not r["ref"]]
+    kept, left = [r for r in seed if r["gene"] == "CYP2C19"], [r for r in seed if r["gene"] != "CYP2C19"]
+    assert kept and left  # a fill of each kind, or the test proves nothing
+    fills_file(tree, [{**{k: r[k] for k in KEY}, "ref": "A"} for r in seed], [*KEY, "ref"])
+    out = export_module(tree, MODULE)
+    got = table(out.carried["haplotypes.csv"].decode())
+    assert {r["gene"] for r in got} == {"CYP2C19"}
+    assert sum(n for (g, _), n in out.gaps.items() if g.name == "PANEL_FILL") == len(kept)
+    assert sum(n for (g, _), n in out.gaps.items() if g.name == "FILL_NOT_RELEASED") == len(left)
+    # a fill of a gene the release keeps that meets no line is still a mistake
+    fills_file(tree, [{**{k: kept[0][k] for k in KEY}, "haplotype_name": "*404", "ref": "A"}], [*KEY, "ref"])
+    with pytest.raises(Refused, match="fills no line"):
+        export_module(tree, MODULE)
+
+
 def test_a_fill_naming_only_key_columns_fills_nothing_and_is_refused(tree: Path) -> None:
     seed = table((tree / "modules" / MODULE / "seed" / "haplotypes.csv").read_text())
     fills_file(tree, [{k: seed[0][k] for k in KEY}], KEY)

@@ -1,3 +1,10 @@
+## 2026-12-28
+
+- `curate export` skips a fill line of a gene the release leaves out, and counts it, instead of refusing the whole
+  export with "fills no line". Medicines 0.3.2 moved CYP2D6's ten medicines to the waiting list, the gene left the
+  tables, and its ten checked reference letters in `panel_additions/fills/haplotypes.csv` then stopped the export.
+  A fill of a released gene that meets no line is still refused.
+
 ## 2026-12-27
 
 - **A source that states no licence is treated as open source, on Anton's word** (the decisions file, its newest

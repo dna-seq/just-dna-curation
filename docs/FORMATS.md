@@ -264,7 +264,9 @@ are (haplotype_name, gene, site) for `haplotypes.csv`, (gene, allele) for `allel
 drug, clinical_context) for `diplotypes.csv`. **A cell the panel left empty** is filled from `modules/<name>/panel_additions/fills/<table>.csv`, which carries
 that table's key columns and the columns it fills. `curate export` writes those cells into the lines they name,
 **only where the panel wrote nothing**: a non-empty target is refused rather than overwritten, a fill matching no
-line is refused, and a file naming only key columns is refused as filling nothing. A pulled panel can state a value
+line is refused, and a file naming only key columns is refused as filling nothing. **A fill of a gene the release
+leaves out** (no drug of `release_drugs` uses it) is the exception to the second refusal: its line is not in the
+exported table, so the fill is skipped and counted, and stays in the file for the release that brings the gene back. A pulled panel can state a value
 somewhere our tools do not read — CYP2C9 writes each site's reference base as a reference-allele line and never into
 `haplotypes.csv`'s `ref` column — and this is where our copy of it lives, rather than typed onto a line the panel
 wrote and lost at the next export. `curate check alleles` checks every filled reference base against that site's GRCh38 record **before any build**: a
