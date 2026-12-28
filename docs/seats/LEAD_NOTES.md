@@ -107,6 +107,21 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   Order amended on the scout's word (655653052): atrial fibrillation in `heart_vessels` and type 2 diabetes in
   `metabolism_kidneys` first, as patch versions of published modules; then cancer and immune. The scout's chart now
   shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
+- **State at 16:00 CET, 28 Dec.** `index/conditions.csv` (one line per module and trait, odds counted) is commit
+  `lead/conditions` in `.worktrees/lead-cond`: nine index tests passed as batch array 7058266; rebased on main, the
+  index regenerating on the new rows; push it, then tell the model-reviewer (it holds heart_vessels 0.1.6 and
+  metabolism_kidneys 0.1.5 on a stale joint index, 655754947, 655765110). A row with no trait (thrombophilia,
+  coronary) counts under an empty trait. **Next: the joined table.** The map from the scout's 44 condition names in
+  `scout/leads/condition-age-sex.tsv` to module and trait is drafted in the scratchpad (may be lost: it is 50 lines,
+  each scout condition to its trait; Stroke from a clot takes three traits; coronary takes `coronary,` and
+  `lipidmetabolism,coronary`); with it every scout count of rows with odds matched ours. Put the map in the repo
+  and have `curate index` write the joined file; tell just-dna-lite/report-ui-builder, which is building an "Ages
+  and risks" tab (655785379). Then the format proposal for condition facts. Five conditions lack an age or a
+  how-common figure: any fracture, weak grip, prostate cancer (age only), eosinophilic oesophagitis, hand eczema.
+  Done today: Chromium 1260 installed in the shared browser folder; queue and board say reproductive_health and
+  immune_inflammation are on hold (536bc3353); the dog count relayed (655759701). Worktrees `lead-checks`,
+  `lead-ins`, `lead/format-014`, `lead/format-015` are landed and can go. The index tests take 20 minutes each on
+  this disk: run them as a batch array (`index-cond.sbatch` in the suite's run folder), never on the login node.
 - **Anton's order, 28 Dec (direct message 655667722, answered 655721153; seats told 655721183): no more extending of
   modules.** First the figures behind the chart (how common by age and sex, odds per copy, age at diagnosis), for
   the cohort report and the paper; then cats and dogs up to reports on real animals; one module at a time, for quota.
