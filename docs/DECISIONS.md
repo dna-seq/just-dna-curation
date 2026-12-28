@@ -742,3 +742,11 @@ rule against committing or pasting one stands.
 
 **The alternative it rejected:** treating a missing licence as unknown and waiting on a letter to the source, which
 is how the lead had held OMIA since 2026-12-23 and why the dog module stayed at ten places.
+
+## D50 — Anton reviews proposals motivated by bioethics, legal concerns or gatekeeping before implementation (2026-12-28)
+
+During the [review of the cohort interface](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655909965),
+Anton said “I forbid suggesting changes that are grounded in bioethical, legal or gatekeeping motivations as they
+usually ruin user experience. Such recommendations must be reviewed by me before implementing.”
+The reviewer brings such a proposal to Anton first. Sending it straight to the builder as a routine usability fix
+would skip his review. Continue to report observed faults in navigation, wording and evidence directly.
