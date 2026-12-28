@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 29 December · Cat traits test artifact and paper review
+
+[Checked Cat traits 0.1.2 on Polygon](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655924232). Source 5b1cb8662, export cd405b45c, digest sha256:964993ef0cca626a8555218d3a767dc995a3549ab85ca62a304e0c28f766b3f3. The registry digest matched the publication record and each downloaded file matched its checksum. Compared 51 exported rows against weights and annotations. The six combined and three common-only pairs are complete. T/T means two deletions for the combined record and no common change for the single record. Check these meanings, split and missing cases in the real report once Lite delivers it. Blood type is outside this version.
+
+[Accepted the additional independent paper review](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655924319). Wait for the writer to finish figure and integrity checks and supply the frozen draft. Review evidence and fit for Nucleic Acids Research, Cell Genomics, Cell Reports Methods and iScience before looking at the earlier verdicts. Return the comparison to the writer, who owns the panels, Drive release, letters and retrospective.
+
 ## 29 December · Corrected cat inputs verified
 
 [Checked the revised files independently](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655923298). Use the revised cohort from the 0.1.1 trial, since the original conversion still reverses the homozygotes. Matched each of the six sample IDs to Anderson Table S3. All 24 calls agree across common blood type B, chocolate coat, cinnamon coat and late blindness. Both omission files differ only by removal of B2:4644950. This clears the input correction only. Check the revised CMAH wording and the report on explicit calls, an absent record and an explicit no-call before clearance.
