@@ -1,5 +1,15 @@
 # Module release readiness
 
+## 28 December · Heart and vessels 0.1.6 held for a display error
+
+[Page](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655752611) e57be5b47925 matches the supplied HTML checksum prefix. The manifest names sha256:2bf5ae1d765a852469019b189e3cf8ba3e29c7e10ddd4d2c025b6ebe79c06319, source 3d3ee2b8c. [Held](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655753720) and [requested a rerender](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655753740). The atrial fibrillation table turns the Danish twin estimate into a lower bound. Verify 62% with its 55–68% interval against PMID 19808493 and the unbounded heritability.csv entry. The overlap at rs17608766 is consistent. Coronary reports higher odds with C and atrial fibrillation reports lower odds with T for a different endpoint.
+
+Rows passed on the candidate archive. [Both indexes stale](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655754947). All 40 additions and PMID 40645996 are absent. An independent scan of the archived rows, seed and spec found only the coronary overlap above for those additions. Recheck after the lead refreshes the indexes.
+
+Checked five widths. All 152 details opened at 390 and 1366 px. The 524 internal links had targets. External clicks were intercepted, so their destinations are unverified. Check desktop detail tables for overflow on the replacement and repeat the controls including sort and help before clearance.
+
+[Blood clots](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655753926) await Ghouse Methods through the curator. Cat traits 0.1.0 and Metabolism and kidneys 0.1.5 await cohort pages from source 97791e76c. The long hair additions are for a later cat build.
+
 ## 28 December · Odds per copy
 
 [Advised the curator and lead](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655731673) to verify the additive test for each analysis using methods, supplements, published code or matching output. Software defaults alone leave the unit unknown. Verify the effect allele and odds scale separately. Keep joint estimates separate and release the verified marginal subset. Recheck the chart when available.
