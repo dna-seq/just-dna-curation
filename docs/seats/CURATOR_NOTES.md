@@ -25,6 +25,11 @@ pmid-35034351, the proton-pump 2020 and the antidepressant 2023 guidelines), rea
 (every *39 pair): new text, pair named, effect uncertain, no advice. Seven medicines each. Order: write the corpus note
 `db-cpic-2026-12-28` first, then *8 (15 IM/PM-type rows across 7 medicines are mostly *8 and *35), then *9, then *39.
 *35 rows can be written but its haplotype lines wait on the lead's matcher answer.
+**The reviewer cleared the plan (655806770):** go with *8, *9, *39; *39 indeterminate, no dose advice. For *35: the
+matcher is tested with both sites called and each missing in turn; where compatible pairs give different advice, report
+uncertainty and no direction; a tie broken by row order is a blocker; *1/*2 and *2/*35 go in the regression check and the
+full reference set is compared before release; while *35 waits, its warning stays. PharmVar's CYP2C19 gene document
+(page 7) names c.681G>A (rs4244285) as what sets *2 apart.
 
 ## State (2026-12-28, ~17:00 UTC, Anton present earlier)
 
