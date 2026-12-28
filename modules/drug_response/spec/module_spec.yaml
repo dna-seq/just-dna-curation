@@ -12,7 +12,7 @@ module:
   icon: pills
   color: '#6435c9'
   icon_set: fomantic
-  version: 0.3.2
+  version: 0.3.3
 defaults:
   curator: just-dna-seq
   method: clinical-guideline

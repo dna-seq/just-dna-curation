@@ -1,4 +1,4 @@
-# Medicines (version 0.3.2)
+# Medicines (version 0.3.3)
 
 How inherited differences in the genes that switch a medicine on, or clear it away, change what that medicine does.
 This version answers for ten medicines. Seven are handled with the help of the gene CYP2C19: the anti-clotting medicine **clopidogrel**, the stomach-acid
@@ -74,14 +74,14 @@ gives no advice at all and says why. The six other CYP2C19 medicines have twenty
 The three thiopurine medicines have fifteen answers each for TPMT and three each for NUDT15, fifty-four in all. The grade shown with each is the guideline's for
 that gene's result taken alone: strong for forty-nine and moderate for five.
 
-## What changed in 0.3.2
+## What changed in 0.3.3
 
 - **Three more medicines are answered,** through two genes the module did not read before, TPMT and NUDT15: mercaptopurine, azathioprine and thioguanine. Each gene
   has its own result, with the starting dose the guideline advises by both genes together.
 - For many genome files the TPMT result will stay open, because one of its three places is often not read. The result then says so and gives no advice.
 - No answer for the seven earlier medicines changed.
 
-Versions 0.3.0 and 0.3.1 were test builds and were never released. They also held ten medicines that depend on the gene CYP2D6. On real genome files none of
+Versions 0.3.0, 0.3.1 and 0.3.2 were test builds and were never released. They held ten medicines that depend on the gene CYP2D6. On real genome files none of
 them could be answered, so they are left out until a kind of file that reads this gene is supported.
 
 ## What changed in 0.2.1
