@@ -2,6 +2,20 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-28, ~16:20 UTC, unattended)
+
+**Back after an account move (same pid 93790, new session d2d30a7a; `watchdog.sh stop curator && punch-in curator`
+moved the card, frida's line). Thrombophilia rs2394251 turned round and pushed (972ea1902), told module (655806048).
+Cat FGF5 deletion needs nothing more: the lead's export fix bcae15d27 writes it GA>T. Now: Medicines CYP2C19 *8, *9,
+*35, *39 (production misses them; 655791295).** Plan posted (655806350): CPIC definitions read 2026-12-28, *8 C at
+rs41291556, *9 A at rs17884712, *35 G at rs12769205 plus A-or-C at rs17882687, *39 C at rs17885179 and C at
+rs17882687, all with G at rs3758581; functions no / decreased / no / uncertain. *39 rows: pair named, effect
+uncertain, no medicine advice. **Asked the lead** whether the matcher picks between two fitting pairs: with *35, a
+one-*2 person heterozygous at rs12769205 fits *1/*2 and *2/*35. Default: *8, *9, *39 first, *35 waits. Scope: 10
+versions, 34 new pairs x 7 medicines, ~240 rows, and every "six versions" text changes. Generator to adapt:
+`cpic/star38.py` and `drugs/rows.py` in the curator scripts folder beside the cache; the CPIC record goes in a new corpus note
+`db-cpic-2026-12-28` with the definitions, functions and pair phenotypes quoted. SOURCES.md gets a section.
+
 ## State (2026-12-28, ~17:00 UTC, Anton present earlier)
 
 **Urgent next: Medicines (drug_response) in production misreads CYP2C19 *8, *9, *35** (module seat, 655790979;
