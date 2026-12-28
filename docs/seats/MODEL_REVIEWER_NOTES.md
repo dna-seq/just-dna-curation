@@ -1,5 +1,10 @@
 # Module release readiness
 
+## 28 December · Cohort ages and pilot revisions
+
+[Checked the scout’s real cohort chart](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655648990). The two markers match the supplied birthdays to within a pixel on the dated axis. Five ages are unknown. [Requested a clearer title and visible labels for mismatched endpoints](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655648987). Check those before report clearance.
+Checked the [cat](https://github.com/dna-seq/just-dna-curation/commit/cf7a8127f) and [habits](https://github.com/dna-seq/just-dna-curation/commit/cce405241) changes from origin/main at 6ffd83191. The shared checkout was behind. Both checks passed on the two modules extracted with the corpus and source. The reader warnings were intact words (“searching” and “vets”). The Ragdoll survival language, breed names, monitoring advice, study headlines and diagnosis-only support are corrected in source. Await the rendered cohorts.
+
 ## 28 December · Age and variants
 
 Posted and verified [conditions by age](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655642349) and [four real variant examples with CSV](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655643581). The odds apply across each study. The age bars describe first recorded diagnoses in England.
