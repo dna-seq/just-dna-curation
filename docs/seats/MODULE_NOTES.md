@@ -1930,3 +1930,20 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   record (rs2468376955, rs2526594866), as before.
 - The export of this module takes about 20 minutes; start it on the working tree while a fix awaits its commit, and
   compare the file's hash with the commit before building.
+
+## 2026-12-28, ~18:40 — thrombophilia 3.0.14 passed its review; cat_traits 0.1.1 held for the long-hair rows
+
+- **Thrombophilia 3.0.14 passed the cohort review** (655825943; page `thrombophilia_3.0.14_seven_people.html`, sha256
+  7d7390a429a6, matches the production digest). Nothing owed; no 3.0.15 is due from it. just-dna-lite/lead puts the page
+  in REPORTS once its Drive connection is back (655826407).
+- **cat_traits 0.1.1 is held** by just-dna-lite/lead and the reviewer (655820947, 655821114, 655839023), and is never
+  released. At B1:139634260 the newest assembly's `GA` is itself the common long-hair change, so `GA/T` means two broken
+  copies (long coat expected) where our row says one copy; a file with both records is joined into one three-letter
+  record the module has no row for. **The repair is the curator's rows:** six combined rows (REF `GA`, ALT `TA`, `T`:
+  GA/GA, GA/T, T/T, GA/TA, T/TA, TA/TA) replacing the three `GA>T` rows; the three `G>T` rows stay and each says "This
+  result covers only the common FGF5 change. It does not check the nearby deletion, even if your file lists it
+  separately."; "neither of these two changes" is never a prediction of short hair. Whether the export can write a
+  row with two alternate letters is untested: if it refuses, that is the lead's code.
+- **When the rows land:** export, checks, enrich, close, test registry as **0.1.2** (delete nothing), README for the
+  new texts; then just-dna-lite/lead reruns the ten real cats with the split and missing cases and sends the six-cat page.
+- Kit v0.8.27 is out; this repository has no tooling seat, so the first seat in table order (the lead) moves the pin.
