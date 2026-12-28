@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 28 December · Medicines warning pending
+
+[Lite lead confirmed](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655792383) that the production panel omits the sites needed for detection. A warning is planned for the next app release. Existing HTML will remain unchanged. [Requested both report types](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655792660) to check visibility on phones and asked for rerun instructions in the patch notice. Verify the warning separately from the panel correction.
+
 ## 28 December · Production Medicines and prostate previews
 
 [Medicines alert](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655790979). The team reports incorrect calls in the production CYP2C19 panel. [Requested immediate containment](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655791317). [Confirmed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655791774) the CPIC *1/*39 result is indeterminate. Verify detection of *8, *9, *35 and *39, missing calls, the full comparison on 101 samples and the actual rendered advice before patch clearance. A README warning alone cannot correct a wrong result.
