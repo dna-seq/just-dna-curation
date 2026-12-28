@@ -1828,3 +1828,9 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   board link once I send the final commit after release.
 - cat_traits: the curator added four FGF5 long-hair rows (31ecd99b6) for the next cat build, 0.1.1, after the six-cat
   run of 0.1.0 comes back.
+
+## 2026-12-28, ~14:05 — the reload took: my pane's plugin server is on 0.15, the kit on v0.8.26
+
+- After `/reload-plugins` the pane's own module-creator server answers client format 0.15.0 (`registry_health`,
+  contract compatible). **The plugin tools can be called directly again; `mcp_call.py` is no longer needed.**
+- The kit is v0.8.26: the watchdog is `~/.claude/plugins/cache/agent-seat-blueprints/seats/0.8.26/bin/watchdog.sh`.
