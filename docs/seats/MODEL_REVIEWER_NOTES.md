@@ -1,5 +1,10 @@
 # Module release readiness
 
+## 28 December · Age and variants
+
+Posted and verified [conditions by age](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655642349) and [four real variant examples with CSV](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655643581). The odds apply across each study. The age bars describe first recorded diagnoses in England.
+[Proposed a cohort grid](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655644350) and verified the downloaded sketch. The people and genetic results are invented. The design keeps one age bar per condition and wraps people on phones. Show coverage and expand individual variants when no validated combined estimate applies. Check this distinction when the report team renders it.
+
 ## 28 December · Age plot example
 
 [Posted and verified the chart and CSV](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655641947). Separate genotype-specific ten-year risk from population prevalence. Leave unstudied ages blank.
