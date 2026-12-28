@@ -1,5 +1,13 @@
 # Module release readiness
 
+## 28 December · Real report and source checks
+
+[Fresh Heart and vessels comparison and screenshot](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655882093) from seven existing annotations, Lite 8da1d6ca. Opened the first result at 390 and 1366 px, exercised the grids, filters, folds and navigation. All internal targets existed. External clicks intercepted, destinations unverified. [Reported the half-width explanation and repeated metadata fetch failure](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655882838). Larger comparisons still running.
+
+[Rechecked the source table](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655882124) at 34967f3bf. All 1,128 original points survived. The 9,462 joined rows represent 9,402 observations. Four series each serve two conditions. Keep related diagnoses distinct. Source diagnosis codes still unverified. [Format tests requested](https://github.com/dna-seq/just-dna-compiler/issues/66#issuecomment-8162757732), packaged round trip pending.
+
+[Medicines follow-up](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655882780). Require evidence at the position itself when a missing call could change a medicine response. Await the missing-site tests.
+
 ## 28 December · Cohort checks
 
 [Medicines held](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655878674). Lite reports CYP2C19 went from six resolved to none. Await the revised build. Check both new hard-to-read sites alone and together, explicit calls and discordant interpretations. A missing call must never decide the response.
