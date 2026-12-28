@@ -1,6 +1,6 @@
-# Metabolism and kidneys, version 0.1.3
+# Metabolism and kidneys, version 0.1.5
 
-A module about two things: the level of urate in the blood, and kidney stones. Urate is a waste product the body makes as it recycles old cells and digests some
+A module about three things: the level of urate in the blood, kidney stones, and type 2 diabetes. Urate is a waste product the body makes as it recycles old cells and digests some
 foods, and the kidneys clear most of it. When the level stays high for years, crystals can form in a joint, which is
 gout. Many people with a high level never get it. Each row says which version of a DNA spot went, on average, with a slightly higher or lower urate level among the
 participants of one very large study. **Most effects here are tiny.** About half of the spots move the level by roughly
@@ -12,8 +12,12 @@ A kidney stone is a hard lump of minerals that forms in the kidney and hurts whe
 which version of a spot was more or less common among people who had a stone. Each moves the odds a little, and none
 says whether a person will have one. How much a person drinks, and their diet, matter too.
 
-This module reports the urate level and kidney stones for now. Its plan also covers gout as a diagnosis, kidney
-function, type 2 diabetes, weight and waist, and fatty liver; those sections wait for their studies to be read, and
+Type 2 diabetes is the common kind of diabetes: the body stops responding well to insulin, and blood sugar stays too
+high. The diabetes rows say which version of a spot was more or less common among people who had it. Most move the odds
+by a few percent per copy, and none says whether a person has or will have diabetes. A blood sugar test finds the
+condition itself, and weight, exercise, diet and age matter far more than any single spot.
+
+Its plan also covers gout as a diagnosis, kidney function, weight and waist, and fatty liver; those sections wait for their studies to be read, and
 will arrive in later versions.
 
 Curated in just-dna-curation from `modules/metabolism_kidneys/`: what the module reports and what counts as evidence
@@ -40,6 +44,12 @@ are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of wo
   clearly confirmed there.
   Each figure compares one version of a
   spot with the other, and the study does not say how two copies compare with one.
+- **Type 2 diabetes: blood sugar that stays too high because the body stops responding well to insulin:** the common kind of
+  diabetes, which becomes more common with age and weight. The rows come from a study of about 2.5 million people from six
+  ancestry groups, about 428,000 of them with type 2 diabetes. Forty of its strongest places are listed here. Each copy of a
+  listed version went with between 1.05 and 1.59 times the odds, pooled across the groups, and each text says in which groups the
+  spot's own result was clear. How a person counted as having diabetes differed between the studies, and in some it was the person's
+  own report of a doctor's diagnosis. The study did not check its findings again in a separate group of people.
 
 ## How heritable is it
 
@@ -52,6 +62,14 @@ module, tells about one person.
 |---|---|---|---|
 | Urate in the blood: a waste product that raises the chance of gout when it stays high | 30 to 70 % (as the study's introduction gives it from an earlier source, which this module has not read itself) | about 9 % in Europeans and about 12 % in East Asians (8.74 % and 11.87 %, in the study these rows come from) | Moderate: genes matter for the level, and the common spots found so far explain a small part of that |
 | Kidney stones: hard mineral lumps that form in the kidney and hurt when they move | 46 % in women and 57 % in men (a twin study, as a later paper of the same group cites it; this module has not read the twin study itself) | about 19 % (in the study these rows come from) | Moderate: about half of the differences between people in who gets a stone come from genes, and common spots explain under half of that |
+| Type 2 diabetes: blood sugar that stays too high because the body stops responding well to insulin | 69 % among people aged 35 to 60 (as the study these rows come from gives it from an earlier family study, which this module has not read itself) | about 19 % (as a second large study gives it from an earlier source, which this module has not read itself) | High in mid-life: most of the differences between people in who gets it by then come from genes, and common spots explain under a third of that |
+
+## What changed in 0.1.5
+
+- **A new section: type 2 diabetes,** with 40 places in the DNA from a study of about 2.5 million people.
+- No urate or kidney stone spot was added or removed, and none of their results changed.
+
+Version 0.1.4 was made by the registry itself when its file format changed. It has the same content as 0.1.3.
 
 ## What changed in 0.1.3
 
@@ -91,9 +109,12 @@ kidney stones, from two. No polygenic score yet.
   the paper states for its Japanese lookup; applying that threshold to Michigan is the curator's reading. Five more are tier A
   because the same lead is genome-wide significant in the East Asian half of Cao 2025 alone (Biobank Japan and the China Kadoorie Biobank), whose
   people are outside Hao's data. Eight of Cao's rows are tier A because the lead held up in the Million Veteran Program. The other 40 are tier B.
+- **Type 2 diabetes.** Suzuki 2024 (PMID 38374256), Supplementary Table 4 for each lead's pooled fixed-effects odds ratio and
+  Supplementary Table 15 for its result in each ancestry group. Forty leads, tier B. Heritability: the same paper for the family
+  figure, Vujkovic 2020 (PMID 32541925) for common spots.
 - **Three urate leads are left out.** rs62257806, whose rs number and position disagree, and rs587601104 and rs10910845,
   where the strand differs between GRCh37 and GRCh38.
-- **Tiers.** The letter says how well a spot's link to the trait is supported, never how large its effect is. B: found in one large study. A: found in one large study, and the same spot held up in a separate group of people. Fifteen kidney stone spots are A; every other spot is B.
+- **Tiers.** The letter says how well a spot's link to the trait is supported, never how large its effect is. B: found in one large study. A: found in one large study, and the same spot held up in a separate group of people. Fifteen kidney stone spots are A; every other spot, each type 2 diabetes spot among them, is B.
 - **Why the urate rows are all B.** Each is a lead of the source study, genome-wide significant there only. The 22,607
   further Koreans in the paper served a score, not a replication. The study contains UK Biobank and CKDGen, so a later
   study that reuses either cannot confirm a lead.
@@ -102,5 +123,5 @@ kidney stones, from two. No polygenic score yet.
 - **Effect alleles are not re-oriented.** The effect allele is exactly the one the table prints.
 - **Strand.** Twelve A/T or C/G spots carry `strand_unconfirmed`: for them, a reader with two copies of one letter is
   told the study's letters cannot be lined up with theirs, and is given no result.
-- **No weights.** Every result is marked neutral, whichever way it points, and nothing here is added up.
+- **No weights.** Every urate and kidney stone result is marked neutral, whichever way it points. A type 2 diabetes result with one or two copies of the version that went with higher odds is marked as higher risk. Nothing here is added up.
 - **A level, not a diagnosis.** Gout as a diagnosis waits for a study of diagnosed people.

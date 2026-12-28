@@ -1,0 +1,14 @@
+[
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/cat_traits@0.1.0",
+    "namespace": "test-just-dna-curation",
+    "name": "cat_traits",
+    "version": "0.1.0",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:f05437cef819733d859e123b098b3fe011c026db46c6d9bad720345469af0b72",
+    "content_signature": "sha256:ee2aa12e30162eb660599a173d4639749fb1f502a8e17454f09c0464f3bf4284",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-28T10:47:08+00:00"
+  }
+]

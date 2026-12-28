@@ -1,0 +1,14 @@
+{
+  "module_hash": "sha256:2d9f96d8be85d80edfeab59ad98ce5ffa262c0c0421ca5f85a0d234bfb02dc54",
+  "signature": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "difficulty": 20,
+  "nonce": 222959,
+  "producer": null,
+  "produced_at": null,
+  "closure": {
+    "closed_at": "2026-12-28T10:46:55Z",
+    "closed_by": "just-dna-curation/module",
+    "signature": null
+  },
+  "records": []
+}

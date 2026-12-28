@@ -3,8 +3,9 @@ module:
   name: metabolism_kidneys
   title: Metabolism and kidneys
   report_title: Metabolism and kidneys
-  description: Spots in the DNA tied to the level of urate in the blood and to kidney stones. Urate is a waste
-    product, and a level that stays high raises the chance of gout. Most effects are tiny, a blood test measures the
-    urate level itself, and no spot here says who will have gout or a stone. Not a diagnosis.
-  version: 0.1.3
+  description: Spots in the DNA tied to the level of urate in the blood, to kidney stones and to type 2 diabetes.
+    Urate is a waste product, and a level that stays high raises the chance of gout. Most effects are small, a blood
+    test measures urate and blood sugar themselves, and no spot here says who will have gout, a stone or diabetes.
+    Not a diagnosis.
+  version: 0.1.5
 genome_build: GRCh38
