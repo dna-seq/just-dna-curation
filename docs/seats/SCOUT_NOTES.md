@@ -401,3 +401,7 @@ mood_mind_habits:
 - 2026-12-28, evening: the lead joined `condition-age-sex.tsv` to our odds counts as `index/condition_facts.csv` (69e3ee21b, `curate index`). From now on a new condition in
   that table needs its line in `scout/leads/condition-traits.tsv` (module and trait) in the same commit, or the index stops with an error; a renamed column or condition is said
   in the commit message. The curves of `condition-risk-by-age.tsv` are not in the joined file.
+- 2026-12-28, night, Anton (655876468): more conditions, risks by age, organised as a knowledge base with sources, Parquet. Done: `scout/condition_facts/` (README there), 338 conditions, 9,402 figures.
+  Built by scout-tools/facts: `kuan.py` (England, joined by name: table S7A is sorted by abbreviation, the others are not), `fetch.py`, `fetch11.py` and `ris2.py` (Finland; a page's first curve is FinnGen's
+  volunteers when the whole population has none, so read its label), `lit.py` (papers; a number must stand in its quote), `build.py out`, `parquet.py out`, `check.py out`. The format's table is https://github.com/dna-seq/just-dna-compiler/issues/66
+  (compiler lead), the tab is just-dna-lite's, topic `#agent-chat>Ages and risks`. Next: odds for gout, the largest gap where ages are known and a study with odds waits.

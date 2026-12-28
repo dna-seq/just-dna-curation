@@ -1,0 +1,51 @@
+population_id,name,country,people,period,how_counted
+england_nhs_2010_2015,"People registered with NHS family doctors in England, whole country represented",GB-ENG,3872451,2010-04-01/2015-03-31,"family doctor records joined to hospital admissions; the first record of a condition, which can come years after it starts"
+finland_finregistry,Everyone living in Finland on 1 January 2010 (key figures); the curves come from the same national registers,FI,,1998-01-01/2021-12-31 for the curves,"national health registers, mostly hospital; the curve takes deaths into account (Aalen-Johansen)"
+pmid_10023892,"Framingham, United States, 7,733 people followed from the 1970s; 40 and older; at 70 it is 35 in 100 men and 24 in 100 women",,,,"chest pain from the heart, heart attack or death from it"
+pmid_10411196,"southern Sweden, 2,466 people; 25 to 74",,,,symptoms and a clinical examination
+pmid_10449117,"Netherlands, 6,491 adults; 20 to 65",,,,"telephone interview, 1988 criteria"
+pmid_10495379,"community sample, 749 people; older than 25",,,,a clinical grade on examination
+pmid_11095169,"Malmö, Sweden; 45 and older",,,,"lower forearm, patient records"
+pmid_11728921,"England and Wales, 1988 to 1998; 50 and older",,,,any fracture in general practice records
+pmid_11866648,"Framingham, United States, 1,298 people; 55 to 65 at the start",,,,"140/90 or higher, or on tablets for it"
+pmid_15336742,821 patients of general practices,,,,
+pmid_16186531,"Germany, 4,869 people asked; adults",,,,an interview about spinning or positional dizziness
+pmid_18644028,"US households; all ages, by reported age at onset",,,,survey answers that fit migraine
+pmid_18759314,two US studies; by 85 in the higher one,,,,"45 % by symptoms and X-ray, 14 % by a doctor's diagnosis"
+pmid_19188574,"United States, 21,970 male doctors; 45 and older",,,,a diagnosis the doctor reported
+pmid_20713163,"Johnston County, North Carolina, black and white adults, 3,068 people; 45 and older at the start; among people who live to 85",,,,pain or stiffness on most days and X-ray
+pmid_21557096,"Canada, 2007 to 2008; 50 and older",,,,hospital records
+pmid_22498635,"United States, 2007 to 2010; adults",,,,own answer
+pmid_23388353,"Olmsted County, Minnesota, 1989 to 2008; adults, whole life",,,,a repair in the medical records
+pmid_23510990,"Rotterdam, 2,061 people; 45 and older, mean age 72",,,,full skin examination
+pmid_24263394,"Western countries, 10 studies; 55, 65 and 75",,,,"each study's own definition, early signs included"
+pmid_25474696,"Great Britain, 12 studies, 49,964 people; 80",,,,2.5 standard deviations or more below the young adult peak
+pmid_26487293,"worldwide review, 28 studies; 24 to 39; 20 to 59",,,,"lasting low back pain, each study's own definition"
+pmid_27986877,worldwide; all ages,,,,each study's own definition
+pmid_30575491,"worldwide, 2016; 25 and older",,,,a first stroke of any kind
+pmid_30618180,"United States, 2015 to 2016; adults",,,,to be read in the paper
+pmid_31152737,"worldwide, pooled; general population without risk signs",,,,"Barrett's, seen through a camera"
+pmid_32259879,"Tirana, Albania, 2,036 pupils; mean age 16",,,,own answer
+pmid_32702295,"38 countries, 53 studies; adults",,,,"the older definition, Rome III"
+pmid_33548072,"general population, 66 studies; mixed ages",,,,each study's own definition
+pmid_34505846,"worldwide, 88 studies pooled; 40 and older",,,,each study's own definition
+pmid_34625149,adults in Spain; adults (range not in the abstract),,,,"symptoms, diagnosis confirmed by a rheumatologist; neck, lower back, hip, knee or hand"
+pmid_34746973,"the whole of Denmark; at 50: 1.9 % of women, 1.3 % of men; at 70: 4.3 % and 4.4 %",,,,a clot in a leg or lung
+pmid_35347093,"Sweden, nationwide biopsy records, 1989 to 2017",,,,
+pmid_35462618,"worldwide, but only 4 studies; older than 30",,,,early signs in the cornea included
+pmid_36600470,"33 countries, 97 studies; adults",,,,each study's own definition
+pmid_36991481,"Europe, pooled; mixed adult ages",,,,X-ray alone
+pmid_37331411,15 countries; all ages,,,,each study's own definition
+pmid_37675071,"whole world, 2020; all ages, children included",,,,symptoms and X-ray
+pmid_38382725,"worldwide, 115 studies; mixed ages",,,,mostly by ultrasound
+pmid_39094335,worldwide; not in the abstract,,,,fatty liver not caused by alcohol
+pmid_39134072,"worldwide, 310 studies; adults; under 18",,,,each study's own definition
+pmid_39806070,"United States, 15,043 people; 55 and older",,,,any dementia
+pmid_40369835,"general population, 47 studies; adults",,,,own answers that fit the formal definition
+pmid_40398833,"worldwide, 55 population studies; all ages",,,,each study's own definition
+pmid_40833011,"worldwide, 55 studies; 20 to 29, the age with the most",,,,each study's own definition
+pmid_41450176,"45 countries, 150 studies; mixed ages",,,,"each study's own definition, clinic patients included"
+pmid_41846257,"1,163 patients, all of Denmark, 1998 to 2020",,,,
+pmid_42357875,"US health records; all patients, mean age about 40",,,,a diagnosis in the records
+pmid_42951825,591 patients of the largest health provider in Israel,,,,
+pmid_6333941,"South Australia; 50 to 59, the age with the most",,,,"people operated on, so a lower limit"
