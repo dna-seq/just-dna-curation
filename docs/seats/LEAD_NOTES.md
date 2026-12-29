@@ -107,7 +107,14 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   Order amended on the scout's word (655653052): atrial fibrillation in `heart_vessels` and type 2 diabetes in
   `metabolism_kidneys` first, as patch versions of published modules; then cancer and immune. The scout's chart now
   shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
-- **State at 19:45 CET, 29 Dec: read this bullet first, then the five below.**
+- **State at 22:15 CET, 29 Dec: read this bullet first, then the six below.**
+  **Public since:** Dog traits 0.1.4, Thrombophilia 3.0.16, Metabolism 0.1.6. **Held:** Sleep 1.0.20; the module seat builds 1.0.21
+  with the unit on three insomnia study lines. The export refuses that fault now (a526eddd0, `per_copy_without_a_unit`).
+  **Dogs next:** 79 places on main (aeff453e9), README lines with the module seat; the report should include BT012 and PE002.
+  **Whole suite:** job 7062200, account `cluster`, partition `requeue`; read its result before trusting main after d23b2fb61.
+  **Anton, tonight:** results that matter in one sex (D51); a list of public modules is read from the whole registry, never
+  from our folders alone (I left out longevitymap, cancer and cardio, 656411505). just-dna-lite makes the report on all 22.
+- **State at 19:45 CET, 29 Dec: it still holds for what it lists.**
   **Public tonight, each read off the registry:** Dog traits 0.1.3 (the first module of another species), Coronary 2.4.19,
   Skin 0.4.14, Eyes and ears 0.3.14, Gut 0.3.17, Cholesterol 3.0.17, Thrombophilia 3.0.15. The board says so, ten posts edited.
   **The whole suite passed on main** at d23b2fb61 (batch 7061965, 649 tests).

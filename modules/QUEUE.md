@@ -23,7 +23,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 15 | thrombophilia | | 3.0.16 in production (just-dna-seq, 29 Dec): two results with their next step marked, and headlines that say what each figure counts |
 | 16 | vo2max | | 3.0.7 in production (just-dna-seq, 26 Dec), the three deletions written backwards corrected; 152 variants, weak evidence flagged |
 | 17 | risk_impulsivity_snps | | not assessed: antonkulaga/risk_impulsivity_snps 2.0.4 on the main registry (474 variants); pull, check against the shared standard, re-curate |
-| 18 | longevitymap | | 3.0.1 in production (just-dna-seq, 16 Dec), re-curated; reports on both genomes checked by the model-reviewer 14 Dec; open: the evidence-tier legend |
+| 18 | longevitymap | | 3.1.0 in production (just-dna-seq, 28 Dec): the report explains the evidence tiers; rows as re-curated in 3.0.1; not pulled into this repository yet |
 | 19 | cognitive_intelligence | | 3.0.6 in production (26 Dec) |
 | 20 | aggression_anger_snps | | not assessed: antonkulaga/aggression_anger_snps 2.0.4 (28 variants) |
 | 21 | bodybuilding | | 2.0.9 in production, 244 variants (26 Dec) |
