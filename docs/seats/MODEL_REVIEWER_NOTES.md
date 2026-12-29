@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 29 December · Nine further dog conditions
+
+Done when the revised rows agree with the papers and the real dog report passes the browser review. At bc98ffa23 the SLC4A3 result counted carriers as dogs with no copies. [Raised](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656022667) and [acknowledged](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656023397). Verified the revised working copy against Table 1 of PMID 21738669. Of 80 affected dogs, 27 had no copies and eight had one. The section now cites the paper.
+
+[Next batch](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656024166) awaits AMHR2 and VWF headline limits, PNPLA1 follow-up wording and a CUBN evidence review against PMID 23746554. Recheck the committed changes and the README before clearance. These additions do not hold the separate 0.1.1 test build. Verified the MTBP qualification at ae8ebed33.
+
 ## 29 December · Dog traits and the frozen Lite draft
 
 [Dog feedback](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655992768) on the ten additions at a920ee2ef. A test build can proceed. Recheck MTBP ascertainment and linkage wording, the NECAP1 single-litter qualification and visibility of the one-copy ADAMTS17 caution. Await the actual SOD1, PRCD and DNM1 files plus a missing call. No release verdict yet.
