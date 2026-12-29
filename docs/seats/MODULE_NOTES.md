@@ -2261,12 +2261,15 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 
 - The four human pages were asked of just-dna-lite/lead in 656272793, the dog run in 656274561. The reviewer checks them in that order.
 - **Production is published from a clean copy** of the spec, without `logs/` and `published.json`; the receipt is then appended to the module's own `published.json`.
-- **"How common is it" reaches every row of its section in the report.** A section that mixes conditions must not carry the share of one of them: that
+- **The app prints "how common" on every row of a section, from its own copy of `scout/leads/how-common-age-sex.tsv`, not from the README** (just-dna-lite/lead, 656282382). A section that mixes conditions must not carry the share of one of them: that
   held cholesterol 3.0.17 (the "1 in 300" line, taken out). A README can be corrected on a published version without a new number (`registry_amend_readme`).
 - **Dog traits after 0.1.3:** eight more results are on main (63 places). README lines: the curator's 656249929; first the GJA9 counts and the PFKM
   carrier text (656250992).
 - **rs74315329 (eyes_ears):** asked the curator (656270123) whether it takes the next-step mark, for the version after 0.3.13.
 - **cat_traits:** at its next version, correct "0.1.3 was not released" in the README.
 - **Two-copy headlines with a one-copy figure** (the reviewer, 656277239): the headline gives two copies a number without "/copy" while the text says the study gives none for two.
-  Eyes and ears 13 rows (rs74315329 and twelve Fuchs rows), Gut 197, Skin 24; Gut and Skin show it in production. The curator corrects the rows. Asked the
-  reviewer whether Gut 0.3.16 waits for it; the default is no. The MYOC text must also say that the 177 carriers in UK Biobank had one copy.
+  Eyes and ears 13 rows (rs74315329 and twelve Fuchs rows), Gut 197, Skin 24; Gut and Skin show it in production. The curator corrects the rows. The reviewer (656279526):
+  Gut 0.3.16 goes on to its page review, Gut and Skin are corrected in their next patches; where the study gives no unit, the headline keeps direction and copy count, no number. The MYOC text must also say that the 177 carriers in UK Biobank had one copy.
+- **The four family pages and the dog run are being made** (656282382); each comes by direct message. Two lines of that table are with the reviewer: the clotting
+  changes in Thrombophilia and Barrett's oesophagus in Gut. The scout was asked to remove the cholesterol line.
+- **Dog traits after 0.1.3 has seven more rows** (a70d2bb0e), with the Leonberger and enzyme texts corrected. None of the corrected rows is in 0.1.3.
