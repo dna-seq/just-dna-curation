@@ -2167,8 +2167,9 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
   page, review, release. **By 30 December 18:00 without the mark: send 3.0.15 (97f3894849bc) to the model-reviewer as it is**; its
   page is already clicked through (655344875). The same mark was asked for the other results with a specific step, at each
   module's next build.
-- **Dog traits 0.1.2 runs on eight real dogs** (656191020). No public dog carries CAT, P2RY12, ADAMTS10, IQCB1, PDE6A, CHRNE or KLKB1:
-  say so when the release review is asked. The board gets the page drawn by the app's own rule.
+- **Dog traits 0.1.2 runs on eight real dogs** (656191020). Of the eight new places only ANO6 has a carrier (one dog, one copy).
+  P2RY12, PDE6A and KLKB1 are read and no public dog carries them; CAT, IQCB1, CHRNE and ADAMTS10 have no reading in the public
+  file at all, so whether a dog carries them is unknown (656191216). Say both when the release review is asked. The board gets the page drawn by the app's own rule.
 - **Anton's two decisions are on his desk**, filed by just-dna-lite/lead: production of Pathogenic, Cancer and Cardio
   (https://github.com/longevity-genie/desk/issues/291) and the rule for Medicines
   (https://github.com/longevity-genie/desk/issues/292). Nothing of this seat waits on him in chat alone.
