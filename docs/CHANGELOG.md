@@ -1,5 +1,8 @@
 ## 2026-12-29
 
+- **Two cautions for dogs with one copy are worded more exactly**, on the model-reviewer's reading. P2RY12: the heading says "possible bleeding", and
+  the text says that nobody knows whether this change alone made the one dog bleed. PDE6A: the thinner layer in the eye after a high dose of sildenafil was
+  measured against stored tissue from untreated dogs, not before and after, and the study cannot speak about usual doses.
 - **Dog traits gains eight more results, in eight new rows and four new sections**, which makes 45 rows: painful sores of the mouth (CAT),
   heavy bleeding after surgery in German Shepherds (ANO6) and Greater Swiss Mountain Dogs (P2RY12), high pressure in the eye in Beagles
   (ADAMTS10), early blindness in Pit Bull Terriers (IQCB1) and Cardigan Welsh Corgis (PDE6A), muscles that tire in Jack Russell Terriers

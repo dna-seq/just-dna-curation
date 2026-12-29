@@ -6,9 +6,10 @@ verdict_reason: >-
   A deleted letter in PDE6A behind an early loss of sight (rcd3) in Cardigan Welsh Corgis. Tier F: it fitted every dog
   of a large family (pmid-10393029#q1), and dogs with two copies have none of the protein in the eye (pmid-18775863#q1)
   and never answer to dim light as other puppies do (pmid-18775863#q2). Five puppies with one copy had ordinary answers
-  (pmid-18775863#q4). The drug note for one copy rests on three dogs at a high dose (pmid-31884640#q1, #q2). The place
-  is the survey's (pmid-36848397#q45) and the codon's: on NM_001003073.1, forward strand, asparagine 616 is the first
-  residue to change, the codon the paper names (pmid-10393029#q2). The row is the leftmost spelling.
+  (pmid-18775863#q4). The drug note for one copy rests on three dogs at a high dose, compared with archived tissue and
+  not with themselves before (pmid-31884640#q1, #q2). The place is the survey's (pmid-36848397#q45) and the codon's: on
+  NM_001003073.1, forward strand, asparagine 616 is the first residue to change, the codon the paper names
+  (pmid-10393029#q2). The row is the leftmost spelling.
 tier:
   value: F
   cites:
@@ -38,8 +39,9 @@ genotypes:
     Your dog carries one copy of a missing letter in the gene PDE6A, found in Cardigan Welsh Corgis that lose their
     sight early. Five puppies with one copy had ordinary eye tests, so one copy is a carrier. A dog with one copy
     passes it to about half of its puppies, and two carriers can have sick puppies. In one small study, three dogs with
-    one copy were given a high dose of the medicine sildenafil for 16 weeks, and the light-sensing layer of the eye was
-    thinner afterwards than in untreated dogs. Tell your vet about this result if that medicine is ever planned.
+    one copy were given a high dose of the medicine sildenafil for 16 weeks. Their light-sensing layer was thinner than
+    in stored tissue from untreated dogs with one copy. The study cannot tell us whether usual doses affect sight. Tell
+    your vet about this result if that medicine is ever planned.
 - genotype: GA/GA
   state: neutral
   phenotype: 'Early sight loss (Corgi): no copies'
@@ -73,10 +75,10 @@ studies:
   role: other
   trait: early_blindness
   population: >-
-    Three dogs with one copy given the medicine, and untreated dogs with one copy
+    Three dogs with one copy given the medicine, and stored tissue from untreated dogs with one copy
   study_design: functional study
   statistical_test: >-
-    Measuring the layers of the eye after 16 weeks of a high dose
+    Measuring the layers of the eye after 16 weeks of a high dose and comparing them with the stored tissue
   curator: claude-opus-5-6
 - note: pmid-36848397
   quote: q45

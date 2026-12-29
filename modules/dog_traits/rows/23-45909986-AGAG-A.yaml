@@ -6,10 +6,10 @@ verdict_reason: >-
   Three missing letters in P2RY12, which take one serine out of a receptor on platelets (pmid-21554368#q5), in Greater
   Swiss Mountain Dogs. Tier F: the platelets of a dog that bled after being spayed did not answer to ADP
   (pmid-21554368#q1, #q3), and nor did those of a second dog, with one copy, that bled into the belly after the same
-  operation (pmid-28800150#q1, #q2, #q3). So one copy is marked a risk too, as its authors advise (pmid-28800150#q4).
-  Few dogs: a sire with two copies was not known to bleed (pmid-21554368#q2). The place is the survey's
-  (pmid-36848397#q46) and the codon's: on XM_014106476.2, reverse strand, serine 173 is lost. The row is the leftmost
-  spelling.
+  operation (pmid-28800150#q1, #q2, #q3). So one copy is marked a risk too, as its authors advise (pmid-28800150#q4),
+  as a precaution: whether this change alone made that dog bleed is not known. Few dogs: a sire with two copies was not
+  known to bleed (pmid-21554368#q2). The place is the survey's (pmid-36848397#q46) and the codon's: on XM_014106476.2,
+  reverse strand, serine 173 is lost. The row is the leftmost spelling.
 tier:
   value: F
   cites:
@@ -38,12 +38,13 @@ genotypes:
     tooth extraction, so that the vet can prepare for bleeding.
 - genotype: A/AGAG
   state: risk
-  phenotype: 'Bleeding after surgery (platelets): one copy'
+  phenotype: 'Possible bleeding after surgery: one copy'
   conclusion: >-
     Your dog carries one copy of three missing letters in the gene P2RY12. Platelets are the blood cells that plug a
     wound. One Greater Swiss Mountain Dog with one copy bled into the belly after she was spayed, and her platelets
-    missed one of the signals that make them clump. That is a single dog, so how often one copy leads to bleeding is
-    not known. Tell your vet before any operation or tooth extraction, so that the vet can prepare for bleeding.
+    missed one of the signals that make them clump. That is a single dog, and we do not know whether this change alone
+    caused the bleeding. How often one copy leads to bleeding is not known either. Tell your vet before any operation
+    or tooth extraction, so that the vet can prepare for bleeding.
 - genotype: AGAG/AGAG
   state: neutral
   phenotype: 'Bleeding after surgery (platelets): no copies'
