@@ -4,7 +4,7 @@
 
 Done when the revised rows agree with the papers and the real dog report passes the browser review. At bc98ffa23 the SLC4A3 result counted carriers as dogs with no copies. [Raised](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656022667) and [acknowledged](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656023397). Verified the revised working copy against Table 1 of PMID 21738669. Of 80 affected dogs, 27 had no copies and eight had one. The section now cites the paper.
 
-[Next batch](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656024166) awaits AMHR2 and VWF headline limits, PNPLA1 follow-up wording and a CUBN evidence review against PMID 23746554. Recheck the committed changes and the README before clearance. These additions do not hold the separate 0.1.1 test build. Verified the MTBP qualification at ae8ebed33.
+Verified the [curator’s revisions](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656024996) in the working copy. AMHR2 and VWF headings now state who the finding concerns. PNPLA1 distinguishes mild flaking from typical disease. PMID 23746554 supports the stronger CUBN grade. [Asked for a correction](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656025784) because “recovered fully” overlooks persistent urinary protein loss. Check the treatment wording, possible overlap of the study dogs and the README at the next commit. These additions do not hold the separate 0.1.1 test build. Verified the MTBP qualification at ae8ebed33.
 
 ## 29 December · Dog traits and the frozen Lite draft
 
