@@ -24,10 +24,23 @@ The curator's order of work for this module, and why that order.
 - **The first paper on VWF's type 1 change is still to find.** The row stands on one later study of one breed.
 - **SOD1 is written; ASIP and MLPH, the other two genes once above the chromosome limit, are not.** The installed library
   names all 38 dog chromosomes, so nothing blocks them. They are coat colours and come after the illnesses.
+- **A male's single copy on the X chromosome must be read (F8).** The survey counts a male's one copy as a pair, and the row's text does the same. A file that
+  writes one letter for a male, and not two, may match no genotype of the row. The module seat and just-dna-lite should try it on a male dog before a release.
 - **The README needs a heritability line for each of the sections added on 2026-12-29** (the module seat's; the lines are in
   the dog_traits topic).
 
 ## Done
+
+- **Ten more rows, 2026-12-29, the fifth batch**, which makes 55 rows. Tier F: ITGA10, ADAMTSL2, RBP4, NDRG1. Tier S: CLN5, LOXHD1. Tier A: F8, ATP13A2,
+  FAM20C, FERMT3. The first papers on F8 and CLN5 are held as abstracts.
+  - Each place gives the change its paper prints when the gene is translated on CanFam3.1. F8's first paper counts from the finished protein (548 is 567),
+    FAM20C's from a start 87 amino acids later (300 is 387), and CLN5's first abstract is one off (206 is 207). ADAMTSL2's paper writes c.660 where the letter is
+    c.661. FERMT3's paper was read through the university library.
+  - F8: every dog described was ill, but nobody counts well dogs, so tier A.
+  - LOXHD1's second set is four owners' word on the hearing of their dogs.
+  - RBP4: 17 of 18 puppies with two copies had small eyes when the mother had two copies, and none of nine when she had one.
+  - NDRG1: the sick dogs of the 1970s come from the same breed and region, so they are not counted as an independent set.
+  - None of the ten has been run on a real dog.
 
 - **Eight more rows, 2026-12-29, the fourth batch**, which makes 45 rows. Tier F: CAT, ANO6, P2RY12, ADAMTS10, IQCB1, PDE6A, CHRNE (Jack
   Russell Terrier). Tier B: KLKB1, one dog. ANO6, P2RY12, IQCB1 and CHRNE rest on abstracts for the change itself, and none of those abstracts

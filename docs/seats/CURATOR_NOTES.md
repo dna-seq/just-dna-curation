@@ -2,6 +2,18 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-29, fifth dog batch)
+
+**Dog traits: 55 rows.** The fourth batch (eight rows, b162eccce) was cleared by the model-reviewer for a test build, with two one-copy texts narrowed in 318e87a01;
+the module seat builds 0.1.2 from that. The fifth batch (ten rows) is for the version after, in nine new sections; its README lines are in `#just-dna-curation>dog_traits`.
+**Next batch**, from `scout/leads/rm48-dog-candidates.tsv`, two-copy dogs first: VPS13B, SCARF2, RAB3GAP1, PFKM, MYO7A, GJA9, FAM83G, then on down.
+ASIP and MLPH (coat colours) come after the illnesses.
+**A comparison with stored tissue is not "before and after".** I wrote "thinner afterwards" of the sildenafil study; the reviewer caught it. Name what was compared.
+**One sick dog with one copy does not show that one copy did it**: ask whether the authors looked for a second change.
+**Some publishers know this machine as the university library's** (Thieme does): the headless browser then gets the PDF by the page's own link. Try it before
+calling a paper closed.
+**On the X chromosome a male has one copy**, and tables count it as a pair.
+
 ## State (2026-12-29, third dog batch)
 
 **Dog traits: 37 rows on main** (d9ceac05d, narrowed on the model-reviewer's reading in 6febde2ee). The eight new ones: SUV39H2, VPS11, KCNJ10,

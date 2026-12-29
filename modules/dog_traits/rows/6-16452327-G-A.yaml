@@ -1,0 +1,67 @@
+gene: FAM20C
+group: worn_teeth_lead
+trait: worn_teeth
+verdict: added
+verdict_reason: >-
+  Soft teeth that wear down in Border Collies, FAM20C alanine 300 to valine. Tier A: among 191 Border Collies the
+  change went wholly with the illness (pmid-27187611#q7), and 186 dogs of other breeds had none (pmid-27187611#q9). The
+  text gives no number of sick dogs, there is no second set, and the change to the protein is only predicted
+  (pmid-27187611#q10). The place is the survey's (pmid-36848397#q55) and the codon's: on XM_005621222.3, reverse
+  strand, alanine 387 becomes valine; that transcript starts 87 amino acids before the paper's.
+tier:
+  value: A
+  cites:
+  - pmid-27187611#q7
+  - pmid-27187611#q9
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-27187611#q7
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q55
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Soft, worn teeth: two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene FAM20C. In Border Collies, this pair goes with teeth that
+    are too soft. They turn brown and wear down until the inside of the tooth lies open, which hurts. In a study of 191
+    Border Collies, this result fitted the illness in every dog. Two dogs examined at 9 and 10 years of age had badly
+    worn teeth, although their bite was normal and they had no hard toys. In a survey of about a million dogs, 6
+    carried two copies. Have a vet check the teeth regularly, and give soft toys rather than hard ones.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Soft, worn teeth: one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene FAM20C. About one in nine Border Collies in the study had
+    one copy. The illness takes two copies, so one copy is a carrier. A dog with one copy passes it to about half of
+    its puppies, and two carriers can have puppies with soft teeth.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Soft, worn teeth: no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene FAM20C, the ordinary pair, and none of the change found in
+    Border Collies with soft teeth. Hard toys, stones and a crooked bite wear teeth down too, so worn teeth still need
+    a vet.
+studies:
+- note: pmid-27187611
+  quote: q7
+  role: anchor
+  trait: worn_teeth
+  population: >-
+    191 Border Collies, among them a family with worn teeth
+  study_design: family study
+  statistical_test: >-
+    Reading the whole genome of three sick dogs and counting copies of the change in the others
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q55
+  role: other
+  trait: worn_teeth
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

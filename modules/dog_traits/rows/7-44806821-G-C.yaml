@@ -1,0 +1,74 @@
+gene: LOXHD1
+group: early_deafness_lead
+trait: early_deafness
+verdict: added
+verdict_reason: >-
+  Deafness from early life in Rottweilers, a change in LOXHD1. Tier S: the four deaf siblings had two copies and none
+  of 581 others did (pmid-33983508#q1, #q2), and in a testing laboratory's dogs all four with two copies whose owners
+  could be reached were deaf or nearly so (pmid-33983508#q3), a second set by the owners' word. The place is the
+  survey's (pmid-36848397#q53) and the codon's: on XM_022421426.1, forward strand, glycine 1916 becomes alanine.
+tier:
+  value: S
+  cites:
+  - pmid-33983508#q1
+  - pmid-33983508#q2
+  - pmid-33983508#q3
+flags:
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q53
+genotypes:
+- genotype: C/C
+  state: risk
+  phenotype: 'Deafness from early life: two copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene LOXHD1. This pair goes with deafness in both ears that
+    begins in the first weeks or months of life. In the study, four Rottweilers from one litter had this pair and were
+    deaf, and none of 581 Rottweilers that could hear had it. The owners of four more dogs with this pair said that
+    their dogs were deaf or nearly so. In a survey of about a million dogs, 7 carried two copies. A vet can test the
+    hearing. A deaf dog can learn hand signs, and it is safer on a lead near traffic.
+- genotype: C/G
+  state: neutral
+  phenotype: 'Deafness from early life: one copy'
+  conclusion: >-
+    Your dog carries one copy of the C version in the gene LOXHD1. In the study, 33 Rottweilers with one copy were not
+    deaf, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can
+    have deaf puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Deafness from early life: no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene LOXHD1, the ordinary pair, and none of the change found in
+    deaf Rottweilers. Deafness has many other causes, white coats and ear infections among them, so a dog that does not
+    hear still needs a vet.
+studies:
+- note: pmid-33983508
+  quote: q1
+  role: anchor
+  trait: early_deafness
+  population: >-
+    585 Rottweilers, four of them deaf siblings
+  study_design: case-control
+  statistical_test: >-
+    Finding the stretch of DNA the deaf dogs share and counting copies of the change
+  curator: claude-opus-5-6
+- note: pmid-33983508
+  quote: q3
+  role: replication
+  trait: early_deafness
+  population: >-
+    Four dogs with two copies, found among 771,864 tested dogs
+  study_design: case series
+  statistical_test: >-
+    Asking the owners about their dogs' hearing
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q53
+  role: other
+  trait: early_deafness
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

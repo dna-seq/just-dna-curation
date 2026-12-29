@@ -1,0 +1,94 @@
+gene: CLN5
+group: brain_decline_lead
+trait: brain_decline
+verdict: added
+verdict_reason: >-
+  An early stop in CLN5, first found in Border Collies with neuronal ceroid lipofuscinosis (pmid-16033706#q1, which
+  numbers it 206). Tier S: in Australian Cattle Dogs all four sick dogs tested had two copies and none of 349 others
+  did (pmid-27203721#q1, #q2), and five sick Border Collies and a sick dog of mixed breed had two copies as well
+  (pmid-31101435#q1, #q2). All have it from one ancestor. The place is printed (pmid-31101435#q4) and is the survey's
+  (pmid-36848397#q51): on NM_001011556.1, forward strand, glutamine 207 becomes a stop.
+tier:
+  value: S
+  cites:
+  - pmid-27203721#q1
+  - pmid-27203721#q2
+  - pmid-31101435#q1
+flags:
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Brain decline (Border Collie): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene CLN5, the ordinary pair, and none of the change found in
+    Border Collies and Australian Cattle Dogs. Changes in behaviour, balance or sight have many other causes, so they
+    still need a vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Brain decline (Border Collie): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene CLN5. The sick dogs in the studies had two copies, so one
+    copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can have sick
+    puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Brain decline (Border Collie): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene CLN5. Waste then builds up in the brain, and the brain
+    slowly fails. In Border Collies, Australian Cattle Dogs and some mixed dogs, this pair goes with an illness that
+    begins at about one year of age. The first signs are often fear and changed behaviour, and then the dog loses its
+    balance and its sight. The dogs described were put to sleep at about two years of age. None of 349 Australian
+    Cattle Dogs without the illness had this pair. In a survey of about a million dogs, 8 carried two copies. No cure
+    is described in the studies we read. If your dog is well past two years of age and healthy, ask for the test to be
+    repeated. Otherwise, talk with your vet soon about what to watch for.
+studies:
+- note: pmid-16033706
+  quote: q1
+  role: anchor
+  trait: brain_decline
+  population: >-
+    Border Collies with the illness
+  study_design: family study
+  statistical_test: >-
+    Finding the stretch of DNA in families and reading the gene in it
+  curator: claude-opus-5-6
+- note: pmid-27203721
+  quote: q2
+  role: replication
+  trait: brain_decline
+  population: >-
+    4 sick Australian Cattle Dogs and 349 others of the breed
+  study_design: case-control
+  statistical_test: >-
+    Counting copies of the change in sick and other dogs
+  curator: claude-opus-5-6
+- note: pmid-31101435
+  quote: q1
+  role: replication
+  trait: brain_decline
+  population: >-
+    One sick dog of mixed breed and five sick Border Collies
+  study_design: case series
+  statistical_test: >-
+    Reading the whole genome of one dog and comparing the stretch around the change
+  curator: claude-opus-5-6
+- note: pmid-22362793
+  quote: q1
+  role: other
+  trait: brain_decline
+  population: >-
+    Border Collies in Japan
+  study_design: survey
+  statistical_test: >-
+    Counting carriers
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q51
+  role: other
+  trait: brain_decline
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

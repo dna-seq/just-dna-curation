@@ -39,6 +39,15 @@ traits:
   mouth_sores: null            # painful sores of the mouth and gums (catalase deficiency)
   platelet_bleeding: null      # bleeding after surgery or injury, from platelets that do not work
   tiring_muscles: null         # muscles that tire from early life (congenital myasthenic syndrome)
+  haemophilia: null            # bleeding because clotting factor VIII is missing (haemophilia A)
+  brain_decline: null          # the brain failing in youth or middle age (neuronal ceroid lipofuscinosis)
+  early_deafness: null         # deafness in both ears from early life
+  dwarfism: null               # short, bent legs on an ordinary body (chondrodysplasia)
+  worn_teeth: null             # soft teeth that wear down (dental hypomineralisation)
+  stiff_skin: null             # tight skin and stiff joints (Musladin-Lueke syndrome)
+  small_eyes: null             # eyes too small from birth (microphthalmia)
+  nerve_weakness: null         # nerves that fail from youth (polyneuropathy)
+  infections_bleeding: null    # white blood cells and platelets that cannot hold on (leucocyte adhesion deficiency III)
 
 tiers:
   - name: F
@@ -223,6 +232,55 @@ groups:
     source: >-
       the paper with PMID 26429099, with positions and counted dogs from Donner 2023 (PMID 36848397)
 
+  haemophilia_lead:
+    method: expert-curated
+    category: "Bleeding that is hard to stop, because a clotting protein is missing (haemophilia A)"
+    source: >-
+      the papers with PMID 25040606 and 42339522, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  brain_decline_lead:
+    method: expert-curated
+    category: "A slow failing of the brain that ends in death (ceroid lipofuscinosis)"
+    source: >-
+      the papers with PMID 16033706, 27203721, 31101435 and 30956123, with positions and counted dogs from Donner 2023
+      (PMID 36848397)
+  early_deafness_lead:
+    method: expert-curated
+    category: "Deafness in both ears from early life"
+    source: >-
+      the paper with PMID 33983508, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  dwarfism_lead:
+    method: expert-curated
+    category: "Short and often bent legs on a body of ordinary size (dwarfism)"
+    source: >-
+      the paper with PMID 24086591, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  worn_teeth_lead:
+    method: expert-curated
+    category: "Soft teeth that wear down and hurt"
+    source: >-
+      the paper with PMID 27187611, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  stiff_skin_lead:
+    method: expert-curated
+    category: "Tight skin and stiff joints from puppyhood (Musladin-Lueke syndrome)"
+    source: >-
+      the papers with PMID 20862248, 28158899, 35850448 and 42324135, with positions and counted dogs from Donner 2023
+      (PMID 36848397)
+  small_eyes_lead:
+    method: expert-curated
+    category: "Eyes that are too small from birth"
+    source: >-
+      the paper with PMID 29847795, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  nerve_weakness_lead:
+    method: expert-curated
+    category: "Weak legs, a changed bark and noisy breathing, from nerves that fail (polyneuropathy)"
+    source: >-
+      the papers with PMID 23393557, 33334662, 28464941 and 35019187, with positions and counted dogs from Donner 2023
+      (PMID 36848397)
+  infections_bleeding_lead:
+    method: expert-curated
+    category: "Infections that keep coming back, with bleeding (leucocyte adhesion deficiency)"
+    source: >-
+      the papers with PMID 20126836 and 24954630, with positions and counted dogs from Donner 2023 (PMID 36848397)
+
 directions: [higher, lower, unknown]
 
 orientation: >-
@@ -239,7 +297,9 @@ weight_scales:
       puppy_jaw_swelling_lead, tooth_enamel_lead, large_platelets_lead,
       dry_nose_lead, unsteady_walk_lead, eye_pressure_lead, short_legs_lead,
       cystine_stones_lead, numb_paws_lead, clotting_test_lead, mouth_sores_lead,
-      platelet_bleeding_lead, tiring_muscles_lead]
+      platelet_bleeding_lead, tiring_muscles_lead,
+      haemophilia_lead, brain_decline_lead, early_deafness_lead, dwarfism_lead,
+      worn_teeth_lead, stiff_skin_lead, small_eyes_lead, nerve_weakness_lead, infections_bleeding_lead]
 
 significance:
   # Not the human bars: 5e-8 belongs to a scan of a million tests, and these papers test one change in a few
@@ -344,5 +404,32 @@ heritability_unknown:
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs
   tiring_muscles_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  haemophilia_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  brain_decline_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  early_deafness_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  dwarfism_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  worn_teeth_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  stiff_skin_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  small_eyes_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  nerve_weakness_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  infections_bleeding_lead: >-
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs

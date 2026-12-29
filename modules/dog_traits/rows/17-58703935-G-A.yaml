@@ -1,0 +1,83 @@
+gene: ITGA10
+group: dwarfism_lead
+trait: dwarfism
+verdict: added
+verdict_reason: >-
+  An early stop in ITGA10 behind dwarfism in Norwegian Elkhounds and Karelian Bear Dogs. Tier F: the protein is absent
+  from the cartilage (pmid-24086591#q5), and all 21 sick dogs of the two breeds had two copies while no well relative
+  did (pmid-24086591#q1, #q2, #q3). Two mixed dogs with two copies had short, bent legs too (pmid-36848397#q61). The
+  place is the survey's (pmid-36848397#q54) and the codon's: on XM_845262.4, reverse strand, it is c.2083C>T, arginine
+  695 to a stop, as the paper prints.
+tier:
+  value: F
+  cites:
+  - pmid-24086591#q1
+  - pmid-24086591#q5
+flags:
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q54
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Dwarfism with bent legs: two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene ITGA10. The dog then lacks a protein that growing bone
+    needs, and its legs stay short. All 21 dwarfed Norwegian Elkhounds and Karelian Bear Dogs in the study had this
+    pair. Elkhounds with it had legs about 10 cm shorter than usual, and the front legs can be bent. Two dogs of mixed
+    breed with this pair looked the same. The Elkhounds were otherwise lively and normal in mind. In a survey of about
+    a million dogs, 6 carried two copies. Keep your dog slim, and show the vet any limp.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Dwarfism with bent legs: one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene ITGA10. In the study, dogs with one copy had legs of
+    ordinary length, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two
+    carriers can have dwarfed puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Dwarfism with bent legs: no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene ITGA10, the ordinary pair, and none of the change found in
+    dwarfed Norwegian Elkhounds and Karelian Bear Dogs. Short legs in most breeds come from other genes.
+studies:
+- note: pmid-24086591
+  quote: q1
+  role: anchor
+  trait: dwarfism
+  population: >-
+    Norwegian Elkhounds from Finland, 13 of them dwarfed
+  study_design: family study
+  statistical_test: >-
+    Finding the stretch of DNA and following the change through families
+  curator: claude-opus-5-6
+- note: pmid-24086591
+  quote: q3
+  role: replication
+  trait: dwarfism
+  population: >-
+    Karelian Bear Dogs, four of them dwarfed
+  study_design: family study
+  statistical_test: >-
+    Following the change through families
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q61
+  role: replication
+  trait: dwarfism
+  population: >-
+    Two dogs of mixed breed with two copies
+  study_design: case series
+  statistical_test: >-
+    Reading the dogs' veterinary records
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q54
+  role: other
+  trait: dwarfism
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6
