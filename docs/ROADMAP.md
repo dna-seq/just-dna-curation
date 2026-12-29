@@ -385,6 +385,10 @@ converter. So Springer Nature is the next route, and it is worth one build rathe
   same article (opportunity-tracker's seat, 655548514). So it is not our address alone. What remains is an outage
   of several days or a refusal of scripted clients everywhere, and a headless browser here was refused as well.
   Still unknown, and the next read is the article opened in an ordinary browser by a person or a seat that drives one.
+- **Retried 2026-12-29, the fourth day: `curl` got 503 again from all three hosts**, the same 8,734-byte page from
+  `nature.com`, `link.springer.com` and `static-content.springer.com`, for the article and for a supplementary file
+  asked by its usual name. The headless-browser rung was not run this time: the session's permission check stopped
+  it, so that rung is unknown for this day and says nothing about the publisher.
 
 **The rules RM40 earned, and they carry over.** A path is built from the publisher's own identifier for the
 article, never invented from a DOI. A miss in the numbering is a gap and never the end of it. A file's name says
