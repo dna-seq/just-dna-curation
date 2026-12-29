@@ -10,8 +10,8 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 2 | big_five_personality_snps | | 3.2.20 in production (27 Dec) |
 | 3 | sleep_rhythm_quirks | | 1.0.18 in production (just-dna-seq, 27 Dec) |
 | 4 | skin_looks | curator | 0.4.12 in production (just-dna-seq, 26 Dec); no wrinkles section: the paper that could have reopened it reports perceived facial age (1bee3752) |
-| 5 | eyes_ears | curator | 0.3.11 in production, 642 spots (27 Dec); 0.3.13 on the test registry is held: thirteen two-copy headlines are being corrected for the next version |
-| 6 | gut_liver_teeth | curator | 0.3.16 in production (29 Dec), with two next steps marked; next: 197 two-copy headlines lose a figure |
+| 5 | eyes_ears | curator | 0.3.11 in production, 642 spots (27 Dec); 0.3.14 on the test registry (29 Dec), with thirteen headlines corrected, waits for its page and review |
+| 6 | gut_liver_teeth | curator | 0.3.16 in production (29 Dec), with two next steps marked; next: 209 results say that their figure is per copy |
 | 7 | bones_joints_pain | curator | 0.1.9 in production (27 Dec) |
 | 8 | heart_vessels | curator | 0.1.6 in production (just-dna-seq, 28 Dec): blood pressure and atrial fibrillation; the other traits follow |
 | 9 | brain_ageing | curator | 0.1.4 in production (26 Dec) |

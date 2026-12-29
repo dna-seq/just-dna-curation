@@ -2255,7 +2255,7 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 | coronary 2.4.19 | test registry, 6ed7516b45ea | just-dna-lite/lead's desktop fix (a long effect size runs into the next card, 656300111), the reviewer's word, then production |
 | gut_liver_teeth 0.3.16 | production, 36ee3726c21e | nothing; reviewed, report posted; the next version takes the curator's two-copy headlines |
 | dog_traits 0.1.3 | test registry, 91d6d139ed2f | the run on eight dogs, review, then the first production release |
-| eyes_ears 0.3.14 (0.3.13 never goes to production) | exported, checked and compared in `.worktrees/marks`, being enriched | close, validate, test registry, commit, page, review, production |
+| eyes_ears 0.3.14 (0.3.13 never goes to production) | test registry, 876569531cf8 | page, review, then production |
 | cancer 2.1.5, pathogenic 2.0.5, cardio 2.1.6 | test registry | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | test registry | Anton, https://github.com/longevity-genie/desk/issues/292 |
 
@@ -2274,3 +2274,5 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
   whose figures name Barrett's oesophagus (the scout's table and the app's copy; the module does not change). Thrombophilia stays public; its next version drops
   the dangling "carry it" and ties the carrier figures to the two changes. The scout was also asked to remove the cholesterol line.
 - **Dog traits after 0.1.3 has seven more rows** (a70d2bb0e), with the Leonberger and enzyme texts corrected. None of the corrected rows is in 0.1.3.
+- **Gut and Skin, next versions** (the curator's 4b89c3fb2): 209 and 29 results say "/copy", because each program behind the study counts copies by its own paper or manual. Asked the
+  reviewer in 656302514 whether that is enough; build Gut 0.3.17 and Skin after a yes. Skin's README line on acne (line 184) says there is no "per copy": correct it.

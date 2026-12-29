@@ -1,5 +1,7 @@
 ## 2026-12-29
 
+- **eyes_ears 0.3.14 is on the test registry** and takes the place of 0.3.13, which never goes to production. Compared line by line, exactly the thirteen corrected results differ.
+  At rs74315329 (MYOC) two copies no longer show a figure, and the next step is marked. The README no longer says that these results have no figure per copy.
 - **gut_liver_teeth 0.3.16 is in production** (just-dna-seq), cleared by the model-reviewer on the family page, with the digest of the test registry (36ee3726c21e).
 - **Gut and Skin: 239 results say that their figure is per copy.** Diverticular disease, inguinal hernia, irritable bowel, acne and hand eczema had a figure in the headline and a text that said the
   study does not state how two copies compare with one. The studies name their programs (SAIGE, BOLT-LMM, REGENIE), and each program's own paper or manual says that it counts copies; the notes quote it.
