@@ -1,5 +1,7 @@
 ## 2026-12-29
 
+- **dog_traits 0.1.4 is in production** (just-dna-seq) with 70 places, digest c53738897230 as on the test registry. The model-reviewer cleared it on 13 real dogs; the warning for one
+  copy at GJA9 was seen on invented dogs only.
 - **eyes_ears 0.3.14, gut_liver_teeth 0.3.17 and skin_looks 0.4.14 are in production** (just-dna-seq), each cleared by the model-reviewer on its family page, with the digests of the
   test registry (876569531cf8, 46e9a11240da, 41bdf26c6b22).
 - **dog_traits 0.1.4 is on the test registry** with 15 more places, 70 in all, and seven new sections. The export's comparison with 0.1.3 shows 45 new variant lines, 42 new study lines
