@@ -1,9 +1,11 @@
-# Cat traits, version 0.1.2
+# Cat traits, version 0.1.3
 
-A module about one cat, for the person who lives with it. It reads sixteen places in the cat's DNA, in ten genes.
-Eleven of them are changes that can make a cat ill: kidney cysts, a thickened heart muscle (two changes, each found in its
+A module about one cat, for the person who lives with it. It reads 28 places in the cat's DNA, in 18 genes.
+Seventeen of them are changes that can make a cat ill: kidney cysts, a thickened heart muscle (two changes, each found in its
 own breed), poisoning by some parasite medicines, slow clotting of the blood, bladder stones made of cystine (four
-changes), an anaemia in which red blood cells break down early, and a slow loss of sight. Five are about the coat: one gives the Cornish Rex
+changes), an anaemia in which red blood cells break down early, a slow loss of sight, blindness early in life (two changes),
+three illnesses of the muscles, and the joint disease that comes with folded ears. Four set the blood type, which a vet needs
+before a transfusion. Two explain a clotting test that comes out long in a cat that does not bleed. Five are about the coat: one gives the Cornish Rex
 its curl, and four give long hair. The coat results are here because anyone can check them against the cat.
 
 **The results to read first are the ones a vet can act on.** A vet who knows that a cat carries the kidney cyst change or
@@ -47,6 +49,33 @@ Curated in just-dna-curation from `modules/cat_traits/`: what the module reports
   without knowing their genes, all seven cats with two copies had signs of the disease, and such cats are expected to see very
   poorly by about five to six years of age. A cat with one copy had healthy eyes. There is no cure, and an eye examination
   shows how far it has gone.
+- **Early blindness: the light-sensing layer at the back of the eye dies in the first months of life:** two changes, each
+  in its own gene and breed. One, in the gene AIPL1, was found in a family of Persians: all 26 blind cats had two copies and
+  none of the 59 sighted cats did. The other, in the gene KIF3B, is the likely cause in Bengals. Of 195 cats whose genomes
+  were read, only two had two copies, and both were blind; that is too few to say how often such cats lose their sight. A cat
+  with one copy of either change sees normally. There is no cure, and an eye examination shows how far it has gone.
+- **Weak muscles from kittenhood: the signal from nerve to muscle goes wrong, so the muscles tire quickly:** a change in the
+  gene COLQ, found in Sphynx and Devon Rex cats. A cat needs two copies to be ill: all three affected cats in the study had
+  two. Signs start in the first months of life, and swallowing can be hard, so a vet should be asked how to feed the cat safely.
+- **Attacks of weakness from low potassium: when potassium in the blood falls too low, the muscles give way:** a change in
+  the gene WNK4, found in Burmese cats. A cat needs two copies to be affected: all 43 affected cats in the study had two. The
+  first attack usually comes between two and six months of age. It can be treated with potassium given by mouth.
+- **Stiff muscles: after tightening, the muscles are slow to relax, which stiffens the walk and the jaw:** a change in the
+  gene CLCN1. A cat needs two copies to be affected: all five affected cats in the study had two, and no healthy cat did.
+  There is no cure, but knowing the cause helps a vet give the right care.
+- **Folded ears and joint disease: the change that folds a Scottish Fold's ears also harms its cartilage and bone:** a change
+  in the gene TRPV4. This is the one illness here where one copy is enough. With two copies the joints get worse until the cat
+  cannot walk. With one copy it varies: in one study 1 of 12 such cats showed signs. Pain can be treated.
+- **Blood type: A, B or the rare AB; blood of the wrong type can make a cat very ill, and some pairs of parents can lose
+  kittens:** four changes in the gene CMAH. Three go with type B and one with type AB. A blood type is no illness. It matters
+  because a type B cat has strong antibodies against type A blood, so the wrong blood in a transfusion can make it very ill,
+  and a type B mother's antibodies can destroy the blood of kittens fathered by a type A male. Two copies of one change say
+  which type is most likely. One copy each of two changes could give type B or AB, but only if the two sit on different
+  copies of the gene, which this test does not show. The ordinary pair at all four places does not prove type A, because a few
+  cats have type B or AB for reasons not yet found. A vet tests the blood before a transfusion whatever this report says.
+- **A long clotting test without bleeding: too little clotting factor XII, which matters only for reading a blood test:** two
+  changes in the gene F12. Neither is known to harm a cat: none of the cats studied bled abnormally, even during surgery. They
+  make one clotting test, the aPTT, come out much too long, and a vet who knows this will not mistake it for a bleeding disease.
 - **Long hair: a long coat, which a cat has when both its copies of the gene FGF5 are broken:** four different changes break
   this gene, each found in its own breeds. A cat has long hair when both copies are broken, by the same change twice or by two
   different ones, so the four results are read together. One broken copy leaves the coat short. A long coat is neither good nor
@@ -72,18 +101,32 @@ divide up.
 | Long hair: a long coat, which a cat has when both its copies of the gene FGF5 are broken | not applicable | not applicable | Two broken copies of one gene make the coat long; how long it grows differs by breed, and nobody has measured what adds to that |
 | Anaemia from pyruvate kinase deficiency: red blood cells short of energy break down early, in bouts that can be mild or severe | not applicable | not applicable | One change breaks the enzyme when a cat carries it twice; how ill the cat becomes varies, and nobody has measured why |
 | Late blindness: the light-sensing layer at the back of the eye slowly dies, and sight fades by middle age | not applicable | not applicable | One change kills the retina slowly when a cat carries it twice; other changes and illnesses also harm it |
+| Early blindness: the light-sensing layer at the back of the eye dies in the first months of life | not applicable | not applicable | One change blinds the cat when it carries it twice; other changes and illnesses also harm its sight |
+| Weak muscles from kittenhood: the signal from nerve to muscle goes wrong, so the muscles tire quickly | not applicable | not applicable | One change causes the illness when a cat carries it twice |
+| Attacks of weakness from low potassium: when potassium in the blood falls too low, the muscles give way | not applicable | not applicable | One change causes the illness when a cat carries it twice; potassium also falls for other reasons |
+| Stiff muscles: after tightening, the muscles are slow to relax, which stiffens the walk and the jaw | not applicable | not applicable | One change causes the illness when a cat carries it twice |
+| Folded ears and joint disease: the change that folds a Scottish Fold's ears also harms its cartilage and bone | not applicable | not applicable | One change does both, and one copy is enough; how ill a cat with one copy becomes varies |
+| A long clotting test without bleeding: too little clotting factor XII, which matters only for reading a blood test | not applicable | not applicable | Two changes in one gene lower this clotting factor; neither is known to harm a cat |
+| Blood type: A, B or the rare AB; blood of the wrong type can make a cat very ill, and some pairs of parents can lose kittens | not applicable | not applicable | A few changes in one gene set the type; a few cats have type B or AB for reasons not yet found |
 
 ## What this module cannot tell you
 
 - **Nothing about how common a version is.** No reference collection for cats supports a word such as "rare". Where a count
   is given, it is a count of the cats in one named study.
-- **Nothing about the changes left out.** This is an early version with sixteen places. Many more inherited illnesses, and most
+- **Nothing about the changes left out.** This is an early version with 28 places. Many more inherited illnesses, and most
   of what decides a cat's colour, pattern and coat length, are known and not yet in it. Their absence says nothing about
   your cat.
 - **A place missing from a cat's file is not a result.** Many files list only the places where the cat differs from the
   reference cat, and a place that was never tested looks the same as one that reads as ordinary.
 - **A cat of another breed.** Each change was studied in the breeds its result names. For a cat of another breed, or of no
   breed, the change means the same thing in the body, but how often it leads to illness there has not been measured.
+
+## What changed in 0.1.3
+
+- **Twelve more places, in seven new sections:** early blindness in Persians and in Bengals, weak muscles from kittenhood,
+  attacks of weakness from low potassium, stiff muscles, the joint disease of folded ears, blood type (four places), and a
+  long clotting test without bleeding (two places).
+- No earlier result changed. Version 0.1.2 was a test version and was not released.
 
 ## What changed in 0.1.2
 
@@ -113,7 +156,7 @@ The first version: seven places in the DNA, in six sections. It was a test versi
   (PMID 17521870), Godiksen 2011 (PMID 21306647) and Borgeat 2014 (PMID 24906243) for MYBPC3; Mealey 2015 (PMID 25660379),
   Mealey 2021 (PMID 34125616) and Mealey 2024 (PMID 38366723) for ABCB1; PMID 35627175 for F11; Mizukami 2016 (PMID 27404572)
   and Mizukami 2015 (PMID 25417848) for SLC7A9 and SLC3A1; Gandolfi 2013 (PMID 23826204) for LPAR6; Kehler 2007 (PMID 17767004) and Drögemüller 2007 (PMID 17433015)
-  for FGF5; Grahn 2012 (PMID 23110753), Barrs 2009 (PMID 19178476) and Kohn 2008 (PMID 18077199) for PKLR; Menotti-Raymond 2007 (PMID 17507457) and Menotti-Raymond 2010 (PMID 19747862) for CEP290. Positions: Anderson 2022 (PMID 35709088).
+  for FGF5; Grahn 2012 (PMID 23110753), Barrs 2009 (PMID 19178476) and Kohn 2008 (PMID 18077199) for PKLR; Menotti-Raymond 2007 (PMID 17507457) and Menotti-Raymond 2010 (PMID 19747862) for CEP290; Lyons 2016 (PMID 27030474) for AIPL1; Cogné 2020 (PMID 32386558) and Ofri 2015 (PMID 26258614) for KIF3B; Abitbol 2015 (PMID 26327126) for COLQ; Gandolfi 2012 (PMID 23285264) for WNK4; Gandolfi 2014 (PMID 25356766) for CLCN1; Gandolfi 2016 (PMID 27063440), Rorden 2021 (PMID 34406467) and Sartore 2023 (PMID 38055304) for TRPV4; Kehl 2018 (PMID 30235335), Gandolfi 2016 (PMID 27171395), Omi 2016 (PMID 27755584) and Kehl 2019 (PMID 30854707) for CMAH; Bender 2015 (PMID 24793828), Maruyama 2017 (PMID 28392508) and Maruyama 2019 (PMID 31022435) for F12. Positions: Anderson 2022 (PMID 35709088).
 - **Positions.** The rows stand on Felis_catus_9.0, the assembly their papers use. For the published tables each position is
   recomputed on the newest assembly, F.catus_Fca126_mat1.0, and its letters are checked there.
 - **No score and no weight.** None exists for cats that this module could rest on.

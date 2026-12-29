@@ -2001,3 +2001,16 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - **Medicines 0.3.4 is held** (655878491 and after): the places of *8 and *39 lie in a stretch the app treats as
   unread in an ordinary file, so nobody gets a CYP2C19 result. just-dna-lite/lead asked Anton to choose the rule.
   Nothing is owed from this seat until then; 0.2.2 stays released.
+
+## 2026-12-29, ~01:50 — cat_traits 0.1.3 on the test registry; Cardio built, the table not yet added
+
+- **cat_traits 0.1.3 is on the test registry** (`test-just-dna-curation`, digest e28f0ecda7c3, content 9e0e740bec4d),
+  from rows at 4037b829c: 28 places, 87 variant lines, seven new sections with their README heritability lines. Built on a
+  clean worktree; rows, reader, indels, quotes exit 0; alleles exit 4. The reviewer passed the wording of the twelve
+  new rows before the build (655914080, 655926739) and the files of 0.1.2 (655924232). **Owed by others:** the real-cat
+  run and page from just-dna-lite/lead, with an absent record and an explicit no-call at the common blood type B
+  place; then the reviewer's release review. A trace log under `spec/logs` travelled with the test upload.
+- **Cardio rehearsal:** batch job 7060145 built the spec in 15 minutes with just-dna-lite's builder (clone at 79b406f
+  under the audits folder, `cardio_rehearsal/`; output `out/cardio`, not compiled, version 2.1.0 in its spec, one
+  rsid left out of resolution, 55 % of alleles with a VRS id). Next: gene-validity clingen then gencc on `out/cardio`,
+  compile strict, publish to the test registry, report in `#agent-chat>cohort pages` under 655882031.

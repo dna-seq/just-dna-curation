@@ -1,5 +1,9 @@
 ## 2026-12-29
 
+- **Cat traits 0.1.3 is on the test registry**, with 28 places where 0.1.2 had sixteen. The twelve new ones stand in
+  seven new sections: early blindness in Persians and in Bengals, weak muscles from kittenhood, attacks of weakness
+  from low potassium, stiff muscles, the joint disease of folded ears, blood type in four places, and a long clotting
+  test without bleeding in two. No earlier result changed. Not yet run on a real cat.
 - **The joint index reads the scout's knowledge base of conditions, and the two older tables are no longer read.**
   `index/condition_facts.csv` now has one line for each of the knowledge base's conditions, where it had one for each
   of 44. A line gives our odds counts for the condition and how many sourced figures the knowledge base holds for it,
