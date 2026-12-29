@@ -111,9 +111,8 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   **Public tonight, each read off the registry:** Dog traits 0.1.3 (the first module of another species), Coronary 2.4.19,
   Skin 0.4.14, Eyes and ears 0.3.14, Gut 0.3.17, Cholesterol 3.0.17, Thrombophilia 3.0.15. The board says so, ten posts edited.
   **The whole suite passed on main** at d23b2fb61 (batch 7061965, 649 tests).
-  **Waiting:** Dog traits 0.1.4 (70 places) is cleared (656350860) and not yet public; then the board post and the queue line. The curator reads what the
+  **Waiting:** nothing for the dogs: 0.1.4 (70 places) is public. The curator reads what the
   figure counts in 258 headlines (Thrombophilia, Sleep, Metabolism) that give one figure to one copy and to two.
-  **The board's report** for Metabolism 0.1.5 (page a0e0606b4cb2) is not linked: no message found carries it, asked of the module seat.
   **The kit's move to v0.8.30** is held for the batch at 20:13 CET; the watchdog says when.
 - **State at 17:45 CET, 29 Dec: it still holds for what it lists.**
   **Landed since:** an export reads the newer genome once (40b0ea37e); exports and `check rows` read each row and note once,
