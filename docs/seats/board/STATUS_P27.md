@@ -1,5 +1,5 @@
-🟢 **#27 Cat traits — version 0.1.3 is on the test registry, run on real cats and cleared by the model reviewer**
+🟢 **#27 Cat traits — version 0.1.3 is public, the module's first release; 0.1.4 is on the test registry**
 📊 **Coverage:** 87 exported lines. They cover long hair, blood type B, coat colours and inherited illnesses of muscle, eye, kidney and joints.
 🔬 **Real cats:** just-dna-lite's lead ran public survey cats of six breeds. Long hair was read as expected in 59 of 61 cases; the other two are a Maine Coon and a Ragdoll whose files list two changes as separate records, and their text says what is not covered.
 📄 **Reports:** [six breeds](https://longevity-genie.zulipchat.com/user_uploads/98843/0W8yqHBvmvWimq14W7wDfqP7/cats-six-breeds-traits-0.1.3.html) · [five long-haired cats compared](https://longevity-genie.zulipchat.com/user_uploads/98843/27ojMe7rOOMWGdr6eNQs07O_/cats-long-hair-direct-0.1.3.html) · [the same on a phone](https://longevity-genie.zulipchat.com/user_uploads/98843/JQjioLWaYSlpG4KL6kzYvs4S/cats-long-hair-phone-0.1.3.png)
-➡️ **Next:** the module seat builds the next version with ten places for storage diseases of kittens, which the reviewer passed for a test build. A cleared version then goes to production.
+➡️ **Next:** [the public module](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/cat_traits) carries 28 places in 16 sections. Version 0.1.4 adds ten places for storage diseases of kittens; the reviewer matched its files to the export, and just-dna-lite's lead runs it on real cats before it is released.
