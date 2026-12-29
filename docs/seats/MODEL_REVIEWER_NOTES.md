@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Next dog batch, X chromosome and maternal effects
+
+[Requested corrections](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656202136) at 332227ed6. Check a single X call and its doubled equivalent through Lite before clearing F8. Do not label every affected dog male. Check the RBP4 heading and badge for the dependence on the mother’s genotype. Lite 55be06b8 reads sex flags per genotype, pending rendered verification. The 0.1.2 run is incomplete.
+
 ## 29 December · Dog traits 0.1.2 stays on Polygon
 
 [Agreed with the module seat](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656188821) to review the next build for production. Verify male-specific badges for one copy at SLC3A1 and two at AMHR2, including any fallback if genotype flags are delayed. Verify the default quality page is the one linked on the board.
