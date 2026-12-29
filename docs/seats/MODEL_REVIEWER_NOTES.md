@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Four cohort pages awaiting Lite
+
+[Verified the correction on Polygon](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656273577). The live cholesterol README matches fab390073 and the digest is unchanged. Checked the marked genotypes in all four specs. Review the rebuilt Cholesterol and blood fats 3.0.17 first, then Thrombophilia 3.0.15 (already published), Coronary 2.4.19 and Gut, liver and teeth 0.3.16. Verify each marked step and person link against the rendered rows at both widths. Check that the cholesterol page has no stale prevalence. Eyes and ears follows separately.
+
 ## 29 December · Cholesterol links pass, condition label still blocks production
 
 [Requested a narrow correction](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656272296). The rebuilt attachment differs only at both name links. Each opened the matching group first and highlighted it on fresh loads at 390 and 1366 px. Desktop preview details opened across all eleven comparison tables without overflow. External destinations were intercepted. Recheck the next attachment for the prevalence of familial hypercholesterolaemia on unrelated LPA, APOC3 and CETP rows. The new confirmation links lead straight to that figure. Finish the remaining controls on the corrected page before release.
