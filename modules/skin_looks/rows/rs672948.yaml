@@ -40,7 +40,7 @@ genotypes:
     whether you have red hair. Your own hair colour tells you more than this spot does.
 - genotype: A/T
   state: neutral
-  phenotype: 'Redder hair: 1 A (1.07× odds)'
+  phenotype: 'Redder hair: 1 A (1.07× odds/copy)'
   conclusion: >-
     At this spot near the SIK1 gene you carry one copy of the A version and one of the T version. In UK Biobank,
     comparing 15,731 people with red hair against 283,920 with black or brown hair, each copy of the A version went

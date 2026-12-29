@@ -1,5 +1,8 @@
 ## 2026-12-29
 
+- **Gut and Skin: 239 results say that their figure is per copy.** Diverticular disease, inguinal hernia, irritable bowel, acne and hand eczema had a figure in the headline and a text that said the
+  study does not state how two copies compare with one. The studies name their programs (SAIGE, BOLT-LMM, REGENIE), and each program's own paper or manual says that it counts copies; the notes quote it.
+  Six more results already read as per copy now say so in the headline (melanoma, red hair, atopic dermatitis).
 - **lipidmetabolism 3.0.17 is in production** (just-dna-seq), cleared by the model-reviewer on the family page. It is byte for byte the version of the test registry (digest a37ac5038047).
   **thrombophilia 3.0.15 passed its review** after the release.
 - **`curate fetch` no longer writes an abstract over an article.** A full text that came by the browser is served by no

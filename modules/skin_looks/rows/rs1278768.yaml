@@ -40,7 +40,7 @@ genotypes:
     changing mole to a doctor, whatever your result.
 - genotype: C/G
   state: neutral
-  phenotype: 'Lower melanoma odds: 1 G (×0.94)'
+  phenotype: 'Lower melanoma odds: 1 G (×0.94/copy)'
   conclusion: >-
     At this spot near the MCF2L gene you carry one copy of the G version and one of the C version. In a study of
     36,760 people with melanoma, a skin cancer, and 375,188 without, mostly of European ancestry, each copy of the G
