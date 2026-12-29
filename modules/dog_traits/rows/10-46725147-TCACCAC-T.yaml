@@ -3,13 +3,16 @@ group: cystine_stones_lead
 trait: cystine_stones
 verdict: added
 verdict_reason: >-
-  A six-letter deletion in SLC3A1 behind bladder stones of cystine in Australian Cattle Dogs. Tier A, on small numbers:
-  six sick dogs, four with two copies and two with one (pmid-24001348#q1), worse and earlier with two
+  A six-letter deletion in SLC3A1 behind bladder stones of cystine in Australian Cattle Dogs. Tier A, on small
+  numbers: six sick dogs, four with two copies and two with one (pmid-24001348#q1), worse and earlier with two
   (pmid-24001348#q2, #q3). The survey adds two mixed-breed dogs with two copies, both badly ill, and one with one copy
   and no signs by nine months (pmid-36848397#q39). No larger group of well dogs was tested in the study, so how many
-  dogs with the change stay well is not known. One copy is marked a risk because two sick dogs had one. The place is
-  the survey's (pmid-36848397#q34) and the codon's: on NM_001003109.1, forward strand, two of three threonines from 366
-  on are lost. The row is the leftmost spelling.
+  dogs with the change stay well is not known. One copy is marked a risk for males: both sick dogs with one copy in
+  the first study were male, and in a later family three males with one copy had had a stone or had high cystine in
+  the urine (pmid-41600767#q1, #q2, #q3), which fell after castration (pmid-41600767#q5). Five females with one copy
+  had neither (pmid-41600767#q4). That is one family (pmid-41600767#q6) with no dog of two copies (pmid-41600767#q7),
+  so the tier stays. The place is the survey's (pmid-36848397#q34) and the codon's: on NM_001003109.1, forward strand,
+  two of three threonines from 366 on are lost. The row is the leftmost spelling.
 tier:
   value: A
   cites:
@@ -29,26 +32,28 @@ genotypes:
   phenotype: 'Cystine bladder stones: two copies'
   conclusion: >-
     Your dog carries two copies of six missing letters in the gene SLC3A1. The kidneys then leak a substance called
-    cystine, which can form stones in the bladder. In one study, four of six sick Australian Cattle Dogs had this pair,
-    and males fell ill earlier with it. In a later survey, two dogs of mixed breed with this pair were first blocked by
-    seven months of age, and both died or were put down before they were two. Neither study tells how many dogs with
-    this pair stay well. In a survey of about a million dogs, 19 carried two copies. A dog that strains and passes no
-    urine needs a vet at once. Your vet can test the urine and plan food and medicine.
+    cystine, which can form stones in the bladder. In one study, four of six sick Australian Cattle Dogs had this
+    pair, and males fell ill earlier with it. In a later survey, two dogs of mixed breed with this pair were first
+    blocked by seven months of age, and both died or were put down before they were two. Neither study tells how many
+    dogs with this pair stay well. In a survey of about a million dogs, 19 carried two copies. A dog that strains and
+    passes no urine needs a vet at once. Your vet can test the urine and plan food and medicine.
 - genotype: T/TCACCAC
   state: risk
   phenotype: 'Cystine bladder stones: one copy'
   conclusion: >-
-    Your dog carries one copy of six missing letters in the gene SLC3A1. In one small study, two of six Australian
-    Cattle Dogs with stones of cystine in the bladder had one copy. It was milder than with two. A later survey
-    followed one young dog with one copy, and it had shown nothing by about nine months. A dog that strains and passes
-    no urine needs a vet at once. Your vet can test the urine.
+    Your dog carries one copy of six missing letters in the gene SLC3A1. The warning is for males, above all males
+    that are not castrated. In two small studies of Australian Cattle Dogs, three males with one copy had had bladder
+    stones. Two more had much cystine in the urine and no stones, and it fell sharply after castration. Five females
+    with one copy had neither, so the risk for a female is uncertain. How many dogs with one copy ever form stones is
+    not known. Your vet can measure the cystine in the urine. A dog that strains and passes no urine needs a vet at
+    once.
 - genotype: TCACCAC/TCACCAC
   state: neutral
   phenotype: 'Cystine bladder stones: no copies'
   conclusion: >-
     Your dog has the ordinary pair here in the gene SLC3A1, and none of the six missing letters found in Australian
-    Cattle Dogs with bladder stones. Other changes and other kinds of stones exist, so a dog that strains to pass urine
-    needs a vet at once.
+    Cattle Dogs with bladder stones. Other changes and other kinds of stones exist, so a dog that strains to pass
+    urine needs a vet at once.
 studies:
 - note: pmid-24001348
   quote: q1
@@ -59,6 +64,16 @@ studies:
   study_design: case series
   statistical_test: >-
     Reading the gene in sick dogs and measuring cystine in their urine
+  curator: claude-opus-5-6
+- note: pmid-41600767
+  quote: q1
+  role: other
+  trait: cystine_stones
+  population: >-
+    Eleven related adult Australian Cattle Dogs, six males and five females
+  study_design: family study
+  statistical_test: >-
+    Reading the change in each dog and measuring cystine in the urine, in two males before and after castration
   curator: claude-opus-5-6
 - note: pmid-36848397
   quote: q34

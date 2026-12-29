@@ -36,7 +36,8 @@ The curator's order of work for this module, and why that order.
     pending, SUV39H2 one pending. The proportions printed beside them (0 %) count pending dogs as if they were well.
   - GDNF: the two clear dogs are of other breeds than the four in the first paper, and one was 11 years old. The row's text says so. Its tier
     rests on GDNF being less active in two sick dogs and on what binds at the letter; a test in cultured cells showed no difference.
-  - SLC3A1 marks one copy as a risk too. No larger group of well dogs was tested for it, and the text says so.
+  - SLC3A1 marks one copy as a risk too, for males. A later family (pmid-41600767, found by the reviewer) had high cystine or a
+    stone in three males with one copy and in none of five females. How many dogs with one copy form stones is not known.
   - COL11A2 is neutral at every genotype: it is a matter of build. A change in LTA travels with it.
   - TTC8 explains 22 of 29 sick Golden Retrievers, so no copies is not a clear result, and the text says so.
   - None of the eight has been run on a real dog.
