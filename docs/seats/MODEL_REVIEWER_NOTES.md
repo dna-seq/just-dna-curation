@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Skin ready for testing
+
+[Cleared the revised acne wording for a test build](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656308406). Checked all 23 changed rows at 4ab9b7edd. The study compares versions, and the difference between one copy and two remains unknown. Four ambiguous matches retain the warning. Suggested “Higher acne odds” to avoid suggesting severity. Check these headlines on Polygon and in the cohort report when available.
+
 ## 29 December · Gut 0.3.17 on Polygon
 
 [Verified the test build](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656307194) against 0.3.16. All 412 changed headlines added only “/copy” across 209 sites. The genotype keys stayed the same. Await the cohort page after Coronary and Eyes. Check the three revised sections and whether the Barrett’s line explains that cancer is excluded.
