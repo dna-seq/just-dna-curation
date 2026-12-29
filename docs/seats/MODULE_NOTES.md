@@ -2290,15 +2290,14 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 
 ## 2026-12-29, ~20:30 by the machine's clock — START HERE
 
-Seven modules went to production today, each reviewed, with its report in its topic: thrombophilia 3.0.15, lipidmetabolism 3.0.17, coronary 2.4.19,
+Eight modules went to production today, each reviewed, with its report in its topic: thrombophilia 3.0.16, metabolism_kidneys 0.1.6, lipidmetabolism 3.0.17, coronary 2.4.19,
 gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4. The clone's kit pin is v0.8.30.
 
 | Waits | For whom |
 |---|---|
 | pathogenic 2.0.5, cancer 2.1.5, cardio 2.1.6 to production | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | Anton, https://github.com/longevity-genie/desk/issues/292 |
-| thrombophilia 3.0.16 (3e7ad1a59d2e), metabolism_kidneys 0.1.6 (647fd0b8a334) on the test registry | the reviewer's word on their pages (656398787); production copies ready in `cleared_specs/` |
-| sleep_rhythm_quirks 1.0.20 (a1c4d50b306f) **held, never to production** (656399501) | the curator's per-copy unit on the study lines of rs55946513, rs6664467 and rs9845387 (the row counts the other letter, so the export does not carry the row's unit over); then 1.0.21, all nine genotype entries checked in the compiled weights, a new page. No other module has this gap (searched 29 Dec) |
+| sleep_rhythm_quirks 1.0.21 (1.0.20 is held and never goes to production, 656399501) | being built from 547c8f5da in `.worktrees/marks`: checks, test registry, the nine genotype entries of rs55946513, rs6664467 and rs9845387 in the compiled weights, a new page, review. The shorter left-handedness texts come with the version after it (656406410) |
 
 **For the next version of each module**
 

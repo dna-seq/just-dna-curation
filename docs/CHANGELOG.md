@@ -1,5 +1,6 @@
 ## 2026-12-29
 
+- **thrombophilia 3.0.16 and metabolism_kidneys 0.1.6 are in production** (just-dna-seq), each cleared by the model-reviewer on its family page, with the digests of the test registry.
 - **Sleep: three insomnia places state "per copy" on their study line** (rs55946513, rs6664467, rs9845387). Our rows count the less common version and the study counted the other one, so the export did not carry
   the unit across. The study's figures and ours stay as they were; a trial export differs from the held 1.0.20 in these three cells only.
 - **thrombophilia 3.0.16, sleep_rhythm_quirks 1.0.20 and metabolism_kidneys 0.1.6 are on the test registry.** A headline no longer gives one copy and two copies the same figure without
