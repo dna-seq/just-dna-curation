@@ -2252,11 +2252,11 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 |---|---|---|
 | thrombophilia 3.0.15 | production, dbc59a5afbc3 | nothing; reviewed, report posted |
 | lipidmetabolism 3.0.17 | production, a37ac5038047 | nothing; reviewed, report posted |
-| coronary 2.4.19 | test registry, 6ed7516b45ea | just-dna-lite/lead's desktop fix (a long effect size runs into the next card, 656300111), the reviewer's word, then production |
+| coronary 2.4.19 | production, 6ed7516b45ea | nothing; reviewed, report posted |
 | gut_liver_teeth 0.3.16 | production, 36ee3726c21e | nothing; reviewed, report posted |
 | gut_liver_teeth 0.3.17 | test registry, 46e9a11240da | page, review, then production |
 | skin_looks 0.4.14 | test registry, 41bdf26c6b22 | page, review, then production (told the reviewer that it waits for them) |
-| dog_traits 0.1.3 | test registry, 91d6d139ed2f | the run on eight dogs, review, then the first production release |
+| dog_traits 0.1.3 | test registry, 91d6d139ed2f | the reviewer's word on the three dog pages (656309886), then the first production release |
 | eyes_ears 0.3.14 (0.3.13 never goes to production) | test registry, 876569531cf8 | page, review, then production |
 | cancer 2.1.5, pathogenic 2.0.5, cardio 2.1.6 | test registry | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | test registry | Anton, https://github.com/longevity-genie/desk/issues/292 |

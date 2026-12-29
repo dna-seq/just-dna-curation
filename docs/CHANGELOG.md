@@ -1,5 +1,6 @@
 ## 2026-12-29
 
+- **coronary 2.4.19 is in production** (just-dna-seq), cleared by the model-reviewer on the family page, with the digest of the test registry (6ed7516b45ea).
 - **skin_looks 0.4.14 is on the test registry**: 23 acne headlines give their figure to the version, six other results say "per copy", and the MITF melanoma result says when a family
   history is worth raising with a doctor. Compared line by line with 0.4.12, only these 30 results differ, and no figure or direction changed.
 - **gut_liver_teeth 0.3.17 is on the test registry**: 209 results for diverticular disease, inguinal hernia and irritable bowel say that their figure is for each copy.
