@@ -2306,6 +2306,8 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 - **skin_looks:** "Higher acne odds" for "More acne" (656308825), once the curator has changed the rows.
 - **cat_traits:** correct "0.1.3 was not released" in the README.
 - **dog_traits:** the rest of the 87 candidates, as the curator writes them.
+- **cancer (after 2.1.5):** the 40 prostate rows marked `males_only` (D51, 656379620), the curator's, after the headline corrections. No release of its own. 2.1.5 waits for Anton
+  without the mark. At the build, check that all 40 rows carry it in the exported table and that the family page shows red for men only.
 
 **How to work**
 
