@@ -32,7 +32,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 24 | statin_response | curator | 0.3.8 in production (just-dna-seq, 26 Dec); next: the direction of the SLCO1B1 medicine rows |
 | 25 | drug_response | curator | seven medicines through CYP2C19 in production (0.2.1 of 27 Dec, republished by the registry as 0.2.2); no new release: on seven real genomes CYP2D6 cannot be read and TPMT gives no called pair, so their thirteen medicines wait (0.3.3 on the test registry is the record) |
 | 26 | dog_traits | curator | curating: widened on Anton's word (27 Dec), inherited illness first, from the scout's 36 candidates; the first ten rows compile on ROS_Cfam_1.0 and ran on six real dogs |
-| 27 | cat_traits | curator | ready: requirements written 27 Dec; 33 candidates in the scout's table; just-dna-lite's lead holds six real cats to run it on. Written before the dog widening, because no cat module exists at all |
+| 27 | cat_traits | curator | 0.1.3 on the test registry, run on real cats of six breeds and cleared by the model-reviewer (29 Dec); the next build adds ten places for storage diseases of kittens |
 | 28 | reproductive_health | | on hold on Anton's word (28 Dec: the chart's figures and the cat and dog reports come first); then waits for REQUIREMENTS.md: endometriosis, uterine fibroids, polycystic ovary syndrome, heavy periods, prolapse and enlarged prostate fit no module (the scout, 28 Dec); studies in `scout/leads/largest-study-per-illness.tsv`; the name is a working one |
 
 States: `waits for REQUIREMENTS.md`, `ready`, `curating`, `blocked: <why>`, `done <version>`.

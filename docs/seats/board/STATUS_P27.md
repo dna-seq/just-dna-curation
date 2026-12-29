@@ -1,5 +1,5 @@
-🟡 **#27 Cat traits — new on 27 Dec, first version being written from 33 checked variants**
-📊 **Coverage:** none yet. The scout's table holds 33 variants with their papers, breeds and positions on both cat assemblies: coat, build and inherited illness. Illness is written first.
-🔬 **Real cats to run it on:** just-dna-lite's lead holds six cats of six breeds from a public survey of 11,036 cats, each with its genotypes.
-📄 **Reports:** none yet.
-➡️ **Next:** the curator writes the rows; a first build that can be run on the six cats is estimated for the evening of 29 Dec.
+🟢 **#27 Cat traits — version 0.1.3 is on the test registry, run on real cats and cleared by the model reviewer**
+📊 **Coverage:** 87 exported lines. They cover long hair, blood type B, coat colours and inherited illnesses of muscle, eye, kidney and joints.
+🔬 **Real cats:** just-dna-lite's lead ran public survey cats of six breeds. Long hair was read as expected in 59 of 61 cases; the other two are a Maine Coon and a Ragdoll whose files list two changes as separate records, and their text says what is not covered.
+📄 **Reports:** [six breeds](https://longevity-genie.zulipchat.com/user_uploads/98843/0W8yqHBvmvWimq14W7wDfqP7/cats-six-breeds-traits-0.1.3.html) · [five long-haired cats compared](https://longevity-genie.zulipchat.com/user_uploads/98843/27ojMe7rOOMWGdr6eNQs07O_/cats-long-hair-direct-0.1.3.html) · [the same on a phone](https://longevity-genie.zulipchat.com/user_uploads/98843/JQjioLWaYSlpG4KL6kzYvs4S/cats-long-hair-phone-0.1.3.png)
+➡️ **Next:** the module seat builds the next version with ten places for storage diseases of kittens, which the reviewer passed for a test build. A cleared version then goes to production.
