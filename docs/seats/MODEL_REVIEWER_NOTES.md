@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Dog traits 0.1.1 on Polygon
+
+[Verified the test build and sent README feedback](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656142210). Reran reader and row checks at b9ba0331f. Polygon digest b19cc4a95719 and all three file checksums matched. Compared 111 genotype results at 37 sites with the b8fb5c741 export, including both revised labels. Read the committed README and requested narrower claims for sight, skin, gait and paws. CBD103 and MC1R remain unverified. Await Lite’s [real dog run](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656141442) before clearance.
+
 ## 29 December · Dog traits and cancer comparison
 
 Done when the revised dog report states which animals the evidence covers and the cancer comparison retains each study figure once on both phone and desktop.
