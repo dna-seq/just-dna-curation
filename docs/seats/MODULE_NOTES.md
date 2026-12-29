@@ -2255,7 +2255,7 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 | coronary 2.4.19 | test registry, 6ed7516b45ea | page, review, then production |
 | gut_liver_teeth 0.3.16 | test registry, 36ee3726c21e | page, review, then production |
 | dog_traits 0.1.3 | test registry, 91d6d139ed2f | the run on eight dogs, review, then the first production release |
-| eyes_ears 0.3.13 | test registry, 1c9662fc5251 | page, review, then production |
+| eyes_ears 0.3.13 | test registry, 1c9662fc5251; **held, never to production** | the curator's corrected rows, then a new version |
 | cancer 2.1.5, pathogenic 2.0.5, cardio 2.1.6 | test registry | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | test registry | Anton, https://github.com/longevity-genie/desk/issues/292 |
 
@@ -2267,3 +2267,6 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
   carrier text (656250992).
 - **rs74315329 (eyes_ears):** asked the curator (656270123) whether it takes the next-step mark, for the version after 0.3.13.
 - **cat_traits:** at its next version, correct "0.1.3 was not released" in the README.
+- **Two-copy headlines with a one-copy figure** (the reviewer, 656277239): the headline gives two copies a number without "/copy" while the text says the study gives none for two.
+  Eyes and ears 13 rows (rs74315329 and twelve Fuchs rows), Gut 197, Skin 24; Gut and Skin show it in production. The curator corrects the rows. Asked the
+  reviewer whether Gut 0.3.16 waits for it; the default is no. The MYOC text must also say that the 177 carriers in UK Biobank had one copy.
