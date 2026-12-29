@@ -2297,7 +2297,8 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 |---|---|
 | pathogenic 2.0.5, cancer 2.1.5, cardio 2.1.6 to production | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | Anton, https://github.com/longevity-genie/desk/issues/292 |
-| thrombophilia 3.0.16 (3e7ad1a59d2e), sleep_rhythm_quirks 1.0.20 (a1c4d50b306f), metabolism_kidneys 0.1.6 (647fd0b8a334) on the test registry | just-dna-lite/lead's family pages, then the reviewer; production copies ready in `cleared_specs/` |
+| thrombophilia 3.0.16 (3e7ad1a59d2e), metabolism_kidneys 0.1.6 (647fd0b8a334) on the test registry | the reviewer's word on their pages (656398787); production copies ready in `cleared_specs/` |
+| sleep_rhythm_quirks 1.0.20 (a1c4d50b306f) **held, never to production** (656399501) | the curator's per-copy unit on the study lines of rs55946513, rs6664467 and rs9845387 (the row counts the other letter, so the export does not carry the row's unit over); then 1.0.21, all nine genotype entries checked in the compiled weights, a new page. No other module has this gap (searched 29 Dec) |
 
 **For the next version of each module**
 
