@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 29 December · Prefer Dog traits 0.1.2 for production review
+
+[Checked the seven dogs on 0.1.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656185882). Matched attachments to output and all genotype calls and conclusions to Polygon. Default filters retained 94 calls and allowing flagged sites gave 119. Every remaining site was unavailable. Opened all details at 390 and 1440 px, no overflow. External links intercepted. Some desktop headings did not change sort order, including person columns with no differences where sorting is disabled. [Asked Lite](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656185675) for visible labeling of the relaxed run and a fix for the unconditional SLC3A1 badge. **Not real data: invented.** Both examples showed higher risk though the evidence for females is uncertain. No real dog had that call.
+
+[Verified Polygon 0.1.2](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656186261) at 459a82462. Digest 952c9ec8c25d, all three checksums and 135 results match. All earlier rows unchanged. README includes the PNPLA1 limitation and revised cautions. Check the same dogs on this build and resolve the badge before clearance. Use the default report for the board.
+
 ## 29 December · Eight additions after dog traits 0.1.1
 
 [Sent the review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656147794) for b162eccce. Recheck the one-copy P2RY12 precaution for uncertainty about another variant. PDE6A carriers stay neutral for inherited sight loss. The high-dose sildenafil comparison used archived untreated carrier tissue and cannot establish the effect of usual doses. Verified all three genes in the draft README. [Cleared the eight additions for the 0.1.2 test build](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656148471). Check the revised drug comparison and bleeding caution before production, then review the real dog report.
