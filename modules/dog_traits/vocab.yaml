@@ -89,8 +89,8 @@ groups:
     method: expert-curated
     category: "Sight that fails in adult life, from the light-sensing cells dying"
     source: >-
-      the papers with PMID 16938425, 30889179 and 31117272, with positions and counted dogs from Donner 2023 (PMID
-      36848397)
+      the papers with PMID 16938425, 30889179, 31117272 and 21738669, with positions and counted dogs from Donner 2023
+      (PMID 36848397)
   retina_blisters_lead:
     method: expert-curated
     category: "Raised patches of fluid at the back of the eye, from puppyhood (multifocal retinopathy)"
@@ -138,7 +138,7 @@ groups:
     method: expert-curated
     category: "Vitamin B12 that the gut cannot take up, which can be treated"
     source: >-
-      the paper with PMID 23613799, with positions and counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 23613799 and 23746554, with positions and counted dogs from Donner 2023 (PMID 36848397)
   male_with_womb_lead:
     method: expert-curated
     category: "Males born with a womb beside their male organs (persistent Müllerian duct syndrome)"

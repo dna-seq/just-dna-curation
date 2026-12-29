@@ -26,13 +26,14 @@ The curator's order of work for this module, and why that order.
 
 ## Done
 
-- **Nine more illness rows, 2026-12-29**, which makes 29 rows. Tier F: SLC37A2. Tier S: PNPLA1, NIPAL4. Tier A: VWF, CUBN, SLC4A3,
+- **Nine more illness rows, 2026-12-29**, which makes 29 rows. Tier F: SLC37A2, CUBN. Tier S: PNPLA1, NIPAL4. Tier A: VWF, SLC4A3,
   AMHR2, ENAM's P239L, TUBB1. PNPLA1, TUBB1 and the test paper on VWF are held as abstracts.
   - **NIPAL4's place is printed twice in its paper, 100 letters apart.** The abstract says 4:52737379 and the text 4:52737279. The
     deleted C of the gene is a G on the forward strand, which CanFam3.1 has at the second place and not at the first (a T).
     The row is 4:52737277 TG>T, the leftmost spelling. The survey and one line of the scout's table follow the abstract.
   - VWF marks one copy as a risk too, on one breed; other breeds are described as needing two.
-  - CUBN travels with a second change, in MRC1, in every dog counted, so the counts cannot tell them apart.
+  - CUBN travels with a second change, in MRC1, in the first study. A second study (pmid-23746554) found little of CUBN's own
+    protein in sick dogs, which speaks for CUBN and raised the row from tier A to F on the reviewer's reading.
   - PNPLA1 exchanges three letters for eight. A caller that writes it in two pieces will not match the row.
   - TUBB1 is neutral at every genotype: all 20 dogs of its study were healthy.
   - AMHR2 matters only in males, and the row says so, because the module does not read a dog's sex.

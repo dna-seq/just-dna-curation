@@ -5,14 +5,19 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 ## State (2026-12-29, later the same day, unattended)
 
 **Dog traits: 19 illness rows written in two batches**, which makes 29 rows. The first ten are pushed (a920ee2ef, reworded in
-ae8ebed33) and the module seat builds 0.1.1 from them. The other nine come after, in seven new sections, and need seven more
-README lines. Tiers, limits and what comes next: `modules/dog_traits/PROGRESS.md`.
+ae8ebed33) and the module seat builds 0.1.1 from them. The other nine (bc98ffa23, then reworded on the model-reviewer's reading:
+SLC4A3, AMHR2, VWF, PNPLA1 and CUBN) go into the version after, in seven new sections, and need seven more README lines. Tiers, limits and what comes next: `modules/dog_traits/PROGRESS.md`.
 **Checks on the 29 rows:** rows, quotes (187), indels, reader and export pass; `check alleles` ends at exit 4 with no mismatch, two older
 coat rows without a reference on the newest assembly. pytest not run. None of the 19 has met a real dog yet.
 **Generators:** `notes_d1.py`, `rows_d1.py`, `notes_d2.py`, `rows_d2.py` in the curator scripts folder, `dog/`; `place.py` says which
 codon a place falls in and `shift.py` translates a change that moves the reading frame.
 **A place printed in an abstract is checked against the genome like any other:** NIPAL4's abstract is 100 letters off its own text, and
 the survey copied it.
+**Third dog batch, papers fetched and first read, nothing written:** SUV39H2 N324K (dry nose, 26 of 26 sick Labradors), VPS11 (unsteady walk,
+Rottweilers, seven of seven), TTC8 (sight, 22 of 29 sick Golden Retrievers), ADAMTS17's six-letter deletion (Shar-Pei), then
+COL11A2, KLKB1, CAT, ANO6, ADAMTS10, SLC3A1, GDNF, KCNJ10, IQCB1, PDE6A and P2RY12. CHRNE's paper has no text.
+**A share in a summary may mix groups:** SLC4A3's 44 % was the sick dogs with one copy and with none together. Take counts from the table.
+**A limit written in a note belongs in the reader's text too,** when it changes what an owner would expect (CUBN's kidney leak).
 **Cat traits:** 0.1.3 is in production; 0.1.4, on the test registry, equals my export line for line, and just-dna-lite's run on real
 cats read every place right (655993631).
 **A record in the article cache is written from its own file**: a copied source record once carried another paper's checksum

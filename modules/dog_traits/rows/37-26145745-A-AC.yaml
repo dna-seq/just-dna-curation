@@ -3,16 +3,17 @@ group: adult_sight_loss_lead
 trait: adult_sight_loss
 verdict: added
 verdict_reason: >-
-  An extra C in SLC4A3 behind a loss of sight in Golden Retrievers. Tier A: one study, 56.3 % of sick dogs with two
-  copies (pmid-21738669#q1) and 99.7 % of well ones with one or none (pmid-21738669#q2). About 44 % of sick dogs have
-  another cause (pmid-21738669#q3), so no copy is not a promise. The early stop is read from the letters
+  An extra C in SLC4A3 behind a loss of sight in Golden Retrievers. Tier A: one study, 45 of 80 sick dogs with two
+  copies against one of 369 clear ones (pmid-21738669#q7). Eight sick dogs had one copy (pmid-21738669#q8) and 27 none
+  (pmid-21738669#q9), so other causes exist and no copy is not a promise. Of 48 dogs with two copies, 45 were sick, and
+  the other three were seen at four to seven years (pmid-21738669#q10). The early stop is read from the letters
   (pmid-21738669#q5). The survey writes the C at the end of its run (pmid-36848397#q22); the row is the leftmost
   spelling, 37:26145745 A>AC.
 tier:
   value: A
   cites:
-  - pmid-21738669#q1
-  - pmid-21738669#q2
+  - pmid-21738669#q7
+  - pmid-21738669#q9
 flags:
 - token: 'breed_limited'
   cites:
@@ -26,30 +27,33 @@ genotypes:
   phenotype: 'Sight loss (SLC4A3): no copies'
   conclusion: >-
     Your dog has the ordinary pair here in the gene SLC4A3, and none of the extra letter found in Golden Retrievers
-    with failing sight. About 44 % of the sick Golden Retrievers in the study did not have it either. Dogs lose their
-    sight for many other reasons, several of them inherited, so a dog that bumps into things still needs a vet.
+    with failing sight. In the study, 27 of the 80 Golden Retrievers with failing sight also had no copies of this
+    change. Dogs lose their sight for many other reasons, several of them inherited, so a dog that bumps into things
+    still needs a vet.
 - genotype: A/AC
   state: neutral
   phenotype: 'Sight loss (SLC4A3): one copy'
   conclusion: >-
     Your dog carries one copy of an extra letter in the gene SLC4A3, found in Golden Retrievers with failing sight. The
-    loss of sight takes two copies, so one copy is a carrier. A dog with one copy passes it to about half of its
-    puppies, and two carriers can have sick puppies.
+    loss of sight that goes with this change takes two copies, so one copy is a carrier. A dog with one copy passes it
+    to about half of its puppies, and two carriers can have sick puppies. Eight of the 80 sick dogs in the study had
+    one copy, which points to another cause in them.
 - genotype: AC/AC
   state: risk
   phenotype: 'Sight loss (SLC4A3): two copies'
   conclusion: >-
     Your dog carries two copies of an extra letter in the gene SLC4A3. With this pair, Golden Retrievers slowly lose
-    their sight in adult life. In one study, 56.3 % of sick dogs had this pair, and almost no dog known to be well did.
-    In the breed it is most often found at about six years of age. In a survey of about a million dogs, 25 carried two
-    copies. Have a vet look at your dog's eyes.
+    their sight in adult life. In one study, 45 of 48 dogs with this pair were losing their sight, and the other three
+    were still between four and seven years old when examined. In the breed it is most often found at about six years
+    of age. In a survey of about a million dogs, 25 carried two copies. Have a vet look at your dog's eyes.
 studies:
 - note: pmid-21738669
-  quote: q1
+  quote: q7
   role: anchor
   trait: adult_sight_loss
   population: >-
-    945 Golden Retrievers from Europe and the USA, sick, well and not examined
+    945 Golden Retrievers from Europe and North America: 80 sick, 369 clear, 39 parents or puppies of sick dogs, and
+    457 of unknown state
   study_design: case-control
   statistical_test: >-
     Searching the genome for what sick dogs share, then counting copies in more dogs

@@ -3,15 +3,20 @@ group: b12_uptake_lead
 trait: b12_uptake
 verdict: added
 verdict_reason: >-
-  A deleted letter in CUBN, c.8392delC, behind the failure of Border Collies to take up vitamin B12. Tier A: one study,
-  all seven sick dogs with two copies, and of 193 well ones 12 with one and 181 with none (pmid-23613799#q1). A second
-  change, in MRC1, stood in the same dogs (pmid-23613799#q2), so the counts cannot tell the two apart; CUBN is known to
-  take up the vitamin (pmid-23613799#q3). The place is the survey's (pmid-36848397#q21) and the codon's: on
+  A deleted letter in CUBN, c.8392delC, behind the failure of Border Collies to take up vitamin B12. Tier F: sick dogs
+  had about 20 times less of the gene's protein in gut and kidney (pmid-23746554#q2) and took the vitamin up poorly
+  (pmid-23746554#q3), and the change goes with the illness, all seven sick dogs with two copies, and of 193 well ones
+  12 with one and 181 with none (pmid-23613799#q1), as it does in a second study of three families (pmid-23746554#q4);
+  whether any dog was in both is not known. Injections relieved the symptoms of two dogs (pmid-23746554#q6), and the
+  loss of protein in urine stayed (pmid-23746554#q7). A second change, in MRC1, stood in the same dogs of the first
+  study (pmid-23613799#q2); the missing protein is CUBN's own, which speaks for this one. How many dogs with two copies
+  fall ill outside these families is not known. The place is the survey's (pmid-36848397#q21) and the codon's: on
   NM_001003148.1, forward strand, the C at 2:19974334 is lost and the protein stops three residues on, as the paper
   says. The row is the leftmost spelling.
 tier:
-  value: A
+  value: F
   cites:
+  - pmid-23746554#q2
   - pmid-23613799#q1
 flags:
 - token: 'breed_limited'
@@ -24,8 +29,9 @@ genotypes:
   conclusion: >-
     Your dog carries two copies of a missing letter in the gene CUBN. With this pair the gut may not take up vitamin
     B12, and without it a dog falls ill. All seven sick Border Collies in one study had this pair, and none of the 193
-    well ones did. It can be treated: the sick dogs recovered fully on regular vitamin B12 injections. Ask your vet to
-    measure the vitamin in your dog's blood.
+    well ones did. A second study found very little of the gene's protein in the gut of sick dogs. Not every dog with
+    this pair has to show signs. It can be treated. In two dogs, vitamin B12 injections relieved the symptoms within
+    weeks. The dogs still lost protein in their urine. Ask your vet to measure the vitamin in your dog's blood.
 - genotype: A/AC
   state: neutral
   phenotype: 'Low vitamin B12: one copy'
@@ -49,6 +55,16 @@ studies:
   study_design: case-control
   statistical_test: >-
     Searching the genome for what sick dogs share, then counting copies in more dogs
+  curator: claude-opus-5-6
+- note: pmid-23746554
+  quote: q2
+  role: other
+  trait: b12_uptake
+  population: >-
+    Three families of Border Collies, sick and well, and 95 unrelated well Border Collies
+  study_design: family study
+  statistical_test: >-
+    Measuring the gene's RNA and protein in gut and kidney, and following the change through the families
   curator: claude-opus-5-6
 - note: pmid-36848397
   quote: q21

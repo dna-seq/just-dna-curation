@@ -33,7 +33,7 @@ genotypes:
     extraction, so that bleeding can be planned for.
 - genotype: A/G
   state: risk
-  phenotype: 'Easy bleeding: one copy'
+  phenotype: 'Bleeding in Kromfohrländers: one copy'
   conclusion: >-
     Your dog carries one copy of the A version in the gene VWF. In a study of Kromfohrländer dogs, 23.2 % with one copy
     had shown bleeding signs, and none without it had. In most other breeds the illness is said to take two copies.

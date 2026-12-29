@@ -23,7 +23,7 @@ flags:
 genotypes:
 - genotype: A/A
   state: risk
-  phenotype: 'Male with a womb: two copies'
+  phenotype: 'Persistent womb in males: two copies'
   conclusion: >-
     Your dog carries two copies of the A version in the gene AMHR2. This matters only in males. A male with this pair
     is born with a womb beside his male organs. He looks like any male, but in about half of such dogs one or both
@@ -31,14 +31,14 @@ genotypes:
     male, show this result to your vet. A female with this pair is not ill from it, but passes it on.
 - genotype: A/G
   state: neutral
-  phenotype: 'Male with a womb: one copy'
+  phenotype: 'Persistent womb in males: one copy'
   conclusion: >-
     Your dog carries one copy of the A version in the gene AMHR2. Males with one copy were normal in the study, so one
     copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can have sick
     puppies.
 - genotype: G/G
   state: neutral
-  phenotype: 'Male with a womb: no copies'
+  phenotype: 'Persistent womb in males: no copies'
   conclusion: >-
     Your dog carries two copies of the G version in the gene AMHR2, the ordinary pair, and none of this change. A
     testicle that stays inside the body has other causes too and needs a vet.

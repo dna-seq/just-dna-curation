@@ -5,11 +5,11 @@ verdict: added
 verdict_reason: >-
   The change behind the scaly skin of Golden Retrievers, a stop in PNPLA1. Tier S: every sick dog of the paper that
   found it had two copies (pmid-22246504#q1), and it holds in puppies examined apart, 36 of 40 with two copies scaling
-  (pmid-26178606#q1). Not tier F: the summary does not say what was tested. Often mild: scaling had gone within a year
-  in 23 of 28 puppies (pmid-26178606#q4), and of 48 breeding dogs, 15 with two copies, three had signs
-  (pmid-29738490#q1, #q2). Three letters become eight; a caller may write that in two pieces, and such a file will not
-  match this row. The place is the survey's (pmid-36848397#q18) and the codon's: on NM_001290109.1, forward strand, the
-  change starts at residue 482 and stops the protein at 492.
+  (pmid-26178606#q1). Not tier F: the summary does not say what was tested. Often mild: a year on, 23 of 28 scaly
+  puppies had not developed the typical signs (pmid-26178606#q4) and five kept mild scaling (pmid-26178606#q5), and of
+  48 breeding dogs, 15 with two copies, three had signs (pmid-29738490#q1, #q2). Three letters become eight; a caller
+  may write that in two pieces, and such a file will not match this row. The place is the survey's (pmid-36848397#q18)
+  and the codon's: on NM_001290109.1, forward strand, the change starts at residue 482 and stops the protein at 492.
 tier:
   value: S
   cites:
@@ -40,10 +40,11 @@ genotypes:
   state: risk
   phenotype: 'Scaly skin (PNPLA1): two copies'
   conclusion: >-
-    Your dog carries two copies of a change in the gene PNPLA1. With this pair the skin sheds flakes, often from
-    puppyhood. In one study, 36 of 40 Golden Retriever puppies with this pair had scaly skin at eight weeks. It is
-    often mild: a year later it had gone in 23 of 28 scaly puppies. In a survey of about a million dogs, 1,274 carried
-    two copies. A vet can help with flaking, itching or sore skin.
+    Your dog carries two copies of a change in the gene PNPLA1. This pair can cause flaking skin, often from puppyhood.
+    In one study, 36 of 40 Golden Retriever puppies with this pair had scaly skin at eight weeks. It is often mild: a
+    year later, 23 of 28 scaly puppies had not developed the typical signs of the illness, and the other five had mild
+    scaling. In a survey of about a million dogs, 1,274 carried two copies. A vet can help with flaking, itching or
+    sore skin.
 studies:
 - note: pmid-22246504
   quote: q1
