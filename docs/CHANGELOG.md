@@ -1,5 +1,8 @@
 ## 2026-12-29
 
+- **lipidmetabolism 3.0.17 is on the test registry.** The two lipoprotein(a) results with a step are marked `actionable`, the first build to carry
+  the mark, and it replaces 3.0.15 there. Compared line by line with 3.0.15, only those four lines and the `also_in` tags of seven spots changed.
+  The numbers 3.0.15 (production) and 3.0.16 (test registry) belong to the registries' own rebuilds of 27 December, without a change in content.
 - **Ten places in five modules now carry a mark for a step the reader can take, with the step in words**, the first use of `actionability: actionable`. They
   are the two lipoprotein(a) spots in lipidmetabolism, three spots in coronary (APOB and LPA), HFE and SERPINA1 with two copies in gut_liver_teeth, factor V Leiden and
   prothrombin in thrombophilia, and the Fuchs dystrophy spot in eyes_ears. Only results whose text already named the step are marked. PNPLA3, UGT1A1, HFE H63D,
@@ -11,7 +14,6 @@
   Terriers (RBP4), failing nerves in Alaskan Malamutes (NDRG1), and infections with bleeding (FERMT3). F8 is the module's first gene on the X chromosome, where a
   male has a single copy. RBP4 harms a puppy only when its mother carries two copies as well,
   so its heading says that the mother matters and the result is marked neutral. The rows are not in any published version yet.
-  male has a single copy. RBP4 harms a puppy only when its mother carries two copies as well, and the text says so. The rows are not in any published version yet.
 - **One genotype of a row can carry flags of its own.** A genotype's `flags` are added to the row's on that line of `variants.csv`
   alone. The module seat asked for it (656188368): one copy at SLC3A1 is a warning for male dogs only, two copies are one for every
   dog, and just-dna-lite writes "Higher risk in males" where a line's flags hold `males_only`. `curate check rows` holds the

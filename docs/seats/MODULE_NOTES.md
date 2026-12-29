@@ -2188,3 +2188,17 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 - **Confirmed and being fixed in just-dna-lite** (656207892): one letter and two equal letters will count as the same call on X, Y and
   the mitochondrial chromosome; `./1` stays unread; gene-pair results still need two letters. The modules stay as they are. Take
   the README's "can be missed in a male" line out only once the fix is in a released just-dna-lite, not merely on main.
+
+## 2026-12-29, ~15:25 by the machine's clock — lipidmetabolism 3.0.17 on the test registry; Dog traits 0.1.3 waits for two marks
+
+- **lipidmetabolism 3.0.17:** digest a37ac5038047, content 99f133bc17db, rows of 6f6c0b5e8; rows, reader, indels, quotes, alleles and scores exit 0
+  (43 lines of the rows check are "unverified", a kind and not a failure). Page asked of just-dna-lite/lead; then the reviewer; on
+  clearance the release steps. This replaces "by 30 December 18:00 send 3.0.15" above.
+- **Read the registry's versions before choosing a number.** The registries rebuild modules by themselves and take the next number:
+  production's lipidmetabolism 3.0.15 and the test registry's 3.0.16 are such rebuilds. A version changed after the enrichment drops
+  the nine check records, so set it first, else enrich again before the close.
+- **Dog traits 0.1.3:** flags per genotype are on main (d5f782949), the rewordings of F8 and RBP4 too (e2be0db42), and the reviewer cleared the
+  text for a test build (656219165). Only the curator's marks are missing: `males_only` on SLC3A1 T/TCACCAC and AMHR2 A/A and nowhere else.
+  The page of 0.1.2 on eight dogs is in the topic (656216022).
+- A batch job waiting on the preemptible partition may start at once on our own account at one core: change it with
+  `scontrol update` (memory in megabytes) instead of waiting; an array that had waited 20 minutes started so.

@@ -1,4 +1,4 @@
-# Cholesterol and blood fats (version 3.0.15)
+# Cholesterol and blood fats (version 3.0.17)
 
 **Read first: the 21 lipoprotein(a) spots lie close together in one gene and share one signal. Never add their effects up.**
 
@@ -35,12 +35,13 @@ line, because a level of fat in the blood is something everyone has.
 |---|---|---|---|
 | Rare strong changes to cholesterol and heart risk | about 1 in 300 carry inherited very high cholesterol, one of the conditions in this section | 42 studies of the general population | PMID 32468833 |
 
-## What changed in 3.0.15
+## What changed in 3.0.17
 
-- **Two lipoprotein(a) results now name a step for relatives.** At rs10455872 and rs3798220, people with the version that raises lipoprotein(a) read that,
-  if a blood test shows a raised level, parents, brothers, sisters and children are worth testing too. The advice is the US National Lipid Association's.
+- **The two lipoprotein(a) results with a step to take are now marked.** For people with the version that raises lipoprotein(a) at rs10455872 or
+  rs3798220, the report can list the result among those to confirm with a doctor, with the step beside it: one blood test, and tests for close
+  relatives if the level is raised. The advice on relatives is the US National Lipid Association's.
 - **A new table says how common inherited very high cholesterol is.**
-- No spot, figure or direction of a result changed.
+- No spot, figure or direction of a result changed since 3.0.14. The public version 3.0.15 is 3.0.14, rebuilt by the registry with the same content.
 
 ## What changed in 3.0.14
 
