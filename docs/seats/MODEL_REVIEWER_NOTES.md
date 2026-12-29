@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Dog wording resolved
+
+[Cleared the two revised rows for testing](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656304758) after checking 89f0d0a18 on origin/main. The LGI2 title and both results now say usually. The SLC5A5 text counts the affected dog separately from eight healthy relatives. Review the rendered pages when Lite supplies them.
+
 ## 29 December · Gut and Skin estimates, Eyes on Polygon
 
 [Gut can go to a test build](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656303297). For Skin, [check the acne model](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656302861) or leave default-only estimates in the details. Relayed the shorter Barrett’s label to the scout. Verified both action marks and the revised MYOC and TCF4 headlines in the Eyes 0.3.14 Polygon download. Await the cohort page after Coronary.
