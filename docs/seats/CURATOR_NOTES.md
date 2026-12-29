@@ -2,6 +2,20 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-29, third dog batch)
+
+**Dog traits: 37 rows on main** (d9ceac05d, narrowed on the model-reviewer's reading in 6febde2ee). The eight new ones: SUV39H2, VPS11, KCNJ10,
+TTC8, ADAMTS17's six-letter deletion, COL11A2, SLC3A1, GDNF. The module seat is asked to build from 6febde2ee or later, with the
+README lines in `#just-dna-curation>dog_traits` (656109593).
+**Checks on the 37 rows:** rows, quotes (265), reader and export pass on the final text; indels pass, and `check alleles` ends at exit 4 with no
+mismatch and the same two older coat rows unread, both run just before the last rewording. pytest not run. No real dog yet.
+**Fourth batch, papers fetched and partly read, nothing written:** KLKB1, CAT, ANO6, ADAMTS10, IQCB1, PDE6A, P2RY12, then CHRNE.
+**Search for later studies of a change before writing its row, not only for its first paper.** SLC3A1's one-copy risk holds for males
+only, and a 2026 family study said so; the reviewer found it, not I.
+**"Not tested" about function is searched for in the paper before it is written.** I wrote it of GDNF from memory, and the paper had three tests.
+**The survey's follow-up table prints a pending dog as if it were a well one** (0 of 3). Read its second sheet, dog by dog.
+**The quote check fails across a dash at a line's end**, so a table quote is cut to start after the dash.
+
 ## State (2026-12-29, later the same day, unattended)
 
 **Dog traits: 19 illness rows written in two batches**, which makes 29 rows. The first ten are pushed (a920ee2ef, reworded in
