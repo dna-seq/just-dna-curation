@@ -22,6 +22,13 @@ traits:
   slow_clotting: null          # factor VII, a clotting protein, almost missing
   shar_pei_fever: null         # bouts of fever and swollen joints in Shar-Pei
   adult_balance_loss: null     # waste building up in the brain of an adult dog (neuronal ceroid lipofuscinosis)
+  scaly_skin: null             # dry, flaking skin from puppyhood (ichthyosis)
+  easy_bleeding: null          # too little of the clotting protein von Willebrand factor
+  b12_uptake: null             # the gut failing to take up vitamin B12
+  male_with_womb: null         # males born with a womb (persistent Müllerian duct syndrome)
+  puppy_jaw_swelling: null     # a painful swelling of the jaw in puppies (craniomandibular osteopathy)
+  tooth_enamel: null           # thin or missing tooth enamel (amelogenesis imperfecta)
+  large_platelets: null        # few and large platelets in a healthy dog (macrothrombocytopenia)
 
 tiers:
   - name: F
@@ -116,6 +123,43 @@ groups:
     source: >-
       the paper with PMID 20679209, with positions and counted dogs from Donner 2023 (PMID 36848397)
 
+  scaly_skin_lead:
+    method: expert-curated
+    category: "Scaly, flaking skin from puppyhood (ichthyosis)"
+    source: >-
+      the papers with PMID 22246504, 26178606 and 28122049, with positions and counted dogs from Donner 2023 (PMID
+      36848397)
+  easy_bleeding_lead:
+    method: expert-curated
+    category: "Bleeding that is slow to stop (von Willebrand disease type 1)"
+    source: >-
+      the paper with PMID 31131110, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  b12_uptake_lead:
+    method: expert-curated
+    category: "Vitamin B12 that the gut cannot take up, which can be treated"
+    source: >-
+      the paper with PMID 23613799, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  male_with_womb_lead:
+    method: expert-curated
+    category: "Males born with a womb beside their male organs (persistent Müllerian duct syndrome)"
+    source: >-
+      the paper with PMID 18723470, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  puppy_jaw_swelling_lead:
+    method: expert-curated
+    category: "A painful swelling of the jaw in puppies, which stops by itself (craniomandibular osteopathy)"
+    source: >-
+      the paper with PMID 27187611, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  tooth_enamel_lead:
+    method: expert-curated
+    category: "Teeth with poor enamel, the hard outer layer"
+    source: >-
+      the paper with PMID 30877375, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  large_platelets_lead:
+    method: expert-curated
+    category: "Few but large platelets in a healthy dog, which a blood test can misread"
+    source: >-
+      the paper with PMID 25060661, with positions and counted dogs from Donner 2023 (PMID 36848397)
+
 directions: [higher, lower, unknown]
 
 orientation: >-
@@ -127,7 +171,9 @@ weight_scales:
     compute: none
     groups: [urate_stones, early_blindness_lead, drug_sensitivity_lead, coat_colour_lead,
       spinal_cord_lead, adult_sight_loss_lead, retina_blisters_lead, lens_luxation_lead,
-      exercise_collapse_lead, slow_clotting_lead, shar_pei_fever_lead, adult_balance_loss_lead]
+      exercise_collapse_lead, slow_clotting_lead, shar_pei_fever_lead, adult_balance_loss_lead,
+      scaly_skin_lead, easy_bleeding_lead, b12_uptake_lead, male_with_womb_lead,
+      puppy_jaw_swelling_lead, tooth_enamel_lead, large_platelets_lead]
 
 significance:
   # Not the human bars: 5e-8 belongs to a scan of a million tests, and these papers test one change in a few
@@ -181,5 +227,26 @@ heritability_unknown:
     Not yet found. This is a single change that a dog carries none, one or two copies of; it goes with the illness in one
     breed, and no study held here measured how much of the illness runs in families
   adult_balance_loss_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  scaly_skin_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  easy_bleeding_lead: >-
+    Not yet found. This is a single change that a dog carries none, one or two copies of; not every dog with it falls
+    ill, and no study held here measured how much of it runs in families
+  b12_uptake_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  male_with_womb_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  puppy_jaw_swelling_lead: >-
+    Not yet found. This is a single change that a dog carries none, one or two copies of; not every dog with it falls
+    ill, and no study held here measured how much of it runs in families
+  tooth_enamel_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  large_platelets_lead: >-
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs

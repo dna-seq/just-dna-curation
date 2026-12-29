@@ -1,0 +1,63 @@
+gene: SLC37A2
+group: puppy_jaw_swelling_lead
+trait: puppy_jaw_swelling
+verdict: added
+verdict_reason: >-
+  The change behind craniomandibular osteopathy in three terrier breeds, SLC37A2 c.1332C>T. Tier F: it makes a wrongly
+  cut RNA (pmid-27187611#q4), and goes with the illness, reported in 48 % of 123 West Highland White Terriers with two
+  copies and in 3.6 % of 275 with one (pmid-27187611#q1); all 10 Scottish and nine Cairn Terriers with two copies had
+  it (pmid-27187611#q2, #q3). The wrong RNA is there in well dogs too, so it does not settle who falls ill. The illness
+  stops by itself (pmid-27187611#q5). The place is the survey's (pmid-36848397#q24) and the codon's: on XM_022418138.1,
+  reverse strand, it falls in exon 15, as the paper says.
+tier:
+  value: F
+  cites:
+  - pmid-27187611#q1
+  - pmid-27187611#q4
+flags:
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q24
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Jaw swelling in puppies: two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene SLC37A2. Puppies with this pair can get a painful swelling
+    of the jaw between four and eight months of age, and the growth stops by itself. Of 123 West Highland White
+    Terriers with this pair, 48 % had been reported with it. If your dog is grown and well, this has most likely
+    passed. A puppy that eats badly or cries when it opens its mouth needs a vet.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Jaw swelling in puppies: one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene SLC37A2. A painful swelling of the jaw in puppies is seen
+    mostly with two copies, but it was also reported in 3.6 % of West Highland White Terriers with one. A puppy that
+    eats badly or cries when it opens its mouth needs a vet.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Jaw swelling in puppies: no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene SLC37A2, the ordinary pair, and none of this change. Some
+    dogs get the same swelling of the jaw without it.
+studies:
+- note: pmid-27187611
+  quote: q1
+  role: anchor
+  trait: puppy_jaw_swelling
+  population: >-
+    1,052 dogs: 695 West Highland White, 249 Scottish and 108 Cairn Terriers
+  study_design: case-control
+  statistical_test: >-
+    Comparing reports of the illness with the copies each dog carried, and reading the RNA
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q24
+  role: other
+  trait: puppy_jaw_swelling
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

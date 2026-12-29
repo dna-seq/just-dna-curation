@@ -4,11 +4,17 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 
 ## State (2026-12-29, later the same day, unattended)
 
-**Dog traits: ten illness rows** in eight new sections, with 16 notes and one more reading of the survey (pmid-36848397).
-Tiers and limits: `modules/dog_traits/PROGRESS.md`. Generators: `notes_d1.py`, `rows_d1.py` in the curator scripts folder,
-`dog/`. They reuse the cat round's code. The export needs eight README lines (the module seat's).
-**Next: the rest of the 87** with two-copy dogs: PNPLA1, VWF (its first paper is not in the scout's table), KLKB1, CAT, AMHR2.
-**Cat traits:** 0.1.3 is in production; 0.1.4, on the test registry, equals my export line for line. It waits for real cats.
+**Dog traits: 19 illness rows written in two batches**, which makes 29 rows. The first ten are pushed (a920ee2ef, reworded in
+ae8ebed33) and the module seat builds 0.1.1 from them. The other nine come after, in seven new sections, and need seven more
+README lines. Tiers, limits and what comes next: `modules/dog_traits/PROGRESS.md`.
+**Checks on the 29 rows:** rows, quotes (187), indels, reader and export pass; `check alleles` ends at exit 4 with no mismatch, two older
+coat rows without a reference on the newest assembly. pytest not run. None of the 19 has met a real dog yet.
+**Generators:** `notes_d1.py`, `rows_d1.py`, `notes_d2.py`, `rows_d2.py` in the curator scripts folder, `dog/`; `place.py` says which
+codon a place falls in and `shift.py` translates a change that moves the reading frame.
+**A place printed in an abstract is checked against the genome like any other:** NIPAL4's abstract is 100 letters off its own text, and
+the survey copied it.
+**Cat traits:** 0.1.3 is in production; 0.1.4, on the test registry, equals my export line for line, and just-dna-lite's run on real
+cats read every place right (655993631).
 **A record in the article cache is written from its own file**: a copied source record once carried another paper's checksum
 and note for a few minutes. Compute the checksum and the time from the file that was fetched.
 

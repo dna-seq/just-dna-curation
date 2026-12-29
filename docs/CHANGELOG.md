@@ -1,5 +1,11 @@
 ## 2026-12-29
 
+- **Dog traits gains nine more inherited illnesses, in nine new rows and seven new sections**, which makes 29 rows: scaly skin in
+  Golden Retrievers (PNPLA1) and in American Bulldogs (NIPAL4), bleeding that is slow to stop (VWF), vitamin B12 that the gut
+  cannot take up (CUBN), a loss of sight in Golden Retrievers (SLC4A3), males born with a womb (AMHR2), a painful swelling
+  of the jaw in puppies (SLC37A2), weak tooth enamel (ENAM) and few but large platelets in healthy dogs (TUBB1). The NIPAL4
+  paper prints its place twice, 100 letters apart, and the large survey copied the wrong one; the row stands at the place where the
+  dog genome has the letter that is lost. The rows are not in any published version yet.
 - **The lock moves to the newest patch of just-dna-format, just-dna-compiler and just-dna-enricher**, which upstream
   published on 29 December as ten small fixes with no change for a reader of a module. The pins already allowed it.
   The whole suite passed on it before the lock moved (20 parts, batch 7060458), as it had on the lock before.

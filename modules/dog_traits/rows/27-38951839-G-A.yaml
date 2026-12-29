@@ -1,0 +1,77 @@
+gene: VWF
+group: easy_bleeding_lead
+trait: easy_bleeding
+verdict: added
+verdict_reason: >-
+  The change behind von Willebrand disease type 1, VWF c.7437G>A, the last letter of exon 42. Tier A: one study of
+  Kromfohrländer dogs, bleeding signs in 45.5 % with two copies, 23.2 % with one and none without (pmid-31131110#q1,
+  #q2), with the protein lower by copies (pmid-31131110#q4). Two copies against one could be chance (pmid-31131110#q3).
+  The first paper on the change was not found, and the test paper gives no dogs by illness (pmid-23911791#q1). One copy
+  is marked a risk on that breed; other breeds are described as needing two (pmid-31131110#q5). The place is the
+  survey's (pmid-36848397#q19) and the codon's: on NM_001002932.1, forward strand, codon 2479 is TCG and its last
+  letter is 27:38951839.
+tier:
+  value: A
+  cites:
+  - pmid-31131110#q1
+  - pmid-31131110#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-31131110#q2
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q19
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Easy bleeding: two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene VWF. Its blood then has little of a protein that helps
+    wounds stop bleeding. In a study of Kromfohrländer dogs, 45.5 % with this pair had shown bleeding signs, so many
+    had not. In a survey of about a million dogs, 803 carried two copies. Tell your vet before any operation or tooth
+    extraction, so that bleeding can be planned for.
+- genotype: A/G
+  state: risk
+  phenotype: 'Easy bleeding: one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene VWF. In a study of Kromfohrländer dogs, 23.2 % with one copy
+    had shown bleeding signs, and none without it had. In most other breeds the illness is said to take two copies.
+    Tell your vet before any operation.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Easy bleeding: no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene VWF, the ordinary pair, and none of this change. Other
+    changes can cause easy bleeding too, so unusual bleeding needs a vet.
+studies:
+- note: pmid-31131110
+  quote: q1
+  role: anchor
+  trait: easy_bleeding
+  population: >-
+    Kromfohrländer dogs and their crosses, with bleeding as reported
+  study_design: cohort
+  statistical_test: >-
+    Comparing bleeding signs and the protein in blood with the copies each dog carried
+  curator: claude-opus-5-6
+- note: pmid-23911791
+  quote: q1
+  role: other
+  trait: easy_bleeding
+  population: >-
+    Doberman Pinschers; the summary gives no number
+  study_design: assay development
+  statistical_test: >-
+    Building a test for the known change
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q19
+  role: other
+  trait: easy_bleeding
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

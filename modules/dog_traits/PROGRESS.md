@@ -15,23 +15,30 @@ The curator's order of work for this module, and why that order.
   2026-12-25: `curate fetch` (no text), the literature tools (no open copy), a headless browser (the publisher's
   robot check, not passed). A person with library access is asked in the dog_traits topic.
 - **The rest of the survey's list.** `scout/leads/rm48-dog-candidates.tsv` names 87 changes for which the survey found a dog
-  with two copies. Thirteen have rows now. Next by the number of such dogs: PNPLA1 (scaly skin; three letters exchanged for
-  eight, so its spelling needs care), VWF (bleeding; the paper listed is about a test method, so the paper that found the change
-  is wanted first), KLKB1, CAT and AMHR2.
-- **NIPAL4 (scaly skin of American Bulldogs) is one change listed at two places, and one of them is wrong.** The paper
-  (pmid-28122049) prints the deletion at 4:52737379 in its abstract and at 4:52737279 in its text. The deleted letter is a C of
-  the gene, a G on the forward strand: CanFam3.1 has a G at 52737279 and a T at 52737379. So the text is right, and the row is
-  4:52737277 TG>T, the leftmost spelling. The survey and one line of the scout's table (`AT>A`) follow the abstract. All 40
-  sick Bulldogs had two copies, which makes it the strongest of the next batch.
-- **Places read on CanFam3.1 for the next batch, 2026-12-29:** VWF, KLKB1, CAT, TUBB1, COL11A2 and ENAM's P239L give the change
-  their paper prints. AMHR2 falls on an arginine that a T turns into a stop, 21 letters later than the paper counts.
-  CUBN, SLC4A3, PNPLA1, NIPAL4 and ENAM's deletion were translated and stop the protein where their papers say; CUBN and SLC4A3
-  only count from another first letter. SLC37A2 is a splice change, silent in the protein, and falls in exon 15 as printed.
+  with two copies. Twenty-two have rows now. Next: KLKB1, CAT, COL11A2 and ANO6, then on by the number of such dogs.
+- **ENAM's five-letter deletion (Italian Greyhounds) has a note and no row.** The summary counts no dogs by their copies
+  (pmid-23638899); the full text is wanted. On CanFam3.1 it is 13:59946492 ACTTTC>A.
+- **The first paper on VWF's type 1 change is still to find.** The row stands on one later study of one breed.
+- **Read on CanFam3.1 and give the change their paper prints:** KLKB1, CAT and COL11A2.
 - **SOD1 is written; ASIP and MLPH, the other two genes once above the chromosome limit, are not.** The installed library
   names all 38 dog chromosomes, so nothing blocks them. They are coat colours and come after the illnesses.
-- **The README needs a heritability line for each of the eight new sections** (the module seat's; wording sent).
+- **The README needs a heritability line for each of the seven newest sections** (the module seat's).
 
 ## Done
+
+- **Nine more illness rows, 2026-12-29**, which makes 29 rows. Tier F: SLC37A2. Tier S: PNPLA1, NIPAL4. Tier A: VWF, CUBN, SLC4A3,
+  AMHR2, ENAM's P239L, TUBB1. PNPLA1, TUBB1 and the test paper on VWF are held as abstracts.
+  - **NIPAL4's place is printed twice in its paper, 100 letters apart.** The abstract says 4:52737379 and the text 4:52737279. The
+    deleted C of the gene is a G on the forward strand, which CanFam3.1 has at the second place and not at the first (a T).
+    The row is 4:52737277 TG>T, the leftmost spelling. The survey and one line of the scout's table follow the abstract.
+  - VWF marks one copy as a risk too, on one breed; other breeds are described as needing two.
+  - CUBN travels with a second change, in MRC1, in every dog counted, so the counts cannot tell them apart.
+  - PNPLA1 exchanges three letters for eight. A caller that writes it in two pieces will not match the row.
+  - TUBB1 is neutral at every genotype: all 20 dogs of its study were healthy.
+  - AMHR2 matters only in males, and the row says so, because the module does not read a dog's sex.
+  - Where the gene models count differently: AMHR2's stop is at letter 262, the paper's 241; CUBN's change at residue 2749, the
+    paper's 2798; SLC4A3's at 859, the paper's 868, with the stop one residue further on than printed.
+  - None of the nine has been run on a real dog.
 
 - **Ten illness rows, 2026-12-29**, which makes twenty rows. Tier F: ABCA4, ADAMTS17, ARSG, F7. Tier S: SOD1, PRCD, BEST1.
   Tier A: DNM1, NECAP1, MTBP. Each count of dogs was read from the survey's own table, and each place gives the change its

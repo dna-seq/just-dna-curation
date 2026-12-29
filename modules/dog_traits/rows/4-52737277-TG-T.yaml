@@ -1,0 +1,74 @@
+gene: NIPAL4
+group: scaly_skin_lead
+trait: scaly_skin
+verdict: added
+verdict_reason: >-
+  A deleted letter in NIPAL4 behind the scaly skin of American Bulldogs. Tier S: all 40 sick dogs had two copies and
+  none of 760 well ones did (pmid-28122049#q1, #q2), and the survey found all 13 dogs with two copies that it followed
+  up to be ill, all of mixed breed (pmid-36848397#q28). Not tier F: the short protein is read from the letters. The
+  place is the paper's text, 4:52737279 (pmid-28122049#q6), and not its abstract's 4:52737379 (pmid-28122049#q5), which
+  the survey repeats: the deleted C of the gene is a G on the forward strand, which stands at the first place and not
+  at the second. The row is the leftmost spelling.
+tier:
+  value: S
+  cites:
+  - pmid-28122049#q1
+  - pmid-28122049#q2
+  - pmid-36848397#q28
+flags:
+- token: 'counted_elsewhere'
+  cites:
+  - pmid-36848397#q20
+genotypes:
+- genotype: T/T
+  state: risk
+  phenotype: 'Scaly skin (NIPAL4): two copies'
+  conclusion: >-
+    Your dog carries two copies of a missing letter in the gene NIPAL4. With this pair the skin is scaly from
+    puppyhood. All 40 sick American Bulldogs in one study had this pair, and so did none of the 760 well ones. A later
+    survey followed up 13 dogs of mixed breed with this pair, and all 13 were ill. Skin and ear infections can follow,
+    and a vet can treat them.
+- genotype: T/TG
+  state: neutral
+  phenotype: 'Scaly skin (NIPAL4): one copy'
+  conclusion: >-
+    Your dog carries one copy of a missing letter in the gene NIPAL4. In one study, 274 of 760 American Bulldogs with
+    well skin had one copy, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and
+    two carriers can have sick puppies.
+- genotype: TG/TG
+  state: neutral
+  phenotype: 'Scaly skin (NIPAL4): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene NIPAL4, and none of the missing letter found in American Bulldogs
+    with scaly skin. Scaly skin has many other causes, so it still needs a vet.
+studies:
+- note: pmid-28122049
+  quote: q1
+  role: anchor
+  trait: scaly_skin
+  population: >-
+    800 American Bulldogs, 40 with scaly skin and 760 without
+  study_design: case-control
+  statistical_test: >-
+    Counting copies in sick and well dogs
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q28
+  role: replication
+  trait: scaly_skin
+  population: >-
+    13 dogs of mixed breed with two copies, whose veterinary records were read or whose owners were asked
+  study_design: case series
+  statistical_test: >-
+    Looking for the illness in dogs already known to carry two copies
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q20
+  role: other
+  trait: scaly_skin
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

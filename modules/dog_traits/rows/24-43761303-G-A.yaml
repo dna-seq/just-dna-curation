@@ -1,0 +1,62 @@
+gene: TUBB1
+group: large_platelets_lead
+trait: large_platelets
+verdict: added
+verdict_reason: >-
+  TUBB1 c.5G>A, arginine 2 to histidine, behind few and large platelets in Norfolk and Cairn Terriers. Tier A: 20 dogs,
+  low counts in those with two copies and normal ones in the rest (pmid-25060661#q1, #q2). All 20 were healthy
+  (pmid-25060661#q4), so no genotype is marked a risk: the result matters because a low count can be misread as an
+  illness. The place is the survey's (pmid-36848397#q27) and the codon's: on XM_022408906.1, forward strand, codon 2 is
+  CGT with its middle letter at 24:43761303.
+tier:
+  value: A
+  cites:
+  - pmid-25060661#q1
+  - pmid-25060661#q2
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-25060661#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q27
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Few, large platelets: two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene TUBB1. Its blood may hold fewer platelets than usual, and
+    larger ones. Platelets help blood to clot. The Norfolk and Cairn Terriers with this pair in the study were healthy.
+    Tell your vet, because a low count in a blood test can then be mistaken for an illness.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Few, large platelets: one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene TUBB1. Dogs with one copy had normal platelets in the study.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Few, large platelets: no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene TUBB1, the ordinary pair, and none of this change. A low
+    platelet count then has another cause, which a vet should look for.
+studies:
+- note: pmid-25060661
+  quote: q1
+  role: anchor
+  trait: large_platelets
+  population: >-
+    20 healthy dogs: 13 Norfolk Terriers and seven Cairn Terriers
+  study_design: association
+  statistical_test: >-
+    Reading the gene and counting platelets in the same dogs
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q27
+  role: other
+  trait: large_platelets
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

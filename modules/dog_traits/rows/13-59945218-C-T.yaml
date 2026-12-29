@@ -1,0 +1,64 @@
+gene: ENAM
+group: tooth_enamel_lead
+trait: tooth_enamel
+verdict: added
+verdict_reason: >-
+  ENAM c.716C>T, proline 239 to leucine, behind poor tooth enamel in Parson Russell Terriers. Tier A: one litter, whose
+  three sick dogs were the only ones with two copies among 372 of the breed (pmid-30877375#q1). No test of the changed
+  protein. The survey examined three dogs with two copies and found no sign of it. The place is the survey's
+  (pmid-36848397#q25) and the codon's: on XM_539305.4, forward strand, codon 239 is CCG with its middle letter at
+  13:59945218.
+tier:
+  value: A
+  cites:
+  - pmid-30877375#q1
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-30877375#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q25
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Weak tooth enamel: no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version here in the gene ENAM, the ordinary pair, and none of this change.
+    Other changes and illnesses can harm the enamel too.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Weak tooth enamel: one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene ENAM. In one study, 33 Parson Russell Terriers had one copy
+    and none was among the sick, so one copy is a carrier. A dog with one copy passes it to about half of its puppies,
+    and two carriers can have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Weak tooth enamel: two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene ENAM. Three Parson Russell Terriers of one litter had this
+    pair, and their teeth had poor enamel, the hard outer layer. The evidence is this one litter, so nobody knows yet
+    how many dogs with this pair have poor teeth. In a survey of about a million dogs, 54 carried two copies. Ask your
+    vet to look at your dog's teeth.
+studies:
+- note: pmid-30877375
+  quote: q1
+  role: anchor
+  trait: tooth_enamel
+  population: >-
+    372 Parson Russell Terriers, three of them littermates with poor enamel
+  study_design: family study
+  statistical_test: >-
+    Reading the genomes of sick dogs, then counting copies in the breed
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q25
+  role: other
+  trait: tooth_enamel
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

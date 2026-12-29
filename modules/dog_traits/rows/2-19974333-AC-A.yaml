@@ -1,0 +1,62 @@
+gene: CUBN
+group: b12_uptake_lead
+trait: b12_uptake
+verdict: added
+verdict_reason: >-
+  A deleted letter in CUBN, c.8392delC, behind the failure of Border Collies to take up vitamin B12. Tier A: one study,
+  all seven sick dogs with two copies, and of 193 well ones 12 with one and 181 with none (pmid-23613799#q1). A second
+  change, in MRC1, stood in the same dogs (pmid-23613799#q2), so the counts cannot tell the two apart; CUBN is known to
+  take up the vitamin (pmid-23613799#q3). The place is the survey's (pmid-36848397#q21) and the codon's: on
+  NM_001003148.1, forward strand, the C at 2:19974334 is lost and the protein stops three residues on, as the paper
+  says. The row is the leftmost spelling.
+tier:
+  value: A
+  cites:
+  - pmid-23613799#q1
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-23613799#q1
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Low vitamin B12: two copies'
+  conclusion: >-
+    Your dog carries two copies of a missing letter in the gene CUBN. With this pair the gut may not take up vitamin
+    B12, and without it a dog falls ill. All seven sick Border Collies in one study had this pair, and none of the 193
+    well ones did. It can be treated: the sick dogs recovered fully on regular vitamin B12 injections. Ask your vet to
+    measure the vitamin in your dog's blood.
+- genotype: A/AC
+  state: neutral
+  phenotype: 'Low vitamin B12: one copy'
+  conclusion: >-
+    Your dog carries one copy of a missing letter in the gene CUBN. In one study, 12 well Border Collies had one copy
+    and no sick one did, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two
+    carriers can have sick puppies.
+- genotype: AC/AC
+  state: neutral
+  phenotype: 'Low vitamin B12: no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene CUBN, and none of the missing letter found in Border Collies that
+    cannot take up vitamin B12. Other changes cause the same illness.
+studies:
+- note: pmid-23613799
+  quote: q1
+  role: anchor
+  trait: b12_uptake
+  population: >-
+    200 Border Collies, seven of them sick, and 357 dogs of other breeds
+  study_design: case-control
+  statistical_test: >-
+    Searching the genome for what sick dogs share, then counting copies in more dogs
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q21
+  role: other
+  trait: b12_uptake
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6
