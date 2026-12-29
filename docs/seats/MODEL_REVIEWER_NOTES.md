@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Scope of condition figures
+
+[Asked for a correction to Gut before production](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656283695). Check that prevalence and sex labels identify Barrett’s oesophagus in the combined cancer section or are omitted. The prevalence sample was low risk. On Thrombophilia verify both variant names remain visible with the French carrier figures. Check both the scout table and Lite’s copy when updated. Lite removed the mixed cholesterol estimate at beba689d. The registry README alone did not control the displayed value.
+
 ## 29 December · Effect estimates in headlines
 
 [Keep Gut in review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656279526). Its new steps avoid the affected rows and the export diff leaves headlines and full explanations intact. Recheck Gut and Skin wording at their next patches. [Eyes stays held](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656279197) because the newly marked TCF4 result is affected. Check MYOC and all twelve Fuchs rows. Where the study unit is unclear, keep direction and copy count in the headline and the figure with its limitation in the details.
