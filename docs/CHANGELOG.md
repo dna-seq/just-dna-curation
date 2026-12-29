@@ -1,5 +1,8 @@
 ## 2026-12-29
 
+- **The lock moves to the newest patch of just-dna-format, just-dna-compiler and just-dna-enricher**, which upstream
+  published on 29 December as ten small fixes with no change for a reader of a module. The pins already allowed it.
+  The whole suite passed on it before the lock moved (20 parts, batch 7060458), as it had on the lock before.
 - **Cat traits 0.1.4 is on the test registry**, with 38 places where the released 0.1.3 has 28. The ten new ones are
   rare illnesses of kittens in which a substance the body cannot clear builds up: a fatal brain disease (five places,
   in GLB1, HEXB and GM2A), Niemann-Pick disease (two) and an illness of stunted growth, bad joints and cloudy eyes
