@@ -2202,3 +2202,27 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
   The page of 0.1.2 on eight dogs is in the topic (656216022).
 - A batch job waiting on the preemptible partition may start at once on our own account at one core: change it with
   `scontrol update` (memory in megabytes) instead of waiting; an array that had waited 20 minutes started so.
+
+## 2026-12-29, ~15:35 by the machine's clock — START HERE (it replaces every table above for these modules)
+
+| Module | Test registry | Waits for |
+|---|---|---|
+| dog_traits 0.1.3 | not yet; job 7061344 (array of six) exports and checks it | the job, then the steps below |
+| lipidmetabolism 3.0.17 | a37ac5038047, content 99f133bc17db | the cohort page from just-dna-lite/lead (asked in 656234758), then the reviewer, then production |
+| cancer 2.1.5, pathogenic 2.0.5, cardio 2.1.6 | 4fde1b60ac35, 74b7c5c45f78, 4aa872cd0b0b | Anton, https://github.com/longevity-genie/desk/issues/291 |
+| drug_response 0.3.4 | 0c19fd1e8aa1 | Anton, https://github.com/longevity-genie/desk/issues/292 |
+
+- **Dog traits 0.1.3, in `.worktrees/dog011` at 80c4d12a4** (55 places, 50 genes, 38 sections). README and version are written there and
+  **uncommitted**. The two males-only marks were read in the rows and are on the right genotypes. **Do not move the worktree while the job
+  runs**: it reads the code and the rows there. The outputs are in the runs folder's `curation-suite/dog011/7061344_*.out`.
+  1. Expected: rows, reader, indels, quotes exit 0; alleles exit 4 with no mismatch (two old coat places unread).
+  2. Compare `variants.csv` line by line with 0.1.2 (`git show HEAD:`): no result of the 45 old places changes, except `males_only` in the
+     flags of SLC3A1 T/TCACCAC and AMHR2 A/A, and the quotes of the two PMID 24045995 rows in `studies.csv`.
+  3. Read the test registry's newest version number, then enrich (it declines the species), close, publish to `test-just-dna-curation` with `pack=true`.
+  4. Changelog, QUEUE line 26, notes, commit from the worktree, push.
+  5. Ask just-dna-lite/lead for the run on the same eight dogs from their main (it has the one-letter X calls, 8a074d79, and the badge,
+     55be06b8), with a male's F8 call written once and twice and a missing one, and one copy at SLC3A1 shown as "Higher risk in males".
+     The reviewer clears it (656202136, 656219165). Then the first production release, spec copied without `logs/` and `published.json`.
+- **Owed at each module's next build:** the marks of 6f6c0b5e8 (coronary, gut_liver_teeth, thrombophilia, eyes_ears), each with its page and review.
+- **cat_traits:** at its next version, correct "0.1.3 was not released" in the README.
+- The curator reported to the lead that the dog export reads a whole genome again and again (656235217); 45 minutes is possible.
