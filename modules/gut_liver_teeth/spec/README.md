@@ -1,4 +1,4 @@
-# Gut, liver and teeth (version 0.3.14)
+# Gut, liver and teeth (version 0.3.16)
 
 This module reads places in your DNA linked to fifteen traits of the gut, the gullet, the liver and the teeth: common
 complaints such as haemorrhoids and gallstones, measures such as liver fat, and a few conditions a doctor treats.
@@ -169,6 +169,15 @@ section holds rows of more than one trait, its row names each.
 Where a share from common DNA spots is known, it is low: most of the differences between people come from something
 other than these spots. Most family and twin figures are higher because they count all inherited influences. For eosinophilic oesophagitis the twin figure is lower: it comes from only 63 twins and triplets. Bilirubin is
 the exception: much of its inherited part sits at the one gene this module reads.
+
+## What changed in 0.3.16
+
+- **Two results now have their next step marked.** For people with two copies of the version at rs1800562 (C282Y) or rs28929474 (the Z version of alpha-1 antitrypsin), the
+  report can list the result among those to confirm with a doctor, with the step beside it: two blood tests for iron at the first, and a blood test for
+  alpha-1 antitrypsin at the second.
+- No spot, figure or direction of a result changed.
+
+The public version 0.3.15 is 0.3.14, rebuilt by the registry with the same content.
 
 ## What changed in 0.3.14
 

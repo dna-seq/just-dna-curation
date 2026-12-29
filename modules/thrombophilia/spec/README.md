@@ -1,4 +1,4 @@
-# Thrombophilia: inherited blood-clotting risk (version 3.0.14)
+# Thrombophilia: inherited blood-clotting risk (version 3.0.15)
 
 This module reads the places in your DNA that change the odds of a blood clot in a vein (venous
 thromboembolism: deep vein thrombosis or a clot in the lungs). It covers the classic inherited
@@ -9,6 +9,13 @@ spots of large genetic studies of these clots.
 Most common spots change the odds by a few percent each. A result here is not a diagnosis: age, body
 weight, surgery, long immobility, cancer, pregnancy and hormone medicines matter far more, and a clotting
 blood test, not a DNA file, confirms a deficiency.
+
+## What changed in 3.0.15
+
+- **Two results now have their next step marked.** For people with factor V Leiden (rs6025) or the prothrombin version (rs1799963), the report can list the result among
+  those to confirm with a doctor, with the step beside it: a clotting blood test, and telling the doctor before surgery, pregnancy or a medicine with
+  oestrogen.
+- No spot, figure or direction of a result changed.
 
 ## What changed in 3.0.14
 

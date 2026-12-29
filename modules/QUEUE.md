@@ -20,7 +20,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 12 | metabolism_kidneys | curator | 0.1.5 in production (just-dna-seq, 28 Dec): urate, kidney stones and type 2 diabetes; the other traits follow |
 | 13 | cancer_risk | curator | 0.1.1 in production, its first public version (just-dna-seq, 28 Dec), a research report: prostate cancer only, each result a study's estimate; the other cancers follow |
 | 14 | lipidmetabolism | | 3.0.15 in production (3.0.14 rebuilt by the registry); 3.0.17 on the test registry (29 Dec), with the step marked at two results, waits for its page and review |
-| 15 | thrombophilia | | 3.0.14 in production (just-dna-seq, 28 Dec): rs2394251 turned the right way round; published before its page review, as decided for this module |
+| 15 | thrombophilia | | 3.0.15 in production (just-dna-seq, 29 Dec): two results with their next step marked; published before its page review, as decided for this module |
 | 16 | vo2max | | 3.0.7 in production (just-dna-seq, 26 Dec), the three deletions written backwards corrected; 152 variants, weak evidence flagged |
 | 17 | risk_impulsivity_snps | | not assessed: antonkulaga/risk_impulsivity_snps 2.0.4 on the main registry (474 variants); pull, check against the shared standard, re-curate |
 | 18 | longevitymap | | 3.0.1 in production (just-dna-seq, 16 Dec), re-curated; reports on both genomes checked by the model-reviewer 14 Dec; open: the evidence-tier legend |
