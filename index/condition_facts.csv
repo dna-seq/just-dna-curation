@@ -1,45 +1,339 @@
-condition,modules,traits,rows_with_odds,per_copy,other_model,measures,largest_odds,largest_odds_row,england_term,england_fit,england_per_100000,england_per_100000_women,england_per_100000_men,england_per_100000_age_0-9,england_per_100000_age_10-19,england_per_100000_age_20-29,england_per_100000_age_30-39,england_per_100000_age_40-49,england_per_100000_age_50-59,england_per_100000_age_60-69,england_per_100000_age_70-79,england_per_100000_age_80+,england_age_first_record,england_age_middle_half,england_age_women,england_age_men,finland_endpoint,finland_fit,finland_release,finland_ever_per_100000,finland_ever_per_100000_women,finland_ever_per_100000_men,finland_age_first_women,finland_age_first_men,finland_pct_by_40_women,finland_pct_by_40_men,finland_pct_by_50_women,finland_pct_by_50_men,finland_pct_by_60_women,finland_pct_by_60_men,finland_pct_by_70_women,finland_pct_by_70_men,finland_pct_by_80_women,finland_pct_by_80_men,finland_note,other_how_common,other_meaning,other_pmid,other_age,other_age_pmid,other_women_men,other_women_men_pmid
-Osteoarthritis,bones_joints_pain,bones_joints_pain/osteoarthritis,95,95,0,OR,1.091,bones_joints_pain/rs75621460,Osteoarthritis,same,12720,14450,10990,too few to print,100,500,1660,5860,15610,28680,41880,48480,61.0,53 to 71,62.0,60.0,M13_ARTHROSIS,same,R14,12550,14670,10340,61.75,58.40,1.59,2.37,5.61,6.1,14.56,12.22,23.76,18.66,33.1,24.47,,29 in 100,have it now,34625149,rises steeply after 40,37675071,more often women,34625149
-Osteoarthritis of the hip,bones_joints_pain,bones_joints_pain/hip_osteoarthritis,108,108,0,OR,1.21,bones_joints_pain/rs111844273,,,,,,,,,,,,,,,,,,,M13_ARTHTROSIS_COX,same,R14,3820,4340,3270,68.21,64.83,0.28,0.31,0.91,0.97,2.64,2.64,5.94,5.45,10.87,8.83,,25 in 100 by age 85,get it by age 85,20713163,rises with age,36991481,no clear difference,36991481
-Osteoarthritis of the knee,bones_joints_pain,bones_joints_pain/knee_osteoarthritis,88,88,0,OR,1.081,bones_joints_pain/rs35697691,,,,,,,,,,,,,,,,,,,M13_ARTHROSIS_KNEE,same,R14,7550,9060,5990,62.59,58.36,0.84,1.1,3.36,3.31,8.97,7.09,14.88,10.77,21.76,14.34,,23 in 100 from age 40,have it now,34505846,rises with age,34505846,1.7 times as common in women,34505846
-Long-lasting back pain,bones_joints_pain,bones_joints_pain/chronic_back_pain,85,85,0,OR,0.93,bones_joints_pain/rs564957276,,,,,,,,,,,,,,,,,,,M13_LOWBACKPAIN,broader: any low back pain seen in hospital,R14,5670,6430,4890,50.57,46.51,5.86,4.6,8.33,6.54,10.83,8.38,12.57,9.83,15.0,11.31,,4 to 20 in 100,have it now,26487293,rises from the thirties to 60,26487293,more often women,26487293
-Migraine,bones_joints_pain,bones_joints_pain/migraine,119,119,0,OR,0.85,bones_joints_pain/rs75002882,Migraine,same,6970,10080,3850,460,5000,8300,9060,9450,8950,7780,5900,3880,32.0,20 to 44,32.0,29.0,G6_MIGRAINE,same,R14,3270,4750,1730,35.03,27.55,8.34,3.48,10.22,4.01,11.5,4.39,12.28,4.63,12.75,4.78,hospitals record under half of what England counts with family doctors included: too low,"43 in 100 women, 18 in 100 men, in a lifetime",get it in a lifetime,18644028,most often starts before 35,18644028,more often women: 43 against 18 in 100,18644028
-Carpal tunnel syndrome,bones_joints_pain,bones_joints_pain/carpal_tunnel_syndrome,51,51,0,OR,1.196,bones_joints_pain/rs62621197,Carpal Tunnel Syndrome,same,3700,5040,2360,too few to print,110,760,2280,4270,6190,7190,7220,7590,50.0,39 to 62,49.0,52.0,G6_CARPTU,same,R14,3540,4660,2380,53.79,53.69,2.3,1.17,4.78,2.42,8.12,4.06,9.91,5.15,11.7,6.22,,4 in 100,have it now,10411196,most new cases at 45 to 64,17244422,3 times as many new cases in women,17244422
-Breaking any bone,bones_joints_pain,bones_joints_pain/fracture,12,12,0,OR,1.097,bones_joints_pain/rs111632154,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"53 in 100 women, 21 in 100 men, from age 50",from age 50 to the end of life,11728921,"depends on the bone: some in youth, some in old age",11728921,more often women from age 50: 53 against 21 in 100,11728921
-Broken wrist or forearm,bones_joints_pain,bones_joints_pain/forearm_fracture,50,50,0,OR,0.81,bones_joints_pain/rs117108011,Fracture – Wrist,close: wrist,3200,3630,2770,1230,3930,3120,2260,2210,2660,3520,5330,8100,29.0,12 to 60,54.0,15.0,ST19_FRACT_FOREA,same,R14,5370,6400,4300,59.19,23.40,6.64,9.43,7.92,10.51,10.62,11.59,14.21,12.59,18.03,13.33,,"22 in 100 women, 5 in 100 men, from age 45",from age 45 to the end of life,11095169,more common in later life,11728921,more often women: 22 against 5 in 100,11095169
-Broken hip,bones_joints_pain,bones_joints_pain/hip_fracture,2,2,0,OR,1.12,bones_joints_pain/rs4142680,Fracture – Hip,same,1230,1570,890,30,90,130,160,240,480,1100,3700,12430,80.0,68 to 87,82.0,73.0,ST19_FRACT_FEMUR,broader: the whole thigh bone,R14,2640,3240,2020,81.00,68.63,0.49,1.14,0.64,1.42,1.03,1.92,2.11,2.84,5.77,4.91,,"12 in 100 women, 5 in 100 men, from age 50",from age 50 to the end of life,21557096,more common in later life,11728921,more often women: 12 against 5 in 100,21557096
-Weak grip in later life,bones_joints_pain,bones_joints_pain/muscle_weakness,13,13,0,OR,1.126,bones_joints_pain/rs143459567,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"27 in 100 women, 23 in 100 men, at age 80",have it at age 80,25474696,rises sharply with age,25474696,a little more often women: 27 against 23 in 100 at 80,25474696
-Trigger finger,bones_joints_pain,bones_joints_pain/trigger_finger,5,5,0,OR,0.75,bones_joints_pain/rs10203066,,,,,,,,,,,,,,,,,,,M13_TRIGGERFINGER,same,R14,600,770,430,56.01,54.94,0.43,0.29,0.7,0.48,1.43,0.78,1.86,1.01,2.15,1.17,hospitals record far fewer than surveys or other studies find: too low,2 in 100,"ever diagnosed, 2015 to 2023",42357875,average age 61 in those who have it,42357875,more often women,42357875
-Dupuytren's disease,bones_joints_pain,bones_joints_pain/dupuytren_disease,84,84,0,OR,2.59,bones_joints_pain/rs142243039,,,,,,,,,,,,,,,,,,,M13_DUPUTRYEN,same,R14,800,430,1180,55.27,58.10,0.03,0.09,0.08,0.32,0.24,0.94,0.49,1.84,0.69,2.51,hospitals record far fewer than surveys or other studies find: too low,"12 in 100 at 55, 29 in 100 at 75",have it now,24263394,rises with age,24263394,diagnosed more often in men,28093015
-Alzheimer's disease,brain_ageing,brain_ageing/alzheimers_disease,89,89,0,OR,2.24,brain_ageing/rs75932628,Dementia,broader: any dementia,2090,2300,1870,too few to print,too few to print,too few to print,too few to print,60,270,1300,7370,24510,83.0,77 to 88,84.0,81.0,G6_ALZHEIMER,same,R14,3560,4520,2560,83.50,81.40,,,,0.02,0.2,0.14,1.03,0.83,6.66,5.02,,42 in 100 from age 55 to 95,from age 55 to 95,39806070,not found,,more often women,39806070
-Parkinson's disease,brain_ageing,brain_ageing/parkinsons_disease,47,47,0,OR,1.25,brain_ageing/rs75859381,Parkinson's Disease,same,470,350,590,too few to print,too few to print,too few to print,too few to print,40,180,700,2140,3310,74.0,66 to 81,75.0,73.0,G6_PARKINSON,same,R14,820,740,910,71.90,70.73,0.02,0.02,0.07,0.09,0.25,0.36,0.81,1.14,2.0,2.74,,"7 in 100 men, from age 45",from age 45 to 100,19188574,rises sharply from 60,19188574,about the same worldwide,38945129
-"Stroke, any kind",brain_ageing,brain_ageing/any_stroke,10,10,0,OR,1.05,brain_ageing/rs7800053,,,,,,,,,,,,,,,,,,,I9_STR,close: leaves out one kind of bleed,R14,5110,4940,5290,75.42,68.53,0.45,0.52,0.96,1.44,2.26,3.58,5.13,8.02,11.48,15.06,,"25 in 100 in a lifetime, from age 25",from age 25 to the end of life,30575491,not found,,about the same: 25 in 100 each,30575491
-Stroke from a clot,brain_ageing,brain_ageing/ischaemic_stroke|brain_ageing/large_artery_stroke|brain_ageing/small_vessel_stroke,37,37,0,OR,1.23,brain_ageing/rs72985562,Ischaemic Stroke,same,1340,1160,1530,30,20,40,120,320,850,2070,5010,9350,74.0,63 to 83,77.0,70.0,,,,,,,,,,,,,,,,,,,,,,,,,,
-Stroke from a clot in the heart,brain_ageing,brain_ageing/cardioembolic_stroke,5,5,0,OR,1.32,brain_ageing/rs6847935,,,,,,,,,,,,,,,,,,,I9_STR_EMBOLIC,same,R14,240,210,280,74.92,69.08,0.01,0.02,0.03,0.05,0.07,0.15,0.19,0.4,0.49,0.83,,,,,,,,
-Prostate cancer,cancer_risk,cancer_risk/prostate_cancer,40,40,0,OR,1.262,cancer_risk/rs11228580,Primary Malignancy – Prostate,same,,,2090,too few to print,too few to print,too few to print,too few to print,120,1030,4320,9270,12110,71.0,64 to 77,,71.0,C3_PROSTATE_EXALLC,same,R11,,,3630,,70.00,,,,0.09,,1.38,,5.61,,11.53,men only,,,,,,,
-Coronary heart disease,coronary|lipidmetabolism,coronary/|lipidmetabolism/coronary,62,51,11,HR|OR,0.11,lipidmetabolism/rs28362286,Myocardial Infarction,narrower: heart attack,2990,1800,4190,too few to print,too few to print,40,180,890,2710,5580,11080,16700,65.0,55 to 76,72.0,62.0,I9_CHD,same,R11,7310,5750,8930,75.36,65.46,0.34,0.61,0.85,2.41,2.4,7.31,6.02,15.58,13.6,26.24,,"49 in 100 men, 32 in 100 women, from age 40",from age 40 to the end of life,10023892,comes later in women,25403476,more often men: 49 against 32 in 100,10023892
-Atrial fibrillation,heart_vessels,heart_vessels/atrial_fibrillation,40,40,0,OR,0.709,heart_vessels/rs6843082,Atrial Fibrillation,same,4330,3490,5160,too few to print,30,110,270,730,2130,6430,17010,32290,74.0,65 to 82,78.0,71.0,I9_AF,close: counts flutter too,R14,8700,8170,9250,76.76,68.69,0.31,1.01,0.76,2.43,2.29,5.96,6.55,12.74,17.54,22.83,,,,,,,,
-Blood clots in the veins,thrombophilia,thrombophilia/,218,4,214,OR,14.01,thrombophilia/rs1241365457,Venous thrombolism (Excl PE),narrower: leaves out lung clots,1530,1630,1440,20,70,310,700,1070,1660,2760,4440,6060,58.0,41 to 72,57.0,58.0,I9_VTE,same,R14,3350,3780,2910,63.33,61.06,1.39,0.74,2.27,1.64,3.62,3.05,5.63,5.14,8.94,7.94,,"9 in 100 women, 8 in 100 men, by age 100",by age 100,34746973,"rises with age: 2 in 100 women by 50, 4 by 70",34746973,about the same,34746973
-Type 2 diabetes,metabolism_kidneys,metabolism_kidneys/type_2_diabetes,40,40,0,OR,1.59,metabolism_kidneys/rs76895963,Type 2 Diabetes Mellitus,same,6000,5060,6930,too few to print,50,290,1260,3820,8200,13230,19360,17610,61.0,51 to 70,63.0,60.0,T2D_WIDE,same,R14,6660,6090,7260,70.26,65.21,0.86,0.95,1.82,2.61,4.07,6.5,8.15,12.77,15.22,19.95,,,,,,,,
-Kidney stones,metabolism_kidneys,metabolism_kidneys/kidney_stones,55,0,55,OR,0.54,metabolism_kidneys/rs34819316,Urolithiasis,close: any urinary stone,2400,1540,3260,30,250,940,1720,2700,3490,4370,4930,4540,45.0,33 to 58,43.0,45.0,N14_CALCUKIDUR,same,R14,1730,1140,2350,46.79,49.60,0.83,1.15,1.23,2.03,1.65,3.03,2.06,3.98,2.4,4.7,,"11 in 100 men, 7 in 100 women ever",ever had one,22498635,rises with age,12675858,more often men: 11 against 7 in 100,22498635
-Glaucoma,eyes_ears,eyes_ears/glaucoma,121,120,1,OR,5.47,eyes_ears/rs74315329,Glaucoma,same,1820,1760,1890,20,40,50,140,480,1300,3190,6660,11670,68.0,58 to 77,70.0,66.0,H7_GLAUCOMA,same,R14,3640,4450,2790,68.15,65.94,0.56,0.52,1.32,1.11,2.88,2.13,6.02,4.22,10.61,7.17,,"6 in 100 white, 16 in 100 black, 3 in 100 Asian people, after 70",have it now,17003413,rises with age: about twice the odds for each 10 years in white people,17003413,1.4 times as likely in men,17003413
-Keratoconus,eyes_ears,eyes_ears/keratoconus,35,35,0,OR,2.14,eyes_ears/rs142493024,,,,,,,,,,,,,,,,,,,H7_CORNEALDEFORM,same,R14,140,90,190,41.09,34.82,0.11,0.31,0.16,0.4,0.19,0.45,0.22,0.48,0.24,0.5,hospitals record far fewer than surveys or other studies find: too low,"5 in 1,000 at 20 to 29",have it now,40833011,most common at 20 to 29,40833011,a little more often men,40833011
-Fuchs corneal dystrophy,eyes_ears,eyes_ears/fuchs_dystrophy,12,0,12,OR,7.15,eyes_ears/rs11659764,,,,,,,,,,,,,,,,,,,H7_KERATOCONUS,broader: all inherited cornea diseases,R14,110,150,70,67.91,63.14,0.03,0.03,0.07,0.05,0.12,0.08,0.22,0.13,0.37,0.18,hospitals record far fewer than surveys or other studies find: too low,7 in 100 after 30,have it now,35462618,not found,,more often women,35462618
-Otosclerosis,eyes_ears,eyes_ears/otosclerosis,27,27,0,OR,12.3,eyes_ears/rs181831514,,,,,,,,,,,,,,,,,,,H8_OTOSCLE,same,R14,380,470,290,45.55,45.69,0.27,0.15,0.48,0.28,0.7,0.43,0.84,0.52,0.92,0.56,,"5 in 1,000 men, 10 in 1,000 women, at 50 to 59",had an operation for it,6333941,most common at 50 to 59,6333941,twice as common in women,6333941
-Vertigo,eyes_ears,eyes_ears/vertigo,6,6,0,OR,1.11,eyes_ears/rs10862089,,,,,,,,,,,,,,,,,,,H8_VERTIGO,same,R14,2670,3390,1920,60.84,58.76,1.49,0.81,2.61,1.48,4.3,2.47,6.36,3.66,8.74,4.93,hospitals record far fewer than surveys or other studies find: too low,7 in 100 ever,ever had it,16186531,not found,,not found,
-Barrett's oesophagus,gut_liver_teeth,gut_liver_teeth/barretts,17,17,0,OR,1.25,gut_liver_teeth/rs72760500,Barrett's Oesophagus,same,530,360,710,too few to print,too few to print,40,100,300,680,1220,1660,1800,64.0,54 to 74,67.0,63.0,K11_BARRET,same,R14,160,110,210,67.56,65.32,0.01,0.02,0.03,0.06,0.07,0.14,0.16,0.32,0.26,0.5,hospitals record under half of what England counts with family doctors included: too low,1 in 100,have it now,31152737,not found,,much more often men,34761256
-Eosinophilic oesophagitis,gut_liver_teeth,gut_liver_teeth/eoe,10,10,0,OR,1.95,gut_liver_teeth/rs147702004,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"4 in 10,000",have it now,37331411,most common at 40 to 44,39486752,more often men,39486752
-Gallstones,gut_liver_teeth,gut_liver_teeth/gallstones,56,56,0,OR,2.01,gut_liver_teeth/rs11887534,Cholelithiasis,same,3440,4720,2160,60,250,1150,2050,3230,4420,6210,8320,9580,55.0,41 to 68,52.0,61.0,K11_CHOLELITH,same,R14,6660,9170,4050,50.99,58.61,4.25,1.09,6.97,2.27,10.25,3.97,13.43,6.24,16.54,9.27,,"8 in 100 women, 5 in 100 men",have it now,38382725,rises with age,38382725,more often women: 8 against 5 in 100,38382725
-Diverticular disease,gut_liver_teeth,gut_liver_teeth/diverticular_disease,133,0,133,OR,1.17,gut_liver_teeth/rs143378550,Diverticular Disease,same,4620,4940,4290,too few to print,too few to print,90,370,1490,4500,9920,17170,21050,67.0,57 to 75,67.0,65.0,K11_DIVERTIC,same,R14,4900,5800,3960,67.33,64.69,0.44,0.58,1.69,1.71,4.51,3.62,8.77,6.55,14.16,10.34,,"over 5 in 100 in hospital with it, in a lifetime","in hospital with an inflamed pouch, in a lifetime",31396759,rises with age,31396759,"more often men before 55, women after",31396759
-Haemorrhoids,gut_liver_teeth,gut_liver_teeth/haemorrhoids,100,100,0,OR,0.87,gut_liver_teeth/rs145163454,,,,,,,,,,,,,,,,,,,K11_HAEMORR,same,R14,1400,1510,1290,45.30,43.92,,,,,,,,,,,no curve for the whole population; hospitals record far fewer than surveys or other studies find: too low,27 in 100 ever,ever had it,41450176,most common at 45 to 65,2295392,more often women,41450176
-Groin hernia,gut_liver_teeth,gut_liver_teeth/inguinal_hernia,71,0,71,OR,0.8,gut_liver_teeth/rs145809264,Abdominal Hernia,broader: any hernia of the belly wall,7570,3390,11750,2920,2830,2940,4230,6250,8530,12380,16900,21230,46.0,23 to 62,43.0,46.0,K11_HERING,same,R14,6580,1960,11380,42.61,48.74,1.5,6.31,1.85,8.86,2.23,12.5,2.77,16.98,3.6,21.04,,"43 in 100 men, 6 in 100 women have it repaired",have an operation for it in adult life,23388353,rises with age,23388353,7 times as many men,23388353
-Irritable bowel syndrome,gut_liver_teeth,gut_liver_teeth/ibs,5,0,5,OR,1.05,gut_liver_teeth/rs1248825,Irritable Bowel Syndrome,same,6070,8760,3380,80,1860,5490,7190,8390,8650,8400,7270,5280,37.0,27 to 51,37.0,39.0,K11_IBS,same,R14,1500,2060,910,48.38,45.12,2.19,0.94,3.11,1.29,3.99,1.64,4.85,1.98,5.49,2.28,hospitals record under half of what England counts with family doctors included: too low,"12 in 100 women, 9 in 100 men",have it now,32702295,not found,,more often women: 12 against 9 in 100,32702295
-Primary biliary cholangitis,gut_liver_teeth,gut_liver_teeth/pbc,38,38,0,OR,1.6,gut_liver_teeth/rs7774434,Autoimmune liver disease,broader: all autoimmune liver disease,70,110,30,too few to print,too few to print,20,20,50,100,150,210,110,57.0,45 to 68,58.0,54.0,CHIRBIL_PRIM,same,R14,76,120,30,59.08,61.56,0.03,0.01,0.09,0.02,0.17,0.04,0.27,0.07,0.36,0.1,,"2 in 10,000",have it now,40398833,"most often found at 45 to 64 in women, from 65 in men",39113899,about 10 women for each man at 45 to 64,39113899
-Liver scarring from alcohol,gut_liver_teeth,gut_liver_teeth/alcohol_cirrhosis,4,4,0,OR,2.07,gut_liver_teeth/rs2294915,Alcoholic Liver Disease,broader: any alcoholic liver disease,330,200,470,too few to print,too few to print,50,220,470,740,720,440,190,52.0,43 to 61,52.0,52.0,K11_ALCOLIV,broader: any alcoholic liver disease,R14,710,360,1080,57.56,57.40,0.09,0.29,0.34,1.04,0.79,2.37,1.21,3.69,1.37,4.13,,,,,,,,
-Acne,skin_looks,skin_looks/acne,23,0,23,OR,1.17,skin_looks/rs80293268,Acne,same,7340,8580,6110,470,17200,18200,11900,6330,3320,1530,870,490,18.0,15 to 26,20.0,17.0,L12_ACNE,same,R14,960,940,980,21.46,19.00,1.7,2.07,1.79,2.14,1.82,2.18,1.84,2.2,,2.22,hospitals record under half of what England counts with family doctors included: too low,"69 in 100 by about 16; after 25, 12 in 100 women and 3 in 100 men",have had it by about 16,32259879,falls after about 44,10495379,"after 25, more often women: 12 against 3 in 100",10495379
-Eczema (atopic dermatitis),skin_looks,skin_looks/atopic_dermatitis,81,81,0,OR,1.78,skin_looks/rs61815704,Dermatitis,broader: any dermatitis,25430,27790,23080,33120,32830,22780,20100,21360,22900,24800,27890,29070,24.0,3 to 47,27.0,19.0,L12_ATOPIC,same,R14,,,,,,,,,,,,,,,,"only volunteers of FinnGen counted, not the whole population: left empty","6 in 100 adults, 11 in 100 children",have it now,39134072,most common at 5 to 9 years,39674276,a little more often women,37705227
-Hand eczema,skin_looks,skin_looks/hand_eczema,1,0,1,OR,1.22,skin_looks/rs6011058,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,15 in 100 ever,ever had it,33548072,most common at 30 to 39,39797908,1.5 to 2 times as common in women,33548072
-Rough sun patches (actinic keratosis),skin_looks,skin_looks/actinic_keratosis,77,77,0,OR,0.74,skin_looks/rs17879961,Actinic keratosis,same,2730,2150,3320,too few to print,too few to print,30,180,780,2390,5860,10350,13370,68.0,59 to 76,68.0,68.0,L12_ACTINKERA,same,R14,1730,1990,1470,75.83,74.68,,0.02,0.1,0.06,0.44,0.29,1.71,1.29,4.4,3.72,,"49 in 100 men, 28 in 100 women, from age 45",have it now,23510990,rises with age,23510990,more often men: 49 against 28 in 100,23510990
-Melanoma,skin_looks,skin_looks/melanoma,45,45,0,OR,2.56,skin_looks/rs149617956,Primary Malignancy – Melanoma,same,520,570,470,too few to print,too few to print,90,230,420,650,1050,1430,1660,57.0,42.75 to 70,54.0,60.0,C3_MELANOMA_SKIN_EXALLC,same,R11,520,520,530,59.26,63.54,0.2,0.12,0.38,0.25,0.61,0.5,0.92,0.91,1.29,1.45,,"6 in 100 white men, 4 to 5 in 100 white women, in a lifetime",diagnosed in a lifetime,38242569,not found,,more often men: 6 against 4 to 5 in 100,38242569
-Insomnia,sleep_rhythm_quirks,sleep_rhythm_quirks/insomnia,56,56,0,OR,1.1,sleep_rhythm_quirks/rs11191595,,,,,,,,,,,,,,,,,,,F5_INSOMNIA,same,R11,850,930,770,46.40,44.44,1.0,0.87,1.32,1.2,1.63,1.49,1.88,1.7,2.13,1.9,hospitals record far fewer than surveys or other studies find: too low,16 in 100,have it now,40369835,rises with age,21093362,1.4 times as common in women,16453985
-Restless legs,sleep_rhythm_quirks,sleep_rhythm_quirks/restless_legs,25,1,24,OR,4.72,sleep_rhythm_quirks/rs58127855,,,,,,,,,,,,,,,,,,,G6_RLS,same,R14,410,510,310,65.40,62.88,0.16,0.1,0.27,0.18,0.44,0.29,0.73,0.48,1.14,0.73,hospitals record far fewer than surveys or other studies find: too low,"5 in 100 women, 3 in 100 men",have it now,36600470,not found,,more often women: 5 against 3 in 100,36600470
+condition_id,condition,category,ontology_id,modules,traits,rows_with_odds,per_copy,other_model,measures,largest_odds,largest_odds_row,figures,figures_exact_match,their_measures,countries
+abdominal_aortic_aneurysm,Abdominal aortic aneurysm,Diseases of the Circulatory System,MONDO_0005350,,,0,0,0,,,,42,42,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+acid_reflux_disease,Acid reflux disease,Diseases of the Digestive System,MONDO_0007186,,,0,0,0,,,,56,56,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+acne,Acne,Skin conditions,MONDO_0011438,skin_looks,skin_looks/acne,23,0,23,OR,1.17,skin_looks/rs80293268,54,54,age_at_first_record_median|cumulative_incidence|ever_had|period_prevalence|prevalence,FI|GB-ENG
+acute_kidney_injury,Acute Kidney Injury,Diseases of the Genitourinary system,MONDO_0002492,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+adhd,ADHD,Mental Health Disorders,MONDO_0007743,,,0,0,0,,,,42,15,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+agranulocytosis,Agranulocytosis,Haematological/Immunological conditions,MONDO_0001609,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+alcohol_use_disorder,Alcohol use disorder,Mental Health Disorders,,,,0,0,0,,,,51,51,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+alzheimers_disease,Alzheimer's disease,Mental Health Disorders,EFO_0000249,brain_ageing,brain_ageing/alzheimers_disease,89,89,0,OR,2.24,brain_ageing/rs75932628,39,24,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+anaemia_other,Anaemia: other,Haematological/Immunological conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+anal_fissure,Anal Fissure,Diseases of the Digestive System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+angina,Angina,Diseases of the Circulatory System,,,,0,0,0,,,,47,32,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+angiodysplasia_of_colon,Angiodysplasia of colon,Diseases of the Digestive System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+ankylosing_spondylitis,Ankylosing spondylitis,Musculoskeletal conditions,MONDO_0005306,,,0,0,0,,,,53,53,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+anorectal_fistula,Anorectal Fistula,Diseases of the Digestive System,MONDO_0000754,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+anorectal_prolapse,Anorectal Prolapse,Diseases of the Digestive System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+anorexia,Anorexia,Mental Health Disorders,MONDO_0005351,,,0,0,0,,,,51,36,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+anterior_uveitis,Anterior Uveitis,Diseases of the Eye,MONDO_0006651,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+anxiety,Anxiety,Mental Health Disorders,MONDO_0005618,,,0,0,0,,,,56,56,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+aplastic_anaemia,Aplastic Anaemia,Haematological/Immunological conditions,MONDO_0015909,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+appendicitis,Appendicitis,Diseases of the Digestive System,MONDO_0005649,,,0,0,0,,,,55,55,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+asbestosis,Asbestosis,Diseases of the Respiratory System,MONDO_0016466,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+aspiration_pneumonitis,Aspiration Pneumonitis,Diseases of the Respiratory System,MONDO_0002572,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+asthma,Asthma,Diseases of the Respiratory System,MONDO_0004979,,,0,0,0,,,,57,57,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+atrial_fibrillation,Atrial fibrillation,Diseases of the Circulatory System,MONDO_0004981,heart_vessels,heart_vessels/atrial_fibrillation,40,40,0,OR,0.709,heart_vessels/rs6843082,50,15,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+atrioventricular_block_first_degree,"Atrioventricular Block, first degree",Diseases of the Circulatory System,MONDO_0000466,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+atrioventricular_block_second_degree,"Atrioventricular Block, second degree",Diseases of the Circulatory System,MONDO_0000467,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+atrioventricular_block_third_degree,"Atrioventricular Block, third degree",Diseases of the Circulatory System,MONDO_0000468,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+autism,Autism,Mental Health Disorders,MONDO_0005260,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+autonomic_neuropathy,Autonomic Neuropathy,Neurological conditions,MONDO_0001300,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+bacterial_infection,Bacterial Infection,Infectious Diseases,MONDO_0005113,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+barretts_oesophagus,Barrett's oesophagus,Diseases of the Digestive System,MONDO_0013662,gut_liver_teeth,gut_liver_teeth/barretts,17,17,0,OR,1.25,gut_liver_teeth/rs72760500,46,46,age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI|GB-ENG
+basal_cell_skin_cancer,Basal cell skin cancer,Cancers,MONDO_0005341,,,0,0,0,,,,47,32,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+bells_palsy,Bell's palsy,Neurological conditions,,,,0,0,0,,,,57,57,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+benign_neoplasm_colon,Benign Neoplasm: Colon,Benign Neoplasm/CIN,MONDO_0002278,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+benign_neoplasm_ovary,Benign Neoplasm: Ovary,Benign Neoplasm/CIN,MONDO_0000646,,,0,0,0,,,,11,11,age_at_first_record_median|period_prevalence,GB-ENG
+benign_neoplasm_stomach,Benign Neoplasm: Stomach,Benign Neoplasm/CIN,MONDO_0021449,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+benign_neoplasm_uterus,Benign Neoplasm: Uterus,Benign Neoplasm/CIN,MONDO_0000632,,,0,0,0,,,,11,11,age_at_first_record_median|period_prevalence,GB-ENG
+bifascicular_block,Bifascicular Block,Diseases of the Circulatory System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+bipolar_disorder,Bipolar disorder,Mental Health Disorders,MONDO_0004985,,,0,0,0,,,,50,50,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+bladder_cancer,Bladder cancer,Cancers,,,,0,0,0,,,,46,46,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+bleed_around_the_brain,Bleed around the brain,Diseases of the Circulatory System,MONDO_0005099,,,0,0,0,,,,55,55,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+bleed_in_the_brain,Bleed in the brain,Diseases of the Circulatory System,MONDO_0013792,,,0,0,0,,,,54,54,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+blindness,Blindness,Diseases of the Eye,HP_0000618,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+blood_clot_in_the_lung,Blood clot in the lung,Diseases of the Circulatory System,MONDO_0005279,,,0,0,0,,,,52,52,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+blood_clots_in_the_veins,Blood clots in the veins,Diseases of the Circulatory System,EFO_0004286,thrombophilia,thrombophilia/,218,4,214,OR,14.01,thrombophilia/rs1241365457,58,43,age_at_first_record_median|cumulative_incidence|period_prevalence|risk_to_age,FI|GB-ENG
+bowel_cancer,Bowel cancer,Cancers,MONDO_0005575,,,0,0,0,,,,50,50,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+brain_cancer,Brain cancer,Cancers,MONDO_0001657,,,0,0,0,,,,57,57,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+breaking_any_bone,Breaking any bone,,MONDO_0005315,bones_joints_pain,bones_joints_pain/fracture,12,12,0,OR,1.097,bones_joints_pain/rs111632154,2,2,lifetime_risk,
+breast_cancer,Breast cancer,Cancers,MONDO_0007254,,,0,0,0,,,,31,31,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+broken_hip,Broken hip,Musculoskeletal conditions,MONDO_0005327,bones_joints_pain,bones_joints_pain/hip_fracture,2,2,0,OR,1.12,bones_joints_pain/rs4142680,61,18,age_at_first_record_median|cumulative_incidence|lifetime_risk|period_prevalence,FI|GB-ENG
+broken_wrist_or_forearm,Broken wrist or forearm,Musculoskeletal conditions,HP_0003961,bones_joints_pain,bones_joints_pain/forearm_fracture,50,50,0,OR,0.81,bones_joints_pain/rs117108011,58,43,age_at_first_record_median|cumulative_incidence|lifetime_risk|period_prevalence,FI|GB-ENG
+bronchiectasis,Bronchiectasis,Diseases of the Respiratory System,MONDO_0004822,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+bunion,Bunion,,,,,0,0,0,,,,38,38,age_at_first_record_median|cumulative_incidence|period_prevalence,FI
+cancer_of_the_gullet,Cancer of the gullet,Cancers,MONDO_0007576,,,0,0,0,,,,41,41,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+cardiomyopathy_other,Cardiomyopathy: other,Diseases of the Circulatory System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+carpal_tunnel_syndrome,Carpal tunnel syndrome,Musculoskeletal conditions,MONDO_0007275,bones_joints_pain,bones_joints_pain/carpal_tunnel_syndrome,51,51,0,OR,1.196,bones_joints_pain/rs62621197,51,51,age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI|GB-ENG
+cataract,Cataract,Diseases of the Eye,MONDO_0005129,,,0,0,0,,,,44,15,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+cerebral_palsy,Cerebral Palsy,Neurological conditions,MONDO_0006497,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+cervical_cancer,Cervical cancer,Cancers,MONDO_0002974,,,0,0,0,,,,28,28,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+cervical_intra_epithelial_neoplasia,Cervical Intra-epithelial Neoplasia,Benign Neoplasm/CIN,,,,0,0,0,,,,11,11,age_at_first_record_median|period_prevalence,GB-ENG
+cholangitis,Cholangitis,Diseases of the Digestive System,MONDO_0004789,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+cholecystitis,Cholecystitis,Diseases of the Digestive System,MONDO_0002155,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+chronic_cystitis,Chronic Cystitis,Diseases of the Genitourinary system,MONDO_0006030,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+chronic_fatigue_syndrome,Chronic Fatigue Syndrome,Neurological conditions,MONDO_0005404,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+chronic_kidney_disease,Chronic kidney disease,Diseases of the Genitourinary system,MONDO_0005300,,,0,0,0,,,,52,52,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+chronic_lymphocytic_leukaemia,Chronic lymphocytic leukaemia,Cancers,MONDO_0004948,,,0,0,0,,,,43,28,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+chronic_sinusitis,Chronic Sinusitis,Diseases of the Respiratory System,MONDO_0006031,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+chronic_viral_hepatitis,Chronic Viral Hepatitis,Infectious Diseases,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+cirrhosis,Cirrhosis,Diseases of the Digestive System,HP_0001394,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+coeliac_disease,Coeliac disease,Diseases of the Digestive System,MONDO_0005130,,,0,0,0,,,,56,56,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+collapsed_lung,Collapsed lung,Diseases of the Respiratory System,MONDO_0002076,,,0,0,0,,,,57,57,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+collapsed_vertebra,Collapsed Vertebra,Musculoskeletal conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+congenital_septal_defect,Congenital Septal Defect,Perinatal conditions,MONDO_0002078,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+copd_long_term_lung_disease,COPD (long-term lung disease),Diseases of the Respiratory System,MONDO_0005002,,,0,0,0,,,,49,49,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+coronary_heart_disease,Coronary heart disease,Diseases of the Circulatory System,MONDO_0005010,coronary|lipidmetabolism,coronary/|lipidmetabolism/coronary,62,51,11,HR|OR,0.11,lipidmetabolism/rs28362286,47,32,age_at_first_record_median|cumulative_incidence|lifetime_risk|period_prevalence,FI|GB-ENG
+coronary_heart_disease_not_otherwise_specified,Coronary Heart Disease (not otherwise specified),Diseases of the Circulatory System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+crohns_disease,Crohn's disease,Diseases of the Digestive System,MONDO_0005011,,,0,0,0,,,,52,15,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+cystic_fibrosis,Cystic Fibrosis,Diseases of the Endocrine System,MONDO_0009061,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+delirium,Delirium,Mental Health Disorders,MONDO_0045057,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+dementia,Dementia,Mental Health Disorders,MONDO_0001627,,,0,0,0,,,,16,16,age_at_first_record_median|period_prevalence|risk_to_age,GB-ENG
+depression,Depression,Mental Health Disorders,MONDO_0002050,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+diabetes_mellitus_other_or_not_specified,Diabetes Mellitus: other or not specified,Diseases of the Endocrine System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+diabetic_eye_disease,Diabetic Eye Disease,Diseases of the Eye,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+diabetic_neuropathy,Diabetic Neuropathy,Neurological conditions,MONDO_0006626,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+dilated_heart_muscle,Dilated heart muscle,Diseases of the Circulatory System,MONDO_0005021,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+diverticular_disease,Diverticular disease,Diseases of the Digestive System,EFO_0009959,gut_liver_teeth,gut_liver_teeth/diverticular_disease,133,0,133,OR,1.17,gut_liver_teeth/rs143378550,48,48,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+down_syndrome,Down Syndrome,Perinatal conditions,MONDO_0008608,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+dupuytrens_disease,Dupuytren's disease,,EFO_0004229,bones_joints_pain,bones_joints_pain/dupuytren_disease,84,84,0,OR,2.59,bones_joints_pain/rs142243039,36,36,age_at_diagnosis_mean|age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI
+dysmenorrhoea,Dysmenorrhoea,Diseases of the Genitourinary system,,,,0,0,0,,,,11,11,age_at_first_record_median|period_prevalence,GB-ENG
+eczema_atopic_dermatitis,Eczema (atopic dermatitis),Skin conditions,MONDO_0004980,skin_looks,skin_looks/atopic_dermatitis,81,81,0,OR,1.78,skin_looks/rs61815704,16,1,age_at_first_record_median|period_prevalence|prevalence,GB-ENG
+eczema_or_dermatitis_any_kind,"Eczema or dermatitis, any kind",Skin conditions,MONDO_0002406,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+encephalitis,Encephalitis,Infectious Diseases,MONDO_0019956,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+end_stage_renal_disease,End Stage Renal Disease,Diseases of the Genitourinary system,MONDO_0004375,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+endometrial_hyperplasia,Endometrial Hyperplasia,Diseases of the Genitourinary system,,,,0,0,0,,,,11,11,age_at_first_record_median|period_prevalence,GB-ENG
+endometriosis,Endometriosis,Diseases of the Genitourinary system,MONDO_0005133,,,0,0,0,,,,27,27,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+enlarged_prostate,Enlarged prostate,Diseases of the Genitourinary system,MONDO_0010811,,,0,0,0,,,,25,25,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+enteropathic_arthropathy,Enteropathic Arthropathy,Musculoskeletal conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+enthesopathy_and_synovial_disorder,Enthesopathy and synovial disorder,Musculoskeletal conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+eosinophilic_oesophagitis,Eosinophilic oesophagitis,,MONDO_0005361,gut_liver_teeth,gut_liver_teeth/eoe,10,10,0,OR,1.95,gut_liver_teeth/rs147702004,2,2,age_at_diagnosis_median|prevalence,
+epilepsy,Epilepsy,Neurological conditions,MONDO_0005027,,,0,0,0,,,,58,58,age_at_first_record_median|cumulative_incidence|ever_had|period_prevalence,FI|GB-ENG
+erectile_dysfunction,Erectile Dysfunction,Diseases of the Genitourinary system,MONDO_0005362,,,0,0,0,,,,11,11,age_at_first_record_median|period_prevalence,GB-ENG
+essential_tremor,Essential Tremor,Neurological conditions,MONDO_0003233,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+fatty_liver,Fatty liver,Diseases of the Digestive System,MONDO_0004790,,,0,0,0,,,,53,16,age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI|GB-ENG
+fibromatosis,Fibromatosis,Musculoskeletal conditions,MONDO_0005031,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+fibromyalgia,Fibromyalgia,,MONDO_0005546,,,0,0,0,,,,32,32,age_at_first_record_median|cumulative_incidence|period_prevalence,FI
+folate_deficiency_anaemia,Folate Deficiency Anaemia,Haematological/Immunological conditions,MONDO_0001860,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+frozen_shoulder,Frozen shoulder,,,,,0,0,0,,,,34,34,age_at_first_record_median|cumulative_incidence|period_prevalence,FI
+fuchs_corneal_dystrophy,Fuchs corneal dystrophy,,MONDO_0005321,eyes_ears,eyes_ears/fuchs_dystrophy,12,0,12,OR,7.15,eyes_ears/rs11659764,36,2,age_at_diagnosis_mean|age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI
+fungal_infection,Fungal Infection,Infectious Diseases,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+gallstones,Gallstones,Diseases of the Digestive System,MONDO_0005346,gut_liver_teeth,gut_liver_teeth/gallstones,56,56,0,OR,2.01,gut_liver_teeth/rs11887534,56,56,age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI|GB-ENG
+gastritis,Gastritis,Diseases of the Digestive System,MONDO_0004966,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+giant_cell_arteritis,Giant cell arteritis,Musculoskeletal conditions,MONDO_0008538,,,0,0,0,,,,42,42,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+glaucoma,Glaucoma,Diseases of the Eye,MONDO_0005338,eyes_ears,eyes_ears/glaucoma,121,120,1,OR,5.47,eyes_ears/rs74315329,53,53,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+gout,Gout,Musculoskeletal conditions,MONDO_0005393,,,0,0,0,,,,52,52,age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI|GB-ENG
+graves_disease,Graves' disease,Diseases of the Endocrine System,MONDO_0005364,,,0,0,0,,,,54,39,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+groin_hernia,Groin hernia,Diseases of the Digestive System,HP_0000023,gut_liver_teeth,gut_liver_teeth/inguinal_hernia,71,0,71,OR,0.8,gut_liver_teeth/rs145809264,59,44,age_at_first_record_median|cumulative_incidence|lifetime_risk|period_prevalence,FI|GB-ENG
+haemangioma,Haemangioma,Benign Neoplasm/CIN,MONDO_0006500,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+haemorrhoids,Haemorrhoids,,MONDO_0004872,gut_liver_teeth,gut_liver_teeth/haemorrhoids,100,100,0,OR,0.87,gut_liver_teeth/rs145163454,6,6,age_at_first_record_median|ever_had|period_prevalence,FI
+hand_eczema,Hand eczema,,EFO_0022959,skin_looks,skin_looks/hand_eczema,1,0,1,OR,1.22,skin_looks/rs6011058,2,2,ever_had|prevalence,
+hay_fever,Hay fever,Diseases of the Respiratory System,MONDO_0011786,,,0,0,0,,,,52,37,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+hearing_loss,Hearing loss,Diseases of the Ear,MONDO_0005365,,,0,0,0,,,,58,15,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+heart_attack,Heart attack,Diseases of the Circulatory System,MONDO_0005068,,,0,0,0,,,,45,15,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+heart_failure,Heart failure,Diseases of the Circulatory System,MONDO_0005252,,,0,0,0,,,,45,15,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+heavy_periods,Heavy periods,Diseases of the Genitourinary system,HP_0000132,,,0,0,0,,,,24,24,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+hiatus_hernia,Hiatus hernia,Diseases of the Digestive System,,,,0,0,0,,,,52,52,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+hidradenitis,Hidradenitis,Skin conditions,MONDO_0006559,,,0,0,0,,,,43,43,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+high_birth_weight,High Birth Weight,Perinatal conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+high_blood_pressure,High blood pressure,Diseases of the Circulatory System,HP_0000822,,,0,0,0,,,,53,53,age_at_first_record_median|cumulative_incidence|lifetime_risk|period_prevalence,FI|GB-ENG
+hiv,HIV,Infectious Diseases,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+hives_urticaria,Hives (urticaria),Skin conditions,MONDO_0005492,,,0,0,0,,,,56,56,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+hodgkins_lymphoma,Hodgkins Lymphoma,Cancers,MONDO_0004952,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+hydrocele,Hydrocele,Diseases of the Genitourinary system,MONDO_0004920,,,0,0,0,,,,11,11,age_at_first_record_median|period_prevalence,GB-ENG
+hyperparathyroidism,Hyperparathyroidism,Diseases of the Endocrine System,MONDO_0001741,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+hypersplenism,Hypersplenism,Haematological/Immunological conditions,MONDO_0006795,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+hypertrophic_nasal_turbinates,Hypertrophic Nasal Turbinates,Diseases of the Respiratory System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+hyposplenism,Hyposplenism,Haematological/Immunological conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+idiopathic_intracranial_hypertension,Idiopathic Intracranial Hypertension,Neurological conditions,MONDO_0009468,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+iga_nephropathy,IgA nephropathy,Diseases of the Genitourinary system,MONDO_0005342,,,0,0,0,,,,50,35,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+immunodeficiency,Immunodeficiency,Haematological/Immunological conditions,HP_0002721,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+infection_anorectal,Infection: Anorectal,Infectious Diseases,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+infection_bone,Infection: Bone,Infectious Diseases,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+infection_digestive_system,Infection: Digestive System,Infectious Diseases,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+infection_ear_upper_respiratory_tract,Infection: Ear/Upper Respiratory Tract,Infectious Diseases,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+infection_eye,Infection: Eye,Infectious Diseases,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+infection_heart,Infection: Heart,Infectious Diseases,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+infection_liver,Infection: Liver,Infectious Diseases,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+infection_lower_respiratory_tract,Infection: Lower Respiratory Tract,Infectious Diseases,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+infection_male_genitourinary,Infection: Male Genitourinary,Infectious Diseases,,,,0,0,0,,,,11,11,age_at_first_record_median|period_prevalence,GB-ENG
+infection_other_genitourinary,Infection: Other Genitourinary,Infectious Diseases,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+infection_other_nervous_system,Infection: Other nervous system,Infectious Diseases,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+infection_other_organisms,Infection: Other organisms,Infectious Diseases,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+infection_other_organs,Infection: Other organs,Infectious Diseases,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+infection_skin,Infection: Skin,Infectious Diseases,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+infertility_in_women,Infertility in women,Diseases of the Genitourinary system,MONDO_0021124,,,0,0,0,,,,19,19,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+insomnia,Insomnia,,EFO_0007876,sleep_rhythm_quirks,sleep_rhythm_quirks/insomnia,56,56,0,OR,1.1,sleep_rhythm_quirks/rs11191595,42,42,age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI
+intellectual_disability,Intellectual Disability,Mental Health Disorders,MONDO_0001071,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+intrauterine_hypoxia,Intrauterine Hypoxia,Perinatal conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+iron_deficiency_anaemia,Iron deficiency anaemia,Haematological/Immunological conditions,MONDO_0001356,,,0,0,0,,,,57,57,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+irritable_bowel_syndrome,Irritable bowel syndrome,Diseases of the Digestive System,MONDO_0005052,gut_liver_teeth,gut_liver_teeth/ibs,5,0,5,OR,1.05,gut_liver_teeth/rs1248825,59,59,age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI|GB-ENG
+juvenile_arthritis,Juvenile Arthritis,Musculoskeletal conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+keratitis,Keratitis,Diseases of the Eye,MONDO_0003085,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+keratoconus,Keratoconus,,MONDO_0015486,eyes_ears,eyes_ears/keratoconus,35,35,0,OR,2.14,eyes_ears/rs142493024,34,34,age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI
+kidney_cancer,Kidney cancer,Cancers,MONDO_0002367,,,0,0,0,,,,50,15,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+kidney_stones,Kidney stones,Diseases of the Genitourinary system,MONDO_0008171,metabolism_kidneys,metabolism_kidneys/kidney_stones,55,0,55,OR,0.54,metabolism_kidneys/rs34819316,55,40,age_at_first_record_median|cumulative_incidence|ever_had|period_prevalence,FI|GB-ENG
+left_bundle_branch_block,Left Bundle Branch Block,Diseases of the Circulatory System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+lichen_planus,Lichen planus,Skin conditions,MONDO_0006572,,,0,0,0,,,,54,15,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+liver_failure,Liver Failure,Diseases of the Digestive System,MONDO_0100192,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+liver_scarring_from_alcohol,Liver scarring from alcohol,Diseases of the Digestive System,MONDO_0006644,gut_liver_teeth,gut_liver_teeth/alcohol_cirrhosis,4,4,0,OR,2.07,gut_liver_teeth/rs2294915,46,0,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+long_lasting_back_pain,Long-lasting back pain,,EFO_0022861,bones_joints_pain,bones_joints_pain/chronic_back_pain,85,85,0,OR,0.93,bones_joints_pain/rs564957276,44,2,age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI
+low_birth_weight,Low Birth Weight,Perinatal conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+low_hdl_c,Low HDL-C,Diseases of the Endocrine System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+lung_cancer,Lung cancer,Cancers,MONDO_0008903,,,0,0,0,,,,44,44,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+lupus,Lupus,Musculoskeletal conditions,MONDO_0004670,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+macular_degeneration,Macular degeneration,Diseases of the Eye,MONDO_0003004,,,0,0,0,,,,40,40,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+male_infertility,Male infertility,Diseases of the Genitourinary system,MONDO_0005372,,,0,0,0,,,,11,11,age_at_first_record_median|period_prevalence,GB-ENG
+melanoma,Melanoma,Cancers,MONDO_0005012,skin_looks,skin_looks/melanoma,45,45,0,OR,2.56,skin_looks/rs149617956,52,52,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+menieres_disease,Ménière's disease,Diseases of the Ear,MONDO_0007972,,,0,0,0,,,,53,53,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+meningioma,Meningioma,Benign Neoplasm/CIN,MONDO_0016642,,,0,0,0,,,,49,34,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+meningitis,Meningitis,Infectious Diseases,MONDO_0021108,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+migraine,Migraine,Neurological conditions,MONDO_0005277,bones_joints_pain,bones_joints_pain/migraine,119,119,0,OR,0.85,bones_joints_pain/rs75002882,58,58,age_at_first_record_median|cumulative_incidence|ever_had|lifetime_risk|period_prevalence,FI|GB-ENG
+monoclonal_gammopathy_of_undetermined_significance,Monoclonal Gammopathy of Undetermined Significance,Cancers,MONDO_0004225,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+motor_neurone_disease,Motor neurone disease,Neurological conditions,MONDO_0020128,,,0,0,0,,,,44,44,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+multiple_myeloma,Multiple myeloma,Cancers,,,,0,0,0,,,,41,26,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+multiple_sclerosis,Multiple sclerosis,Neurological conditions,MONDO_0005301,,,0,0,0,,,,50,50,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+multiple_valve_disorder,Multiple valve disorder,Diseases of the Circulatory System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+myasthenia_gravis,Myasthenia gravis,Neurological conditions,MONDO_0009688,,,0,0,0,,,,45,45,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+myelodysplastic_syndrome,Myelodysplastic Syndrome,Cancers,MONDO_0018881,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+narrowed_aortic_valve,Narrowed aortic valve,Diseases of the Circulatory System,MONDO_0042981,,,0,0,0,,,,52,0,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+narrowed_leg_arteries,Narrowed leg arteries,Diseases of the Circulatory System,MONDO_0005386,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+nasal_polyps,Nasal polyps,Diseases of the Respiratory System,,,,0,0,0,,,,53,53,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+neonatal_jaundice,Neonatal Jaundice,Perinatal conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+neuropathic_bladder,Neuropathic Bladder,Diseases of the Genitourinary system,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+non_hodgkin_lymphoma,Non-Hodgkin lymphoma,Cancers,MONDO_0018908,,,0,0,0,,,,48,48,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+non_rheumatic_mitral_valve_disorder,Non-rheumatic Mitral valve disorder,Diseases of the Circulatory System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+obesity,Obesity,Diseases of the Endocrine System,HP_0001513,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+obsessive_compulsive_disorder,Obsessive-compulsive disorder,Mental Health Disorders,MONDO_0008114,,,0,0,0,,,,53,53,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+obstructive_and_reflux_uropathy,Obstructive and reflux uropathy,Diseases of the Genitourinary system,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+oesophageal_ulcer,Oesophageal Ulcer,Diseases of the Digestive System,MONDO_0044782,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+oesophageal_varices,Oesophageal Varices,Diseases of the Digestive System,MONDO_0001221,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+osteoarthritis,Osteoarthritis,Musculoskeletal conditions,MONDO_0005178,bones_joints_pain,bones_joints_pain/osteoarthritis,95,95,0,OR,1.091,bones_joints_pain/rs75621460,51,51,age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI|GB-ENG
+osteoarthritis_of_the_hip,Osteoarthritis of the hip,,MONDO_0006629,bones_joints_pain,bones_joints_pain/hip_osteoarthritis,108,108,0,OR,1.21,bones_joints_pain/rs111844273,38,38,age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence|risk_to_age,FI
+osteoarthritis_of_the_knee,Osteoarthritis of the knee,,MONDO_0005416,bones_joints_pain,bones_joints_pain/knee_osteoarthritis,88,88,0,OR,1.081,bones_joints_pain/rs35697691,38,38,age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence|risk_to_age,FI
+osteoporosis,Osteoporosis,Musculoskeletal conditions,MONDO_0005298,,,0,0,0,,,,56,56,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+other_haemolytic_anaemia,Other haemolytic anaemia,Haematological/Immunological conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+otosclerosis,Otosclerosis,,MONDO_0005349,eyes_ears,eyes_ears/otosclerosis,27,27,0,OR,12.3,eyes_ears/rs181831514,42,42,age_at_first_record_median|cumulative_incidence|ever_recorded|period_prevalence,FI
+ovarian_cancer,Ovarian cancer,Cancers,MONDO_0008170,,,0,0,0,,,,29,29,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+pancreatic_cancer,Pancreatic cancer,Cancers,,,,0,0,0,,,,44,44,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+pancreatitis,Pancreatitis,Diseases of the Digestive System,MONDO_0004982,,,0,0,0,,,,54,15,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+parasitic_infection,Parasitic Infection,Infectious Diseases,MONDO_0005135,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+parkinsons_disease,Parkinson's disease,Neurological conditions,MONDO_0005180,brain_ageing,brain_ageing/parkinsons_disease,47,47,0,OR,1.25,brain_ageing/rs75859381,45,45,age_at_first_record_median|cumulative_incidence|period_prevalence|risk_to_age,FI|GB-ENG
+patchy_hair_loss_alopecia_areata,Patchy hair loss (alopecia areata),Skin conditions,MONDO_0005340,,,0,0,0,,,,50,50,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+patent_ductus_arteriosus,Patent Ductus Arteriosus,Perinatal conditions,MONDO_0011827,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+pelvic_inflammatory_disease,Pelvic Inflammatory Disease,Infectious Diseases,MONDO_0000922,,,0,0,0,,,,11,11,age_at_first_record_median|period_prevalence,GB-ENG
+peptic_ulcer,Peptic ulcer,Diseases of the Digestive System,MONDO_0004247,,,0,0,0,,,,51,51,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+pericardial_effusion,Pericardial Effusion,Diseases of the Circulatory System,MONDO_0001370,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+peripheral_neuropathy,Peripheral Neuropathy,Neurological conditions,MONDO_0005244,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+peritonitis,Peritonitis,Diseases of the Digestive System,MONDO_1010128,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+personality_disorder,Personality Disorder,Mental Health Disorders,MONDO_0002028,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+pilonidal_cyst_sinus,Pilonidal cyst/sinus,Skin conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+plantar_fibromatosis,Plantar fibromatosis,,MONDO_0004684,,,0,0,0,,,,38,38,age_at_first_record_median|cumulative_incidence|period_prevalence,FI
+pleural_effusion,Pleural Effusion,Diseases of the Respiratory System,HP_0002202,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+pleural_plaque,Pleural Plaque,Diseases of the Respiratory System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+polycystic_ovary_syndrome,Polycystic ovary syndrome,Diseases of the Endocrine System,MONDO_0008487,,,0,0,0,,,,21,21,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+polycythaemia_vera,Polycythaemia vera,Cancers,MONDO_0009891,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+polymyalgia_rheumatica,Polymyalgia rheumatica,Musculoskeletal conditions,MONDO_0019735,,,0,0,0,,,,45,45,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+portal_hypertension,Portal Hypertension,Diseases of the Digestive System,MONDO_0005080,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+post_term_delivery,Post-term Delivery,Perinatal conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+postcoital_bleeding,Postcoital Bleeding,Diseases of the Genitourinary system,,,,0,0,0,,,,11,11,age_at_first_record_median|period_prevalence,GB-ENG
+posterior_uveitis,Posterior Uveitis,Diseases of the Eye,MONDO_0006918,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+postmenopausal_bleeding,Postmenopausal Bleeding,Diseases of the Genitourinary system,,,,0,0,0,,,,11,11,age_at_first_record_median|period_prevalence,GB-ENG
+premature_delivery,Premature Delivery,Perinatal conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+primary_biliary_cholangitis,Primary biliary cholangitis,Diseases of the Digestive System,MONDO_0005388,gut_liver_teeth,gut_liver_teeth/pbc,38,38,0,OR,1.6,gut_liver_teeth/rs7774434,47,32,age_at_diagnosis_median|age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI|GB-ENG
+primary_malignancy_biliary,Primary Malignancy: Biliary,Cancers,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+primary_malignancy_bone,Primary Malignancy: Bone,Cancers,MONDO_0002129,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+primary_malignancy_liver,Primary Malignancy: Liver,Cancers,MONDO_0002691,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+primary_malignancy_mesothelioma,Primary Malignancy: Mesothelioma,Cancers,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+primary_malignancy_multiple_sites,Primary Malignancy: Multiple Sites,Cancers,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+primary_malignancy_oropharyngeal,Primary Malignancy: Oropharyngeal,Cancers,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+primary_malignancy_other,Primary Malignancy: other,Cancers,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+primary_pulmonary_hypertension,Primary Pulmonary Hypertension,Diseases of the Circulatory System,MONDO_0001999,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+primary_thrombocytopaenia,Primary thrombocytopaenia,Haematological/Immunological conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+prolapse_of_the_womb_or_vagina,Prolapse of the womb or vagina,Diseases of the Genitourinary system,HP_0000139,,,0,0,0,,,,28,28,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+prostate_cancer,Prostate cancer,Cancers,MONDO_0008315,cancer_risk,cancer_risk/prostate_cancer,40,40,0,OR,1.262,cancer_risk/rs11228580,24,24,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+psoriasis,Psoriasis,Skin conditions,MONDO_0005083,,,0,0,0,,,,56,56,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+psoriatic_arthritis,Psoriatic arthritis,Musculoskeletal conditions,MONDO_0011849,,,0,0,0,,,,49,49,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+ptosis,Ptosis,Diseases of the Eye,MONDO_0000728,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+pulmonary_collapse,Pulmonary Collapse,Diseases of the Respiratory System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+raised_ldl_c,Raised LDL-C,Diseases of the Endocrine System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+raised_total_cholesterol,Raised Total Cholesterol,Diseases of the Endocrine System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+raised_triglycerides,Raised Triglycerides,Diseases of the Endocrine System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+raynauds_disease,Raynaud's disease,Diseases of the Circulatory System,MONDO_0008364,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+reactive_arthritis,Reactive Arthritis,Musculoskeletal conditions,MONDO_0017376,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+respiratory_distress_of_the_newborn,Respiratory Distress of the Newborn,Perinatal conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+respiratory_failure,Respiratory Failure,Diseases of the Respiratory System,MONDO_0021113,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+restless_legs,Restless legs,,MONDO_0005391,sleep_rhythm_quirks,sleep_rhythm_quirks/restless_legs,25,1,24,OR,4.72,sleep_rhythm_quirks/rs58127855,43,43,age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI
+retinal_detachment,Retinal detachment,Diseases of the Eye,MONDO_0008375,,,0,0,0,,,,53,15,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+retinal_vascular_occlusion,Retinal Vascular Occlusion,Diseases of the Eye,MONDO_0002089,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+rheumatic_fever,Rheumatic Fever,Infectious Diseases,MONDO_0017767,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+rheumatic_valve_disorder,Rheumatic Valve Disorder,Diseases of the Circulatory System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+rheumatoid_arthritis,Rheumatoid arthritis,Musculoskeletal conditions,MONDO_0008383,,,0,0,0,,,,52,52,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+right_bundle_branch_block,Right Bundle Branch Block,Diseases of the Circulatory System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+rosacea,Rosacea,Skin conditions,MONDO_0006604,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+rotator_cuff_syndrome,Rotator cuff syndrome,,MONDO_0007028,,,0,0,0,,,,35,35,age_at_first_record_median|cumulative_incidence|period_prevalence,FI
+rough_sun_patches_actinic_keratosis,Rough sun patches (actinic keratosis),Skin conditions,MONDO_0005173,skin_looks,skin_looks/actinic_keratosis,77,77,0,OR,0.74,skin_looks/rs17879961,46,46,age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI|GB-ENG
+sarcoidosis,Sarcoidosis,Haematological/Immunological conditions,MONDO_0019338,,,0,0,0,,,,52,52,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+scarring_of_the_lungs,Scarring of the lungs,Diseases of the Respiratory System,MONDO_0002771,,,0,0,0,,,,47,15,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+schizophrenia,Schizophrenia,Mental Health Disorders,MONDO_0005090,,,0,0,0,,,,52,52,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+scleritis,Scleritis,Diseases of the Eye,MONDO_0001718,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+scoliosis,Scoliosis,Musculoskeletal conditions,MONDO_0005392,,,0,0,0,,,,57,57,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+seborrhoeic_dermatitis,Seborrhoeic dermatitis,Skin conditions,MONDO_0006608,,,0,0,0,,,,58,58,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+secondary_malignancy_adrenal,Secondary Malignancy: Adrenal,Cancers,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+secondary_malignancy_bone,Secondary Malignancy: Bone,Cancers,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+secondary_malignancy_bowel,Secondary Malignancy: Bowel,Cancers,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+secondary_malignancy_brain,Secondary Malignancy: Brain,Cancers,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+secondary_malignancy_liver,Secondary Malignancy: Liver,Cancers,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+secondary_malignancy_lung,Secondary Malignancy: Lung,Cancers,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+secondary_malignancy_lymph_nodes,Secondary Malignancy: Lymph Nodes,Cancers,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+secondary_malignancy_other,Secondary Malignancy: other,Cancers,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+secondary_malignancy_peritoneum,Secondary Malignancy: Peritoneum,Cancers,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+secondary_malignancy_pleura,Secondary Malignancy: Pleura,Cancers,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+secondary_polycythaemia,Secondary Polycythaemia,Haematological/Immunological conditions,MONDO_0020115,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+secondary_pulmonary_hypertension,Secondary Pulmonary Hypertension,Diseases of the Circulatory System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+secondary_thrombocytopaenia,Secondary Thrombocytopaenia,Haematological/Immunological conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+sepsis_of_the_newborn,Sepsis of the Newborn,Perinatal conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+septicaemia,Septicaemia,Infectious Diseases,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+short_sight,Short sight,,MONDO_0001384,,,0,0,0,,,,39,39,age_at_first_record_median|cumulative_incidence|period_prevalence,FI
+short_stroke_warning_tia,Short stroke warning (TIA),Diseases of the Circulatory System,MONDO_0005264,,,0,0,0,,,,49,49,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+sick_sinus_syndrome,Sick Sinus Syndrome,Diseases of the Circulatory System,MONDO_0001823,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+sickle_cell_disease,Sickle Cell Disease,Haematological/Immunological conditions,MONDO_0011382,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+sickle_cell_trait,Sickle Cell Trait,Haematological/Immunological conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+sjogrens_syndrome,Sjögren's syndrome,Musculoskeletal conditions,MONDO_0010030,,,0,0,0,,,,51,51,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+sleep_apnoea,Sleep apnoea,Diseases of the Respiratory System,HP_0010535,,,0,0,0,,,,53,53,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+slipped_disc,Slipped disc,Musculoskeletal conditions,,,,0,0,0,,,,51,51,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+spina_bifida,Spina Bifida,Perinatal conditions,MONDO_0008449,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+spinal_stenosis,Spinal stenosis,Musculoskeletal conditions,MONDO_0005965,,,0,0,0,,,,47,47,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+spondylolisthesis,Spondylolisthesis,Musculoskeletal conditions,MONDO_0008475,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+spondylosis,Spondylosis,Musculoskeletal conditions,MONDO_0002253,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+stomach_cancer,Stomach cancer,Cancers,,,,0,0,0,,,,48,48,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+stroke_any_kind,"Stroke, any kind",,MONDO_0005098,brain_ageing,brain_ageing/any_stroke,10,10,0,OR,1.05,brain_ageing/rs7800053,39,2,age_at_first_record_median|cumulative_incidence|lifetime_risk|period_prevalence,FI
+stroke_from_a_clot,Stroke from a clot,Diseases of the Circulatory System,EFO_1001504|MONDO_0005490|MONDO_1060198,brain_ageing,brain_ageing/ischaemic_stroke|brain_ageing/large_artery_stroke|brain_ageing/small_vessel_stroke,37,37,0,OR,1.23,brain_ageing/rs72985562,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+stroke_from_a_clot_in_the_heart,Stroke from a clot in the heart,,EFO_1001976,brain_ageing,brain_ageing/cardioembolic_stroke,5,5,0,OR,1.32,brain_ageing/rs6847935,31,31,age_at_first_record_median|cumulative_incidence|period_prevalence,FI
+stroke_not_otherwise_specified,Stroke: not otherwise specified,Diseases of the Circulatory System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+subdural_haematoma,Subdural haematoma,Diseases of the Circulatory System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+substance_misuse,Substance Misuse,Mental Health Disorders,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+supraventricular_tachycardia,Supraventricular Tachycardia,Diseases of the Circulatory System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+syndrome_of_inappropriate_antidiuretic_hormone,Syndrome of Inappropriate AntiDiuretic Hormone,Diseases of the Endocrine System,MONDO_0006802,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+systemic_sclerosis,Systemic sclerosis,Musculoskeletal conditions,MONDO_0005100,,,0,0,0,,,,45,45,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+tennis_elbow,Tennis elbow,,,,,0,0,0,,,,33,33,age_at_first_record_median|cumulative_incidence|period_prevalence,FI
+testicular_cancer,Testicular cancer,Cancers,MONDO_0005447,,,0,0,0,,,,28,28,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+thalassaemia,Thalassaemia,Haematological/Immunological conditions,MONDO_0000984,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+thalassaemia_trait,Thalassaemia Trait,Haematological/Immunological conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+thickened_heart_muscle,Thickened heart muscle,Diseases of the Circulatory System,MONDO_0005045,,,0,0,0,,,,57,57,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+thrombophilia,Thrombophilia,Haematological/Immunological conditions,MONDO_0002305,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+thyroid_cancer,Thyroid cancer,Cancers,MONDO_0002108,,,0,0,0,,,,49,49,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+tinnitus,Tinnitus,Diseases of the Ear,MONDO_0700322,,,0,0,0,,,,53,53,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+trifascicular_block,Trifascicular Block,Diseases of the Circulatory System,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+trigeminal_neuralgia,Trigeminal neuralgia,Neurological conditions,MONDO_0008599,,,0,0,0,,,,52,52,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+trigger_finger,Trigger finger,,EFO_0010822,bones_joints_pain,bones_joints_pain/trigger_finger,5,5,0,OR,0.75,bones_joints_pain/rs10203066,42,42,age_at_first_record_median|cumulative_incidence|ever_recorded|period_prevalence,FI
+tuberculosis,Tuberculosis,Infectious Diseases,MONDO_0018076,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+tubulo_interstitial_nephropathy,Tubulo-interstitial Nephropathy,Diseases of the Genitourinary system,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+type_1_diabetes,Type 1 diabetes,Diseases of the Endocrine System,MONDO_0005147,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+type_2_diabetes,Type 2 diabetes,Diseases of the Endocrine System,MONDO_0005148,metabolism_kidneys,metabolism_kidneys/type_2_diabetes,40,40,0,OR,1.59,metabolism_kidneys/rs76895963,51,51,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+ulcerative_colitis,Ulcerative colitis,Diseases of the Digestive System,MONDO_0005101,,,0,0,0,,,,54,15,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+underactive_thyroid_autoimmune,Underactive thyroid (autoimmune),Diseases of the Endocrine System,,,,0,0,0,,,,58,43,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+undescended_testis,Undescended Testis,Diseases of the Genitourinary system,MONDO_0009047,,,0,0,0,,,,11,11,age_at_first_record_median|period_prevalence,GB-ENG
+unstable_angina,Unstable Angina,Diseases of the Circulatory System,MONDO_0006805,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+urinary_incontinence,Urinary Incontinence,Diseases of the Genitourinary system,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+urinary_tract_infection,Urinary Tract Infection,Infectious Diseases,MONDO_0100338,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+uterine_fibroids,Uterine fibroids,Benign Neoplasm/CIN,MONDO_0007886,,,0,0,0,,,,26,26,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+varicose_veins,Varicose veins,,HP_0002619,,,0,0,0,,,,37,37,age_at_first_record_median|cumulative_incidence|period_prevalence,FI
+ventricular_tachycardia,Ventricular Tachycardia,Diseases of the Circulatory System,MONDO_0005477,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+vertigo,Vertigo,,HP_0002321,eyes_ears,eyes_ears/vertigo,6,6,0,OR,1.11,eyes_ears/rs10862089,44,44,age_at_first_record_median|cumulative_incidence|ever_had|period_prevalence,FI
+viral_infection,Viral Infection,Infectious Diseases,MONDO_0005108,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+vitamin_b12_deficiency_anaemia,Vitamin B12 deficiency anaemia,Haematological/Immunological conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+vitiligo,Vitiligo,Skin conditions,MONDO_0008661,,,0,0,0,,,,51,51,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+volvulus,Volvulus,Diseases of the Digestive System,MONDO_0004570,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
+weak_grip_in_later_life,Weak grip in later life,,HP_0033466,bones_joints_pain,bones_joints_pain/muscle_weakness,13,13,0,OR,1.126,bones_joints_pain/rs143459567,2,2,prevalence,
+womb_cancer,Womb cancer,Cancers,MONDO_0002715,,,0,0,0,,,,26,11,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
