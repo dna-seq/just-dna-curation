@@ -6,11 +6,11 @@
 
 [One independent manuscript review](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655993260) delivered for the frozen Lite draft at a07b9848. Recommended Cell Reports Methods after major revision. The comparison with VEP and ANNOVAR was outside that snapshot. Recheck on request when the writer supplies results.
 
-## 29 December · Cat traits 0.1.4 awaiting the real-cat comparison
+## 29 December · Cat traits 0.1.4 cleared for production
 
 [Polygon check](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655984643) matched the digest, three parquet checksums and all 117 genotype rows to the export. All 87 previous rows are unchanged. Reading the assembly chain directly gave one matching interval for each new site, including the full deletion spans. This checks coordinates, not independent sequence or database confirmation.
 
-[storage disease review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655950005). Verified the GM2A uncertainty and ARSB pairing revisions at 99d8499ca. [Requested real cats](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655956177) after checking survey S3. Column N has two carriers, CS01368 and CS08564. Column M is empty for CS02298. Check the real-cat reports on arrival. [Ensembl lookups](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655955953) remain unknown for GLB1 and IDUA plus the earlier PKD1 and PKLR.
+[storage disease review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655950005). Verified the GM2A uncertainty and ARSB pairing revisions at 99d8499ca. [Requested real cats](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655956177) after checking survey S3. Column N has two carriers, CS01368 and CS08564. Column M is empty for CS02298. [Cleared digest ea52a96df166](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655995600). The [attachment](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655993631) matches the run. Survey S3 and the output agreed on 51 ordinary pairs, two carriers and seven unavailable calls. CS00147 lacks GM2A and all six lack the Korat deletion. Both ARSB columns agree for these animals. No affected two-copy genotype was observed for the new sites. Opened 35 rows at each width, 390 and 1366 px, with external navigation intercepted. [Ensembl lookups](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655955953) remain unknown for GLB1 and IDUA plus the earlier PKD1 and PKLR.
 
 ## 29 December · Cat traits 0.1.3 cleared with the corrected comparison
 
