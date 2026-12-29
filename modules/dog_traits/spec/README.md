@@ -1,8 +1,9 @@
-# Dog traits, version 0.1.2
+# Dog traits, version 0.1.3
 
-A module about one dog, for the person who lives with it. It reads 45 places in the dog's DNA, in 40 genes, and says what
-each is known to do. Of them, 37 are changes that can make a dog ill. They concern the eyes, the nerves and muscles, the
-bladder, the blood, the skin, the jaw, mouth and teeth, the paws, and the way a dog handles some common medicines. One more
+A module about one dog, for the person who lives with it. It reads 55 places in the dog's DNA, in 50 genes, and says what
+each is known to do. Of them, 47 are changes that can make a dog ill. They concern the eyes and ears, the brain, nerves and
+muscles, the bones and joints, the bladder, the blood, the skin, the jaw, mouth and teeth, the paws, and the way a dog handles
+some common medicines. One more
 goes with legs a little shorter than usual, and two with a blood test that can be misread in a healthy dog. Five decide the
 colour of the coat.
 
@@ -127,6 +128,35 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
 - **Muscles that tire and grow weak from early life (congenital myasthenic syndrome):** a change in the gene CHRNE, linked to
   the illness in Jack Russell Terriers with two copies. We have read only the study's summary, which does not count well
   dogs. A puppy that tires after a few steps needs a vet soon.
+- **Bleeding that is hard to stop, because a clotting protein is missing (haemophilia A):** a change in the gene F8, known
+  from German Shepherds. The gene is on the X chromosome. A male has one X, so one copy is enough to make him ill. A female
+  with one copy usually shows no signs, and about half of her sons are ill. All four dogs described with the change and no
+  ordinary copy had the illness. A vet should know before any operation, tooth extraction or injection into a muscle.
+- **A slow failing of the brain that ends in death (ceroid lipofuscinosis):** two changes, linked to the illness when a dog has
+  two copies of the same change. The one in the gene CLN5 is known from Border Collies and Australian Cattle Dogs and begins at
+  about one year of age. The one in the gene ATP13A2 begins at about six years; its evidence is three closely related
+  Australian Cattle Dogs. The studies we read describe no cure. A change in a dog's behaviour, balance or sight has many other
+  causes, so it needs a vet.
+- **Deafness in both ears from early life:** a change in the gene LOXHD1, studied in Rottweilers. Four deaf dogs from one litter
+  had two copies, and none of 581 Rottweilers that could hear did. A deaf dog can learn hand signs, and it is safer on a lead
+  near traffic.
+- **Short and often bent legs on a body of ordinary size (dwarfism):** a change in the gene ITGA10, studied in Norwegian
+  Elkhounds and Karelian Bear Dogs. All 21 dwarfed dogs in the study had two copies. The short legs of most breeds come from
+  other genes.
+- **Soft teeth that wear down and hurt:** a change in the gene FAM20C, studied in Border Collies. With two copies the teeth turn
+  brown and wear down until the inside of the tooth lies open. Soft toys are better than hard ones, and a vet should check the
+  teeth regularly.
+- **Tight skin and stiff joints from puppyhood (Musladin-Lueke syndrome):** a change in the gene ADAMTSL2, studied in Beagles.
+  The puppies grow poorly and walk on tiptoe. It usually stops getting worse by one year of age, and arthritis often follows.
+- **Eyes that are too small from birth:** a change in the gene RBP4, studied in Irish soft-coated Wheaten Terriers. It takes two
+  copies in the puppy, and it depends on the mother too. When she had two copies as well, 17 of 18 such puppies had small eyes.
+  When she had one, none of nine did. A grown dog with ordinary eyes will not get it.
+- **Weak legs, a changed bark and noisy breathing, from nerves that fail (polyneuropathy):** a change in the gene NDRG1, studied
+  in Alaskan Malamutes. All 22 sick dogs in one study had two copies, and none of the 80 others did. It began at 3 to 19 months of
+  age. Noisy or hard breathing needs a vet at once.
+- **Infections that keep coming back, with bleeding (leucocyte adhesion deficiency):** a change in the gene FERMT3, first found
+  in a German Shepherd. With two copies the white blood cells cannot reach an infection, and wounds bleed for long. How many such
+  dogs stay well is not known. Fever, a wound that does not heal or any bleeding needs a vet quickly.
 - **Coat colour: brown, solid black, or red to yellow:** five changes that are read together. Brown needs two changes, from
   any of three places. One copy of the solid black change is enough. Two copies of the red change hide the other two in the coat,
   though not in the nose. A coat colour is neither good nor bad for the dog.
@@ -168,13 +198,22 @@ puppies, and the bladder stones of cystine.
 | A clotting test that is slow in a dog that does not bleed (prekallikrein deficiency) | not applicable | not applicable | One change was found in a single dog; it is not known to make a dog ill |
 | Painful sores in the mouth, with gums that draw back and lost teeth (catalase deficiency) | not applicable | not applicable | One change goes with it in some dogs that carry it twice; how many such dogs stay well is not known |
 | Muscles that tire and grow weak from early life (congenital myasthenic syndrome) | not applicable | not applicable | One change goes with it in Jack Russell Terriers that carry it twice |
+| Bleeding that is hard to stop, because a clotting protein is missing (haemophilia A) | not applicable | not applicable | One change goes with it in German Shepherds; a male needs only one copy, and other changes cause the same illness |
+| A slow failing of the brain that ends in death (ceroid lipofuscinosis) | not applicable | not applicable | One change goes with an illness from about one year of age in Border Collies and Australian Cattle Dogs that carry it twice, and another with one from about six years of age in Australian Cattle Dogs |
+| Deafness in both ears from early life | not applicable | not applicable | One change goes with it in Rottweilers and mixed dogs that carry it twice; deafness has many other causes |
+| Short and often bent legs on a body of ordinary size (dwarfism) | not applicable | not applicable | One change goes with it in Norwegian Elkhounds and Karelian Bear Dogs that carry it twice |
+| Soft teeth that wear down and hurt | not applicable | not applicable | One change goes with it in Border Collies that carry it twice |
+| Tight skin and stiff joints from puppyhood (Musladin-Lueke syndrome) | not applicable | not applicable | One change goes with it in Beagles that carry it twice |
+| Eyes that are too small from birth | not applicable | not applicable | One change goes with it in Irish soft-coated Wheaten Terriers, when both the puppy and its mother carry it twice |
+| Weak legs, a changed bark and noisy breathing, from nerves that fail (polyneuropathy) | not applicable | not applicable | One change goes with it in Alaskan Malamutes that carry it twice |
+| Infections that keep coming back, with bleeding (leucocyte adhesion deficiency) | not applicable | not applicable | One change goes with it in German Shepherds and mixed dogs that carry it twice; how many such dogs stay well is not known |
 | Coat colour: brown, solid black, or red to yellow | not applicable | not applicable | Each change sets the colour by itself or together with one of the others |
 
 ## What this module cannot tell you
 
 - **Nothing about how common a version is.** No reference collection for dogs supports a word such as "rare". Where a count is
   given, it is a count of the dogs in one named study or screen.
-- **Nothing about the genes left out.** This is an early version with 45 places. Many more inherited illnesses
+- **Nothing about the genes left out.** This is an early version with 55 places. Many more inherited illnesses
   are known and not yet in it, and so are the coat's pattern (ASIP) and the diluted blue or fawn coat (MLPH). Their absence
   says nothing about your dog.
 - **A place missing from a dog's file is not a result.** Many files list only the places where the dog differs from the reference
@@ -182,6 +221,16 @@ puppies, and the bladder stones of cystine.
 - **The scaly skin change in the gene PNPLA1 can be missed.** It replaces three letters with eight, and a file may write it as
   several smaller changes. The place is then shown as not read, even in a dog that has the change. We saw this in one Golden
   Retriever with two copies. For a dog with scaly skin, ask a vet about a test for this change alone.
+- **The haemophilia result can be missed in a male.** He has one X chromosome, and some files write one letter there instead of
+  two. The place may then be shown as not read, even in a dog that has the change.
+
+## What changed in 0.1.3
+
+- **Ten more places, in nine new sections:** haemophilia A, a fatal illness of the brain (two places), early deafness, dwarfism,
+  soft teeth, stiff skin and joints, small eyes, failing nerves, and infections with bleeding.
+- Two results now say in their label that they matter in males only: one copy of the change behind cystine stones, and two
+  copies of the change behind a womb in males.
+- A new line under "What this module cannot tell you" says when the haemophilia result can be missed.
 
 ## What changed in 0.1.2
 
@@ -216,7 +265,11 @@ The first release: ten places in the DNA, in four sections.
   VPS11; PMIDs 24708069, 25998802 and 37905444 for KCNJ10; PMID 23527306 for COL11A2; PMIDs 24001348 and 41600767 for SLC3A1;
   PMID 28033318 for GDNF; PMIDs 18775863, 10393029 and 31884640 for PDE6A; PMIDs 24045995 and 33781914 for IQCB1; PMIDs
   21379321, 38130820 and 42958933 for ADAMTS10; PMIDs 26414452, 19854246 and 23061683 for ANO6; PMIDs 21554368, 28800150 and
-  36815741 for P2RY12; PMID 20736516 for KLKB1; PMIDs 11137458 and 27525650 for CAT; PMID 26429099 for CHRNE. Positions and dog counts of the disease changes: Donner 2023 (PMID 36848397).
+  36815741 for P2RY12; PMID 20736516 for KLKB1; PMIDs 11137458 and 27525650 for CAT; PMID 26429099 for CHRNE; PMIDs
+  25040606 and 42339522 for F8; PMIDs 16033706, 22362793, 27203721 and 31101435 for CLN5; PMID 30956123 for ATP13A2; PMID
+  33983508 for LOXHD1; PMID 24086591 for ITGA10; PMID 27187611 for FAM20C; PMIDs 20862248, 28158899, 35850448 and 42324135 for
+  ADAMTSL2; PMID 29847795 for RBP4; PMIDs 23393557, 28464941, 33334662 and 35019187 for NDRG1; PMIDs 20126836 and 24954630 for
+  FERMT3. Positions and dog counts of the disease changes: Donner 2023 (PMID 36848397).
 - **Positions.** The rows stand on CanFam3.1, the assembly their papers use. For the published tables each position is recomputed on
   the newest assembly, ROS_Cfam_1.0, and its letters are checked there. The papers for the brown and red changes print no position,
   so those four were worked out from the protein change on CanFam3.1; the solid black one comes from a later paper (PMID 31658272).
