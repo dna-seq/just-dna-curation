@@ -1,5 +1,7 @@
 ## 2026-12-29
 
+- **Eyes and ears: no headline gives two copies a figure that its study did not count.** The twelve Fuchs dystrophy results now say that their figure is per copy: both scans that the paper pools counted copies. The
+  strong glaucoma result (rs74315329) says that the risk with two copies is uncertain, because the study of its carriers found nobody with two. It also carries the mark for a step to take.
 - **Dog traits gains seven more results and three new sections**, which make 70 rows: a fatal brain illness in Chihuahuas (MFSD8), seizures of Lagotto Romagnolo puppies that stop by
   themselves (LGI2), failing nerves in Miniature Schnauzers (SBF2), a thyroid that fails from birth in Shih Tzus (SLC5A5), a second change behind blisters under the retina (BEST1),
   night blindness in Papillons (CNGB1), and nose and lung infections in Alaskan Malamutes (NME5). The rows are not in any published version yet.
