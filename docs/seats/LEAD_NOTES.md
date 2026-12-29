@@ -116,9 +116,10 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   **Two steps refused by the permission classifier, 29 Dec:** opening nature.com and link.springer.com in a headless
   browser, and a command that bundled a report of that refusal with asking another seat to open the page. Neither was
   run, so what those pages answer to a browser is unknown; curl got 503 from all three Springer Nature hosts.
-  **Mine next:** the kit pin at the daily batch (20:13 CET, the watchdog says). The worktrees `lead-ins`, `lead-cond`,
-  `lead-anchor`, `lead-colour-model` and `format-014` are clean and merged and can go. **`lead-checks` is not:** it holds seven
-  changed files and a commit main lacks; read them before anything is removed.
+  **Mine next:** the kit pin at the daily batch (20:13 CET, the watchdog says). Five landed worktrees were removed
+  on 29 Dec, their branches kept. Eight idle processes of the 25 Dec colour model fit still name the removed
+  `lead-colour-model` as their folder (parent 3842541); they were left running. **`lead-checks` stays:** its commit is on main
+  under another number, but its uncommitted files are an early draft of `index/conditions.csv` and two cat tables.
 - **State at 01:00 CET, 29 Dec: it still holds for what it lists.**
   Anton asked (655875483) whether every module was searched for conditions for the Ages and risks tab, then had
   the scout rebuild the table as a knowledge base (`scout/condition_facts/`, 338 conditions, Parquet) and asked for
