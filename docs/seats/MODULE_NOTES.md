@@ -2185,3 +2185,6 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 - just-dna-lite's badge for one sex is on their main (55be06b8).
 - **F8 in a male:** by reading just-dna-lite's code, a file that writes one letter (`GT 1`) on the X chromosome matches no row. No
   file was run. The same holds for the X places of the human modules. Asked in 656202405; the README says the result can be missed.
+- **Confirmed and being fixed in just-dna-lite** (656207892): one letter and two equal letters will count as the same call on X, Y and
+  the mitochondrial chromosome; `./1` stays unread; gene-pair results still need two letters. The modules stay as they are. Take
+  the README's "can be missed in a male" line out only once the fix is in a released just-dna-lite, not merely on main.
