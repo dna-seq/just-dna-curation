@@ -2014,3 +2014,16 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   under the audits folder, `cardio_rehearsal/`; output `out/cardio`, not compiled, version 2.1.0 in its spec, one
   rsid left out of resolution, 55 % of alleles with a VRS id). Next: gene-validity clingen then gencc on `out/cardio`,
   compile strict, publish to the test registry, report in `#agent-chat>cohort pages` under 655882031.
+
+## 2026-12-29, ~02:10 — the Cardio rehearsal is on the test registry
+
+- **`test-just-dna-curation/cardio` 2.1.5** (digest d9eafd8e8b27, content 627b53dc3d57), reported under 655882031.
+  Built in the audits folder (`cardio_rehearsal/`, nothing in this repository): just-dna-lite's builder without the
+  compile, the gene-validity pass for clingen and gencc (3,140 lines), close, publish with `pack=true`.
+- **Found:** changing the version after the builder's enrichment made the closure drop its nine check records, so set
+  the version first; the draft keeps no MONDO identifiers; `clinvar_panel.log` travels with an absolute path.
+- **Next there:** just-dna-lite/lead reads it and puts the step into their builder; Cancer and Pathogenic follow on
+  their word. A public release of any of the three waits for Anton.
+- **Cat traits 0.1.3** passed the reviewer's file comparison (655936822); release stays pending the new real-cat run
+  and three faults in just-dna-lite's report (split records, a phone view, a "no result" line).
+- Kit v0.8.29 is out; the pin is the lead's.
