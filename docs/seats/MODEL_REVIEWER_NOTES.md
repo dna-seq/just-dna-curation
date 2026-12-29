@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Dog traits 0.1.4 cleared
+
+[Both real reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656350860) downloaded back identically. Use the eight public dogs on the board. All 153 prior calls remained and 42 were added. Checked the five selected dogs separately. All conclusions matched Polygon. All seven new introductions and every risk link worked at both widths. External destinations were intercepted. [Invented examples](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656350795) confirmed the GJA9 warnings for one and two copies, general SLC3A1 warning for two copies, and no result for the split CNGB1 call. The real Leonberger reading remained uncertain.
+
 ## 29 December · Dog traits 0.1.4 on Polygon
 
 [Verified the test build](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656329127) against the export at 5ed26e317. All 210 genotype results matched and the previous 165 rows were unchanged. Await the eight dogs under the standard filter. Check the one-copy GJA9 warning, CNGB1 when the replacement is split or missing, and all seven new introductions at phone width. Production digests for Eyes 0.3.14, Gut 0.3.17 and Skin 0.4.14 match the reports reviewed.
