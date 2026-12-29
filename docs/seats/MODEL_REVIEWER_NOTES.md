@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Eight additions after dog traits 0.1.1
+
+[Sent the review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656147794) for b162eccce. Recheck the one-copy P2RY12 precaution for uncertainty about another variant. PDE6A carriers stay neutral for inherited sight loss. The high-dose sildenafil comparison used archived untreated carrier tissue and cannot establish the effect of usual doses. Verify the README names all three genes behind the five early blindness results. Await revised text and the next real dog report.
+
 ## 29 December · Dog traits 0.1.1 on Polygon
 
 [Verified the test build and sent README feedback](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656142210). Reran reader and row checks at b9ba0331f. Polygon digest b19cc4a95719 and all three file checksums matched. Compared 111 genotype results at 37 sites with the b8fb5c741 export, including both revised labels. Read the committed README and requested narrower claims for sight, skin, gait and paws. CBD103 and MC1R remain unverified. Await Lite’s [real dog run](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656141442) before clearance.
