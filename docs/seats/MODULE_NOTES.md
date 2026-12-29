@@ -2257,7 +2257,7 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 | gut_liver_teeth 0.3.17 | production, 46e9a11240da | nothing; reviewed, report posted |
 | skin_looks 0.4.14 | production, 41bdf26c6b22 | nothing; reviewed, report posted |
 | dog_traits 0.1.3 | production, 91d6d139ed2f | nothing; reviewed, report posted |
-| dog_traits 0.1.4 (70 places) | test registry, c53738897230 | run on real dogs, review, then production |
+| dog_traits 0.1.4 (70 places) | test registry, c53738897230; cleared (656350860), **not in production** | the publish was refused by the auto-mode classifier; the copy is in `cleared_specs/dog_traits_0.1.4` (content a4406df7dd85); after it: receipt, report of the eight dogs in the topic, writer, queue, changelog |
 | eyes_ears 0.3.14 (0.3.13 never goes to production) | production, 876569531cf8 | nothing; reviewed, report posted |
 | cancer 2.1.5, pathogenic 2.0.5, cardio 2.1.6 | test registry | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | test registry | Anton, https://github.com/longevity-genie/desk/issues/292 |
