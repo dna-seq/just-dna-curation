@@ -1,5 +1,5 @@
-🟡 **#26 Dog traits — 37 places written, the test build is the module seat's next step**
-📊 **Coverage:** ten older places (coat colour, an early blindness, bladder stones, a sensitivity to common medicines) and 27 inherited changes added on 29 Dec. The new ones cover failing sight, a failing spinal cord, slow clotting, scaly skin, vitamin B12, tooth enamel, an unsteady walk, high eye pressure and paws that feel no pain, among others.
-🔬 **Tested on real dogs:** the ten older places ran on six public dogs on 27 Dec. No real dog has been run on the 27 new places yet.
-📄 **Reports:** [the run on six real dogs, 27 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/656392/topic/other.20species/near/655569304), from an unpublished build.
-➡️ **Next:** the curator narrows the wording of two results that the reviewer read today (bladder stones and paws without pain). The module seat builds a test version, and just-dna-lite's lead runs it on real dogs. The rest of 87 candidates follow.
+🟡 **#26 Dog traits — the first public version is being prepared**
+📊 **Coverage:** 55 places are written. They cover coat colour, medicines that harm some dogs, and inherited illnesses of eyes, nerves, blood, teeth, joints and skin. The test version 0.1.2 reads 45 of them.
+🔬 **Tested on real dogs:** 0.1.2 ran on eight public dogs, and the reviewer passed every result. For four of its places the public file has no reading for any dog, so no real dog has tested them.
+📄 **Reports:** [eight real dogs on 0.1.2](https://longevity-genie.zulipchat.com/user_uploads/98843/fZ0gbUdr5JXFwWwxowL-VrBO/dogs-0.1.2-the-apps-rule.html)
+➡️ **Next:** version 0.1.3 with all 55 places. It also corrects a fault: a warning about bladder stones that holds for males with one copy was shown to females too. After its run on real dogs and the review it goes public. The rest of 87 candidates follow.

@@ -107,7 +107,13 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   Order amended on the scout's word (655653052): atrial fibrillation in `heart_vessels` and type 2 diabetes in
   `metabolism_kidneys` first, as patch versions of published modules; then cancer and immune. The scout's chart now
   shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
-- **State at 10:45 CET, 29 Dec: read this bullet first, then the two below.**
+- **State at 15:45 CET, 29 Dec: read this bullet first, then the three below.**
+  **Landed:** a genotype's own `flags` (d5f782949, for the dogs' males-only badge) and PMC's open-data store as a route of
+  `curate fetch --supplement` (4ebab4ea4). The curator puts `males_only` on SLC3A1 and AMHR2, then the module seat builds dogs
+  0.1.3 (55 places), meant as the first public version. The whole suite ran before the merge (batch 7061109, all 644 passed)
+  and again on the merged main (its job is named `curation-suite-merged`; read its result).
+  **A push behind `pytest | tail` went out with a failing test**, since the pipe hides pytest's exit code: use `set -o pipefail`.
+- **State at 10:45 CET, 29 Dec: it still holds for what it lists.**
   **Cats:** 0.1.4 is in production (read off the registry), cleared on six real cats. **Dogs:** 37 places written; the
   curator narrows two texts on the reviewer's word (656089942), then the module seat builds (its worktree `dog011`) and
   just-dna-lite's lead runs real dogs. **Cancer 2.1.5 and Pathogenic 2.0.5:** both builds finished 29 Dec (batch
