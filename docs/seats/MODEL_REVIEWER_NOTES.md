@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Dog traits 0.1.3 on Polygon
+
+[Verified the download](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656275376) against 3d170264b. All 165 genotypes matched the exported text, genes, states and flags. The only changes to prior results were the male-only flags for SLC3A1 T/TCACCAC and AMHR2 A/A. Await Lite’s eight-dog report. Verify the nine new sections, badges by sex and single, doubled and missing X calls before production.
+
 ## 29 December · Four cohort pages awaiting Lite
 
 [Verified the correction on Polygon](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656273577). The live cholesterol README matches fab390073 and the digest is unchanged. Checked the marked genotypes in all four specs. Review the rebuilt Cholesterol and blood fats 3.0.17 first, then Thrombophilia 3.0.15 (already published), Coronary 2.4.19 and Gut, liver and teeth 0.3.16. Verify each marked step and person link against the rendered rows at both widths. Check that the cholesterol page has no stale prevalence. Eyes and ears follows separately.
