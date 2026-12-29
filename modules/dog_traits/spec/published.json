@@ -34,5 +34,17 @@
     "content_signature": "sha256:5546e9225ba8983eadad2dff944c124c53fad0cb675c20b1b35897b43314ed7d",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-29T15:49:18+00:00"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/dog_traits@0.1.3",
+    "namespace": "just-dna-seq",
+    "name": "dog_traits",
+    "version": "0.1.3",
+    "owner": "just-dna-seq",
+    "artifact_digest": "sha256:91d6d139ed2fb6c006548931e42f6cb28c986bcebe27cd2080ec4c4296304af8",
+    "content_signature": "sha256:5546e9225ba8983eadad2dff944c124c53fad0cb675c20b1b35897b43314ed7d",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-29T17:16:00+00:00"
   }
 ]

@@ -1,5 +1,7 @@
 ## 2026-12-29
 
+- **dog_traits 0.1.3 is in production** (just-dna-seq), the first public module of another species: 55 places in 50 genes. The model-reviewer cleared its report on eight real dogs.
+  No public dog has a reading at F8 or SLC3A1, so those results were seen on invented dogs only.
 - **coronary 2.4.19 is in production** (just-dna-seq), cleared by the model-reviewer on the family page, with the digest of the test registry (6ed7516b45ea).
 - **skin_looks 0.4.14 is on the test registry**: 23 acne headlines give their figure to the version, six other results say "per copy", and the MITF melanoma result says when a family
   history is worth raising with a doctor. Compared line by line with 0.4.12, only these 30 results differ, and no figure or direction changed.
