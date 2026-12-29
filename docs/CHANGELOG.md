@@ -1,5 +1,9 @@
 ## 2026-12-29
 
+- **`curate export` refuses a headline that gives a figure per copy when no study line of that place says so.** Three insomnia
+  places reached the test registry that way in Sleep 1.0.20: their rows count the other allele than the study, so the row's unit
+  was not carried to the study line, and nothing said so. Read on the committed tables, the rule named those three places in
+  twenty modules and no other. The fix is the curator's: the unit on the study's own line, or the paper's in `study_units`.
 - **thrombophilia 3.0.16 and metabolism_kidneys 0.1.6 are in production** (just-dna-seq), each cleared by the model-reviewer on its family page, with the digests of the test registry.
 - **Sleep: three insomnia places state "per copy" on their study line** (rs55946513, rs6664467, rs9845387). Our rows count the less common version and the study counted the other one, so the export did not carry
   the unit across. The study's figures and ours stay as they were; a trial export differs from the held 1.0.20 in these three cells only.

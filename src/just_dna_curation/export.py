@@ -454,6 +454,39 @@ def _study_unit(row: dict, s: dict, out) -> str | None:
     return unit
 
 
+# a multiple of the odds or a figure in a headline, said to be for each copy: "(0.91× odds/copy)"
+PER_COPY_FIGURE = re.compile(r"\d[^()]*(?:/copy\b|\bper copy\b|\beach copy\b)", re.I)
+PER_COPY_UNIT = re.compile(r"\bper[ -](?:copy|allele|additional|\w+ allele)|\badditive\b", re.I)
+
+
+def per_copy_without_a_unit(v_header: list[str], v_lines: list[list[str]], s_header: list[str],
+                            s_lines: list[list[str]]) -> list[str]:
+    """Each place whose headline gives a figure per copy while no study line of it says so in its effect_unit. The
+    compiled weights and the report take the unit from the study line, so such a place reads "per copy" in one column
+    and has no unit in the next (the model-reviewer, 2026-12-29: three insomnia places of Sleep 1.0.20, whose rows count
+    the other allele than their study, so `_study_unit` carried nothing). Read on the finished tables, after every way a
+    unit can arrive. A place with no study line that states a size is not judged: it has no figure to give a unit to."""
+    if "effect_unit" not in s_header or "phenotype" not in v_header:
+        return []
+    key = [c for c in ("rsid", "chrom", "start", "ref") if c in v_header and c in s_header]
+
+    def place(line: dict[str, str]) -> tuple[str, ...]:
+        return (line["rsid"],) if line.get("rsid") else tuple(line[c] for c in key)
+
+    studies: dict[tuple[str, ...], list[dict[str, str]]] = defaultdict(list)
+    for x in s_lines:
+        d = dict(zip(s_header, x))
+        studies[place(d)].append(d)
+    found: dict[tuple[str, ...], str] = {}
+    for x in v_lines:
+        d = dict(zip(v_header, x))
+        own = [s for s in studies.get(place(d), []) if s.get("effect_size")]
+        if own and PER_COPY_FIGURE.search(d["phenotype"]) and not any(PER_COPY_UNIT.search(s["effect_unit"]) for s in own):
+            found.setdefault(place(d), d["phenotype"])
+    return [f"{' '.join(filter(None, k))}: the headline {h!r} gives a figure per copy, and no study line of it says so: "
+            f"state the unit on the study's own line (effect_unit)" for k, h in sorted(found.items())]
+
+
 def study_lines(row: dict, ctx: _Context, header: list[str], path: Path | None = None) -> list[dict[str, str]]:
     """The row's studies as studies.csv lines, sorted by pmid, then every cell in the header's order. A row named by
     its position (no rsid) keys its studies by chrom, start and ref, as its variant lines are keyed (model-reviewer,
@@ -1107,6 +1140,9 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
             raise Refused(bad_rows)
         out.variants, out.studies = render(v_header, v_lines), render(s_header, s_lines)
         out.counts["variants.csv lines"], out.counts["studies.csv lines"] = len(v_lines), len(s_lines)
+        unbacked = per_copy_without_a_unit(v_header, v_lines, s_header, s_lines)
+        if unbacked:
+            raise Refused(unbacked)
         errors = _validate(out.variants, out.studies, build)
         if errors:
             raise Refused([f"just-dna-format {format_version()} refuses {e}" for e in errors])

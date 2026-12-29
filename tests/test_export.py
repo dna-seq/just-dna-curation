@@ -106,7 +106,7 @@ def test_two_runs_write_the_same_bytes(tree: Path, tmp_path: Path) -> None:
 
 def test_rows_replace_their_rsid_in_place_and_leave_every_other_seed_line(tree: Path) -> None:
     weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
-    mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None), v.pop("study_units", None), v.pop("study_ancestry", None)))  # kept seed lines compared with the seed: its own fixes, seed_values, study_units and study_ancestry off
+    mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None), v.pop("study_ancestry", None)))  # kept seed lines compared with the seed: its own fixes, seed_values and study_ancestry off
     result = export_module(tree, MODULE)
     curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
     out, before = table(result.variants), seed(tree)
@@ -126,7 +126,10 @@ def test_rows_replace_their_rsid_in_place_and_leave_every_other_seed_line(tree: 
         genotypes = [x["genotype"] for x in out if x["rsid"] == r]
         assert genotypes == sorted(genotypes)
     s_out, s_before = table(result.studies), seed(tree, "studies.csv")
-    assert [r for r in s_out if r["rsid"] and r["rsid"] not in curated] == [r for r in s_before if r["rsid"] not in curated]
+    kept, stood = ([r for r in rows if r["rsid"] and r["rsid"] not in curated] for rows in (s_out, s_before))
+    # the vocabulary's study_units stay on, since headlines per copy rest on them: a unit may fill an empty cell, only that
+    assert len(kept) == len(stood) and all(not b["effect_unit"] or a["effect_unit"] == b["effect_unit"] for a, b in zip(kept, stood))
+    assert [{**r, "effect_unit": ""} for r in kept] == [{**r, "effect_unit": ""} for r in stood]
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -216,7 +219,7 @@ def test_a_scale_with_a_formula_and_no_compute_refuses_the_module(tree: Path, tm
 
 def test_a_dropped_row_removes_its_rsid_and_its_studies(tree: Path) -> None:
     weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
-    mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None), v.pop("study_units", None), v.pop("study_ancestry", None)))  # kept seed lines compared with the seed: its own fixes, seed_values, study_units and study_ancestry off
+    mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None), v.pop("study_ancestry", None)))  # kept seed lines compared with the seed: its own fixes, seed_values and study_ancestry off
     mutate(tree, lambda d: d.update(verdict="dropped", verdict_reason="an LD proxy of a kept lead"))
     result = export_module(tree, MODULE)
     assert FDB not in {r["rsid"] for r in table(result.variants)}
@@ -469,7 +472,7 @@ def test_an_added_row_is_written_after_the_seed_and_counted_once(tree: Path) -> 
 def test_a_weightless_vocabulary_blanks_the_seed_lines_weights_too(tree: Path) -> None:
     """Every scale compute: none: a seed line with no row keeps no hand weight, the rest of it unchanged."""
     weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
-    mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None), v.pop("study_units", None), v.pop("study_ancestry", None)))  # kept seed lines compared with the seed: its own fixes, seed_values, study_units and study_ancestry off
+    mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None), v.pop("study_ancestry", None)))  # kept seed lines compared with the seed: its own fixes, seed_values and study_ancestry off
     before = table(export_module(tree, MODULE).variants)
 
     def weightless(v: dict) -> None:
@@ -756,7 +759,7 @@ def test_a_papers_stated_unit_fills_every_study_line_of_that_paper_without_one(t
     note = load_note(tree / "corpus" / f"pmid-{pmid}.md")
     qid = sorted(note.quotes)[0]
     unit = "odds ratio per copy of the effect allele"
-    mutate_vocab(tree, lambda v: v.__setitem__("study_units", [{"pmid": int(pmid), "measure": "OR", "unit": unit, "cites": [f"pmid-{pmid}#{qid}"]}]))
+    mutate_vocab(tree, lambda v: v["study_units"].append({"pmid": int(pmid), "measure": "OR", "unit": unit, "cites": [f"pmid-{pmid}#{qid}"]}))
     result = export_module(tree, MODULE)
     lines = [r for r in table(result.studies) if r["pmid"] == pmid]
     without_before = sum(1 for r in seed_studies if r["pmid"] == pmid and not r["effect_unit"] and r["effect_measure"] == "OR")
@@ -812,7 +815,7 @@ def test_a_statistical_test_fix_rewrites_the_kept_seed_study_lines_only(tree: Pa
     """seed_text_fixes on statistical_test: a study column, so the fix rewrites the kept seed lines of studies.csv, never
     a curated row's study, and leaves every other cell as the seed wrote it."""
     curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
-    mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None), v.pop("study_units", None), v.pop("study_ancestry", None)))
+    mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None), v.pop("study_ancestry", None)))
     before = table(export_module(tree, MODULE).studies)
     kept = [s for s in before if s["rsid"] not in curated and s["statistical_test"]]
     words = kept[0]["statistical_test"].split(";")[0]  # a phrase a kept seed study line holds
@@ -1003,3 +1006,30 @@ def test_an_export_reads_each_row_and_note_once_and_an_edited_row_anew(tree: Pat
     mutate(tree, lambda d: d.update(verdict="dropped", verdict_reason="an LD proxy of a kept lead"))
     second = export_module(tree, MODULE)  # nothing is held between runs
     assert FDB in {r["rsid"] for r in table(first.variants)} and FDB not in {r["rsid"] for r in table(second.variants)}
+
+
+def test_a_headline_per_copy_needs_a_study_line_that_says_per_copy(tmp_path: Path) -> None:
+    """The model-reviewer, 2026-12-29: three insomnia places of Sleep 1.0.20 said "odds/copy" with no unit on any study
+    line, because their rows count the other allele than the study does, and the row's unit is carried only between
+    equal alleles. The case is made here on a real row of that kind, so the test outlives the correction of those three."""
+    module = "sleep_rhythm_quirks"
+    tree = _module_tree(tmp_path, module)
+    rows = {p: read_yaml(p) for p in sorted((tree / "modules" / module / "rows").glob("*.yaml"))}
+    turned = {p: r for p, r in rows.items() if (r.get("effect") or {}).get("oriented_from")
+              and any("/copy" in str(g.get("phenotype")) for g in r.get("genotypes") or [])}
+    assert turned, "the module needs a row that counts the other allele than its study, with a headline per copy"
+    for p, r in turned.items():  # every such row states its unit on the anchor's own line
+        for s in r["studies"]:
+            if s.get("role") == "anchor" and not s.get("effect_unit"):
+                s["effect_unit"] = "odds ratio per copy of the effect allele"
+        write_yaml(p, r)
+    export_module(tree, module)  # stated: nothing to refuse
+
+    from_vocab = {f"pmid-{u['pmid']}" for u in read_yaml(tree / "modules" / module / "vocab.yaml").get("study_units") or []}
+    path, row = next((p, r) for p, r in turned.items() if not from_vocab & {s["note"] for s in r["studies"]})
+    for s in row["studies"]:
+        s.pop("effect_unit", None)
+    write_yaml(path, row)
+    with pytest.raises(Refused) as refused:
+        export_module(tree, module)
+    assert [x.split(":")[0] for x in refused.value.lines] == [row["rsid"]]
