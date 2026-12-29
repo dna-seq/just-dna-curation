@@ -1,5 +1,7 @@
 ## 2026-12-29
 
+- **dog_traits 0.1.3 is on the test registry**: 55 places in 50 genes, ten of them new. One copy at SLC3A1 and two at AMHR2 are flagged `males_only`. Compared line by line with
+  0.1.2, no other result of the 45 older places changed. It waits for a run on eight real dogs and the review before a first release.
 - **An export that carries positions to a newer assembly reads the genome file once**, where it read it from the first
   letter once per chromosome. The curator reported the slow dog export. On the real cat module, 14 chromosomes took 24
   seconds instead of 141, and both tables came out the same, byte for byte. The whole cat export went from 15 to 11
