@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Eighth Dog traits batch
+
+[Hold L2HGDH](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656412571). The [paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC2597990/) counts a double substitution. The row reads only one site and the survey counts the combined allele. Check both changes on the same chromosome or defer this row. Requested uncertainty for PTPRQ, the original MOCOS comparison count and conditional wording for allopurinol. [Reviewed the other seven](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656412981) and requested narrower FNIP2, SLC3A1 and TECPR2 wording. Recheck changes before the build and request BT012 and PE002 in the real report. Sleep 1.0.21 was unavailable on Polygon at this check.
+
 ## 29 December · Two pages cleared and Sleep held
 
 [Thrombophilia 3.0.16](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656399909) and [Metabolism and kidneys 0.1.6](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656399910) passed. Every available row opened at phone and desktop widths across all three pages. The clotting confirmation link focused the correct detail. The other marked site was checked in Polygon only. External destinations were intercepted. Every matched headline agreed and all unmatched entries reported no result.
