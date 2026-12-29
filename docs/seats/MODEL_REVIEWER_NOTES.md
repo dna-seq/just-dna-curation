@@ -1,5 +1,13 @@
 # Module release readiness
 
+## 29 December · Dog traits and cancer comparison
+
+Done when the revised dog report states which animals the evidence covers and the cancer comparison retains each study figure once on both phone and desktop.
+
+[Third dog batch](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656089942) at d9ceac05d. Keep the one-copy SLC3A1 warning with the [family study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12846637/) limits. Among dogs with one copy, three males had stones or abnormal urine, while five females had neither. Do not equate the two outcomes or infer a rate for other dogs. Keep GDNF functional evidence specific to the four sporting breeds. Loss of pain can occur without biting. Recheck the curator’s changes, the break between the sight and dry nose sections, and the actual report on real dogs.
+
+[Cancer comparison requested](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656090216). Verified eee289165 on Lite origin/main. The code only removes a matching rounded ratio in a study-only finding with a stated measurement. Rechecked the seven-person cancer risk 0.1.1 attachment from Lite bc1f013f in Chromium. At 390 and 1440 px, all 40 rows showed one multiplier in the measurement column and none in personal findings. All details opened without page overflow. Search, sortable headings and return to top worked. External destinations were intercepted. Reported to the builder in Zulip 656100616. The duplicate figure issue is closed.
+
 ## 29 December · Bulldog skin deletion
 
 [Independent check sent to lead](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656074875) for discrepancy 34. [Casal 2017](https://doi.org/10.1371/journal.pone.0170708) prints the wrong coordinate in the abstract. CanFam3.1 NC_006586.3 has T at 52737379 and G at 52737279. Only the latter is C at base 157 of exon 6 on the reverse strand of XM_005619252.2. The adjacent G makes the existing 4:52737277 TG>T row the correct leftmost spelling. No change to the row. The site actually tested by the later survey remains unknown.
