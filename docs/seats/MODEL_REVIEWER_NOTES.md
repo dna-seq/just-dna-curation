@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Odds wording across four modules
+
+[Passed the wording for the next builds](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656387070) at cf18264f4. Read SCARA5, CASR, RANBP17, MEIS1, SOX6, ZFHX4 and LPA. Checked 516 numerical headlines against the recorded figures and units, including counts on per-copy results. Suggested simplifying the handedness comparison. This was a wording check. Review the rendered pages at the next builds.
+
 ## 29 December · Comparison with PLINK2
 
 [Recommended the same independently checked scoring file for both tools](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/656376457). Document exclusions where allele labels remain unresolved. Test correction of original files separately. Compare raw scores before percentiles. This was advice, no benchmark run. Verified that the production digest for Dog traits 0.1.4 matches the reviewed build.
