@@ -1,12 +1,14 @@
 # Module release readiness
 
-## 29 December · Cat traits blood type passes, long hair still open
+## 29 December · Cat traits 0.1.3 cleared with the corrected comparison
 
 [Polygon 0.1.3](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655936822) matches all 87 exported rows. [CMAH recheck](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655945260) matched the B2:4644950 calls and conclusions to input and export across all 73 cases. Both widths distinguish an absent site from an incomplete reading. Neither yields a result.
 
 [Correction](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655944590) to the phone screenshot. Scroll to each table and wait for its first visible detail button. All 25 earlier details opened, as did 72 across the four new reports at 390 px. External clicks were intercepted, so live destinations remain unchecked.
 
-Recheck [the comparison](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655937545) when rebuilt. Maine Coon A has two deletions and Ragdoll B was tested for the common change alone. Neither should also say “no result”. The split set now agrees with survey S3. [Separate records](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655944999) still give two duplicates and two common-only results where the survey also covered the deletion. Expect one result per cat at this site, with partial coverage explicit.
+[Release verdict and rebuilt five-cat page](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655950338). Rechecked the latest run against survey S3. Neither split nor separate records duplicate results. Two separate records give only the common change as disclosed. The [six-breed attachment](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655947467) matches the run. Rebuilt the five-cat page with Lite 0b951bf4 on copies of the latest annotations. Loading text appears and clears. All five links reach the appropriate test at both widths. Desktop takes an extra click to expand the conclusion, [reported](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655950300).
+
+Next build only: [storage disease review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655950005). The [curator accepted](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655950187) the GM2A uncertainty and ARSB pairing revisions. Check the revised export, the four unresolved allele lookups and real cat pages when supplied.
 
 ## 29 December · Blood type wording ready for test build
 
