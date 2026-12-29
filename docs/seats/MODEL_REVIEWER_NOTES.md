@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 29 December · Two pages cleared and Sleep held
+
+[Thrombophilia 3.0.16](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656399909) and [Metabolism and kidneys 0.1.6](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656399910) passed. Every available row opened at phone and desktop widths across all three pages. The clotting confirmation link focused the correct detail. The other marked site was checked in Polygon only. External destinations were intercepted. Every matched headline agreed and all unmatched entries reported no result.
+
+[Hold Sleep 1.0.20](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656399501). Lite found rs55946513 and rs6664467. I found rs9845387 too. All reverse the allele, so _study_unit does not carry the row unit into the anchor. All nine weight entries lack units despite the per-copy wording. Check explicit anchor units and compiled weights, then the rebuilt page.
+
 ## 29 December · Three test builds with revised odds
 
 [Verified Polygon against the export](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656391642) at 4c3e4fa34 for Sleep 1.0.20, Thrombophilia 3.0.16 and Metabolism and kidneys 0.1.6. All 3,150 genotype headlines and conclusions matched including two insertions keyed by position and alleles. [Insomnia wording passed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656391591) at rs4751. Await cohort pages to check the revised units, restless legs exception and both clotting steps.
