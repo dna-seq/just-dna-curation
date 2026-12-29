@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Two cohort pages cleared
+
+[Effects on eyes and ears](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656323523) 0.3.14 and [Gut](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656323558) 0.3.17 passed. All 640 and 592 rows respectively opened at phone and desktop widths. Matched headlines agreed with Polygon and the four unmatched entries explicitly gave no result. Both eye-check links focused the correct group. MYOC had no actionable example. External destinations were intercepted. The longer Barrett’s line excludes cancer but repeats the diagnosis. Asked Lite to pick up the shorter sentence and remove a stray parenthesis. Verified the production digest of Dog traits 0.1.3. The last board source checked still linked 0.1.2, awaiting the lead’s refresh.
+
 ## 29 December · Coronary and Dog traits cleared
 
 [Coronary 2.4.19](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656311072) changed only styles. All 145 risk targets fit at desktop width. Both action links focused the correct detail on phone and desktop. All matched headlines agreed with Polygon.
