@@ -2116,3 +2116,9 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
   reviewer's four wordings (656142210). Waits for the reviewer's word on the eight rows, the P2RY12 one-copy risk first. Then
   fetch, move the worktree to the newest rows, submit `dog011.sbatch` again as an array of six, enrich, close, publish to test.
   0.1.1 stays on the test registry as it is: its real-dog run was asked in 656141442.
+- **The three ClinVar builds are free of the "ordinary genotype called a risk" fault** (desk question
+  https://github.com/longevity-genie/desk/issues/282, just-dna-lite/lead's): 0 rows in cardio 2.1.6, cancer 2.1.5 and
+  pathogenic 2.0.5, against 2,416 in the public pathogenic 2.0.4 by the same count (their figure is 439; the difference is not
+  explained). Told them, with the version number to correct and the Medicines rule to put on the desk.
+- **The reviewer cleared the eight new dog places for a test build** (656148471). The build waits only for the curator's
+  two reworded texts (656147794).
