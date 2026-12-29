@@ -9,6 +9,8 @@
   fatal failings of the brain in Border Collies and Australian Cattle Dogs (CLN5, ATP13A2), deafness in Rottweilers (LOXHD1), dwarfism in Norwegian Elkhounds
   and Karelian Bear Dogs (ITGA10), soft teeth in Border Collies (FAM20C), stiff skin and joints in Beagles (ADAMTSL2), small eyes in Irish soft-coated Wheaten
   Terriers (RBP4), failing nerves in Alaskan Malamutes (NDRG1), and infections with bleeding (FERMT3). F8 is the module's first gene on the X chromosome, where a
+  male has a single copy. RBP4 harms a puppy only when its mother carries two copies as well,
+  so its heading says that the mother matters and the result is marked neutral. The rows are not in any published version yet.
   male has a single copy. RBP4 harms a puppy only when its mother carries two copies as well, and the text says so. The rows are not in any published version yet.
 - **One genotype of a row can carry flags of its own.** A genotype's `flags` are added to the row's on that line of `variants.csv`
   alone. The module seat asked for it (656188368): one copy at SLC3A1 is a warning for male dogs only, two copies are one for every

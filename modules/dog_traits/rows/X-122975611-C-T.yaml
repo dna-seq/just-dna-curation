@@ -23,25 +23,27 @@ flags:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Haemophilia A (bleeding): no copies'
+  phenotype: 'Haemophilia A: only ordinary version'
   conclusion: >-
     Your dog carries only the C version in the gene F8, the ordinary one, and none of the change found in German
     Shepherds with haemophilia A. Other changes in this gene cause the same illness. Bleeding that does not stop has
     other causes, and it needs a vet at once.
 - genotype: C/T
   state: neutral
-  phenotype: 'Haemophilia A (bleeding): one copy'
+  phenotype: 'Haemophilia A: both versions detected'
   conclusion: >-
-    Your dog carries one copy of the T version in the gene F8. This gene is on the X chromosome, so only a female can
-    carry one of each. Females with one copy are carriers and usually show no signs. About half of her sons get the T
-    version, and those sons have haemophilia A. If your dog is male, ask for the test to be repeated.
+    Your dog's file shows both the ordinary C version and the T version in the gene F8. This gene is on the X
+    chromosome, so only a female can carry one of each. Females with one copy are carriers and usually show no signs.
+    About half of her sons get the T version, and those sons have haemophilia A. If your dog is male, ask for the test
+    to be repeated.
 - genotype: T/T
   state: risk
-  phenotype: 'Haemophilia A (bleeding): two copies'
+  phenotype: 'Haemophilia A: only changed version'
   conclusion: >-
-    Your dog carries only the T version in the gene F8. The gene is on the X chromosome, and a male has one X, so his
-    single copy usually reads as two here. Dogs without an ordinary copy make very little of a clotting protein called
-    factor VIII. This is haemophilia A. All four dogs described with it had the illness. Three of them are known to
+    Your dog carries only the T version in the gene F8. The gene is on the X chromosome, so a male has one copy, which
+    a file may write once or twice. A female with this result has two copies. Dogs without an ordinary copy make very
+    little of a clotting protein called factor VIII. This goes with haemophilia A, and a blood test has to confirm it.
+    All four dogs described with only the T version, a female among them, had the illness. Three of them are known to
     have bled: for a week after castration, from the mouth, or for long after small injuries. In a survey of about a
     million dogs, 8 were counted this way. Ask your vet to measure factor VIII, and tell the vet before any operation,
     injection into a muscle or tooth extraction, so that the vet can prepare for bleeding.
