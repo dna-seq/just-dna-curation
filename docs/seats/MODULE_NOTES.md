@@ -2062,3 +2062,25 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   head, README and version edited there, `.venv/bin/curate` of the main clone run inside it with
   `CURATION_ASSEMBLIES` set, export and five checks in the background (about 25 minutes), then tables, README,
   yaml, `heritability.csv` and `quote_sources.csv` copied into the main clone, enrich, close, publish.
+
+## 2026-12-29, ~08:15 — START HERE: dog 0.1.1 in a worktree; Cancer and Pathogenic building; cat 0.1.4 with the reviewer
+
+The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_response. What moved:
+
+- **dog_traits 0.1.1** (ten illnesses, eight new sections; the curator's a920ee2ef, 655992512). The worktree
+  `.worktrees/dog011` holds the README for 0.1.1 (eight heritability lines, the sight line as corrected in 655993366,
+  eight section descriptions written from the rows, SOD1 taken out of the "left out" list), version 0.1.1 and a new
+  description in `module_spec.yaml`. **The curator is changing the MTBP texts on the reviewer's word (655992768) and
+  posts a commit: fast-forward the worktree to it (`git -C .worktrees/dog011 merge --ff-only`, after stashing nothing:
+  the two edited files do not conflict with rows), then export and the checks there** with
+  `CURATION_ASSEMBLIES` set (the folder of assemblies on the data volume; `dog-checks.sbatch` in the runs folder's
+  `curation-suite/` shows the line), copy tables, README, yaml, `heritability.csv`, `quote_sources.csv` to the main clone,
+  enrich, close, publish to `test-just-dna-curation` (the module is on no registry yet). Then ask just-dna-lite/lead
+  for a run on the dogs of PRJEB24066 with two copies at SOD1, one at PRCD and one at DNM1, and a missing place.
+- **Cancer 2.1.5 and Pathogenic 2.0.5** asked by just-dna-lite/lead (655993630, Cardio 2.1.6 confirmed good). Batch
+  jobs 7060683 (cancer) and 7060684 (pathogenic, after it), `build_cancer.sbatch` and `build_pathogenic.sbatch` in the
+  audits folder's `cardio_rehearsal/`, output `out_cancer_2.1.5/` and `out_pathogenic_2.0.5/`, builder at 1eda8762.
+  Moved to the second account and its preemptible partition, because ours was at its core cap. After each: close, publish to
+  `test-just-dna-curation` with `pack=true`, report under 655993630.
+- **cat_traits 0.1.4:** the real-cat page is in (655993631). The reviewer was asked for the release review (655994755)
+  and reads it now (655995010). On its written clearance of digest ea52a96df166: the release steps of the 06:05 section.
