@@ -10,10 +10,10 @@ the just-dna-seq paper (Anton, 2026-12-27; D47).
 |---|---|
 | Papers | 23 |
 | Entries | 34 |
-| Checked a second time against the paper | 19 |
-| Candidates, waiting for that second check or for the authors' explanation | 12 |
+| Checked a second time against the paper | 20 |
+| Candidates, waiting for that second check or for the authors' explanation | 11 |
 | Withdrawn, no mistake shown | 3 |
-| Change a result: checked, and candidates | 5, and 10 |
+| Change a result: checked, and candidates | 6, and 9 |
 | Sent | 0 |
 | Confirmed by the authors | 0 |
 
@@ -55,6 +55,7 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 | 24 | [Landi 2020](https://pubmed.ncbi.nlm.nih.gov/32341527/) | Two gene names are misspelled | minor | checked |
 | 26 | [Piryaei 2015](https://pubmed.ncbi.nlm.nih.gov/26629484/) | An odds ratio of 6.39 has an interval that ends at 1.25 | minor | checked |
 | 27 | [Stanaway 2025](https://pubmed.ncbi.nlm.nih.gov/39934103/) | The ancestry shares do not match the counts | minor | checked |
+| 34 | [Casal 2017](https://doi.org/10.1371/journal.pone.0170708) | The abstract and the main text place one dog skin deletion 100 letters apart | changes a result | checked |
 | 12 | [Epilepsy consortium (ILAE) 2023](https://pubmed.ncbi.nlm.nih.gov/37653029/) | A supplement calls the opposite version the risk version at three places | would change a result | candidate |
 | 13 | [Piryaei 2015](https://pubmed.ncbi.nlm.nih.gov/26629484/) | The two versions of rs6725887 are swapped | would change a result | candidate |
 | 14 | [Donner 2023](https://pubmed.ncbi.nlm.nih.gov/36848397/) | A dog blindness test may be placed one letter off | would change a result | candidate |
@@ -66,7 +67,6 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 | 30 | [Hill 2020](https://pubmed.ncbi.nlm.nih.gov/30867560/) | The two letter columns may be exchanged | would change a result | candidate |
 | 31 | [Epilepsy consortium (ILAE) 2023](https://pubmed.ncbi.nlm.nih.gov/37653029/) | The printed frequency of one epilepsy variant is far from reference data | would change a result | candidate |
 | 33 | [Tcheandjieu 2022](https://pubmed.ncbi.nlm.nih.gov/35915156/) | The odds ratio and the logarithm do not match at three variants | would change a result | candidate |
-| 34 | [Casal 2017](https://doi.org/10.1371/journal.pone.0170708) | The abstract and the main text place one dog skin deletion 100 letters apart | would change a result | candidate |
 | 19 | [Riesmeijer 2024](https://pubmed.ncbi.nlm.nih.gov/38172110/) | Two variants carry a letter from the opposite strand | minor | withdrawn |
 | 25 | [Patel 2022](https://pubmed.ncbi.nlm.nih.gov/36043126/) | The number of patients may be counted two ways | minor | withdrawn |
 | 32 | [Aragam 2022](https://pubmed.ncbi.nlm.nih.gov/36474045/) | Reference panels disagree on how common one heart disease variant is | minor | withdrawn |
@@ -328,6 +328,18 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Second check:** found by the model-reviewer, repeated by the scout, 2026-12-27
 - **State:** checked
 
+### 34. The abstract and the main text place one dog skin deletion 100 letters apart
+
+- **Paper:** Casal 2017, PLOS ONE, DOI 10.1371/journal.pone.0170708
+- **Where:** the abstract and the main text, the deletion of one C in NIPAL4 that goes with scaly skin in American Bulldogs
+- **Printed:** the abstract gives 4:52737379 and the main text 4:52737279, both on CanFam3.1
+- **Probably should say:** 4:52737279 in both places
+- **How we know:** the curator read the reference at both places, 2026-12-29. At 52737279 it reads G, which is a C in the gene, and fits the deleted C. At 52737379 it reads T, which does not.
+- **Our results it touches:** the NIPAL4 row of Dog traits, written at the main text's place. A 2023 survey of dogs (DOI 10.1371/journal.pgen.1010651) repeats the abstract's place, and one line of the scout's candidate table carried it from there; a row written there would match no sick dog.
+- **Class:** changes a result
+- **Second check:** the model-reviewer, 2026-12-29: read chromosome 4 of CanFam3.1 (NC_006586.3) at both places. Only 52737279 is a C in the gene and stands at letter 157 of exon 6, as the main text says. This shows the misprint, not which place the 2023 survey tested.
+- **State:** checked
+
 ## Candidates
 
 ### 12. A supplement calls the opposite version the risk version at three places
@@ -463,18 +475,6 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **State:** candidate
 
 ## Withdrawn: looked at, and no mistake shown
-
-### 34. The abstract and the main text place one dog skin deletion 100 letters apart
-
-- **Paper:** Casal 2017, PLOS ONE, DOI 10.1371/journal.pone.0170708
-- **Where:** the abstract and the main text, the deletion of one C in NIPAL4 that goes with scaly skin in American Bulldogs
-- **Printed:** the abstract gives 4:52737379 and the main text 4:52737279, both on CanFam3.1
-- **Probably should say:** 4:52737279 in both places
-- **How we know:** the curator read the reference at both places, 2026-12-29. At 52737279 it reads G, which is a C in the gene, and fits the deleted C. At 52737379 it reads T, which does not.
-- **Our results it touches:** the NIPAL4 row of Dog traits, written at the main text's place. A 2023 survey of dogs (DOI 10.1371/journal.pgen.1010651) repeats the abstract's place, and one line of the scout's candidate table carried it from there; a row written there would match no sick dog.
-- **Class:** would change a result
-- **Second check:** not yet done
-- **State:** candidate
 
 ### 19. Two variants carry a letter from the opposite strand
 
