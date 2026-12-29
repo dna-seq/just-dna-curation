@@ -35,8 +35,7 @@ for people and for reading changes:
 - `match` was judged from the names of the two definitions. No list of diagnosis codes was compared.
 - An ontology id marked "exact label" or "exact synonym" was matched by name only. The ids of our modules' traits are the modules' own.
 - Papers were read as abstracts. The licence of the Finnish site is "none stated"; England's paper is CC BY 4.0.
-- The older `scout/leads/condition-age-sex.tsv` and `condition-risk-by-age.tsv` stay until nothing reads them. All 1,128 age points of the latter
-  are here unchanged.
+- `curate index` reads these files. A line in `condition_traits.csv` needs a row of that trait to exist first, or the index stops with an error.
 - **Count figures by `observation_id`.** Four diagnoses serve two conditions each, so the Parquet has 60 more lines than there are figures; its key is
   `condition_id` with `observation_id`.
 - Only a `same` match may stand as a condition's headline figure. Any other match is shown under the source's own diagnosis, with `match_note`. England's
