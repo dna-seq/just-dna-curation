@@ -2,11 +2,19 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-29, sixth dog batch)
+
+**Dog traits: 63 rows.** 0.1.3 is the module seat's to build from the first 55, with the males-only marks (80c4d12a4) and the reviewer's texts for F8 and RBP4 (e2be0db42).
+The sixth batch (eight rows, four new sections) is for the version after. **Next batch**, two-copy dogs first: MFSD8, LGI2, SBF2, SLC5A5, BEST1 (18:54476143), RASGRP2 (18:52417310),
+CNGB1, NME5; VWF 27:38868880 still needs its first paper. Then those with one dog in the survey: BBS2, CLN8, GUSB, TPO, SLC3A1 (10:46706001), MOCOS, MKLN1 and on down.
+**The step marks** (`actionability: actionable`, 6f6c0b5e8) stand on ten spots in five human modules; the script is `mark_steps.py`.
+**A dog export takes 20 to 45 minutes** and reads the whole genome many times; the lead is told (656235217). Do not edit rows while one runs.
+**Try the PMC page in the browser** when `curate fetch` gives an abstract and the module-creator's fetcher names a PMC number.
+
 ## State (2026-12-29, fifth dog batch)
 
 **Dog traits: 55 rows.** The fourth batch (eight rows, b162eccce) was cleared by the model-reviewer for a test build, with two one-copy texts narrowed in 318e87a01;
 the module seat builds 0.1.2 from that. The fifth batch (ten rows) is for the version after, in nine new sections; its README lines are in `#just-dna-curation>dog_traits`.
-**Next batch**, from `scout/leads/rm48-dog-candidates.tsv`, two-copy dogs first: VPS13B, SCARF2, RAB3GAP1, PFKM, MYO7A, GJA9, FAM83G, then on down.
 ASIP and MLPH (coat colours) come after the illnesses.
 **A comparison with stored tissue is not "before and after".** I wrote "thinner afterwards" of the sildenafil study; the reviewer caught it. Name what was compared.
 **One sick dog with one copy does not show that one copy did it**: ask whether the authors looked for a second change.

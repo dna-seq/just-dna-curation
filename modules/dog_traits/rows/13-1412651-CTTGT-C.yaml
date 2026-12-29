@@ -1,0 +1,76 @@
+gene: VPS13B
+group: puppy_infections_lead
+trait: puppy_infections
+verdict: added
+verdict_reason: >-
+  Four missing letters in VPS13B behind trapped neutrophil syndrome in Border Collies. Tier S: all six sick dogs had
+  two copies and all ten parents one (pmid-21605373#q1), and both dogs of mixed breed followed up by the survey, found
+  by the test, were ill (the reading at pmid-36848397#q62). Not tier F: the shortened protein is predicted
+  (pmid-21605373#q2). One of 80 Norwegian dogs drawn at random had two copies and its health is not recorded, and some
+  dogs are mildly ill (pmid-21605373#q4). The place is the survey's (pmid-36848397#q62) and the codon's: on
+  XM_539102.7, forward strand, the protein changes from residue 965 and stops at 981. The row is the leftmost spelling.
+tier:
+  value: S
+  cites:
+  - pmid-21605373#q1
+  - pmid-36848397#q62
+flags:
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q62
+genotypes:
+- genotype: C/C
+  state: risk
+  phenotype: 'Infections in puppies: two copies'
+  conclusion: >-
+    Your dog carries two copies of four missing letters in the gene VPS13B. White blood cells then stay in the bone
+    marrow and do not reach an infection. In Border Collies and their crosses, this pair goes with fever, lameness, gut
+    trouble and infections that keep coming back, often from the first months of life. All six sick dogs of the first
+    study had this pair. A few dogs are only mildly ill and are not noticed until two years or later. In a study of 12
+    sick dogs with this pair, nine lived past 28 days and six past six months. In a survey of about a million dogs, 4
+    carried two copies. Tell your vet about this result now, because vets treat it with antibiotics and prednisolone. A
+    fever needs a vet the same day.
+- genotype: C/CTTGT
+  state: neutral
+  phenotype: 'Infections in puppies: one copy'
+  conclusion: >-
+    Your dog carries one copy of four missing letters in the gene VPS13B. The ten parents of sick puppies that were
+    tested all had one copy, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and
+    two carriers can have sick puppies.
+- genotype: CTTGT/CTTGT
+  state: neutral
+  phenotype: 'Infections in puppies: no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene VPS13B, and none of the four missing letters found in Border
+    Collies with this illness. A puppy with a fever has other causes to rule out, and it needs a vet.
+studies:
+- note: pmid-21605373
+  quote: q1
+  role: anchor
+  trait: puppy_infections
+  population: >-
+    69 Border Collies, six of them sick
+  study_design: family study
+  statistical_test: >-
+    Reading the gene and counting copies of the change
+  curator: claude-opus-5-6
+- note: pmid-38622907
+  quote: q1
+  role: other
+  trait: puppy_infections
+  population: >-
+    Twelve sick Border Collies and crosses with two copies
+  study_design: case series
+  statistical_test: >-
+    Reading the records of the dogs after the diagnosis
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q62
+  role: other
+  trait: puppy_infections
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

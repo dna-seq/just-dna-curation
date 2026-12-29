@@ -1,5 +1,9 @@
 ## 2026-12-29
 
+- **Dog traits gains eight more results, in eight new rows and four new sections**, which make 63 rows: infections in young Border Collies (VPS13B), a short jaw and loose
+  kneecaps in Wire Fox Terriers (SCARF2), failing nerves in Rottweilers and Black Russian Terriers (RAB3GAP1) and in Leonbergers (GJA9), dark urine after exercise in Spaniels and
+  Whippets and in Wachtelhunds (PFKM, two changes), deafness with poor balance in Dobermans (MYO7A), and cracked paw pads (FAM83G). In Leonbergers one copy is enough to raise the
+  chance, and the result says so. The rows are not in any published version yet.
 - **Two dog results are marked as warnings for males only**, so that the report does not show every dog the same red badge: one copy at SLC3A1 (bladder
   stones) and two copies at AMHR2 (a womb in a male). Two copies at SLC3A1 stay a warning for every dog.
 - **lipidmetabolism 3.0.17 is on the test registry.** The two lipoprotein(a) results with a step are marked `actionable`, the first build to carry

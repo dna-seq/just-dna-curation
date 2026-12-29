@@ -48,6 +48,10 @@ traits:
   small_eyes: null             # eyes too small from birth (microphthalmia)
   nerve_weakness: null         # nerves that fail from youth (polyneuropathy)
   infections_bleeding: null    # white blood cells and platelets that cannot hold on (leucocyte adhesion deficiency III)
+  puppy_infections: null       # white blood cells that stay in the bone marrow (trapped neutrophil syndrome)
+  jaw_and_knees: null          # a short upper jaw and loose kneecaps from birth (van den Ende-Gupta syndrome)
+  exercise_anaemia: null       # red blood cells that break after exercise (phosphofructokinase deficiency)
+  cracked_pads: null           # paw pads that grow thick and crack (footpad hyperkeratosis)
 
 tiers:
   - name: F
@@ -247,7 +251,7 @@ groups:
     method: expert-curated
     category: "Deafness in both ears from early life"
     source: >-
-      the paper with PMID 33983508, with positions and counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 33983508 and 31097876, with positions and counted dogs from Donner 2023 (PMID 36848397)
   dwarfism_lead:
     method: expert-curated
     category: "Short and often bent legs on a body of ordinary size (dwarfism)"
@@ -273,13 +277,35 @@ groups:
     method: expert-curated
     category: "Weak legs, a changed bark and noisy breathing, from nerves that fail (polyneuropathy)"
     source: >-
-      the papers with PMID 23393557, 33334662, 28464941 and 35019187, with positions and counted dogs from Donner 2023
-      (PMID 36848397)
+      the papers with PMID 23393557, 33334662, 28464941, 35019187, 26607784, 26968732 and 28841859, with positions and
+      counted dogs from Donner 2023 (PMID 36848397)
   infections_bleeding_lead:
     method: expert-curated
     category: "Infections that keep coming back, with bleeding (leucocyte adhesion deficiency)"
     source: >-
       the papers with PMID 20126836 and 24954630, with positions and counted dogs from Donner 2023 (PMID 36848397)
+
+  puppy_infections_lead:
+    method: expert-curated
+    category: "Fever and infections in young dogs, because white blood cells do not leave the bone marrow (trapped neutrophil syndrome)"
+    source: >-
+      the papers with PMID 21605373 and 38622907, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  jaw_and_knees_lead:
+    method: expert-curated
+    category: "A short upper jaw and loose kneecaps from birth (van den Ende-Gupta syndrome)"
+    source: >-
+      the paper with PMID 27187611, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  exercise_anaemia_lead:
+    method: expert-curated
+    category: "Dark urine and weakness after hard exercise, because red blood cells break (phosphofructokinase deficiency)"
+    source: >-
+      the papers with PMID 8702726, 19228357, 21311071 and 22446493, with positions and counted dogs from Donner 2023
+      (PMID 36848397)
+  cracked_pads_lead:
+    method: expert-curated
+    category: "Paw pads that grow thick and crack (footpad hyperkeratosis)"
+    source: >-
+      the papers with PMID 24832243 and 26747202, with positions and counted dogs from Donner 2023 (PMID 36848397)
 
 directions: [higher, lower, unknown]
 
@@ -299,7 +325,8 @@ weight_scales:
       cystine_stones_lead, numb_paws_lead, clotting_test_lead, mouth_sores_lead,
       platelet_bleeding_lead, tiring_muscles_lead,
       haemophilia_lead, brain_decline_lead, early_deafness_lead, dwarfism_lead,
-      worn_teeth_lead, stiff_skin_lead, small_eyes_lead, nerve_weakness_lead, infections_bleeding_lead]
+      worn_teeth_lead, stiff_skin_lead, small_eyes_lead, nerve_weakness_lead, infections_bleeding_lead,
+      puppy_infections_lead, jaw_and_knees_lead, exercise_anaemia_lead, cracked_pads_lead]
 
 significance:
   # Not the human bars: 5e-8 belongs to a scan of a million tests, and these papers test one change in a few
@@ -432,5 +459,17 @@ heritability_unknown:
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs
   infections_bleeding_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  puppy_infections_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  jaw_and_knees_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  exercise_anaemia_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  cracked_pads_lead: >-
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs

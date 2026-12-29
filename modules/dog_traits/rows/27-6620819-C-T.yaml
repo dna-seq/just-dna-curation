@@ -1,0 +1,88 @@
+gene: PFKM
+group: exercise_anaemia_lead
+trait: exercise_anaemia
+verdict: added
+verdict_reason: >-
+  An early stop in PFKM behind phosphofructokinase deficiency in English Springer and American Cocker Spaniels,
+  Whippets and mixed dogs. Tier F: the shortened protein breaks down quickly and the enzyme is missing
+  (pmid-8702726#q1, an abstract), and two sick Whippets had the same change (pmid-19228357#q1). No paper counts well
+  dogs with two copies, and the one dog the survey followed up is pending, so unknown. The place is the survey's
+  (pmid-36848397#q65) and the codon's: on NM_001003199.1, reverse strand, it is c.2228G>A, tryptophan 743 to a stop, as
+  pmid-22446493#q3 names it.
+tier:
+  value: F
+  cites:
+  - pmid-8702726#q1
+  - pmid-19228357#q1
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-8702726#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q65
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Exercise anaemia (Spaniel, Whippet): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in this part of the gene PFKM, the ordinary pair, and none of the
+    change found in Spaniels and Whippets. Dark urine and pale gums have other causes too, and they need a vet at once.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Exercise anaemia (Spaniel, Whippet): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene PFKM. Dogs with one copy are not ill, so one copy is a
+    carrier. A dog with one copy passes it to about half of its puppies, and two carriers can have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Exercise anaemia (Spaniel, Whippet): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene PFKM. An enzyme that turns sugar into energy is then
+    missing in the muscles and low in the red blood cells, and those cells break easily. This goes with attacks of dark
+    urine, pale gums and weakness, and some dogs have muscle cramps. It is known in English Springer Spaniels, American
+    Cocker Spaniels, Whippets and mixed dogs. Hard exercise, heat, panting and long barking can bring on an attack, so
+    keep your dog calm and cool. Dogs cared for in this way may live nearly as long as others. Dark urine, pale gums or
+    sudden weakness needs a vet at once. No study counts how many dogs with this pair stay well. In a survey of about a
+    million dogs, 4 carried two copies.
+studies:
+- note: pmid-8702726
+  quote: q1
+  role: anchor
+  trait: exercise_anaemia
+  population: >-
+    Dogs with the enzyme missing; the abstract does not say how many
+  study_design: functional study
+  statistical_test: >-
+    Reading the gene and measuring the protein
+  curator: claude-opus-5-6
+- note: pmid-19228357
+  quote: q1
+  role: replication
+  trait: exercise_anaemia
+  population: >-
+    Two sick Whippet brothers
+  study_design: case report
+  statistical_test: >-
+    Measuring the enzyme and reading the gene
+  curator: claude-opus-5-6
+- note: pmid-21311071
+  quote: q1
+  role: other
+  trait: exercise_anaemia
+  population: >-
+    Wachtelhunds with the same illness from another change
+  study_design: case series
+  statistical_test: >-
+    Examining the dogs; the advice on care
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q65
+  role: other
+  trait: exercise_anaemia
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

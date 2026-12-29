@@ -1,0 +1,77 @@
+gene: PFKM
+group: exercise_anaemia_lead
+trait: exercise_anaemia
+verdict: added
+verdict_reason: >-
+  PFKM arginine 184 to tryptophan behind the same illness in Wachtelhunds. Tier A: all four sick dogs had two copies
+  (pmid-22446493#q1), three of them siblings (pmid-22446493#q2), with few well dogs tested and one sire behind them
+  all. A woman with two copies of the same change has very little of the enzyme in her muscle (pmid-42745849#q1), which
+  supports it and is no second set of dogs. The place is the codon's: on NM_001003199.1, the paper's own reference,
+  reverse strand, codon 184 starts at 27:6631627. The survey does not hold it.
+tier:
+  value: A
+  cites:
+  - pmid-22446493#q1
+  - pmid-22446493#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-22446493#q1
+- token: 'position_from_codon'
+  cites:
+  - pmid-22446493#q1
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Exercise anaemia (Wachtelhund): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in this part of the gene PFKM. In Wachtelhunds, this pair goes with
+    too little of an enzyme that turns sugar into energy, and red blood cells then break easily. The signs are attacks
+    of dark urine, pale gums and weakness after hard exercise. The evidence is four sick dogs from one line, and all
+    four had this pair. Hard exercise, heat, panting and long barking can bring on an attack, so keep your dog calm and
+    cool. Dogs cared for in this way may live nearly as long as others. Dark urine, pale gums or sudden weakness needs
+    a vet at once. The authors advise against hunting with such a dog.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Exercise anaemia (Wachtelhund): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in this part of the gene PFKM. Wachtelhunds with one copy are not ill
+    and can hunt, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two
+    carriers can have sick puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Exercise anaemia (Wachtelhund): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in this part of the gene PFKM, the ordinary pair, and none of the
+    change found in Wachtelhunds. Dark urine and pale gums have other causes too, and they need a vet at once.
+studies:
+- note: pmid-22446493
+  quote: q1
+  role: anchor
+  trait: exercise_anaemia
+  population: >-
+    Eight Wachtelhunds from Sweden, four of them sick
+  study_design: family study
+  statistical_test: >-
+    Reading the gene in sick and well dogs
+  curator: claude-opus-5-6
+- note: pmid-21311071
+  quote: q1
+  role: other
+  trait: exercise_anaemia
+  population: >-
+    Wachtelhunds with the illness
+  study_design: case series
+  statistical_test: >-
+    Examining the dogs and measuring the enzyme
+  curator: claude-opus-5-6
+- note: pmid-42745849
+  quote: q1
+  role: other
+  trait: exercise_anaemia
+  population: >-
+    One woman with two copies of the same change
+  study_design: case report
+  statistical_test: >-
+    Measuring the enzyme in muscle
+  curator: claude-opus-5-6

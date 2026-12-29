@@ -31,6 +31,15 @@ The curator's order of work for this module, and why that order.
 
 ## Done
 
+- **Eight more rows, 2026-12-29, the sixth batch**, which makes 63 rows. Tier F: PFKM's Spaniel stop. Tier S: VPS13B, RAB3GAP1, GJA9, FAM83G. Tier A: SCARF2,
+  PFKM's Wachtelhund change, MYO7A. Each place gives the change its paper prints when the gene is translated on CanFam3.1. RAB3GAP1's first paper and PFKM's rest on abstracts;
+  MYO7A's was read whole on PMC through the headless browser.
+  - GJA9 marks one copy as a risk: the illness needs only one, and 110 of 137 dogs with the change showed it. Half of the sick Leonbergers have neither known change.
+  - PFKM's Wachtelhund change is not in the survey, so nothing counts it outside its breed. A woman with the same change in two copies has the same enzyme missing.
+  - The survey followed up one dog with two copies of PFKM's Spaniel stop and marks it pending. That is unknown, not a well dog.
+  - SCARF2 rests on six dogs of one breed. The paper counts on a shorter transcript (serine 289, here 625).
+  - None of the eight has been run on a real dog.
+
 - **Ten more rows, 2026-12-29, the fifth batch**, which makes 55 rows. Tier F: ITGA10, ADAMTSL2, RBP4, NDRG1. Tier S: CLN5, LOXHD1. Tier A: F8, ATP13A2,
   FAM20C, FERMT3. The first papers on F8 and CLN5 are held as abstracts.
   - Each place gives the change its paper prints when the gene is translated on CanFam3.1. F8's first paper counts from the finished protein (548 is 567),
