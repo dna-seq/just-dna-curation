@@ -1,5 +1,13 @@
 # Module release readiness
 
+## 29 December · Coronary and Dog traits cleared
+
+[Coronary 2.4.19](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656311072) changed only styles. All 145 risk targets fit at desktop width. Both action links focused the correct detail on phone and desktop. All matched headlines agreed with Polygon.
+
+[Dog traits 0.1.3](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656311924) passed. Downloaded the standard report back from the topic and verified identical bytes. Check that the board uses it. Across eight real dogs the default retained 153 calls and accepting flagged readings added 30 with warnings. All conclusions matched. [Invented examples](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656311880) covered the male F8 spellings and missing call, one-copy SLC3A1 and two-copy AMHR2. Two-copy SLC3A1 had no rendered example. All pages opened every available row at 390 and 1366 px. External destinations were intercepted.
+
+[Skin 0.4.14](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656311539) matched the changed headlines on Polygon. Check acne and rs149617956 when the cohort page arrives.
+
 ## 29 December · Skin ready for testing
 
 [Cleared the revised acne wording for a test build](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656308406). Checked all 23 changed rows at 4ab9b7edd. The study compares versions, and the difference between one copy and two remains unknown. Four ambiguous matches retain the warning. Suggested “Higher acne odds” to avoid suggesting severity. Check these headlines on Polygon and in the cohort report when available.
