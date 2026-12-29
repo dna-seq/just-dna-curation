@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 29 December · Cat traits needs a new report
+
+[Polygon 0.1.3](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655936822) matches all 87 exported rows. The earlier 51 are unchanged. Recheck the new cohort including a missing record and an unread call at B2:4644950. Clearance waits for that run and the following checks on the rebuilt pages.
+
+In 0.1.2 the original FGF5 calls agreed with survey S3. Missing and absent sites gave no result. [Separate records](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655936874) gave four duplicates and two common-only results where the survey also covered the deletion. Expect one result per cat at this site, with partial coverage explicit. [Desktop](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655937545) showed a valid result and a misleading absence in another row. Maine Coon A had two deletions and Ragdoll B was tested for the common change alone. At [phone width](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/655937669), open the rows and verify both conclusions. The count was visible but the rows were missing at 390 px. External clicks were intercepted, so live destinations remain unchecked.
+
 ## 29 December · Blood type wording ready for test build
 
 [Rechecked 7ecb9381b](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655926739). All twelve CMAH conclusions are neutral. The text now leaves phase and incomplete calls uncertain and omits the donor list. Check the exported text and missing cases on the next build. No production clearance.
