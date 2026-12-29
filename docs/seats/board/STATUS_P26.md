@@ -1,5 +1,6 @@
-🟡 **#26 Dog traits — the first public version is being prepared**
-📊 **Coverage:** 55 places are written. They cover coat colour, medicines that harm some dogs, and inherited illnesses of eyes, nerves, blood, teeth, joints and skin. The test version 0.1.3 reads all 55.
-🔬 **Tested on real dogs:** 0.1.2 ran on eight public dogs, and the reviewer passed every result. For four of its places the public file has no reading for any dog, so no real dog has tested them.
-📄 **Reports:** [eight real dogs on 0.1.2](https://longevity-genie.zulipchat.com/user_uploads/98843/fZ0gbUdr5JXFwWwxowL-VrBO/dogs-0.1.2-the-apps-rule.html)
-➡️ **Next:** version 0.1.3 is on the test registry since 29 Dec and waits for its run on the same eight dogs. It corrects a fault: a warning about bladder stones that holds for males with one copy was shown to females too. After the run and the review it goes public. More results follow in the next version.
+🟢 **#26 Dog traits — version 0.1.3 is public, our first module for another species**
+🚀 [The module in the catalog](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/dog_traits), public since 29 Dec.
+📊 **Coverage:** 55 places in 50 genes. Most are changes that can make a dog ill, and one of them makes some common medicines dangerous. Five decide the colour of the coat.
+🔬 **Real dogs:** it ran on eight public dogs, and the reviewer cleared the report. No public dog has a reading for haemophilia A or for the bladder stones at the SLC3A1 gene, so those two were seen on invented dogs only.
+📄 **Report:** [eight real dogs on 0.1.3](https://longevity-genie.zulipchat.com/user_uploads/98843/BMBZqJxpf1XHJmMNF-uYdnf2/dogs-0.1.3-the-apps-rule.html)
+➡️ **Next:** nothing waits on you. Version 0.1.4 has 70 places. It is on the test registry and waits for its run on real dogs and the review.

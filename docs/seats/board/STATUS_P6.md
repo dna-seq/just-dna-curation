@@ -1,6 +1,7 @@
-✅ **#6 Gut, liver and teeth — 0.3.14 in production**
-🚀 [The module in the catalog](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/gut_liver_teeth), version 0.3.14, read off the registry on 27 Dec. Since 0.3.3 it gained figures from twins or families for two conditions and how common each condition is. Results on the X chromosome no longer tell men that they carry two copies of a spot. The model-reviewer cleared this version.
+✅ **#6 Gut, liver and teeth — 0.3.17 in production**
+🚀 [The module in the catalog](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/gut_liver_teeth), version 0.3.17. New on 29 Dec: two results carry a marked next step. Headlines for diverticular disease, inguinal hernia and irritable bowel say that their figure is for each copy.
 📊 **Coverage:** the thirteen traits of 0.3.1, such as gallstones, irritable bowel syndrome and inguinal hernia. Two more came after: blood bilirubin, and tooth development in children. The bilirubin marker travels with the change behind Gilbert's syndrome, and it cannot confirm that syndrome on its own.
 ⚖️ Two sections rest on weaker evidence, so they stay apart and stay out of the totals. One is tooth decay or dentures, which people reported themselves. The other is liver fat, which is estimated from blood tests.
-📄 **Assess, you and Livia:** [both reports for 0.3.3 with heritability labels, 20 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653027898). Earlier pair: [0.3.3 reports, 19 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652193464).
+📄 **Assess:** [the family report for 0.3.17](https://longevity-genie.zulipchat.com/user_uploads/98843/fvRaRLMh3jNOWxz1pdfdAlFw/family-gut_liver_teeth-0.3.17.html), on you, Livia and the O family. The reviewer cleared it.
 🧬 **Heritability:** every table says how much of the trait is inherited, or says that no figure was found.
+➡️ **Next:** nothing waits on you.

@@ -1,5 +1,5 @@
-⚪ **#13 Cancer risk — planned, no version yet**
-📊 **Coverage:** no rows yet, and 5 traits are planned, all of them combined-score cancer risk. We ranked this module low, because little of what it reports can be acted on.
-📝 We drafted the requirements on 2026-12-13, and you can [read them](https://github.com/dna-seq/just-dna-curation/blob/main/modules/cancer_risk/REQUIREMENTS.md). The defaults hold until you correct them.
-🔬 The scout reads sources for it after mood, mind and habits.
-➡️ **Next:** the curator writes rows, the model-reviewer reads them, the module seat builds 0.1.0, both genomes are run, and your go follows.
+✅ **#13 Cancer risk — 0.1.1 in production**
+🚀 [The module in the catalog](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/cancer_risk), version 0.1.1, public since 28 Dec. This is its first public version.
+📊 **Coverage:** prostate cancer only, with 40 places in the DNA. It is a research report: each result is what one large study found, and the results are not added up into a score.
+📉 **Every effect is small.** Each copy of a listed version went with between 1.04 and 1.26 times the odds.
+➡️ **Next:** other cancers follow, once the dogs and cats are done.

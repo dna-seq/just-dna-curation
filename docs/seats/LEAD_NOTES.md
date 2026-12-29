@@ -107,7 +107,14 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   Order amended on the scout's word (655653052): atrial fibrillation in `heart_vessels` and type 2 diabetes in
   `metabolism_kidneys` first, as patch versions of published modules; then cancer and immune. The scout's chart now
   shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
-- **State at 17:45 CET, 29 Dec: read this bullet first, then the four below.**
+- **State at 19:45 CET, 29 Dec: read this bullet first, then the five below.**
+  **Public tonight, each read off the registry:** Dog traits 0.1.3 (the first module of another species), Coronary 2.4.19,
+  Skin 0.4.14, Eyes and ears 0.3.14, Gut 0.3.17, Cholesterol 3.0.17, Thrombophilia 3.0.15. The board says so, ten posts edited.
+  **Waiting:** Dog traits 0.1.4 (70 places, test registry) for its run on real dogs and the review. The curator reads what the
+  figure counts in 258 headlines (Thrombophilia, Sleep, Metabolism) that give one figure to one copy and to two.
+  **The board's reports** for Heart and vessels 0.1.6, Metabolism 0.1.5 and Cancer risk 0.1.1 are not linked: not looked up yet.
+  **The kit's move to v0.8.30** is held for the batch at 20:13 CET; the watchdog says when.
+- **State at 17:45 CET, 29 Dec: it still holds for what it lists.**
   **Landed since:** an export reads the newer genome once (40b0ea37e); exports and `check rows` read each row and note once,
   several at a time (869823ce6; every module's rows in 40 seconds, it was 400); `curate fetch` keeps a full text that came by the
   browser (b5af20ba6). The suite passed on the second change in a copy of the tree, save one test that needs git history,
