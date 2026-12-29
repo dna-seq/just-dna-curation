@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 29 December · Dog traits and the frozen Lite draft
+
+[Dog feedback](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655992768) on the ten additions at a920ee2ef. A test build can proceed. Recheck MTBP ascertainment and linkage wording, the NECAP1 single-litter qualification and visibility of the one-copy ADAMTS17 caution. Await the actual SOD1, PRCD and DNM1 files plus a missing call. No release verdict yet.
+
+[One independent manuscript review](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/655993260) delivered for the frozen Lite draft at a07b9848. Recommended Cell Reports Methods after major revision. The comparison with VEP and ANNOVAR was outside that snapshot. Recheck on request when the writer supplies results.
+
 ## 29 December · Cat traits 0.1.4 awaiting the real-cat comparison
 
 [Polygon check](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655984643) matched the digest, three parquet checksums and all 117 genotype rows to the export. All 87 previous rows are unchanged. Reading the assembly chain directly gave one matching interval for each new site, including the full deletion spans. This checks coordinates, not independent sequence or database confirmation.
