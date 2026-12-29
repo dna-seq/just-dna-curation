@@ -16,7 +16,8 @@ import re
 import unicodedata
 from collections import Counter, defaultdict
 from itertools import product
-from collections.abc import Callable
+from collections.abc import Callable, Iterable
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from datetime import date
 from enum import StrEnum
@@ -106,6 +107,35 @@ class Quote:
     depth: str
 
 
+_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)  # libyaml's, some ten times faster, where it is built in
+
+
+def read_ahead(paths: Iterable[Path]) -> dict[Path, str]:
+    """The text of each file, read several at a time. On a network disk a small file is mostly waiting: an export read
+    8,428 rows twice, one after another, and that was two thirds of its time (2026-12-29).
+
+    A file that cannot be read is absent, so whoever needs it reads it again and meets the error itself. The texts
+    belong to one run and are passed along: nothing is kept between runs, so an edited file is never read stale."""
+    def read(path: Path) -> str | None:
+        try:
+            return path.read_text(encoding="utf-8")
+        except (OSError, UnicodeDecodeError):
+            return None
+    paths = list(paths)
+    with ThreadPoolExecutor(16) as pool:
+        return {p: t for p, t in zip(paths, pool.map(read, paths)) if t is not None}
+
+
+def rows_and_notes(root: Path) -> dict[Path, str]:
+    """Every module's rows and every note, as `read_ahead` gives them: what a check or an export of any module reads."""
+    return read_ahead([*sorted((root / "modules").glob("*/rows/*.yaml")), *sorted((root / "corpus").glob("*.md"))])
+
+
+def text_of(path: Path, texts: dict[Path, str] | None) -> str:
+    held = texts.get(path) if texts else None
+    return path.read_text(encoding="utf-8") if held is None else held
+
+
 @dataclass
 class Note:
     path: Path
@@ -123,16 +153,16 @@ def _front_matter(text: str) -> tuple[dict, list[str]]:
         end = lines.index("---", 1)
     except ValueError:
         raise ValueError("the front matter block is not closed by '---'") from None
-    head = yaml.safe_load("\n".join(lines[1:end])) or {}
+    head = yaml.load("\n".join(lines[1:end]), _LOADER) or {}
     if not isinstance(head, dict):
         raise ValueError("the front matter is not a mapping")
     return head, lines[end + 1 :]
 
 
-def load_note(path: Path) -> Note:
+def load_note(path: Path, texts: dict[Path, str] | None = None) -> Note:
     """A note: front matter, then readings (`## Reading YYYY-MM-DD, <depth>[, <module>]`, oldest first), each
     holding one-line `> [qN] text` quotes."""
-    head, body = _front_matter(path.read_text(encoding="utf-8"))
+    head, body = _front_matter(text_of(path, texts))
     key = head.get("key")
     if key != path.stem:
         raise ValueError(f"key is {key!r}; the file is named {path.stem!r}")
@@ -186,7 +216,7 @@ def load_note(path: Path) -> Note:
     return note
 
 
-def load_corpus(corpus: Path) -> tuple[dict[str, Note], dict[str, str]]:
+def load_corpus(corpus: Path, texts: dict[Path, str] | None = None) -> tuple[dict[str, Note], dict[str, str]]:
     """The notes that parse, by key, and the reason each that does not parse was refused, by key."""
     if not corpus.is_dir():
         raise FileNotFoundError(f"no corpus directory: {corpus}")
@@ -194,7 +224,7 @@ def load_corpus(corpus: Path) -> tuple[dict[str, Note], dict[str, str]]:
     broken: dict[str, str] = {}
     for path in sorted(corpus.glob("*.md")):
         try:
-            notes[path.stem] = load_note(path)
+            notes[path.stem] = load_note(path, texts)
         except (ValueError, yaml.YAMLError, UnicodeDecodeError) as e:
             broken[path.stem] = str(e).replace("\n", " ")[:240]
     return notes, broken
@@ -2056,10 +2086,10 @@ def eur_only_evidence(row: dict) -> str:
     return "true" if all(set(a) == {"EUR"} for a in ancestries) else "false"
 
 
-def _load_row(path: Path) -> dict | str:
+def _load_row(path: Path, texts: dict[Path, str] | None = None) -> dict | str:
     """The row as a mapping, or why it is not one."""
     try:
-        raw = yaml.safe_load(path.read_text(encoding="utf-8"))
+        raw = yaml.load(text_of(path, texts), _LOADER)
     except (yaml.YAMLError, UnicodeDecodeError) as e:
         return str(e).replace("\n", " ")[:240]
     return raw if isinstance(raw, dict) else "the row is not a mapping"
@@ -2076,19 +2106,20 @@ def module_names(root: Path) -> list[str]:
                   if d.is_dir() and ((d / "vocab.yaml").is_file() or any((d / "rows").glob("*.yaml"))))
 
 
-def check_rows(root: Path, modules: list[str] | None = None) -> list[Finding]:
+def check_rows(root: Path, modules: list[str] | None = None, files: dict[Path, str] | None = None) -> list[Finding]:
     """Each named module's rows (every module with a vocabulary or a row when none is named) against the format,
     the module's vocabulary and the corpus. Two values computed per row, reported as information: eur_only_evidence
-    and also_in (the other modules whose rows hold the same rsid)."""
+    and also_in (the other modules whose rows hold the same rsid). `files` is `rows_and_notes`, where the caller has it."""
     modules_dir, corpus = root / "modules", root / "corpus"
     if not modules_dir.is_dir():
         raise FileNotFoundError(f"no modules directory: {modules_dir}")
-    notes, broken = load_corpus(corpus)
+    files = rows_and_notes(root) if files is None else files
+    notes, broken = load_corpus(corpus, files)
     names = module_names(root) if not modules else sorted(set(modules))
     holders: dict[str, set[str]] = defaultdict(set)  # rsid -> modules with a row for it
     for d in sorted(p for p in modules_dir.iterdir() if p.is_dir()):
         for path in sorted((d / "rows").glob("*.yaml")):
-            holders[_row_id(path, _load_row(path))].add(d.name)
+            holders[_row_id(path, _load_row(path, files))].add(d.name)
     findings: list[Finding] = []
     for module in names:
         folder = modules_dir / module
@@ -2139,7 +2170,7 @@ def check_rows(root: Path, modules: list[str] | None = None) -> list[Finding]:
                                              yaml.safe_load(vocab_path.read_text(encoding="utf-8")) or {})
         seed = seed_tiers(folder)
         for path in rows:
-            row = _load_row(path)
+            row = _load_row(path, files)
             if isinstance(row, str):
                 findings.append(Finding(Kind.MALFORMED, module, path, detail=row))
                 continue

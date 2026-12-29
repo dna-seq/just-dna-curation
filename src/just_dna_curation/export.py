@@ -28,7 +28,7 @@ from just_dna_format.spec import StudyRow, VariantRow
 
 from just_dna_curation.check import (
     FAILING, INPUT_MISSING, Kind, Note, Vocab, _front_matter, check_quotes, genotype_headline, check_scales, _load_row, _number, _row_scale,
-    check_rows, load_corpus, load_vocab, NO_ESTIMATE, NOT_APPLICABLE, NOT_FOUND,
+    check_rows, load_corpus, rows_and_notes, text_of, load_vocab, NO_ESTIMATE, NOT_APPLICABLE, NOT_FOUND,
 )
 from just_dna_curation.seed import PANEL_TABLES, SEED_TABLES, authored_headers
 
@@ -273,7 +273,7 @@ def priority_convention(seed_lines: list[dict[str, str]]) -> dict[str, set[str]]
     return seen
 
 
-def holders(root: Path, module: str) -> tuple[dict[str, set[str]], set[str]]:
+def holders(root: Path, module: str, texts: dict[Path, str] | None = None) -> tuple[dict[str, set[str]], set[str]]:
     """For each rsid, the other modules of this repository that hold it (in their seed and not dropped by a row, or
     in a row not dropped); and the names of this repository's modules."""
     held: dict[str, set[str]] = defaultdict(set)
@@ -289,7 +289,7 @@ def holders(root: Path, module: str) -> tuple[dict[str, set[str]], set[str]]:
                 i = header.index("rsid")
                 rsids = {x[i] for x in lines if len(x) > i and x[i]}
         for path in sorted((d / "rows").glob("*.yaml")):
-            row = _load_row(path)
+            row = _load_row(path, texts)
             if isinstance(row, dict) and isinstance(row.get("rsid"), str):
                 (rsids.discard if row.get("verdict") == "dropped" else rsids.add)(row["rsid"])
         for r in rsids:
@@ -944,7 +944,8 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
     drows: dict[str, tuple[Path, dict]] = {}  # diplotype rows, by file stem
     ctx = None
     if row_paths:
-        findings = [f for f in check_rows(root, [module]) if f.module == module]
+        texts = rows_and_notes(root)  # read once here, for the check, the notes and the other modules' rows
+        findings = [f for f in check_rows(root, [module], texts) if f.module == module]
         if any(f.kind in INPUT_MISSING for f in findings):
             raise InputMissing("; ".join(f"{f.kind.value} {f.path}: {f.detail}" for f in findings if f.kind in INPUT_MISSING))
         failing = [f for f in findings if f.kind in FAILING]
@@ -960,13 +961,13 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
         # a trait the ontology has no term for is null in the vocabulary: its lines leave trait_efo_id empty
         trait_ids = ({t: None if i is None else str(i) for t, i in raw["traits"].items()} if "traits" in raw
                      else {None: None if raw["trait_efo_id"] is None else str(raw["trait_efo_id"])})
-        notes, _ = load_corpus(root / "corpus")
-        heads = {k: _front_matter(n.path.read_text(encoding="utf-8"))[0] for k, n in notes.items()}
-        held, names = holders(root, module)
+        notes, _ = load_corpus(root / "corpus", texts)
+        heads = {k: _front_matter(text_of(n.path, texts))[0] for k, n in notes.items()}
+        held, names = holders(root, module, texts)
         groups = _groups_of(raw)
         ctx = _Context(module, vocab, groups, trait_ids, notes, heads, priority_convention(v_dicts), held, names, out)
         for path in row_paths:
-            row = _load_row(path)
+            row = _load_row(path, texts)
             assert isinstance(row, dict)  # the check refuses a row that does not parse
             if "diplotype" in row:
                 drows[path.stem] = (path, row)

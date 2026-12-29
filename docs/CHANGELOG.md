@@ -1,5 +1,10 @@
 ## 2026-12-29
 
+- **Exports and the row check read each file once, several at a time**, where an export read every module's rows twice, one
+  file after another, and most of that was waiting for the disk. The same rows gave the same output, compared whole:
+  `check rows` on every module went from 400 to 40 seconds, and the exports of cat_traits from 398 to 106, coronary from
+  531 to 21 and drug_response from 599 to 34. The YAML is read by libyaml where it is built in. Nothing is kept between
+  runs, so an edited row is never read stale.
 - **Eyes and ears: no headline gives two copies a figure that its study did not count.** The twelve Fuchs dystrophy results now say that their figure is per copy: both scans that the paper pools counted copies. The
   strong glaucoma result (rs74315329) says that the risk with two copies is uncertain, because the study of its carriers found nobody with two. It also carries the mark for a step to take.
 - **Dog traits gains seven more results and three new sections**, which make 70 rows: a fatal brain illness in Chihuahuas (MFSD8), seizures of Lagotto Romagnolo puppies that stop by

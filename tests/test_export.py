@@ -990,3 +990,16 @@ def test_a_row_named_by_position_gives_its_place_whatever_its_species_calls_the_
         assert m is not None, stem
         assert (m["chrom"], m["start"], m["ref"], m["alt"]) == (chrom.removeprefix("chr"), start, ref, alt)
     assert POSITION.match("rs123") is None and POSITION.match("A1-0-C-T") is None
+
+
+def test_an_export_reads_each_row_and_note_once_and_an_edited_row_anew(tree: Path, monkeypatch) -> None:
+    """The cat export read every module's rows twice, one file after another, 16 of its 24 minutes under the profiler."""
+    read: Counter = Counter()
+    real = Path.read_text
+    monkeypatch.setattr(Path, "read_text", lambda self, *a, **k: read.update([self]) or real(self, *a, **k))
+    first = export_module(tree, MODULE)
+    files = {*(tree / "modules").glob("*/rows/*.yaml"), *(tree / "corpus").glob("*.md")}
+    assert files and {p: read[p] for p in files} == dict.fromkeys(files, 1)
+    mutate(tree, lambda d: d.update(verdict="dropped", verdict_reason="an LD proxy of a kept lead"))
+    second = export_module(tree, MODULE)  # nothing is held between runs
+    assert FDB in {r["rsid"] for r in table(first.variants)} and FDB not in {r["rsid"] for r in table(second.variants)}
