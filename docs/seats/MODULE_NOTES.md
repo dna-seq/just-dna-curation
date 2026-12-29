@@ -2255,7 +2255,7 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 | coronary 2.4.19 | test registry, 6ed7516b45ea | just-dna-lite/lead's desktop fix (a long effect size runs into the next card, 656300111), the reviewer's word, then production |
 | gut_liver_teeth 0.3.16 | production, 36ee3726c21e | nothing; reviewed, report posted |
 | gut_liver_teeth 0.3.17 | test registry, 46e9a11240da | page, review, then production |
-| skin_looks, next | not started | the curator's word on acne (656302861: REGENIE counts copies only by default), then build from it |
+| skin_looks 0.4.14 | test registry, 41bdf26c6b22 | page, review, then production (told the reviewer that it waits for them) |
 | dog_traits 0.1.3 | test registry, 91d6d139ed2f | the run on eight dogs, review, then the first production release |
 | eyes_ears 0.3.14 (0.3.13 never goes to production) | test registry, 876569531cf8 | page, review, then production |
 | cancer 2.1.5, pathogenic 2.0.5, cardio 2.1.6 | test registry | Anton, https://github.com/longevity-genie/desk/issues/291 |
@@ -2281,3 +2281,5 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 - **Dog traits after 0.1.3:** all 70 rows are cleared for a test build (656304758). README lines: 656249929 and 656293884, with the puppy seizure title as in the vocabulary (89f0d0a18).
 - **How to commit a build:** commit in `.worktrees/marks`, cherry-pick into `.worktrees/dog011` on a fresh main, push from there. The plugin writes a build log into `spec/logs/trace/`
   after the commit, and that stops a rebase in the build folder.
+- **Coming from the curator** (656309324): the same headline fault in thrombophilia (140 results), sleep_rhythm_quirks (64) and metabolism_kidneys (about 54); no hurry. Skin's version
+  after 0.4.14 says "Higher acne odds" for "More acne" (656308825).
