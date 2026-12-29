@@ -2,6 +2,8 @@
 
 ## 29 December · Prefer Dog traits 0.1.2 for production review
 
+[Badge checks sent to Lite and the module seat](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656187949). The exporter shares flags across genotypes. Verify that only the one-copy SLC3A1 risk badge qualifies risk by sex. The two-copy risk warning must remain general. Check the visible quality warning on accepted filtered calls in the repeat run.
+
 [Checked the seven dogs on 0.1.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656185882). Matched attachments to output and all genotype calls and conclusions to Polygon. Default filters retained 94 calls and allowing flagged sites gave 119. Every remaining site was unavailable. Opened all details at 390 and 1440 px, no overflow. External links intercepted. Some desktop headings did not change sort order, including person columns with no differences where sorting is disabled. [Asked Lite](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656185675) for visible labeling of the relaxed run and a fix for the unconditional SLC3A1 badge. **Not real data: invented.** Both examples showed higher risk though the evidence for females is uncertain. No real dog had that call.
 
 [Verified Polygon 0.1.2](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656186261) at 459a82462. Digest 952c9ec8c25d, all three checksums and 135 results match. All earlier rows unchanged. README includes the PNPLA1 limitation and revised cautions. Check the same dogs on this build and resolve the badge before clearance. Use the default report for the board.
