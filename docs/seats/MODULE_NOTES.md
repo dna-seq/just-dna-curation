@@ -2246,7 +2246,7 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 - **Dog traits, the version after 0.1.3:** eight more results are on main (00cce4429, 63 places). The README lines are in the curator's 656249929, and the
   reviewer wants the GJA9 counts and the PFKM carrier text corrected first (656250992). The running build stays as it is.
 
-## 2026-12-29, ~16:55 by the machine's clock — START HERE (it replaces the two sections above)
+## 2026-12-29, ~16:55 by the machine's clock (history; the state is in the section below)
 
 | Module | Where it is | Waits for |
 |---|---|---|
@@ -2287,3 +2287,29 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 - **Gut, next version** (656328681): in the README's heritability table, a semicolon before "Gullet cancer: about 12 %" and no full stop, so that the report draws it as a bar of its own.
   `check rows` reads that table against `vocab.yaml`, so check the two together.
 - **Dog traits 0.1.4**: the reviewer matched all 210 genotype results on the test registry with the export (656329127); the page on real dogs is asked for (656328520).
+
+## 2026-12-29, ~20:30 by the machine's clock — START HERE
+
+Nothing is being built. Seven modules went to production today, each reviewed, with its report in its topic: thrombophilia 3.0.15, lipidmetabolism 3.0.17, coronary 2.4.19,
+gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4. The clone's kit pin is v0.8.30.
+
+| Waits | For whom |
+|---|---|
+| pathogenic 2.0.5, cancer 2.1.5, cardio 2.1.6 to production | Anton, https://github.com/longevity-genie/desk/issues/291 |
+| drug_response 0.3.4 | Anton, https://github.com/longevity-genie/desk/issues/292 |
+| headlines with one figure for one copy and two: thrombophilia (140 results), sleep_rhythm_quirks (64), metabolism_kidneys (about 54) | the curator, no hurry (656309324); then a build of each |
+
+**For the next version of each module**
+
+- **thrombophilia:** drop the dangling "carry it", and tie the carrier figures to the two changes (656283695).
+- **gut_liver_teeth:** a semicolon before "Gullet cancer: about 12 %" in the README's heritability table, no full stop (656328681). Check it against `vocab.yaml` and on a drawn page.
+- **skin_looks:** "Higher acne odds" for "More acne" (656308825), once the curator has changed the rows.
+- **cat_traits:** correct "0.1.3 was not released" in the README.
+- **dog_traits:** the rest of the 87 candidates, as the curator writes them.
+
+**How to work**
+
+- Build in `.worktrees/marks`, cherry-pick into `.worktrees/dog011` on a fresh main, push from there. The plugin writes a log into `spec/logs/trace/` after the commit, which stops a rebase.
+- Publish to production from a clean copy of the spec (no `logs/`, no `published.json`), after its content signature equals the reviewed one. Read the reviewer's whole message first.
+- A publish that the auto-mode classifier refuses: https://github.com/winternewt/agent-seat-blueprints/issues/2200.
+- A dog build needs its README sections before the export, which refuses without them. Its alleles check takes about half an hour and ends unknown (exit 4) over two old coat places.
