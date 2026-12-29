@@ -1,4 +1,4 @@
-# Sleep, rhythm and quirks, version 1.0.20
+# Sleep, rhythm and quirks, version 1.0.21
 
 A curiosity module: common DNA variants associated with everyday traits of sleep, timing and small oddities. Each
 row says whether a person's version of a spot went, on average, with a little more or a little less of a trait in a
@@ -20,7 +20,7 @@ points/copy)`, `Insomnia: 1 G (OR 1.05/copy)`), a genotype with no copy of the e
 study line carries its effect unit; same variants, values and tiers. 1.0.7 says the direction in every headline (`Higher odds: 1 G (OR 1.05)`,
 `Lower odds`, `More napping`), with the endpoint in the category; handedness is split into left-handedness and
 ambidexterity. Where the paper states no dosage model (insomnia, handedness, restless legs; 121 variants) the row says so
-and makes no per-copy claim; same variants and values. For insomnia and handedness that was our mistake, corrected in 1.0.20.
+and makes no per-copy claim; same variants and values. For insomnia and handedness that was our mistake, corrected in 1.0.21.
 
 ## How to read the evidence letter
 
@@ -28,13 +28,14 @@ and makes no per-copy claim; same variants and values. For insomnia and handedne
   **A**: found in a large study and found again in a separate group of people. **B**: found in one large study.
   **C**: weak in this module's main study, although an earlier study had found it clearly.
 
-## What changed in 1.0.20
+## What changed in 1.0.21
 
 - **The figures for insomnia, for left-handedness and for using both hands are for each copy, and now say so,** in the headlines and in the texts. This concerns 56 insomnia spots and
   40 handedness spots. Both studies state that they counted copies. Earlier versions of this module said that they do not say so, which was wrong.
 - **The restless legs headlines no longer seem to give one copy and two copies the same figure.** At 24 spots they now give it to the version, as in
   "Restless legs: T version ×1.06 odds", because we could not find out how two copies compare with one. At rs113851554 the figure is for each copy, and the headline says so.
-- No spot, figure or direction of a result changed. Version 1.0.19 is 1.0.18, rebuilt by the registry with the same content.
+- No spot, figure or direction of a result changed. Version 1.0.19 is 1.0.18, rebuilt by the registry with the same content. Version 1.0.20 was a test version and was not
+  released: the study lines of three insomnia spots lacked their unit.
 
 ## What changed in 1.0.18
 
