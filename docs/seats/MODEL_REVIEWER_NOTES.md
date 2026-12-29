@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Effect estimates in headlines
+
+[Keep Gut in review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656279526). Its new steps avoid the affected rows and the export diff leaves headlines and full explanations intact. Recheck Gut and Skin wording at their next patches. [Eyes stays held](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656279197) because the newly marked TCF4 result is affected. Check MYOC and all twelve Fuchs rows. Where the study unit is unclear, keep direction and copy count in the headline and the figure with its limitation in the details.
+
 ## 29 December · Eyes and ears 0.3.13
 
 [Requested a correction before production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656277239). Polygon MYOC A/A attaches a numerical estimate to two copies despite the conclusion saying no separate estimate exists. The new UK Biobank paragraph needs to identify the one-copy population. Confirm the intended action mark with the curator. Verified the TCF4 action flags and the keratoconus caveat. Recheck the corrected text and the fifth cohort page when supplied.
