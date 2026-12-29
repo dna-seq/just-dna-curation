@@ -2254,11 +2254,11 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 | lipidmetabolism 3.0.17 | production, a37ac5038047 | nothing; reviewed, report posted |
 | coronary 2.4.19 | production, 6ed7516b45ea | nothing; reviewed, report posted |
 | gut_liver_teeth 0.3.16 | production, 36ee3726c21e | nothing; reviewed, report posted |
-| gut_liver_teeth 0.3.17 | test registry, 46e9a11240da | page, review, then production |
-| skin_looks 0.4.14 | test registry, 41bdf26c6b22 | page, review, then production (told the reviewer that it waits for them) |
+| gut_liver_teeth 0.3.17 | production, 46e9a11240da | nothing; reviewed, report posted |
+| skin_looks 0.4.14 | production, 41bdf26c6b22 | nothing; reviewed, report posted |
 | dog_traits 0.1.3 | production, 91d6d139ed2f | nothing; reviewed, report posted |
-| dog_traits, next (70 results) | not started | can be built now: export, checks, README lines (below), then the dog run |
-| eyes_ears 0.3.14 (0.3.13 never goes to production) | test registry, 876569531cf8 | page, review, then production |
+| dog_traits 0.1.4 (70 places) | test registry, c53738897230 | run on real dogs, review, then production |
+| eyes_ears 0.3.14 (0.3.13 never goes to production) | production, 876569531cf8 | nothing; reviewed, report posted |
 | cancer 2.1.5, pathogenic 2.0.5, cardio 2.1.6 | test registry | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | test registry | Anton, https://github.com/longevity-genie/desk/issues/292 |
 

@@ -1,5 +1,9 @@
 ## 2026-12-29
 
+- **eyes_ears 0.3.14, gut_liver_teeth 0.3.17 and skin_looks 0.4.14 are in production** (just-dna-seq), each cleared by the model-reviewer on its family page, with the digests of the
+  test registry (876569531cf8, 46e9a11240da, 41bdf26c6b22).
+- **dog_traits 0.1.4 is on the test registry** with 15 more places, 70 in all, and seven new sections. The export's comparison with 0.1.3 shows 45 new variant lines, 42 new study lines
+  and no change to an old one. The two old coat places still cannot be read by the alleles check. It waits for its run on real dogs.
 - **dog_traits 0.1.3 is in production** (just-dna-seq), the first public module of another species: 55 places in 50 genes. The model-reviewer cleared its report on eight real dogs.
   No public dog has a reading at F8 or SLC3A1, so those results were seen on invented dogs only.
 - **coronary 2.4.19 is in production** (just-dna-seq), cleared by the model-reviewer on the family page, with the digest of the test registry (6ed7516b45ea).

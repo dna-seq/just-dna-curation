@@ -9,9 +9,9 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 1 | coronary | | 2.4.19 in production, 351 spots (29 Dec), with three next steps marked |
 | 2 | big_five_personality_snps | | 3.2.20 in production (27 Dec) |
 | 3 | sleep_rhythm_quirks | | 1.0.18 in production (just-dna-seq, 27 Dec) |
-| 4 | skin_looks | curator | 0.4.12 in production (just-dna-seq, 26 Dec); no wrinkles section: the paper that could have reopened it reports perceived facial age (1bee3752); 0.4.14 on the test registry (29 Dec), with per-copy wording settled, waits for its page and review |
-| 5 | eyes_ears | curator | 0.3.11 in production, 642 spots (27 Dec); 0.3.14 on the test registry (29 Dec), with thirteen headlines corrected, waits for its page and review |
-| 6 | gut_liver_teeth | curator | 0.3.16 in production (29 Dec), with two next steps marked; 0.3.17 on the test registry, where 209 results say that their figure is per copy, waits for its page and review |
+| 4 | skin_looks | curator | 0.4.14 in production (just-dna-seq, 29 Dec); no wrinkles section: the paper that could have reopened it reports perceived facial age (1bee3752); "Higher acne odds" for "More acne" comes with the next version |
+| 5 | eyes_ears | curator | 0.3.14 in production, 643 spots (29 Dec), with two next steps marked |
+| 6 | gut_liver_teeth | curator | 0.3.17 in production (29 Dec), with two next steps marked and "per copy" in the headlines at 209 more spots |
 | 7 | bones_joints_pain | curator | 0.1.9 in production (27 Dec) |
 | 8 | heart_vessels | curator | 0.1.6 in production (just-dna-seq, 28 Dec): blood pressure and atrial fibrillation; the other traits follow |
 | 9 | brain_ageing | curator | 0.1.4 in production (26 Dec) |
@@ -31,7 +31,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 23 | smell | | not assessed: antonkulaga/smell 0.1.3 |
 | 24 | statin_response | curator | 0.3.8 in production (just-dna-seq, 26 Dec); next: the direction of the SLCO1B1 medicine rows |
 | 25 | drug_response | curator | seven medicines through CYP2C19 in production (0.2.1 of 27 Dec, republished by the registry as 0.2.2); no new release: on seven real genomes CYP2D6 cannot be read and TPMT gives no called pair, so their thirteen medicines wait (0.3.3 on the test registry is the record) |
-| 26 | dog_traits | curator | 0.1.3 in production (29 Dec), the first public module of another species: 55 places, read on eight real dogs; 70 written and cleared for the next version; the rest of 87 candidates follow |
+| 26 | dog_traits | curator | 0.1.3 in production (29 Dec), the first public module of another species: 55 places, read on eight real dogs; 0.1.4 with 70 places is on the test registry and waits for its run on real dogs and the review; the rest of 87 candidates follow |
 | 27 | cat_traits | curator | 0.1.4 in production 29 Dec (38 places, 26 genes; 0.1.3 was the first release the same day), cleared on a run of six real cats |
 | 28 | reproductive_health | | on hold on Anton's word (28 Dec: the chart's figures and the cat and dog reports come first); then waits for REQUIREMENTS.md: endometriosis, uterine fibroids, polycystic ovary syndrome, heavy periods, prolapse and enlarged prostate fit no module (the scout, 28 Dec); studies in `scout/leads/largest-study-per-illness.tsv`; the name is a working one |
 
