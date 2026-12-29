@@ -1,4 +1,4 @@
-# Gut, liver and teeth (version 0.3.16)
+# Gut, liver and teeth (version 0.3.17)
 
 This module reads places in your DNA linked to fifteen traits of the gut, the gullet, the liver and the teeth: common
 complaints such as haemorrhoids and gallstones, measures such as liver fat, and a few conditions a doctor treats.
@@ -169,6 +169,13 @@ section holds rows of more than one trait, its row names each.
 Where a share from common DNA spots is known, it is low: most of the differences between people come from something
 other than these spots. Most family and twin figures are higher because they count all inherited influences. For eosinophilic oesophagitis the twin figure is lower: it comes from only 63 twins and triplets. Bilirubin is
 the exception: much of its inherited part sits at the one gene this module reads.
+
+## What changed in 0.3.17
+
+- **209 results now say that their figure is for each copy.** They are the results for diverticular disease, inguinal hernia and irritable bowel syndrome that show a figure. Before,
+  someone with two copies saw the same figure as someone with one, and the text said that the study does not state how the two compare. The studies name the
+  programs they used, BOLT-LMM and SAIGE, and the programs' own manual and paper say that they count copies. The articles do not say it in a sentence.
+- No spot, figure or direction of a result changed.
 
 ## What changed in 0.3.16
 
