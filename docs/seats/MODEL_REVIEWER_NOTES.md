@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Bulldog skin deletion
+
+[Independent check sent to lead](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656074875) for discrepancy 34. [Casal 2017](https://doi.org/10.1371/journal.pone.0170708) prints the wrong coordinate in the abstract. CanFam3.1 NC_006586.3 has T at 52737379 and G at 52737279. Only the latter is C at base 157 of exon 6 on the reverse strand of XM_005619252.2. The adjacent G makes the existing 4:52737277 TG>T row the correct leftmost spelling. No change to the row. The site actually tested by the later survey remains unknown.
+
 ## 29 December · Nine further dog conditions
 
 Done when the revised rows agree with the papers and the real dog report passes the browser review. At bc98ffa23 the SLC4A3 result counted carriers as dogs with no copies. [Raised](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656022667) and [acknowledged](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656023397). Verified the revised working copy against Table 1 of PMID 21738669. Of 80 affected dogs, 27 had no copies and eight had one. The section now cites the paper.
