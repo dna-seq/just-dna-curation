@@ -19,42 +19,42 @@ effect:
   effect_size: 1.07
   effect_measure: OR
   effect_unit: >-
-    Odds ratio of acne per copy of the risk allele
-  effect_model: per_allele
+    Odds ratio of acne for the risk allele against the protective allele; the dosage model is not stated
+  effect_model: unknown
   direction: higher
   weight_scale: none
   cites:
   - pmid-36922633#q14
   - pmid-36922633#q5
   - pmid-36922633#q4
-  - pmid-36922633#q31
-  - pmid-30104761#q1
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'More acne: 2 T (1.07× odds/copy)'
+  phenotype: 'More acne: T version ×1.07 odds'
   conclusion: >-
-    At this spot near the TIMP4 gene you carry two copies of the T version. In three European studies together (34,422
-    people with acne and 364,991 without), each copy of the T version went with 1.07 times the odds of acne against
-    the C version. The less common version here, C, is on about 21 % of chromosomes in those studies. One spot changes
-    the odds only a little; hormones, skin care and age matter far more, and a doctor, not a DNA file, assesses acne.
+    At this spot near the TIMP4 gene you carry two copies of the T version. In three European studies together
+    (34,422 people with acne and 364,991 without), the T version went with 1.07 times the odds of acne against the C
+    version; the study does not state how two copies compare with one. The less common version here, C, is on about
+    21 % of chromosomes in those studies. One spot changes the odds only a little; hormones, skin care and age
+    matter far more, and a doctor, not a DNA file, assesses acne.
 - genotype: C/T
   state: neutral
-  phenotype: 'More acne: 1 T (1.07× odds/copy)'
+  phenotype: 'More acne: T version ×1.07 odds'
   conclusion: >-
     At this spot near the TIMP4 gene you carry one copy of the T version and one of the C version. In three European
-    studies together (34,422 people with acne and 364,991 without), each copy of the T version went with 1.07 times
-    the odds of acne against the C version. The less common version here, C, is on about 21 % of chromosomes in those
-    studies. One spot changes the odds only a little; hormones, skin care and age matter far more, and a doctor, not a
-    DNA file, assesses acne.
+    studies together (34,422 people with acne and 364,991 without), the T version went with 1.07 times the odds of
+    acne against the C version; the study does not state how two copies compare with one. The less common version
+    here, C, is on about 21 % of chromosomes in those studies. One spot changes the odds only a little; hormones,
+    skin care and age matter far more, and a doctor, not a DNA file, assesses acne.
 - genotype: C/C
   state: neutral
   phenotype: 'Acne: 0 T copies'
   conclusion: >-
-    At this spot near the TIMP4 gene you carry two copies of the C version. In three European studies together (34,422
-    people with acne and 364,991 without), each copy of the T version went with 1.07 times the odds of acne against
-    the C version. The less common version here, C, is on about 21 % of chromosomes in those studies. One spot changes
-    the odds only a little; hormones, skin care and age matter far more, and a doctor, not a DNA file, assesses acne.
+    At this spot near the TIMP4 gene you carry two copies of the C version. In three European studies together
+    (34,422 people with acne and 364,991 without), the T version went with 1.07 times the odds of acne against the C
+    version; the study does not state how two copies compare with one. The less common version here, C, is on about
+    21 % of chromosomes in those studies. One spot changes the odds only a little; hormones, skin care and age
+    matter far more, and a doctor, not a DNA file, assesses acne.
 studies:
 - note: pmid-36922633
   quote: q14
@@ -71,7 +71,7 @@ studies:
   effect_size: 1.07
   effect_measure: OR
   effect_unit: >-
-    Odds ratio of acne per copy of the risk allele
+    Odds ratio of acne for the risk allele against the protective allele; the dosage model is not stated
   ci: 1.04 to 1.09
   study_design: gwas_meta_analysis
   statistical_test: >-
