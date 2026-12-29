@@ -2141,3 +2141,21 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
   report reads (656187383). The export writes flags per row, so the curation lead was asked for flags per genotype; then the
   curator marks SLC3A1 T/TCACCAC and AMHR2 A/A, and the next version (0.1.3) carries it. Fallback after a day: neutral state
   with the warning in words. The board gets the page made with the default quality rule.
+
+## 2026-12-29, ~14:15 — START HERE (replaces the tables above for these modules)
+
+| Module | Test registry | Waits for |
+|---|---|---|
+| dog_traits 0.1.2 | 952c9ec8c25d | not to be released: the males-only mark first (below); the run on seven real dogs is asked (656184495) |
+| cancer 2.1.5, pathogenic 2.0.5, cardio 2.1.6 | 4fde1b60ac35, 74b7c5c45f78, 4aa872cd0b0b | Anton's word on production (his desk question for Pathogenic is just-dna-lite/lead's, 282 there); all passed on both genomes |
+| drug_response 0.3.4 | 0c19fd1e8aa1 | Anton's choice of rule; just-dna-lite/lead asked to put it on his desk (656155041) |
+| cat_traits 0.1.4 | in production | at the next version, correct "0.1.3 was not released" in its README |
+
+- **Dog traits, next version 0.1.3:** (1) the curation lead adds flags per genotype to the export (656188368); (2) the
+  curator marks SLC3A1 T/TCACCAC and AMHR2 A/A `males_only`, and may add ten new places; (3) README and version here, then the
+  array of six (`dog011/dog011.sbatch`), enrich, close, test registry, the run on real dogs, the reviewer. Acceptance
+  (656187949): SLC3A1 one copy "Higher risk in males", two copies "Higher risk", none neutral; AMHR2 two copies in males.
+  If the code is not in by 30 December ~14:00: the fallback, neutral states with the warning in words, for AMHR2 as well
+  as the reviewer asks (656188821).
+- **Work in `.worktrees/dog011`**, never in the shared clone: commit there on the detached head, fetch, check that
+  origin/main is an ancestor, push `HEAD:main`.
