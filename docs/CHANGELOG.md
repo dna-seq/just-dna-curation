@@ -1,5 +1,12 @@
 ## 2026-12-29
 
+- **An export that carries positions to a newer assembly reads the genome file once**, where it read it from the first
+  letter once per chromosome. The curator reported the slow dog export. On the real cat module, 14 chromosomes took 24
+  seconds instead of 141, and both tables came out the same, byte for byte. The whole cat export went from 15 to 11
+  minutes, so most of its time is spent elsewhere, which is not traced yet.
+- **Seven tests on Coronary's rows no longer break when a real result is marked with a step for the reader.** They
+  compare lines with the seed's, and the marks of 29 December add columns the seed lacks; the shared copy now leaves
+  the marks out, and the tests of the marks write their own.
 - **Dog traits gains eight more results, in eight new rows and four new sections**, which make 63 rows: infections in young Border Collies (VPS13B), a short jaw and loose
   kneecaps in Wire Fox Terriers (SCARF2), failing nerves in Rottweilers and Black Russian Terriers (RAB3GAP1) and in Leonbergers (GJA9), dark urine after exercise in Spaniels and
   Whippets and in Wachtelhunds (PFKM, two changes), deafness with poor balance in Dobermans (MYO7A), and cracked paw pads (FAM83G). In Leonbergers one copy is enough to raise the

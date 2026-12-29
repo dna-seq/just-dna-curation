@@ -227,12 +227,12 @@ def test_rows_are_checked_in_one_pass_over_the_sequence(assemblies: Path, tmp_pa
     # megabytes, and a read per row is the difference between seconds and an hour
     monkeypatch.setenv("CURATION_ASSEMBLIES", str(assemblies))
     import just_dna_curation.assembly as mod
-    opened: list[str] = []
-    real = mod.bases_at
-    monkeypatch.setattr(mod, "bases_at", lambda seq, acc, pos: (opened.append(acc), real(seq, acc, pos))[1])
+    opened: list[Path] = []
+    real = mod.gzip.open
+    monkeypatch.setattr(mod.gzip, "open", lambda *a, **k: opened.append(a[0]) or real(*a, **k))
     d = _module(tmp_path, "dog", "FixtureAsm1.0", [f"3-{p}-{SEQ3[p - 1]}-T" for p in (10, 137, 200)])
     found = non_human_findings(d, "dog", "FixtureAsm1.0", assemblies)
-    assert len(opened) == 1 and "NC_006585.3" in opened[0]
+    assert opened == [builds(assemblies)["FixtureAsm1.0"].sequence]
     assert not [f for f in found if f.kind is not Kind.ROW]
 
 
@@ -416,6 +416,23 @@ def test_one_pass_reads_what_one_pass_per_contig_reads(assemblies: Path) -> None
             "1": (["NC_006583.3"], {5, 6}), "9": (["NC_000000.1"], {5})}
     want = {(key, p): b for key, (names, places) in asks.items() for p, b in bases_at(build.sequence, names, places).items()}
     assert bases_in_one_pass(build.sequence, asks) == want and len(want) == 7
+
+
+def test_stretches_on_several_chromosomes_open_the_file_once(assemblies: Path, monkeypatch) -> None:
+    """The dog export read a whole genome once per chromosome, 45 minutes of it (the curator, 2026-12-29)."""
+    from just_dna_curation import assembly
+    build = assembly.builds(assemblies)["FixtureAsm1.0"]
+    asks = {("3", 1, 5), ("3", 60, 80), ("1", 5, 2), ("3", len(SEQ3) - 1, 2), ("3", len(SEQ3), 2), ("9", 5, 1)}
+    names = {c: assembly.contig_names(build.report, c) for c in ("1", "3")}
+    want = {}
+    for chrom, first, length in asks:  # one read per stretch, by the function that opens the file each time
+        held = assembly.bases_at(build.sequence, names.get(chrom, []), set(range(first, first + length)))
+        if len(held) == length:
+            want[(chrom, first, length)] = "".join(held[p] for p in sorted(held))
+    opened, real = [], assembly.gzip.open
+    monkeypatch.setattr(assembly.gzip, "open", lambda *a, **k: opened.append(a[0]) or real(*a, **k))
+    assert assembly.stretches(build, asks) == want and set(want) == asks - {("3", len(SEQ3), 2), ("9", 5, 1)}
+    assert opened == [build.sequence]
 
 
 def test_every_module_carried_to_another_assembly_has_a_chain_named_for_its_pair() -> None:

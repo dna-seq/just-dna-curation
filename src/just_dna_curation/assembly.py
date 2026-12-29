@@ -151,21 +151,22 @@ def chromosome_of(report: Path, name: str) -> str | None:
 
 
 def stretches(build: "Build", asks: set[tuple[str, int, int]]) -> dict[tuple[str, int, int], str]:
-    """The sequence of each (chromosome, first position, length), one pass per chromosome. A stretch the assembly
-    does not hold whole is absent rather than short: a deletion's reference is every letter of it, not its first."""
-    by_chrom: dict[str, set[tuple[str, int, int]]] = {}
-    for ask in asks:
-        by_chrom.setdefault(ask[0], set()).add(ask)
+    """The sequence of each (chromosome, first position, length), the file read once for all of them. A stretch the
+    assembly does not hold whole is absent rather than short: a deletion's reference is every letter of it, not its first.
+
+    It read the file once per chromosome until 2026-12-29, each time from its first letter, so an export of the dog's
+    rows on two dozen chromosomes took 45 minutes and grew with every chromosome a batch added."""
+    places: dict[str, tuple[list[str], set[int]]] = {}
+    for chrom, first, length in sorted(asks):
+        names = places[chrom][0] if chrom in places else contig_names(build.report, chrom)
+        if names:
+            places.setdefault(chrom, (names, set()))[1].update(range(first, first + length))
+    bases = bases_in_one_pass(build.sequence, places)
     found: dict[tuple[str, int, int], str] = {}
-    for chrom, wanted in sorted(by_chrom.items()):
-        names = contig_names(build.report, chrom)
-        if not names:
-            continue
-        bases = bases_at(build.sequence, names, {q for _, at, n in wanted for q in range(at, at + n)})
-        for ask in wanted:
-            text = "".join(bases.get(q, "") for q in range(ask[1], ask[1] + ask[2]))
-            if len(text) == ask[2]:
-                found[ask] = text
+    for ask in asks:
+        text = "".join(bases.get((ask[0], q), "") for q in range(ask[1], ask[1] + ask[2]))
+        if len(text) == ask[2]:
+            found[ask] = text
     return found
 
 

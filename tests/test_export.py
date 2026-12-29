@@ -17,7 +17,7 @@ from typer.testing import CliRunner
 
 from weighted import weighted
 from just_dna_curation.cli import app
-from just_dna_curation.export import CURATOR, Gap, InputMissing, Refused, export_module, rsid_key, unit_without_cites
+from just_dna_curation.export import CURATOR, OWN_COLUMNS, Gap, InputMissing, Refused, export_module, rsid_key, unit_without_cites
 
 REPO = Path(__file__).resolve().parent.parent
 MODULE = "coronary"
@@ -35,6 +35,12 @@ def tree(tmp_path: Path) -> Path:
     shutil.copy(REPO / "modules" / MODULE / "vocab.yaml", m / "vocab.yaml")
     (m / "spec").mkdir()
     shutil.copy(REPO / "modules" / MODULE / "spec" / "module_spec.yaml", m / "spec" / "module_spec.yaml")
+    for path in (m / "rows").glob("*.yaml"):
+        # the marks a curator has put on real results add columns the seed lacks; the tests of those columns write their
+        # own (test_actionability), and every other test compares lines with the seed's
+        row = yaml.safe_load(path.read_text())
+        if [g.pop(k) for g in row.get("genotypes") or [] for k in OWN_COLUMNS if k in g]:
+            path.write_text(yaml.safe_dump(row, sort_keys=False, allow_unicode=True))
     shutil.copytree(REPO / "corpus", tmp_path / "corpus")
     return tmp_path
 
