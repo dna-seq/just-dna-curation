@@ -1,6 +1,5 @@
-🟡 **#26 Dog traits — ten places today, being widened to the scout's 36, inherited illness first**
-📊 **Coverage:** ten changes in six genes: coat colour, an early blindness, bladder stones and a sensitivity to common medicines. Anton asked for far more on 27 Dec; the scout's checked table holds 36 variants in 22 genes.
-🔬 **Tested on real dogs:** version 0.1.0 ran on six public dogs on 27 Dec. Two of the three brown-coat places fail that file's own quality filter, and the three blindness places are not in the file at all, so those are unknown for those dogs.
+🟡 **#26 Dog traits — twenty places written, the test build is the module seat's next step**
+📊 **Coverage:** ten older changes (coat colour, an early blindness, bladder stones, a sensitivity to common medicines) and ten inherited illnesses added on 29 Dec: a failing spinal cord, three losses of sight, fluid patches in the retina, a slipped lens, collapse after exercise, slow clotting, the Shar-Pei's fever and a loss of balance.
+🔬 **Tested on real dogs:** the ten older places ran on six public dogs on 27 Dec. No real dog has been run on the ten new places yet. The scout counted dogs that carry three of them in a public set of 219 dogs, and those are the ones to run.
 📄 **Reports:** [the run on six real dogs, 27 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/656392/topic/other.20species/near/655569304), from an unpublished build.
-🔴 **Why it is not published yet:** the test registry moved to format 0.15 and refuses our 0.14 client until our pins move, which follows production's move.
-➡️ **Next:** the curator writes the illness variants from the scout's table, after the first cat module.
+➡️ **Next:** the module seat builds a test version, the model reviewer reads it, and just-dna-lite's lead runs the real dogs. The curator goes on with the rest of 87 candidates.
