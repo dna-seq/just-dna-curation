@@ -1,0 +1,69 @@
+gene: ADAMTS17
+group: eye_pressure_lead
+trait: eye_pressure
+verdict: added
+verdict_reason: >-
+  A six-letter deletion in ADAMTS17 in Shar-Pei with high pressure in the eye, a slipped lens or both. Tier A: one
+  study, all 21 sick dogs with two copies (pmid-29287154#q1, #q2, #q4) and 42 well ones with one or none
+  (pmid-29287154#q3). The gene was less active in the eye of one sick dog (pmid-29287154#q5), and one dog is too few
+  for tier F. Only the abstract is held. The place is the survey's (pmid-36848397#q38) and the codon's: on
+  XM_022416851.1, forward strand, valine 1046 and its neighbour are lost. The row is the leftmost spelling. Another
+  change in the same gene has a row of its own, under the slipped lens.
+tier:
+  value: A
+  cites:
+  - pmid-29287154#q1
+  - pmid-29287154#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-29287154#q1
+- token: 'abstract_only'
+  cites:
+  - pmid-29287154#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q38
+genotypes:
+- genotype: G/G
+  state: risk
+  phenotype: 'High eye pressure (Shar-Pei): two copies'
+  conclusion: >-
+    Your dog carries two copies of six missing letters in the gene ADAMTS17. In Shar-Pei, this pair goes with high
+    pressure in the eye, a lens that slips out of place, or both. All 21 sick Shar-Pei in one study had this pair, and
+    none of the 42 well ones did. We have read only the study's summary. In a survey of about a million dogs, 24
+    carried two copies. Ask your vet about regular eye checks. A red, cloudy or painful eye needs a vet the same day.
+- genotype: G/GCGTGGT
+  state: neutral
+  phenotype: 'High eye pressure (Shar-Pei): one copy'
+  conclusion: >-
+    Your dog carries one copy of six missing letters in the gene ADAMTS17. In the one study, of Shar-Pei, no sick dog
+    had only one copy, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two
+    carriers can have sick puppies.
+- genotype: GCGTGGT/GCGTGGT
+  state: neutral
+  phenotype: 'High eye pressure (Shar-Pei): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene ADAMTS17, and none of the six missing letters found in Shar-Pei
+    with high pressure in the eye. A red, cloudy or painful eye still needs a vet the same day.
+studies:
+- note: pmid-29287154
+  quote: q1
+  role: anchor
+  trait: eye_pressure
+  population: >-
+    63 Shar-Pei, 21 of them sick, and dogs of other breeds
+  study_design: case-control
+  statistical_test: >-
+    Reading the gene in ten sick dogs, then counting copies in more dogs
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q38
+  role: other
+  trait: eye_pressure
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

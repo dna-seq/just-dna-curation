@@ -1,0 +1,65 @@
+gene: SUV39H2
+group: dry_nose_lead
+trait: dry_nose
+verdict: added
+verdict_reason: >-
+  The change behind a dry, crusted nose in Labradors, SUV39H2 c.972T>G, asparagine 324 to lysine. Tier A: one study,
+  all 26 sick Labradors with two copies (pmid-24098150#q3), and of 375 others 48 with one (pmid-24098150#q2) and 327
+  with none (pmid-24098150#q1). The authors say that proof in function is missing (pmid-24098150#q4). The place is the
+  survey's (pmid-36848397#q35) and the codon's: on XM_535179.6, reverse strand, codon 324 is AAT with its last letter
+  at 2:21731842, so the gene's T>G is A>C here.
+tier:
+  value: A
+  cites:
+  - pmid-24098150#q3
+  - pmid-24098150#q1
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-24098150#q3
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q35
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Crusted nose in Labradors: no copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene SUV39H2, the ordinary pair, and none of this change. A
+    crusted nose has other causes too, and a vet can look for them.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Crusted nose in Labradors: one copy'
+  conclusion: >-
+    Your dog carries one copy of the C version in the gene SUV39H2. In one study, 48 well Labradors had one copy and no
+    sick one did, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two
+    carriers can have sick puppies.
+- genotype: C/C
+  state: risk
+  phenotype: 'Crusted nose in Labradors: two copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene SUV39H2. In Labradors, this pair goes with a dry nose that
+    crusts and cracks from a young age. All 26 sick Labradors in one study had this pair, and none of the 375 others
+    did. The dogs were otherwise healthy. In a survey of about a million dogs, 19 carried two copies. A vet can help to
+    keep the nose from cracking.
+studies:
+- note: pmid-24098150
+  quote: q3
+  role: anchor
+  trait: dry_nose
+  population: >-
+    401 Labradors, 26 of them sick, four parents of sick dogs, and 139 dogs of other breeds
+  study_design: case-control
+  statistical_test: >-
+    Searching the genome for what sick dogs share, then counting copies in more dogs
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q35
+  role: other
+  trait: dry_nose
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

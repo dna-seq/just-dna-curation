@@ -1,0 +1,67 @@
+gene: COL11A2
+group: short_legs_lead
+trait: short_legs
+verdict: added
+verdict_reason: >-
+  The change behind short legs in working Labradors, COL11A2 c.143G>C, arginine 48 to proline. Tier A: one study, 33
+  short-legged dogs with two copies (pmid-23527306#q3) and no well Labrador with two, 98 with one (pmid-23527306#q2)
+  and 621 with none (pmid-23527306#q1). A change in LTA travels with it (pmid-23527306#q4), so the counts cannot tell
+  them apart. Not every dog with two copies shows it (pmid-23527306#q5). No joint disease was reported
+  (pmid-23527306#q6), so no pair is marked a risk: it is a matter of build. The place is the survey's
+  (pmid-36848397#q31) and the codon's: on XM_538855.5, reverse strand, codon 48 is CGG with its middle letter at
+  12:2652874.
+tier:
+  value: A
+  cites:
+  - pmid-23527306#q3
+  - pmid-23527306#q1
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-23527306#q3
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q31
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Short legs in Labradors: no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene COL11A2, the ordinary pair, and none of this change. Short
+    legs in many breeds come from other genes.
+- genotype: C/G
+  state: neutral
+  phenotype: 'Short legs in Labradors: one copy'
+  conclusion: >-
+    Your dog carries one copy of the G version in the gene COL11A2. In one study, 98 Labradors of ordinary height had
+    one copy. A dog with one copy passes it to about half of its puppies, and two such dogs can have short-legged
+    puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Short legs in Labradors: two copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene COL11A2. In Labradors from working lines, this pair goes
+    with legs a little shorter than usual on a body of ordinary length. It does not show in every dog. The owners in
+    the study reported no joint disease, so this is a matter of build and not an illness. In a survey of about a
+    million dogs, 49 carried two copies.
+studies:
+- note: pmid-23527306
+  quote: q3
+  role: anchor
+  trait: short_legs
+  population: >-
+    More than 700 Labradors, 34 of them short-legged, and 277 dogs of 83 other breeds
+  study_design: case-control
+  statistical_test: >-
+    Searching the genome for what short-legged dogs share, then counting copies in more dogs
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q31
+  role: other
+  trait: short_legs
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

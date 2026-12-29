@@ -1,5 +1,10 @@
 ## 2026-12-29
 
+- **Dog traits gains eight more results, in eight new rows and six new sections**, which makes 37 rows: a dry, crusted nose in
+  Labradors (SUV39H2), an unsteady walk in Rottweilers (VPS11) and in terriers (KCNJ10), a loss of sight in Golden Retrievers (TTC8),
+  high pressure in the eye in Shar-Pei (ADAMTS17), bladder stones of cystine (SLC3A1), paws that feel no pain (GDNF) and short legs in
+  Labradors (COL11A2), which is a matter of build and not an illness. For the painless paws the text also says that a later survey
+  found two dogs of other breeds with two copies and no sign of it. The rows are not in any published version yet.
 - **Dog traits gains nine more inherited illnesses, in nine new rows and seven new sections**, which makes 29 rows: scaly skin in
   Golden Retrievers (PNPLA1) and in American Bulldogs (NIPAL4), bleeding that is slow to stop (VWF), vitamin B12 that the gut
   cannot take up (CUBN), a loss of sight in Golden Retrievers (SLC4A3), males born with a womb (AMHR2), a painful swelling

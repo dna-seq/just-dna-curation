@@ -1,0 +1,69 @@
+gene: TTC8
+group: adult_sight_loss_lead
+trait: adult_sight_loss
+verdict: added
+verdict_reason: >-
+  A deleted A in TTC8, c.669delA, behind a loss of sight in Golden Retrievers. Tier A: one study, 22 of 29 sick dogs
+  with two copies and none of 459 clear ones (pmid-26401321#q1). One sick dog had one copy (pmid-26401321#q2) and six
+  none (pmid-26401321#q3), so other causes exist. All 22 dogs with two copies and a known state were sick
+  (pmid-26401321#q4), and so was a Labrador (pmid-26401321#q5). The early stop is read from the letters. The place is
+  the survey's (pmid-36848397#q37) and the codon's: on XM_003639207.4, forward strand, the change starts at lysine 223.
+  The row is the leftmost spelling.
+tier:
+  value: A
+  cites:
+  - pmid-26401321#q1
+  - pmid-26401321#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-26401321#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q37
+genotypes:
+- genotype: C/C
+  state: risk
+  phenotype: 'Golden Retriever sight loss: two copies'
+  conclusion: >-
+    Your dog carries two copies of a missing letter in the gene TTC8. With this pair, Golden Retrievers slowly lose
+    their sight in adult life. In one study, all 22 Golden Retrievers with this pair whose eyes had been checked were
+    losing their sight. It was found at four and a half years of age on average. In a survey of about a million dogs,
+    16 carried two copies. Have a vet look at your dog's eyes.
+- genotype: C/CA
+  state: neutral
+  phenotype: 'Golden Retriever sight loss: one copy'
+  conclusion: >-
+    Your dog carries one copy of a missing letter in the gene TTC8, found in Golden Retrievers with failing sight. The
+    loss of sight that goes with this change takes two copies, so one copy is a carrier. A dog with one copy passes it
+    to about half of its puppies, and two carriers can have sick puppies. One of the 29 sick dogs in the study had one
+    copy, which points to another cause in it.
+- genotype: CA/CA
+  state: neutral
+  phenotype: 'Golden Retriever sight loss: no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene TTC8, and none of the missing letter found in Golden Retrievers
+    with failing sight. In the study, six of the 29 Golden Retrievers with failing sight also had no copies of this
+    change. Dogs lose their sight for many other reasons, several of them inherited, so a dog that bumps into things
+    still needs a vet.
+studies:
+- note: pmid-26401321
+  quote: q1
+  role: anchor
+  trait: adult_sight_loss
+  population: >-
+    2,500 Golden Retrievers: 29 sick, 459 clear, five parents or puppies of sick dogs, and 2,007 of unknown state
+  study_design: case-control
+  statistical_test: >-
+    Searching the genome for what sick dogs share, then counting copies in more dogs
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q37
+  role: other
+  trait: adult_sight_loss
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

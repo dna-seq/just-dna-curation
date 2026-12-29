@@ -1,0 +1,61 @@
+gene: VPS11
+group: unsteady_walk_lead
+trait: unsteady_walk
+verdict: added
+verdict_reason: >-
+  The change behind an unsteady walk in Rottweilers (neuroaxonal dystrophy), VPS11 histidine 835 to arginine
+  (pmid-29945969#q4). Tier A: one study, the seven sick dogs with two copies, and of 281 other Rottweilers 13 with one
+  and 268 with none (pmid-29945969#q1). Function was only predicted. The survey looked at two mixed-breed dogs with two
+  copies and found both ill, too few for a second set. The place is printed on CanFam3.1 (pmid-29945969#q4) and is the
+  middle letter of codon 835, CAC, on XM_546492.6, reverse strand.
+tier:
+  value: A
+  cites:
+  - pmid-29945969#q1
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-29945969#q1
+genotypes:
+- genotype: C/C
+  state: risk
+  phenotype: 'Unsteady walk in Rottweilers: two copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene VPS11. In Rottweilers, this pair goes with an unsteady,
+    high-stepping walk that begins in young adult life and slowly gets worse. All seven sick Rottweilers in one study
+    had this pair, and none of the 281 others did. In a survey of about a million dogs, 23 carried two copies. Show
+    this result to your vet if your dog stumbles.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Unsteady walk in Rottweilers: one copy'
+  conclusion: >-
+    Your dog carries one copy of the C version in the gene VPS11. In one study, 13 Rottweilers that were not among the
+    sick had one copy, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two
+    carriers can have sick puppies.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Unsteady walk in Rottweilers: no copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene VPS11, the ordinary pair, and none of this change. An
+    unsteady walk has many other causes, so it still needs a vet.
+studies:
+- note: pmid-29945969
+  quote: q1
+  role: anchor
+  trait: unsteady_walk
+  population: >-
+    288 Rottweilers, seven of them sick, and 152 dogs of 19 other breeds
+  study_design: case-control
+  statistical_test: >-
+    Searching the genome for what sick dogs share, then counting copies in more dogs
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q32
+  role: other
+  trait: unsteady_walk
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

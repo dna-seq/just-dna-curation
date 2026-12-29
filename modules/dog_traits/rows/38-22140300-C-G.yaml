@@ -1,0 +1,86 @@
+gene: KCNJ10
+group: unsteady_walk_lead
+trait: unsteady_walk
+verdict: added
+verdict_reason: >-
+  The change behind an unsteady walk in Jack Russell and related terriers, KCNJ10 c.627C>G, isoleucine 209 to
+  methionine. Tier S: 14 of 16 unsteady dogs had two copies (pmid-24708069#q1) and none of 640 other terriers of the
+  group did (pmid-24708069#q3), and it holds in two other breeds, all five unsteady Fox Terriers with two copies
+  (pmid-25998802#q1), and in 27 more dogs (pmid-37905444#q1), of whom some may have been in the first study. Two
+  unsteady dogs had none (pmid-24708069#q2). No test of the changed protein. The place is the survey's
+  (pmid-36848397#q33) and the codon's: on XM_545752.6, forward strand, codon 209 is ATC with its last letter at
+  38:22140300.
+tier:
+  value: S
+  cites:
+  - pmid-24708069#q1
+  - pmid-24708069#q3
+  - pmid-25998802#q1
+flags:
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q33
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Unsteady walk in terriers: no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene KCNJ10, the ordinary pair, and none of this change. In one
+    study, two of 16 unsteady terriers had none of it either. An unsteady walk has many other causes, so it still needs
+    a vet.
+- genotype: C/G
+  state: neutral
+  phenotype: 'Unsteady walk in terriers: one copy'
+  conclusion: >-
+    Your dog carries one copy of the G version in the gene KCNJ10. In one study, 63 terriers not known to be ill had
+    one copy and no unsteady one did, so one copy is a carrier. A dog with one copy passes it to about half of its
+    puppies, and two carriers can have sick puppies.
+- genotype: G/G
+  state: risk
+  phenotype: 'Unsteady walk in terriers: two copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene KCNJ10. In terriers, this pair goes with an unsteady walk
+    that began at two to six months of age in one study. Many also have twitching muscles, and some have seizures. In
+    that study, 14 of 16 unsteady terriers had this pair, and none of 640 other terriers did. In a survey of about a
+    million dogs, 13 carried two copies. Seizures or a stiff, overheated dog need a vet at once.
+studies:
+- note: pmid-24708069
+  quote: q1
+  role: anchor
+  trait: unsteady_walk
+  population: >-
+    16 unsteady and 640 other Jack Russell, Parson Russell and Russell Terriers, and 383 dogs of 144 other breeds
+  study_design: case-control
+  statistical_test: >-
+    Reading the genome of one sick dog, then counting copies in more dogs
+  curator: claude-opus-5-6
+- note: pmid-25998802
+  quote: q1
+  role: replication
+  trait: unsteady_walk
+  population: >-
+    Three Smooth-Haired Fox Terriers and two Toy Fox Terriers, all unsteady
+  study_design: case series
+  statistical_test: >-
+    Testing unsteady dogs of related breeds for the same change
+  curator: claude-opus-5-6
+- note: pmid-37905444
+  quote: q1
+  role: other
+  trait: unsteady_walk
+  population: >-
+    33 dogs with an unsteady walk or twitching muscles, most of them Jack Russell Terriers
+  study_design: case series
+  statistical_test: >-
+    Testing each dog for the known change
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q33
+  role: other
+  trait: unsteady_walk
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

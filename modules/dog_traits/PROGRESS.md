@@ -15,16 +15,31 @@ The curator's order of work for this module, and why that order.
   2026-12-25: `curate fetch` (no text), the literature tools (no open copy), a headless browser (the publisher's
   robot check, not passed). A person with library access is asked in the dog_traits topic.
 - **The rest of the survey's list.** `scout/leads/rm48-dog-candidates.tsv` names 87 changes for which the survey found a dog
-  with two copies. Twenty-two have rows now. Next: KLKB1, CAT, COL11A2 and ANO6, then on by the number of such dogs.
+  with two copies. Most of the top of it has rows now. Next: KLKB1, CAT, ANO6 and ADAMTS10, then IQCB1, PDE6A and P2RY12, then on
+  by the number of such dogs. CHRNE (pmid-28508416) has no text yet.
 - **ENAM's five-letter deletion (Italian Greyhounds) has a note and no row.** The summary counts no dogs by their copies
   (pmid-23638899); the full text is wanted. On CanFam3.1 it is 13:59946492 ACTTTC>A.
 - **The first paper on VWF's type 1 change is still to find.** The row stands on one later study of one breed.
-- **Read on CanFam3.1 and give the change their paper prints:** KLKB1, CAT and COL11A2.
+- **Read on CanFam3.1 and give the change their paper prints:** KLKB1 and CAT.
 - **SOD1 is written; ASIP and MLPH, the other two genes once above the chromosome limit, are not.** The installed library
   names all 38 dog chromosomes, so nothing blocks them. They are coat colours and come after the illnesses.
-- **The README needs a heritability line for each of the seven newest sections** (the module seat's).
+- **The README needs a heritability line for each of the thirteen newest sections** (the module seat's; the lines are in
+  the dog_traits topic).
 
 ## Done
+
+- **Eight more rows, 2026-12-29, the third batch**, which makes 37 rows. Tier F: GDNF. Tier S: KCNJ10. Tier A: SUV39H2, VPS11, TTC8, ADAMTS17's
+  six-letter deletion, COL11A2, SLC3A1. ADAMTS17's paper is held as an abstract; the others were read whole.
+  - Each place gives the change its paper prints when the gene is translated on CanFam3.1. GDNF lies in no gene that makes a
+    protein, so there only the reference letter could be checked.
+  - The survey's fourth table lists each followed-up dog. A dog marked pending is unknown, not well: GDNF is two clear dogs and one
+    pending, SUV39H2 one pending. The proportions printed beside them (0 %) count pending dogs as if they were well.
+  - GDNF: the two clear dogs are of other breeds than the four in the first paper, and one was 11 years old. The row's text says so. Its tier
+    rests on GDNF being less active in two sick dogs and on what binds at the letter; a test in cultured cells showed no difference.
+  - SLC3A1 marks one copy as a risk too. No larger group of well dogs was tested for it, and the text says so.
+  - COL11A2 is neutral at every genotype: it is a matter of build. A change in LTA travels with it.
+  - TTC8 explains 22 of 29 sick Golden Retrievers, so no copies is not a clear result, and the text says so.
+  - None of the eight has been run on a real dog.
 
 - **Nine more illness rows, 2026-12-29**, which makes 29 rows. Tier F: SLC37A2, CUBN. Tier S: PNPLA1, NIPAL4. Tier A: VWF, SLC4A3,
   AMHR2, ENAM's P239L, TUBB1. PNPLA1, TUBB1 and the test paper on VWF are held as abstracts.

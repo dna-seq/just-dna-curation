@@ -1,0 +1,68 @@
+gene: GDNF
+group: numb_paws_lead
+trait: numb_paws
+verdict: added
+verdict_reason: >-
+  A letter near GDNF behind paws that feel no pain in four sporting breeds. Tier F: one study, in which it fitted all
+  250 sporting dogs of known state (pmid-28033318#q1) and stood in none of over 900 well dogs of 130 other breeds
+  (pmid-28033318#q2). It lies in no gene that makes a protein (pmid-28033318#q4). In nerve cells of two affected dogs
+  GDNF was 60 % less active (pmid-28033318#q6), and the letter weakens what binds there (pmid-28033318#q7); a third
+  test, in cultured cells, showed no difference (pmid-28033318#q8). The survey looked at three dogs with two copies,
+  of two other breeds: two did not have it and one is pending; the text says so. The place is printed on CanFam3.1
+  (pmid-28033318#q4).
+tier:
+  value: F
+  cites:
+  - pmid-28033318#q1
+  - pmid-28033318#q2
+  - pmid-28033318#q6
+  - pmid-28033318#q7
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-28033318#q1
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Paws without pain: no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version here, near the gene GDNF, the ordinary pair, and none of this change.
+    A dog that keeps biting its paws has another cause, which a vet should look for.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Paws without pain: one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version near the gene GDNF. Dogs with one copy were well in the study, so one
+    copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can have sick
+    puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Paws without pain: two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version near the gene GDNF. In four sporting breeds, among them French
+    Spaniels and Pointers, this pair goes with paws that feel no pain. From about four months of age, such puppies lick
+    and bite their paws and can badly injure them. A later survey looked at three dogs with this pair, of two other
+    breeds: two had not shown it, one of them at 11 years of age, and the third was not settled. In a survey of about a
+    million dogs, 18 carried two copies. Check the paws often, and see a vet about any wound.
+studies:
+- note: pmid-28033318
+  quote: q1
+  role: anchor
+  trait: numb_paws
+  population: >-
+    250 dogs of four sporting breeds: French Spaniel, German Short-haired Pointer, English Pointer and English Springer
+    Spaniel
+  study_design: case-control
+  statistical_test: >-
+    Searching the genome for what sick dogs share, then testing more dogs
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q36
+  role: other
+  trait: numb_paws
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6
