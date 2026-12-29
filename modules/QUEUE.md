@@ -6,12 +6,12 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 
 | Priority | Module | Holder | State |
 |---|---|---|---|
-| 1 | coronary | | 2.4.17 in production, 351 spots (27 Dec) |
+| 1 | coronary | | 2.4.17 in production, 351 spots (27 Dec); 2.4.19 with three next steps marked is on the test registry and waits for its page and review |
 | 2 | big_five_personality_snps | | 3.2.20 in production (27 Dec) |
 | 3 | sleep_rhythm_quirks | | 1.0.18 in production (just-dna-seq, 27 Dec) |
 | 4 | skin_looks | curator | 0.4.12 in production (just-dna-seq, 26 Dec); no wrinkles section: the paper that could have reopened it reports perceived facial age (1bee3752) |
-| 5 | eyes_ears | curator | 0.3.11 in production, 642 spots (27 Dec) |
-| 6 | gut_liver_teeth | curator | 0.3.14 in production (27 Dec) |
+| 5 | eyes_ears | curator | 0.3.11 in production, 642 spots (27 Dec); 0.3.13 with one more spot is on the test registry and waits for its page and review |
+| 6 | gut_liver_teeth | curator | 0.3.14 in production (27 Dec); 0.3.16 with two next steps marked is on the test registry and waits for its page and review |
 | 7 | bones_joints_pain | curator | 0.1.9 in production (27 Dec) |
 | 8 | heart_vessels | curator | 0.1.6 in production (just-dna-seq, 28 Dec): blood pressure and atrial fibrillation; the other traits follow |
 | 9 | brain_ageing | curator | 0.1.4 in production (26 Dec) |

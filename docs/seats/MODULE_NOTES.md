@@ -2255,7 +2255,7 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 | coronary 2.4.19 | test registry, 6ed7516b45ea | page, review, then production |
 | gut_liver_teeth 0.3.16 | test registry, 36ee3726c21e | page, review, then production |
 | dog_traits 0.1.3 | test registry, 91d6d139ed2f | the run on eight dogs, review, then the first production release |
-| eyes_ears 0.3.13 | being enriched in `.worktrees/marks`, uncommitted | close, validate, test registry, commit, page, review, production |
+| eyes_ears 0.3.13 | test registry, 1c9662fc5251 | page, review, then production |
 | cancer 2.1.5, pathogenic 2.0.5, cardio 2.1.6 | test registry | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | test registry | Anton, https://github.com/longevity-genie/desk/issues/292 |
 

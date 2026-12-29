@@ -1,5 +1,8 @@
 ## 2026-12-29
 
+- **eyes_ears 0.3.13 is on the test registry**: 643 places, with the new keratoconus spot rs76747345, the next step marked at rs11659764, and a new text at rs74315329 (MYOC).
+  Compared line by line with 0.3.11, no figure or direction of an earlier result changed. The alleles of three rows have no public record that could be read.
+<<<<<<< HEAD
 - **dog_traits 0.1.3 is on the test registry**: 55 places in 50 genes, ten of them new. One copy at SLC3A1 and two at AMHR2 are flagged `males_only`. Compared line by line with
   0.1.2, no other result of the 45 older places changed. It waits for a run on eight real dogs and the review before a first release.
 - **An export that carries positions to a newer assembly reads the genome file once**, where it read it from the first
@@ -9,6 +12,8 @@
 - **Seven tests on Coronary's rows no longer break when a real result is marked with a step for the reader.** They
   compare lines with the seed's, and the marks of 29 December add columns the seed lacks; the shared copy now leaves
   the marks out, and the tests of the marks write their own.
+=======
+>>>>>>> fab390073 (Thrombophilia 3.0.15 in production; Coronary 2.4.19 and Gut 0.3.16 on the test registry; a misleading share taken out of Cholesterol 3.0.17)
 - **coronary 2.4.19 and gut_liver_teeth 0.3.16 are on the test registry**, with their next steps marked. In coronary, rs5929743 and rs5975828 moved from letter B to C.
   Compared line by line with the public versions, nothing else changed but `also_in` tags. The alleles of eight rows (seven and one) have no public record that could be read.
 - **lipidmetabolism 3.0.17 no longer prints "about 1 in 300"**, the share of people with inherited very high cholesterol. The report showed it beside LPA, APOC3 and CETP
