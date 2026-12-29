@@ -1,5 +1,9 @@
 ## 2026-12-29
 
+- **Dog traits 0.1.1 is on the test registry**, with all 37 places in 32 genes and 25 sections. It is the module's first
+  version on any registry. The export, row, reader, indel and quote checks pass. The allele check finds no mismatch and stays
+  unknown for two coat places (CBD103 and MC1R), where the newest dog genome carries the other version. Nobody has run this
+  version on a real dog yet, and that run comes before any public release.
 - **Dog traits gains eight more results, in eight new rows and six new sections**, which makes 37 rows: a dry, crusted nose in
   Labradors (SUV39H2), an unsteady walk in Rottweilers (VPS11) and in terriers (KCNJ10), a loss of sight in Golden Retrievers (TTC8),
   high pressure in the eye in Shar-Pei (ADAMTS17), bladder stones of cystine (SLC3A1), paws that feel no pain (GDNF) and short legs in

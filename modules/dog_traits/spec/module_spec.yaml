@@ -3,9 +3,9 @@ module:
   name: dog_traits
   title: Dog traits
   report_title: Dog traits
-  description: What a dog's DNA says about its coat colour, an inherited blindness,
-    bladder stones and a sensitivity to common medicines
-  version: 0.1.0
+  description: What a dog's DNA says about thirty changes that can make it ill,
+    among them a sensitivity to common medicines, and about its coat colour
+  version: 0.1.1
 genome_build: ROS_Cfam_1.0
 species: 9615
 species_name: Canis lupus familiaris

@@ -2092,3 +2092,22 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
   compile gave the cleared content signature. The released spec is kept in `cleared_specs/cat_traits_0.1.4`.
 - **Owed at the next cat version:** the README's "What changed in 0.1.4" says 0.1.3 was a test version and not
   released. It was released. Correct that sentence.
+
+## 2026-12-29, ~12:15 — START HERE: Dog traits 0.1.1, Cancer 2.1.5 and Pathogenic 2.0.5 on the test registry
+
+| Module | Test registry digest | Waits for |
+|---|---|---|
+| dog_traits 0.1.1 | b19cc4a95719, content 698d84d6d14d | just-dna-lite/lead's run on real dogs, then the reviewer |
+| cancer 2.1.5 | 4fde1b60ac35 | just-dna-lite/lead's check (reported under 655993630), then Anton |
+| pathogenic 2.0.5 | 74b7c5c45f78 | the same |
+| cardio 2.1.6 | 4aa872cd0b0b | Anton |
+| drug_response 0.3.4 | 0c19fd1e8aa1 | Anton's choice of rule for places a file leaves out |
+
+- **Dog traits** was built from b9ba0331f in `.worktrees/dog011`, enriched and closed there, and committed from there: the
+  shared clone was not needed. The export and the five checks ran at once as a batch array (`dog011/dog011.sbatch` in the
+  runs folder's `curation-suite/`), 27 minutes, the export being the longest. Use the same script for a cat build.
+- **The reviewer will look in the real dog report** for the heading "Bladder stones in males: one copy" before the row is
+  opened, and for the paw section's title.
+- **Pathogenic's first upload ended in HTTP 504 and published nothing.** The registry still answered 404 after 15 minutes;
+  one retry succeeded. Read the registry before a retry.
+- **The rebase of this morning is finished**, and the posts on Cat traits 0.1.4 are sent (656100542).
