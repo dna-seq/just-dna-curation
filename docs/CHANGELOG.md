@@ -1,5 +1,7 @@
 ## 2026-12-29
 
+- **Sleep: three insomnia places state "per copy" on their study line** (rs55946513, rs6664467, rs9845387). Our rows count the less common version and the study counted the other one, so the export did not carry
+  the unit across. The study's figures and ours stay as they were; a trial export differs from the held 1.0.20 in these three cells only.
 - **thrombophilia 3.0.16, sleep_rhythm_quirks 1.0.20 and metabolism_kidneys 0.1.6 are on the test registry.** A headline no longer gives one copy and two copies the same figure without
   a unit. Blood clots (140 spots), kidney stones (55) and restless legs (24) give it to the version; insomnia (56) and handedness (40) say "per copy", as their studies state. Compared with
   the committed tables, no spot, number or direction changed. Two rare variants each in Thrombophilia and Metabolism have no record the alleles check could read.

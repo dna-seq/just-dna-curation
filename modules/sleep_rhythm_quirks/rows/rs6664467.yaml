@@ -83,6 +83,9 @@ studies:
   effect_allele: G
   effect_size: 1.05
   effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele, from logistic regression with an additive genetic model in
+    unrelated UK Biobank participants of white British ancestry
   study_design: gwas
   analysis_note: "The strength of the result comes from a model that allows for people being related, and the multiple of the odds from a separate model of unrelated people only, per copy of G"
   statistical_test: >-
