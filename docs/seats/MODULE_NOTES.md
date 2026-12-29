@@ -2173,3 +2173,15 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 - **Anton's two decisions are on his desk**, filed by just-dna-lite/lead: production of Pathogenic, Cancer and Cardio
   (https://github.com/longevity-genie/desk/issues/291) and the rule for Medicines
   (https://github.com/longevity-genie/desk/issues/292). Nothing of this seat waits on him in chat alone.
+
+## 2026-12-29, ~14:20 by the machine's clock — Dog traits 0.1.3 drafted, waits for the marks
+
+- **Rows:** the curator's 332227ed6 adds ten places (55 places, 50 genes, 38 sections). **README and version 0.1.3 are written in
+  `.worktrees/dog011`, uncommitted**, with the males-only marks already named in "What changed": take that line out if the
+  fallback is used. Every section has its description and its heritability line (compared with `vocab.yaml`).
+- **Order now:** the lead pushes flags per genotype (ETA ~15:30, 656197099); the curator marks SLC3A1 and AMHR2 and gives each study
+  line of PMID 24045995 its own quote; the reviewer reads the ten rows (F8 and RBP4 first). Then move the worktree to the
+  newest rows, submit `dog011.sbatch` (array of six), enrich, close, test registry, real dogs, review.
+- just-dna-lite's badge for one sex is on their main (55be06b8).
+- **F8 in a male:** by reading just-dna-lite's code, a file that writes one letter (`GT 1`) on the X chromosome matches no row. No
+  file was run. The same holds for the X places of the human modules. Asked in 656202405; the README says the result can be missed.
