@@ -2136,3 +2136,8 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
   module is on no production registry yet, so it is a first release under just-dna-seq. The page goes into the dog_traits
   topic once the reviewer has passed it, not before.
 - **The curator is writing ten more places** for the version after this one.
+- **Dog traits 0.1.2 is not to be released** although its files are verified (656186261): one copy at SLC3A1 shows a red
+  "Higher risk" badge to females too (656185882). Agreed: a flag `males_only` on the single genotype, which just-dna-lite's
+  report reads (656187383). The export writes flags per row, so the curation lead was asked for flags per genotype; then the
+  curator marks SLC3A1 T/TCACCAC and AMHR2 A/A, and the next version (0.1.3) carries it. Fallback after a day: neutral state
+  with the warning in words. The board gets the page made with the default quality rule.
