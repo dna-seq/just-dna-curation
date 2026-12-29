@@ -18,6 +18,7 @@ import re
 import urllib.error
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 import zipfile
 from dataclasses import dataclass
 from datetime import UTC, datetime
@@ -41,6 +42,13 @@ RETRYABLE_HTTP = frozenset({408, 425, 429, 500, 502, 503, 504})
 # `includeInlineImage=false` keeps the article's own figures out of the archive: without it one paper's
 # supplement came as three megabytes of gifs and jpgs with two real files among them (PMC3258128, measured)
 SUPPLEMENTARY = "{base}/{pmcid}/supplementaryFiles?includeInlineImage=false"
+# PMC's open-data store: the files of an article PMC holds as open access, one by one, under `<PMC id>.<version>/`.
+# Asked between Europe PMC's archive and the publisher (RM47): on Cho 2024 (PMC11043400) the archive broke off three
+# times where this store served each file. An article it does not hold lists no file at all, which is an answer of
+# its own and says nothing about the publisher.
+OPEN_DATA = "https://pmc-oa-opendata.s3.amazonaws.com"
+OPEN_DATA_LIST = "{store}/?list-type=2&prefix={pmcid}."  # the dot ends the id: PMC110434 is not PMC11043400
+PICTURES = (".jpg", ".jpeg", ".gif", ".png", ".tif", ".tiff")  # the article's figures, in the same folder
 # The publisher's own route, for the paywalled article Europe PMC will not serve a supplement for — the case RM40
 # was written about. The path is built from the publisher's own identifier for the article, which Crossref carries
 # as `alternative-id` (Elsevier's PII), never from anything we invent: the host keys an article's supplementary
@@ -96,8 +104,9 @@ class Fetched:
     detail: str = ""
     supplement: Supplement = Supplement.UNKNOWN
     supplement_files: tuple[str, ...] = ()  # the names inside the fetched archive, listed and never extracted
-    supplement_from: str | None = None  # which host served them: "europepmc", or "publisher" for the publisher's own
+    supplement_from: str | None = None  # who served them: "europepmc", "pmc-open-data", or "publisher" for its own host
     supplement_detail: str = ""  # why the publisher's route found none, where it was asked and found none
+    open_data_detail: str = ""  # why PMC's open-data store gave none, or not all, where it was asked
     doi: str | None = None  # the article's own identifier, so a reading that stops here is told where to go next
 
     def __bool__(self) -> bool:
@@ -205,6 +214,61 @@ def _supplement(hit: dict, key: str, cache: Path, timeout: float, base: str, wan
     return Supplement.IN_HAND, names
 
 
+def _open_data_supplement(pmcid: str | None, key: str, cache: Path, timeout: float,
+                          store: str) -> tuple[tuple[str, ...], str, bool]:
+    """The supplementary files PMC's open-data store holds for this article, into the cache: their names, what is
+    missing in words, and whether something did not arrive (retry) rather than not being there.
+
+    The folder holds the article itself (`<PMC id>.<version>.pdf` and its like) and its figures beside the
+    supplement, and both are left out; pictures are counted aloud, since one could be a supplementary figure."""
+    if not pmcid or not pmcid.startswith("PMC"):
+        return (), "PMC has no copy of the article", False
+    store = store.rstrip("/")
+    listing = _request(OPEN_DATA_LIST.format(store=store, pmcid=pmcid), timeout)
+    if listing.outcome is not None:
+        return (), f"its list did not arrive ({listing.detail})", listing.outcome is Outcome.UNREACHABLE
+    try:
+        tree = ET.fromstring(listing.body)
+    except ET.ParseError:
+        return (), "its answer is not a list of files", False
+    if not tree.tag.endswith("ListBucketResult"):
+        return (), "its answer is not a list of files", False
+    held: dict[int, list[tuple[str, int]]] = {}  # the files of each version of the article, with their sizes
+    for entry in tree.iterfind("{*}Contents"):
+        path = re.fullmatch(re.escape(pmcid) + r"\.(\d+)/([^/]+)", entry.findtext("{*}Key") or "")
+        if path:
+            held.setdefault(int(path[1]), []).append((path[2], int(entry.findtext("{*}Size") or 0)))
+    if not held:
+        return (), f"it does not hold {pmcid}", False
+    version = max(held)
+    others = [(n, size) for n, size in sorted(held[version]) if not n.startswith(f"{pmcid}.{version}.")]
+    files = [(n, size) for n, size in others if not n.lower().endswith(PICTURES)]
+    pictures = len(others) - len(files)
+    missing = [f"{pictures} picture(s) left out"] if pictures else []
+    cut = tree.findtext("{*}IsTruncated") == "true"
+    if cut:
+        missing.append("its list was cut short")
+    if not files:
+        return (), "; ".join([f"it holds {pmcid} and no supplementary file", *missing]), cut
+    names: list[str] = []
+    broken = cut
+    for name, size in files:
+        if size > SUPPLEMENT_MAX_BYTES:
+            missing.append(f"{name} is {size} bytes, past the limit")
+            continue
+        reply = _request(f"{store}/{pmcid}.{version}/{urllib.parse.quote(name)}", timeout)
+        if reply.outcome is not None or len(reply.body) != size:
+            missing.append(f"{name} did not arrive ({reply.detail or f'{len(reply.body)} of {size} bytes'})")
+            broken = True
+            continue
+        path = cache / f"{key}.suppl-{name}"
+        tmp = path.with_name(path.name + ".part")
+        tmp.write_bytes(reply.body)
+        os.replace(tmp, path)
+        names.append(name)
+    return tuple(names), "; ".join(missing), broken
+
+
 def _publisher_identifier(doi: str, timeout: float, crossref: str) -> tuple[str | None, str]:
     """The publisher's own identifier for this article, from Crossref's record of it, with why not when there is none."""
     reply = _request(f"{crossref.rstrip('/')}/{urllib.parse.quote(doi)}", timeout)
@@ -261,7 +325,8 @@ def _publisher_supplement(doi: str | None, key: str, cache: Path, timeout: float
 
 
 def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_PMC, ncbi: str = NCBI_EFETCH,
-          supplement: bool = False, crossref: str = CROSSREF, cdn: str = ELSEVIER_CDN) -> Fetched:
+          supplement: bool = False, crossref: str = CROSSREF, cdn: str = ELSEVIER_CDN,
+          open_data: str | None = None) -> Fetched:
     """Fetch one article's text into the cache; the open full text when Europe PMC has one, else PMC's own copy at
     NCBI where the article is in PMC (the sidecar's `via` says which), else the abstract.
     A full text Europe PMC does not serve (404) falls back to the abstract; a busy or failing service does not
@@ -326,7 +391,14 @@ def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_
     supp, supp_files = _supplement(hit, key, cache, timeout, base, supplement)
     supp_from = "europepmc" if supp is Supplement.IN_HAND else None
     supp_detail = ""
+    open_detail = ""
     if supplement and supp is not Supplement.IN_HAND:
+        found, open_detail, broken = _open_data_supplement(hit.get("pmcid"), key, cache, timeout, open_data or OPEN_DATA)
+        if found:  # some of the files are here; "in hand" is said only when none of them broke off
+            supp, supp_files, supp_from = Supplement.IN_HAND, found, "pmc-open-data"
+        if broken:
+            supp = Supplement.UNREACHABLE
+    if supplement and not supp_files:
         # Europe PMC would not serve one, which says nothing about the publisher: its own host is the next rung,
         # and the one this item was written for, since it is the paywalled article that lands here (RM40)
         found, supp_detail = _publisher_supplement(hit.get("doi"), key, cache, timeout, crossref, cdn)
@@ -337,7 +409,8 @@ def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_
         text, source, url, via = abstract, Source.ABSTRACT, search, "europepmc"
     if text is None or source is None:
         return Fetched(Outcome.NO_TEXT, key, title=hit.get("title"), supplement=supp, supplement_files=supp_files,
-                       doi=hit.get("doi"), supplement_from=supp_from, supplement_detail=supp_detail)
+                       doi=hit.get("doi"), supplement_from=supp_from, supplement_detail=supp_detail,
+                   open_data_detail=open_detail)
     sidecar = {"key": key, "pmid": None if preprint else pmid, "preprint": pmid if preprint else None, "pmcid": pmcid, "source": source.value, "via": via, "url": url,
                "title": hit.get("title"), "fetched": datetime.now(UTC).isoformat(timespec="seconds"),
                "sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(),
@@ -346,4 +419,5 @@ def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_
     _write(cache / f"{key}.txt", text)
     _write(cache / f"{key}.source.json", json.dumps(sidecar, indent=2) + "\n")
     return Fetched(Outcome.FETCHED, key, source, hit.get("title"), supplement=supp, supplement_files=supp_files,
-                   doi=hit.get("doi"), supplement_from=supp_from, supplement_detail=supp_detail)
+                   doi=hit.get("doi"), supplement_from=supp_from, supplement_detail=supp_detail,
+                   open_data_detail=open_detail)

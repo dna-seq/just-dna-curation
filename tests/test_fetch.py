@@ -12,6 +12,7 @@ import zipfile
 from collections.abc import Iterator
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from urllib.parse import unquote
 
 import pytest
 from typer.testing import CliRunner
@@ -28,6 +29,14 @@ JATS = ('<?xml version="1.0"?><!DOCTYPE article><article><body><sec><title>Resul
         "<table><tr><td>rs1</td><td>0.6</td></tr></table></sec></body><back><ref-list>refs</ref-list></back></article>")
 
 
+def listing(store: dict[str, bytes], prefix: str) -> bytes:
+    """The store's own answer to a list request: every key under the prefix with its size (S3's ListObjectsV2)."""
+    rows = "".join(f"<Contents><Key>{k}</Key><Size>{len(v)}</Size></Contents>"
+                   for k, v in sorted(store.items()) if k.startswith(prefix))
+    return ('<?xml version="1.0"?><ListBucketResult xmlns="http://s3.amazonaws.com/doc/2006-03-01/">'
+            f"<IsTruncated>false</IsTruncated>{rows}</ListBucketResult>").encode()
+
+
 class Service:
     """Answers by path: the search, and the full text, each a (status, body)."""
 
@@ -38,6 +47,8 @@ class Service:
         self.supplementary: tuple[int, bytes] = (404, b"")  # Europe PMC's archive of supplementary files
         self.crossref: tuple[int, bytes] = (404, b"")  # the publisher's own record of the article
         self.cdn: dict[str, bytes] = {}  # the publisher's static host, by path; anything else answers 404
+        self.store: dict[str, bytes] = {}  # PMC's open-data store, by key; its list is written from these
+        self.store_status = 200  # what its list answers
         self.requests: list[str] = []
         self.agents: set[str] = set()  # the User-Agent of each request, so a silent client is seen
 
@@ -55,6 +66,11 @@ def service(monkeypatch: pytest.MonkeyPatch) -> Iterator[tuple[Service, str]]:
             if "-mmc" in self.path:  # the publisher's static host: only the paths it was given
                 body = state.cdn.get(self.path)
                 return (200, body) if body is not None else (404, b"")
+            if self.path.startswith("/open-data/?"):
+                return state.store_status, listing(state.store, self.path.split("prefix=")[1])
+            if self.path.startswith("/open-data/"):
+                body = state.store.get(unquote(self.path.removeprefix("/open-data/")))
+                return (200, body) if body is not None else (503, b"")
             return (state.full if self.path.endswith("/fullTextXML") else
                     state.supplementary if "/supplementaryFiles" in self.path else
                     state.crossref if self.path.startswith("/crossref") else
@@ -79,7 +95,9 @@ def service(monkeypatch: pytest.MonkeyPatch) -> Iterator[tuple[Service, str]]:
     server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
     thread = threading.Thread(target=server.serve_forever, daemon=True)
     thread.start()
-    yield state, f"http://127.0.0.1:{server.server_address[1]}"
+    base = f"http://127.0.0.1:{server.server_address[1]}"
+    monkeypatch.setattr("just_dna_curation.fetch.OPEN_DATA", base + "/open-data")  # no test reaches the real store
+    yield state, base
     server.shutdown()
     server.server_close()
 
@@ -542,3 +560,85 @@ def test_a_download_that_stops_early_is_unreachable_rather_than_a_crash(monkeypa
     reply = mod._request("https://example.invalid/table.xlsx", timeout=5)
     assert reply.outcome is mod.Outcome.UNREACHABLE          # retry, never "the paper has no supplement"
     assert "IncompleteRead" in (reply.detail or "")
+
+
+# PMC's open-data store (RM47), measured on Cho 2024 (PMC11043400): the article under `<PMC id>.<version>.`, its
+# figures as jpg, and its supplementary files under the publisher's names, all in one folder.
+def folder(version: int, files: dict[str, bytes], pmcid: str = PMCID) -> dict[str, bytes]:
+    own = {f"{pmcid}.{version}.{ext}": b"the article" for ext in ("json", "pdf", "txt", "xml")}
+    return {f"{pmcid}.{version}/{name}": body for name, body in (own | files).items()}
+
+
+def in_cache(cache: Path) -> dict[str, bytes]:
+    head = f"pmid-{PMID}.suppl-"
+    return {p.name.removeprefix(head): p.read_bytes() for p in cache.glob(head + "*")}
+
+
+TABLES = {"41467_MOESM1_ESM.pdf": b"%PDF methods", "Table S4 (all).xlsx": b"PK table"}
+
+
+@pytest.mark.parametrize("answer", [(503, b""), (200, b'<?xml version="1.0"?><ns4:fullTextXMLBean/>')])
+def test_the_open_data_store_serves_what_europe_pmc_does_not(service, tmp_path: Path, answer) -> None:
+    state, base = service
+    state.search, state.full, state.supplementary = search([HIT | {"hasSuppl": "Y"}]), (200, JATS.encode()), answer
+    state.store = (folder(1, {"old.xlsx": b"first version"}) | folder(2, TABLES | {"a_Fig1_HTML.jpg": b"a figure"})
+                   | folder(1, {"other.xlsx": b"another article"}, PMCID + "0"))
+    got = run(base, tmp_path, supplement=True)
+    assert (got.supplement, got.supplement_from) == (Supplement.IN_HAND, "pmc-open-data")
+    assert in_cache(tmp_path) == TABLES, "the newest version's supplement: no article, no figure, no other article"
+    assert got.supplement_files == tuple(sorted(TABLES))
+    assert "1 picture(s) left out" in got.open_data_detail
+    assert not any(r.startswith("/crossref") for r in state.requests), "nothing is left to ask the publisher for"
+
+
+def test_a_file_the_store_breaks_off_is_a_retry_and_never_the_whole_supplement(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search, state.full = search([HIT]), (200, JATS.encode())
+    whole = folder(1, TABLES)
+    lost = f"{PMCID}.1/41467_MOESM1_ESM.pdf"
+
+    class Lossy(dict):  # listed, and answering 503 when asked for
+        def get(self, k, default=None):
+            return default if k == lost else super().get(k, default)
+
+    state.store = Lossy(whole)
+    got = run(base, tmp_path, supplement=True)
+    assert got.supplement is Supplement.UNREACHABLE
+    assert set(in_cache(tmp_path)) == set(got.supplement_files) == set(TABLES) - {"41467_MOESM1_ESM.pdf"}
+    assert "41467_MOESM1_ESM.pdf did not arrive" in got.open_data_detail
+
+
+@pytest.mark.parametrize(("store", "status", "said", "known"), [
+    ({}, 200, "does not hold", Supplement.NOT_IN_EUROPEPMC),
+    (folder(1, {}), 200, "no supplementary file", Supplement.NOT_IN_EUROPEPMC),
+    (folder(1, TABLES), 503, "did not arrive", Supplement.UNREACHABLE)])
+def test_a_store_that_gives_nothing_says_which_nothing_and_the_publisher_is_asked(
+        service, tmp_path: Path, store, status, said, known) -> None:
+    state, base = service
+    state.search = search([PAYWALLED | {"pmcid": PMCID}])
+    state.supplementary = (200, b'<?xml version="1.0"?><ns4:fullTextXMLBean/>')
+    state.store, state.store_status, state.crossref = store, status, crossref(IDENT)
+    got = run(base, tmp_path, supplement=True)
+    assert said in got.open_data_detail and got.supplement is known and got.supplement_files == ()
+    state.cdn = {cdn_path(1, ".pdf"): b"%PDF-1.4"}
+    got = run(base, tmp_path, supplement=True)
+    assert (got.supplement, got.supplement_from) == (Supplement.IN_HAND, "publisher")
+
+
+def test_the_store_is_not_asked_unless_the_supplement_was(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search, state.full, state.store = search([HIT]), (200, JATS.encode()), folder(1, TABLES)
+    run(base, tmp_path)
+    assert not any(r.startswith("/open-data") for r in state.requests)
+
+
+def test_the_command_says_where_the_stores_files_landed(service, tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    state, base = service
+    state.search, state.full, state.store = search([HIT]), (200, JATS.encode()), folder(1, TABLES)
+    monkeypatch.setenv("CURATION_CACHE", str(tmp_path))
+    monkeypatch.setattr("just_dna_curation.cli.fetch",
+                        lambda p, cache, supplement=False: run(base, cache, supplement=supplement))
+    out = CliRunner().invoke(app, ["fetch", "--supplement", str(PMID)])
+    assert out.exit_code == 0, out.stdout
+    for name in TABLES:
+        assert f"{tmp_path / f'pmid-{PMID}.suppl-{name}'}  from PMC's open-data store" in out.stdout

@@ -17,6 +17,13 @@
 - **Two cautions for dogs with one copy are worded more exactly**, on the model-reviewer's reading. P2RY12: the heading says "possible bleeding", and
   the text says that nobody knows whether this change alone made the one dog bleed. PDE6A: the thinner layer in the eye after a high dose of sildenafil was
   measured against stored tissue from untreated dogs, not before and after, and the study cannot speak about usual doses.
+- **`curate fetch --supplement` has a third source of supplementary files: PMC's open-data store.** It is asked after Europe
+  PMC's archive and before the publisher, and serves the files of an open-access article one by one. On Cho 2024 (PMID 38658550)
+  its five files are the same, byte for byte, as Europe PMC's archive holds; they came in 5 seconds, where the whole fetch through
+  the archive took 99. A file that breaks off makes the run a retry (exit 3), never "none". Pictures in the folder are left out
+  and counted, since one may be a supplementary figure. Asked for the seven notes that say a supplement was not read, it holds files
+  for three: PMID 30867560 and 31168069, which were read since by another way, and 32049305, which was not. The curator found
+  the store on 25 December.
 - **Dog traits gains eight more results, in eight new rows and four new sections**, which makes 45 rows: painful sores of the mouth (CAT),
   heavy bleeding after surgery in German Shepherds (ANO6) and Greater Swiss Mountain Dogs (P2RY12), high pressure in the eye in Beagles
   (ADAMTS10), early blindness in Pit Bull Terriers (IQCB1) and Cardigan Welsh Corgis (PDE6A), muscles that tire in Jack Russell Terriers

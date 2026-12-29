@@ -272,7 +272,9 @@ verdicts only.
   reach at exit 4, so a reading that needs one is not done). It once exited 0 for an abstract, and three agents in one
   morning read that as success. Every line also says what Europe PMC holds by way of supplementary files, and
   `--supplement` fetches a held archive into the cache beside the text, and where Europe PMC will not serve one,
-  asks the article's own publisher: Crossref gives the publisher's identifier for the article and its static host
+  asks PMC's open-data store, which holds the files of an open-access article one by one (they land as
+  `<key>.suppl-<name>`, the article's own pictures left out and counted), and after it
+  the article's own publisher: Crossref gives the publisher's identifier for the article and its static host
   is asked for the files numbered under it, which lands them as `<key>.suppl-mmc<N>.<ext>`. **`not_in_europepmc` is
   not "the article has no supplement"**: Europe PMC serves an archive only for what it calls open access, and Walsh
   2014 carries `hasSuppl: N` while its publisher serves its supplementary files to anyone who asks — four of them,
