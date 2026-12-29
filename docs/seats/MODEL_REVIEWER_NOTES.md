@@ -2,7 +2,7 @@
 
 ## 29 December · Eight additions after dog traits 0.1.1
 
-[Sent the review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656147794) for b162eccce. Recheck the one-copy P2RY12 precaution for uncertainty about another variant. PDE6A carriers stay neutral for inherited sight loss. The high-dose sildenafil comparison used archived untreated carrier tissue and cannot establish the effect of usual doses. Verify the README names all three genes behind the five early blindness results. Await revised text and the next real dog report.
+[Sent the review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656147794) for b162eccce. Recheck the one-copy P2RY12 precaution for uncertainty about another variant. PDE6A carriers stay neutral for inherited sight loss. The high-dose sildenafil comparison used archived untreated carrier tissue and cannot establish the effect of usual doses. Verified all three genes in the draft README. [Cleared the eight additions for the 0.1.2 test build](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656148471). Check the revised drug comparison and bleeding caution before production, then review the real dog report.
 
 ## 29 December · Dog traits 0.1.1 on Polygon
 
