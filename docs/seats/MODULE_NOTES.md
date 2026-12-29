@@ -2226,3 +2226,22 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 - **Owed at each module's next build:** the marks of 6f6c0b5e8 (coronary, gut_liver_teeth, thrombophilia, eyes_ears), each with its page and review.
 - **cat_traits:** at its next version, correct "0.1.3 was not released" in the README.
 - The curator reported to the lead that the dog export reads a whole genome again and again (656235217); 45 minutes is possible.
+
+## 2026-12-29, ~16:10 by the machine's clock — four modules with their next steps marked are being built
+
+- **In `.worktrees/marks` (on 00cce4429), README and version written and uncommitted; job 7061410 (array of 27) exports and checks them.** Do not move
+  that worktree while it runs. Outputs and script: the runs folder's `curation-suite/marks4/`.
+
+| Module | New version | What changes |
+|---|---|---|
+| coronary | 2.4.19 | three results marked; rs5929743 and rs5975828 from letter B to C |
+| eyes_ears | 0.3.13 | one result marked; new keratoconus spot rs76747345, 643 spots |
+| gut_liver_teeth | 0.3.16 | two results marked |
+| thrombophilia | 3.0.15 | two results marked |
+
+- **Next for each:** compare the tables with the committed ones, then enrich, close, test registry, a page from just-dna-lite/lead, the
+  model-reviewer, production. Both registries already hold their own rebuilds 2.4.18, 0.3.12 and 0.3.15, so those numbers are taken.
+- **Dog traits 0.1.3:** job 7061344 was moved to the `cluster` account on the `requeue` partition, because our own account was full. Moving a job resets
+  its time limit to the partition's 14 days: set a measured one again (now 90 minutes). It had not started at 16:10.
+- **Dog traits, the version after 0.1.3:** eight more results are on main (00cce4429, 63 places). The README lines are in the curator's 656249929, and the
+  reviewer wants the GJA9 counts and the PFKM carrier text corrected first (656250992). The running build stays as it is.
