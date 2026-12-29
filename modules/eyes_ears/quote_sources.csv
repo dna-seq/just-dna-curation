@@ -997,6 +997,8 @@ rs73222243,32528159,pmid-32528159,q21,supplement,located,pmid-32528159.supp-moes
 rs73224432,32716492,pmid-32716492,q326,supplement,located,pmid-32716492.supp-data.txt
 rs73224432,32716492,pmid-32716492,q782,supplement,located,pmid-32716492.supp-data.txt
 rs74315329,33627673,pmid-33627673,q20,supplement,located,pmid-33627673.supp-moesm4.txt
+rs74315329,33713785,pmid-33713785,q1,full_text,located,pmid-33713785.txt
+rs74315329,33713785,pmid-33713785,q2,full_text,located,pmid-33713785.txt
 rs74454622,32716492,pmid-32716492,q10,supplement,located,pmid-32716492.supp-data.txt
 rs74454622,32716492,pmid-32716492,q219,supplement,located,pmid-32716492.supp-data.txt
 rs74454622,32716492,pmid-32716492,q471,supplement,located,pmid-32716492.supp-data.txt
@@ -1020,6 +1022,7 @@ rs76210128,32716492,pmid-32716492,q238,supplement,located,pmid-32716492.supp-dat
 rs76210128,32716492,pmid-32716492,q695,supplement,located,pmid-32716492.supp-data.txt
 rs76667725,32716492,pmid-32716492,q288,supplement,located,pmid-32716492.supp-data.txt
 rs76667725,32716492,pmid-32716492,q744,supplement,located,pmid-32716492.supp-data.txt
+rs76747345,33649486,pmid-33649486,q61,supplement,located,pmid-33649486.txt
 rs77016659,32716492,pmid-32716492,q195,supplement,located,pmid-32716492.supp-data.txt
 rs77016659,32716492,pmid-32716492,q656,supplement,located,pmid-32716492.supp-data.txt
 rs77249084,36653343,pmid-36653343,q11,full_text,located,pmid-36653343.txt

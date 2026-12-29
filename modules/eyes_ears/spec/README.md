@@ -1,4 +1,4 @@
-# Eyes and ears (version 0.3.11)
+# Eyes and ears (version 0.3.13)
 
 This module reads places in your DNA linked to three eye conditions, to the thickness of the cornea (the clear front of the
 eye) and how it springs back under a puff of air, and to two ear and balance conditions: otosclerosis and vertigo.
@@ -12,7 +12,7 @@ check finds glaucoma early whatever your DNA says.
 |---|---|---|---|
 | Open-angle glaucoma | 121 | S 1, A 113, B 7 | Gharahkhani 2021 (PMID 33627673) |
 | Corneal thickness | 86 | A 36, B 50 | Choquet 2020 (PMID 32528159) |
-| Keratoconus | 34 | A 6, B 28 | Hardcastle 2021 (PMID 33649486) |
+| Keratoconus | 35 | A 6, B 29 | Hardcastle 2021 (PMID 33649486) |
 | Fuchs corneal dystrophy | 12 | S 1, A 6, B 5 | Gorman 2024 (PMID 38582945) |
 | Open-angle glaucoma in studies across several continents | 2 | B 2 | Lo Faro 2024 (PMID 38382466) |
 | Otosclerosis | 27 | B 27 | Ramo 2023 (PMID 36653343) |
@@ -129,6 +129,20 @@ section holds rows of more than one trait, its row names each.
 | Keratoconus | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for keratoconus |
 | Fuchs corneal dystrophy | 30 to 39 % (322 families picked for having it: 30 % for severe disease, 37 to 39 % for how far it has gone) | about 43 % (very uncertain: the true share could be far lower or higher; partly one gene, TCF4) | Moderate, and uncertain: the figure for common spots is higher than the one from families, and it could be far off |
 | Open-angle glaucoma in studies across several continents | 17 to 81 % (family studies, range across the studies in a systematic review; no pooled figure in its abstract) | not yet found | Uncertain: studies disagree |
+
+## What changed in 0.3.13
+
+- **One keratoconus spot is new: rs76747345.** Each copy of its G version, found on about 1.5 % of European chromosomes, went with 1.72 times the odds. Separate groups
+  of people did not clearly show it, so it is less certain. The study's main table prints the wrong chromosome band beside this spot; its text and its other
+  tables place it on chromosome 21. The module now has 643 spots.
+- **One result now has its next step marked.** For people with the version that raises the odds of Fuchs corneal dystrophy at rs11659764, the report can list the result
+  with the step beside it: mention it at the next eye check, so that the specialist looks at the cornea.
+- **The glaucoma result at rs74315329 (MYOC) now says why an eye examination is worth booking early.** Among 177 carriers in UK Biobank whose eye photographs could be
+  graded, about one in four already showed glaucoma, and about seven in ten of those had never been diagnosed (PMID 33713785). It also says
+  that close relatives may carry the change.
+- No other spot, figure or direction of a result changed.
+
+The public version 0.3.12 is 0.3.11, rebuilt by the registry with the same content.
 
 ## What changed in 0.3.11
 
