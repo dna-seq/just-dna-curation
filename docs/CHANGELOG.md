@@ -1,5 +1,10 @@
 ## 2026-12-29
 
+- **Ten places in five modules now carry a mark for a step the reader can take, with the step in words**, the first use of `actionability: actionable`. They
+  are the two lipoprotein(a) spots in lipidmetabolism, three spots in coronary (APOB and LPA), HFE and SERPINA1 with two copies in gut_liver_teeth, factor V Leiden and
+  prothrombin in thrombophilia, and the Fuchs dystrophy spot in eyes_ears. Only results whose text already named the step are marked. PNPLA3, UGT1A1, HFE H63D,
+  one copy of C282Y or of SERPINA1, and the statin row at LPA carry no mark, because their sources give a carrier of the result nothing to do that others need not.
+- **Two dog rows on early blindness quote their own half of a shared sentence** (PDE6B and IQCB1, PMID 24045995).
 - **Dog traits gains ten more results, in ten new rows and nine new sections**, which makes 55 rows: haemophilia A in German Shepherds (F8), two slow and
   fatal failings of the brain in Border Collies and Australian Cattle Dogs (CLN5, ATP13A2), deafness in Rottweilers (LOXHD1), dwarfism in Norwegian Elkhounds
   and Karelian Bear Dogs (ITGA10), soft teeth in Border Collies (FAM20C), stiff skin and joints in Beagles (ADAMTSL2), small eyes in Irish soft-coated Wheaten

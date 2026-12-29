@@ -50,6 +50,9 @@ genotypes:
 - genotype: C/T
   state: risk
   phenotype: 'Higher odds: 1 T (1.37× odds/copy)'
+  actionability: actionable
+  conclusion_concise: >-
+    Ask your doctor about a blood test for lipoprotein(a). It needs to be measured only once.
   conclusion: >-
     Well established, moderate effect (research grade): You carry one copy of the less common T version at this
     spot in the LPA gene, which makes lipoprotein(a), a cholesterol-carrying particle in the blood. An estimated
@@ -64,6 +67,9 @@ genotypes:
 - genotype: T/T
   state: risk
   phenotype: 'Higher odds: 2 T (1.37× odds/copy)'
+  actionability: actionable
+  conclusion_concise: >-
+    Ask your doctor about a blood test for lipoprotein(a). It needs to be measured only once.
   conclusion: >-
     Well established, moderate effect (research grade): You carry two copies of the less common T version at this
     spot in the LPA gene, which makes lipoprotein(a), a cholesterol-carrying particle in the blood. Fewer than 1

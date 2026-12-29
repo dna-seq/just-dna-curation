@@ -4,7 +4,7 @@ trait: early_blindness
 verdict: added
 verdict_reason: >-
   An added letter in IQCB1, also called NPHP5, behind an early loss of sight (crd2) in Pit Bull Terriers. Tier F: the
-  scan of the genome pointed there in sick dogs (pmid-24045995#q1), which carry the change (pmid-24045995#q2) and whose
+  scan of the genome pointed there in sick dogs (pmid-24045995#q1), which carry the change (pmid-24045995#q6) and whose
   light-sensing cells are abnormal from three weeks (pmid-24045995#q4), and a working copy of the gene put into the
   eyes of dogs with the change brought sight back (pmid-33781914#q1, #q2). The survey found all three dogs with two
   copies blind by one year (pmid-36848397#q48). No counts of well dogs are in the abstracts. The place is the survey's
@@ -14,15 +14,15 @@ tier:
   value: F
   cites:
   - pmid-24045995#q1
-  - pmid-24045995#q2
+  - pmid-24045995#q6
   - pmid-33781914#q1
 flags:
 - token: 'breed_limited'
   cites:
-  - pmid-24045995#q2
+  - pmid-24045995#q6
 - token: 'abstract_only'
   cites:
-  - pmid-24045995#q2
+  - pmid-24045995#q6
 - token: 'position_from_elsewhere'
   cites:
   - pmid-36848397#q44
@@ -52,7 +52,7 @@ genotypes:
     dog's eyes. No treatment is on offer yet, though a working copy of the gene brought sight back in research dogs.
 studies:
 - note: pmid-24045995
-  quote: q2
+  quote: q6
   role: anchor
   trait: early_blindness
   population: >-
