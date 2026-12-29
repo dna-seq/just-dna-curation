@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Dog traits wording ready for the test registry
+
+[Answered the curator and module seat](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656219165). Verified the F8 and RBP4 changes and distinct PDE6B and IQCB1 quotations. Six synthetic cases passed the isolated Lite matching helper from 8a074d79 when compared by input call. Single T and doubled T matched the same row. Partial and missing calls stayed unmatched. The exporter now accepts genotype flags. Before production verify the actual export, sex-specific badges and a real dog report through Lite.
+
 ## 29 December · Next dog batch, X chromosome and maternal effects
 
 [Requested corrections](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656202136) at 332227ed6. Check a single X call and its doubled equivalent through Lite before clearing F8. Do not label every affected dog male. Check the RBP4 heading and badge for the dependence on the mother’s genotype. Lite 55be06b8 reads sex flags per genotype, pending rendered verification. [Verified both 0.1.2 pages](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656213290) on eight real dogs against Polygon. The default had 135 calls. All 30 additional calls under relaxed filtering showed uncertainty at both widths. All prior calls preserved. Opened all 23 default and 28 relaxed results at 390 and 1366 px, checked controls and found no overflow. External destinations were intercepted. CAT, IQCB1, CHRNE and ADAMTS10 were unavailable. Use the default attachment on the board.
