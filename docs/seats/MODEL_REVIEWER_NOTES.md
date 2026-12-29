@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Cholesterol links pass, condition label still blocks production
+
+[Requested a narrow correction](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656272296). The rebuilt attachment differs only at both name links. Each opened the matching group first and highlighted it on fresh loads at 390 and 1366 px. Desktop preview details opened across all eleven comparison tables without overflow. External destinations were intercepted. Recheck the next attachment for the prevalence of familial hypercholesterolaemia on unrelated LPA, APOC3 and CETP rows. The new confirmation links lead straight to that figure. Finish the remaining controls on the corrected page before release.
+
 ## 29 December · Hold Cholesterol and blood fats 3.0.17 for the name links
 
 [Requested a corrected comparison](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656261847) and notified the module seat. Each name reached the correct variant but left the detail closed at 390 and 1366 px on fresh loads. Adding data-person in the browser opened the detail and focused a group on all four attempts. This was a local test only. Done when both links on the rebuilt attachment open the matching person’s group at both widths and the remaining controls pass. The second marked variant has no carrier in this cohort.
