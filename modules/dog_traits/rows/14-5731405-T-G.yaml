@@ -1,0 +1,75 @@
+gene: MKLN1
+group: paw_sores_lead
+trait: paw_sores
+verdict: added
+verdict_reason: >-
+  A splice change in MKLN1 behind lethal acrodermatitis in Bull Terriers and Miniature Bull Terriers. Tier S: all 46
+  sick dogs had two copies (pmid-29565995#q1), the 22 of the scan and 24 more, and none of 294 others did
+  (pmid-29565995#q2). The gene's message loses a piece in a sick dog's skin (pmid-29565995#q5); the protein was not
+  measured, so not tier F. One dog of mixed breed with two copies in the survey had sore paws at one year, and the
+  illness was not confirmed. The paper prints the place (pmid-29565995#q7), and it is the survey's (pmid-36848397#q78).
+tier:
+  value: S
+  cites:
+  - pmid-29565995#q1
+  - pmid-29565995#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-29565995#q3
+genotypes:
+- genotype: G/G
+  state: risk
+  phenotype: 'Sore paws (Bull Terrier): two copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in this part of the gene MKLN1. In Bull Terriers and Miniature Bull
+    Terriers, this pair goes with an illness that begins in the first weeks of life. The puppy grows slowly and has
+    sores on its paws and face, loose stools and lung infections. All 46 sick dogs in the study had this pair, and none
+    of 294 others did. Most of these puppies die before they are two years old. In a survey of about a million dogs,
+    one carried two copies. That dog had sore paws at about one year, and nobody confirmed the illness. Zinc did not
+    help in an older study. A vet can treat the infections and the pain, so ask about this result soon.
+- genotype: G/T
+  state: neutral
+  phenotype: 'Sore paws (Bull Terrier): one copy'
+  conclusion: >-
+    Your dog carries one copy of the G version in this part of the gene MKLN1. This is common in Bull Terriers: 37 of
+    166 dogs in Finland had one copy. None of the dogs with one copy in the study had the illness, so one copy is a
+    carrier. A dog with one copy passes it to about half of its puppies, and two carriers can have sick puppies.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Sore paws (Bull Terrier): no copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in this part of the gene MKLN1, the ordinary pair, and none of the
+    change found in Bull Terriers. Sore paws and slow growth have other causes too. A dog with these signs still needs
+    a vet.
+studies:
+- note: pmid-29565995
+  quote: q2
+  role: anchor
+  trait: paw_sores
+  population: >-
+    Bull Terriers and Miniature Bull Terriers: 46 sick and 294 others
+  study_design: case-control
+  statistical_test: >-
+    Finding the stretch of DNA the sick dogs share, reading a whole genome and counting copies of the change
+  curator: claude-opus-5-6
+- note: pmid-3710872
+  quote: q2
+  role: other
+  trait: paw_sores
+  population: >-
+    17 related Bull Terrier puppies with the illness, not tested for the change
+  study_design: case series
+  statistical_test: >-
+    Following the puppies until they died
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q78
+  role: other
+  trait: paw_sores
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

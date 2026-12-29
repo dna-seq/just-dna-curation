@@ -74,7 +74,7 @@ genotypes:
     and cannot tell you whether you will develop osteoarthritis in any joint: age, weight, injury and the work a
     joint has done matter more than any one spot, and hundreds of spots like this one each add a little.
 flags:
-- token: 'locus_overlap: migraine'
+- token: 'locus_overlap:migraine'
   cites:
   - pmid-35115687#q81
 studies:

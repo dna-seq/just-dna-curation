@@ -82,7 +82,7 @@ flags:
 - token: 'stricter_threshold'
   cites:
   - pmid-38689001#q5
-- token: 'locus_overlap: pulse_pressure'
+- token: 'locus_overlap:pulse_pressure'
   cites:
   - pmid-38689001#q9
 studies:

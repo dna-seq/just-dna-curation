@@ -1,0 +1,78 @@
+gene: SLC3A1
+group: cystine_stones_lead
+trait: cystine_stones
+verdict: added
+verdict_reason: >-
+  An early stop in SLC3A1 behind the cystine stones of Newfoundlands. Tier A: all 12 sick dogs had two copies and all
+  11 known carriers one (pmid-11129328#q1), in one family and two litters; no larger group of well dogs was tested. The
+  protein stops after 197 of 700 amino acids (pmid-11129328#q4), which was not measured. Both sexes lose cystine and
+  only males were blocked by stones (pmid-7493896#q1), so the text says so; a female with two copies does lose cystine,
+  so the result is not marked for males alone. One copy does no harm here (pmid-7493896#q2), unlike the change found in
+  Australian Cattle Dogs. The place is the survey's (pmid-36848397#q84) and the codon's: on NM_001003109.1, forward
+  strand, it is codon 196.
+tier:
+  value: A
+  cites:
+  - pmid-11129328#q1
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-11129328#q2
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q84
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Cystine bladder stones (Newfoundland): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in this part of the gene SLC3A1, the ordinary pair, and none of the
+    change found in Newfoundlands. Other changes and other kinds of stones exist, so a dog that strains to pass urine
+    needs a vet at once.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Cystine bladder stones (Newfoundland): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in this part of the gene SLC3A1. Newfoundlands with one copy had no
+    signs and a normal amount of cystine in the urine, so one copy is a carrier. A dog with one copy passes it to about
+    half of its puppies, and two carriers can have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Cystine bladder stones (Newfoundland): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in this part of the gene SLC3A1. The kidneys then leak a substance
+    called cystine, which can form stones in the bladder and the kidneys. In Newfoundlands, stones came as early as
+    four to six months of age. Males and females both leak cystine, but in one study only males were blocked by stones.
+    All 12 sick dogs tested had this pair. In a survey of about a million dogs, one carried two copies. Your vet can
+    test the urine and plan food, water and medicine. A dog that strains and passes no urine needs a vet at once.
+studies:
+- note: pmid-11129328
+  quote: q1
+  role: anchor
+  trait: cystine_stones
+  population: >-
+    Newfoundlands and their crosses with a Beagle: 12 sick dogs and 11 known carriers
+  study_design: family study
+  statistical_test: >-
+    Reading the gene and counting copies of the change
+  curator: claude-opus-5-6
+- note: pmid-7493896
+  quote: q1
+  role: other
+  trait: cystine_stones
+  population: >-
+    Two families of Newfoundlands with 11 sick dogs
+  study_design: family study
+  statistical_test: >-
+    Measuring cystine in the urine of sick dogs and their relatives
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q84
+  role: other
+  trait: cystine_stones
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

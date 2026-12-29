@@ -33,7 +33,7 @@ effect:
   cites:
   - pmid-37919453#q48
 flags:
-- token: 'locus_overlap: hip_fracture'
+- token: 'locus_overlap:hip_fracture'
   cites:
   - pmid-36260985#q10
 genotypes:

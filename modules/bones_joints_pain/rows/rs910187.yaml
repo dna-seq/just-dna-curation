@@ -79,7 +79,7 @@ genotypes:
     will hurt: age, injury, work, weight and mood all matter more than any one spot, and dozens of spots like this
     one each add a little.
 flags:
-- token: 'locus_overlap: migraine'
+- token: 'locus_overlap:migraine'
   cites:
   - pmid-35115687#q134
 studies:

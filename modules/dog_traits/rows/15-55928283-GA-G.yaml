@@ -1,0 +1,68 @@
+gene: FNIP2
+group: puppy_tremor_lead
+trait: puppy_tremor
+verdict: added
+verdict_reason: >-
+  One missing letter in FNIP2 behind the tremor of Weimaraner puppies. Tier A: all 14 sick dogs had two copies and 23
+  known or likely carriers had one (pmid-24272703#q1); nine of 105 unrelated dogs of the breed had one
+  (pmid-24272703#q2). One breed and no second set. The same illness is known in Chow Chows, and the paper does not say
+  that they carry this change (pmid-24272703#q5), so the row does not speak for them. The place is the survey's
+  (pmid-36848397#q80) and the codon's: on XM_005629382.3 it is codon 360, which the paper counts as 294. The row is the
+  leftmost spelling.
+tier:
+  value: A
+  cites:
+  - pmid-24272703#q1
+  - pmid-24272703#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-24272703#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q80
+genotypes:
+- genotype: G/G
+  state: risk
+  phenotype: 'Puppy tremor (Weimaraner): two copies'
+  conclusion: >-
+    Your dog carries two copies of one missing letter in the gene FNIP2. In Weimaraner puppies, this pair goes with a
+    tremor of the whole body that begins at about two weeks of age. The puppy can walk, often with a hop of the hind
+    legs, and the tremor stops when it rests or sleeps. It fades by three to four months of age, and some dogs keep a
+    fine tremor of the hind legs. All 14 sick puppies in the study had this pair. In a survey of about a million dogs,
+    one carried two copies. If your dog is older than four months and steady, the time of this tremor is over. A puppy
+    that trembles needs a vet, because other causes can be treated.
+- genotype: G/GA
+  state: neutral
+  phenotype: 'Puppy tremor (Weimaraner): one copy'
+  conclusion: >-
+    Your dog carries one copy of one missing letter in the gene FNIP2. In the study, nine of 105 Weimaraners had one
+    copy, and the puppies with the tremor had two, so one copy is a carrier. A dog with one copy passes it to about
+    half of its puppies, and two carriers can have sick puppies.
+- genotype: GA/GA
+  state: neutral
+  phenotype: 'Puppy tremor (Weimaraner): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene FNIP2, and not the missing letter found in Weimaraner puppies with
+    a tremor. A puppy can tremble for many other reasons. A dog with these signs still needs a vet.
+studies:
+- note: pmid-24272703
+  quote: q1
+  role: anchor
+  trait: puppy_tremor
+  population: >-
+    Weimaraners: 14 sick dogs, 23 known or likely carriers and 12 others
+  study_design: family study
+  statistical_test: >-
+    Finding the stretch of DNA the sick dogs share, reading its genes and counting copies of the change
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q80
+  role: other
+  trait: puppy_tremor
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

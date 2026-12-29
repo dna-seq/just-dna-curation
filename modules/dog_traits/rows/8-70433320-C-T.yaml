@@ -1,0 +1,66 @@
+gene: TECPR2
+group: nerve_fibre_decline_lead
+trait: nerve_fibre_decline
+verdict: added
+verdict_reason: >-
+  A change in TECPR2 behind neuroaxonal dystrophy in young Spanish Water Dogs. Tier A: the four sick dogs had two
+  copies, and none of 15 relatives and 282 others of the breed did (pmid-26555167#q1). One breed, four sick dogs and no
+  second set; the harm to the protein is predicted. All four were put to sleep (pmid-26555167#q3), so how the illness
+  goes on is not known (pmid-26555167#q4). The place is the survey's (pmid-36848397#q81) and the codon's: on
+  XM_547986.6, forward strand, it is codon 1337, as printed.
+tier:
+  value: A
+  cites:
+  - pmid-26555167#q1
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-26555167#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q81
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Nerve decline (Water Dog): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene TECPR2, the ordinary pair, and none of the change found in
+    Spanish Water Dogs. Changes in behaviour, balance or sight have many other causes, so they still need a vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Nerve decline (Water Dog): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene TECPR2. In the study, 12 healthy relatives of the sick dogs
+    and 21 other Spanish Water Dogs had one copy, so one copy is a carrier. A dog with one copy passes it to about half
+    of its puppies, and two carriers can have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Nerve decline (Water Dog): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene TECPR2. In Spanish Water Dogs, this pair goes with nerve
+    fibres that swell and fail in the brain and spinal cord. The first signs come between six and eleven months of age:
+    an unsteady walk, a dull or nervous mood, and loss of control of urine and stool. The evidence is four sick dogs,
+    which all had this pair, while no other dog of the breed did. All four were put to sleep between one and two years
+    of age. In a survey of about a million dogs, one carried two copies. No treatment is known from the study. Ask your
+    vet about this result, and tell them of any change in walk or behaviour.
+studies:
+- note: pmid-26555167
+  quote: q1
+  role: anchor
+  trait: nerve_fibre_decline
+  population: >-
+    Spanish Water Dogs: 4 sick, 15 relatives and 282 others
+  study_design: family study
+  statistical_test: >-
+    Finding the stretch of DNA the sick dogs share, reading a whole genome and counting copies of the change
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q81
+  role: other
+  trait: nerve_fibre_decline
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

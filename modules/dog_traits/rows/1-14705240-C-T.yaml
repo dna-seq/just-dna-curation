@@ -1,0 +1,80 @@
+gene: PIGN
+group: movement_attacks_lead
+trait: movement_attacks
+verdict: added
+verdict_reason: >-
+  A change in PIGN behind attacks of unwilled movement in Soft-Coated Wheaten Terriers. Tier F: cells with the changed
+  gene put less of a marker protein on their surface (pmid-27891564#q2), and all 25 sick dogs had two copies while none
+  of 1,185 others did (pmid-27891564#q1). The authors cannot rule out a neighbouring change (pmid-27891564#q3). In a
+  follow-up, read as an abstract, acetazolamide helped nine of 11 dogs (pmid-33593494#q3), with no group on a dummy
+  medicine named. The place is the survey's (pmid-36848397#q82) and the codon's: on XM_022415750.1, forward strand, it
+  is codon 133, as printed.
+tier:
+  value: F
+  cites:
+  - pmid-27891564#q1
+  - pmid-27891564#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-27891564#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q82
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Movement attacks (Wheaten Terrier): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene PIGN, the ordinary pair, and none of the change found in
+    Soft-Coated Wheaten Terriers. Attacks of shaking or cramps have other causes, epilepsy among them. A dog that has
+    one needs a vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Movement attacks (Wheaten Terrier): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene PIGN. None of the dogs with the attacks had only one copy,
+    so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can have
+    sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Movement attacks (Wheaten Terrier): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene PIGN. In Soft-Coated Wheaten Terriers and their crosses
+    with Poodles, this pair goes with attacks in which the legs bend, stretch and cramp without the dog's will. The
+    first attack often comes at two to three years of age. An attack lasts from minutes to hours, and the dog is normal
+    in between. All 25 dogs with the attacks had this pair, and none of 1,185 others did. In a survey of about a
+    million dogs, one carried two copies. These attacks look like epilepsy, but medicines for epilepsy often do not
+    help. In a small study, the medicine acetazolamide helped nine of 11 dogs. Film an attack and show it to your vet
+    with this result.
+studies:
+- note: pmid-27891564
+  quote: q1
+  role: anchor
+  trait: movement_attacks
+  population: >-
+    25 sick dogs, Soft-Coated Wheaten Terriers and their crosses with Poodles, and 1,185 other dogs
+  study_design: case-control
+  statistical_test: >-
+    Reading the whole genomes of two dogs, counting copies of the change and testing it in cells
+  curator: claude-opus-5-6
+- note: pmid-33593494
+  quote: q3
+  role: other
+  trait: movement_attacks
+  population: >-
+    11 dogs with two copies that were given acetazolamide
+  study_design: case series
+  statistical_test: >-
+    Comparing the attacks before and after the medicine
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q82
+  role: other
+  trait: movement_attacks
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

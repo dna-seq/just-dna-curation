@@ -2,7 +2,15 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
-## State (2026-12-29, seventh dog batch)
+## State (2026-12-29, eighth dog batch)
+
+**Dog traits: 80 rows.** The eighth batch (BBS2, MOCOS, MKLN1, RAB24, FNIP2, TECPR2, PIGN, PTPRQ, SLC3A1 Newfoundland, L2HGDH) adds seven sections; limits are in `modules/dog_traits/PROGRESS.md`.
+**First job now: the ninth batch**: CLN8 37:30883950 G>A, GUSB 6:741429 C>T, TPO 17:784624 C>T, HCRTR2 12:22620881 G>A, RHO 20:5637394 G>C, whose first papers refused `curate fetch` and the browser (RHO's may be on PMC), so
+at first from their abstracts; VWF 27:38868880 CT>C needs its first paper; RASGRP2 waits for its paper. Then ASIP and MLPH, coats, after the illnesses.
+**Two single letters printed as one exchange** are written apart by most callers: a row reads one of them, after a look that neither occurs alone.
+**A public file of 219 dogs can be read by place** with the scout's `tbi_range.py` and the index kept in the curator's `dog/d8` folder.
+
+## Seventh dog batch (2026-12-29)
 
 **Cleared by the reviewer:** the seventh batch, with the texts for LGI2 and SLC5A5 changed in 89f0d0a18. The module seat takes batches six and seven into the version after 0.1.3.
 **A figure in a headline says what it counts.** "/copy" only where the study, or the paper or manual of the program it names, says that it counts copies: SAIGE and BOLT-LMM do, REGENIE can run other
@@ -12,10 +20,8 @@ thrombophilia (140 places), kidney stones (54), restless legs (23) and two LPA p
 Not touched: lipidmetabolism's carrier rows (0.60× and 0.70×), which give two copies the figure measured in carriers.
 If the closed clot paper (pmid-36658437, desk question 284) or Table S1 of pmid-36154123 arrives, read there whether the model is additive: those 138 places could then say "per copy".
 **Cancer risk's 40 prostate places are marked `males_only`**; a new row whose result harms one sex only gets its mark when written, dogs and cats included.
-**First job now: the next dog batch.**
 **Push with `land.sh` from the curator's script folder** and post the hash it prints: I posted a link once before checking that the push had gone through.
 **Dog traits: 70 rows**; the seventh batch (MFSD8, LGI2, SBF2, SLC5A5, BEST1's second change, CNGB1, NME5) adds three sections. RASGRP2 waits for its paper.
-**Next batch**, one dog each in the survey: BBS2, CLN8, GUSB, TPO, SLC3A1 (10:46706001), MOCOS, MKLN1, RAB24, FNIP2, HCRTR2, L2HGDH, PIGN, PTPRQ, RHO, TECPR2; VWF 27:38868880 still needs its first paper.
 **`curate fetch` keeps a longer cached text** since b5af20ba6; exports are fast since 869823ce6.
 **A share of "dogs with the change that fell ill" in a study that sought out sick dogs is no forecast** (GJA9, 110 of 137); add up a table's groups before quoting its total.
 

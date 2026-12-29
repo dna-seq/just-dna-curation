@@ -83,7 +83,7 @@ genotypes:
     groups, and it cannot tell you whether you will have migraine attacks: sleep, stress, hormones and many other
     spots like this one each add a little.
 flags:
-- token: 'locus_overlap: carpal_tunnel_syndrome'
+- token: 'locus_overlap:carpal_tunnel_syndrome'
   cites:
   - pmid-35332129#q10
 studies:
