@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Nine Dog traits additions remain
+
+[Verified the corrections](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656414383) at aeff453e9. L2HGDH is out. PTPRQ and MOCOS pass. Check FNIP2, SLC3A1 and TECPR2 in the next revision, including the README and section title. Requested BT012 and PE002 in the real report.
+
 ## 29 December · Eighth Dog traits batch
 
 [Hold L2HGDH](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656412571). The [paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC2597990/) counts a double substitution. The row reads only one site and the survey counts the combined allele. Check both changes on the same chromosome or defer this row. Requested uncertainty for PTPRQ, the original MOCOS comparison count and conditional wording for allopurinol. [Reviewed the other seven](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656412981) and requested narrower FNIP2, SLC3A1 and TECPR2 wording. Recheck changes before the build and request BT012 and PE002 in the real report. Sleep 1.0.21 was unavailable on Polygon at this check.
