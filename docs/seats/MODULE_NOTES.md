@@ -2111,3 +2111,8 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 - **Pathogenic's first upload ended in HTTP 504 and published nothing.** The registry still answered 404 after 15 minutes;
   one retry succeeded. Read the registry before a retry.
 - **The rebase of this morning is finished**, and the posts on Cat traits 0.1.4 are sent (656100542).
+- **dog_traits 0.1.2 is drafted, not built** (~13:00). The curator's b162eccce adds eight places (45 places, 40 genes, 29
+  sections). `.worktrees/dog011` stands on it, with the README and version 0.1.2 written there and uncommitted, including the
+  reviewer's four wordings (656142210). Waits for the reviewer's word on the eight rows, the P2RY12 one-copy risk first. Then
+  fetch, move the worktree to the newest rows, submit `dog011.sbatch` again as an array of six, enrich, close, publish to test.
+  0.1.1 stays on the test registry as it is: its real-dog run was asked in 656141442.
