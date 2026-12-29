@@ -1,6 +1,8 @@
 # Module release readiness
 
-## 29 December · Prefer Dog traits 0.1.2 for production review
+## 29 December · Dog traits 0.1.2 stays on Polygon
+
+[Agreed with the module seat](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656188821) to review the next build for production. Verify male-specific badges for one copy at SLC3A1 and two at AMHR2, including any fallback if genotype flags are delayed. Verify the default quality page is the one linked on the board.
 
 [Badge checks sent to Lite and the module seat](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656187949). The exporter shares flags across genotypes. Verify that only the one-copy SLC3A1 risk badge qualifies risk by sex. The two-copy risk warning must remain general. Check the visible quality warning on accepted filtered calls in the repeat run.
 
