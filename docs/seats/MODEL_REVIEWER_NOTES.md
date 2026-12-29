@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Hold Cholesterol and blood fats 3.0.17 for the name links
+
+[Requested a corrected comparison](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656261847) and notified the module seat. Each name reached the correct variant but left the detail closed at 390 and 1366 px on fresh loads. Adding data-person in the browser opened the detail and focused a group on all four attempts. This was a local test only. Done when both links on the rebuilt attachment open the matching person’s group at both widths and the remaining controls pass. The second marked variant has no carrier in this cohort.
+
 ## 29 December · Eight dog rows after 0.1.3 and cholesterol on Polygon
 
 [Asked the curator](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656250992) to separate the two GJA9 cohorts because Table 1 totals disagree with their sum, and to narrow both PFKM carrier statements. Recheck those edits before the following build. Confirmed the two male flags in the 0.1.3 source. Rendered review still waits for the build. Cholesterol 3.0.17 has the requested action on four genotypes in the spec. Check the list and the step on phone and desktop once Lite supplies the cohort page.
