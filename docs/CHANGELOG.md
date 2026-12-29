@@ -1,5 +1,7 @@
 ## 2026-12-29
 
+- **Two dog results are marked as warnings for males only**, so that the report does not show every dog the same red badge: one copy at SLC3A1 (bladder
+  stones) and two copies at AMHR2 (a womb in a male). Two copies at SLC3A1 stay a warning for every dog.
 - **lipidmetabolism 3.0.17 is on the test registry.** The two lipoprotein(a) results with a step are marked `actionable`, the first build to carry
   the mark, and it replaces 3.0.15 there. Compared line by line with 3.0.15, only those four lines and the `also_in` tags of seven spots changed.
   The numbers 3.0.15 (production) and 3.0.16 (test registry) belong to the registries' own rebuilds of 27 December, without a change in content.

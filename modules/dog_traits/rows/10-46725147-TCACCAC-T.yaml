@@ -40,6 +40,8 @@ genotypes:
 - genotype: T/TCACCAC
   state: risk
   phenotype: 'Bladder stones in males: one copy'
+  flags:
+  - token: 'males_only'
   conclusion: >-
     Your dog carries one copy of six missing letters in the gene SLC3A1. The warning is for males, above all males
     that are not castrated. In two small studies of Australian Cattle Dogs, three males with one copy had had bladder

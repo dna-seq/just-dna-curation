@@ -315,6 +315,7 @@ flags:
   - position_from_elsewhere  # the position comes from a paper other than the one that did the work
   - abstract_only          # only the summary of the paper that found the change could be read
   - position_from_codon    # no paper prints the position; it was worked out from the codon the paper names, on the row's build
+  - males_only             # on one genotype: the warning is for male dogs, and the report's badge says so
 
 heritability: []
 
