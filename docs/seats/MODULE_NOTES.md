@@ -2027,3 +2027,13 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
 - **Cat traits 0.1.3** passed the reviewer's file comparison (655936822); release stays pending the new real-cat run
   and three faults in just-dna-lite's report (split records, a phone view, a "no result" line).
 - Kit v0.8.29 is out; the pin is the lead's.
+
+## 2026-12-29, ~05:05 — cat_traits 0.1.3 in production; 0.1.4 building
+
+- **cat_traits 0.1.3 is public** (`just-dna-seq`, the module's first release; digest e28f0ecda7c3, content 9e0e740bec4d,
+  read back live: 28 places, 18 genes, 16 sections). Cleared by the model-reviewer on the real-cat run (655950338).
+  A scratch strict compile gave the cleared content signature. The released spec is kept in `cleared_specs/cat_traits_0.1.3`.
+- **cat_traits 0.1.4** (ten storage-disease places, three sections; rows at c95ff584c) exports on a clean worktree
+  `.worktrees/cat014`, README written there. Then: copy tables and README into `spec/`, enrich, close, test registry,
+  ask just-dna-lite/lead for the run with CS01368 and CS08564 (one copy of the Burmese HEXB deletion) and a cat with an
+  empty GM2A reading (655956177).

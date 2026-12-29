@@ -1,5 +1,10 @@
 ## 2026-12-29
 
+- **Cat traits is public: 0.1.3 is in production**, the module's first release and the first here for another species.
+  It reads 28 places in 18 genes: inherited illnesses, a medicine result, two clotting results, blood type, long hair
+  and the Cornish Rex's curl. Before release just-dna-lite's lead ran it on public survey cats of six breeds, and the
+  model-reviewer cleared it on that run. Two cats whose files list the two long-hair changes as separate records get
+  the result for the common change alone, and its text says what is not covered.
 - **Cat traits gains the storage diseases of kittens, in ten new rows and three new sections.** In these illnesses a cat
   lacks an enzyme or a carrier protein, and what it cannot clear builds up in its cells. Five changes cause a fatal brain
   disease (GLB1, three in HEXB, GM2A), two cause Niemann-Pick disease (NPC1, NPC2), and three stunt growth and harm joints
