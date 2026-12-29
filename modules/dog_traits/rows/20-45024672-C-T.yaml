@@ -39,11 +39,11 @@ genotypes:
   state: risk
   phenotype: 'Thyroid failure from birth: two copies'
   conclusion: >-
-    Your dog carries two copies of the T version in this part of the gene SLC5A5. In one family of Shih Tzus, this pair
-    goes with a thyroid gland that cannot take up iodine from birth. The gland then makes too little hormone and
-    swells, and the dog may grow slowly. The evidence is small: one sick dog was tested, and its healthy relatives did
-    not have this pair. In a survey of about a million dogs, 3 carried two copies. Ask your vet for a thyroid blood
-    test, because the missing hormone can be given as a tablet.
+    Your dog carries two copies of the T version in this part of the gene SLC5A5. In one family of Shih Tzus, this
+    pair goes with a thyroid gland that cannot take up iodine from birth. The gland then makes too little hormone and
+    swells, and the dog may grow slowly. The evidence is small: one sick dog tested and eight healthy relatives, none
+    of which had this pair. In a survey of about a million dogs, 3 carried two copies. Ask your vet for a thyroid
+    blood test, because the missing hormone can be given as a tablet.
 studies:
 - note: pmid-29777899
   quote: q2

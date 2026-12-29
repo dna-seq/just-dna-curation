@@ -312,7 +312,7 @@ groups:
 
   puppy_seizures_lead:
     method: expert-curated
-    category: "Seizures in puppies that stop by four months of age (juvenile epilepsy)"
+    category: "Puppy seizures that usually stop by four months (juvenile epilepsy)"
     source: >-
       the papers with PMID 21829378 and 25945683, with positions and counted dogs from Donner 2023 (PMID 36848397)
   thyroid_goitre_lead:

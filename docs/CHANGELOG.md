@@ -1,11 +1,14 @@
 ## 2026-12-29
 
+- **Dog traits, two texts after the reviewer's reading:** puppy seizures (LGI2) are said to usually stop by four months, and a few dogs with two copies may never have them. The thyroid text (SLC5A5) states its
+  whole evidence: one sick dog and eight healthy relatives.
+- **Gut and Skin: 238 results say that their figure is per copy.** Diverticular disease, inguinal hernia, irritable bowel, acne and hand eczema had a figure in the headline and a text that said the
 - **eyes_ears 0.3.14 is on the test registry** and takes the place of 0.3.13, which never goes to production. Compared line by line, exactly the thirteen corrected results differ.
   At rs74315329 (MYOC) two copies no longer show a figure, and the next step is marked. The README no longer says that these results have no figure per copy.
 - **gut_liver_teeth 0.3.16 is in production** (just-dna-seq), cleared by the model-reviewer on the family page, with the digest of the test registry (36ee3726c21e).
 - **Gut and Skin: 239 results say that their figure is per copy.** Diverticular disease, inguinal hernia, irritable bowel, acne and hand eczema had a figure in the headline and a text that said the
   study does not state how two copies compare with one. The studies name their programs (SAIGE, BOLT-LMM, REGENIE), and each program's own paper or manual says that it counts copies; the notes quote it.
-  Six more results already read as per copy now say so in the headline (melanoma, red hair, atopic dermatitis).
+  Five of them were already read as per copy and now say so in the headline (melanoma, red hair, atopic dermatitis).
 - **lipidmetabolism 3.0.17 is in production** (just-dna-seq), cleared by the model-reviewer on the family page. It is byte for byte the version of the test registry (digest a37ac5038047).
   **thrombophilia 3.0.15 passed its review** after the release.
 - **`curate fetch` no longer writes an abstract over an article.** A full text that came by the browser is served by no
