@@ -3,6 +3,12 @@
 - **The lock moves to the newest patch of just-dna-format, just-dna-compiler and just-dna-enricher**, which upstream
   published on 29 December as ten small fixes with no change for a reader of a module. The pins already allowed it.
   The whole suite passed on it before the lock moved (20 parts, batch 7060458), as it had on the lock before.
+- **Dog traits gains ten inherited illnesses, in ten new rows and eight new sections**, which makes twenty rows. They are the
+  first of 87 changes for which a survey of about a million dogs found animals with two copies: a failing spinal cord in old
+  age (SOD1), three losses of sight in adult life (PRCD, ABCA4, NECAP1), patches of fluid in the retina (BEST1), a slipped
+  lens (ADAMTS17), collapse after exercise (DNM1), slow clotting (F7), the Shar-Pei's fever (MTBP) and a loss of balance in
+  adult life (ARSG). The spinal cord result says that it is a risk and not a diagnosis, because many well dogs carry two copies
+  too. The Shar-Pei result says that a change close by may be the real cause. The rows are not in any published version yet.
 - **Cat traits 0.1.4 is on the test registry**, with 38 places where the released 0.1.3 has 28. The ten new ones are
   rare illnesses of kittens in which a substance the body cannot clear builds up: a fatal brain disease (five places,
   in GLB1, HEXB and GM2A), Niemann-Pick disease (two) and an illness of stunted growth, bad joints and cloudy eyes

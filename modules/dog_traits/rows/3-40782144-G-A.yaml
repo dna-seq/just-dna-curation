@@ -1,0 +1,77 @@
+gene: ADAMTS17
+group: lens_luxation_lead
+trait: lens_luxation
+verdict: added
+verdict_reason: >-
+  The change behind primary lens luxation, ADAMTS17 c.1473+1G>A. Tier F: the RNA of sick dogs lacks exon 10
+  (pmid-20375329#q2), and the change goes with the illness in three breeds (pmid-20375329#q3); sick dogs of 14 breeds
+  more had it (pmid-22050825#q1). Only the abstracts are held, and they give no count of dogs, so the text gives none.
+  One copy carries a low risk (pmid-22050825#q2). It is not the only cause (pmid-22050825#q3). The place is the
+  survey's (pmid-36848397#q12) and the gene's: on XM_022416851.1, forward strand, exon 10 ends at 3:40782143, so the
+  intron's first letter is 3:40782144.
+tier:
+  value: F
+  cites:
+  - pmid-20375329#q2
+  - pmid-20375329#q3
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-20375329#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q12
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Slipped lens: two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene ADAMTS17. With this pair the lens of the eye can slip out
+    of place. It is painful and can blind the eye. The change was found in sick dogs of 17 breeds, many of them
+    terriers. We have read only the studies' summaries, which do not say how many dogs with this pair fall ill. In a
+    survey of about a million dogs, 230 carried two copies. Ask your vet about regular eye checks. A red, cloudy or
+    painful eye needs a vet the same day.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Slipped lens: one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene ADAMTS17. Most dogs that fall ill have two copies, but one
+    study found that one copy carries a low risk too. A red, cloudy or painful eye needs a vet the same day. A dog with
+    one copy passes it to about half of its puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Slipped lens: no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene ADAMTS17, the ordinary pair, and none of this change. Some
+    breeds have a slipped lens from another cause, so a red, cloudy or painful eye still needs a vet.
+studies:
+- note: pmid-20375329
+  quote: q3
+  role: anchor
+  trait: lens_luxation
+  population: >-
+    Dogs of three terrier-type breeds, sick and well; the summary gives no number
+  study_design: association
+  statistical_test: >-
+    Searching the genome for the place, then reading the gene and its RNA in sick dogs
+  curator: claude-opus-5-6
+- note: pmid-22050825
+  quote: q1
+  role: replication
+  trait: lens_luxation
+  population: >-
+    Dogs with a slipped lens, of 30 breeds; the summary gives no number
+  study_design: survey
+  statistical_test: >-
+    Testing sick dogs for the known change
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q12
+  role: other
+  trait: lens_luxation
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

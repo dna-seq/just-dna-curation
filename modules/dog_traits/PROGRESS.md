@@ -14,11 +14,24 @@ The curator's order of work for this module, and why that order.
   does a third in Siberian Huskies (pmid-33421162), which has no position yet. Only the titles have been seen. Tried
   2026-12-25: `curate fetch` (no text), the literature tools (no open copy), a headless browser (the publisher's
   robot check, not passed). A person with library access is asked in the dog_traits topic.
-- **The three genes above the chromosome limit** (ASIP, MLPH, SOD1) are the first rows added when the wider
-  contig set lands upstream. Nothing is drafted for them meanwhile: a row that cannot be checked is not a draft,
-  it is a guess.
+- **The rest of the survey's list.** `scout/leads/rm48-dog-candidates.tsv` names 87 changes for which the survey found a dog
+  with two copies. Thirteen have rows now. Next by the number of such dogs: PNPLA1 (scaly skin; three letters exchanged for
+  eight, so its spelling needs care), VWF (bleeding; the paper listed is about a test method, so the paper that found the change
+  is wanted first), KLKB1, CAT and AMHR2.
+- **SOD1 is written; ASIP and MLPH, the other two genes once above the chromosome limit, are not.** The installed library
+  names all 38 dog chromosomes, so nothing blocks them. They are coat colours and come after the illnesses.
+- **The README needs a heritability line for each of the eight new sections** (the module seat's; wording sent).
 
 ## Done
+
+- **Ten illness rows, 2026-12-29**, which makes twenty rows. Tier F: ABCA4, ADAMTS17, ARSG, F7. Tier S: SOD1, PRCD, BEST1.
+  Tier A: DNM1, NECAP1, MTBP. Each count of dogs was read from the survey's own table, and each place gives the change its
+  paper prints when the gene is translated on CanFam3.1. Four first papers that `curate fetch` served as abstracts were read
+  whole on PMC through the headless browser. DNM1, ADAMTS17 and F7 rest on abstracts.
+  - SOD1 is a risk and not a diagnosis: 148 of 437 dogs without the illness had two copies too.
+  - MTBP marks one copy as a risk as well, and travels in step with a duplication that may be the real cause.
+  - NECAP1 rests on one litter.
+  - None of the ten has been run on a real dog.
 
 - **Five coat rows, 2026-12-25**, which makes ten rows across six genes. Brown is three changes in TYRP1 (tier A),
   solid black is CBD103 (tier F) and red to yellow is MC1R (tier S). Each position was checked by translating the

@@ -1,0 +1,67 @@
+gene: F7
+group: slow_clotting_lead
+trait: slow_clotting
+verdict: added
+verdict_reason: >-
+  The change behind factor VII deficiency, F7 G96E (pmid-16961583#q1). Tier F: all sick research Beagles had it and at
+  most 4 % of the factor's activity (pmid-16961583#q1), and in cells nearly all of the changed protein stays inside
+  (pmid-16961583#q2). Only the abstract is held and it gives no number of dogs. In the survey's follow-up, 6 of 33 dogs
+  with two copies had shown slow clotting or bleeding and the rest were pending, and its authors call the result a mild
+  propensity that mostly stays unnoticed (pmid-36848397#q17). The place is the survey's (pmid-36848397#q14) and the
+  codon's: on NM_001048033.1, forward strand, 22:60578895 is the middle letter of codon 136, GGA; the paper's 96 counts
+  from the finished protein, 40 residues later.
+tier:
+  value: F
+  cites:
+  - pmid-16961583#q1
+  - pmid-16961583#q2
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-16961583#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q14
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Slow clotting (factor VII): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene F7. The blood then holds almost none of a clotting
+    protein, factor VII: at most 4 % of the usual activity in Beagles with this pair. Most such dogs show nothing in
+    daily life, but they can bleed longer. Tell your vet before any operation or tooth extraction, so that the clotting
+    can be tested first. In a survey of about a million dogs, 226 carried two copies.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Slow clotting (factor VII): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene F7. Clotting tests can differ with one copy. The bleeding
+    tendency takes two copies, so one copy is a carrier. A dog with one copy passes it to about half of its puppies,
+    and two carriers can have sick puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Slow clotting (factor VII): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene F7, the ordinary pair, and none of this change. Dogs can
+    bleed too long for other reasons, so unusual bleeding still needs a vet.
+studies:
+- note: pmid-16961583
+  quote: q1
+  role: anchor
+  trait: slow_clotting
+  population: >-
+    Research Beagles with the deficiency and carriers; the summary gives no number
+  study_design: family study
+  statistical_test: >-
+    Reading the gene, measuring clotting, and making the changed protein in cells
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q14
+  role: other
+  trait: slow_clotting
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

@@ -1,0 +1,88 @@
+gene: SOD1
+group: spinal_cord_lead
+trait: spinal_cord
+verdict: added
+verdict_reason: >-
+  The change behind degenerative myelopathy, SOD1 c.118G>A, glutamic acid 40 to lysine (pmid-19188595#q6). Tier S: 96
+  of 100 sick dogs of five breeds had two copies against 148 of 437 dogs of the same breeds without the diagnosis
+  (pmid-19188595#q2, #q3), and it holds in German Shepherds sampled apart in the UK, 21 of 50 old dogs with unsteady
+  hind legs against none of 50 without (pmid-26401327#q1, #q2). Not tier F: clumps of the protein were seen in sick
+  dogs' spinal cords (pmid-19188595#q5), which does not test what the change does. A risk and not a diagnosis: some old
+  dogs with two copies stay well (pmid-19188595#q4), and a second gene shifts the risk in Corgis (pmid-27185954#q1,
+  #q2). The place is the survey's (pmid-36848397#q7) and the codon's: the gene model on CanFam3.1 lacks its first 22
+  amino acids, so residue 40 is the model's 18th, GAA, and starts at 31:26540342.
+tier:
+  value: S
+  cites:
+  - pmid-19188595#q2
+  - pmid-26401327#q1
+  - pmid-26401327#q2
+flags:
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q7
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Failing spinal cord: two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene SOD1. It raises the chance of a slow loss of the hind legs
+    in old age, from a failing spinal cord. In a study of five breeds, 96 of 100 sick dogs had this pair, but so did
+    148 of 437 dogs not found to be ill. Many dogs with this pair never fall ill, so this is a risk and not a
+    diagnosis. Signs usually begin at eight years or later, with wobbly, weak hind legs. Other illnesses of the back
+    look the same and some can be treated, so a dog with such signs needs a vet.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Failing spinal cord: one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene SOD1. The illness goes with two copies: of 100 sick dogs in
+    one study, two had one copy, and their diagnosis was the least certain. A dog with one copy passes it to about half
+    of its puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Failing spinal cord: no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene SOD1, the ordinary pair, and none of the version that goes
+    with a failing spinal cord. Weak hind legs have many other causes, so they still need a vet.
+studies:
+- note: pmid-19188595
+  quote: q2
+  role: anchor
+  trait: spinal_cord
+  population: >-
+    100 dogs with the illness and 437 without the diagnosis, of five breeds: Pembroke Welsh Corgi, Boxer, Rhodesian
+    Ridgeback, German Shepherd and Chesapeake Bay Retriever
+  study_design: case-control
+  statistical_test: >-
+    Comparing how many sick and well dogs carried two copies
+  curator: claude-opus-5-6
+- note: pmid-26401327
+  quote: q1
+  role: replication
+  trait: spinal_cord
+  population: >-
+    German Shepherds over eight years old in the UK: 50 with unsteady hind legs and 50 without
+  study_design: case-control
+  statistical_test: >-
+    Counting copies of the known change in both groups
+  curator: claude-opus-5-6
+- note: pmid-27185954
+  quote: q2
+  role: other
+  trait: spinal_cord
+  population: >-
+    Pembroke Welsh Corgis with two copies, sick and well; the summary gives no number
+  study_design: association
+  statistical_test: >-
+    Searching the genome for what separates sick from well dogs with the same pair
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q7
+  role: other
+  trait: spinal_cord
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

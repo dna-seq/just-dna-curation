@@ -1,0 +1,88 @@
+gene: DNM1
+group: exercise_collapse_lead
+trait: exercise_collapse
+verdict: added
+verdict_reason: >-
+  The change behind exercise-induced collapse, DNM1 R256L (pmid-18806795#q1), found by linkage in Labrador families
+  (pmid-18806795#q3). Tier A and not S: only the abstracts are held, and none gives sick and well dogs side by side by
+  their copies. What they give: 83.6 % of Labradors with two copies had collapsed by four years, as reported to the
+  authors (pmid-21782486#q1), and 74 of 109 Labradors that collapse had two copies (pmid-23445289#q1). So two copies do
+  not always bring it (pmid-21782486#q2), and other dogs collapse for other reasons. The place is the survey's
+  (pmid-36848397#q9) and the codon's: on NM_001131049.1, reverse strand, the arginine is codon 249, which the paper
+  counts as 256, CGC with its middle letter at 9:55282762, so the gene's G>T is C>A here.
+tier:
+  value: A
+  cites:
+  - pmid-23445289#q1
+  - pmid-21782486#q1
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-18806795#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q9
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Collapse after exercise: two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene DNM1. Dogs with this pair can collapse after hard
+    exercise: the hind legs go weak and limp, the dog stays alert, and it recovers quickly. An attack can be deadly. In
+    one study, 83.6 % of Labradors with this pair had collapsed by four years of age. In a survey of about a million
+    dogs, 630 carried two copies. Stop the exercise at the first wobble, and talk to your vet about how much is safe.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Collapse after exercise: one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene DNM1. This kind of collapse takes two copies, so one copy is
+    a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can have sick puppies. A
+    dog with one copy that collapses has another reason for it and needs a vet.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Collapse after exercise: no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene DNM1, the ordinary pair, and none of this change. Of 109
+    Labradors that collapsed again and again, 35 did not have two copies of the change, so a dog that collapses still
+    needs a vet.
+studies:
+- note: pmid-18806795
+  quote: q3
+  role: anchor
+  trait: exercise_collapse
+  population: >-
+    Families of Labrador Retrievers; the summary gives no number
+  study_design: linkage
+  statistical_test: >-
+    Following markers through families, then reading the gene
+  curator: claude-opus-5-6
+- note: pmid-21782486
+  quote: q1
+  role: other
+  trait: exercise_collapse
+  population: >-
+    Labrador Retrievers with two copies; the summary gives no number
+  study_design: survey
+  statistical_test: >-
+    Asking which dogs with two copies had collapsed by four years of age
+  curator: claude-opus-5-6
+- note: pmid-23445289
+  quote: q1
+  role: other
+  trait: exercise_collapse
+  population: >-
+    109 Labrador Retrievers that collapse again and again after exercise
+  study_design: case series
+  statistical_test: >-
+    Sorting the dogs by copies and comparing their attacks
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q9
+  role: other
+  trait: exercise_collapse
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

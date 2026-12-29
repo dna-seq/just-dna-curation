@@ -1,0 +1,67 @@
+gene: ARSG
+group: adult_balance_loss_lead
+trait: adult_balance_loss
+verdict: added
+verdict_reason: >-
+  The change behind an adult brain disease of American Staffordshire Terriers, neuronal ceroid lipofuscinosis 4A, ARSG
+  c.296G>A, arginine 99 to histidine. Tier F: the changed enzyme has 18.1 % of the normal activity in cells
+  (pmid-20679209#q4), and all 138 sick dogs had two copies against 4 of 181 well ones (pmid-20679209#q1, #q2). None of
+  525 dogs of 54 other breeds had it (pmid-20679209#q3). Two copies do not always bring the illness (pmid-20679209#q2).
+  The place is the survey's (pmid-36848397#q13) and the codon's: on NM_001048098.1, forward strand, codon 99 is CGC
+  with its middle letter at 9:15071276.
+tier:
+  value: F
+  cites:
+  - pmid-20679209#q1
+  - pmid-20679209#q4
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-20679209#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q13
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Loss of balance: two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene ARSG. An enzyme then works poorly, waste builds up in the
+    brain, and the dog slowly loses its balance. All 138 sick American Staffordshire Terriers in one study had this
+    pair, and so did 4 of 181 well ones. In most, it began between three and five years of age with stumbling on turns,
+    slopes or stairs. In a survey of about a million dogs, 252 carried two copies. Show this result to your vet if your
+    dog stumbles.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Loss of balance: one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene ARSG. In one study, 91 of 181 well American Staffordshire
+    Terriers had one copy and none of the 138 sick ones did, so one copy is a carrier. A dog with one copy passes it to
+    about half of its puppies, and two carriers can have sick puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Loss of balance: no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene ARSG, the ordinary pair, and none of this change. Loss of
+    balance has many other causes and needs a vet.
+studies:
+- note: pmid-20679209
+  quote: q1
+  role: anchor
+  trait: adult_balance_loss
+  population: >-
+    138 sick and 181 well American Staffordshire Terriers in France and the USA
+  study_design: case-control
+  statistical_test: >-
+    Counting copies in sick and well dogs, and measuring the changed enzyme in cells
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q13
+  role: other
+  trait: adult_balance_loss
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

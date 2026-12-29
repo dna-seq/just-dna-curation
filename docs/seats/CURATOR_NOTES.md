@@ -2,6 +2,16 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-29, later the same day, unattended)
+
+**Dog traits: ten illness rows** in eight new sections, with 16 notes and one more reading of the survey (pmid-36848397).
+Tiers and limits: `modules/dog_traits/PROGRESS.md`. Generators: `notes_d1.py`, `rows_d1.py` in the curator scripts folder,
+`dog/`. They reuse the cat round's code. The export needs eight README lines (the module seat's).
+**Next: the rest of the 87** with two-copy dogs: PNPLA1, VWF (its first paper is not in the scout's table), KLKB1, CAT, AMHR2.
+**Cat traits:** 0.1.3 is in production; 0.1.4, on the test registry, equals my export line for line. It waits for real cats.
+**A record in the article cache is written from its own file**: a copied source record once carried another paper's checksum
+and note for a few minutes. Compute the checksum and the time from the file that was fetched.
+
 ## State (2026-12-29, unattended)
 
 **Cat traits: ten storage disease rows** in three new sections (fatal brain disease, Niemann-Pick, bones and joints), with 21
@@ -9,7 +19,6 @@ notes. Tiers and what each paper was held as: `modules/cat_traits/PROGRESS.md`. 
 heritability lines. Cat traits 0.1.3, on the test registry, holds the twelve rows of the round before.
 **Checks on the 38 rows:** rows, quotes, indels, reader and export pass; `check alleles` ends at exit 4, no mismatch, four rows
 without an Ensembl cat record. The export needs the three README lines (the module seat's). No real cat yet.
-**Next: dogs**, `scout/leads/rm48-dog-candidates.tsv`, the 84 where the large survey found a dog with two copies first.
 **A count in the scout's table is checked against the survey's own columns before a row repeats it:** the Korat HEXB
 deletion carried GM2A's count there, and the survey never tested it.
 **A publisher's page refused is not the end:** PMC held the GM1 paper that Europe PMC serves as an abstract, and it had the

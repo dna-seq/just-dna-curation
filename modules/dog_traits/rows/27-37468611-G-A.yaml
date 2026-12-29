@@ -1,0 +1,63 @@
+gene: NECAP1
+group: adult_sight_loss_lead
+trait: adult_sight_loss
+verdict: added
+verdict_reason: >-
+  A change proposed behind a loss of sight in Giant Schnauzers, NECAP1 c.544G>A, glycine 182 to arginine. Tier A: one
+  litter, whose three sick dogs were the only ones with two copies among 5,130 dogs tested (pmid-31117272#q1, #q2),
+  with one-copy parents (pmid-31117272#q3). The protein was judged by prediction programs alone. The survey later found
+  241 dogs with two copies, so the pair is not as unusual as the paper could know; three of them had records read, all
+  under two years old and not yet ill, which settles nothing. The paper prints the place on CanFam3.1
+  (pmid-31117272#q4).
+tier:
+  value: A
+  cites:
+  - pmid-31117272#q1
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-31117272#q1
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Sight loss (NECAP1): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene NECAP1. Three Giant Schnauzers of one litter had this pair
+    and began to lose their sight at about four years. The evidence is this one litter, so nobody knows yet how many
+    dogs with this pair lose their sight. In a survey of about a million dogs, 241 carried two copies. Have a vet look
+    at your dog's eyes from time to time.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Sight loss (NECAP1): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene NECAP1. In the one litter studied, both parents had one copy
+    and saw normally, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two
+    carriers can have sick puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Sight loss (NECAP1): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene NECAP1, the ordinary pair, and none of this change. Dogs
+    lose their sight for many other reasons, several of them inherited, so a dog that bumps into things still needs a
+    vet.
+studies:
+- note: pmid-31117272
+  quote: q1
+  role: anchor
+  trait: adult_sight_loss
+  population: >-
+    One litter of Giant Schnauzers, three of seven losing their sight, and 5,130 dogs tested in all
+  study_design: family study
+  statistical_test: >-
+    Reading the genomes of two sick dogs and their parents, then testing other dogs for the change
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q15
+  role: other
+  trait: adult_sight_loss
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

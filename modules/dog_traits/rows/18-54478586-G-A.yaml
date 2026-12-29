@@ -1,0 +1,74 @@
+gene: BEST1
+group: retina_blisters_lead
+trait: retina_blisters
+verdict: added
+verdict_reason: >-
+  The change behind canine multifocal retinopathy 1, BEST1 c.73C>T, arginine 25 to a stop. Tier S, on small numbers:
+  four sick Great Pyrenees had two copies, three known carriers one and two well relatives none (pmid-17460247#q1,
+  #q2), and the same change stood in sick dogs of two related breeds, whose number is not given (pmid-17460247#q3). Not
+  tier F: the short protein is read from the letters (pmid-17460247#q4), and the stains worked on neither sick nor well
+  tissue. The paper describes the eye and not how well the dogs see, and the text says so. The place is the survey's
+  (pmid-36848397#q10) and the codon's: on NM_001097545.1, reverse strand, codon 25 is CGA and starts at 18:54478586, so
+  the gene's C>T is G>A here.
+tier:
+  value: S
+  cites:
+  - pmid-17460247#q1
+  - pmid-17460247#q3
+flags:
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q10
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Blistered retina: two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene BEST1. With this pair, raised patches of fluid form at the
+    back of the eye before four months of age. Four Great Pyrenees with these patches had this pair, and so did sick
+    dogs of two related breeds. The study does not say how well such dogs see. In a survey of about a million dogs, 563
+    carried two copies. A vet can look for the patches with an eye examination.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Blistered retina: one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene BEST1. Dogs with one copy had normal eyes when examined, so
+    one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can have sick
+    puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Blistered retina: no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene BEST1, the ordinary pair, and none of this change. Other
+    changes in the same gene cause a like illness.
+studies:
+- note: pmid-17460247
+  quote: q1
+  role: anchor
+  trait: retina_blisters
+  population: >-
+    Nine Great Pyrenees: four with the illness, three known carriers and two well relatives
+  study_design: family study
+  statistical_test: >-
+    Reading the gene in sick and well dogs
+  curator: claude-opus-5-6
+- note: pmid-17460247
+  quote: q3
+  role: replication
+  trait: retina_blisters
+  population: >-
+    Dogs of two related breeds with the illness; the number is not given
+  study_design: case series
+  statistical_test: >-
+    Testing sick dogs for the same change
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q10
+  role: other
+  trait: retina_blisters
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6
