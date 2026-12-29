@@ -1,5 +1,7 @@
 ## 2026-12-29
 
+- **A result that matters in one sex is marked `males_only` or `females_only` from now on** (D51), so that the report can
+  show it red for that sex only. Dog traits has the marks; Cancer risk's 40 prostate places get theirs in its next version.
 - **dog_traits 0.1.4 is in production** (just-dna-seq) with 70 places, digest c53738897230 as on the test registry. The model-reviewer cleared it on 13 real dogs; the warning for one
   copy at GJA9 was seen on invented dogs only.
 - **eyes_ears 0.3.14, gut_liver_teeth 0.3.17 and skin_looks 0.4.14 are in production** (just-dna-seq), each cleared by the model-reviewer on its family page, with the digests of the

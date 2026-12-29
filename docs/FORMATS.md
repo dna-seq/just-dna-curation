@@ -134,7 +134,8 @@ the chromosome as its own assembly does, `E3` for a cat, on the build its `vocab
   `flags`, optional on a genotype, holds tokens of the vocabulary that are true of this genotype and not of the others,
   in the same shape as the row's `flags`. The export adds them to the row's own on that line alone. One copy at SLC3A1 is a
   warning for male dogs only (`males_only`) while two copies are one for every dog, and the report writes its badge from the
-  mark. A token the row carries already is refused here, and so are `strand_unconfirmed` and `dosage_model_poor`, which
+  mark. A result that harms one sex only always carries `males_only` or `females_only`, on the row where every genotype
+  is meant: the report shows it red for that sex and as a carrier for the other (D51). A token the row carries already is refused here, and so are `strand_unconfirmed` and `dosage_model_poor`, which
   are read on the row.
   The headline and the conclusion give the study's real value where it reports one: the effect per copy of the named
   allele (a beta with its unit, or an OR), its comparator allele, the p-value and the number of people studied. Where
