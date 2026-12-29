@@ -118,5 +118,17 @@
     "content_signature": "sha256:4c22b00fa10d8bd9f9eb57cd70efc753024d099fbde5beed8cc3c1634462202f",
     "registry_url": "https://module-registry.just-dna.life",
     "published_at": "2026-12-28T14:42:59+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/metabolism_kidneys@0.1.6",
+    "namespace": "test-just-dna-curation",
+    "name": "metabolism_kidneys",
+    "version": "0.1.6",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:647fd0b8a334d775b6ac50d21901a560ebd18ee1821d483248ce7461429c3ca3",
+    "content_signature": "sha256:54ccb44207d0ee4389b1d93fd540ec717d92fe3ce15ed103b2773b3f9fa73778",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-29T20:12:49+00:00"
   }
 ]

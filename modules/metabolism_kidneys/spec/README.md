@@ -1,4 +1,4 @@
-# Metabolism and kidneys, version 0.1.5
+# Metabolism and kidneys, version 0.1.6
 
 A module about three things: the level of urate in the blood, kidney stones, and type 2 diabetes. Urate is a waste product the body makes as it recycles old cells and digests some
 foods, and the kidneys clear most of it. When the level stays high for years, crystals can form in a joint, which is
@@ -63,6 +63,12 @@ module, tells about one person.
 | Urate in the blood: a waste product that raises the chance of gout when it stays high | 30 to 70 % (as the study's introduction gives it from an earlier source, which this module has not read itself) | about 9 % in Europeans and about 12 % in East Asians (8.74 % and 11.87 %, in the study these rows come from) | Moderate: genes matter for the level, and the common spots found so far explain a small part of that |
 | Kidney stones: hard mineral lumps that form in the kidney and hurt when they move | 46 % in women and 57 % in men (a twin study, as a later paper of the same group cites it; this module has not read the twin study itself) | about 19 % (in the study these rows come from) | Moderate: about half of the differences between people in who gets a stone come from genes, and common spots explain under half of that |
 | Type 2 diabetes: blood sugar that stays too high because the body stops responding well to insulin | 69 % among people aged 35 to 60 (as the study these rows come from gives it from an earlier family study, which this module has not read itself) | about 19 % (as a second large study gives it from an earlier source, which this module has not read itself) | High in mid-life: most of the differences between people in who gets it by then come from genes, and common spots explain under a third of that |
+
+## What changed in 0.1.6
+
+- **The kidney stone headlines at 55 spots no longer seem to give one copy and two copies the same figure.** They now give it to the version, as in
+  "Kidney stones: A version ×1.18 odds". The study does not say how two copies compare with one, in what we could read of it.
+- No spot, figure or direction of a result changed.
 
 ## What changed in 0.1.5
 
