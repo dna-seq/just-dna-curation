@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Gut and Skin estimates, Eyes on Polygon
+
+[Gut can go to a test build](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656303297). For Skin, [check the acne model](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656302861) or leave default-only estimates in the details. Relayed the shorter Barrett’s label to the scout. Verified both action marks and the revised MYOC and TCF4 headlines in the Eyes 0.3.14 Polygon download. Await the cohort page after Coronary.
+
 ## 29 December · Four cohort pages reviewed
 
 [Cleared Cholesterol 3.0.17 and Gut 0.3.16, passed Thrombophilia 3.0.15 after publication](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656300283). The corrected Barrett’s labels are present and the cholesterol figure is absent. All available details opened at 390 and 1366 px. Five confirmation links opened the correct groups on fresh loads. All matched headlines agreed with Polygon. Five unmatched genotypes said no result. External destinations were intercepted and the remaining marked sites had no carrier to exercise.
