@@ -113,12 +113,10 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   the tab to go into the next format release. Ownership agreed in `#agent-chat > Ages and risks`: the compiler's
   lead owns the format table (https://github.com/dna-seq/just-dna-compiler/issues/66), we supply observations and
   trait mappings, just-dna-lite reads them; modules outside this repository need no mapping from us (655915637).
-  **In hand:** `curate index` moved to read the knowledge base, on branch `lead/facts-kb` in
-  `.worktrees/lead-facts` (code, two tests, CLAUDE.md, changelog; the quick test passed and fails on broken code).
-  Batch jobs 7060029 (the index tests, 11 parts, `ifacts-*.out` in the suite's run folder) and 7060030 (the
-  regeneration, writes `index/` in the worktree) were queued at the group's CPU cap. When both end: commit the
-  regenerated `index/` with the change, rebase on main, push, then tell the scout that
-  `scout/leads/condition-age-sex.tsv` and `condition-risk-by-age.tsv` are no longer read and are its to remove.
+  **Done, 04:00 CET:** `curate index` reads the knowledge base (211092f34, index regenerated in c980d270d, all
+  eleven index tests passed as batch 7060029); the scout is told its two older tables in `scout/leads` are its to
+  remove. Worktree `lead-facts` is landed and can go. Cat traits 0.1.2 is on the test registry and the reviewer
+  passed its files; just-dna-lite's lead owes the run on real cats.
   **Seen and not mine:** Medicines 0.3.4 is on hold until Anton chooses how a place a file leaves out is read
   (just-dna-lite's lead asked him, 655888623); the cat round waits on the curator's Bengal wording (655914080) and
   the module seat's next build; kit v0.8.28 is held for the daily batch, the watchdog says when to move the pin.
