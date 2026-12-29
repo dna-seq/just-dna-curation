@@ -2270,6 +2270,7 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 - **Two-copy headlines with a one-copy figure** (the reviewer, 656277239): the headline gives two copies a number without "/copy" while the text says the study gives none for two.
   Eyes and ears 13 rows (rs74315329 and twelve Fuchs rows), Gut 197, Skin 24; Gut and Skin show it in production. The curator corrects the rows. The reviewer (656279526):
   Gut 0.3.16 goes on to its page review, Gut and Skin are corrected in their next patches; where the study gives no unit, the headline keeps direction and copy count, no number. The MYOC text must also say that the 177 carriers in UK Biobank had one copy.
-- **The four family pages and the dog run are being made** (656282382); each comes by direct message. Two lines of that table are with the reviewer: the clotting
-  changes in Thrombophilia and Barrett's oesophagus in Gut. The scout was asked to remove the cholesterol line.
+- **The four family pages and the dog run are being made** (656282382); each comes by direct message. The reviewer (656283695): Gut waits for a new page
+  whose figures name Barrett's oesophagus (the scout's table and the app's copy; the module does not change). Thrombophilia stays public; its next version drops
+  the dangling "carry it" and ties the carrier figures to the two changes. The scout was also asked to remove the cholesterol line.
 - **Dog traits after 0.1.3 has seven more rows** (a70d2bb0e), with the Leonberger and enzyme texts corrected. None of the corrected rows is in 0.1.3.
