@@ -2037,3 +2037,28 @@ rows named by position only, `manifest_compare.py`. The last three hold a scratc
   `.worktrees/cat014`, README written there. Then: copy tables and README into `spec/`, enrich, close, test registry,
   ask just-dna-lite/lead for the run with CS01368 and CS08564 (one copy of the Burmese HEXB deletion) and a cat with an
   empty GM2A reading (655956177).
+
+## 2026-12-29, ~06:05 — START HERE: cat_traits 0.1.4 on test; Cardio 2.1.6 asked; Medicines held
+
+| Module | Where | Digest | Waits for |
+|---|---|---|---|
+| cat_traits 0.1.3 | production (just-dna-seq) | e28f0ecda7c3 | nothing |
+| cat_traits 0.1.4 | test registry (test-just-dna-curation) | ea52a96df166, content a6cdde1f2320 | just-dna-lite/lead's run on real cats, then the reviewer's clearance |
+| cardio 2.1.5 | test registry, rehearsal | d9eafd8e8b27 | superseded: build 2.1.6 |
+| drug_response 0.3.4 | test registry | 0c19fd1e8aa1 | Anton's choice of rule for places a file leaves out |
+
+- **cat_traits 0.1.4:** rows at c95ff584c, 38 places, 117 lines, three new sections with the curator's README lines (the
+  first as corrected in 655950187). Clean worktree; rows, reader, indels, quotes exit 0; alleles exit 4 (four places
+  without an Ensembl cat record: GLB1, IDUA, PKD1, PKLR). On clearance: the release steps as for 0.1.3 (copy the
+  spec without logs and receipts to the audits folder's `cleared_specs/`, compile strict, compare the content
+  signature, publish prod under just-dna-seq, read back, receipt, changelog, QUEUE line 27, `done:` posts).
+- **Cardio 2.1.6, owed by this seat** (just-dna-lite/lead, 655977323): their builder now sets the version before the
+  enrichment, writes MONDO ids into `trait_efo_id`, and runs gene validity itself. In the audits folder's
+  `cardio_rehearsal/lite`: `git pull`, then a batch job as `build.sbatch` there with
+  `uv run pipelines v1-port clinvar --module cardio --version 2.1.6` (check its `--help` for the compile switch),
+  close if the builder did not, publish to `test-just-dna-curation` with `pack=true`, report under 655977323.
+  Cancer and Pathogenic follow the same way. Production of the three waits for Anton.
+- **How a cat build goes:** never from the shared clone, where the curator keeps uncommitted rows. A worktree at the
+  head, README and version edited there, `.venv/bin/curate` of the main clone run inside it with
+  `CURATION_ASSEMBLIES` set, export and five checks in the background (about 25 minutes), then tables, README,
+  yaml, `heritability.csv` and `quote_sources.csv` copied into the main clone, enrich, close, publish.

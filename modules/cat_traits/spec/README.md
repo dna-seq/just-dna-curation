@@ -1,10 +1,11 @@
-# Cat traits, version 0.1.3
+# Cat traits, version 0.1.4
 
-A module about one cat, for the person who lives with it. It reads 28 places in the cat's DNA, in 18 genes.
-Seventeen of them are changes that can make a cat ill: kidney cysts, a thickened heart muscle (two changes, each found in its
+A module about one cat, for the person who lives with it. It reads 38 places in the cat's DNA, in 26 genes.
+Twenty-seven of them are changes that can make a cat ill: kidney cysts, a thickened heart muscle (two changes, each found in its
 own breed), poisoning by some parasite medicines, slow clotting of the blood, bladder stones made of cystine (four
 changes), an anaemia in which red blood cells break down early, a slow loss of sight, blindness early in life (two changes),
-three illnesses of the muscles, and the joint disease that comes with folded ears. Four set the blood type, which a vet needs
+three illnesses of the muscles, the joint disease that comes with folded ears, and ten changes behind rare illnesses of
+kittens in which a substance the body cannot clear builds up in its cells. Four set the blood type, which a vet needs
 before a transfusion. Two explain a clotting test that comes out long in a cat that does not bleed. Five are about the coat: one gives the Cornish Rex
 its curl, and four give long hair. The coat results are here because anyone can check them against the cat.
 
@@ -66,6 +67,19 @@ Curated in just-dna-curation from `modules/cat_traits/`: what the module reports
 - **Folded ears and joint disease: the change that folds a Scottish Fold's ears also harms its cartilage and bone:** a change
   in the gene TRPV4. This is the one illness here where one copy is enough. With two copies the joints get worse until the cat
   cannot walk. With one copy it varies: in one study 1 of 12 such cats showed signs. Pain can be treated.
+- **Fatal brain disease of young cats: a fat the body cannot clear builds up in the nerve cells (gangliosidosis):** five
+  changes, one in the gene GLB1, three in HEXB and one in GM2A. A cat needs two copies of one of them to be ill. The
+  strongest evidence is for GLB1: all 61 cats with two copies in one study fell ill, with a tremor from about three and a
+  half months, and blindness and fits by nine to ten months. The HEXB changes were found in Korats, in European Burmese and
+  in cats of no breed in Japan. For the GM2A change we have read only the study's summary, which does not say how many
+  cats were tested, so its result is marked neutral: that means uncertain, not harmless. The illness is fatal.
+- **Niemann-Pick disease of kittens: cholesterol gets stuck inside cells and harms the brain and liver:** two changes, in
+  the genes NPC1 and NPC2. A cat needs two copies to be ill. All 16 cats with two copies of the NPC1 change in one study
+  fell ill, with a tremor and an unsteady walk from six to seven weeks of age. The NPC2 change is known from one litter.
+- **Stunted growth, bad joints and cloudy eyes: long sugars the body cannot break down build up in its tissues
+  (mucopolysaccharidosis):** three changes, in the genes ARSB, GUSB and IDUA. A cat needs two copies to be ill. Such cats
+  stay small, with a broad face, cloudy eyes and diseased joints or misshapen bones. A vet can check the joints and eyes
+  and treat pain.
 - **Blood type: A, B or the rare AB; blood of the wrong type can make a cat very ill, and some pairs of parents can lose
   kittens:** four changes in the gene CMAH. Three go with type B and one with type AB. A blood type is no illness. It matters
   because a type B cat has strong antibodies against type A blood, so the wrong blood in a transfusion can make it very ill,
@@ -108,18 +122,28 @@ divide up.
 | Folded ears and joint disease: the change that folds a Scottish Fold's ears also harms its cartilage and bone | not applicable | not applicable | One change does both, and one copy is enough; how ill a cat with one copy becomes varies |
 | A long clotting test without bleeding: too little clotting factor XII, which matters only for reading a blood test | not applicable | not applicable | Two changes in one gene lower this clotting factor; neither is known to harm a cat |
 | Blood type: A, B or the rare AB; blood of the wrong type can make a cat very ill, and some pairs of parents can lose kittens | not applicable | not applicable | A few changes in one gene set the type; a few cats have type B or AB for reasons not yet found |
+| Fatal brain disease of young cats: a fat the body cannot clear builds up in the nerve cells (gangliosidosis) | not applicable | not applicable | The changes in GLB1 and HEXB cause the illness when a cat carries one twice; the evidence for the one in GM2A is limited, and other changes cause it too |
+| Niemann-Pick disease of kittens: cholesterol gets stuck inside cells and harms the brain and liver | not applicable | not applicable | Each of the two changes causes the illness when a cat carries it twice; other changes cause it too |
+| Stunted growth, bad joints and cloudy eyes: long sugars the body cannot break down build up in its tissues (mucopolysaccharidosis) | not applicable | not applicable | Each of the three changes causes the illness when a cat carries it twice; other changes cause it too |
 
 ## What this module cannot tell you
 
 - **Nothing about how common a version is.** No reference collection for cats supports a word such as "rare". Where a count
   is given, it is a count of the cats in one named study.
-- **Nothing about the changes left out.** This is an early version with 28 places. Many more inherited illnesses, and most
+- **Nothing about the changes left out.** This is an early version with 38 places. Many more inherited illnesses, and most
   of what decides a cat's colour, pattern and coat length, are known and not yet in it. Their absence says nothing about
   your cat.
 - **A place missing from a cat's file is not a result.** Many files list only the places where the cat differs from the
   reference cat, and a place that was never tested looks the same as one that reads as ordinary.
 - **A cat of another breed.** Each change was studied in the breeds its result names. For a cat of another breed, or of no
   breed, the change means the same thing in the body, but how often it leads to illness there has not been measured.
+
+## What changed in 0.1.4
+
+- **Ten more places, in three new sections:** a fatal brain disease of young cats (five places), Niemann-Pick disease of
+  kittens (two) and an illness of stunted growth, bad joints and cloudy eyes (three). A cat needs two copies of a change to
+  be ill with any of them.
+- No earlier result changed. Version 0.1.3 was a test version and was not released.
 
 ## What changed in 0.1.3
 
@@ -156,7 +180,7 @@ The first version: seven places in the DNA, in six sections. It was a test versi
   (PMID 17521870), Godiksen 2011 (PMID 21306647) and Borgeat 2014 (PMID 24906243) for MYBPC3; Mealey 2015 (PMID 25660379),
   Mealey 2021 (PMID 34125616) and Mealey 2024 (PMID 38366723) for ABCB1; PMID 35627175 for F11; Mizukami 2016 (PMID 27404572)
   and Mizukami 2015 (PMID 25417848) for SLC7A9 and SLC3A1; Gandolfi 2013 (PMID 23826204) for LPAR6; Kehler 2007 (PMID 17767004) and Drögemüller 2007 (PMID 17433015)
-  for FGF5; Grahn 2012 (PMID 23110753), Barrs 2009 (PMID 19178476) and Kohn 2008 (PMID 18077199) for PKLR; Menotti-Raymond 2007 (PMID 17507457) and Menotti-Raymond 2010 (PMID 19747862) for CEP290; Lyons 2016 (PMID 27030474) for AIPL1; Cogné 2020 (PMID 32386558) and Ofri 2015 (PMID 26258614) for KIF3B; Abitbol 2015 (PMID 26327126) for COLQ; Gandolfi 2012 (PMID 23285264) for WNK4; Gandolfi 2014 (PMID 25356766) for CLCN1; Gandolfi 2016 (PMID 27063440), Rorden 2021 (PMID 34406467) and Sartore 2023 (PMID 38055304) for TRPV4; Kehl 2018 (PMID 30235335), Gandolfi 2016 (PMID 27171395), Omi 2016 (PMID 27755584) and Kehl 2019 (PMID 30854707) for CMAH; Bender 2015 (PMID 24793828), Maruyama 2017 (PMID 28392508) and Maruyama 2019 (PMID 31022435) for F12. Positions: Anderson 2022 (PMID 35709088).
+  for FGF5; Grahn 2012 (PMID 23110753), Barrs 2009 (PMID 19178476) and Kohn 2008 (PMID 18077199) for PKLR; Menotti-Raymond 2007 (PMID 17507457) and Menotti-Raymond 2010 (PMID 19747862) for CEP290; Lyons 2016 (PMID 27030474) for AIPL1; Cogné 2020 (PMID 32386558) and Ofri 2015 (PMID 26258614) for KIF3B; Abitbol 2015 (PMID 26327126) for COLQ; Gandolfi 2012 (PMID 23285264) for WNK4; Gandolfi 2014 (PMID 25356766) for CLCN1; Gandolfi 2016 (PMID 27063440), Rorden 2021 (PMID 34406467) and Sartore 2023 (PMID 38055304) for TRPV4; Kehl 2018 (PMID 30235335), Gandolfi 2016 (PMID 27171395), Omi 2016 (PMID 27755584) and Kehl 2019 (PMID 30854707) for CMAH; Bender 2015 (PMID 24793828), Maruyama 2017 (PMID 28392508) and Maruyama 2019 (PMID 31022435) for F12; the papers with PMID 18353697, 19231264, 8178934, 16872651, 18772556 and 16200419 for GLB1, HEXB and GM2A; the papers with PMID 12809639, 18614965 and 25396745 for NPC1 and NPC2; the papers with PMID 8910299, 12892300, 10366443 and 10356309 for ARSB, GUSB and IDUA. Positions: Anderson 2022 (PMID 35709088).
 - **Positions.** The rows stand on Felis_catus_9.0, the assembly their papers use. For the published tables each position is
   recomputed on the newest assembly, F.catus_Fca126_mat1.0, and its letters are checked there.
 - **No score and no weight.** None exists for cats that this module could rest on.

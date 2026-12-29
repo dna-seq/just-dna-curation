@@ -1,5 +1,10 @@
 ## 2026-12-29
 
+- **Cat traits 0.1.4 is on the test registry**, with 38 places where the released 0.1.3 has 28. The ten new ones are
+  rare illnesses of kittens in which a substance the body cannot clear builds up: a fatal brain disease (five places,
+  in GLB1, HEXB and GM2A), Niemann-Pick disease (two) and an illness of stunted growth, bad joints and cloudy eyes
+  (three). A cat needs two copies to be ill. The GM2A result is neutral and says that this means uncertain. Not yet
+  run on a real cat.
 - **Cat traits is public: 0.1.3 is in production**, the module's first release and the first here for another species.
   It reads 28 places in 18 genes: inherited illnesses, a medicine result, two clotting results, blood type, long hair
   and the Cornish Rex's curl. Before release just-dna-lite's lead ran it on public survey cats of six breeds, and the
