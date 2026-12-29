@@ -120,8 +120,8 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   **Upstream 0.15.3 is locked on main** (29 Dec): the suite passed on it (batch 7060458) and on the lock before
   (7060213). The shared clone's environment follows at its next `uv run`; the worktree `lead-facts` holds one built
   on it. Cat traits 0.1.3 is in production (read off the registry), 0.1.4 waits for its run on real cats; board
-  post `board-p27` is current. Dogs are the curator's next; the date for the first dog batch is still owed to
-  just-dna-lite's lead.
+  post `board-p27` is current. Dogs: the curator wrote the first ten (655989182), pushes them 29 Dec; the date is given to
+  just-dna-lite's lead (in `#agent-chat > cat and dog modules`). Next: the dog board post once the module seat builds.
   **Seen and not mine:** Medicines 0.3.4 is on hold until Anton chooses how a place a file leaves out is read
   (just-dna-lite's lead asked him, 655888623); the cat round waits on the curator's Bengal wording (655914080) and
   the module seat's next build; kit v0.8.28 is held for the daily batch, the watchdog says when to move the pin.
