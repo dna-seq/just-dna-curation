@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Skin cohort cleared
+
+[Cleared Skin 0.4.14](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656326371). All 426 rows opened at phone and desktop widths without horizontal overflow. All 2,869 matched headlines agreed with Polygon. Every expanded acne row showing an odds figure explained that the difference between one copy and two is unknown. The MITF family-history text was available only in the module. External destinations were intercepted. Check “Higher acne odds” at the next wording pass.
+
 ## 29 December · Two cohort pages cleared
 
 [Effects on eyes and ears](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656323523) 0.3.14 and [Gut](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656323558) 0.3.17 passed. All 640 and 592 rows respectively opened at phone and desktop widths. Matched headlines agreed with Polygon and the four unmatched entries explicitly gave no result. Both eye-check links focused the correct group. MYOC had no actionable example. External destinations were intercepted. The longer Barrett’s line excludes cancer but repeats the diagnosis. Asked Lite to pick up the shorter sentence and remove a stray parenthesis. Verified the production digest of Dog traits 0.1.3. The last board source checked still linked 0.1.2, awaiting the lead’s refresh.
