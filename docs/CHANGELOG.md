@@ -1,5 +1,9 @@
 ## 2026-12-29
 
+- **Clots, kidney stones and restless legs: 437 results give their figure to the version** ("Blood clots: G version ×1.11 odds"), no longer the same figure to one and to two copies. The articles, and the
+  supplements we could read, do not settle what the figure counts; each note says what was read and what is still unknown. Two places near LPA in Fats and heart are among them.
+  **Left-handedness says "per copy"** (40 places): the article states an additive model, and our texts had wrongly said that it does not. Restless legs at rs113851554 gains the same word. No number and no direction changed.
+- **Cancer risk: the 40 prostate places carry `males_only`**, so that the report can show them for men and tell women that they can pass them on. They wait for the module's next version.
 - **A result that matters in one sex is marked `males_only` or `females_only` from now on** (D51), so that the report can
   show it red for that sex only. Dog traits has the marks; Cancer risk's 40 prostate places get theirs in its next version.
 - **dog_traits 0.1.4 is in production** (just-dna-seq) with 70 places, digest c53738897230 as on the test registry. The model-reviewer cleared it on 13 real dogs; the warning for one

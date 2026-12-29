@@ -31,7 +31,7 @@ genotypes:
     hormones matter far more, and this result says nothing useful about you on its own.
 - genotype: C/T
   state: neutral
-  phenotype: 'Blood clots: 1 C, 1.05× odds'
+  phenotype: 'Blood clots: C version ×1.05 odds'
   conclusion: >-
     This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that
     one copy. At this spot near the MIR1587 gene you carry one copy of the C version and one of the T version. In
@@ -44,7 +44,7 @@ genotypes:
     its own.
 - genotype: C/C
   state: neutral
-  phenotype: "Blood clots: C/C, 1.05× odds"
+  phenotype: "Blood clots: C version ×1.05 odds"
   conclusion: >-
     At this spot near the MIR1587 gene your file shows C and C. This spot is on the X chromosome: with two X
     chromosomes that is two copies of C; with one X, as most men have, it is one copy. In a large genetic study of

@@ -21,6 +21,7 @@ tier:
   - pmid-37945903#q121
   - pmid-37945903#q122
 flags:
+- token: males_only
 - token: study_estimate_only
 effect:
   effect_allele: A

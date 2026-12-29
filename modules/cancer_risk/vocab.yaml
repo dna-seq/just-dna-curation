@@ -64,6 +64,7 @@ flags:
   - single_study
   - strand_unconfirmed
   - study_estimate_only   # the report shows the study's odds per copy once per place, and no bar, colour or ranking per person (the reviewer, the prostate pilot)
+  - males_only            # the result concerns the prostate: the report shows it for men, and tells women that they can pass it on (Anton, 2026-12-29)
 
 heritability:
   - trait: "Prostate cancer"

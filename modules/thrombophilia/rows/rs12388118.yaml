@@ -30,7 +30,7 @@ genotypes:
     nothing useful about you on its own.
 - genotype: C/T
   state: neutral
-  phenotype: 'Blood clots: 1 T, 1.05× odds'
+  phenotype: 'Blood clots: T version ×1.05 odds'
   conclusion: >-
     This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that
     one copy. At this spot near the ARHGAP6 gene you carry one copy of the T version and one of the C version. In
@@ -42,7 +42,7 @@ genotypes:
     and this result says nothing useful about you on its own.
 - genotype: T/T
   state: neutral
-  phenotype: "Blood clots: T/T, 1.05× odds"
+  phenotype: "Blood clots: T version ×1.05 odds"
   conclusion: >-
     At this spot near the ARHGAP6 gene your file shows T and T. This spot is on the X chromosome: with two X
     chromosomes that is two copies of T; with one X, as most men have, it is one copy. In a large genetic study of

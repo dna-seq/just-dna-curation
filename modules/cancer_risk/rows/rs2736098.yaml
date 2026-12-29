@@ -20,6 +20,7 @@ tier:
   - pmid-37945903#q40
   - pmid-37945903#q41
 flags:
+- token: males_only
 - token: study_estimate_only
 effect:
   effect_allele: T

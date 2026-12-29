@@ -33,7 +33,7 @@ genotypes:
     useful about you on its own.
 - genotype: A/G
   state: neutral
-  phenotype: 'Blood clots: 1 A, 1.07× odds'
+  phenotype: 'Blood clots: A version ×1.07 odds'
   conclusion: >-
     This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that
     one copy. At this spot near the F9 gene you carry one copy of the A version and one of the G version. In a
@@ -45,7 +45,7 @@ genotypes:
     this result says nothing useful about you on its own.
 - genotype: A/A
   state: neutral
-  phenotype: "Blood clots: A/A, 1.07× odds"
+  phenotype: "Blood clots: A version ×1.07 odds"
   conclusion: >-
     At this spot near the F9 gene your file shows A and A. This spot is on the X chromosome: with two X
     chromosomes that is two copies of A; with one X, as most men have, it is one copy. In a large genetic study of

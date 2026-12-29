@@ -39,7 +39,7 @@ genotypes:
     whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
 - genotype: A/T
   state: neutral
-  phenotype: 'Restless legs: 1 T (1.09× odds)'
+  phenotype: 'Restless legs: T version ×1.09 odds'
   conclusion: >-
     At this spot near the SLC40A1 gene your genome file shows A/T. The two versions here are mirror letters on
     the two strands of DNA, so files can show either letter for the same version. You have one of each, so you

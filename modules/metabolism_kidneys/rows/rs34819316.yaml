@@ -60,7 +60,7 @@ genotypes:
     and obesity. This is not a diagnosis.
 - genotype: A/G
   state: neutral
-  phenotype: 'Kidney stones: carries A (0.54× odds)'
+  phenotype: 'Kidney stones: A version ×0.54 odds'
   conclusion: >-
     At this spot, in or beside the gene SLC12A1, you carry one copy of A and one of G. Kidney stones are hard
     lumps of minerals, mostly calcium salts, that form in the kidney; one that lodges in the tube to the bladder

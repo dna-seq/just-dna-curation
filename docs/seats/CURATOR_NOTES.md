@@ -7,13 +7,12 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 **Cleared by the reviewer:** the seventh batch, with the texts for LGI2 and SLC5A5 changed in 89f0d0a18. The module seat takes batches six and seven into the version after 0.1.3.
 **A figure in a headline says what it counts.** "/copy" only where the study, or the paper or manual of the program it names, says that it counts copies: SAIGE and BOLT-LMM do, REGENIE can run other
 models, so its default alone is not enough. Where it stays unknown the figure goes to the version ("More acne: A version ×1.07 odds"), because Anton wants a value in every headline and the check asks
-for one. Done for Eyes and ears (ba7ecc10e), Gut (4b89c3fb2) and Skin (4ab9b7edd). **First job, before the next dog batch: the same fault in other modules**
-(swept 2026-12-29). A headline gives one figure to one and to two copies, and the study's unit is unknown:
-  - thrombophilia, 140 rows: pmid-36658437 (90; closed paper, desk question 284 open), pmid-36154123 (48), pmid-40554366 (2). Rows of deficiency carriers and rs6025/rs1799963 are measured per group and right.
-  - sleep_rhythm_quirks, 64 rows: left-handedness pmid-32989287 (40), restless legs pmid-33239738 (24), and rs113851554, which is per copy already and lacks only the word.
-  - metabolism_kidneys, about 54 rows of kidney stones (pmid-37980427, pmid-40216741): "carries A (1.18× odds)" reads as measured in carriers.
-  - lipidmetabolism, look only: rs10455872 and one more (pmid-20032323, "carrier or copy, not stated"); the carrier rows give two copies the carriers' figure.
-  Read what each study or its program counts, then "/copy", or else the figure goes to the version. `per_copy_2026_12_29.py` in the curator's script folder is the pattern.
+for one. Done for Eyes and ears (ba7ecc10e), Gut (4b89c3fb2) and Skin (4ab9b7edd). The same fault is now corrected in
+thrombophilia (140 places), kidney stones (54), restless legs (23) and two LPA places, all to the version; left-handedness (40) is per copy by its own article (`version_figures_2026_12_29.py`).
+Not touched: lipidmetabolism's carrier rows (0.60× and 0.70×), which give two copies the figure measured in carriers.
+If the closed clot paper (pmid-36658437, desk question 284) or Table S1 of pmid-36154123 arrives, read there whether the model is additive: those 138 places could then say "per copy".
+**Cancer risk's 40 prostate places are marked `males_only`**; a new row whose result harms one sex only gets its mark when written, dogs and cats included.
+**First job now: the next dog batch.**
 **Push with `land.sh` from the curator's script folder** and post the hash it prints: I posted a link once before checking that the push had gone through.
 **Dog traits: 70 rows**; the seventh batch (MFSD8, LGI2, SBF2, SLC5A5, BEST1's second change, CNGB1, NME5) adds three sections. RASGRP2 waits for its paper.
 **Next batch**, one dog each in the survey: BBS2, CLN8, GUSB, TPO, SLC3A1 (10:46706001), MOCOS, MKLN1, RAB24, FNIP2, HCRTR2, L2HGDH, PIGN, PTPRQ, RHO, TECPR2; VWF 27:38868880 still needs its first paper.

@@ -30,7 +30,7 @@ genotypes:
     Your lipoprotein(a) can still be high for other reasons, and one blood test in a lifetime shows it.
 - genotype: C/T
   state: risk
-  phenotype: 'Heart disease: 1 C (1.92× odds)'
+  phenotype: 'Heart disease: C version ×1.92 odds'
   actionability: actionable
   conclusion_concise: >-
     Have lipoprotein(a) measured once with a blood test and show the number to a doctor. If it is raised,
@@ -46,7 +46,7 @@ genotypes:
     worth testing too, by the US National Lipid Association. This is not a diagnosis.
 - genotype: C/C
   state: risk
-  phenotype: 'Heart disease: 2 C (1.92× odds)'
+  phenotype: 'Heart disease: C version ×1.92 odds'
   actionability: actionable
   conclusion_concise: >-
     Have lipoprotein(a) measured once with a blood test and show the number to a doctor. If it is raised,
