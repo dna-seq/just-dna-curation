@@ -568,6 +568,8 @@ def fetch_cmd(
     for r in results:
         typer.echo(f"{r.outcome.value:12} {r.key}  {r.source.value if r.source else ''}  "
                    f"supplement:{r.supplement.value}  {r.title or r.detail}".rstrip())
+        if r.kept:
+            typer.echo(f"             only the abstract could be fetched; {r.kept}")
         for name in r.supplement_files:
             # which supplementary table a file holds is what the file says, never what the route says: the
             # publisher's host names its files by number, and the number is not a title (RM40)

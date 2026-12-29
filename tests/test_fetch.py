@@ -175,6 +175,44 @@ def test_an_unreachable_service_keeps_the_cached_text(service, tmp_path: Path) -
     assert cached(tmp_path) == before
 
 
+def _by_browser(cache: Path, text: str, **side: object) -> None:
+    """A text put into the cache by another route than `fetch`, with the sidecar its curator wrote."""
+    (cache / f"pmid-{PMID}.txt").write_text(text, encoding="utf-8")
+    record = {"source": "full_text", "via": "headless browser", "sha256": hashlib.sha256(text.encode()).hexdigest(), **side}
+    (cache / f"pmid-{PMID}.source.json").write_text(json.dumps(record), encoding="utf-8")
+
+
+def test_an_abstract_never_replaces_a_full_text_that_came_by_another_route(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search = search([HIT])
+    _by_browser(tmp_path, "short")  # recorded as the full text: it stays even where the abstract is longer
+    before = {p.name: p.read_bytes() for p in tmp_path.iterdir()}
+    got = fetch(PMID, tmp_path, base=base + '/rest', ncbi=base + '/efetch')
+    assert (got.outcome, got.source) == (Outcome.FETCHED, Source.FULL_TEXT) and "headless browser" in got.kept
+    assert {p.name: p.read_bytes() for p in tmp_path.iterdir()} == before
+
+
+def test_a_longer_text_its_sidecar_does_not_describe_stays_and_is_not_called_whole(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search = search([HIT])
+    abstract = strip_tags(HIT["abstractText"])
+    _by_browser(tmp_path, abstract + " and more", sha256="0")
+    got = fetch(PMID, tmp_path, base=base + '/rest', ncbi=base + '/efetch')
+    assert got.source is Source.ABSTRACT and got.kept
+    assert (tmp_path / f"pmid-{PMID}.txt").read_text() == abstract + " and more"
+    _by_browser(tmp_path, "x", sha256="0")  # nothing is lost with a shorter one
+    assert not fetch(PMID, tmp_path, base=base + '/rest', ncbi=base + '/efetch').kept
+    assert cached(tmp_path)[0] == abstract
+
+
+def test_a_served_full_text_still_replaces_one_that_came_by_another_route(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search, state.full = search([HIT]), (200, JATS.encode())
+    _by_browser(tmp_path, "the page as a browser shows it, menus included " * 9)
+    got = fetch(PMID, tmp_path, base=base + '/rest', ncbi=base + '/efetch')
+    assert got.source is Source.FULL_TEXT and not got.kept and "Full text." in cached(tmp_path)[0]
+
+
 def test_nothing_listens_is_unreachable(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setenv("no_proxy", "127.0.0.1")
     monkeypatch.setenv("NO_PROXY", "127.0.0.1")

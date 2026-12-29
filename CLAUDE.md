@@ -270,7 +270,8 @@ verdicts only.
   `$CURATION_CACHE` (exit 3: unreachable, retry; **exit 4: it arrived as the abstract alone**, cached, with whatever
   the paper says beyond its abstract unknown — a supplement, a coefficient table and a methods figure are all out of
   reach at exit 4, so a reading that needs one is not done). It once exited 0 for an abstract, and three agents in one
-  morning read that as success. Every line also says what Europe PMC holds by way of supplementary files, and
+  morning read that as success. **An abstract never replaces a longer text already in the cache**, such as one that came
+  by the browser: the line says that it stayed, and exits 0 where its sidecar records it as the full text. Every line also says what Europe PMC holds by way of supplementary files, and
   `--supplement` fetches a held archive into the cache beside the text, and where Europe PMC will not serve one,
   asks PMC's open-data store, which holds the files of an open-access article one by one (they land as
   `<key>.suppl-<name>`, the article's own pictures left out and counted), and after it

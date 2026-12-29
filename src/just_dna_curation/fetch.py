@@ -107,6 +107,7 @@ class Fetched:
     supplement_from: str | None = None  # who served them: "europepmc", "pmc-open-data", or "publisher" for its own host
     supplement_detail: str = ""  # why the publisher's route found none, where it was asked and found none
     open_data_detail: str = ""  # why PMC's open-data store gave none, or not all, where it was asked
+    kept: str = ""  # why the text already in the cache stayed, where only the abstract arrived this time
     doi: str | None = None  # the article's own identifier, so a reading that stops here is told where to go next
 
     def __bool__(self) -> bool:
@@ -324,6 +325,29 @@ def _publisher_supplement(doi: str | None, key: str, cache: Path, timeout: float
     return tuple(names), "" if names else f"the publisher's host serves no numbered supplement for {ident}"
 
 
+def _held_text(key: str, cache: Path, abstract: str) -> tuple[str, bool, dict] | None:
+    """The text the cache already holds where an abstract must not replace it: (why it stays, whether its sidecar
+    records it as the full text, the sidecar). None where nothing is lost by writing the abstract.
+
+    A full text that came by the browser is served by no route here, so fetching the paper again ended at the abstract
+    and wrote it over the article (PMID 17460247, the curator, 2026-12-29)."""
+    path, side = cache / f"{key}.txt", cache / f"{key}.source.json"
+    if not path.is_file():
+        return None
+    held = path.read_bytes()
+    try:
+        record = json.loads(side.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        record = {}
+    record = record if isinstance(record, dict) else {}
+    recorded = record.get("sha256") == hashlib.sha256(held).hexdigest()
+    if recorded and record.get("source") == Source.FULL_TEXT.value:
+        return f"the full text already in the cache stays (it came via {record.get('via') or 'a route not recorded'})", True, record
+    if not recorded and len(held) > len(abstract.encode("utf-8")):
+        return "a longer text already in the cache stays; its sidecar does not describe it, so whether it is whole is unknown", False, record
+    return None
+
+
 def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_PMC, ncbi: str = NCBI_EFETCH,
           supplement: bool = False, crossref: str = CROSSREF, cdn: str = ELSEVIER_CDN,
           open_data: str | None = None) -> Fetched:
@@ -331,7 +355,8 @@ def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_
     NCBI where the article is in PMC (the sidecar's `via` says which), else the abstract.
     A full text Europe PMC does not serve (404) falls back to the abstract; a busy or failing service does not
     (PMC's copy at NCBI is still asked then, and only its full text is taken),
-    so a transient fault never replaces a cached full text by an abstract. `pmid` is a PMID, or a preprint's Europe
+    so a transient fault never replaces a cached full text by an abstract. Nor does an abstract that is all there is
+    to fetch: a longer text already in the cache stays, and `kept` says so. `pmid` is a PMID, or a preprint's Europe
     PMC id (`PPR…`), cached under the preprint's note key `doi-<DOI>` (`/` as `_`)."""
     preprint = isinstance(pmid, str)
     if preprint and not PREPRINT.match(pmid):
@@ -411,6 +436,15 @@ def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_
         return Fetched(Outcome.NO_TEXT, key, title=hit.get("title"), supplement=supp, supplement_files=supp_files,
                        doi=hit.get("doi"), supplement_from=supp_from, supplement_detail=supp_detail,
                    open_data_detail=open_detail)
+    held = _held_text(key, cache, text) if source is Source.ABSTRACT else None
+    if held is not None:
+        why, whole, record = held
+        if whole and supp is Supplement.IN_HAND:  # the text stays; what was fetched beside it is still recorded
+            record |= {"supplement": supp.value, "supplement_files": list(supp_files), "supplement_from": supp_from}
+            _write(cache / f"{key}.source.json", json.dumps(record, indent=2) + "\n")
+        return Fetched(Outcome.FETCHED, key, Source.FULL_TEXT if whole else Source.ABSTRACT, hit.get("title"),
+                       supplement=supp, supplement_files=supp_files, doi=hit.get("doi"), supplement_from=supp_from,
+                       supplement_detail=supp_detail, open_data_detail=open_detail, kept=why)
     sidecar = {"key": key, "pmid": None if preprint else pmid, "preprint": pmid if preprint else None, "pmcid": pmcid, "source": source.value, "via": via, "url": url,
                "title": hit.get("title"), "fetched": datetime.now(UTC).isoformat(timespec="seconds"),
                "sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(),

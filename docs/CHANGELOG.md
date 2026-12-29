@@ -1,5 +1,9 @@
 ## 2026-12-29
 
+- **`curate fetch` no longer writes an abstract over an article.** A full text that came by the browser is served by no
+  route of the command, so fetching that paper again ended at the abstract and replaced it (PMID 17460247, found by the
+  curator). A text its sidecar records as the full text now stays, and the command says so and exits 0. A longer text
+  with no matching sidecar stays too, with exit 4, since whether it is whole is unknown.
 - **Exports and the row check read each file once, several at a time**, where an export read every module's rows twice, one
   file after another, and most of that was waiting for the disk. The same rows gave the same output, compared whole:
   `check rows` on every module went from 400 to 40 seconds, and the exports of cat_traits from 398 to 106, coronary from
