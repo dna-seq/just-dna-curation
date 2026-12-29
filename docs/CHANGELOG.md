@@ -1,5 +1,8 @@
 ## 2026-12-29
 
+- **thrombophilia 3.0.16, sleep_rhythm_quirks 1.0.20 and metabolism_kidneys 0.1.6 are on the test registry.** A headline no longer gives one copy and two copies the same figure without
+  a unit. Blood clots (140 spots), kidney stones (55) and restless legs (24) give it to the version; insomnia (56) and handedness (40) say "per copy", as their studies state. Compared with
+  the committed tables, no spot, number or direction changed. Two rare variants each in Thrombophilia and Metabolism have no record the alleles check could read.
 - **Clots, kidney stones and restless legs: 437 results give their figure to the version** ("Blood clots: G version ×1.11 odds"), no longer the same figure to one and to two copies. The articles, and the
   supplements we could read, do not settle what the figure counts; each note says what was read and what is still unknown. Two places near LPA in Fats and heart are among them.
   **Left-handedness says "per copy"** (40 places): the article states an additive model, and our texts had wrongly said that it does not. Restless legs at rs113851554 gains the same word. No number and no direction changed.

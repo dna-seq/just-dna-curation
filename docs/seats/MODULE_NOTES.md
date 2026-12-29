@@ -2297,7 +2297,7 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 |---|---|
 | pathogenic 2.0.5, cancer 2.1.5, cardio 2.1.6 to production | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | Anton, https://github.com/longevity-genie/desk/issues/292 |
-| thrombophilia 3.0.16, sleep_rhythm_quirks 1.0.20, metabolism_kidneys 0.1.6 (one figure for one copy and two, corrected in cf18264f4) | being built in `.worktrees/marks`; then test registry, family pages, review |
+| thrombophilia 3.0.16 (3e7ad1a59d2e), sleep_rhythm_quirks 1.0.20 (a1c4d50b306f), metabolism_kidneys 0.1.6 (647fd0b8a334) on the test registry | just-dna-lite/lead's family pages, then the reviewer; production copies ready in `cleared_specs/` |
 
 **For the next version of each module**
 
