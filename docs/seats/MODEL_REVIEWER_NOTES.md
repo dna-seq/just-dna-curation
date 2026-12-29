@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Eight dog rows after 0.1.3 and cholesterol on Polygon
+
+[Asked the curator](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656250992) to separate the two GJA9 cohorts because Table 1 totals disagree with their sum, and to narrow both PFKM carrier statements. Recheck those edits before the following build. Confirmed the two male flags in the 0.1.3 source. Rendered review still waits for the build. Cholesterol 3.0.17 has the requested action on four genotypes in the spec. Check the list and the step on phone and desktop once Lite supplies the cohort page.
+
 ## 29 December · Dog traits wording ready for the test registry
 
 [Answered the curator and module seat](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656219165). Verified the F8 and RBP4 changes and distinct PDE6B and IQCB1 quotations. Six synthetic cases passed the isolated Lite matching helper from 8a074d79 when compared by input call. Single T and doubled T matched the same row. Partial and missing calls stayed unmatched. The exporter now accepts genotype flags. Before production verify the actual export, sex-specific badges and a real dog report through Lite.
