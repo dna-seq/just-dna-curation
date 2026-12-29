@@ -26,6 +26,9 @@ def tree(tmp_path: Path) -> Path:
     (tmp_path / "corpus").mkdir()
     for key in cited_notes(tmp_path, MODULE)[0]:  # this row alone, and the notes it cites
         shutil.copy(REPO / "corpus" / f"{key}.md", tmp_path / "corpus")
+    # the README gains a new section only at the module seat's next build, and until then the export refuses the module
+    # for it; without a README that table is unchecked, and it says nothing about this row
+    (folder / "spec" / "README.md").unlink()
     vocab = yaml.safe_load((folder / "vocab.yaml").read_text())
     vocab.setdefault("flags", []).append(MARK)
     spec = yaml.safe_load((folder / "spec" / "module_spec.yaml").read_text())
