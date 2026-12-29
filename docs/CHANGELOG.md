@@ -11,6 +11,12 @@
   of the jaw in puppies (SLC37A2), weak tooth enamel (ENAM) and few but large platelets in healthy dogs (TUBB1). The NIPAL4
   paper prints its place twice, 100 letters apart, and the large survey copied the wrong one; the row stands at the place where the
   dog genome has the letter that is lost. The rows are not in any published version yet.
+- **Cat traits 0.1.4 is in production**, at the digest the model-reviewer cleared. It adds ten places in three new
+  sections: a fatal brain disease of young cats, Niemann-Pick disease of kittens, and an illness of stunted growth, bad
+  joints and cloudy eyes. The module now reads 38 places in 26 genes. Before release just-dna-lite's lead ran it on six
+  real cats, two of them with one copy of the Burmese HEXB deletion. No real cat with two copies of a new change was
+  available, and the Korat HEXB deletion was tested on no cat. Its README says that 0.1.3 was not released, which is
+  wrong: 0.1.3 was the first public version. The next version corrects the sentence.
 - **The lock moves to the newest patch of just-dna-format, just-dna-compiler and just-dna-enricher**, which upstream
   published on 29 December as ten small fixes with no change for a reader of a module. The pins already allowed it.
   The whole suite passed on it before the lock moved (20 parts, batch 7060458), as it had on the lock before.

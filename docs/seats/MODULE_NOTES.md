@@ -2084,3 +2084,11 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
   `test-just-dna-curation` with `pack=true`, report under 655993630.
 - **cat_traits 0.1.4:** the real-cat page is in (655993631). The reviewer was asked for the release review (655994755)
   and reads it now (655995010). On its written clearance of digest ea52a96df166: the release steps of the 06:05 section.
+
+## 2026-12-29, ~09:50 — cat_traits 0.1.4 in production
+
+- **cat_traits 0.1.4 is public** (`just-dna-seq`, digest ea52a96df166, content a6cdde1f2320, read back live: 38 places,
+  26 genes, 19 sections). Cleared by the model-reviewer in 655995600 on the six-cat run (655993631). A scratch strict
+  compile gave the cleared content signature. The released spec is kept in `cleared_specs/cat_traits_0.1.4`.
+- **Owed at the next cat version:** the README's "What changed in 0.1.4" says 0.1.3 was a test version and not
+  released. It was released. Correct that sentence.
