@@ -131,6 +131,11 @@ the chromosome as its own assembly does, `E3` for a cat, on the build its `vocab
   `effect_size` is written on a genotype only where a study gives that genotype a figure of its own, as two copies of
   factor V Leiden have (11.45, where one copy has 4.22). The export then writes it on that line in place of the row's. A
   study of the row must state the same figure, allele and measure with its `effect_unit`, and the row's scale must weigh nothing.
+  `flags`, optional on a genotype, holds tokens of the vocabulary that are true of this genotype and not of the others,
+  in the same shape as the row's `flags`. The export adds them to the row's own on that line alone. One copy at SLC3A1 is a
+  warning for male dogs only (`males_only`) while two copies are one for every dog, and the report writes its badge from the
+  mark. A token the row carries already is refused here, and so are `strand_unconfirmed` and `dosage_model_poor`, which
+  are read on the row.
   The headline and the conclusion give the study's real value where it reports one: the effect per copy of the named
   allele (a beta with its unit, or an OR), its comparator allele, the p-value and the number of people studied. Where
   the source gives a direction only, the text says so once, plainly. A Z statistic or a p-value is never presented as
@@ -509,7 +514,7 @@ no module folder, no `seed/` (`curate seed` first), rows and no vocabulary.
   direction is carried by `effect_allele` and the weight's sign); `effect_allele`, `effect_size`,
   `effect_measure` from `effect`; `stat_significance` the anchor study's (the row's trait's anchor), `unknown`
   with none; `method` and `category` from the row's group in the vocabulary; `trait_efo_id` the vocabulary's (or
-  the row's trait's id; empty where the vocabulary writes the id null, a trait the ontology has no term for); `flags` `tier:<X>`, the row's tokens, then `also_in:<module>`, `|`-joined as the seed
+  the row's trait's id; empty where the vocabulary writes the id null, a trait the ontology has no term for); `flags` `tier:<X>`, the row's tokens, then `also_in:<module>`, then the genotype's own tokens, `|`-joined as the seed
   writes them; `priority` the tier's own in the vocabulary, else the one priority the seed's lines of that tier carry, read from the seed at run time
   (a tier the seed gives none or several is left empty and reported); `curator` `just-dna-curation curator seat`;
   `chrom`, `start`, `ref`, `alts` the seed's for that rsid (blank where blank; a row with no rsid takes them from

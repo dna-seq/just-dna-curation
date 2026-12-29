@@ -760,7 +760,7 @@ STUDY_FIELDS = frozenset({"note", "quote", "quote_absent", "role", "trait", "pop
 EFFECT_FIELDS = frozenset({"effect_allele", "effect_size", "effect_measure", "effect_unit", "effect_model",
                            "oriented_from", "direction", "weight_scale", "cites"})
 GENOTYPE_FIELDS = frozenset({"genotype", "state", "phenotype", "conclusion", "weight", "effect_size",
-                             "actionability", "conclusion_concise"})
+                             "actionability", "conclusion_concise", "flags"})
 # a diplotype row (docs/FORMATS.md): keyed on gene, allele pair and drug, one entry per clinical context
 DIPLOTYPE_ROW_FIELDS = (ROW_FIELDS - {"rsid", "effect", "genotypes", "clinvar"}) | {"diplotype", "drug", "phenotype_call", "contexts"}
 CONTEXT_FIELDS = frozenset({"clinical_context", "recommendation_strength", "state", "phenotype", "conclusion", "response"})
@@ -779,6 +779,50 @@ def diplotype_key(row: dict) -> tuple[str, str, str, str] | None:
         return None
     parts = (d.get("gene"), d.get("haplotype_a"), d.get("haplotype_b"), row.get("drug"))
     return parts if all(isinstance(x, str) and x.strip() for x in parts) else None  # type: ignore[return-value]
+
+
+def _flag_tokens(flags: object) -> set[str]:
+    """The tokens of a `flags` list, written as {token, cites} or bare."""
+    tokens = [f.get("token") if isinstance(f, dict) else f for f in (flags if isinstance(flags, list) else [])]
+    return {t.strip() for t in tokens if isinstance(t, str)}
+
+
+def _check_flags(c: "_RowCheck", flags: object, vocab: Vocab, at: str, of_row: set[str] | None = None) -> None:
+    """A row's `flags`, or with `of_row` (the row's own tokens) one genotype's, which the export adds to the row's on
+    that line alone. A token the row carries already is on every line; and the two that say which copies a figure
+    belongs to are read on the row, so on a genotype they would be written and change nothing."""
+    if not flags:
+        return
+    if not isinstance(flags, list):
+        c.add(Kind.MALFORMED, at, "a list of {token, cites}")
+        return
+    for i, f in enumerate(flags):
+        where = f"{at}[{i}]"
+        entry = f if isinstance(f, dict) else {"token": f}
+        token = entry.get("token")
+        if not isinstance(token, str) or not token.strip():
+            c.add(Kind.MISSING, f"{where}.token", "required")
+            continue
+        name, colon, value = token.partition(":")
+        name = name.strip()
+        if name in COMPUTED_FLAGS:
+            c.add(Kind.RULE, where, f"{name} is computed by the check, never written")
+            continue
+        if colon:
+            if name not in vocab.flags_valued:
+                c.add(Kind.VOCAB, where, f"{name}: is not a value-taking token of the vocabulary")
+            elif not value.strip():
+                c.add(Kind.RULE, where, f"{name}: takes a value")
+        elif name in vocab.flags_valued:
+            c.add(Kind.RULE, where, f"{name}: takes a value, written {name}:<value>")
+        elif name not in vocab.flags_plain:
+            c.add(Kind.VOCAB, where, f"{name!r} is not a token of the vocabulary")
+        if of_row is not None and token.strip() in of_row:
+            c.add(Kind.RULE, where, f"{token.strip()} is on the row, so on every genotype already")
+        if of_row is not None and name in NO_VALUE_PER_GENOTYPE:
+            c.add(Kind.RULE, where, f"{name} is written on the row: it says what holds for all its genotypes")
+        if isinstance(f, dict):
+            c.take_cites(f, f"{where}.", required=False)
 
 
 def _check_diplotype(c: "_RowCheck", path: Path, row: dict, vocab: Vocab, dropped: bool) -> None:
@@ -1878,6 +1922,7 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
                                 c.per_copy_pending.append((f"{where}{field}", records))
                             else:
                                 c.add(PER_COPY_KIND, f"{where}{field}", PER_COPY_DETAIL)
+                _check_flags(c, g.get("flags"), vocab, f"{where}flags", of_row=_flag_tokens(row.get("flags")))
                 if "effect_size" in g:
                     for detail in own_figure_problems(g, row, unweighted):
                         c.add(Kind.RULE, f"{where}effect_size", detail)
@@ -1892,33 +1937,7 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
                     c.add(Kind.MISSING, f"{where}weight", f"required on a legacy row (scale {scale})")
 
     # flags
-    flags = row.get("flags") or []
-    if not isinstance(flags, list):
-        c.add(Kind.MALFORMED, "flags", "a list of {token, cites}")
-        flags = []
-    for i, f in enumerate(flags):
-        where = f"flags[{i}]"
-        entry = f if isinstance(f, dict) else {"token": f}
-        token = entry.get("token")
-        if not isinstance(token, str) or not token.strip():
-            c.add(Kind.MISSING, f"{where}.token", "required")
-            continue
-        name, colon, value = token.partition(":")
-        name = name.strip()
-        if name in COMPUTED_FLAGS:
-            c.add(Kind.RULE, where, f"{name} is computed by the check, never written")
-            continue
-        if colon:
-            if name not in vocab.flags_valued:
-                c.add(Kind.VOCAB, where, f"{name}: is not a value-taking token of the vocabulary")
-            elif not value.strip():
-                c.add(Kind.RULE, where, f"{name}: takes a value")
-        elif name in vocab.flags_valued:
-            c.add(Kind.RULE, where, f"{name}: takes a value, written {name}:<value>")
-        elif name not in vocab.flags_plain:
-            c.add(Kind.VOCAB, where, f"{name!r} is not a token of the vocabulary")
-        if isinstance(f, dict):
-            c.take_cites(f, f"{where}.", required=False)
+    _check_flags(c, row.get("flags"), vocab, "flags")
 
     # clinvar, negatives
     clinvar = row.get("clinvar")

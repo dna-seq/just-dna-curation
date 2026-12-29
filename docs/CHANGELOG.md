@@ -10,6 +10,10 @@
   and Karelian Bear Dogs (ITGA10), soft teeth in Border Collies (FAM20C), stiff skin and joints in Beagles (ADAMTSL2), small eyes in Irish soft-coated Wheaten
   Terriers (RBP4), failing nerves in Alaskan Malamutes (NDRG1), and infections with bleeding (FERMT3). F8 is the module's first gene on the X chromosome, where a
   male has a single copy. RBP4 harms a puppy only when its mother carries two copies as well, and the text says so. The rows are not in any published version yet.
+- **One genotype of a row can carry flags of its own.** A genotype's `flags` are added to the row's on that line of `variants.csv`
+  alone. The module seat asked for it (656188368): one copy at SLC3A1 is a warning for male dogs only, two copies are one for every
+  dog, and just-dna-lite writes "Higher risk in males" where a line's flags hold `males_only`. `curate check rows` holds the
+  tokens against the module's vocabulary and refuses one the row carries already. A module whose rows use none exports as before.
 - **Dog traits 0.1.2 is on the test registry**, with 45 places in 40 genes and 29 sections. No result of 0.1.1 changed. The
   README now says that the scaly skin change in PNPLA1 can be missed, because a file may write it as several smaller changes;
   the run of 0.1.1 on seven real dogs showed this in a Golden Retriever. The allele check stays unknown for the same two coat

@@ -422,6 +422,10 @@ def variant_lines(row: dict, path: Path, seed_for: list[dict[str, str]], ctx: _C
             weight = genotype_weight(scale, w, g["genotype"].split("/").count(allele))
         values = {**shared, "genotype": g["genotype"], "weight": weight, "state": g["state"],
                   "direction": g["state"], "phenotype": g.get("phenotype") or genotype_headline(row, g, ctx.vocab), "conclusion": " ".join(str(g["conclusion"]).split())}
+        own = [t for t in (str(f.get("token") if isinstance(f, dict) else f).strip() for f in g.get("flags") or [])
+               if t not in flags]
+        if own:  # this genotype's own, after the row's: one copy a warning for males only, two copies for every dog
+            values["flags"] = FLAG_SEP.join([*flags, *dict.fromkeys(own)])
         for key in OWN_COLUMNS:  # written only where the genotype states it; the format's own list checks the first
             if g.get(key) is not None:
                 values[key] = " ".join(str(g[key]).split())
