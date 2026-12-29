@@ -26,17 +26,17 @@ genotypes:
   conclusion: >-
     Your dog carries two copies of the A version in the gene MTBP, which goes with bouts of fever and swollen joints in
     Shar-Pei. In one study, all 29 Shar-Pei over six years old with this pair had been ill. Younger ones were often
-    still well. A change close by may be the real cause, and this result stands for both. It was studied in Shar-Pei
-    only. In a survey of about a million dogs, 268 carried two copies. Fever that comes and goes, or a swollen hock,
-    needs a vet.
+    still well. The sick dogs were sought out, so this gives no chance for a single dog. We checked the marker only. A
+    nearby duplication may explain the link. It was studied in Shar-Pei only. In a survey of about a million dogs, 268
+    carried two copies. Fever that comes and goes, or a swollen hock, needs a vet.
 - genotype: A/G
   state: risk
   phenotype: 'Shar-Pei fever: one copy'
   conclusion: >-
     Your dog carries one copy of the A version in the gene MTBP, which goes with bouts of fever and swollen joints in
     Shar-Pei. In one study, 17 of 25 Shar-Pei over six years old with one copy had been ill, and 8 had not. The sick
-    dogs were sought out, so the true share is not known. It was studied in Shar-Pei only. Fever that comes and goes,
-    or a swollen hock, needs a vet.
+    dogs were sought out, so this gives no chance for a single dog. We checked the marker only. A nearby duplication
+    may explain the link. It was studied in Shar-Pei only. Fever that comes and goes, or a swollen hock, needs a vet.
 - genotype: G/G
   state: neutral
   phenotype: 'Shar-Pei fever: no copies'

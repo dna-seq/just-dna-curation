@@ -18,6 +18,15 @@ The curator's order of work for this module, and why that order.
   with two copies. Thirteen have rows now. Next by the number of such dogs: PNPLA1 (scaly skin; three letters exchanged for
   eight, so its spelling needs care), VWF (bleeding; the paper listed is about a test method, so the paper that found the change
   is wanted first), KLKB1, CAT and AMHR2.
+- **NIPAL4 (scaly skin of American Bulldogs) is one change listed at two places, and one of them is wrong.** The paper
+  (pmid-28122049) prints the deletion at 4:52737379 in its abstract and at 4:52737279 in its text. The deleted letter is a C of
+  the gene, a G on the forward strand: CanFam3.1 has a G at 52737279 and a T at 52737379. So the text is right, and the row is
+  4:52737277 TG>T, the leftmost spelling. The survey and one line of the scout's table (`AT>A`) follow the abstract. All 40
+  sick Bulldogs had two copies, which makes it the strongest of the next batch.
+- **Places read on CanFam3.1 for the next batch, 2026-12-29:** VWF, KLKB1, CAT, TUBB1, COL11A2 and ENAM's P239L give the change
+  their paper prints. AMHR2 falls on an arginine that a T turns into a stop, 21 letters later than the paper counts.
+  CUBN, SLC4A3, PNPLA1, NIPAL4 and ENAM's deletion were translated and stop the protein where their papers say; CUBN and SLC4A3
+  only count from another first letter. SLC37A2 is a splice change, silent in the protein, and falls in exon 15 as printed.
 - **SOD1 is written; ASIP and MLPH, the other two genes once above the chromosome limit, are not.** The installed library
   names all 38 dog chromosomes, so nothing blocks them. They are coat colours and come after the illnesses.
 - **The README needs a heritability line for each of the eight new sections** (the module seat's; wording sent).
