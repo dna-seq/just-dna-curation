@@ -31,9 +31,10 @@ The curator's order of work for this module, and why that order.
 
 ## Done
 
-- **Ten more rows, 2026-12-29, the eighth batch**, which makes 80 rows. Tier F: PIGN. Tier S: MKLN1, RAB24. Tier A: BBS2, MOCOS, FNIP2, TECPR2, PTPRQ, SLC3A1's Newfoundland change, L2HGDH. Each has one dog with
+- **Nine more rows, 2026-12-29, the eighth batch**, which makes 79 rows. Tier F: PIGN. Tier S: MKLN1, RAB24. Tier A: BBS2, MOCOS, FNIP2, TECPR2, PTPRQ, SLC3A1's Newfoundland change. Each has one dog with
   two copies in the survey. What to know about them:
-  - **L2HGDH is two single letters**, 8:26723472 A>G and 8:26723470 G>A, always seen together. The row reads the first; the survey's one-piece spelling matches few files.
+  - **L2HGDH waits, no row.** The change is two letters, 8:26723472 A>G and 8:26723470 G>A, always seen together; the paper says that both together do the harm, or the second alone (pmid-17475916#q4). It needs a result that
+    reads both places at once, or evidence on the second alone. The survey's one-piece spelling, GAA>AAG, matches few files.
   - **PTPRQ rests on one puppy**, deaf in one ear only. **MOCOS**: the paper prints a place that is not this base on CanFam3.1. **FNIP2** does not speak for Chow Chows.
   - **SLC3A1 (Newfoundland)** is not marked for males alone: females with two copies leak cystine too, though only males were blocked by stones.
   - **Two real dogs carry two copies** in the public file ERZ483497: BT012 at MKLN1 and PE002 at TECPR2. The other places of this batch have no change in that file.

@@ -1,8 +1,8 @@
 ## 2026-12-29
 
-- **Dog traits: ten more places, 80 in all, with seven new sections** (curated, not yet built). New sections: xanthine stones (MOCOS), sore paws and poor growth of Bull Terrier puppies (MKLN1), the tremor of Weimaraner puppies
-  (FNIP2), failing nerve fibres in Spanish Water Dogs (TECPR2), movement attacks in Wheaten Terriers (PIGN), deafness with a tilted head in the Doberman (PTPRQ), stiffness and confusion in Staffordshire Bull Terriers (L2HGDH).
-  BBS2 joins late loss of sight, RAB24 the unsteady walk, and the Newfoundland change in SLC3A1 the cystine stones. Fourteen new notes; two of the papers came as the publisher's PDF through the headless browser.
+- **Dog traits: nine more places, 79 in all, with six new sections** (curated, not yet built). New sections: xanthine stones (MOCOS), sore paws and poor growth of Bull Terrier puppies (MKLN1), the tremor of Weimaraner puppies
+  (FNIP2), failing nerve fibres in Spanish Water Dogs (TECPR2), movement attacks in Wheaten Terriers (PIGN), possible deafness with a tilted head in the Doberman (PTPRQ).
+  BBS2 joins late loss of sight, RAB24 the unsteady walk, and the Newfoundland change in SLC3A1 the cystine stones. L2HGDH (Staffordshire Bull Terriers) was written and taken out on the model-reviewer's reading: the harm belongs to two neighbouring letters together or to the second alone, and the row read the first. Fourteen new notes; two of the papers came as the publisher's PDF through the headless browser.
 - **Left-handedness: 108 texts say the figure once** (the model-reviewer's edit), and the mark for a shared spot is written `locus_overlap:trait` in every module: 21 rows had a stray space. No figure changed.
 - **`curate export` refuses a headline that gives a figure per copy when no study line of that place says so.** Three insomnia
   places reached the test registry that way in Sleep 1.0.20: their rows count the other allele than the study, so the row's unit

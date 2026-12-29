@@ -20,21 +20,20 @@ flags:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Deafness, tilted head (Doberman): no copies'
+  phenotype: 'Possible deafness, tilted head: no copies'
   conclusion: >-
     Your dog has the ordinary pair here in the gene PTPRQ, and not the added letter found in a Doberman puppy with
     deafness and a tilted head. Infection of the ear and other causes bring the same signs. A dog with these signs
     still needs a vet.
 - genotype: C/CA
   state: neutral
-  phenotype: 'Deafness, tilted head (Doberman): one copy'
+  phenotype: 'Possible deafness, tilted head: one copy'
   conclusion: >-
-    Your dog carries one copy of one added letter in the gene PTPRQ. In the study, six of 202 healthy Dobermans had one
-    copy. The sick puppy had two, so one copy is a carrier. A dog with one copy passes it to about half of its puppies,
-    and two carriers can have sick puppies.
+    Your dog carries one copy of one added letter in the gene PTPRQ. Six healthy Dobermans had one copy. Whether this
+    change causes the condition is still uncertain.
 - genotype: CA/CA
   state: risk
-  phenotype: 'Deafness, tilted head (Doberman): two copies'
+  phenotype: 'Possible deafness, tilted head: two copies'
   conclusion: >-
     Your dog carries two copies of one added letter in the gene PTPRQ. One Doberman puppy with this pair was deaf in
     one ear and held its head tilted from eight weeks of age. None of 202 healthy Dobermans had this pair. The evidence

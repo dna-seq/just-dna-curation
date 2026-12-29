@@ -26,11 +26,12 @@ genotypes:
   conclusion: >-
     Your dog carries two copies of one missing letter in the gene MOCOS. In Cavalier King Charles Spaniels and one
     English Cocker Spaniel, this pair goes with a substance called xanthine that gathers in the urine and forms stones.
-    The stones can block the urine and harm the kidneys, sometimes in the first year of life. In one study, all four
-    sick dogs of these breeds had this pair. In a survey of about a million dogs, one carried two copies. Ask your vet
-    to test the urine and to plan food low in purines, and give plenty of water. The medicine allopurinol, given for
-    other stones, brings xanthine stones, so tell your vet of this result before it is used. A dog that strains and
-    passes no urine needs a vet at once.
+    The stones can block the urine and harm the kidneys, sometimes in the first year of life. In the study's main
+    comparison, all four sick dogs of these breeds had this pair, and so did another sick Cavalier found later. In a
+    survey of about a million dogs, one carried two copies. Ask your vet to test the urine and to plan food low in
+    purines, and give plenty of water. The medicine allopurinol, given for other stones, can contribute to xanthine
+    stones, so tell your vet of this result before it is used. A dog that strains and passes no urine needs a vet at
+    once.
 - genotype: C/CG
   state: neutral
   phenotype: 'Xanthine stones: one copy'

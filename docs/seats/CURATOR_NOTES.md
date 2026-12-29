@@ -4,12 +4,12 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 
 ## State (2026-12-29, eighth dog batch)
 
-**Dog traits: 80 rows.** The eighth batch (BBS2, MOCOS, MKLN1, RAB24, FNIP2, TECPR2, PIGN, PTPRQ, SLC3A1 Newfoundland, L2HGDH) adds seven sections; limits are in `modules/dog_traits/PROGRESS.md`.
+**Dog traits: 79 rows.** The eighth batch (BBS2, MOCOS, MKLN1, RAB24, FNIP2, TECPR2, PIGN, PTPRQ, SLC3A1 Newfoundland) adds six sections; L2HGDH waits for a way to read two places as one change; limits are in `modules/dog_traits/PROGRESS.md`.
 **First job now: the ninth batch**: CLN8 37:30883950 G>A, GUSB 6:741429 C>T, TPO 17:784624 C>T, HCRTR2 12:22620881 G>A, RHO 20:5637394 G>C, whose first papers refused `curate fetch` and the browser (RHO's may be on PMC), so
 at first from their abstracts; VWF 27:38868880 CT>C needs its first paper; RASGRP2 waits for its paper. Then ASIP and MLPH, coats, after the illnesses.
-**Two single letters printed as one exchange** are written apart by most callers: a row reads one of them, after a look that neither occurs alone.
+**Two single letters printed as one exchange** are written apart by most callers. A row on one of them is wrong unless the study shows that this one does the harm (L2HGDH, my error, caught by the reviewer).
 **`land.sh` once printed a hash while a rebase stood stopped**: it now refuses that state; still look at the commit on origin/main before posting a link.
-**Waiting:** the module seat for the seven README lines and the build, the reviewer for its reading (656411861). Sleep 1.0.21 is built from 547c8f5da; the shorter handedness texts come after it.
+**Waiting:** the module seat for the six README lines and the build, the reviewer for its reading (656411861). Sleep 1.0.21 is built from 547c8f5da; the shorter handedness texts come after it.
 **A public file of 219 dogs can be read by place** with the scout's `tbi_range.py` and the index kept in the curator's `dog/d8` folder.
 
 ## Seventh dog batch (2026-12-29)

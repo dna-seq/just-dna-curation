@@ -61,7 +61,6 @@ traits:
   nerve_fibre_decline: null    # nerve fibres that swell and fail in youth (neuroaxonal dystrophy)
   movement_attacks: null       # attacks of unwilled movement in a waking dog (paroxysmal dyskinesia)
   deaf_tilted_head: null       # deafness with a balance organ that fails from birth
-  stiff_and_confused: null     # an acid the body cannot clear harms the brain (L-2-hydroxyglutaric aciduria)
 
 tiers:
   - name: F
@@ -363,11 +362,6 @@ groups:
     category: "Deafness with a tilted head, from an inner ear that fails in puppies"
     source: >-
       the paper with PMID 29460419, with positions and counted dogs from Donner 2023 (PMID 36848397)
-  stiff_and_confused_lead:
-    method: expert-curated
-    category: "Stiff legs, tremor and confusion from an acid the body cannot clear (L-2-hydroxyglutaric aciduria)"
-    source: >-
-      the papers with PMID 17475916 and 27729589, with positions and counted dogs from Donner 2023 (PMID 36848397)
 
 directions: [higher, lower, unknown]
 
@@ -391,7 +385,7 @@ weight_scales:
       puppy_infections_lead, jaw_and_knees_lead, exercise_anaemia_lead, cracked_pads_lead,
       puppy_seizures_lead, thyroid_goitre_lead, airway_infections_lead,
       xanthine_stones_lead, paw_sores_lead, puppy_tremor_lead, nerve_fibre_decline_lead,
-      movement_attacks_lead, deaf_tilted_head_lead, stiff_and_confused_lead]
+      movement_attacks_lead, deaf_tilted_head_lead]
 
 significance:
   # Not the human bars: 5e-8 belongs to a scan of a million tests, and these papers test one change in a few
@@ -563,8 +557,5 @@ heritability_unknown:
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs
   deaf_tilted_head_lead: >-
-    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
-    share of the differences between dogs to divide up; other changes and causes bring the same signs
-  stiff_and_confused_lead: >-
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs
