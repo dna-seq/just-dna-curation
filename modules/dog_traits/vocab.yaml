@@ -52,6 +52,9 @@ traits:
   jaw_and_knees: null          # a short upper jaw and loose kneecaps from birth (van den Ende-Gupta syndrome)
   exercise_anaemia: null       # red blood cells that break after exercise (phosphofructokinase deficiency)
   cracked_pads: null           # paw pads that grow thick and crack (footpad hyperkeratosis)
+  puppy_seizures: null         # seizures of puppies that stop by themselves (benign juvenile epilepsy)
+  thyroid_goitre: null         # a thyroid that takes up no iodine from birth (congenital hypothyroidism)
+  airway_infections: null      # the fine hairs of the airways not sweeping (primary ciliary dyskinesia)
 
 tiers:
   - name: F
@@ -112,8 +115,8 @@ groups:
     method: expert-curated
     category: "Sight that fails in adult life, from the light-sensing cells dying"
     source: >-
-      the papers with PMID 16938425, 30889179, 31117272, 21738669 and 26401321, with positions and counted dogs from
-      Donner 2023 (PMID 36848397)
+      the papers with PMID 16938425, 30889179, 31117272, 21738669, 26401321 and 24015210, with positions and counted
+      dogs from Donner 2023 (PMID 36848397)
   retina_blisters_lead:
     method: expert-curated
     category: "Raised patches of fluid at the back of the eye, from puppyhood (multifocal retinopathy)"
@@ -245,8 +248,8 @@ groups:
     method: expert-curated
     category: "A slow failing of the brain that ends in death (ceroid lipofuscinosis)"
     source: >-
-      the papers with PMID 16033706, 27203721, 31101435 and 30956123, with positions and counted dogs from Donner 2023
-      (PMID 36848397)
+      the papers with PMID 16033706, 27203721, 31101435, 30956123, 25551667, 26762174 and 27211611, with positions and
+      counted dogs from Donner 2023 (PMID 36848397)
   early_deafness_lead:
     method: expert-curated
     category: "Deafness in both ears from early life"
@@ -277,8 +280,8 @@ groups:
     method: expert-curated
     category: "Weak legs, a changed bark and noisy breathing, from nerves that fail (polyneuropathy)"
     source: >-
-      the papers with PMID 23393557, 33334662, 28464941, 35019187, 26607784, 26968732 and 28841859, with positions and
-      counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 23393557, 33334662, 28464941, 35019187, 26607784, 26968732, 28841859, 31772832 and
+      32738000, with positions and counted dogs from Donner 2023 (PMID 36848397)
   infections_bleeding_lead:
     method: expert-curated
     category: "Infections that keep coming back, with bleeding (leucocyte adhesion deficiency)"
@@ -307,6 +310,22 @@ groups:
     source: >-
       the papers with PMID 24832243 and 26747202, with positions and counted dogs from Donner 2023 (PMID 36848397)
 
+  puppy_seizures_lead:
+    method: expert-curated
+    category: "Seizures in puppies that stop by four months of age (juvenile epilepsy)"
+    source: >-
+      the papers with PMID 21829378 and 25945683, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  thyroid_goitre_lead:
+    method: expert-curated
+    category: "A thyroid gland that fails from birth and swells (hypothyroidism with goitre)"
+    source: >-
+      the paper with PMID 29777899, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  airway_infections_lead:
+    method: expert-curated
+    category: "A running nose, cough and lung infections from the first weeks of life (primary ciliary dyskinesia)"
+    source: >-
+      the paper with PMID 31479451, with positions and counted dogs from Donner 2023 (PMID 36848397)
+
 directions: [higher, lower, unknown]
 
 orientation: >-
@@ -326,7 +345,8 @@ weight_scales:
       platelet_bleeding_lead, tiring_muscles_lead,
       haemophilia_lead, brain_decline_lead, early_deafness_lead, dwarfism_lead,
       worn_teeth_lead, stiff_skin_lead, small_eyes_lead, nerve_weakness_lead, infections_bleeding_lead,
-      puppy_infections_lead, jaw_and_knees_lead, exercise_anaemia_lead, cracked_pads_lead]
+      puppy_infections_lead, jaw_and_knees_lead, exercise_anaemia_lead, cracked_pads_lead,
+      puppy_seizures_lead, thyroid_goitre_lead, airway_infections_lead]
 
 significance:
   # Not the human bars: 5e-8 belongs to a scan of a million tests, and these papers test one change in a few
@@ -471,5 +491,14 @@ heritability_unknown:
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs
   cracked_pads_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  puppy_seizures_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  thyroid_goitre_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  airway_infections_lead: >-
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs

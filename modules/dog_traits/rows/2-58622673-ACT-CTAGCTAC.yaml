@@ -1,0 +1,69 @@
+gene: CNGB1
+group: adult_sight_loss_lead
+trait: adult_sight_loss
+verdict: added
+verdict_reason: >-
+  Three letters exchanged for eight in CNGB1 behind late loss of sight in Papillons and Phalenes. Tier A: the six sick
+  dogs of the scan shared the stretch, and dogs of other breeds with and without loss of sight did not have the change
+  (pmid-24015210#q3); one breed, no second set, and the shortened protein is predicted. Four of 145 dogs not known to
+  be ill had two copies (pmid-24015210#q1): one saw badly in dim light, its littermate was not examined, and two were
+  examined too young. The place is the survey's (pmid-36848397#q74) and the codon's: on NM_001284462.1, forward strand,
+  tyrosine 796 changes. A caller that writes the exchange in two pieces will not match this row.
+tier:
+  value: A
+  cites:
+  - pmid-24015210#q1
+  - pmid-24015210#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-24015210#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q74
+genotypes:
+- genotype: ACT/ACT
+  state: neutral
+  phenotype: 'Night blindness (Papillon): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene CNGB1, and none of the change found in Papillons and Phalenes. Dogs
+    can lose their sight for many other reasons. A dog with these signs still needs a vet.
+- genotype: ACT/CTAGCTAC
+  state: neutral
+  phenotype: 'Night blindness (Papillon): one copy'
+  conclusion: >-
+    Your dog carries one copy of a small change in the gene CNGB1. In the study, 25 of 145 Papillons and Phalenes had
+    one copy, and the sick dogs had two, so one copy is a carrier. A dog with one copy passes it to about half of its
+    puppies, and two carriers can have sick puppies.
+- genotype: CTAGCTAC/CTAGCTAC
+  state: risk
+  phenotype: 'Night blindness (Papillon): two copies'
+  conclusion: >-
+    Your dog carries two copies of a small change in the gene CNGB1. In Papillons and Phalenes, this pair goes with
+    cells at the back of the eye that slowly die. The first sign is trouble seeing in dim light, on average at five to
+    six years of age. The illness moves slowly, and many of these dogs seem to see well by day for all their lives. In
+    the study, four dogs with this pair were not known to be ill, and two of them were still too young to tell. In a
+    survey of about a million dogs, 2 carried two copies. A vet for eyes can check the retina. Leave a light on at
+    night, and keep your dog on a lead after dark.
+studies:
+- note: pmid-24015210
+  quote: q1
+  role: anchor
+  trait: adult_sight_loss
+  population: >-
+    Papillons and Phalenes: 6 sick, 14 healthy, and 145 others
+  study_design: case-control
+  statistical_test: >-
+    Finding the stretch of DNA the sick dogs share, reading the genes of a dog and its parents and counting copies of
+    the change
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q74
+  role: other
+  trait: adult_sight_loss
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

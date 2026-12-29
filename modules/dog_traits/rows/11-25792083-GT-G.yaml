@@ -1,0 +1,67 @@
+gene: NME5
+group: airway_infections_lead
+trait: airway_infections
+verdict: added
+verdict_reason: >-
+  One missing letter in NME5 behind primary ciliary dyskinesia in Alaskan Malamutes. Tier F: the protein is missing
+  from the nose lining of a sick dog (pmid-31479451#q3), and three sick dogs had two copies while more than 1,000
+  others had none (pmid-31479451#q1); the third was no known relative of the first two (pmid-31479451#q2). The place is
+  the survey's (pmid-36848397#q75) and the codon's: on XM_003639378.4, reverse strand, it is c.43delA as the paper
+  prints. The row is the leftmost spelling.
+tier:
+  value: F
+  cites:
+  - pmid-31479451#q1
+  - pmid-31479451#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-31479451#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q75
+genotypes:
+- genotype: G/G
+  state: risk
+  phenotype: 'Nose and lung infections: two copies'
+  conclusion: >-
+    Your dog carries two copies of one missing letter in the gene NME5. The fine hairs that sweep the nose and lungs
+    clean then do not work. In Alaskan Malamutes, this pair goes with a running nose from the first days or weeks of
+    life, a lasting cough and repeated lung infections. The evidence is three sick dogs, all with this pair, and more
+    than 1,000 other dogs without it. One of the three was put to sleep at eight months of age. In a survey of about a
+    million dogs, 2 carried two copies. Tell your vet about this result, so that a cough or a running nose is treated
+    early.
+- genotype: G/GT
+  state: neutral
+  phenotype: 'Nose and lung infections: one copy'
+  conclusion: >-
+    Your dog carries one copy of one missing letter in the gene NME5. The sick dogs in the study had two copies, so one
+    copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can have sick
+    puppies.
+- genotype: GT/GT
+  state: neutral
+  phenotype: 'Nose and lung infections: no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene NME5, and not the missing letter found in sick Alaskan Malamutes. A
+    running nose and a cough have many other causes. A dog with these signs still needs a vet.
+studies:
+- note: pmid-31479451
+  quote: q1
+  role: anchor
+  trait: airway_infections
+  population: >-
+    Three sick Alaskan Malamutes and more than 1,000 other dogs
+  study_design: family study
+  statistical_test: >-
+    Reading the whole genome of a sick dog, testing its family and looking for the protein in the nose lining
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q75
+  role: other
+  trait: airway_infections
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

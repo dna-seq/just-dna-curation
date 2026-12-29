@@ -2,13 +2,19 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
-## State (2026-12-29, sixth dog batch)
+## State (2026-12-29, seventh dog batch)
 
-**Dog traits: 63 rows.** 0.1.3 is the module seat's to build from the first 55, with the males-only marks (80c4d12a4) and the reviewer's texts for F8 and RBP4 (e2be0db42).
-The sixth batch (eight rows, four new sections) is for the version after. **Next batch**, two-copy dogs first: MFSD8, LGI2, SBF2, SLC5A5, BEST1 (18:54476143), RASGRP2 (18:52417310),
-CNGB1, NME5; VWF 27:38868880 still needs its first paper. Then those with one dog in the survey: BBS2, CLN8, GUSB, TPO, SLC3A1 (10:46706001), MOCOS, MKLN1 and on down.
+**Dog traits: 70 rows**; the seventh batch (MFSD8, LGI2, SBF2, SLC5A5, BEST1's second change, CNGB1, NME5) adds three sections. RASGRP2 waits for its paper.
+**Next batch**, one dog each in the survey: BBS2, CLN8, GUSB, TPO, SLC3A1 (10:46706001), MOCOS, MKLN1, RAB24, FNIP2, HCRTR2, L2HGDH, PIGN, PTPRQ, RHO, TECPR2; VWF 27:38868880 still needs its first paper.
+**`curate fetch` on a PMID whose text the browser stored overwrites that text with the abstract** and says "fetched ... abstract". Look for `<key>.source.json` naming the headless browser first.
+**A share of "dogs with the change that fell ill" in a study that sought out sick dogs is no forecast** (GJA9, 110 of 137); add up a table's groups before quoting its total.
+
+## Sixth dog batch (2026-12-29)
+
+**63 rows.** 0.1.3 is the module seat's to build from the first 55, with the males-only marks (80c4d12a4) and the reviewer's texts for F8 and RBP4 (e2be0db42).
+The sixth batch (eight rows, four new sections) is for the version after.
 **The step marks** (`actionability: actionable`, 6f6c0b5e8) stand on ten spots in five human modules; the script is `mark_steps.py`.
-**A dog export takes 20 to 45 minutes** and reads the whole genome many times; the lead is told (656235217). Do not edit rows while one runs.
+**A dog export took 20 to 45 minutes**, reading the genome once per chromosome; 40b0ea37e reads it once. Do not edit rows while one runs.
 **Try the PMC page in the browser** when `curate fetch` gives an abstract and the module-creator's fetcher names a PMC number.
 
 ## State (2026-12-29, fifth dog batch)

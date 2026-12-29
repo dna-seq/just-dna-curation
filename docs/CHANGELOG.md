@@ -1,5 +1,10 @@
 ## 2026-12-29
 
+- **Dog traits gains seven more results and three new sections**, which make 70 rows: a fatal brain illness in Chihuahuas (MFSD8), seizures of Lagotto Romagnolo puppies that stop by
+  themselves (LGI2), failing nerves in Miniature Schnauzers (SBF2), a thyroid that fails from birth in Shih Tzus (SLC5A5), a second change behind blisters under the retina (BEST1),
+  night blindness in Papillons (CNGB1), and nose and lung infections in Alaskan Malamutes (NME5). The rows are not in any published version yet.
+- **The Leonberger result gives each study group's own count**, because the paper's printed totals are two too high, and says that its share of sick dogs is no forecast. One copy of
+  either PFKM change is no longer described by what such a dog can do. The slip in the paper is entry 35 of `docs/PAPER_DISCREPANCIES.md`, a minor one.
 - **eyes_ears 0.3.13 is on the test registry**: 643 places, with the new keratoconus spot rs76747345, the next step marked at rs11659764, and a new text at rs74315329 (MYOC).
   Compared line by line with 0.3.11, no figure or direction of an earlier result changed. The alleles of three rows have no public record that could be read.
 - **dog_traits 0.1.3 is on the test registry**: 55 places in 50 genes, ten of them new. One copy at SLC3A1 and two at AMHR2 are flagged `males_only`. Compared line by line with

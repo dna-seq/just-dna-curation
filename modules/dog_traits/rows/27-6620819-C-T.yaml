@@ -32,8 +32,9 @@ genotypes:
   state: neutral
   phenotype: 'Exercise anaemia (Spaniel, Whippet): one copy'
   conclusion: >-
-    Your dog carries one copy of the T version in the gene PFKM. Dogs with one copy are not ill, so one copy is a
-    carrier. A dog with one copy passes it to about half of its puppies, and two carriers can have sick puppies.
+    Your dog carries one copy of the T version in the gene PFKM. One copy of this change alone is not expected to cause
+    this illness, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two
+    carriers can have sick puppies.
 - genotype: T/T
   state: risk
   phenotype: 'Exercise anaemia (Spaniel, Whippet): two copies'

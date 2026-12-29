@@ -31,6 +31,16 @@ The curator's order of work for this module, and why that order.
 
 ## Done
 
+- **Seven more rows, 2026-12-29, the seventh batch**, which makes 70 rows. Tier F: LGI2, NME5. Tier S: MFSD8, SBF2. Tier A: SLC5A5, BEST1's second change, CNGB1. Each place gives the
+  change its paper prints. SLC5A5's paper and two of MFSD8's three rest on abstracts; BEST1's was read whole on PMC through the headless browser.
+  - SLC5A5 is one sick dog tested and eight healthy relatives.
+  - LGI2 stays neutral for one copy, and the text says that now and then such a puppy has seizures too.
+  - CNGB1 exchanges three letters for eight. A caller that writes it in two pieces will not match the row.
+  - None of the seven is in the survey's follow-up table, so nothing is known of its dogs with two copies.
+  - **RASGRP2 waits** (18:52417310 CCTT>C in the Basset Hound, 18:52417255 G>GA in the American Eskimo Dog): the abstract of pmid-17656327 gives no count and does not say which breed has which
+    change; sciencedirect.com answered the headless browser with an error page, and pmid-27037855, on one bleeding puppy, is an abstract.
+  - None of the seven has been run on a real dog.
+
 - **Eight more rows, 2026-12-29, the sixth batch**, which makes 63 rows. Tier F: PFKM's Spaniel stop. Tier S: VPS13B, RAB3GAP1, GJA9, FAM83G. Tier A: SCARF2,
   PFKM's Wachtelhund change, MYO7A. Each place gives the change its paper prints when the gene is translated on CanFam3.1. RAB3GAP1's first paper and PFKM's rest on abstracts;
   MYO7A's was read whole on PMC through the headless browser.

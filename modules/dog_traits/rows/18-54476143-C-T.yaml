@@ -1,0 +1,66 @@
+gene: BEST1
+group: retina_blisters_lead
+trait: retina_blisters
+verdict: added
+verdict_reason: >-
+  The change behind canine multifocal retinopathy 2, BEST1 c.482G>A, glycine 161 to aspartic acid, in the Coton de
+  Tulear. Tier A: all seven sick dogs had two copies (pmid-17460247#q7), five known carriers one, and 29 healthy dogs
+  of the same line did not have it (pmid-17460247#q8). One breed, and what it does to the protein is not known
+  (pmid-17460247#q9). The place is the survey's (pmid-36848397#q73) and the codon's: on XM_022405083.1, reverse strand,
+  codon 161 gives C>T here.
+tier:
+  value: A
+  cites:
+  - pmid-17460247#q7
+  - pmid-17460247#q8
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-17460247#q7
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q73
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Blistered retina (Coton): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in this part of the gene BEST1, the ordinary pair, and none of the
+    change found in the Coton de Tulear. Other changes in the same gene cause a like illness.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Blistered retina (Coton): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in this part of the gene BEST1. Dogs with one copy had normal eyes when
+    examined, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers
+    can have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Blistered retina (Coton): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in this part of the gene BEST1. In the Coton de Tulear, this pair goes
+    with raised patches of fluid at the back of the eye, which form before four months of age. All seven dogs with
+    these patches had this pair, and none of 29 healthy dogs of the same line did. The study does not say how well such
+    dogs see. In a survey of about a million dogs, 3 carried two copies. A vet can look for the patches with an eye
+    examination.
+studies:
+- note: pmid-17460247
+  quote: q8
+  role: anchor
+  trait: retina_blisters
+  population: >-
+    Coton de Tulear: seven sick dogs, five known carriers and 29 healthy dogs
+  study_design: family study
+  statistical_test: >-
+    Reading the gene in sick and well dogs
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q73
+  role: other
+  trait: retina_blisters
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

@@ -1,0 +1,89 @@
+gene: LGI2
+group: puppy_seizures_lead
+trait: puppy_seizures
+verdict: added
+verdict_reason: >-
+  An early stop in LGI2 behind the puppy seizures of the Lagotto Romagnolo. Tier F: the shortened protein is not given
+  off by the cell (pmid-21829378#q4), 26 of 28 sick dogs had two copies (pmid-21829378#q1), and in a second group all
+  three dogs with two copies had been ill (pmid-21829378#q2). One copy sometimes does it: two of the 28 sick dogs, and
+  one of 14 with one copy in the second group, so its text says so and stays neutral. The place is the survey's
+  (pmid-36848397#q70) and the codon's: on XM_022416405.1, forward strand, it is codon 520, which the paper counts as
+  518.
+tier:
+  value: F
+  cites:
+  - pmid-21829378#q1
+  - pmid-21829378#q4
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-21829378#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q70
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Puppy seizures: no copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene LGI2, the ordinary pair, and none of the change found in
+    Lagotto Romagnolo puppies with seizures. Seizures have many other causes. A dog that has one needs a vet.
+- genotype: A/T
+  state: neutral
+  phenotype: 'Puppy seizures: one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene LGI2. Most dogs with one copy have no seizures, but a few
+    do: in one group of Lagotto Romagnolo dogs it was one of 14. Seizures from this change begin at five to nine weeks
+    of age and stop by four months. A dog with one copy passes it to about half of its puppies, and two such dogs can
+    have puppies with two copies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Puppy seizures: two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene LGI2. In Lagotto Romagnolo puppies, this pair goes with
+    seizures that begin at five to nine weeks of age and stop by four months. The puppy shakes all over and may walk
+    unsteadily between seizures. If your dog is older than that, the time of these seizures is over. In a study of 25
+    dogs that had them as puppies, one had seizures later in life. Their owners rated them as more excitable and less
+    attentive than other dogs. In a survey of about a million dogs, 3 carried two copies. A puppy with seizures needs a
+    vet, and so does a grown dog that has one.
+studies:
+- note: pmid-21829378
+  quote: q1
+  role: anchor
+  trait: puppy_seizures
+  population: >-
+    Lagotto Romagnolo: 28 dogs with the seizures and 112 without
+  study_design: case-control
+  statistical_test: >-
+    Finding the stretch of DNA the sick dogs share, counting copies of the change and testing the protein in cells
+  curator: claude-opus-5-6
+- note: pmid-21829378
+  quote: q2
+  role: replication
+  trait: puppy_seizures
+  population: >-
+    36 other Lagotto Romagnolo dogs
+  study_design: case-control
+  statistical_test: >-
+    Counting copies of the change
+  curator: claude-opus-5-6
+- note: pmid-25945683
+  quote: q1
+  role: other
+  trait: puppy_seizures
+  population: >-
+    25 Lagotto Romagnolo dogs that had the seizures as puppies and 91 others
+  study_design: follow-up
+  statistical_test: >-
+    Asking the owners about later seizures and behaviour
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q70
+  role: other
+  trait: puppy_seizures
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6
