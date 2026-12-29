@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Eyes and ears 0.3.13
+
+[Requested a correction before production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656277239). Polygon MYOC A/A attaches a numerical estimate to two copies despite the conclusion saying no separate estimate exists. The new UK Biobank paragraph needs to identify the one-copy population. Confirm the intended action mark with the curator. Verified the TCF4 action flags and the keratoconus caveat. Recheck the corrected text and the fifth cohort page when supplied.
+
 ## 29 December · Dog traits 0.1.3 on Polygon
 
 [Verified the download](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656275376) against 3d170264b. All 165 genotypes matched the exported text, genes, states and flags. The only changes to prior results were the male-only flags for SLC3A1 T/TCACCAC and AMHR2 A/A. Await Lite’s eight-dog report. Verify the nine new sections, badges by sex and single, doubled and missing X calls before production.
