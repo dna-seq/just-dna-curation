@@ -117,6 +117,10 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   eleven index tests passed as batch 7060029); the scout is told its two older tables in `scout/leads` are its to
   remove. Worktree `lead-facts` is landed and can go. Cat traits 0.1.2 is on the test registry and the reviewer
   passed its files; just-dna-lite's lead owes the run on real cats.
+  **Upstream 0.15.3** of format, compiler and enricher was published 29 Dec 00:54Z: ten small fixes, no reader
+  break, no recompile difference on their reference modules (their release notes, not measured here); the test
+  registry serves 0.15.2. Our pins already allow it and `uv.lock` holds what is installed. Move the lock only
+  after suite job 7060213 ends, since the jobs run from the shared environment, then run the suite again.
   **Seen and not mine:** Medicines 0.3.4 is on hold until Anton chooses how a place a file leaves out is read
   (just-dna-lite's lead asked him, 655888623); the cat round waits on the curator's Bengal wording (655914080) and
   the module seat's next build; kit v0.8.28 is held for the daily batch, the watchdog says when to move the pin.
