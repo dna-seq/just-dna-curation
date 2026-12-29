@@ -107,7 +107,16 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   Order amended on the scout's word (655653052): atrial fibrillation in `heart_vessels` and type 2 diabetes in
   `metabolism_kidneys` first, as patch versions of published modules; then cancer and immune. The scout's chart now
   shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
-- **State at 15:45 CET, 29 Dec: read this bullet first, then the three below.**
+- **State at 18:30 CET, 29 Dec: read this bullet first, then the four below.**
+  **Landed since:** an export reads the newer genome once (40b0ea37e); exports and `check rows` read each row and note once,
+  several at a time (869823ce6; every module's rows in 40 seconds, it was 400); `curate fetch` keeps a full text that came by the
+  browser (b5af20ba6). The suite passed on the second change in a copy of the tree, save one test that needs git history,
+  which passes in the clone.
+  **Dogs:** 0.1.3 (55 places) is on the test registry and waits for just-dna-lite's run on the eight dogs, then the review,
+  then goes public. Main holds 70 rows for the version after it. Thrombophilia 3.0.15 is public.
+  **A test on a copy of the tree** needs a real clone where it reads git (`test_seed.py`); a comparison of old and new output
+  found a crash that two of four modules hid.
+- **State at 15:45 CET, 29 Dec: it still holds for what it lists.**
   **Landed:** a genotype's own `flags` (d5f782949, for the dogs' males-only badge) and PMC's open-data store as a route of
   `curate fetch --supplement` (4ebab4ea4). The curator puts `males_only` on SLC3A1 and AMHR2, then the module seat builds dogs
   0.1.3 (55 places), meant as the first public version. The whole suite ran before the merge (batch 7061109, all 644 passed)
