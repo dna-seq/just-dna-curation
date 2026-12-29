@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Gut 0.3.17 on Polygon
+
+[Verified the test build](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656307194) against 0.3.16. All 412 changed headlines added only “/copy” across 209 sites. The genotype keys stayed the same. Await the cohort page after Coronary and Eyes. Check the three revised sections and whether the Barrett’s line explains that cancer is excluded.
+
 ## 29 December · Dog wording resolved
 
 [Cleared the two revised rows for testing](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656304758) after checking 89f0d0a18 on origin/main. The LGI2 title and both results now say usually. The SLC5A5 text counts the affected dog separately from eight healthy relatives. Review the rendered pages when Lite supplies them.
