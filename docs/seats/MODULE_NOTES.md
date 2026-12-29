@@ -2122,3 +2122,6 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
   explained). Told them, with the version number to correct and the Medicines rule to put on the desk.
 - **The reviewer cleared the eight new dog places for a test build** (656148471). The build waits only for the curator's
   two reworded texts (656147794).
+- **Cancer 2.1.5 and Pathogenic 2.0.5 passed just-dna-lite/lead's check on both genomes** (656158657). Their two questions are
+  answered: rs1800896 (IL10) left because ClinVar now calls it an uncertain risk allele without a star, and the
+  rs371680410 row is right (TPM1; the A>G record of the same rs number is RYR2's). Production waits for Anton only.
