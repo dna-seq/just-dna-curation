@@ -2290,14 +2290,14 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 
 ## 2026-12-29, ~20:30 by the machine's clock — START HERE
 
-Nothing is being built. Seven modules went to production today, each reviewed, with its report in its topic: thrombophilia 3.0.15, lipidmetabolism 3.0.17, coronary 2.4.19,
+Seven modules went to production today, each reviewed, with its report in its topic: thrombophilia 3.0.15, lipidmetabolism 3.0.17, coronary 2.4.19,
 gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4. The clone's kit pin is v0.8.30.
 
 | Waits | For whom |
 |---|---|
 | pathogenic 2.0.5, cancer 2.1.5, cardio 2.1.6 to production | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | Anton, https://github.com/longevity-genie/desk/issues/292 |
-| headlines with one figure for one copy and two: thrombophilia (140 results), sleep_rhythm_quirks (64), metabolism_kidneys (about 54) | the curator, no hurry (656309324); then a build of each |
+| thrombophilia 3.0.16, sleep_rhythm_quirks 1.0.20, metabolism_kidneys 0.1.6 (one figure for one copy and two, corrected in cf18264f4) | being built in `.worktrees/marks`; then test registry, family pages, review |
 
 **For the next version of each module**
 
@@ -2306,8 +2306,9 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 - **skin_looks:** "Higher acne odds" for "More acne" (656308825), once the curator has changed the rows.
 - **cat_traits:** correct "0.1.3 was not released" in the README.
 - **dog_traits:** the rest of the 87 candidates, as the curator writes them.
-- **cancer (after 2.1.5):** the 40 prostate rows marked `males_only` (D51, 656379620), the curator's, after the headline corrections. No release of its own. 2.1.5 waits for Anton
-  without the mark. At the build, check that all 40 rows carry it in the exported table and that the family page shows red for men only.
+- **cancer_risk (after 0.1.1, in production):** the 40 prostate rows are marked `males_only` (D51, cf18264f4). No release of its own (656379620). At the build, check that all 40 rows carry
+  it in the exported table and that the family page shows red for men only. This module is not `cancer`, whose 2.1.5 waits for Anton and has no part in this.
+- **lipidmetabolism (after 3.0.17):** two heart disease headlines near LPA, rs10455872 and rs3798220, give their figure to the version (cf18264f4). Too small for a release of its own.
 
 **How to work**
 
