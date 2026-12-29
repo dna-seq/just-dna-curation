@@ -2250,12 +2250,12 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 
 | Module | Where it is | Waits for |
 |---|---|---|
-| thrombophilia 3.0.15 | production, dbc59a5afbc3 | its page and the review; fixes ship as a new version |
-| lipidmetabolism 3.0.17 | test registry, a37ac5038047, content 99f133bc17db | the new page and the reviewer's word on it, then production |
-| coronary 2.4.19 | test registry, 6ed7516b45ea | page, review, then production |
-| gut_liver_teeth 0.3.16 | test registry, 36ee3726c21e | page, review, then production |
+| thrombophilia 3.0.15 | production, dbc59a5afbc3 | nothing; reviewed, report posted |
+| lipidmetabolism 3.0.17 | production, a37ac5038047 | nothing; reviewed, report posted |
+| coronary 2.4.19 | test registry, 6ed7516b45ea | the reviewer's word on its page (656295184), then production |
+| gut_liver_teeth 0.3.16 | test registry, 36ee3726c21e | the reviewer's word on its page (656295184), then production |
 | dog_traits 0.1.3 | test registry, 91d6d139ed2f | the run on eight dogs, review, then the first production release |
-| eyes_ears 0.3.13 | test registry, 1c9662fc5251; **held, never to production** | the curator's corrected rows, then a new version |
+| eyes_ears 0.3.14 (0.3.13 never goes to production) | building in `.worktrees/marks`, job 7061816 | export, comparison with 0.3.11, enrich, close, test registry, page, review, production |
 | cancer 2.1.5, pathogenic 2.0.5, cardio 2.1.6 | test registry | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | test registry | Anton, https://github.com/longevity-genie/desk/issues/292 |
 

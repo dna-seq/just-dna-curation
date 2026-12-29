@@ -1,5 +1,7 @@
 ## 2026-12-29
 
+- **lipidmetabolism 3.0.17 is in production** (just-dna-seq), cleared by the model-reviewer on the family page. It is byte for byte the version of the test registry (digest a37ac5038047).
+  **thrombophilia 3.0.15 passed its review** after the release.
 - **`curate fetch` no longer writes an abstract over an article.** A full text that came by the browser is served by no
   route of the command, so fetching that paper again ended at the abstract and replaced it (PMID 17460247, found by the
   curator). A text its sidecar records as the full text now stays, and the command says so and exits 0. A longer text
