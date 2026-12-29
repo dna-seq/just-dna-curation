@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 29 December · Four cohort pages reviewed
+
+[Cleared Cholesterol 3.0.17 and Gut 0.3.16, passed Thrombophilia 3.0.15 after publication](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656300283). The corrected Barrett’s labels are present and the cholesterol figure is absent. All available details opened at 390 and 1366 px. Five confirmation links opened the correct groups on fresh loads. All matched headlines agreed with Polygon. Five unmatched genotypes said no result. External destinations were intercepted and the remaining marked sites had no carrier to exercise.
+
+Coronary 2.4.19 awaits a new page from Lite. Recheck technical details after clicking the higher-risk links at rs5975828 and rs5929743. At 1366 px the first effect size extended 11 px into the next card. Check all 145 distinct risk targets for text outside the card and repeat the confirmation clicks.
+
 ## 29 December · Eyes rebuild and next seven dog results
 
 [Cleared the revised eye texts for a test build](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656294661). Check the new MYOC and TCF4 steps on the 0.3.14 cohort page. [Verified the GJA9 and PFKM corrections and reviewed the seven additions](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656294708). For the build after Dog traits 0.1.3 recheck the LGI2 section and both positive texts for usual timing, [estimated uncertainty](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656295004) and the SLC5A5 family counts.
