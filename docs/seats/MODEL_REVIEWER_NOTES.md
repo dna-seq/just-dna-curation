@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Eyes rebuild and next seven dog results
+
+[Cleared the revised eye texts for a test build](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656294661). Check the new MYOC and TCF4 steps on the 0.3.14 cohort page. [Verified the GJA9 and PFKM corrections and reviewed the seven additions](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656294708). For the build after Dog traits 0.1.3 recheck the LGI2 section and both positive texts for usual timing, [estimated uncertainty](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656295004) and the SLC5A5 family counts.
+
 ## 29 December · Scope of condition figures
 
 [Asked for a correction to Gut before production](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656283695). Check that prevalence and sex labels identify Barrett’s oesophagus in the combined cancer section or are omitted. The prevalence sample was low risk. On Thrombophilia verify both variant names remain visible with the French carrier figures. Check both the scout table and Lite’s copy when updated. Lite removed the mixed cholesterol estimate at beba689d. The registry README alone did not control the displayed value.
