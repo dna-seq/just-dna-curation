@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Three test builds with revised odds
+
+[Verified Polygon against the export](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656391642) at 4c3e4fa34 for Sleep 1.0.20, Thrombophilia 3.0.16 and Metabolism and kidneys 0.1.6. All 3,150 genotype headlines and conclusions matched including two insertions keyed by position and alleles. [Insomnia wording passed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656391591) at rs4751. Await cohort pages to check the revised units, restless legs exception and both clotting steps.
+
 ## 29 December · Odds wording across four modules
 
 [Passed the wording for the next builds](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656387070) at cf18264f4. Read SCARA5, CASR, RANBP17, MEIS1, SOX6, ZFHX4 and LPA. Checked 516 numerical headlines against the recorded figures and units, including counts on per-copy results. Suggested simplifying the handedness comparison. This was a wording check. Review the rendered pages at the next builds.
