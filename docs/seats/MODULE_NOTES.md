@@ -2125,3 +2125,14 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
 - **Cancer 2.1.5 and Pathogenic 2.0.5 passed just-dna-lite/lead's check on both genomes** (656158657). Their two questions are
   answered: rs1800896 (IL10) left because ClinVar now calls it an uncertain risk allele without a star, and the
   rs371680410 row is right (TPM1; the A>G record of the same rs number is RYR2's). Production waits for Anton only.
+
+## 2026-12-29, ~13:45 — Dog traits 0.1.2 on the test registry
+
+- **dog_traits 0.1.2**: digest 952c9ec8c25d, content 83af547d8fc6, built from 318e87a01 (rows cleared for a test build in
+  656148471). It replaces the 0.1.2 "drafted" lines above. No result line of 0.1.1 changed (compared line by line).
+- **0.1.1 ran on seven real dogs** (just-dna-lite/lead, 656178362); the reviewer was asked to read the pages and to say
+  which version goes public (656183659). My default: release 0.1.2 after a short run on the same dogs, and skip 0.1.1.
+- **On clearance:** the release steps of the 06:05 section, with the spec copied WITHOUT `logs/` and `published.json`; the
+  module is on no production registry yet, so it is a first release under just-dna-seq. The page goes into the dog_traits
+  topic once the reviewer has passed it, not before.
+- **The curator is writing ten more places** for the version after this one.

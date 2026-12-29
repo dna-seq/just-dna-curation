@@ -1,5 +1,9 @@
 ## 2026-12-29
 
+- **Dog traits 0.1.2 is on the test registry**, with 45 places in 40 genes and 29 sections. No result of 0.1.1 changed. The
+  README now says that the scaly skin change in PNPLA1 can be missed, because a file may write it as several smaller changes;
+  the run of 0.1.1 on seven real dogs showed this in a Golden Retriever. The allele check stays unknown for the same two coat
+  places. This version has not been run on a real dog yet.
 - **Two cautions for dogs with one copy are worded more exactly**, on the model-reviewer's reading. P2RY12: the heading says "possible bleeding", and
   the text says that nobody knows whether this change alone made the one dog bleed. PDE6A: the thinner layer in the eye after a high dose of sildenafil was
   measured against stored tissue from untreated dogs, not before and after, and the study cannot speak about usual doses.

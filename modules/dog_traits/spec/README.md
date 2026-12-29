@@ -1,10 +1,10 @@
-# Dog traits, version 0.1.1
+# Dog traits, version 0.1.2
 
-A module about one dog, for the person who lives with it. It reads 37 places in the dog's DNA, in 32 genes, and says what
-each is known to do. Thirty of them are changes that can make a dog ill. They concern the eyes, the nerves, the bladder, the
-blood, the skin, the jaw and teeth, the paws, and the way a dog handles some common medicines. One more goes with legs a
-little shorter than usual, and one with a blood count that can be misread in a healthy dog. Five decide the colour of the
-coat.
+A module about one dog, for the person who lives with it. It reads 45 places in the dog's DNA, in 40 genes, and says what
+each is known to do. Of them, 37 are changes that can make a dog ill. They concern the eyes, the nerves and muscles, the
+bladder, the blood, the skin, the jaw, mouth and teeth, the paws, and the way a dog handles some common medicines. One more
+goes with legs a little shorter than usual, and two with a blood test that can be misread in a healthy dog. Five decide the
+colour of the coat.
 
 **The first thing to read is the result on medicines (the gene ABCB1).** A vet who knows it can choose another drug or a
 smaller dose. The module is not a diagnosis, and no treatment should start, stop or change on it alone.
@@ -25,15 +25,20 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
 - **Urate stones in the bladder, from a leak the kidney cannot stop:** a dog with two copies passes uric acid in its
   urine, and that can form stones. All 247 Dalmatians in the study carried two copies. Not every such dog forms a stone.
   A dog that strains to pass urine, or passes none, is an emergency.
-- **Blindness that begins in the first months of life, from the light-sensing cells failing:** three changes in one gene,
-  each found in its own breed: Irish Setters, Sloughis and American Staffordshire Terriers. Each needs two copies. A dog
-  with one copy sees normally and can pass the change on.
+- **Blindness that begins in the first months of life, from the light-sensing cells failing:** five changes in three genes,
+  each found in its own breed. Three are in the gene PDE6B, in Irish Setters, Sloughis and American Staffordshire Terriers.
+  One is in PDE6A, in Cardigan Welsh Corgis, and one in IQCB1, in Pit Bull Terriers. These changes are linked to the
+  blindness when a dog has two copies of the same change. Other causes are possible. A dog with one copy can pass it on. In
+  one small study, three dogs with one copy of the PDE6A change were given a high dose of the medicine sildenafil, and their
+  light-sensing layer was thinner than in stored tissue from untreated dogs with one copy. The study cannot tell us whether
+  usual doses affect sight. A vet should know of the result if that medicine is planned.
 - **Weak, wobbly hind legs in old age, from a failing spinal cord (degenerative myelopathy):** a change in the gene SOD1.
   Two copies raise the chance of the illness, and they are a risk, not a diagnosis. In a study of five breeds, 96 of 100
   sick dogs had two copies, but so did 148 of 437 dogs not found to be ill. Signs usually begin at eight years or later.
   Other illnesses of the back look the same and some can be treated, so a dog with weak hind legs needs a vet.
 - **Sight that fails in adult life, from the light-sensing cells dying:** five changes, in the genes PRCD, ABCA4, SLC4A3,
-  TTC8 and NECAP1. A dog needs two copies of one of them. The PRCD change was found in sick dogs of 18 breeds, among them
+  TTC8 and NECAP1. These changes are linked to
+  the loss of sight when a dog has two copies of the same change. Other causes are possible. The PRCD change was found in sick dogs of 18 breeds, among them
   Poodles, Cocker Spaniels and Labradors. The ABCA4 change was studied in Labradors, which kept some sight for life. The
   SLC4A3 and TTC8 changes were studied in Golden Retrievers. The loss was most often found at about six years of age with the
   first, and at four and a half on average with the second. The evidence for the NECAP1 change is one litter of Giant Schnauzers, so nobody knows yet how many dogs with two
@@ -59,8 +64,8 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
 - **Loss of balance in adult life, from waste that builds up in the brain (ceroid lipofuscinosis):** a change in the gene
   ARSG, studied in American Staffordshire Terriers. All 138 sick dogs in one study had two copies, and so did 4 of 181
   well ones. In most, it began between three and five years of age with stumbling on turns, slopes or stairs.
-- **Scaly, flaking skin from puppyhood (ichthyosis):** two changes, and a dog needs two copies of one of them. The one in the
-  gene PNPLA1 was studied in Golden Retrievers, where it is often mild. The one in the gene NIPAL4 was studied in American
+- **Scaly, flaking skin from puppyhood (ichthyosis):** two changes, linked to the condition when a dog has two copies of the
+  same change. Other causes are possible. The one in the gene PNPLA1 was studied in Golden Retrievers, where it is often mild. The one in the gene NIPAL4 was studied in American
   Bulldogs: all 40 sick dogs had two copies, and none of the 760 well ones did. Skin and ear infections can follow, and a
   vet can treat them.
 - **Bleeding that is slow to stop (von Willebrand disease type 1):** a change in the gene VWF leaves the blood with little of a
@@ -86,13 +91,15 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
 - **A dry nose that crusts and cracks from a young age (nasal parakeratosis):** a change in the gene SUV39H2, studied in
   Labradors. All 26 sick dogs in one study had two copies, and none of the 375 others did. The sick dogs were otherwise
   healthy.
-- **An unsteady walk that begins in youth (hereditary ataxia):** two changes, and a dog needs two copies of one of them. The one
-  in the gene VPS11 was studied in Rottweilers, where the walk becomes high-stepping in young adult life and slowly gets
+- **An unsteady walk that begins in youth (hereditary ataxia):** two changes, linked to the condition when a dog has two copies
+  of the same change. Other causes are possible. The one in the gene VPS11 was studied in Rottweilers, where the walk becomes high-stepping in young adult life and slowly gets
   worse. The one in the gene KCNJ10 was studied in terriers, where it began at two to six months of age; many of those dogs
   also have twitching muscles, and some have seizures. A seizure or a stiff, overheated dog needs a vet at once.
-- **High pressure in the eye, which hurts and can blind (glaucoma):** a change in the gene ADAMTS17, studied in Shar-Pei. It is
-  not the ADAMTS17 change of the section on the lens. All 21 sick dogs in one study had two copies, and none of the 42 well
-  ones did. We have read only the study's summary. A red, cloudy or painful eye needs a vet the same day.
+- **High pressure in the eye, which hurts and can blind (glaucoma):** two changes, linked to the condition when a dog has two
+  copies of the same change. Other causes are possible. The one in the gene ADAMTS17 was studied in Shar-Pei; it is not the
+  ADAMTS17 change of the section on the lens, and we have read only the study's summary. The one in the gene ADAMTS10 was
+  studied in Beagles kept for research, where the pressure begins to rise at 8 to 16 months of age, before sight is lost. A
+  red, cloudy or painful eye needs a vet the same day.
 - **Legs a little shorter than usual on a body of ordinary length:** a change in the gene COL11A2, studied in Labradors from
   working lines. It takes two copies and does not show in every dog. The owners in the study reported no joint disease, so it
   is a matter of build and not an illness.
@@ -103,9 +110,23 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
   Five females with one copy had neither, so the risk for a female is uncertain. How many dogs with one copy ever form
   stones is not known. A dog that strains and passes no urine needs a vet at once.
 - **Paws that feel no pain and can be injured (acral mutilation syndrome):** a change near the gene GDNF, studied
-  in 250 dogs of four sporting breeds, among them French Spaniels and Pointers. With two copies the paws feel no pain. Some
-  puppies lick and bite them from about four months of age and can badly injure them, and one dog that felt nothing never
-  bit. In other breeds the risk is less certain.
+  in 250 dogs of four sporting breeds, among them French Spaniels and Pointers. In the four breeds
+  studied, dogs with two copies had reduced pain sensation in their paws. Some puppies lick and bite them from about four months of age and can badly injure them, and one dog that had lost the
+  feeling never bit. In other breeds the risk is less certain.
+- **Heavy bleeding after surgery or injury, from platelets that do not work well:** platelets are the blood cells that plug a
+  wound. A change in the gene ANO6 is known from German Shepherds and is linked to bleeding with two copies. A change in the
+  gene P2RY12 is known from Greater Swiss Mountain Dogs; with it a dog seldom bleeds by itself but can bleed heavily after an
+  operation. One dog with a single copy of it bled too, so one copy carries a warning as a precaution. We do not know
+  whether this change alone caused the bleeding. A vet should know before any operation or tooth extraction.
+- **A clotting test that is slow in a dog that does not bleed (prekallikrein deficiency):** a change in the gene KLKB1, found in
+  one dog. A common blood test, the aPTT, was slow in it, and yet it did not bleed. We have read only the study's summary. A
+  vet should still look for other causes of a slow test, because some of them do make a dog bleed.
+- **Painful sores in the mouth, with gums that draw back and lost teeth (catalase deficiency):** a change in the gene CAT. In
+  some dogs with two copies sores form in the mouth and teeth are lost. No study we read tells how many such dogs stay well.
+  Early care of the gums matters, and a vet should know of the result before teeth are pulled.
+- **Muscles that tire and grow weak from early life (congenital myasthenic syndrome):** a change in the gene CHRNE, linked to
+  the illness in Jack Russell Terriers with two copies. We have read only the study's summary, which does not count well
+  dogs. A puppy that tires after a few steps needs a vet soon.
 - **Coat colour: brown, solid black, or red to yellow:** five changes that are read together. Brown needs two changes, from
   any of three places. One copy of the solid black change is enough. Two copies of the red change hide the other two in the coat,
   though not in the nose. A coat colour is neither good nor bad for the dog.
@@ -139,21 +160,35 @@ puppies, and the bladder stones of cystine.
 | Few but large platelets in a healthy dog, which a blood test can misread | not applicable | not applicable | One change goes with it in Norfolk and Cairn Terriers that carry it twice |
 | A dry nose that crusts and cracks from a young age (nasal parakeratosis) | not applicable | not applicable | One change goes with it in Labradors that carry it twice |
 | An unsteady walk that begins in youth (hereditary ataxia) | not applicable | not applicable | One change goes with it in Rottweilers and another in Jack Russell and related terriers, in dogs that carry one of them twice; there are many other causes |
-| High pressure in the eye, which hurts and can blind (glaucoma) | not applicable | not applicable | One change goes with it in Shar-Pei that carry it twice |
+| High pressure in the eye, which hurts and can blind (glaucoma) | not applicable | not applicable | One change goes with it in Shar-Pei and another in Beagles, in dogs that carry one of them twice |
 | Legs a little shorter than usual on a body of ordinary length | not applicable | not applicable | One change goes with it in working Labradors that carry it twice; it is a matter of build, not an illness |
 | Bladder stones of cystine, from a leak the kidney cannot stop (cystinuria) | not yet found | not yet found | One change goes with the stones in Australian Cattle Dogs that carry it twice, and in some males that carry it once; for females with one copy the risk is uncertain, and how many dogs with one copy form stones is not known |
 | Paws that feel no pain and can be injured (acral mutilation syndrome) | not applicable | not applicable | One change goes with it in four sporting breeds, in dogs that carry it twice; in other breeds the risk is less certain |
+| Heavy bleeding after surgery or injury, from platelets that do not work well | not applicable | not applicable | One change goes with it in German Shepherds that carry it twice, and another in Greater Swiss Mountain Dogs, where a dog with one copy bled too |
+| A clotting test that is slow in a dog that does not bleed (prekallikrein deficiency) | not applicable | not applicable | One change was found in a single dog; it is not known to make a dog ill |
+| Painful sores in the mouth, with gums that draw back and lost teeth (catalase deficiency) | not applicable | not applicable | One change goes with it in some dogs that carry it twice; how many such dogs stay well is not known |
+| Muscles that tire and grow weak from early life (congenital myasthenic syndrome) | not applicable | not applicable | One change goes with it in Jack Russell Terriers that carry it twice |
 | Coat colour: brown, solid black, or red to yellow | not applicable | not applicable | Each change sets the colour by itself or together with one of the others |
 
 ## What this module cannot tell you
 
 - **Nothing about how common a version is.** No reference collection for dogs supports a word such as "rare". Where a count is
   given, it is a count of the dogs in one named study or screen.
-- **Nothing about the genes left out.** This is an early version with 37 places. Many more inherited illnesses
+- **Nothing about the genes left out.** This is an early version with 45 places. Many more inherited illnesses
   are known and not yet in it, and so are the coat's pattern (ASIP) and the diluted blue or fawn coat (MLPH). Their absence
   says nothing about your dog.
 - **A place missing from a dog's file is not a result.** Many files list only the places where the dog differs from the reference
   dog.
+- **The scaly skin change in the gene PNPLA1 can be missed.** It replaces three letters with eight, and a file may write it as
+  several smaller changes. The place is then shown as not read, even in a dog that has the change. We saw this in one Golden
+  Retriever with two copies. For a dog with scaly skin, ask a vet about a test for this change alone.
+
+## What changed in 0.1.2
+
+- **Eight more places.** Four sections are new: heavy bleeding after surgery, a slow clotting test, sores in the mouth, and
+  muscles that tire. The sections on early blindness and on high pressure in the eye gained the other three places.
+- The descriptions of several sections now say that other causes are possible.
+- A new line under "What this module cannot tell you" says when the PNPLA1 change can be missed.
 
 ## What changed in 0.1.1
 
@@ -179,7 +214,9 @@ The first release: ten places in the DNA, in four sections.
   29738490 for PNPLA1; PMID 28122049 for NIPAL4; PMIDs 31131110 and 23911791 for VWF; PMIDs 23613799 and 23746554 for CUBN; PMID 18723470 for AMHR2;
   PMID 27187611 for SLC37A2; PMID 30877375 for ENAM; PMID 25060661 for TUBB1; PMID 24098150 for SUV39H2; PMID 29945969 for
   VPS11; PMIDs 24708069, 25998802 and 37905444 for KCNJ10; PMID 23527306 for COL11A2; PMIDs 24001348 and 41600767 for SLC3A1;
-  PMID 28033318 for GDNF. Positions and dog counts of the disease changes: Donner 2023 (PMID 36848397).
+  PMID 28033318 for GDNF; PMIDs 18775863, 10393029 and 31884640 for PDE6A; PMIDs 24045995 and 33781914 for IQCB1; PMIDs
+  21379321, 38130820 and 42958933 for ADAMTS10; PMIDs 26414452, 19854246 and 23061683 for ANO6; PMIDs 21554368, 28800150 and
+  36815741 for P2RY12; PMID 20736516 for KLKB1; PMIDs 11137458 and 27525650 for CAT; PMID 26429099 for CHRNE. Positions and dog counts of the disease changes: Donner 2023 (PMID 36848397).
 - **Positions.** The rows stand on CanFam3.1, the assembly their papers use. For the published tables each position is recomputed on
   the newest assembly, ROS_Cfam_1.0, and its letters are checked there. The papers for the brown and red changes print no position,
   so those four were worked out from the protein change on CanFam3.1; the solid black one comes from a later paper (PMID 31658272).
