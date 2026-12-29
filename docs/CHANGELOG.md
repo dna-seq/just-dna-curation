@@ -1,5 +1,6 @@
 ## 2026-12-29
 
+- **gut_liver_teeth 0.3.16 is in production** (just-dna-seq), cleared by the model-reviewer on the family page, with the digest of the test registry (36ee3726c21e).
 - **Gut and Skin: 239 results say that their figure is per copy.** Diverticular disease, inguinal hernia, irritable bowel, acne and hand eczema had a figure in the headline and a text that said the
   study does not state how two copies compare with one. The studies name their programs (SAIGE, BOLT-LMM, REGENIE), and each program's own paper or manual says that it counts copies; the notes quote it.
   Six more results already read as per copy now say so in the headline (melanoma, red hair, atopic dermatitis).
