@@ -39,7 +39,7 @@ genotypes:
     passes no urine needs a vet at once. Your vet can test the urine and plan food and medicine.
 - genotype: T/TCACCAC
   state: risk
-  phenotype: 'Cystine bladder stones: one copy'
+  phenotype: 'Bladder stones in males: one copy'
   conclusion: >-
     Your dog carries one copy of six missing letters in the gene SLC3A1. The warning is for males, above all males
     that are not castrated. In two small studies of Australian Cattle Dogs, three males with one copy had had bladder
