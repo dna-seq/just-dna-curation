@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Dog traits 0.1.4 on Polygon
+
+[Verified the test build](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656329127) against the export at 5ed26e317. All 210 genotype results matched and the previous 165 rows were unchanged. Await the eight dogs under the standard filter. Check the one-copy GJA9 warning, CNGB1 when the replacement is split or missing, and all seven new introductions at phone width. Production digests for Eyes 0.3.14, Gut 0.3.17 and Skin 0.4.14 match the reports reviewed.
+
 ## 29 December · Skin cohort cleared
 
 [Cleared Skin 0.4.14](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656326371). All 426 rows opened at phone and desktop widths without horizontal overflow. All 2,869 matched headlines agreed with Polygon. Every expanded acne row showing an odds figure explained that the difference between one copy and two is unknown. The MITF family-history text was available only in the module. External destinations were intercepted. Check “Higher acne odds” at the next wording pass.
