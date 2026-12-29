@@ -1,0 +1,91 @@
+gene: ANO6
+group: platelet_bleeding_lead
+trait: platelet_bleeding
+verdict: added
+verdict_reason: >-
+  A splice change in ANO6 (TMEM16F) behind a platelet disorder of German Shepherds, canine Scott syndrome. Tier F: it
+  travels with the disorder and the protein is gone from the platelets (pmid-26414452#q1), which fail at their job
+  (pmid-26414452#q2). It takes two copies (pmid-26414452#q3): 12 of 40 puppies of well parents had the disorder
+  (pmid-19854246#q1). The signs are from eleven pet dogs chosen because they bled (pmid-23061683#q1, #q2), told by
+  blood tests and not by this change. The place is the survey's (pmid-36848397#q42) and the codon's: on XM_005636953.3,
+  reverse strand, it is the first letter after an exon, the G of the GT a splice site needs.
+tier:
+  value: F
+  cites:
+  - pmid-26414452#q1
+  - pmid-26414452#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-23061683#q1
+- token: 'abstract_only'
+  cites:
+  - pmid-26414452#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q42
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Scott syndrome bleeding: no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene ANO6, the ordinary pair, and none of this change. Bleeding
+    that does not stop has other causes, and it needs a vet at once.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Scott syndrome bleeding: one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene ANO6. In a family of German Shepherds, the parents of dogs
+    with this illness had normal clotting tests themselves, so one copy is a carrier. A dog with one copy passes it to
+    about half of its puppies, and two carriers can have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Scott syndrome bleeding: two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene ANO6. Platelets are the blood cells that plug a wound.
+    With this pair, they lack a protein they need, and a wound can bleed for long. The illness is known from German
+    Shepherds. Among eleven pet dogs that bled, bleeding after an operation was the most common sign, and some had
+    nosebleeds. The study chose dogs because they bled, so it cannot tell how many never do. In a survey of about a
+    million dogs, 37 carried two copies. Tell your vet before any operation or tooth extraction, so that the vet can
+    prepare for bleeding. Transfused platelets helped most of the dogs.
+studies:
+- note: pmid-26414452
+  quote: q1
+  role: anchor
+  trait: platelet_bleeding
+  population: >-
+    German Shepherd families with the disorder
+  study_design: family study
+  statistical_test: >-
+    Reading the gene in families and looking for its protein in platelets
+  curator: claude-opus-5-6
+- note: pmid-19854246
+  quote: q1
+  role: other
+  trait: platelet_bleeding
+  population: >-
+    40 puppies from six matings of German Shepherds that carry the disorder
+  study_design: family study
+  statistical_test: >-
+    A blood test in each puppy; the change was not yet known
+  curator: claude-opus-5-6
+- note: pmid-23061683
+  quote: q2
+  role: other
+  trait: platelet_bleeding
+  population: >-
+    Eleven pet German Shepherds that had bled
+  study_design: case series
+  statistical_test: >-
+    Reading the records of dogs diagnosed by blood tests of their platelets
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q42
+  role: other
+  trait: platelet_bleeding
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

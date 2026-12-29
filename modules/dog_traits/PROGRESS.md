@@ -15,18 +15,30 @@ The curator's order of work for this module, and why that order.
   2026-12-25: `curate fetch` (no text), the literature tools (no open copy), a headless browser (the publisher's
   robot check, not passed). A person with library access is asked in the dog_traits topic.
 - **The rest of the survey's list.** `scout/leads/rm48-dog-candidates.tsv` names 87 changes for which the survey found a dog
-  with two copies. Most of the top of it has rows now. Next: KLKB1, CAT, ANO6 and ADAMTS10, then IQCB1, PDE6A and P2RY12, then on
-  by the number of such dogs. CHRNE (pmid-28508416) has no text yet.
+  with two copies. The top of it has rows now; go on down by the number of such dogs.
+- **CHRNE in Heideterriers and Smooth Fox Terriers (5:31707449 A>AG, 12 dogs with two copies) waits for its papers**,
+  pmid-28508416 and pmid-38853290, and so does the English Springer Spaniels' change (5:31707451 C>A). Tried 2026-12-29: `curate
+  fetch` (no text, and neither has an abstract), and a headless browser (Wiley answered 403 to both). Library access would settle it.
 - **ENAM's five-letter deletion (Italian Greyhounds) has a note and no row.** The summary counts no dogs by their copies
   (pmid-23638899); the full text is wanted. On CanFam3.1 it is 13:59946492 ACTTTC>A.
 - **The first paper on VWF's type 1 change is still to find.** The row stands on one later study of one breed.
-- **Read on CanFam3.1 and give the change their paper prints:** KLKB1 and CAT.
 - **SOD1 is written; ASIP and MLPH, the other two genes once above the chromosome limit, are not.** The installed library
   names all 38 dog chromosomes, so nothing blocks them. They are coat colours and come after the illnesses.
-- **The README needs a heritability line for each of the thirteen newest sections** (the module seat's; the lines are in
+- **The README needs a heritability line for each of the sections added on 2026-12-29** (the module seat's; the lines are in
   the dog_traits topic).
 
 ## Done
+
+- **Eight more rows, 2026-12-29, the fourth batch**, which makes 45 rows. Tier F: CAT, ANO6, P2RY12, ADAMTS10, IQCB1, PDE6A, CHRNE (Jack
+  Russell Terrier). Tier B: KLKB1, one dog. ANO6, P2RY12, IQCB1 and CHRNE rest on abstracts for the change itself, and none of those abstracts
+  counts dogs by their copies.
+  - Each place gives the change its paper prints when the gene is translated on CanFam3.1, but two: KLKB1's abstract names only the exon
+    and the part of the protein, which fit, and ANO6's says only that a splice site is changed, which the place is.
+  - The survey prints IQCB1's added letter as the gene reads it (C). The gene runs on the reverse strand, so the row is T>TG.
+  - ADAMTS10's second study is of the same illness in dogs bred for research, so it is not counted as an independent set.
+  - P2RY12 marks one copy as a risk: one dog with one copy bled after surgery, and her platelets failed the test. A sire with two
+    copies was not known to bleed. The text says both.
+  - CHRNE: the survey met no dog with two copies, so the text asks for a second test when a grown, strong dog reads so.
 
 - **Eight more rows, 2026-12-29, the third batch**, which makes 37 rows. Tier F: GDNF. Tier S: KCNJ10. Tier A: SUV39H2, VPS11, TTC8, ADAMTS17's
   six-letter deletion, COL11A2, SLC3A1. ADAMTS17's paper is held as an abstract; the others were read whole.

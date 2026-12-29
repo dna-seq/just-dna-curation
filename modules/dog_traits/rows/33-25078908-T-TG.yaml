@@ -1,0 +1,93 @@
+gene: IQCB1
+group: early_blindness_lead
+trait: early_blindness
+verdict: added
+verdict_reason: >-
+  An added letter in IQCB1, also called NPHP5, behind an early loss of sight (crd2) in Pit Bull Terriers. Tier F: the
+  scan of the genome pointed there in sick dogs (pmid-24045995#q1), which carry the change (pmid-24045995#q2) and whose
+  light-sensing cells are abnormal from three weeks (pmid-24045995#q4), and a working copy of the gene put into the
+  eyes of dogs with the change brought sight back (pmid-33781914#q1, #q2). The survey found all three dogs with two
+  copies blind by one year (pmid-36848397#q48). No counts of well dogs are in the abstracts. The place is the survey's
+  (pmid-36848397#q44) and the codon's: the survey prints the added letter as the gene reads it, C; the gene runs on the
+  reverse strand of XM_535758.5, so the genome gains a G, and 33:25078908 T>TG is the leftmost spelling.
+tier:
+  value: F
+  cites:
+  - pmid-24045995#q1
+  - pmid-24045995#q2
+  - pmid-33781914#q1
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-24045995#q2
+- token: 'abstract_only'
+  cites:
+  - pmid-24045995#q2
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q44
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Early blindness (Pit Bull): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene IQCB1, and none of the added letter found in Pit Bull Terriers that
+    go blind early. Dogs lose their sight for many other reasons, several of them inherited, so a dog that bumps into
+    things still needs a vet.
+- genotype: T/TG
+  state: neutral
+  phenotype: 'Early blindness (Pit Bull): one copy'
+  conclusion: >-
+    Your dog carries one copy of an added letter in the gene IQCB1, found in Pit Bull Terriers that go blind early. The
+    early loss of sight goes with two copies, so one copy is a carrier. A dog with one copy passes it to about half of
+    its puppies, and two carriers can have sick puppies.
+- genotype: TG/TG
+  state: risk
+  phenotype: 'Early blindness (Pit Bull): two copies'
+  conclusion: >-
+    Your dog carries two copies of an added letter in the gene IQCB1. In Pit Bull Terriers, this pair goes with early
+    blindness: the light-sensing cells of the eye are already abnormal at three weeks of age. A survey looked at three
+    dogs of mixed breed with this pair. All three bumped into things or were clumsy from three to five months of age,
+    and all were blind by one year. In a survey of about a million dogs, 16 carried two copies. Have a vet look at your
+    dog's eyes. No treatment is on offer yet, though a working copy of the gene brought sight back in research dogs.
+studies:
+- note: pmid-24045995
+  quote: q2
+  role: anchor
+  trait: early_blindness
+  population: >-
+    Pit Bull Terriers with an early loss of sight and their relatives
+  study_design: family study
+  statistical_test: >-
+    Searching the genome for what sick dogs share, then reading the genes there
+  curator: claude-opus-5-6
+- note: pmid-33781914
+  quote: q1
+  role: other
+  trait: early_blindness
+  population: >-
+    Research dogs with the change
+  study_design: functional study
+  statistical_test: >-
+    Putting a working copy of the gene into the eye
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q48
+  role: replication
+  trait: early_blindness
+  population: >-
+    Three dogs of mixed breed with two copies
+  study_design: case series
+  statistical_test: >-
+    Reading the dogs' veterinary records
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q44
+  role: other
+  trait: early_blindness
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

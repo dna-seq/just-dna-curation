@@ -1,0 +1,88 @@
+gene: ADAMTS10
+group: eye_pressure_lead
+trait: eye_pressure
+verdict: added
+verdict_reason: >-
+  The change behind high pressure in the eye in a colony of Beagles, ADAMTS10 glycine 661 to arginine. Tier F: it
+  travels with the illness in the colony (pmid-21379321#q1, #q2, #q3) and the changed protein lasts less than half as
+  long in the fluid of the eye (pmid-21379321#q5). Of 48 well Beagles from outside, one had one copy and none two
+  (pmid-21379321#q4). A later study of 39 sick dogs with two copies and 14 well ones without (pmid-38130820#q1, #q2) is
+  of the same colony's illness, so not an independent set. The place is the survey's (pmid-36848397#q43) and the
+  codon's: on XM_022406268.1, reverse strand, codon 661 is GGG with its first letter at 20:53096339; the paper prints
+  an older build.
+tier:
+  value: F
+  cites:
+  - pmid-21379321#q3
+  - pmid-21379321#q5
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-21379321#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q43
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'High eye pressure (Beagle): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene ADAMTS10, the ordinary pair, and none of the change found
+    in Beagles with high pressure in the eye. A red, cloudy or painful eye still needs a vet the same day.
+- genotype: C/T
+  state: neutral
+  phenotype: 'High eye pressure (Beagle): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene ADAMTS10. In the Beagles studied, dogs with one copy were
+    well, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can
+    have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'High eye pressure (Beagle): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene ADAMTS10. In a family of Beagles kept for research, this
+    pair goes with high pressure in the eye, which begins at 8 to 16 months of age. Without treatment, the dogs slowly
+    lose their sight. In a later study, the 39 sick dogs all had this pair, and none of the 14 well ones did. In a
+    survey of about a million dogs, 21 carried two copies. Ask your vet to measure the pressure in both eyes now and at
+    regular visits, since it rises before sight is lost. A red, cloudy or painful eye needs a vet the same day.
+studies:
+- note: pmid-21379321
+  quote: q3
+  role: anchor
+  trait: eye_pressure
+  population: >-
+    A family of Beagles with the illness, 19 sick dogs and 10 carriers among them, and 48 well Beagles from outside
+  study_design: family study
+  statistical_test: >-
+    Searching the genome for what sick dogs share, then testing how long the changed protein lasts
+  curator: claude-opus-5-6
+- note: pmid-38130820
+  quote: q1
+  role: other
+  trait: eye_pressure
+  population: >-
+    53 dogs bred for research, 39 of them sick
+  study_design: case-control
+  statistical_test: >-
+    Measuring the pressure in the eye in dogs with a known pair
+  curator: claude-opus-5-6
+- note: pmid-42958933
+  quote: q1
+  role: other
+  trait: eye_pressure
+  population: >-
+    192 dogs of 71 breeds with sick eyes
+  study_design: case series
+  statistical_test: >-
+    Testing each dog for known changes
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q43
+  role: other
+  trait: eye_pressure
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

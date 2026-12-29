@@ -1,0 +1,86 @@
+gene: CAT
+group: mouth_sores_lead
+trait: mouth_sores
+verdict: added
+verdict_reason: >-
+  The change that leaves a dog's red blood cells without catalase, CAT alanine 327 to threonine (pmid-11137458#q4).
+  Tier F: the changed protein breaks down fast (pmid-11137458#q1, #q2) and none is left in young red cells
+  (pmid-11137458#q3), and in the survey's follow-up four of six dogs with two copies had sick gums, the other two not
+  settled (pmid-36848397#q49). A pet Beagle with two copies had gangrene of the mouth (pmid-27525650#q1). No study held
+  here counts well dogs with two copies, and the text says so. The place is the survey's (pmid-36848397#q41) and the
+  codon's: on NM_001002984.1, reverse strand, codon 327 is GCT with its first letter at 18:33397548.
+tier:
+  value: F
+  cites:
+  - pmid-11137458#q2
+  - pmid-11137458#q3
+  - pmid-36848397#q49
+flags:
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q41
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Sores of the mouth: no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene CAT, the ordinary pair, and none of this change. Sore gums
+    have many other causes, tartar among them, so they still need a vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Sores of the mouth: one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene CAT. The dogs with sores in the studies we read had two
+    copies, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can
+    have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Sores of the mouth: two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene CAT. The red blood cells then lack catalase, a protein
+    that breaks down hydrogen peroxide. In some dogs with this pair, painful sores form in the mouth, the gums draw
+    back and teeth are lost. A survey looked at six such dogs: four had this illness, some of them before two years of
+    age, and the other two were not settled. No study we read tells how many dogs with this pair stay well. In a survey
+    of about a million dogs, 135 carried two copies. Look at the gums often, and show your vet any sore, bleeding or
+    bad smell early. Tell the vet about this result before teeth are pulled, because repairs in the mouth often failed.
+studies:
+- note: pmid-11137458
+  quote: q2
+  role: anchor
+  trait: mouth_sores
+  population: >-
+    Beagles without catalase in their red blood cells, and ordinary dogs
+  study_design: functional study
+  statistical_test: >-
+    Making the changed protein in cells and timing how fast it breaks down
+  curator: claude-opus-5-6
+- note: pmid-27525650
+  quote: q1
+  role: other
+  trait: mouth_sores
+  population: >-
+    One pet Beagle with two copies, found among almost 7,000 dogs
+  study_design: case report
+  statistical_test: >-
+    Testing many dogs for known changes and following one of them
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q49
+  role: replication
+  trait: mouth_sores
+  population: >-
+    Six dogs with two copies, one a Basset Hound and the others of mixed breed
+  study_design: case series
+  statistical_test: >-
+    Reading the dogs' veterinary records
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q41
+  role: other
+  trait: mouth_sores
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

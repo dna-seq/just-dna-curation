@@ -1,5 +1,12 @@
 ## 2026-12-29
 
+- **Dog traits gains eight more results, in eight new rows and four new sections**, which makes 45 rows: painful sores of the mouth (CAT),
+  heavy bleeding after surgery in German Shepherds (ANO6) and Greater Swiss Mountain Dogs (P2RY12), high pressure in the eye in Beagles
+  (ADAMTS10), early blindness in Pit Bull Terriers (IQCB1) and Cardigan Welsh Corgis (PDE6A), muscles that tire in Jack Russell Terriers
+  (CHRNE), and a clotting test that is slow in a dog that does not bleed (KLKB1). One copy of the P2RY12 change is marked a risk too, because a
+  dog with one copy bled after surgery. The large survey prints the added letter of IQCB1 as the gene reads it, so the row carries its partner
+  on the genome's own strand. The Heideterriers' change in CHRNE waits: both of its papers are closed to us. The rows are not in any
+  published version yet.
 - **Dog traits 0.1.1 is on the test registry**, with all 37 places in 32 genes and 25 sections. It is the module's first
   version on any registry. The export, row, reader, indel and quote checks pass. The allele check finds no mismatch and stays
   unknown for two coat places (CBD103 and MC1R), where the newest dog genome carries the other version. Nobody has run this
