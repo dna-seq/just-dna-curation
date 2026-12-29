@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 29 December · Cat traits 0.1.4 awaiting the real-cat comparison
+
+[Polygon check](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655984643) matched the digest, three parquet checksums and all 117 genotype rows to the export. All 87 previous rows are unchanged. Reading the assembly chain directly gave one matching interval for each new site, including the full deletion spans. This checks coordinates, not independent sequence or database confirmation.
+
+[storage disease review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655950005). Verified the GM2A uncertainty and ARSB pairing revisions at 99d8499ca. [Requested real cats](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655956177) after checking survey S3. Column N has two carriers, CS01368 and CS08564. Column M is empty for CS02298. Check the real-cat reports on arrival. [Ensembl lookups](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655955953) remain unknown for GLB1 and IDUA plus the earlier PKD1 and PKLR.
+
 ## 29 December · Cat traits 0.1.3 cleared with the corrected comparison
 
 [Polygon 0.1.3](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655936822) matches all 87 exported rows. [CMAH recheck](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655945260) matched the B2:4644950 calls and conclusions to input and export across all 73 cases. Both widths distinguish an absent site from an incomplete reading. Neither yields a result.
@@ -8,7 +14,6 @@
 
 [Release verdict and rebuilt five-cat page](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655950338). Rechecked the latest run against survey S3. Neither split nor separate records duplicate results. Two separate records give only the common change as disclosed. The [six-breed attachment](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655947467) matches the run. Rebuilt the five-cat page with Lite 0b951bf4 on copies of the latest annotations. Loading text appears and clears. All five links reach the appropriate test at both widths. [Updated five-cat page](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655956395) with Lite 6d7b54fd. All five links open the selected cat’s conclusion first on both widths, each tested offline after a fresh load.
 
-Next build only: [storage disease review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655950005). Verified the GM2A uncertainty and ARSB pairing revisions at 99d8499ca. [Requested real cats](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655956177) after checking survey S3. Column N has two carriers, CS01368 and CS08564. Column M is empty for CS02298. Check the export and reports on arrival. [Ensembl lookups](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/655955953) remain unknown for GLB1 and IDUA plus the earlier PKD1 and PKLR.
 
 ## 29 December · Blood type wording ready for test build
 
