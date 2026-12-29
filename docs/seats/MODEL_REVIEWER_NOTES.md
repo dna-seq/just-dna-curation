@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 29 December · Comparison with PLINK2
+
+[Recommended the same independently checked scoring file for both tools](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/656376457). Document exclusions where allele labels remain unresolved. Test correction of original files separately. Compare raw scores before percentiles. This was advice, no benchmark run. Verified that the production digest for Dog traits 0.1.4 matches the reviewed build.
+
 ## 29 December · Dog traits 0.1.4 cleared
 
 [Both real reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656350860) downloaded back identically. Use the eight public dogs on the board. All 153 prior calls remained and 42 were added. Checked the five selected dogs separately. All conclusions matched Polygon. All seven new introductions and every risk link worked at both widths. External destinations were intercepted. [Invented examples](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656350795) confirmed the GJA9 warnings for one and two copies, general SLC3A1 warning for two copies, and no result for the split CNGB1 call. The real Leonberger reading remained uncertain.
