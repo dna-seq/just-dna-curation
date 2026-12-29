@@ -107,7 +107,7 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   Order amended on the scout's word (655653052): atrial fibrillation in `heart_vessels` and type 2 diabetes in
   `metabolism_kidneys` first, as patch versions of published modules; then cancer and immune. The scout's chart now
   shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
-- **State at 18:30 CET, 29 Dec: read this bullet first, then the four below.**
+- **State at 17:45 CET, 29 Dec: read this bullet first, then the four below.**
   **Landed since:** an export reads the newer genome once (40b0ea37e); exports and `check rows` read each row and note once,
   several at a time (869823ce6; every module's rows in 40 seconds, it was 400); `curate fetch` keeps a full text that came by the
   browser (b5af20ba6). The suite passed on the second change in a copy of the tree, save one test that needs git history,
