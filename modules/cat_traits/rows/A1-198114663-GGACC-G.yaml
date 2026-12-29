@@ -28,8 +28,9 @@ genotypes:
   conclusion: >-
     Your cat carries two copies of a four-letter deletion in the gene GM2A, which was found in cats with a fatal brain
     disease. Their signs began at about 14 months: clumsy movement, and a strong startle at sharp sounds. We have read
-    only the study's summary, which does not say how many cats were tested, so this result is not marked as a risk.
-    Show it to your vet all the same, above all if your cat moves clumsily or startles easily.
+    only the study's summary, which does not say how many cats were tested, so this result is marked neutral. Neutral
+    here means uncertain, not harmless. Show it to your vet all the same, above all if your cat moves clumsily or
+    startles easily.
 - genotype: G/GGACC
   state: neutral
   phenotype: 'Brain disease GM2 (GM2A): one copy'

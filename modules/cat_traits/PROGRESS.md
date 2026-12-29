@@ -70,6 +70,7 @@ The curator's order of work for this module, and why that order.
   - The survey's S2 Table prints the two ARSB places under each other's names; its S3 Table and main text agree with each other.
   - No row, each resting on one sick cat or one line of cats: NPC1 H441P (28233346), NPC2 V126M (37458497), GUSB S475A with
     R476W (26118695), SMPD1 W339* (32347185), HEXB 25-letter inversion (15081585). The last is the best of them for a later round.
+  - The model-reviewer cleared the texts for a test build (655950005); GM2A and ARSB reworded on their points.
   - The README needs a heritability line for each of the three sections (the module seat's; wording sent).
 - **ABCB1 labels** now read "ABCB1 deletion: N copies", the heading carrying the medicine context (the reviewer, 655774505).
 - **Order of work from 2026-12-28 (Anton through the lead, 655721183):** cats and dogs up to a build on real animals,

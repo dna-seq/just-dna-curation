@@ -36,8 +36,9 @@ genotypes:
   conclusion: >-
     Your cat carries one copy of the G version in the gene ARSB. The severe illness takes two copies, so one copy is a
     carrier. A cat with one copy passes it to about half of its kittens, and two carriers can have sick kittens. One
-    caution: cats that also carry another change in this gene, called D520N and seen in healthy Siamese, look normal
-    but often get joint disease. This report does not read D520N, so tell your vet if your cat is stiff or lame.
+    caution: when the other copy carries another change in this gene, called D520N and seen in healthy Siamese, cats
+    look normal but often get joint disease. This report does not read D520N, so tell your vet if your cat is stiff or
+    lame.
 - genotype: G/G
   state: risk
   phenotype: 'Bone storage disease VI: two copies'
