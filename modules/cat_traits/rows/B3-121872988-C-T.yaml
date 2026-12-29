@@ -1,0 +1,65 @@
+gene: NPC2
+group: niemann_pick_lead
+trait: niemann_pick
+verdict: added
+verdict_reason: >-
+  A change in NPC2 found in two sick kittens of one litter in Italy, c.82+5G>A, five letters into intron 1
+  (pmid-25396745#q1). Tier F: in the sick cat's cells the RNA keeps 105 letters of the intron and the protein comes out
+  too large (pmid-25396745#q3, #q4), and the sick cat had two copies and its mother one (pmid-25396745#q1, #q2). The
+  set is as small as a set can be, one sick cat with its genotype printed; the paper does not state the second
+  kitten's, and the text says one. A little normal RNA remains (pmid-25396745#q5). The 2022 survey found no cat with
+  it. The place is the survey's (pmid-35709088#q49) and the exon's: on XM_003987833.5, reverse strand, exon 1 ends at
+  B3:121872993, so the fifth letter after it is B3:121872988 and the gene's G>A is C>T here.
+tier:
+  value: F
+  cites:
+  - pmid-25396745#q1
+  - pmid-25396745#q3
+flags:
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-35709088#q49
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Niemann-Pick disease (NPC2): no copies'
+  conclusion: >-
+    Your cat carries two copies of the C version in the gene NPC2, the ordinary pair, and none of this change. Other
+    changes cause the same illness, so an unsteady kitten still needs a vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Niemann-Pick disease (NPC2): one copy'
+  conclusion: >-
+    Your cat carries one copy of the T version in the gene NPC2. The mother of two sick kittens had one copy. The
+    illness takes two copies, so one copy is a carrier. A cat with one copy passes it to about half of its kittens, and
+    two carriers can have sick kittens.
+- genotype: T/T
+  state: risk
+  phenotype: 'Niemann-Pick disease (NPC2): two copies'
+  conclusion: >-
+    Your cat carries two copies of the T version in the gene NPC2. With this pair, cholesterol gets stuck inside cells
+    and harms the brain. It is known from one litter in Italy: two kittens fell ill, and the one whose result was
+    published had this pair. Tremor and an unsteady walk began at about three months. One died at 10 months and the
+    other was put down at 21 months. Show this result to your vet. If your cat is older than that and well, the reading
+    may be wrong, and a vet can have it tested again.
+studies:
+- note: pmid-25396745
+  quote: q1
+  role: anchor
+  trait: niemann_pick
+  population: >-
+    Two sick kittens of one litter in Italy, and their mother
+  study_design: case report
+  statistical_test: >-
+    Reading the gene in a sick kitten and its mother, then its RNA and protein in the kitten's cells
+  curator: claude-opus-5-6
+- note: pmid-35709088
+  quote: q49
+  role: other
+  trait: niemann_pick
+  population: >-
+    11,036 cats tested by a commercial laboratory, of many breeds and countries
+  study_design: survey
+  statistical_test: >-
+    Testing each cat for the change at the place the table gives on the cat genome
+  curator: claude-opus-5-6

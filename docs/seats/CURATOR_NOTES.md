@@ -2,6 +2,19 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-29, unattended)
+
+**Cat traits: ten storage disease rows** in three new sections (fatal brain disease, Niemann-Pick, bones and joints), with 21
+notes. Tiers and what each paper was held as: `modules/cat_traits/PROGRESS.md`. The module seat's README needs three
+heritability lines. Cat traits 0.1.3, on the test registry, holds the twelve rows of the round before.
+**Checks on the 38 rows:** rows, quotes, indels, reader and export pass; `check alleles` ends at exit 4, no mismatch, four rows
+without an Ensembl cat record. The export needs the three README lines (the module seat's). No real cat yet.
+**Next: dogs**, `scout/leads/rm48-dog-candidates.tsv`, the 84 where the large survey found a dog with two copies first.
+**A count in the scout's table is checked against the survey's own columns before a row repeats it:** the Korat HEXB
+deletion carried GM2A's count there, and the survey never tested it.
+**A publisher's page refused is not the end:** PMC held the GM1 paper that Europe PMC serves as an abstract, and it had the
+best counts of the round. Look for a PMC number in the PubMed record before settling. Generators: `notes_r5.py`, `rows_r5.py`.
+
 ## State (2026-12-28, ~23:30 UTC, unattended)
 
 **Cat traits: twelve new rows** (COLQ, WNK4, CLCN1, AIPL1, KIF3B, TRPV4, two of F12: f28d46fab; four of CMAH, blood type, in the
@@ -15,7 +28,6 @@ unknown unless it shows the place was read (a covered reference block): silence 
 **Medicines 0.3.4 is on hold, and nothing in it is mine to do:** an ordinary genome file is silent at the *8 and *39 places,
 and Anton is asked how the app treats silence (just-dna-lite/lead, 655888623). *13 and *15 are not in the module (NA19239,
 NA19917; 655879649): candidates for the next pairs after *35.
-**Next:** kittens' storage diseases (ten candidates in `scout/leads/rm48-cat-candidates.tsv`, mostly abstracts), then dogs.
 **How the round ran:** generators `notes_r4.py`, `rows_r4.py`, `codon2.py` in `curator-scripts/cat`; they take `TREE`, the tree to
 write into; the row files corrected since are newer than the r3 generator. Work in the `cur-push` worktree, never the shared
 clone. PMC's page through the headless browser (`PLAYWRIGHT_BROWSERS_PATH` = the cache's `ms-playwright`) gives texts Europe

@@ -1,0 +1,82 @@
+gene: NPC1
+group: niemann_pick_lead
+trait: niemann_pick
+verdict: added
+verdict_reason: >-
+  The change behind Niemann-Pick disease type C in a colony of cats, NPC1 2864G>C, cysteine 955 to serine
+  (pmid-12809639#q1, #q3). Tier A: in 52 colony cats tested at one day of age (pmid-18614965#q6), the 16 with two
+  copies fell ill and the 20 with one and 16 with none did not (pmid-18614965#q1, #q3). No independent set has it:
+  later sick cats elsewhere had other changes. Not tier F: neither text held tests the changed protein. The first paper
+  is held as its abstract, the counts come from the second, read whole. The cats were put down at set limits, so their
+  mean age of 20.5 weeks (pmid-18614965#q4) is no natural length of life, and the text says so. The 2022 survey found
+  no cat with it. The place is the survey's (pmid-35709088#q48) and the codon's: on NM_001009829.2, reverse strand,
+  codon 955 is TGC with its middle letter at D3:48234217, so the gene's G>C is C>G here.
+tier:
+  value: A
+  cites:
+  - pmid-18614965#q1
+  - pmid-18614965#q3
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-12809639#q1
+- token: 'counted_elsewhere'
+  cites:
+  - pmid-18614965#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-35709088#q48
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Niemann-Pick disease (NPC1): no copies'
+  conclusion: >-
+    Your cat carries two copies of the C version in the gene NPC1, the ordinary pair, and none of this change. Other
+    changes cause the same illness, so an unsteady kitten still needs a vet.
+- genotype: C/G
+  state: neutral
+  phenotype: 'Niemann-Pick disease (NPC1): one copy'
+  conclusion: >-
+    Your cat carries one copy of the G version in the gene NPC1. In a study of one cat family, none of the 20 cats with
+    one copy fell ill, so one copy is a carrier. A cat with one copy passes it to about half of its kittens, and two
+    carriers can have sick kittens.
+- genotype: G/G
+  state: risk
+  phenotype: 'Niemann-Pick disease (NPC1): two copies'
+  conclusion: >-
+    Your cat carries two copies of the G version in the gene NPC1. With this pair, cholesterol and other fats get stuck
+    inside cells and harm the brain and the liver. All 16 cats with this pair in one study fell ill. Tremor and an
+    unsteady walk began at six to seven weeks of age, and by about four months they could not take a step without
+    falling. They were put down at about five months on average. Show this result to your vet. If your cat is older
+    than that and well, the reading may be wrong, and a vet can have it tested again.
+studies:
+- note: pmid-18614965
+  quote: q1
+  role: anchor
+  trait: niemann_pick
+  population: >-
+    52 cats of a research colony in the USA: 16 with two copies, 20 with one and 16 with none
+  study_design: cohort
+  statistical_test: >-
+    Testing each cat at one day of age, then following its nerves, liver and weight
+  curator: claude-opus-5-6
+- note: pmid-12809639
+  quote: q1
+  role: other
+  trait: niemann_pick
+  population: >-
+    Cats of the same colony; the summary gives no number
+  study_design: family study
+  statistical_test: >-
+    Reading the gene in sick cats, then testing the colony for the change
+  curator: claude-opus-5-6
+- note: pmid-35709088
+  quote: q48
+  role: other
+  trait: niemann_pick
+  population: >-
+    11,036 cats tested by a commercial laboratory, of many breeds and countries
+  study_design: survey
+  statistical_test: >-
+    Testing each cat for the change at the place the table gives on the cat genome
+  curator: claude-opus-5-6

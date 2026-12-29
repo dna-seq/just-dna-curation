@@ -1,5 +1,12 @@
 ## 2026-12-29
 
+- **Cat traits gains the storage diseases of kittens, in ten new rows and three new sections.** In these illnesses a cat
+  lacks an enzyme or a carrier protein, and what it cannot clear builds up in its cells. Five changes cause a fatal brain
+  disease (GLB1, three in HEXB, GM2A), two cause Niemann-Pick disease (NPC1, NPC2), and three stunt growth and harm joints
+  and eyes (ARSB, GUSB, IDUA). A cat needs two copies to be ill. The strongest evidence is for GLB1: all 61 colony cats with
+  two copies fell ill and none of 316 others did. For GM2A only a summary without counts could be read, so its results are
+  neutral and the text says why. The rows are not in any published version yet.
+
 - **Cat traits 0.1.3 is on the test registry**, with 28 places where 0.1.2 had sixteen. The twelve new ones stand in
   seven new sections: early blindness in Persians and in Bengals, weak muscles from kittenhood, attacks of weakness
   from low potassium, stiff muscles, the joint disease of folded ears, blood type in four places, and a long clotting

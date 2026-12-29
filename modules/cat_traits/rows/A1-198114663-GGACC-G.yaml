@@ -1,0 +1,66 @@
+gene: GM2A
+group: brain_storage_lead
+trait: brain_storage
+verdict: added
+verdict_reason: >-
+  A four-letter deletion in GM2A, the helper protein without which the enzyme cannot clear GM2 from nerve cells; it
+  alters the last 21 amino acids (pmid-16200419#q1). Tier B: the abstract, all that is held, calls the change causative
+  but gives no count of cats, no carrier and no test of the changed protein, so every result is neutral and the text
+  says what was seen. The signs come later than in the HEXB forms, at about 14 months (pmid-16200419#q2). The abstract
+  does not say which four letters; the place is the survey's (pmid-35709088#q43), and it fits: on XM_003981379.5,
+  reverse strand, it takes coding positions 516 to 519, which changes codon 173 of 193 onwards, 21 amino acids. The
+  2022 survey found no cat with it.
+tier:
+  value: B
+  cites:
+  - pmid-16200419#q1
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-16200419#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-35709088#q43
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Brain disease GM2 (GM2A): two copies'
+  conclusion: >-
+    Your cat carries two copies of a four-letter deletion in the gene GM2A, which was found in cats with a fatal brain
+    disease. Their signs began at about 14 months: clumsy movement, and a strong startle at sharp sounds. We have read
+    only the study's summary, which does not say how many cats were tested, so this result is not marked as a risk.
+    Show it to your vet all the same, above all if your cat moves clumsily or startles easily.
+- genotype: G/GGACC
+  state: neutral
+  phenotype: 'Brain disease GM2 (GM2A): one copy'
+  conclusion: >-
+    Your cat carries one copy of a four-letter deletion in the gene GM2A, which was found in cats with a fatal brain
+    disease. The study's summary does not say how cats with one copy fare. About half of this cat's kittens inherit the
+    deletion, so before breeding, have the other parent tested.
+- genotype: GGACC/GGACC
+  state: neutral
+  phenotype: 'Brain disease GM2 (GM2A): no copies'
+  conclusion: >-
+    Your cat has the ordinary pair here in the gene GM2A, and none of this deletion. Other changes cause the same kind
+    of illness, so a clumsy or unsteady cat still needs a vet.
+studies:
+- note: pmid-16200419
+  quote: q1
+  role: anchor
+  trait: brain_storage
+  population: >-
+    Sick and normal cats; the summary gives no number
+  study_design: case series
+  statistical_test: >-
+    Reading the gene's RNA in sick and normal cats
+  curator: claude-opus-5-6
+- note: pmid-35709088
+  quote: q43
+  role: other
+  trait: brain_storage
+  population: >-
+    11,036 cats tested by a commercial laboratory, of many breeds and countries
+  study_design: survey
+  statistical_test: >-
+    Testing each cat for the change at the place the table gives on the cat genome
+  curator: claude-opus-5-6

@@ -1,0 +1,71 @@
+gene: HEXB
+group: brain_storage_lead
+trait: brain_storage
+verdict: added
+verdict_reason: >-
+  The European Burmese change behind GM2 gangliosidosis: 15 letters lost where intron 11 of HEXB meets exon 12
+  (pmid-19231264#q1). Tier F: sick cats' RNA lacks exon 12, their protein is much reduced and the enzyme has no
+  activity (pmid-19231264#q2, #q3, #q4). Only the abstract is held. It gives no count of cats and says nothing of
+  carriers, so the text gives no count of sick cats. The 2022 survey found two cats with one copy, a Burmese and a cat
+  of no breed, the only storage disease change of this round it found in any cat; it did not examine them. The place is
+  the survey's (pmid-35709088#q45): exon 12 starts at A1:141571038 on NM_001009333.2, so the loss takes in the splice
+  site.
+tier:
+  value: F
+  cites:
+  - pmid-19231264#q2
+  - pmid-19231264#q3
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-19231264#q1
+- token: 'breed_limited'
+  cites:
+  - pmid-19231264#q5
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-35709088#q45
+genotypes:
+- genotype: T/T
+  state: risk
+  phenotype: 'Brain disease GM2 (Burmese): two copies'
+  conclusion: >-
+    Your cat carries two copies of a 15-letter deletion in the gene HEXB, found in European Burmese cats with a brain
+    disease. The sick cats made none of the working enzyme that clears a fat called GM2 from nerve cells, so the fat
+    builds up in the brain. The illness is fatal and gets worse with time. We have read only the study's summary, which
+    does not say how many cats were ill or at what age. Show this result to your vet, and mention any unsteady walk or
+    tremor.
+- genotype: T/TTAATGTAGGTTCTCA
+  state: neutral
+  phenotype: 'Brain disease GM2 (Burmese): one copy'
+  conclusion: >-
+    Your cat carries one copy of a 15-letter deletion in the gene HEXB, first found in European Burmese cats. The brain
+    disease it causes takes two copies, so one copy is a carrier. A cat with one copy passes it to about half of its
+    kittens, and two carriers can have sick kittens. Before breeding from this cat, have the other parent tested.
+- genotype: TTAATGTAGGTTCTCA/TTAATGTAGGTTCTCA
+  state: neutral
+  phenotype: 'Brain disease GM2 (Burmese): no copies'
+  conclusion: >-
+    Your cat has the ordinary pair here in the gene HEXB, and none of the deletion found in European Burmese cats.
+    Other changes, in this gene and others, cause the same kind of illness, so an unsteady kitten still needs a vet.
+studies:
+- note: pmid-19231264
+  quote: q2
+  role: anchor
+  trait: brain_storage
+  population: >-
+    European Burmese cats with the illness; the summary gives no number
+  study_design: case series
+  statistical_test: >-
+    Reading the gene's RNA and DNA in sick cats and measuring the enzyme
+  curator: claude-opus-5-6
+- note: pmid-35709088
+  quote: q45
+  role: other
+  trait: brain_storage
+  population: >-
+    11,036 cats tested by a commercial laboratory, of many breeds and countries
+  study_design: survey
+  statistical_test: >-
+    Testing each cat for the change at the place the table gives on the cat genome
+  curator: claude-opus-5-6

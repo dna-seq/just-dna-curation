@@ -1,0 +1,86 @@
+gene: GLB1
+group: brain_storage_lead
+trait: brain_storage
+verdict: added
+verdict_reason: >-
+  The change behind GM1 gangliosidosis in cats, GLB1 c.1448G>C, arginine 483 to proline (pmid-18353697#q8). Tier F:
+  sick cats keep a small part of the enzyme's activity and the normal gene restores it in their cells
+  (pmid-18353697#q3, #q4), and the change follows the illness without exception in 377 colony cats: 61 with two copies
+  all fell ill, 136 with none and 180 with one were healthy (pmid-18353697#q1, #q2). Outside the colony, two sick
+  kittens in Bangladesh had two copies (pmid-23123943#q1), and the change was found in a sick Siamese in Japan
+  (pmid-22772479#q1). The 2022 survey found no cat with it. The place is the survey's (pmid-35709088#q42) and the
+  codon's: on NM_001009860.1, reverse strand, codon 483 is CGT with its middle letter at C2:158932167, so the gene's
+  G>C is C>G here.
+tier:
+  value: F
+  cites:
+  - pmid-18353697#q2
+  - pmid-18353697#q3
+flags:
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-35709088#q42
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Brain disease GM1 (GLB1): no copies'
+  conclusion: >-
+    Your cat carries two copies of the C version in the gene GLB1, the ordinary pair, and none of this change. Other
+    changes, in this gene and others, cause the same kind of illness, so an unsteady kitten still needs a vet.
+- genotype: C/G
+  state: neutral
+  phenotype: 'Brain disease GM1 (GLB1): one copy'
+  conclusion: >-
+    Your cat carries one copy of the G version in the gene GLB1. In a study of 377 related cats, all 180 with one copy
+    were healthy, so one copy is a carrier. A cat with one copy passes it to about half of its kittens, and two
+    carriers can have sick kittens.
+- genotype: G/G
+  state: risk
+  phenotype: 'Brain disease GM1 (GLB1): two copies'
+  conclusion: >-
+    Your cat carries two copies of the G version in the gene GLB1. This change leaves too little of an enzyme that
+    clears a fat called GM1 from nerve cells, and the fat builds up in the brain. All 61 cats with this pair in one
+    study fell ill. A tremor of the head or legs starts at about three and a half months, walking gets harder, and
+    blindness and fits follow by nine to ten months. The illness is fatal. Show this result to your vet. If your cat is
+    older than that and well, the reading may be wrong, and a vet can have it tested again.
+studies:
+- note: pmid-18353697
+  quote: q2
+  role: anchor
+  trait: brain_storage
+  population: >-
+    377 cats of a research colony in the USA, 61 of them with two copies
+  study_design: family study
+  statistical_test: >-
+    Reading the change in every cat and comparing it with the illness
+  curator: claude-opus-5-6
+- note: pmid-23123943
+  quote: q1
+  role: replication
+  trait: brain_storage
+  population: >-
+    Two sick littermate kittens of no breed in Bangladesh
+  study_design: case report
+  statistical_test: >-
+    Testing the sick kittens for the known change
+  curator: claude-opus-5-6
+- note: pmid-22772479
+  quote: q1
+  role: other
+  trait: brain_storage
+  population: >-
+    One Siamese cat ill in Japan in the 1960s
+  study_design: case report
+  statistical_test: >-
+    Testing stored brain tissue for the known change
+  curator: claude-opus-5-6
+- note: pmid-35709088
+  quote: q42
+  role: other
+  trait: brain_storage
+  population: >-
+    11,036 cats tested by a commercial laboratory, of many breeds and countries
+  study_design: survey
+  statistical_test: >-
+    Testing each cat for the change at the place the table gives on the cat genome
+  curator: claude-opus-5-6

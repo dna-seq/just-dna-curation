@@ -1,0 +1,76 @@
+gene: IDUA
+group: sugar_storage_lead
+trait: sugar_storage
+verdict: added
+verdict_reason: >-
+  The change behind mucopolysaccharidosis I in cats, three letters lost in IDUA, one aspartate less (pmid-10356309#q1).
+  Tier F: the changed enzyme had no activity in cells (pmid-10356309#q3), and in over 100 colony cats the change agreed
+  with the illness without exception, two copies in every sick cat (pmid-10356309#q1, #q2). Only the abstract is held,
+  and it does not split the cats by copies. The signs are those of the first cat described with this illness, before
+  its gene was read (pmid-115818#q1), and the text says one cat. The 2022 survey found no cat with it. The place is the
+  survey's (pmid-35709088#q46), and it fits: on NM_001305032.1, reverse strand, the three letters are codon 348, GAC,
+  an aspartate.
+tier:
+  value: F
+  cites:
+  - pmid-10356309#q2
+  - pmid-10356309#q3
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-10356309#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-35709088#q46
+genotypes:
+- genotype: T/T
+  state: risk
+  phenotype: 'Bone storage disease I: two copies'
+  conclusion: >-
+    Your cat carries two copies of a three-letter deletion in the gene IDUA. This change stops an enzyme that breaks
+    down long sugars, and they build up in the body. In a study of over 100 related cats, every sick cat had this pair
+    and no healthy cat did. The first cat described with this illness was lame at ten months, with a broad face, small
+    ears, cloudy eyes and misshapen bones. Show this result to your vet.
+- genotype: T/TGTC
+  state: neutral
+  phenotype: 'Bone storage disease I: one copy'
+  conclusion: >-
+    Your cat carries one copy of a three-letter deletion in the gene IDUA. The illness takes two copies, so one copy is
+    a carrier. A cat with one copy passes it to about half of its kittens, and two carriers can have sick kittens.
+- genotype: TGTC/TGTC
+  state: neutral
+  phenotype: 'Bone storage disease I: no copies'
+  conclusion: >-
+    Your cat has the ordinary pair here in the gene IDUA, and none of this deletion. Other changes and illnesses also
+    make a young cat lame or cloud its eyes, so such signs still need a vet.
+studies:
+- note: pmid-10356309
+  quote: q2
+  role: anchor
+  trait: sugar_storage
+  population: >-
+    Over 100 cats of one research colony
+  study_design: family study
+  statistical_test: >-
+    Testing each cat for the change and comparing it with the illness
+  curator: claude-opus-5-6
+- note: pmid-115818
+  quote: q1
+  role: other
+  trait: sugar_storage
+  population: >-
+    One sick cat of no breed, ten months old
+  study_design: case report
+  statistical_test: >-
+    Describing the illness and measuring the enzyme
+  curator: claude-opus-5-6
+- note: pmid-35709088
+  quote: q46
+  role: other
+  trait: sugar_storage
+  population: >-
+    11,036 cats tested by a commercial laboratory, of many breeds and countries
+  study_design: survey
+  statistical_test: >-
+    Testing each cat for the change at the place the table gives on the cat genome
+  curator: claude-opus-5-6

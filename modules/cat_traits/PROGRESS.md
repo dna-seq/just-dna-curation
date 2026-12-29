@@ -58,11 +58,23 @@ The curator's order of work for this module, and why that order.
   - Every result is neutral, since a blood type is no illness; the text and the section title name the transfusion and the
     kittens (the model-reviewer, 655921338). One copy each of two changes could give type B or AB, if they sit on different
     copies of the gene, which a genotype does not show.
-- The README needs a heritability line for each of the seven new sections (the module seat's; wording sent).
+- The README needs a heritability line for each of the seven new sections (the module seat's; wording sent). Done in 0.1.3.
+- **Storage diseases of kittens, ten rows written 2026-12-29**, in three sections:
+  - Fatal brain disease: GLB1 R483P, tier F, read in full on PMC (377 cats counted); HEXB Burmese deletion, F; HEXB Japanese stop,
+    S; HEXB Korat deletion, A; GM2A deletion, B and neutral, since the abstract gives no count and no test of the protein.
+  - Niemann-Pick disease: NPC1 C955S, A (52 colony cats counted in a later paper, read in full); NPC2 c.82+5G>A, F (one litter).
+  - Bones, joints and eyes: ARSB L476P, F; GUSB E351K, F; IDUA deletion, F.
+  - Eight of the ten primary papers are held as abstracts: seven publishers' pages refused the headless browser, and
+    PMC's scan of the Korat paper gave no PDF (each note says which).
+  - **The 2022 survey never tested the Korat deletion.** The scout's table gives it 11,001/0/0, which is GM2A's count.
+  - The survey's S2 Table prints the two ARSB places under each other's names; its S3 Table and main text agree with each other.
+  - No row, each resting on one sick cat or one line of cats: NPC1 H441P (28233346), NPC2 V126M (37458497), GUSB S475A with
+    R476W (26118695), SMPD1 W339* (32347185), HEXB 25-letter inversion (15081585). The last is the best of them for a later round.
+  - The README needs a heritability line for each of the three sections (the module seat's; wording sent).
 - **ABCB1 labels** now read "ABCB1 deletion: N copies", the heading carrying the medicine context (the reviewer, 655774505).
 - **Order of work from 2026-12-28 (Anton through the lead, 655721183):** cats and dogs up to a build on real animals,
   one module at a time. **Next cat round:** what is left of
-  `scout/leads/rm48-cat-candidates.tsv`: the storage diseases of kittens, illness first. UROS c.140C>T and ARSB D520N get no row alone: the 2022 survey found both
+  `scout/leads/rm48-cat-candidates.tsv` after the storage diseases, illness first. UROS c.140C>T and ARSB D520N get no row alone: the 2022 survey found both
   harmless by themselves. Deferred on the reviewer's advice: the places with disputed coordinates.
 - **Dogs after this round** (the scout, 655723604): `scout/leads/rm48-dog-candidates.tsv`, 416 ready; start with the 84
   where the large survey found a dog with two copies (SOD1, PRCD, SLC2A9, DNM1, ABCB1 first). A row resting on OMIA
