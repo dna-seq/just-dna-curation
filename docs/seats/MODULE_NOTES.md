@@ -2245,3 +2245,25 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
   its time limit to the partition's 14 days: set a measured one again (now 90 minutes). It had not started at 16:10.
 - **Dog traits, the version after 0.1.3:** eight more results are on main (00cce4429, 63 places). The README lines are in the curator's 656249929, and the
   reviewer wants the GJA9 counts and the PFKM carrier text corrected first (656250992). The running build stays as it is.
+
+## 2026-12-29, ~16:55 by the machine's clock — START HERE (it replaces the two sections above)
+
+| Module | Where it is | Waits for |
+|---|---|---|
+| thrombophilia 3.0.15 | production, dbc59a5afbc3 | its page and the review; fixes ship as a new version |
+| lipidmetabolism 3.0.17 | test registry, a37ac5038047, content 99f133bc17db | the new page and the reviewer's word on it, then production |
+| coronary 2.4.19 | test registry, 6ed7516b45ea | page, review, then production |
+| gut_liver_teeth 0.3.16 | test registry, 36ee3726c21e | page, review, then production |
+| dog_traits 0.1.3 | test registry, 91d6d139ed2f | the run on eight dogs, review, then the first production release |
+| eyes_ears 0.3.13 | being enriched in `.worktrees/marks`, uncommitted | close, validate, test registry, commit, page, review, production |
+| cancer 2.1.5, pathogenic 2.0.5, cardio 2.1.6 | test registry | Anton, https://github.com/longevity-genie/desk/issues/291 |
+| drug_response 0.3.4 | test registry | Anton, https://github.com/longevity-genie/desk/issues/292 |
+
+- The four human pages were asked of just-dna-lite/lead in 656272793, the dog run in 656274561. The reviewer checks them in that order.
+- **Production is published from a clean copy** of the spec, without `logs/` and `published.json`; the receipt is then appended to the module's own `published.json`.
+- **"How common is it" reaches every row of its section in the report.** A section that mixes conditions must not carry the share of one of them: that
+  held cholesterol 3.0.17 (the "1 in 300" line, taken out). A README can be corrected on a published version without a new number (`registry_amend_readme`).
+- **Dog traits after 0.1.3:** eight more results are on main (63 places). README lines: the curator's 656249929; first the GJA9 counts and the PFKM
+  carrier text (656250992).
+- **rs74315329 (eyes_ears):** asked the curator (656270123) whether it takes the next-step mark, for the version after 0.3.13.
+- **cat_traits:** at its next version, correct "0.1.3 was not released" in the README.
