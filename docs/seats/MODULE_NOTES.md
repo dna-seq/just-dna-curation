@@ -2284,3 +2284,6 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
   after the commit, and that stops a rebase in the build folder.
 - **Coming from the curator** (656309324): the same headline fault in thrombophilia (140 results), sleep_rhythm_quirks (64) and metabolism_kidneys (about 54); no hurry. Skin's version
   after 0.4.14 says "Higher acne odds" for "More acne" (656308825).
+- **Gut, next version** (656328681): in the README's heritability table, a semicolon before "Gullet cancer: about 12 %" and no full stop, so that the report draws it as a bar of its own.
+  `check rows` reads that table against `vocab.yaml`, so check the two together.
+- **Dog traits 0.1.4**: the reviewer matched all 210 genotype results on the test registry with the export (656329127); the page on real dogs is asked for (656328520).
