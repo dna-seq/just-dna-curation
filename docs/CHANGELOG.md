@@ -1,5 +1,8 @@
 ## 2026-12-30
 
+- **The eye and hair colour model has the text a reader is given with it** (`modules/skin_looks/colour_model/STATEMENT.md`): the people
+  it was fitted and tested on, how the colours were sorted, how often it agrees with each colour, what could not be checked and what is
+  not claimed. Counted per colour, the hair model's single guess was right for no blond person of 47, so a result shows probabilities.
 - **Dog traits: five more places, 84 in all, with two new sections** (curated, not yet built). New sections: bent bones and weak legs of puppies (GUSB) and sleep attacks (HCRTR2, the Labrador's change). New in older
   sections: a fourth change behind the failing brain (CLN8), a second behind thyroid failure from birth (TPO), and a loss of sight in Mastiffs that one copy brings (RHO). Ten new notes; three genes are read as abstracts only.
 - **dog_traits 0.1.5 is on the test registry:** nine more places, 79 in all, in six new sections and three older ones. 27 new variant lines and 22 study lines; no earlier line changed.

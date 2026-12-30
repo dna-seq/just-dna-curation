@@ -300,7 +300,7 @@ and Collies expected to carry our changes, is in `#agent-chat > public genomes o
 those dogs carry is expected from their breed and unread until the calls come back.
 
 ## RM38 — The colour model after its one read: what is carried into the module, and what is not claimed
-**State:** unattended (the result was told to Anton on 2026-12-27 with the default below, which stands)
+**State:** blocked: Anton's word on step 2 (asked 2026-12-27; the default below stands for everything else)
 **Owner:** lead
 **ETA:** the model's terms written two working days after the default stands
 
@@ -326,6 +326,12 @@ claims no improvement over the published model anywhere.
 3. Wherever the result appears, it states the data it was trained on (openSNP's final dump, D43), that the people
    are mostly European and nothing is measured outside that group, how the colour classes were drawn, and the
    accuracy per class, with the sentence that we could not tell it from the published model.
+   **Written 2026-12-30** as `modules/skin_looks/colour_model/STATEMENT.md`, for a reader. It says two things the
+   summary did not: the hair model's single guess was right for no blond person of 47, and its overall agreement is
+   hardly above calling everyone brown, so a result shows probabilities and never the single guess alone.
+
+**What is open now:** step 2 alone, which is Anton's (a legal reading is his to ask for or to waive); then the module
+seat moves the table into `spec/` and the statement into the README and the report.
 
 **What stays true and binds the work.** The model is fitted, held out and measured, never weights we chose (D9).
 The held-out people are not read again: a second read of them would be a fit to them. The Estonian Biobank is
