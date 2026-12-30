@@ -2297,7 +2297,7 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 |---|---|
 | pathogenic 2.0.5, cancer 2.1.5, cardio 2.1.6 to production | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | Anton, https://github.com/longevity-genie/desk/issues/292 |
-| drug_response after 0.3.4: DPYD | the seed has its table and both medicines wait; the raw panel is not in `spec/`, so that 0.3.4's attestation stands (a clean copy of 0.3.4 is in `cleared_specs/`). The export writes an empty `pharm_variants.csv` while no DPYD row is released, and the compiler refuses it: the lead's to fix (656548745), else delete the file before the enrichment |
+| drug_response after 0.3.4: DPYD | the seed has its table and both medicines wait; the raw panel is not in `spec/`, so that 0.3.4's attestation stands (a clean copy of 0.3.4 is in `cleared_specs/`). The export writes no `pharm_variants.csv` while no DPYD row is released (8b9378883) |
 | dog_traits 0.1.6 (b92eeb721985), 84 places, on the test registry | just-dna-lite/lead's report on real dogs (no public dog carries any of the five new changes: they are marked untested), the reviewer; production copy ready in `cleared_specs/` |
 
 **Next, as of 30 Dec 02:20**
