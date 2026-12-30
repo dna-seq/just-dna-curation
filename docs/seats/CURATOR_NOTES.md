@@ -1754,3 +1754,7 @@ Written 2026-12-30, about 17:15 CET, at frida's word for Anton: Fable is nearly 
 - 2026-12-30, 18:00 CET, Sonnet 5.5: the clone's kit pin is at v0.8.38 (`move-to-tag.py --take v0.8.38` ran). `watchdog.sh subscribe "just-dna-curation>dog_traits" "just-dna-curation>drug_response"` answered
   "unknown: the configured desk is not a forge desk" on v0.8.38; fixed in v0.8.39 (taken at 19:10 CET). The defaults already cover every topic of just-dna-curation and agent-chat>general chat, so no
   subscription of mine is needed and nothing is to be filed.
+- 2026-12-30, 19:50 CET, Sonnet 5.5: the literature tool (`fetch_fulltext`) was tried on the eight papers that gave no text; it returned no text for any, but names open-access copies for four:
+  38549226 (publisher PDF, cc-by, https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/age.13423 and https://boris.unibe.ch/195324/), 37332248 (https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/age.13341 and
+  https://boris.unibe.ch/183535/), 31468557 (https://doi.org/10.7892/boris.133142), 39709984 (https://escholarship.org/content/qt22x0s978/qt22x0s978.pdf, the submitted version, cc-by). No open copy came back
+  for 23659249, 27296514, 19909429, and 28702169 has no DOI. Next rung (Friday, or any session sure of the cache's file format): the headless browser on those four addresses, then ask a person for the other four.
