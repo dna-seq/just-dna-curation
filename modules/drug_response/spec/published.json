@@ -167,5 +167,17 @@
     "content_signature": "sha256:3596ced7bbe998cd211b108930738652af165080f8e9d2e7c9942d3eb522885d",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-28T19:24:08+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/drug_response@0.3.5",
+    "namespace": "test-just-dna-curation",
+    "name": "drug_response",
+    "version": "0.3.5",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:5ca5346ae1569784be4956ab40aea7ef48bb6080734e9312bb157bea5c1ba1cc",
+    "content_signature": "sha256:d9922ec76b2d3a0e70aa843147aecde6013a682190d37545bff0c62ca4520cb7",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-30T06:03:14+00:00"
   }
 ]
