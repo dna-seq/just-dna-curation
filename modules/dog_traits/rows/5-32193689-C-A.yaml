@@ -1,0 +1,58 @@
+gene: ACADVL
+group: exercise_muscle_pain_lead
+trait: exercise_muscle_pain
+verdict: added
+verdict_reason: >-
+  An early stop in ACADVL behind collapse, muscle pain and dark urine after exercise in German Hunting Terriers. Tier
+  A: all ten sick dogs had two copies (pmid-29491033#q1), 110 healthy dogs of the breed had none or one
+  (pmid-29491033#q3), and none of 435 dogs of other breeds had it (pmid-29491033#q2). One study of one breed and
+  largely one family; the harm to the protein is predicted. Dogs with one copy measured as dogs with none
+  (pmid-29491033#q7). The paper does not print the place: 5:32193689 C>A is codon 576 on XM_546581.5, forward strand, a
+  stop, as printed.
+tier:
+  value: A
+  cites:
+  - pmid-29491033#q1
+  - pmid-29491033#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-29491033#q1
+- token: 'position_from_codon'
+  cites:
+  - pmid-29491033#q1
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Muscle pain after exercise: two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene ACADVL. The body then cannot burn long fats for energy,
+    which muscles need in long exercise. In German Hunting Terriers, this pair goes with collapse and legs that will
+    not carry the dog after 30 to 120 minutes of exercise, with muscle pain and dark brown urine afterwards. All ten
+    sick dogs in the study had this pair and no healthy dog did. The heart and lungs of the sick dogs were ordinary.
+    Keep exercise short, and see a vet at once if your dog collapses or passes dark urine, because broken-down muscle
+    can harm the kidneys.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Muscle pain after exercise: one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene ACADVL. In the study, dogs with one copy did not differ from
+    dogs with none in any blood test or sign, so one copy is a carrier. A dog with one copy passes it to about half of
+    its puppies, and two carriers can have sick puppies.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Muscle pain after exercise: no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene ACADVL, the ordinary pair, and none of the change found in
+    German Hunting Terriers. Collapse after exercise has other causes. A dog with these signs still needs a vet.
+studies:
+- note: pmid-29491033
+  quote: q1
+  role: anchor
+  trait: exercise_muscle_pain
+  population: >-
+    German Hunting Terriers: 10 sick dogs and 110 healthy ones, most of one extended family; 435 dogs of other breeds
+  study_design: family study
+  statistical_test: >-
+    Reading the whole genome of one sick dog, counting copies of the change and comparing blood tests by copies
+  curator: claude-fable-5-2

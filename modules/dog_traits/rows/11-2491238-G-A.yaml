@@ -1,0 +1,51 @@
+gene: ADAMTS2
+group: fragile_skin_lead
+trait: fragile_skin
+verdict: added
+verdict_reason: >-
+  A change in ADAMTS2, arginine 966 to histidine, found in one Catahoula Leopard Dog with skin that tears and scars.
+  Tier B: one dog with two copies (pmid-36421833#q5), alive at nine years (pmid-36421833#q6), and no other dog tested
+  for it, so that it is the cause is the authors' reading and no pair is marked a risk. No test of the protein. The
+  paper prints the place, 11:2491238 G>A, which is codon 966 on XM_843844.4, forward strand, as printed.
+tier:
+  value: B
+  cites:
+  - pmid-36421833#q5
+  - pmid-36421833#q6
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-36421833#q5
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Possible fragile skin (Catahoula): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene ADAMTS2. This change was found in one Catahoula Leopard
+    Dog with skin that tore easily, scars past counting and loose joints; that dog was alive at nine years of age.
+    Other changes of this gene bring a much harder illness in puppies. One dog is little to go on, and the changed
+    protein was not tested. If your dog's skin tears or scars easily, show your vet this result.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Possible fragile skin (Catahoula): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene ADAMTS2. The study describes a single dog and tested no
+    others, so what one copy does is not known. In other species the illness takes two changed copies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Possible fragile skin (Catahoula): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in this part of the gene ADAMTS2, the ordinary pair, and none of the
+    change found in one Catahoula Leopard Dog. Other changes, in this gene and others, bring fragile skin, and this
+    result does not read them all.
+studies:
+- note: pmid-36421833
+  quote: q5
+  role: anchor
+  trait: fragile_skin
+  population: >-
+    One sick Catahoula Leopard Dog of seven years
+  study_design: case report
+  statistical_test: >-
+    Reading the whole genome of one dog
+  curator: claude-fable-5-2

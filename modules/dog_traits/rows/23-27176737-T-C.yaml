@@ -1,0 +1,58 @@
+gene: COLQ
+group: tiring_muscles_lead
+trait: tiring_muscles
+verdict: added
+verdict_reason: >-
+  A change in COLQ, isoleucine 337 to threonine, behind muscles that tire in Labrador Retriever puppies. Tier A: one
+  family, where the two sick puppies had two copies, 16 relatives one and 40 none (pmid-25166616#q1), and none of 288
+  unrelated Labradors and 112 dogs of other breeds had it (pmid-25166616#q2, #q3). Two sick dogs only, and no test of
+  the protein; the same change of the human gene was found in two sick children (pmid-25166616#q7). The paper does not
+  print the place. It is the curator's: 23:27176737 T>C reads isoleucine to threonine in the assembly's annotation,
+  which joins this gene to its neighbour as LOC608697, so the codon's number there is 921 and not 337.
+tier:
+  value: A
+  cites:
+  - pmid-25166616#q1
+  - pmid-25166616#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-25166616#q1
+- token: 'position_from_codon'
+  cites:
+  - pmid-25166616#q3
+genotypes:
+- genotype: C/C
+  state: risk
+  phenotype: 'Tiring muscles (Labrador): two copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene COLQ. In one family of Labrador Retrievers, the two
+    puppies with this pair grew weak after a few steps from two to three weeks of age, and both were put to sleep by
+    about seven weeks. A medicine that helps other dogs with tiring muscles made them worse, so tell your vet about
+    this result before any such medicine is tried. Only two sick dogs are known. If your dog is grown and strong, ask
+    for the test to be repeated.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Tiring muscles (Labrador): one copy'
+  conclusion: >-
+    Your dog carries one copy of the C version in the gene COLQ. In the family studied, 16 dogs with one copy were not
+    ill, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can
+    have sick puppies.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Tiring muscles (Labrador): no copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene COLQ, the ordinary pair, and none of the change found in
+    one family of Labrador Retrievers. Labradors have other inherited causes of weakness and collapse. A dog with these
+    signs still needs a vet.
+studies:
+- note: pmid-25166616
+  quote: q1
+  role: anchor
+  trait: tiring_muscles
+  population: >-
+    One family of 58 Labrador Retrievers with two sick puppies, 288 unrelated Labradors and 112 dogs of 65 other breeds
+  study_design: family study
+  statistical_test: >-
+    Finding the stretch of DNA the sick puppies share, reading its genes and counting copies of the change
+  curator: claude-fable-5-2

@@ -1,5 +1,7 @@
 ## 2026-12-30
 
+- **Dog traits: eight more places, 92 in all, with five new sections** (curated, not yet built). New sections: bones and teeth that break easily (SERPINH1, Dachshunds), sudden death of young dogs from the heart (ABCC9, Manchester and English Toy Terriers), collapse and muscle pain after long exercise (ACADVL, German Hunting Terriers),
+  skin that tears (ADAMTS2, three changes) and a cleft lip and palate with joined toes (ADAMTS20). New in an older section: a second change behind tiring muscles (COLQ, Labradors). Seven new notes, all papers read whole.
 - **drug_response: DPYD's six rows are written** (curated, waiting for review): three places of the gene, each for fluorouracil and for capecitabine, the first rows keyed on one place of a gene and a medicine.
   The advice is CPIC's by activity score. Its database, read today, advises half the starting dose for one copy of c.2846A>T, where the 2017 paper printed 25% to 50%; the rows follow the database and say both. Two new notes.
 - **dog_traits 0.1.5 is in production** (just-dna-seq), 79 places, cleared by the model-reviewer on its report on ten public dogs, with the digest of the test registry.

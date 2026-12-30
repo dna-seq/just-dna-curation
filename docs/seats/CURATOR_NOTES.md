@@ -1675,3 +1675,7 @@ separately, not by my own arithmetic agreeing with itself.
 - 05:55 CET: the DPYD rows are on main (456c2d8d2, 187b09b21) and announced in the drug_response topic (656593399). A trial
   export with both medicines released wrote 18 lines. Waiting on: the module seat's README line (main's rows check fails on it
   until then) and the model-reviewer's reading of the 18 conclusions. Next for the curator: the tenth dog batch.
+- 2026-12-30, about 08:00 CET: the tenth dog batch is written (eight rows, `dog/notes_d10.py`, `dog/rows_d10.py`, `dog/places_d10.py`, README lines in
+  `dog/readme/d10.txt`). The model-reviewer rewrote DPYD's wording once (656594407) and has the new texts for a recheck (656595792).
+  ABCB4 waits for a later study the curator recalls and has not found. The fetch of 70 more dog papers ran slowly; its log is `d10_fetch.log`
+  in the session scratchpad, and what arrived whole is in the cache.

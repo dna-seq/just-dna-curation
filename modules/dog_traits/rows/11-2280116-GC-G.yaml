@@ -1,0 +1,56 @@
+gene: ADAMTS2
+group: fragile_skin_lead
+trait: fragile_skin
+verdict: added
+verdict_reason: >-
+  A one-letter deletion at the start of ADAMTS2 behind skin that tears in Alapaha Blue Blood Bulldogs and Pit Bull
+  Terriers. Tier A: of 492 Alapaha Blue Blood Bulldogs nine had two copies, 158 one and 325 none (pmid-36421833#q1),
+  and of 217 Pit Bull Terriers the two with two copies were sick (pmid-36421833#q2). Six of the eleven dogs with two
+  copies are described, all sick and put to sleep before 13 weeks (pmid-36421833#q3, #q4); what became of the other
+  five is not said, which keeps it from tier S. The harm is predicted. The paper prints 11:2280117delC; the row is the
+  leftmost spelling of the same change in a run of C, and on XM_843844.4 it shifts the frame at codon 4, as printed.
+tier:
+  value: A
+  cites:
+  - pmid-36421833#q1
+  - pmid-36421833#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-36421833#q1
+genotypes:
+- genotype: G/G
+  state: risk
+  phenotype: 'Fragile skin (bulldog types): two copies'
+  conclusion: >-
+    Your dog carries two copies of a missing letter at the start of the gene ADAMTS2. In Alapaha Blue Blood Bulldogs
+    and Pit Bull Terriers, this pair goes with skin that tears from light knocks, thin scars, stretchy skin and loose
+    joints, from the first weeks of life. All six puppies described in the study were put to sleep before 13 weeks of
+    age because of their wounds. Five more dogs with this pair were found by testing, and the study does not say how
+    they fared. If your dog is grown and its skin is sound, ask for the test to be repeated; if a puppy has wounds that
+    will not heal, see a vet soon.
+- genotype: G/GC
+  state: neutral
+  phenotype: 'Fragile skin (bulldog types): one copy'
+  conclusion: >-
+    Your dog carries one copy of a missing letter in the gene ADAMTS2. Among 492 Alapaha Blue Blood Bulldogs, 158 had
+    one copy; the sick dogs had two, so one copy is a carrier. A dog with one copy passes it to about half of its
+    puppies, and two carriers can have sick puppies.
+- genotype: GC/GC
+  state: neutral
+  phenotype: 'Fragile skin (bulldog types): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair at the start of the gene ADAMTS2, and none of the missing letter found in Alapaha
+    Blue Blood Bulldogs and Pit Bull Terriers. Other changes, in this gene and others, bring fragile skin, and this
+    result does not read them all.
+studies:
+- note: pmid-36421833
+  quote: q1
+  role: anchor
+  trait: fragile_skin
+  population: >-
+    492 Alapaha Blue Blood Bulldogs and 217 Pit Bull Terriers from a store of samples, with six sick puppies described
+  study_design: case series
+  statistical_test: >-
+    Reading the whole genome of two sick dogs and counting copies of the change in stored samples
+  curator: claude-fable-5-2

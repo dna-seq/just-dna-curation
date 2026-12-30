@@ -1,0 +1,68 @@
+gene: SERPINH1
+group: brittle_bones_lead
+trait: brittle_bones
+verdict: added
+verdict_reason: >-
+  A change in SERPINH1, leucine 326 to proline, behind brittle bones and teeth in Dachshunds. Tier A: all 11 sick dogs
+  had two copies and all 13 known carriers one (pmid-19629171#q1); none of 66 unrelated healthy Dachshunds had two and
+  twelve had one (pmid-19629171#q2); no dog of 75 other breeds had it (pmid-19629171#q3). One study of one breed, and
+  no test of the protein. The survey met 163 dogs with one copy and none with two (pmid-36848397#q91). The paper's
+  abstract prints the letters the wrong way round and its Results the right way; the codon settles it. The place is the
+  survey's (pmid-36848397#q91) and the codon's: on NM_001165888.1, reverse strand, it is codon 326, as printed.
+tier:
+  value: A
+  cites:
+  - pmid-19629171#q1
+  - pmid-19629171#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-19629171#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q91
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Brittle bones (Dachshund): no copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene SERPINH1, the ordinary pair, and none of the change found
+    in Dachshunds. Bones that break easily have other causes. A dog with these signs still needs a vet.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Brittle bones (Dachshund): one copy'
+  conclusion: >-
+    Your dog carries one copy of the G version in the gene SERPINH1. In the study, all 13 known carriers and twelve of
+    66 other healthy Dachshunds had one copy and were not ill, so one copy is a carrier. A dog with one copy passes it
+    to about half of its puppies, and two carriers can have sick puppies.
+- genotype: G/G
+  state: risk
+  phenotype: 'Brittle bones (Dachshund): two copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene SERPINH1. In Dachshunds, this pair goes with bones and
+    teeth that break very easily, from puppyhood. The bones look thin on an X-ray, the teeth are poorly hardened, and
+    loose joints give a wobbly walk. All 11 sick dogs in the study had this pair and no healthy dog did. The study does
+    not say how the dogs fared. In a survey of about a million dogs, none carried two copies, so if your dog is grown
+    and sound, ask for the test to be repeated. Handle a puppy with this result gently, and ask your vet for an X-ray.
+studies:
+- note: pmid-19629171
+  quote: q1
+  role: anchor
+  trait: brittle_bones
+  population: >-
+    Dachshunds of six families: 11 sick dogs, 13 known carriers and 23 relatives; 66 unrelated healthy Dachshunds; 79
+    dogs of 75 other breeds
+  study_design: family study
+  statistical_test: >-
+    Finding the stretch of DNA the sick dogs share, reading the gene and counting copies of the change
+  curator: claude-fable-5-2
+- note: pmid-36848397
+  quote: q91
+  role: other
+  trait: brittle_bones
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-fable-5-2

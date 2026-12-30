@@ -63,6 +63,11 @@ traits:
   deaf_tilted_head: null       # deafness with a balance organ that fails from birth
   bent_bones: null             # bent bones and weak legs from waste in the cells (mucopolysaccharidosis VII)
   sleep_attacks: null          # sleepiness by day and sudden weakness (narcolepsy)
+  brittle_bones: null          # bones and teeth that break easily (osteogenesis imperfecta)
+  young_heart_death: null      # sudden death of young dogs with a diseased heart muscle
+  exercise_muscle_pain: null   # collapse, muscle pain and dark urine after long exercise
+  fragile_skin: null           # skin that tears and scars easily, with loose joints (Ehlers-Danlos syndrome)
+  cleft_lip: null              # a cleft lip and palate from birth, with joined toes
 
 tiers:
   - name: F
@@ -246,7 +251,7 @@ groups:
     method: expert-curated
     category: "Muscles that tire and grow weak from early life (congenital myasthenic syndrome)"
     source: >-
-      the paper with PMID 26429099, with positions and counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 26429099 and 25166616, with positions and counted dogs from Donner 2023 (PMID 36848397)
 
   haemophilia_lead:
     method: expert-curated
@@ -375,6 +380,31 @@ groups:
     category: "Sleepiness by day and sudden collapse, from a wakefulness signal that does not arrive (narcolepsy)"
     source: >-
       the papers with PMID 10458611 and 11282968, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  brittle_bones_lead:
+    method: expert-curated
+    category: "Bones and teeth that break easily, from puppyhood (osteogenesis imperfecta)"
+    source: >-
+      the paper with PMID 19629171, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  young_heart_death_lead:
+    method: expert-curated
+    category: "Sudden death of young dogs, from a diseased heart muscle (dilated cardiomyopathy)"
+    source: >-
+      the paper with PMID 37239348
+  exercise_muscle_pain_lead:
+    method: expert-curated
+    category: "Collapse, muscle pain and dark urine after long exercise, from fats the muscles cannot burn"
+    source: >-
+      the paper with PMID 29491033
+  fragile_skin_lead:
+    method: expert-curated
+    category: "Skin that tears and scars easily, with loose joints (Ehlers-Danlos syndrome)"
+    source: >-
+      the papers with PMID 31294848 and 36421833
+  cleft_lip_lead:
+    method: expert-curated
+    category: "A cleft of the lip and palate from birth, with joined toes"
+    source: >-
+      the paper with PMID 25798845, with positions and counted dogs from Donner 2023 (PMID 36848397)
 
 directions: [higher, lower, unknown]
 
@@ -399,7 +429,9 @@ weight_scales:
       puppy_seizures_lead, thyroid_goitre_lead, airway_infections_lead,
       xanthine_stones_lead, paw_sores_lead, puppy_tremor_lead, nerve_fibre_decline_lead,
       movement_attacks_lead, deaf_tilted_head_lead,
-      bent_bones_lead, sleep_attacks_lead]
+      bent_bones_lead, sleep_attacks_lead,
+      brittle_bones_lead, young_heart_death_lead, exercise_muscle_pain_lead,
+      fragile_skin_lead, cleft_lip_lead]
 
 significance:
   # Not the human bars: 5e-8 belongs to a scan of a million tests, and these papers test one change in a few
@@ -577,5 +609,20 @@ heritability_unknown:
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs
   sleep_attacks_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  brittle_bones_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  young_heart_death_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  exercise_muscle_pain_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  fragile_skin_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  cleft_lip_lead: >-
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs
