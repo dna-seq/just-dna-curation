@@ -1,5 +1,7 @@
 ## 2026-12-30
 
+- **drug_response: DPYD's six rows are written** (curated, waiting for review): three places of the gene, each for fluorouracil and for capecitabine, the first rows keyed on one place of a gene and a medicine.
+  The advice is CPIC's by activity score. Its database, read today, advises half the starting dose for one copy of c.2846A>T, where the 2017 paper printed 25% to 50%; the rows follow the database and say both. Two new notes.
 - **dog_traits 0.1.5 is in production** (just-dna-seq), 79 places, cleared by the model-reviewer on its report on ten public dogs, with the digest of the test registry.
 - **dog_traits 0.1.6 is on the test registry:** five more places, 84 in all, two new sections. 15 new variant lines and 15 study lines; no earlier line changed. In English Mastiffs one copy of the
   RHO change counts as a risk. The README and the description now say that the changes "have been linked to illness in dogs".
