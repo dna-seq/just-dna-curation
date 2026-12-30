@@ -4,52 +4,6 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
-## RM67 — A check that compares a row with its own quote: figure, letter, frequency
-**State:** unattended
-**Owner:** lead
-**ETA:** 2027-01-04
-
-The build confirms that a quote stands in the paper. Nothing compares the row with what the quote says, or with the
-second sources the module already ships. At rs2394251 (thrombophilia 3.0.0 to 3.0.13) the direction was reversed while the
-quote was found and the row agreed with it: the table's G is the other strand's name for C. What contradicted the row was
-the gnomAD table shipped in the same module (C on 73 %, our text 27 %) and our own frozen seed (C at odds 0.957). At
-rs7594645 (cognitive_intelligence 3.0.0 and 3.0.1) the headline said "lower" and the row's own text "better".
-
-**Measured 2026-12-30**, by a throwaway script over every kept row whose `effect` holds a figure and cites a quote
-(6,599 rows; a number counts as found when it agrees to about the second decimal):
-
-| What the cited quote holds | Rows |
-|---|---|
-| the row's figure as written | 5,736 |
-| its logarithm or exponent | 410 |
-| its inverse (the other letter counted) | 195 |
-| none of these | 258 |
-
-Most of the 258 (226) are in gut_liver_teeth. Of the five opened, two print a figure there scaled by 100, two are rounding
-at the script's tolerance, and one cites a sentence that holds no figure (rs12444195). None is known to be a mistake.
-A number found somewhere in a table line is weak evidence: the line holds many numbers.
-
-**What to build**, as `curate check claims [MODULE ...]`:
-
-1. **The figure.** It stands in a cited quote, as written or by a conversion the check names (logarithm, inverse, scaled
-   by 100). An inverse is reported with the letter it implies, since it is right only when the row counts the other letter.
-2. **The frequency, against gnomAD and not against the quote.** Where the text says "the C version is on about 27 % of
-   chromosomes" and the module's own frequency table fits only the other letter, the row fails: that is rs2394251. The
-   quote cannot decide it, since a complement there is right whenever the row counts the other letter. Tried on released
-   files: one of 135 texts flagged in 3.0.13, none in 3.0.14. A module that ships no frequency table is unknown.
-3. **The letter.** The row's effect letter is one the quote names, or its pair on the other strand, which is said aloud.
-4. **What a figure counts.** A quote whose sentence says "allele frequency was higher" beside a row stating "per copy" is
-   a warning a person reads, and often sound: ACTN3's genotype figures fit its 1.28 per copy (2026-12-30).
-5. **The seed.** Where the seed holds a study line for the same variant and paper, its letter and direction agree with the row's.
-6. **The headline against its own text.** "Lower" over a text that says "went with better" fails, and so does a figure over
-   two copies whose text says that only one was measured (72 headlines of thrombophilia 3.0.7, none of 3.0.8).
-
-A row whose quote cannot be read this way is unknown and is counted, never passed. The first run is a list for a person;
-it becomes a failure only after the curator has gone through that list.
-
-**Done when** the check fails on rs2394251 and rs7594645 as they stood before their fixes (the parents of 972ea1902 and
-64b6b1561), passes on them now, and the curator has the list of the rest.
-
 ## RM68 — A result at an X-chromosome place says what it means for men
 **State:** unattended
 **Owner:** lead

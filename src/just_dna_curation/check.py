@@ -57,6 +57,8 @@ class Kind(StrEnum):
     SEED_OURS = "seed_ours"  # a differing cell the module declares as ours, with its reason
     SEED_UNDECLARED = "seed_undeclared"  # a differing cell, and nothing says whose words it holds: unknown
     NO_PULL = "no_pull"  # the module records no pull to compare its seed against: unknown, not checked
+    CLAIM = "claim"  # a row its own quote or seed does not bear out as read: a line for a person (check claims, a warning)
+    CLAIM_UNREAD = "claim_unread"  # rows a rule of check claims could not read, counted by reason: unknown
     STALE_DECLARATION = "stale_declaration"  # a declaration of ours matching no difference (a warning)
 
 
@@ -64,8 +66,8 @@ FAILING = frozenset({Kind.MALFORMED, Kind.MISNAMED, Kind.MISSING, Kind.RULE, Kin
                      Kind.NO_QUOTE, Kind.NOT_FOUND})
 INPUT_MISSING = frozenset({Kind.NO_MODULE, Kind.NO_VOCAB})
 UNKNOWN = frozenset({Kind.NO_TEXT, Kind.SHALLOW_TEXT, Kind.NO_RECORD, Kind.SEED_UNDECLARED, Kind.NO_PULL,
-                     Kind.NO_REFERENCE})
-WARNING = frozenset({Kind.UNKNOWN_FIELD, Kind.UNVERIFIED, Kind.STALE_DECLARATION})
+                     Kind.NO_REFERENCE, Kind.CLAIM_UNREAD})
+WARNING = frozenset({Kind.UNKNOWN_FIELD, Kind.UNVERIFIED, Kind.STALE_DECLARATION, Kind.CLAIM})
 INFO = frozenset({Kind.COMPUTED, Kind.SEED_OURS})
 PASSING = frozenset({Kind.OK, Kind.ROW, Kind.LOCATED, Kind.SEED_TABLE})
 

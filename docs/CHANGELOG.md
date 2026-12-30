@@ -1,5 +1,9 @@
 ## 2026-12-30
 
+- **`curate check claims`: each row against its own quote, the frequencies it can be read beside, its seed and its text.** It fails on thrombophilia's
+  rs2394251 and cognitive_intelligence's rs7594645 as they stood before their fixes, warns on ACTN3's "per copy", and passes on all three now. On main,
+  8,484 rows give ten lines for the curator: two failures (two PCSK9 headlines with a figure for two copies that were not studied apart) and eight warnings,
+  where a cited quote does not hold the figure or the letter. No seed line with the same figure points the other way.
 - **A note's quote that is a piece of its article's title is refused**, where only the whole title was, and a full stop more or less no longer
   hides it. None of the 13,483 quotes on main is one, and none of the 94,549 quoted study rows in the public registry's versions. The gap in the
   enricher and the compiler is reported to them.

@@ -504,6 +504,22 @@ reported per row, never written: `eur_only_evidence` (`true` when every supporti
 replication, has ancestry `[EUR]`; `unknown` when one lacks its ancestry or none supports; else `false`) and
 `also_in` (the other modules with a row for the same rsid); counted, and listed with `-v`.
 
+`curate check claims [MODULE ...] [--csv FILE]` holds each row against its own sources, by six rules. Two fail; four are
+warnings, listed with `-v` and written with the failures by `--csv`:
+
+| Rule | What is compared | A disagreement |
+|---|---|---|
+| `figure` | `effect.effect_size` with the numbers of the quotes the effect cites: as written, as a logarithm or exponent, scaled by 100, or for the other letter (inverted, or its sign turned), which stands only where `oriented_from` or a study's `effect_allele` says the study counted another letter | warning |
+| `frequency` | "on about N % of chromosomes" in a text with the letter's share in `spec/frequencies.csv`, in the anchor study's group, and for Europeans in the 1000 Genomes records already kept under `$CURATION_CACHE` (never fetched) | failure, only where the share fits the other letter (off by more than 15 points, within 5 of the remainder) |
+| `letter` | `effect.effect_allele` with the letters the cited quotes name, or its pair on the other strand | warning |
+| `counts` | a row that says per copy with a quote that compares how common the letter is | warning; often sound |
+| `seed` | the direction with the seed's line for the same variant, paper, trait and figure | warning; the seed is as often the wrong one |
+| `headline` | a headline's direction with the text's first statement about a named letter; a figure over two copies with a text that says only one was studied | failure |
+
+A row a rule cannot read (an insertion's letters, a study of a mixture of groups, a text with no direction) is
+`claim_unread`, counted by module, rule and reason: unknown. **A figure found somewhere in a table line is weak evidence**, since the line
+holds many numbers: of 1,955 rows whose figure was read against another row's quotes, 13 % still "agreed" (2026-12-30).
+
 `curate check quotes [--module M]` finds each note's quotes verbatim in `$CURATION_CACHE/<key>.txt` (normalised
 for typographic quotes and dashes, ligatures, soft hyphens, a hyphen at a line break and whitespace; a quote may not
 start or end inside a word). A quote read at `supplement` or `record` depth is looked for in `<key>.supp-*.txt`

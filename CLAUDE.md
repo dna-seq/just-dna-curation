@@ -229,6 +229,12 @@ verdicts only.
   coverage than it has is the fault it exists to prevent. A rule resting on an unanswered question about the
   template is a warning rather than a failure. It also lists each word of a study cell that stands nowhere else in the
   repository, a warning a person reads: "irriowel syndrome" was a sweep's cut inside a word, in a well-formed cell.
+- `uv run curate check claims [MODULE ...] [--csv FILE]`: each row against what its own sources say (`docs/FORMATS.md`, the checks). `check quotes`
+  confirms that a quote stands in the article and never compares the row with it: rs2394251 ran turned round through fourteen versions with every
+  quote found. A stated frequency that fits only the other letter and a headline against its own text fail (exit 1). A figure or letter its quote does
+  not show, "per copy" beside a quote on allele frequencies, and a seed line of the same paper pointing the other way are warnings, a list a person reads.
+  What a rule cannot read is unknown (exit 4), counted by reason. **Read what it flags before believing it**: its first run had ten failures in
+  one module, all of them the check taking the wrong letter from a sentence that names two.
 - `uv run curate check scores [MODULE ...]`: each polygenic score in a module's `spec/pgs.csv` against just-prs's own
   grades (RM53, D45). A score fails when just-prs excludes it, grades it Low or does not hold it, or when it reads
   100,000 variants or more, or when the test its grade comes from was of another trait (PGS005315, built for lean

@@ -329,6 +329,9 @@ def _shown(path: Path, root: Path) -> str:
         return str(path)
 
 
+SAID_WHOLE = frozenset({Kind.NO_REFERENCE, Kind.CLAIM_UNREAD})  # an unknown whose reason is its detail
+
+
 def _line(f: Finding, root: Path) -> str:
     return f"{f.kind.value:13} {f.module or '-':16} {_shown(f.path, root)}  {f.where}  {f.detail}".rstrip()
 
@@ -337,10 +340,10 @@ def _report(findings: list[Finding], verbose: bool, root: Path) -> None:
     """A line per failure and per input missing, in (module, file, kind) order; the unknowns by file with a count;
     warnings and computed values counted by kind, listed with -v; the passes only counted. Then the exit."""
     for f in findings:
-        if f.kind in FAILING or f.kind in INPUT_MISSING or f.kind is Kind.NO_REFERENCE or (verbose and f.kind in WARNING | INFO):
+        if f.kind in FAILING or f.kind in INPUT_MISSING or f.kind in SAID_WHOLE or (verbose and f.kind in WARNING | INFO):
             typer.echo(_line(f, root))
     unknown = Counter((f.module, _shown(f.path, root), f.kind.value) for f in findings
-                      if f.kind in UNKNOWN and f.kind is not Kind.NO_REFERENCE)   # said above, each with its reason
+                      if f.kind in UNKNOWN and f.kind not in SAID_WHOLE)   # said above, each with its reason
     for (module, path, kind), n in sorted(unknown.items()):
         typer.echo(f"{kind:13} {module or '-':16} {path}  {n} " + ("record(s) not read" if kind == Kind.NO_RECORD.value else "quote(s) not checked"))
     if not verbose:
@@ -414,6 +417,40 @@ def reader_cmd(
         typer.echo("words that stand nowhere else in this repository, so read each: a real word, or one cut by a sweep?")
         for f in odd:
             typer.echo(f"  {f.module}  {f.path.stem}  {f.detail}")
+    _report(findings, verbose, root)
+
+
+@check_app.command("claims")
+def claims_cmd(
+    modules: list[str] = typer.Argument(None, help="Modules to check; every module with a row when none."),
+    root: Path = typer.Option(Path("."), help="The repository root."),
+    csv_out: Path | None = typer.Option(None, "--csv", help="Write every failure and warning here, one line each."),
+    verbose: bool = typer.Option(False, "--verbose", "-v", help="List the warnings too."),
+) -> None:
+    """Each row against what its own sources say: its figure and letter against the quotes its effect cites, the
+    frequency its text states against the module's gnomAD table and the 1000 Genomes records kept under $CURATION_CACHE
+    (never fetched), its direction against the frozen seed's, its headline against its text. A frequency that fits only
+    the other letter and a headline against its text fail (exit 1); the rest are warnings a person reads, and a row a
+    rule cannot read is unknown (exit 4), counted by reason."""
+    from just_dna_curation.claims import COVERAGE, Rule, Says, check_claims
+    env = os.environ.get("CURATION_CACHE", "")
+    cache = Path(env) if env and Path(env).is_dir() else None
+    findings, tally = _run(check_claims, root, modules or None, cache)
+    typer.echo(COVERAGE)
+    if cache is None:
+        typer.echo(f"CURATION_CACHE names no directory ({env!r}): no 1000 Genomes record was read")
+    for rule in Rule:
+        n = {says: sum(k for (_, r, s), k in tally.items() if r is rule and s is says) for says in Says}
+        typer.echo(f"{rule.value:10} " + "  ".join(f"{says.value} {n[says]}" for says in Says))
+    if csv_out is not None:
+        listed = [f for f in findings if f.kind in (Kind.RULE, Kind.CLAIM)]
+        with csv_out.open("w", encoding="utf-8", newline="") as fh:
+            out = csv.writer(fh, lineterminator="\n")
+            out.writerow(["module", "row", "strength", "rule", "where", "detail"])
+            for f in listed:
+                rule, _, detail = f.detail.partition(": ")
+                out.writerow([f.module, f.path.stem, "failure" if f.kind is Kind.RULE else "warning", rule, f.where, detail])
+        typer.echo(f"wrote {csv_out} ({len(listed)} line(s))")
     _report(findings, verbose, root)
 
 
