@@ -1700,3 +1700,5 @@ separately, not by my own arithmetic agreeing with itself.
   `dog/readme/d13.txt`), one local commit in the worktree `cur-push`; its checks run from `r13/run.sh` in the session scratchpad. The module seat's three files are changed for the run only: restore them with git before landing.
   Open: which label the alleles check newly counts as unverified (six where it counted five); the public-dog lookup at 25:48014962, which failed. The kit pin is at v0.8.36 (the machine's batch).
   Still whole in the cache: CARD9, ASPRV1, ALOXE3 (places checked in `places_d13.py`), CASR, CLCN1, COL11A1, AMPD2, ARHGEF10, ADAMTS3, ATP7B with ATP7A, CNP.
+  16:40 CET: the thirteenth batch's logs are read: rows, reader, indels exit 0; quotes exit 0 after one quote cut mid-word was written whole (813 located); alleles exit 4 (111 computed, the two old coat places unread, 7 unverified);
+  trial export exit 0 (339 variant lines). Landed. The alleles check's newer unverified labels are neighbours with the same letters inside one codon (CNTNAP1 9:20298261 is one): the codon was read for each row, nothing to change.
