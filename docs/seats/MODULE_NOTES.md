@@ -2315,7 +2315,7 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 - **gut_liver_teeth:** a semicolon before "Gullet cancer: about 12 %" in the README's heritability table, no full stop (656328681). Check it against `vocab.yaml` and on a drawn page.
 - **skin_looks:** "Higher acne odds" for "More acne" (656308825), once the curator has changed the rows.
 - **cat_traits:** correct "0.1.3 was not released" in the README.
-- **drug_response, once the DPYD rows land (~05:40 CET, 30 Dec):** a heritability line in the README for `fluoropyrimidine_cpic`, "Fluorouracil and capecitabine: how well your body clears them", with no figure and the reason (656555647).
+- **drug_response, DPYD:** the six rows are on main (187b09b21) and the README's heritability line is in. The model-reviewer holds the wording (656594407): the headline gives a dose before the limit, and the texts must say systemic fluorouracil. Build once the curator's new texts pass; if the section title changes, change the README line too. At the build: README intro and section, and check that a letter no row lists at rs3918290 or rs55886062 stays unclassified (656594739).
 - **dog_traits:** the rest of the 87 candidates, as the curator writes them.
 - **cancer_risk (after 0.1.1, in production):** the 40 prostate rows are marked `males_only` (D51, cf18264f4). No release of its own (656379620). At the build, check that all 40 rows carry
   it in the exported table and that the family page shows red for men only. This module is not `cancer`, whose 2.1.5 waits for Anton and has no part in this.
