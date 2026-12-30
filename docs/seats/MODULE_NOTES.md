@@ -2297,7 +2297,7 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 |---|---|
 | pathogenic 2.0.5, cancer 2.1.5, cardio 2.1.6 to production | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | Anton, https://github.com/longevity-genie/desk/issues/292 |
-| dog_traits 0.1.5: 79 places, nine new, six new sections | exported and checked in `.worktrees/marks` (job 7062462: all pass, alleles exit 4 for the two old coat places; 27 new variant lines, no earlier line changed); enrich, close, test registry, the run on real dogs with BT012 (MKLN1) and PE002 (TECPR2), review |
+| dog_traits 0.1.5 (137e3638a197), 79 places, on the test registry | just-dna-lite/lead's report on the usual eight dogs plus BT012 (MKLN1) and PE002 (TECPR2), then the reviewer; production copy ready in `cleared_specs/` |
 
 **Next, as of 30 Dec 02:20**
 

@@ -1,5 +1,7 @@
 ## 2026-12-30
 
+- **dog_traits 0.1.5 is on the test registry:** nine more places, 79 in all, in six new sections and three older ones. 27 new variant lines and 22 study lines; no earlier line changed.
+  Two old coat places have a position the alleles check cannot read on the newest assembly, as before.
 - **sleep_rhythm_quirks 1.0.21 is in production** (just-dna-seq), cleared by the model-reviewer on its family page, with the digest of the test registry.
 - **sleep_rhythm_quirks 1.0.21 is on the test registry**, in place of 1.0.20, which is held. The study lines of rs55946513, rs6664467 and rs9845387 now state that their figure is per copy;
   nothing else changed. In the compiled table all 424 entries that say "per copy" carry their unit.
