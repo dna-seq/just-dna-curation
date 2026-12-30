@@ -107,6 +107,44 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   Order amended on the scout's word (655653052): atrial fibrillation in `heart_vessels` and type 2 diabetes in
   `metabolism_kidneys` first, as patch versions of published modules; then cancer and immune. The scout's chart now
   shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
+## Until Friday: Sonnet 5.5 or wait
+
+Written 30 Dec, 17:10 CET, on the word frida relayed for Anton: Fable is nearly used up until Friday 1 January, 09:00 CET,
+and this seat works on Sonnet 5.5 until then. Work only on list 1. If unsure, the job is in list 2.
+
+**List 1, simple enough for Sonnet 5.5.**
+
+- **The whole suite, job 7062200** (20 parts, pending on Priority since 29 Dec). Next step: `sacct -j 7062200 -X`. When every
+  part has ended, read each part's output in the runs folder for failed tests. Check: 20 parts COMPLETED with exit 0:0 and no
+  "failed" line. A failing test is reported in the channel with its name; fixing it is list 2 unless the fix is one line a
+  test confirms.
+- **The board post for Dog traits** (`docs/seats/board/STATUS_P26.md`) still says 0.1.7. Next step: read the production
+  registry for `just-dna-seq/dog_traits` (the module seat says 0.1.8, 101 places, report on sixteen public dogs, 656761569),
+  rewrite the post from what the registry answers, then `watchdog.py keep lead board-p26 '#just-dna-curation>module status'
+  FILE`, commit and push. Check: `keep` prints "edited" and the version in the post equals the registry's `latest_version`.
+  The same recipe for any other module whose version moves.
+- **The shared clone falling behind main.** The model-reviewer commits its notes there and does not push. Next step, when
+  `git status -sb` in the clone shows ahead and behind: `git merge --no-edit origin/main`, then `git push origin main`.
+  Check: `## main...origin/main` with nothing after it. Only when the commits ahead touch a seat's notes file alone.
+- **The kit pin**, when the watchdog says a batch is due: `move-to-tag.py --root CLONE --take vX.Y.Z` as its line gives it,
+  in the background (it ran past two minutes on 30 Dec). Check: its last line says "clone at vX.Y.Z".
+- **The daily check of open desk questions** (304, 284, 225, 223, 203, 202, 196): an `**Update:**` line through `post.py`
+  only where a fact moved.
+- **Answering a seat's factual question** from the code or the documents as they stand.
+
+**List 2, wait for Friday.**
+
+- **Any change to `curate`, a check, the export or `docs/FORMATS.md`.** To pick up: the request, the rows it concerns.
+- **New supplement routes** (BMC `10.1186`, `10.1007`, author manuscripts). To pick up: a paper a curator names; the roadmap
+  item on other publishers' routes holds what is measured.
+- **Why the supplement step once ran past 110 seconds** (the scout, 656595850). Timed again at 31 and 8 seconds; unexplained.
+- **The colour model.** Waits on desk question 304 (the legal reading). After an answer: the module seat moves
+  `modules/skin_looks/colour_model/model_terms.csv` into `spec/` and the statement into the README.
+- **Medicines to production.** Waits on desk question 292, which is the module seat's to act on. Version 0.3.5 passed every review.
+- **An adversarial read of a row set far from its seed tier**, any review, and any text a reader meets that I would write.
+- **A failing test of the suite** whose fix is more than one line.
+- **Cancer risk's version for results in one sex**, beyond its board post.
+
 ## State at 07:10 CET, 30 Dec — start here
 
 - **After the reset, 30 Dec about 08:00 CET:** the rule-gap report on the browser step is sent (656596586). The shared
