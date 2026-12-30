@@ -1682,3 +1682,9 @@ separately, not by my own arithmetic agreeing with itself.
 - 2026-12-30, about 09:30 CET: the tenth dog batch is on main (8ff23994b) and announced (656614057); the module seat owes five README lines. ABCB4's
   later study is found and disagrees with the first; no row (PROGRESS says why). 47 more dog papers sit whole in the cache for the eleventh batch:
   the scratchpad's `d10_fetch.log` lists them, or run `curate fetch` on the scout's table again, which answers from the cache.
+- 2026-12-30, about 11:00 CET: DPYD's last wording edits are on main (4f44026ee); the model-reviewer lifted its hold and Medicines 0.3.5 is on the test registry (the module seat). Dog traits 0.1.7 is in production.
+  The eleventh dog batch is written: nine rows (`dog/notes_d11.py`, `dog/rows_d11.py`, `dog/places_d11.py`, README lines in `dog/readme/d11.txt`, with three additions to older lines). The kit pin is at v0.8.34.
+  Next: the twelfth batch from the papers still whole in the cache (ALPL, ANLN, ARSB's two, CLN6, COL7A1, CYB5R3, AGRN, COL6A1, COL6A3's three, COL5A1, CARD9, CARMIL2, AKNA, ASPRV1, ALOXE3, CASR, CDH23, CLCN1, CNP, COL11A1,
+  AMPD2, ARHGEF10, ADAMTS3, ATP7B with ATP7A); `dog/d11/genes.gtf` already holds the coding lines of seven of them. BBS4 waits (PROGRESS says why).
+  State at 11:05 CET: the batch is one local commit in the worktree `cur-push`, not on main. Rows, reader and indels checks passed (exit 0) with four README lines added for the run; quotes, alleles and a trial export
+  were still running (`r11/run.sh` in the session scratchpad, logs beside it). `modules/dog_traits/spec/README.md` is changed for the run only: `git restore` it, read the three logs, then land and hand the module seat `dog/readme/d11.txt`.

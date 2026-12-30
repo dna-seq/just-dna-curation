@@ -1,5 +1,8 @@
 ## 2026-12-30
 
+- **Dog traits: nine more places, 101 in all, with four new sections** (curated, not yet built). New sections: blindness in daylight (CNGA3, two changes: a German Shepherd, Labradors), muscles that waste (BIN1, Great Danes),
+  short legs with eye defects (COL9A3, Northern Inuit Dogs) and seizures of young puppies (ALDH5A1, Salukis). New in older sections: an unsteady walk (ATG4D in Lagotto Romagnolo dogs, CAPN1 in Parson Russell Terriers), nerves
+  that fail (CNTNAP1, three breeds) and airway infections (CCDC39, Old English Sheepdogs). Eight new notes, all papers read whole. Four public dogs carry one of the changes, one of them a sick puppy of the Saluki study itself.
 - **drug_response 0.3.5 passed its review** on the test registry: the 18 new results, the README and the report on seven people. Nobody of the cohort has a reading at the three DPYD places, so a carrier's result was seen on invented people only. It waits for Anton's answer on results from places a file does not prove were read.
 - **dog_traits 0.1.7 is in production** (just-dna-seq), 92 places, cleared by the model-reviewer on its report on twelve public dogs, with the digest of the test registry. Five of the eight
   new places have no record in the public files, so their positive results were not seen on a real dog.

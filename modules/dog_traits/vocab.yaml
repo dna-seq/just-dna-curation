@@ -68,6 +68,10 @@ traits:
   exercise_muscle_pain: null   # collapse, muscle pain and dark urine after long exercise
   fragile_skin: null           # skin that tears and scars easily, with loose joints (Ehlers-Danlos syndrome)
   cleft_lip: null              # a cleft lip and palate from birth, with joined toes
+  day_blindness: null          # blindness in daylight from the first months of life (achromatopsia)
+  wasting_muscles: null        # muscles that waste from about six months of age (centronuclear myopathy)
+  short_legs_eye_defects: null  # short, bent legs with eye defects from puppyhood (oculoskeletal dysplasia)
+  puppy_brain_illness: null    # seizures, crying out and deep sleep in young puppies
 
 tiers:
   - name: F
@@ -208,8 +212,8 @@ groups:
     method: expert-curated
     category: "An unsteady walk that begins in youth (hereditary ataxia)"
     source: >-
-      the papers with PMID 29945969, 24708069, 25998802, 37905444 and 24516392, with positions and counted dogs from
-      Donner 2023 (PMID 36848397)
+      the papers with PMID 29945969, 24708069, 25998802, 37905444, 24516392, 25875846 and 23741357, with positions and
+      counted dogs from Donner 2023 (PMID 36848397)
   eye_pressure_lead:
     method: expert-curated
     category: "High pressure in the eye, which hurts and can blind (glaucoma)"
@@ -294,8 +298,8 @@ groups:
     method: expert-curated
     category: "Weak legs, a changed bark and noisy breathing, from nerves that fail (polyneuropathy)"
     source: >-
-      the papers with PMID 23393557, 33334662, 28464941, 35019187, 26607784, 26968732, 28841859, 31772832 and
-      32738000, with positions and counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 23393557, 33334662, 28464941, 35019187, 26607784, 26968732, 28841859, 31772832, 32738000 and
+      33261176, with positions and counted dogs from Donner 2023 (PMID 36848397)
   infections_bleeding_lead:
     method: expert-curated
     category: "Infections that keep coming back, with bleeding (leucocyte adhesion deficiency)"
@@ -338,7 +342,7 @@ groups:
     method: expert-curated
     category: "A running nose, cough and lung infections from the first weeks of life (primary ciliary dyskinesia)"
     source: >-
-      the paper with PMID 31479451, with positions and counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 31479451 and 21131972, with positions and counted dogs from Donner 2023 (PMID 36848397)
   xanthine_stones_lead:
     method: expert-curated
     category: "Stones of xanthine in the bladder and kidneys, from a missing step in the body (xanthinuria)"
@@ -405,6 +409,26 @@ groups:
     category: "A cleft of the lip and palate from birth, with joined toes"
     source: >-
       the paper with PMID 25798845, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  day_blindness_lead:
+    method: expert-curated
+    category: "Blindness in daylight from the first months of life, with sight kept in dim light (achromatopsia)"
+    source: >-
+      the paper with PMID 26407004, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  wasting_muscles_lead:
+    method: expert-curated
+    category: "Muscles that waste from about six months of age (centronuclear myopathy)"
+    source: >-
+      the paper with PMID 23754947, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  short_legs_eye_defects_lead:
+    method: expert-curated
+    category: "Short, bent legs with eye defects from puppyhood (oculoskeletal dysplasia)"
+    source: >-
+      the paper with PMID 31415586
+  puppy_brain_illness_lead:
+    method: expert-curated
+    category: "Seizures, crying out and deep sleep in young puppies (succinic semialdehyde dehydrogenase deficiency)"
+    source: >-
+      the paper with PMID 32887425
 
 directions: [higher, lower, unknown]
 
@@ -431,7 +455,8 @@ weight_scales:
       movement_attacks_lead, deaf_tilted_head_lead,
       bent_bones_lead, sleep_attacks_lead,
       brittle_bones_lead, young_heart_death_lead, exercise_muscle_pain_lead,
-      fragile_skin_lead, cleft_lip_lead]
+      fragile_skin_lead, cleft_lip_lead,
+      day_blindness_lead, wasting_muscles_lead, short_legs_eye_defects_lead, puppy_brain_illness_lead]
 
 significance:
   # Not the human bars: 5e-8 belongs to a scan of a million tests, and these papers test one change in a few
@@ -624,5 +649,17 @@ heritability_unknown:
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs
   cleft_lip_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  day_blindness_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  wasting_muscles_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  short_legs_eye_defects_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  puppy_brain_illness_lead: >-
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs

@@ -1,0 +1,56 @@
+gene: CNTNAP1
+group: nerve_weakness_lead
+trait: nerve_weakness
+verdict: added
+verdict_reason: >-
+  A change in CNTNAP1, glycine 937 to glutamate, behind a paralysed voice box with weak legs in Leonbergers, Saint
+  Bernards and Labrador Retrievers. Tier S: found in Leonbergers and Saint Bernards and then counted in a second set
+  with Labradors; 18 sick Leonbergers, 10 sick Saint Bernards and 7 sick Labradors had two copies (pmid-33261176#q3,
+  #q2), and no dog of those breeds known to be healthy did (pmid-33261176#q1). No test of the protein. Not
+  breed_limited, and not sure in every dog: three dogs of each breed with no health record had two copies
+  (pmid-33261176#q4), and the change is common in English Bulldogs and Irish Terriers, where the authors say it may not
+  be harmful (pmid-33261176#q6, #q8); the text says both. The paper prints the place (pmid-33261176#q9).
+tier:
+  value: S
+  cites:
+  - pmid-33261176#q1
+  - pmid-33261176#q2
+flags:
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Weak legs, noisy breathing: no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene CNTNAP1, the ordinary pair, and none of this change. Most
+    dogs with a paralysed voice box and weak legs have none of it, so it has other causes. A dog with these signs still
+    needs a vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Weak legs, noisy breathing: one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene CNTNAP1. Dogs with one copy were found among sick and
+    healthy dogs alike, and the study takes the illness as needing two copies, so one copy is a carrier. A dog with one
+    copy passes it to about half of its puppies, and two carriers can have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Weak legs, noisy breathing: two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene CNTNAP1. In Leonbergers, Saint Bernards and Labrador
+    Retrievers, this pair goes with a voice box that stops opening and nerves that fail: noisy breathing, a changed
+    bark, trouble breathing and weak hind legs. In those breeds 35 sick dogs had this pair and no dog known to be
+    healthy did. It began at about two years of age in Saint Bernards, three in Leonbergers and seven in Labradors.
+    Nine more dogs with the pair had no health record, so not every dog may fall ill. The change is also found in other
+    breeds, and is common in English Bulldogs and Irish Terriers, where nobody has checked what it does. Tell your vet
+    about this result if your dog's breathing grows noisy.
+studies:
+- note: pmid-33261176
+  quote: q1
+  role: anchor
+  trait: nerve_weakness
+  population: >-
+    2,738 Leonbergers, 305 Saint Bernards and 1,524 Labrador Retrievers, 606 of them sick with no other known cause
+  study_design: case-control
+  statistical_test: >-
+    Comparing markers across the genome in sick and healthy dogs, reading the genome of sick dogs and counting copies
+    of the change in a second set
+  curator: claude-fable-5-2

@@ -31,6 +31,21 @@ The curator's order of work for this module, and why that order.
 
 ## Done
 
+- **Nine more rows, 2026-12-30, the eleventh batch**, which makes 101 rows, in four new sections and three older ones. Tier F: CNGA3's two changes, BIN1, CCDC39. Tier S: CNTNAP1. Tier A: ATG4D, CAPN1, COL9A3, ALDH5A1.
+  What to know about them:
+  - **All eight papers were read whole.** They came by `curate fetch` from the part of the scout's table that rests on OMIA alone.
+  - **A sick dog of a study is in the public file.** SL006 of ERZ483497 has two copies at ALDH5A1, and the paper's own table names a dog SL006, a male Saluki from Germany put to sleep at four months (pmid-32887425).
+    LR494 and LR753 have two copies at ATG4D, and GR0859 one copy at CNTNAP1. None of the 219 public dogs has a change at the other six places.
+  - **CNGA3**: one German Shepherd is described for the first change, and the number of sick Labradors for the second is in an earlier paper that was not read (pmid-26407004#q7). Both are tier F on tests of the channel in
+    cells, and both texts say how few dogs are known. The survey met no dog with the German Shepherd's change among a million.
+  - **CNTNAP1 is not sure in every dog.** In Leonbergers, Saint Bernards and Labradors no dog known to be healthy had two copies, yet nine dogs with no health record did, and the change is common in English Bulldogs
+    and Irish Terriers, where the authors say it may not be harmful (pmid-33261176#q8). The text for two copies says so. It carries no `breed_limited` flag.
+  - **ATG4D**: three of 25 dogs with two copies had no clear signs, the oldest at seven years (pmid-25875846#q6, #q10); the text says so.
+  - **BIN1**: the change sits two letters before a coding piece, so no codon checks it; the place is the survey's, and the letter and strand agree with the paper's IVS10-2A>G.
+  - **Five are in the survey** (CAPN1, CCDC39, ATG4D, BIN1, CNGA3's first), none with a dog carrying two copies.
+  - **BBS4 (Puli, sight loss with overweight) waits, no row.** The paper prints lysine 20 to a stop (pmid-28533336, read whole) and no place. The scout's place, 30:36063748 A>T, reads lysine 26 to a stop on the assembly's
+    one transcript, where codon 20 is an alanine. The two may be one change numbered on two transcripts; nothing held here shows it.
+
 - **Eight more rows, 2026-12-30, the tenth batch**, which makes 92 rows, in five new sections and one older one. Tier S: ABCC9. Tier A: COLQ, SERPINH1, ACADVL, ADAMTS2's deletion, ADAMTS20. Tier B: ADAMTS2's two changes
   found in one dog each (Doberman Pinscher, Catahoula Leopard Dog), where no pair is marked a risk. What to know about them:
   - **All seven papers were read whole.** They came by `curate fetch` from the part of the scout's table that rests on OMIA alone.

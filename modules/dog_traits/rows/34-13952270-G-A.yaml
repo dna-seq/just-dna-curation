@@ -1,0 +1,71 @@
+gene: CCDC39
+group: airway_infections_lead
+trait: airway_infections
+verdict: added
+verdict_reason: >-
+  An early stop in CCDC39 behind airways whose fine hairs do not sweep, in Old English Sheepdogs. Tier F: the fine
+  hairs of sick dogs were faulty under the microscope (pmid-21131972#q5) and the changed message was mostly cleared
+  from a carrier's cells (pmid-21131972#q4); five sick dogs and then ten more had two copies, all ten known carriers
+  one, eight of 102 healthy dogs of the breed one, and no dog of nine other breeds any (pmid-21131972#q2, #q1). One
+  study of one breed. The survey met 35 dogs with one copy and none with two (pmid-36848397#q94). The place is the
+  survey's (pmid-36848397#q94) and the codon's: on XM_545213.6, reverse strand, it is codon 96, a stop, as printed
+  (pmid-21131972#q6).
+tier:
+  value: F
+  cites:
+  - pmid-21131972#q1
+  - pmid-21131972#q5
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-21131972#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q94
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Infections (Old English Sheepdog): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene CCDC39. In Old English Sheepdogs, this pair goes with
+    airways whose fine hairs do not sweep, so that mucus and germs stay: the nose and lungs are inflamed for months, in
+    dogs of about a year. All 15 sick dogs in the study had this pair and no healthy dog did. In three of nine sick
+    dogs the organs of the chest and belly lay mirrored, which does no harm by itself. In a survey of about a million
+    dogs, none carried two copies, so if your dog is grown and well, ask for the test to be repeated. Infections of the
+    nose and lungs can be treated as they come, so tell your vet about this result.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Infections (Old English Sheepdog): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene CCDC39. In the study, all ten parents known to carry it and
+    eight of 102 healthy Old English Sheepdogs had one copy, so one copy is a carrier. A dog with one copy passes it to
+    about half of its puppies, and two carriers can have sick puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Infections (Old English Sheepdog): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene CCDC39, the ordinary pair, and none of the change found in
+    Old English Sheepdogs. Infections of the nose and lungs that keep coming back have other causes. A dog with these
+    signs still needs a vet.
+studies:
+- note: pmid-21131972
+  quote: q1
+  role: anchor
+  trait: airway_infections
+  population: >-
+    Old English Sheepdogs: 15 sick dogs, 10 known carriers and 102 healthy dogs; 80 dogs of 9 other breeds
+  study_design: family study
+  statistical_test: >-
+    Finding the stretch of DNA the sick dogs share, reading its genes, counting copies of the change and looking at the
+    fine hairs of the airways
+  curator: claude-fable-5-2
+- note: pmid-36848397
+  quote: q94
+  role: other
+  trait: airway_infections
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-fable-5-2

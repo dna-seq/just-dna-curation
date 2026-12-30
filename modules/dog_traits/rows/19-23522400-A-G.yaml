@@ -1,0 +1,67 @@
+gene: BIN1
+group: wasting_muscles_lead
+trait: wasting_muscles
+verdict: added
+verdict_reason: >-
+  A change at the edge of a coding piece of BIN1 behind muscles that waste in Great Danes. Tier F: the sick dogs'
+  muscle held far less of the gene's message and protein (pmid-23754947#q5, #q4); all five sick dogs had two copies
+  (pmid-23754947#q1) and none of 112 healthy Great Danes and 35 dogs of other breeds had the change (pmid-23754947#q2).
+  Five dogs only, and the paper does not say what became of them. The survey met one dog with one copy and none with
+  two (pmid-36848397#q96). The place is the survey's (pmid-36848397#q96) and the codon's: 19:23522400 A>G is the second
+  letter before a coding piece of BIN1 on the forward strand, where the paper's IVS10-2A>G sits.
+tier:
+  value: F
+  cites:
+  - pmid-23754947#q1
+  - pmid-23754947#q4
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-23754947#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q96
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Wasting muscles (Great Dane): no copies'
+  conclusion: >-
+    Your dog carries two copies of the A version here in the gene BIN1, the ordinary pair, and none of the change found
+    in Great Danes. Weak or wasting muscles have other causes. A dog with these signs still needs a vet.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Wasting muscles (Great Dane): one copy'
+  conclusion: >-
+    Your dog carries one copy of the G version in the gene BIN1. The sick dogs all had two copies, and in people the
+    same illness takes two changed copies, so one copy is a carrier. A dog with one copy passes it to about half of its
+    puppies, and two carriers can have sick puppies.
+- genotype: G/G
+  state: risk
+  phenotype: 'Wasting muscles (Great Dane): two copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene BIN1. In Great Danes, this pair goes with muscles that
+    waste quickly and a dog that tires and cannot keep up, from about six months of age. All five sick dogs in the
+    study had this pair, and none of 112 healthy Great Danes had the change. The sick dogs' muscle held far less of the
+    gene's protein. The study does not say how the dogs fared. In a survey of about a million dogs, none carried two
+    copies, so if your dog is grown and well, ask for the test to be repeated.
+studies:
+- note: pmid-23754947
+  quote: q1
+  role: anchor
+  trait: wasting_muscles
+  population: >-
+    Five sick Great Danes from three countries, 112 healthy Great Danes and 35 dogs of 12 other breeds
+  study_design: case series
+  statistical_test: >-
+    Reading the gene in sick dogs, counting copies in healthy dogs and measuring the message and protein in muscle
+  curator: claude-fable-5-2
+- note: pmid-36848397
+  quote: q96
+  role: other
+  trait: wasting_muscles
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-fable-5-2

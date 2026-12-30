@@ -1,0 +1,55 @@
+gene: COL9A3
+group: short_legs_eye_defects_lead
+trait: short_legs_eye_defects
+verdict: added
+verdict_reason: >-
+  An early stop in COL9A3, at arginine 234, behind short legs with eye defects in Northern Inuit Dogs. Tier A: all
+  seven sick dogs had two copies, and of 116 healthy dogs of the breed 31 had one and 85 none (pmid-31415586#q1); none
+  of 1,109 dogs of other breeds had it (pmid-31415586#q2). One study of one breed, seven sick dogs, and no test of the
+  protein. The paper prints the place (pmid-31415586#q6). Labrador Retrievers have another change of this gene with the
+  same illness, an insertion that this module does not read.
+tier:
+  value: A
+  cites:
+  - pmid-31415586#q1
+  - pmid-31415586#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-31415586#q1
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Short legs, eye defects: no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version here in the gene COL9A3, the ordinary pair, and none of the change
+    found in Northern Inuit Dogs. Labrador Retrievers and Samoyeds have other changes with the same signs, which this
+    result does not read.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Short legs, eye defects: one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene COL9A3. Among 116 healthy Northern Inuit Dogs, 31 had one
+    copy, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can
+    have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Short legs, eye defects: two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene COL9A3. In Northern Inuit Dogs, this pair goes with short,
+    bent legs on a body of ordinary length, and with eye defects from puppyhood: large eyes, clouded or misshapen
+    lenses, and a retina that can come loose and leave the eye blind. All seven sick dogs in the study had this pair
+    and none of 116 healthy dogs of the breed did; the retina had come loose in five of the seven. The short legs show
+    in a puppy, so a grown dog of ordinary build with this result should have the test repeated. Ask a vet who knows
+    eyes to examine a puppy with this result early.
+studies:
+- note: pmid-31415586
+  quote: q1
+  role: anchor
+  trait: short_legs_eye_defects
+  population: >-
+    Northern Inuit Dogs: 7 sick dogs and 116 healthy ones; 1,109 dogs of other breeds
+  study_design: case-control
+  statistical_test: >-
+    Reading the whole genome of two sick dogs and counting copies of the change
+  curator: claude-fable-5-2

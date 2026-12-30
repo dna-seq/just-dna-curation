@@ -1,0 +1,57 @@
+gene: CNGA3
+group: day_blindness_lead
+trait: day_blindness
+verdict: added
+verdict_reason: >-
+  Three missing letters in CNGA3, which take out valine 644, behind blindness in daylight in Labrador Retrievers. Tier
+  F: with the change the parts of the channel did not join in a laboratory test (pmid-26407004#q9), and the change went
+  with the illness through the family and was in none of 100 dogs of 18 breeds (pmid-26407004#q2). The sick dogs come
+  from an earlier paper that the curator has not read, so their number is not known here (pmid-26407004#q7), which the
+  text says. The paper prints no place: 10:44234197 TCCA>T takes three letters from codon 644 on NM_001301112.1,
+  reverse strand, and leaves the frame, as printed (pmid-26407004#q6).
+tier:
+  value: F
+  cites:
+  - pmid-26407004#q9
+  - pmid-26407004#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-26407004#q7
+- token: 'position_from_codon'
+  cites:
+  - pmid-26407004#q6
+genotypes:
+- genotype: T/T
+  state: risk
+  phenotype: 'Day blindness (Labrador): two copies'
+  conclusion: >-
+    Your dog carries two copies of three missing letters in the gene CNGA3. In a family of Labrador Retrievers, dogs
+    with this pair lost their sight in daylight at 8 to 10 weeks of age, while sight in dim light stayed. In a
+    laboratory test, the parts of the light channel did not join when they carried this change. The eye looks ordinary
+    when a vet examines it, so the illness shows in how the dog finds its way in bright light. The study read here does
+    not say how many dogs were sick. If your dog sees well by day, ask for the test to be repeated.
+- genotype: T/TCCA
+  state: neutral
+  phenotype: 'Day blindness (Labrador): one copy'
+  conclusion: >-
+    Your dog carries one copy of three missing letters in the gene CNGA3. In the family studied, the illness went with
+    two copies, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers
+    can have sick puppies.
+- genotype: TCCA/TCCA
+  state: neutral
+  phenotype: 'Day blindness (Labrador): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene CNGA3, and none of the missing letters found in a family of
+    Labrador Retrievers. Poor sight in daylight has other causes. A dog with these signs still needs a vet.
+studies:
+- note: pmid-26407004
+  quote: q9
+  role: anchor
+  trait: day_blindness
+  population: >-
+    A family of Labrador Retrievers with sick dogs, their number not given, and 100 dogs of 18 breeds
+  study_design: family study
+  statistical_test: >-
+    Reading the gene in sick dogs, counting copies in other dogs and testing the changed channel in cells
+  curator: claude-fable-5-2

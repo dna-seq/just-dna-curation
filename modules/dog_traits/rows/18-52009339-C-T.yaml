@@ -1,0 +1,71 @@
+gene: CAPN1
+group: unsteady_walk_lead
+trait: unsteady_walk
+verdict: added
+verdict_reason: >-
+  A change in CAPN1, cysteine 115 to tyrosine, behind an unsteady walk in Parson Russell Terriers. Tier A: of 27 sick
+  dogs 23 had two copies and of 200 healthy dogs none (pmid-23741357#q1), the healthy dogs being four years old or more
+  (pmid-23741357#q7); none of 96 dogs of 32 other breeds had it (pmid-23741357#q2). One study of one breed; no test of
+  the protein. Four sick dogs lacked the pair and shared none of the stretch of DNA (pmid-23741357#q6), so the text
+  says the walk has other causes. One of five sick Jack Russell Terriers had two copies (pmid-23741357#q5). The survey
+  met 52 dogs with one copy and none with two (pmid-36848397#q93). The place is the survey's (pmid-36848397#q93) and
+  the codon's: on XM_540866.5, reverse strand, it is codon 115, as printed.
+tier:
+  value: A
+  cites:
+  - pmid-23741357#q1
+  - pmid-23741357#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-23741357#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q93
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Unsteady walk (Parson Russell): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene CAPN1, the ordinary pair, and none of the change found in
+    Parson Russell Terriers. Four of the 27 sick dogs in the study did not have the pair either, so an unsteady walk
+    has other causes. A dog with these signs still needs a vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Unsteady walk (Parson Russell): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene CAPN1. Among 200 healthy Parson Russell Terriers, 67 had one
+    copy, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can
+    have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Unsteady walk (Parson Russell): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene CAPN1. In Parson Russell Terriers, this pair goes with an
+    unsteady walk, most in the hind legs, that is seen from 6 to 12 months of age. Walking grows hard with time, and
+    many owners have the dog put to sleep. Of 27 sick dogs in the study 23 had this pair, and none of 200 healthy dogs
+    of four years or more did. One sick Jack Russell Terrier of five had it too. In a survey of about a million dogs,
+    none carried two copies, so if your dog is grown and well, ask for the test to be repeated.
+studies:
+- note: pmid-23741357
+  quote: q1
+  role: anchor
+  trait: unsteady_walk
+  population: >-
+    Parson Russell Terriers: 27 sick dogs and 200 healthy ones of four years or more; 96 dogs of 32 other breeds; 5
+    sick Jack Russell Terriers
+  study_design: case-control
+  statistical_test: >-
+    Comparing markers across the genome in sick and healthy dogs, reading the stretch of DNA they differ in and
+    counting copies of the change
+  curator: claude-fable-5-2
+- note: pmid-36848397
+  quote: q93
+  role: other
+  trait: unsteady_walk
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-fable-5-2

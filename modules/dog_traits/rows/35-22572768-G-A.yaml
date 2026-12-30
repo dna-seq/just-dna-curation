@@ -1,0 +1,54 @@
+gene: ALDH5A1
+group: puppy_brain_illness_lead
+trait: puppy_brain_illness
+verdict: added
+verdict_reason: >-
+  A change in ALDH5A1, glycine 288 to aspartate, behind seizures and odd behaviour in Saluki puppies. Tier A: all seven
+  sick puppies had two copies and the four parents tested one (pmid-32887425#q1); of 61 other Salukis 13 had one and 48
+  none (pmid-32887425#q2); none of 228 dogs of other breeds had it, nor 581 dogs read whole (pmid-32887425#q3). One
+  study of one breed, seven sick puppies; the waste product that marks the illness in people was not raised in the
+  dogs. The paper prints the place (pmid-32887425#q8).
+tier:
+  value: A
+  cites:
+  - pmid-32887425#q1
+  - pmid-32887425#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-32887425#q1
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Puppy seizures (Saluki): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene ALDH5A1. In Salukis, this pair goes with an illness of the
+    brain in puppies, first seen at six to ten weeks of age: seizures, bouts of crying out, and sleep the puppy can
+    hardly be woken from. All seven sick puppies in the study had this pair, and no healthy Saluki of 65 did. The signs
+    did not get worse with time, but all seven were put to sleep by nine months of age, mostly because of the crying.
+    If your dog is grown and well, ask for the test to be repeated.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Puppy seizures (Saluki): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene ALDH5A1. In the study, the four parents tested and 13 other
+    healthy Salukis had one copy, so one copy is a carrier. A dog with one copy passes it to about half of its puppies,
+    and two carriers can have sick puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Puppy seizures (Saluki): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene ALDH5A1, the ordinary pair, and none of the change found
+    in Salukis. Seizures in puppies have many other causes. A dog with these signs still needs a vet.
+studies:
+- note: pmid-32887425
+  quote: q1
+  role: anchor
+  trait: puppy_brain_illness
+  population: >-
+    Salukis: 7 sick puppies, 4 parents and 61 other dogs; 228 dogs of other breeds
+  study_design: case-control
+  statistical_test: >-
+    Comparing markers across the genome in sick and healthy dogs, reading the whole genome of three sick puppies and
+    counting copies of the change
+  curator: claude-fable-5-2

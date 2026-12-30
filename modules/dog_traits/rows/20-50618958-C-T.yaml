@@ -1,0 +1,63 @@
+gene: ATG4D
+group: unsteady_walk_lead
+trait: unsteady_walk
+verdict: added
+verdict_reason: >-
+  A change in ATG4D, alanine 430 to threonine, behind an unsteady walk in Lagotto Romagnolo dogs. Tier A: of 2,352 dogs
+  of the breed 25 had two copies (pmid-25875846#q1), of whom 22 were or had been ill (pmid-25875846#q2), and none of
+  642 dogs of 40 other breeds had the change (pmid-25875846#q9, #q3). One study of one breed, in one large family tree;
+  the change itself was not tested. Three dogs with two copies had no clear signs (pmid-25875846#q6, #q10), which the
+  text says. The survey met 26 dogs with one copy and none with two (pmid-36848397#q95). The paper prints the place.
+tier:
+  value: A
+  cites:
+  - pmid-25875846#q1
+  - pmid-25875846#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-25875846#q1
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Unsteady walk (Lagotto): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene ATG4D, the ordinary pair, and none of the change found in
+    Lagotto Romagnolo dogs. An unsteady walk has other causes. A dog with these signs still needs a vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Unsteady walk (Lagotto): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene ATG4D. Among 2,352 Lagotto Romagnolo dogs, 266 had one copy,
+    and healthy brothers and sisters of sick dogs had one copy or none, so one copy is a carrier. A dog with one copy
+    passes it to about half of its puppies, and two carriers can have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Unsteady walk (Lagotto): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene ATG4D. In Lagotto Romagnolo dogs, 22 of 25 dogs with this
+    pair had an unsteady walk that slowly got worse, sometimes with flicking eyes or a changed temper. It began at
+    about two years of age on average, anywhere from four months to four years, and went on for months to years before
+    the dog was put to sleep. Three dogs with the pair showed no clear signs, the oldest at seven years. Tell your vet
+    about this result if your dog grows clumsy.
+studies:
+- note: pmid-25875846
+  quote: q1
+  role: anchor
+  trait: unsteady_walk
+  population: >-
+    2,352 Lagotto Romagnolo dogs, 22 of them sick, and 642 dogs of 40 other breeds
+  study_design: case-control
+  statistical_test: >-
+    Finding the stretch of DNA the sick dogs share, reading the whole genome of one and counting copies of the change
+  curator: claude-fable-5-2
+- note: pmid-36848397
+  quote: q95
+  role: other
+  trait: unsteady_walk
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-fable-5-2

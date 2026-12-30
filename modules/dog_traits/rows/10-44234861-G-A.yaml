@@ -1,0 +1,68 @@
+gene: CNGA3
+group: day_blindness_lead
+trait: day_blindness
+verdict: added
+verdict_reason: >-
+  A change in CNGA3, arginine 424 to tryptophan, behind blindness in daylight in a German Shepherd. Tier F: channels
+  built with the change passed no current in cells (pmid-26407004#q5), and the change went with the illness through the
+  dog's family and was in none of 100 dogs of 18 breeds (pmid-26407004#q2). One sick dog is described
+  (pmid-26407004#q3), which the text says. The survey met no dog with any copy (pmid-36848397#q97). The place is the
+  survey's (pmid-36848397#q97) and the codon's: the survey writes the letters on the gene's strand, and on
+  NM_001301112.1, reverse strand, 10:44234861 G>A is codon 424, as printed.
+tier:
+  value: F
+  cites:
+  - pmid-26407004#q5
+  - pmid-26407004#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-26407004#q3
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q97
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Day blindness (German Shepherd): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene CNGA3. In one German Shepherd with this pair, sight in
+    daylight was lost in the first months of life, while sight in dim light stayed. The cells of the eye that work in
+    bright light then get no signal: in a laboratory test, channels built with this change passed no current. The eye
+    looks ordinary when a vet examines it, so the illness shows in how the dog finds its way in bright light. Only one
+    sick dog is described, and a survey of about a million dogs met no dog with this change. If your dog sees well by
+    day, ask for the test to be repeated.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Day blindness (German Shepherd): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene CNGA3. In the family studied, the illness went with two
+    copies, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can
+    have sick puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Day blindness (German Shepherd): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene CNGA3, the ordinary pair, and none of the change found in
+    a German Shepherd. Poor sight in daylight has other causes. A dog with these signs still needs a vet.
+studies:
+- note: pmid-26407004
+  quote: q5
+  role: anchor
+  trait: day_blindness
+  population: >-
+    One sick German Shepherd and its family, and 100 dogs of 18 breeds
+  study_design: family study
+  statistical_test: >-
+    Reading the gene in the sick dog, counting copies in other dogs and testing the changed channel in cells
+  curator: claude-fable-5-2
+- note: pmid-36848397
+  quote: q97
+  role: other
+  trait: day_blindness
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-fable-5-2
