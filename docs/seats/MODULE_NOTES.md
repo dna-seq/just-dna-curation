@@ -2288,6 +2288,43 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
   `check rows` reads that table against `vocab.yaml`, so check the two together.
 - **Dog traits 0.1.4**: the reviewer matched all 210 genotype results on the test registry with the export (656329127); the page on real dogs is asked for (656328520).
 
+## Until Friday: Sonnet 5.5 or wait
+
+Written 30 Dec, 17:10 CET, on the word of the machine's bosun, for Anton: Fable is nearly used up until Friday
+1 January, 09:00 CET, and this seat works on Sonnet 5.5 until then. Work only on list 1. If unsure, the job is in list 2.
+
+**List 1, simple enough for Sonnet 5.5** (a known recipe, a result a script checks):
+
+- **Dog traits 0.1.9 to production, once the model-reviewer has cleared it.** It is on the test registry (digest
+  b14083918c1f, content signature 5b9bc8255e0b, reviewed commit a32888b83, clean copy
+  `cleared_specs/dog_traits_0.1.9`). It waits for just-dna-lite/lead's page on the
+  public dogs (asked in 656764352) and then the reviewer. When the page arrives: save it with `watchdog.sh attachments ID`
+  and post it to the reviewer in `#just-dna-curation>dog_traits` with `--file`, opening `wait:`. After the reviewer's
+  pass, the recipe is the one used for 0.1.8 (commit 34f04c51f): `git show a32888b83:modules/dog_traits/spec/F | cmp`
+  for each file of the clean copy; `module_signature` must give 5b9bc8255e0b; `registry_publish` with namespace
+  `just-dna-seq`, target `prod`, pack true, spec_dir the clean copy. Check: `curl
+  https://module-registry.just-dna.life/api/v1/modules/just-dna-seq/dog_traits` answers `latest_version` 0.1.9 and the
+  digest equals the test one. Then append the receipt to main's `published.json`, changelog, queue line 26, the waits
+  table here; post `info:` with the page attached to the writer and the lead, `done:` to the reviewer.
+  **Without the reviewer's pass nothing is published.**
+- **Medicines 0.3.5 to production, only if Anton answers "keep" on
+  https://github.com/longevity-genie/desk/issues/292 and the reviewer then gives the production word** on digest
+  5ca5346ae156. Same recipe, clean copy `cleared_specs/drug_response_0.3.5`, 0.3.4 is skipped.
+- Answering notices, echoes and receipts; keeping the waits table current.
+
+**List 2, wait for Friday** (reader text, judgement, costly to undo):
+
+- **Any new module version** (a fourteenth dog batch, the next Medicines build with the curator's advice sentences of
+  74493d66a): the build needs README sections written for readers from the rows, and that writing waits. To pick up:
+  the recipe is the 0.1.9 one (`runs/curation-suite/dog019/readme.py`, `readme13.py`, `local.sh`).
+  If the curator sends a batch before Friday, answer that the build starts on Friday.
+- **Any fix the reviewer asks for in 0.1.9's texts or README** after reading the page: a change of reader text.
+- **Pathogenic, Cancer and Cardio to production**: waits on Anton, https://github.com/longevity-genie/desk/issues/291;
+  after his answer it is a decision how to proceed, so it waits for Friday too.
+- The small items under "For the next version of each module".
+
+Nothing of this seat runs on the cluster now: job 7063227 was cancelled by me, and its checks ran on the login node.
+
 ## 2026-12-29, ~20:30 by the machine's clock — START HERE
 
 Eight modules went to production today, each reviewed, with its report in its topic: thrombophilia 3.0.16, metabolism_kidneys 0.1.6, lipidmetabolism 3.0.17, coronary 2.4.19,
