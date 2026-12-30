@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 30 December · Sleep 1.0.21 awaits the family page
+
+[Verified the Polygon download](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656505032) for digest 1f1765f8f7dc. All nine affected weights now state the unit per copy. All 168 insomnia weights carry it. Before clearance, check the rebuilt page against the genotype headlines, especially rs55946513, rs6664467 and rs9845387, and exercise the controls at phone and desktop widths.
+
 ## 29 December · Nine Dog traits additions remain
 
 [Verified the corrections](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656414383) at aeff453e9. L2HGDH is out. PTPRQ and MOCOS pass. Check FNIP2, SLC3A1 and TECPR2 in the next revision, including the README and section title. Requested BT012 and PE002 in the real report.
