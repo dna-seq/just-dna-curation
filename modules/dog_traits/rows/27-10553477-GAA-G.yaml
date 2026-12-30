@@ -1,0 +1,72 @@
+gene: ADAMTS20
+group: cleft_lip_lead
+trait: cleft_lip
+verdict: added
+verdict_reason: >-
+  A two-letter deletion in ADAMTS20 behind a cleft lip and palate with joined toes in Nova Scotia Duck Tolling
+  Retrievers. Tier A: all 13 sick dogs with the shared stretch of DNA had two copies (pmid-25798845#q5), three of 97
+  unrelated healthy dogs of the breed had one (pmid-25798845#q2), and no dog of other breeds had it, with or without a
+  cleft (pmid-25798845#q3). One study of one breed; the harm is predicted. Two dogs of the breed with a cleft palate
+  had none of it (pmid-25798845#q1), so the text says a cleft has other causes. The survey met 11 dogs with one copy
+  and none with two (pmid-36848397#q92). The place is the survey's (pmid-36848397#q92) and the codon's: the row is the
+  leftmost spelling of the survey's deletion in a run of A, and on XM_847045.5, forward strand, it shifts the frame at
+  codon 453, as printed.
+tier:
+  value: A
+  cites:
+  - pmid-25798845#q5
+  - pmid-25798845#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-25798845#q5
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q92
+genotypes:
+- genotype: G/G
+  state: risk
+  phenotype: 'Cleft lip, joined toes: two copies'
+  conclusion: >-
+    Your dog carries two copies of two missing letters in the gene ADAMTS20. In Nova Scotia Duck Tolling Retrievers,
+    this pair goes with a cleft from birth, of the lip, the palate or the folds of the nose, from slight to complete,
+    and with the two middle toes joined by skin. All 13 such puppies in the study had this pair and no healthy dog did.
+    A cleft shows at birth, so a grown dog with a whole lip and palate and this result should have the test repeated. A
+    puppy with a cleft palate cannot suckle well and needs a vet at once.
+- genotype: G/GAA
+  state: neutral
+  phenotype: 'Cleft lip, joined toes: one copy'
+  conclusion: >-
+    Your dog carries one copy of two missing letters in the gene ADAMTS20. In the study, the parents of sick puppies
+    and three of 97 other healthy dogs of the breed had one copy, so one copy is a carrier. A dog with one copy passes
+    it to about half of its puppies, and two carriers can have sick puppies.
+- genotype: GAA/GAA
+  state: neutral
+  phenotype: 'Cleft lip, joined toes: no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene ADAMTS20, and none of the missing letters found in Nova Scotia Duck
+    Tolling Retrievers. A cleft has other causes too: two dogs of that breed with a cleft palate had none of this
+    change.
+studies:
+- note: pmid-25798845
+  quote: q5
+  role: anchor
+  trait: cleft_lip
+  population: >-
+    Nova Scotia Duck Tolling Retrievers: 13 puppies with a cleft and joined toes, 2 with a cleft palate alone and 97
+    unrelated healthy dogs; 341 dogs of other breeds
+  study_design: case-control
+  statistical_test: >-
+    Comparing markers across the genome in sick and healthy dogs, reading the genome of sick dogs and counting copies
+    of the change
+  curator: claude-fable-5-2
+- note: pmid-36848397
+  quote: q92
+  role: other
+  trait: cleft_lip
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-fable-5-2

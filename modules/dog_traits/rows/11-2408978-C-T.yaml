@@ -1,0 +1,53 @@
+gene: ADAMTS2
+group: fragile_skin_lead
+trait: fragile_skin
+verdict: added
+verdict_reason: >-
+  An early stop in ADAMTS2 found in one Doberman Pinscher puppy with skin that tore at the lightest knock. Tier B: one
+  dog with two copies (pmid-31294848#q1) and no other dog tested, not even the parents or the littermate with the same
+  signs (pmid-31294848#q2), so no pair is marked a risk. The harm to the protein is predicted, and two changed copies
+  of this gene bring the same illness in other species. The paper prints the place, 11:2408978 C>T, which is codon 257
+  on XM_843844.4, forward strand, a stop, as printed.
+tier:
+  value: B
+  cites:
+  - pmid-31294848#q1
+  - pmid-31294848#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-31294848#q1
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Possible fragile skin (Doberman): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in this part of the gene ADAMTS2, the ordinary pair, and none of the
+    change found in one Doberman Pinscher. Other changes, in this gene and others, bring fragile skin, and this result
+    does not read them all.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Possible fragile skin (Doberman): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene ADAMTS2. The study describes a single dog and tested no
+    others, so what one copy does is not known. In other species the illness takes two changed copies.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Possible fragile skin (Doberman): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene ADAMTS2. This change was found in one Doberman Pinscher
+    puppy whose skin tore at the lightest knock from birth, with loose, painful joints; the puppy was put to sleep
+    after a large wound. The change cuts the protein short, and in other species two such copies bring the same
+    illness. One dog is little to go on. If your dog's skin is sound, ask for the test to be repeated; if it tears or
+    scars easily, show your vet this result.
+studies:
+- note: pmid-31294848
+  quote: q1
+  role: anchor
+  trait: fragile_skin
+  population: >-
+    One sick Doberman Pinscher puppy
+  study_design: case report
+  statistical_test: >-
+    Reading the whole genome of one dog
+  curator: claude-fable-5-2

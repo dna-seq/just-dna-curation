@@ -31,6 +31,18 @@ The curator's order of work for this module, and why that order.
 
 ## Done
 
+- **Eight more rows, 2026-12-30, the tenth batch**, which makes 92 rows, in five new sections and one older one. Tier S: ABCC9. Tier A: COLQ, SERPINH1, ACADVL, ADAMTS2's deletion, ADAMTS20. Tier B: ADAMTS2's two changes
+  found in one dog each (Doberman Pinscher, Catahoula Leopard Dog), where no pair is marked a risk. What to know about them:
+  - **All seven papers were read whole.** They came by `curate fetch` from the part of the scout's table that rests on OMIA alone.
+  - **Six of the eight are not in the survey**, so their places are the papers' own or worked out from the codon; SERPINH1 and ADAMTS20 are in it, with no dog carrying two copies.
+  - **COLQ**: the assembly's annotation joins the gene to its neighbour, so the codon's number there is 921 and not the paper's 337; the letters and the amino acids agree.
+  - **SERPINH1**: the paper's abstract prints c.977C>T and its Results c.977T>C. The Results are right. It changes no result.
+  - **ADAMTS2's deletion**: eleven dogs with two copies were found and six are described; the paper does not say how the other five fared.
+  - **A real dog carries two copies:** JT007 of the public file ERZ483497 at ACADVL, by its name a German Hunting Terrier. DH126 has one copy at SERPINH1 and AU178 one at ADAMTS2's Catahoula change.
+  - **ABCB4 (gallbladder, Shetland Sheepdogs) has no row, and the two papers disagree.** The first (pmid-20598156, read whole) found one copy in 14 of 15 sick Shetland Sheepdogs and in one of 21 healthy ones. The second
+    (pmid-24760133, abstract only) found it in 4 of 8 sick and 9 of 12 healthy Shetland Sheepdogs, and in 23 of 37 healthy dogs of other breeds, and no link. None of the 219 public dogs has a change at the scout's place, 14:13584928,
+    which does not fit a change that six healthy dogs in ten carry: the two papers may not have read the same thing. No row until that is understood.
+
 - **Five more rows, 2026-12-30, the ninth batch**, which makes 84 rows. Tier F: GUSB, HCRTR2 (Labrador). Tier S: CLN8. Tier A: TPO, RHO. Each has one dog with two copies in the survey. What to know about them:
   - **Four of the five rest on abstracts** (GUSB, TPO and HCRTR2 wholly, CLN8 for its first paper): the publishers' pages refused the headless browser. RHO was read whole on PubMed Central.
   - **HCRTR2**: neither abstract prints the letters. That this place is the Labrador's change rests on the survey and OMIA. The Doberman's change, a long piece of DNA put in, is not read.

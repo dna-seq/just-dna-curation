@@ -2297,12 +2297,16 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 |---|---|
 | pathogenic 2.0.5, cancer 2.1.5, cardio 2.1.6 to production | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | Anton, https://github.com/longevity-genie/desk/issues/292 |
-| drug_response after 0.3.4: DPYD | the seed has its table and both medicines wait; the raw panel is not in `spec/`, so that 0.3.4's attestation stands (a clean copy of 0.3.4 is in `cleared_specs/`). The export writes no `pharm_variants.csv` while no DPYD row is released (8b9378883) |
-| dog_traits 0.1.6 (b92eeb721985), 84 places, on the test registry | just-dna-lite/lead's report on real dogs (no public dog carries any of the five new changes: they are marked untested), the reviewer; production copy ready in `cleared_specs/` |
+| drug_response 0.3.5: fluorouracil and capecitabine | on the test registry. The reviewer passed the README and all 18 results (656643901, 656660684) and **holds the page**: just-dna-lite fixes its summary for places a file does not list and for two changed places (656660534), then redraws. Nothing to change in the module. After a pass it still waits for Anton's answer on 0.3.4 |
+
+**Medicines 0.3.5 is on the test registry since 30 Dec 06:03 UTC**, content signature d9922ec76b2d, clean copy in `cleared_specs/drug_response_0.3.5`. It adds fluorouracil and
+capecitabine (DPYD, 18 lines). `check alleles` ended unknown (exit 4) over seven older reference records. It waits for just-dna-lite/lead's report and the review, and it cannot go to
+production before Anton answers on 0.3.4 (https://github.com/longevity-genie/desk/issues/292), because it carries the same seven medicines. Any edit of `module_spec.yaml` drops the
+recorded checks: enrich again, then refresh `resolution.csv`, then close.
 
 **Next, as of 30 Dec 02:20**
 
-- Dog traits 0.1.5 went to production on 30 Dec ~04:00 (reviewer 656556224), digest equal to the test registry's. The 0.1.6 README and export passed (656555982); only its page on real dogs is open.
+- Dog traits 0.1.5, 0.1.6 and 0.1.7 went to production on 30 Dec (reviewer 656556224, 656615219, 656644264), digests equal to the test registry's. 0.1.7's report is on twelve public dogs.
 - Sleep 1.0.21 went to production on 30 Dec, with its report in its topic. The clone's kit pin is v0.8.32.
 
 - **A place with two different units has an empty unit in the compiled weights** (the compiler says so in a warning), and that is no fault for a reader: the page takes the unit from the study lines. Read on the
@@ -2312,10 +2316,10 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 **For the next version of each module**
 
 - **thrombophilia:** drop the dangling "carry it", and tie the carrier figures to the two changes (656283695).
-- **gut_liver_teeth:** a semicolon before "Gullet cancer: about 12 %" in the README's heritability table, no full stop (656328681). Check it against `vocab.yaml` and on a drawn page.
+- **gut_liver_teeth:** the semicolon before "Gullet cancer: about 12 %" (656328681) is on main (30 Dec), `check rows` passes. At the next build, look at that bar on a drawn page.
 - **skin_looks:** "Higher acne odds" for "More acne" (656308825), once the curator has changed the rows.
-- **cat_traits:** correct "0.1.3 was not released" in the README.
-- **drug_response, DPYD:** the six rows are on main (187b09b21) and the README's heritability line is in. The model-reviewer holds the wording (656594407): the headline gives a dose before the limit, and the texts must say systemic fluorouracil. Build once the curator's new texts pass; if the section title changes, change the README line too. At the build: README intro and section, and check that a letter no row lists at rs3918290 or rs55886062 stays unclassified (656594739).
+- **cat_traits:** the README line on 0.1.3 is corrected on main (30 Dec); it goes out with the next version.
+- **drug_response, DPYD:** the reviewer passed all 18 texts at 4f44026ee (656615411): build the test version. Both medicines into `release_drugs`, the README's intro, sections and limits. In the report review: how three places show together, what a letter that no row lists gets at rs3918290 and rs55886062, and no dose as a headline.
 - **dog_traits:** the rest of the 87 candidates, as the curator writes them.
 - **cancer_risk (after 0.1.1, in production):** the 40 prostate rows are marked `males_only` (D51, cf18264f4). No release of its own (656379620). At the build, check that all 40 rows carry
   it in the exported table and that the family page shows red for men only. This module is not `cancer`, whose 2.1.5 waits for Anton and has no part in this.

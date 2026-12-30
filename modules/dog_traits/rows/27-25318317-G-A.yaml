@@ -1,0 +1,61 @@
+gene: ABCC9
+group: young_heart_death_lead
+trait: young_heart_death
+verdict: added
+verdict_reason: >-
+  A change in ABCC9, arginine 1186 to glutamine, behind sudden death of young Manchester Terriers and English Toy
+  Terriers. Tier S: all 26 dogs with the illness had two copies and none of 398 adult controls did, 69 of whom had one
+  (pmid-37239348#q1, #q2); and in a second set, 401 young dogs of unknown state, nine had two copies, of whom seven
+  died or were put to sleep young with the heart illness confirmed and two were lost to view (pmid-37239348#q3, #q4).
+  No test of the protein. The paper does not print the place: 27:25318317 G>A is codon 1186 on XM_847653.5, forward
+  strand, arginine to glutamine, as printed.
+tier:
+  value: S
+  cites:
+  - pmid-37239348#q1
+  - pmid-37239348#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-37239348#q1
+- token: 'position_from_codon'
+  cites:
+  - pmid-37239348#q1
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Sudden heart death, young: two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene ABCC9. In Manchester Terriers and English Toy Terriers,
+    this pair goes with a diseased heart muscle and sudden death before two years of age, most often by six months. All
+    26 dogs with the illness in the study had this pair, and no healthy adult of 398 did. The dogs look well
+    beforehand, and a heart scan was ordinary in one puppy shortly before the end; some died after an anaesthetic or
+    exercise. No treatment is known to prevent it. Tell your vet about this result before any anaesthetic, and ask for
+    a heart check. If your dog is older than two years and well, ask for the test to be repeated.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Sudden heart death, young: one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene ABCC9. In the study, 69 healthy adult dogs had one copy, so
+    one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can have sick
+    puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Sudden heart death, young: no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene ABCC9, the ordinary pair, and none of the change found in
+    Manchester Terriers and English Toy Terriers. Heart disease has many other causes. A dog with these signs still
+    needs a vet.
+studies:
+- note: pmid-37239348
+  quote: q1
+  role: anchor
+  trait: young_heart_death
+  population: >-
+    Manchester Terriers and English Toy Terriers: 26 dogs with sudden death or the heart illness, 398 healthy adults
+    and 401 young dogs followed up
+  study_design: case-control
+  statistical_test: >-
+    Comparing markers across the genome in sick and healthy dogs, reading the genome of sick dogs and counting copies
+    of the change
+  curator: claude-fable-5-2

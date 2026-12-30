@@ -14,12 +14,13 @@ verdict_reason: >-
   50% (pmid-29152729#q24, pmid-29152729#q14) and CPIC's database now says 50%; the row follows the database and says both.
   The tier is A because the commonest carried result, one copy, has moderate advice; two copies have strong advice. A second
   change at another place puts a person in a lower score than this row says (pmid-29152729#q6, pmid-29152729#q22), and every
-  conclusion with a working copy left says so; the wording of each is the model-reviewer's request (656594407): no dose
-  for the usual pair, the advice dated and tied to the combined result, and the finding in the headline. The row replaces
-  the seed's lines for this place and medicine, which are ClinPGx's sentences on risk, effect and enzyme activity; the annotation
-  number and the level 1A on each call are those of the seed's own toxicity line, carried and not graded by us. Compared
-  against production just-dna-seq/pharmgkb 1.0.3 on drug and claim: it holds this place for this medicine from the same
-  annotation and says the risk is higher; what this row adds is the dose step.
+  conclusion with a working copy left says so; the wording of each is the model-reviewer's request (656594407, 656614365),
+  which took out the sentence that any change at another place lowers activity, because the guideline tells harmful changes
+  from ordinary ones: no dose for the usual pair, the advice dated and tied to the combined result, and the finding in the
+  headline. The row replaces the seed's lines for this place and medicine, which are ClinPGx's sentences on risk, effect
+  and enzyme activity; the annotation number and the level 1A on each call are those of the seed's own toxicity line, carried
+  and not graded by us. Compared against production just-dna-seq/pharmgkb 1.0.3 on drug and claim: it holds this place for
+  this medicine from the same annotation and says the risk is higher; what this row adds is the dose step.
 tier:
   value: A
   cites:
@@ -41,9 +42,9 @@ calls:
     called DPD, made by the gene DPYD, does the first step; when DPD works less, more of the medicine stays in the body
     and its side effects can be severe or even fatal. At this place in DPYD (rs67376798, c.2846A>T) neither of your copies
     has this change. This result cannot tell you that the usual dose is safe. This test checks only three places of DPYD
-    and can miss other changes that reduce DPD activity. This result is for this place alone, and a change at another place
-    of DPYD lowers the enzyme's activity whatever this place shows. People with no DPYD change found can still have severe
-    side effects from this medicine for other reasons. What you are given and at what dose is the treating team's to decide.
+    and can miss other changes that reduce DPD activity. This result is for this place alone. People with no DPYD change
+    found can still have severe side effects from this medicine for other reasons. What you are given and at what dose is
+    the treating team's to decide.
 - genotype: A/T
   phenotype_category: toxicity
   annotation_id: '981203618'
@@ -56,17 +57,16 @@ calls:
     and its side effects can be severe or even fatal. At this place in DPYD (rs67376798, c.2846A>T) one of your two copies
     carries the changed letter, A. A copy with this change makes DPD that works less well than usual, so your body is expected
     to break the medicine down more slowly, and at the usual dose the risk of severe or even fatal side effects is higher.
-    This result is for this place alone. A change at another place of DPYD lowers activity further: a second change that
-    reduces DPD activity may make the risk higher. The guideline assumes that two different harmful changes affect different
-    copies of the gene, and this test cannot tell whether they do. CPIC's advice goes by the combined result of all the
-    places tested. As CPIC's database stood in December 2026, where this is the only change found, the advice is to start
-    at half the usual dose, advice it calls moderate, the grade below its strongest; the guideline as printed in 2017 allowed
-    a reduction of a quarter to a half. The dose is then adjusted: raised in later cycles when the first two are tolerated,
-    because not everyone with this change has severe side effects, and lowered when the starting dose is not tolerated.
-    Where a second change is found the advice is stricter, up to avoiding the medicine. This test checks only three places
-    of DPYD and can miss other changes that reduce DPD activity. If you are ever offered capecitabine, or fluorouracil by
-    infusion or injection, tell the treating team about this result before the first dose. What you are given and at what
-    dose is theirs to decide, and nothing here is a reason to change or stop a medicine on your own.
+    This result is for this place alone. A second change that reduces DPD activity may make the risk higher. The guideline
+    assumes that two different harmful changes affect different copies of the gene, and this test cannot tell whether they
+    do. CPIC's advice goes by the combined result of all the places tested. As CPIC's database stood in December 2026, where
+    this is the only change found, the advice is to start at half the usual dose, advice it calls moderate, the grade below
+    its strongest; the guideline as printed in 2017 allowed a reduction of a quarter to a half. The dose is then adjusted:
+    raised in later cycles when the first two are tolerated, because not everyone with this change has severe side effects,
+    and lowered when the starting dose is not tolerated. A second harmful change can alter the recommendation. This test
+    checks only three places of DPYD and can miss other changes that reduce DPD activity. If you are ever offered capecitabine,
+    or fluorouracil by infusion or injection, tell the treating team about this result before the first dose. What you are
+    given and at what dose is theirs to decide, and nothing here is a reason to change or stop a medicine on your own.
 - genotype: A/A
   phenotype_category: toxicity
   annotation_id: '981203618'
