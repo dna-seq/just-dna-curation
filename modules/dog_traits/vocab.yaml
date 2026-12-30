@@ -57,7 +57,7 @@ traits:
   airway_infections: null      # the fine hairs of the airways not sweeping (primary ciliary dyskinesia)
   xanthine_stones: null        # stones of xanthine in the urinary tract (hereditary xanthinuria)
   paw_sores: null              # sores, infections and poor growth of puppies (lethal acrodermatitis)
-  puppy_tremor: null           # a tremor of puppies that fades (hypomyelination)
+  puppy_tremor: null           # a tremor of puppies that usually fades (hypomyelination)
   nerve_fibre_decline: null    # nerve fibres that swell and fail in youth (neuroaxonal dystrophy)
   movement_attacks: null       # attacks of unwilled movement in a waking dog (paroxysmal dyskinesia)
   deaf_tilted_head: null       # deafness with a balance organ that fails from birth
@@ -344,7 +344,7 @@ groups:
       the papers with PMID 29565995 and 3710872, with positions and counted dogs from Donner 2023 (PMID 36848397)
   puppy_tremor_lead:
     method: expert-curated
-    category: "A whole-body tremor of puppies that fades by four months (hypomyelination)"
+    category: "A whole-body tremor of puppies that usually fades by four months (hypomyelination)"
     source: >-
       the paper with PMID 24272703, with positions and counted dogs from Donner 2023 (PMID 36848397)
   nerve_fibre_decline_lead:

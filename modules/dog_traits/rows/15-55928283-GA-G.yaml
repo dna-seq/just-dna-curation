@@ -28,10 +28,9 @@ genotypes:
   conclusion: >-
     Your dog carries two copies of one missing letter in the gene FNIP2. In Weimaraner puppies, this pair goes with a
     tremor of the whole body that begins at about two weeks of age. The puppy can walk, often with a hop of the hind
-    legs, and the tremor stops when it rests or sleeps. It fades by three to four months of age, and some dogs keep a
-    fine tremor of the hind legs. All 14 sick puppies in the study had this pair. In a survey of about a million dogs,
-    one carried two copies. If your dog is older than four months and steady, the time of this tremor is over. A puppy
-    that trembles needs a vet, because other causes can be treated.
+    legs, and the tremor stops when it rests or sleeps. It usually fades by three to four months of age, but some dogs
+    keep a fine tremor of the hind legs. All 14 sick puppies in the study had this pair. In a survey of about a million
+    dogs, one carried two copies. A puppy that trembles needs a vet, because other causes can be treated.
 - genotype: G/GA
   state: neutral
   phenotype: 'Puppy tremor (Weimaraner): one copy'

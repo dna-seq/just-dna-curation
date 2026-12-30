@@ -7,9 +7,9 @@ verdict_reason: >-
   11 known carriers one (pmid-11129328#q1), in one family and two litters; no larger group of well dogs was tested. The
   protein stops after 197 of 700 amino acids (pmid-11129328#q4), which was not measured. Both sexes lose cystine and
   only males were blocked by stones (pmid-7493896#q1), so the text says so; a female with two copies does lose cystine,
-  so the result is not marked for males alone. One copy does no harm here (pmid-7493896#q2), unlike the change found in
-  Australian Cattle Dogs. The place is the survey's (pmid-36848397#q84) and the codon's: on NM_001003109.1, forward
-  strand, it is codon 196.
+  so the result is not marked for males alone. Carriers in the study showed no signs (pmid-7493896#q2), unlike the
+  change found in Australian Cattle Dogs. The place is the survey's (pmid-36848397#q84) and the codon's: on
+  NM_001003109.1, forward strand, it is codon 196.
 tier:
   value: A
   cites:

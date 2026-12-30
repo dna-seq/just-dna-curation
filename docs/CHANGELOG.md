@@ -5,6 +5,8 @@
 
 ## 2026-12-29
 
+- **Dog traits, three texts after the model-reviewer's reading:** the Weimaraner tremor "usually" fades by four months, in its section title too, and the text no longer says that its time is over; none of the other Spanish
+  Water Dogs tested had two copies of the TECPR2 change; carriers of the Newfoundland stone change showed no signs in the study.
 - **Dog traits: nine more places, 79 in all, with six new sections** (curated, not yet built). New sections: xanthine stones (MOCOS), sore paws and poor growth of Bull Terrier puppies (MKLN1), the tremor of Weimaraner puppies
   (FNIP2), failing nerve fibres in Spanish Water Dogs (TECPR2), movement attacks in Wheaten Terriers (PIGN), possible deafness with a tilted head in the Doberman (PTPRQ).
   BBS2 joins late loss of sight, RAB24 the unsteady walk, and the Newfoundland change in SLC3A1 the cystine stones. L2HGDH (Staffordshire Bull Terriers) was written and taken out on the model-reviewer's reading: the harm belongs to two neighbouring letters together or to the second alone, and the row read the first. Fourteen new notes; two of the papers came as the publisher's PDF through the headless browser.
