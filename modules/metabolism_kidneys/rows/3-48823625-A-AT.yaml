@@ -45,7 +45,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Kidney stones: shorter version (1.3× odds)'
+  phenotype: 'Kidney stones: shorter version ×1.3 odds'
   conclusion: >-
     At this spot, in or beside the gene PRKAR2A, there is a run of the letter T that is nine letters long in most
     people and ten in some. Here you carry two copies of the nine-letter version. Kidney stones are hard lumps of
@@ -66,7 +66,7 @@ genotypes:
     diagnosis.
 - genotype: A/AT
   state: neutral
-  phenotype: 'Kidney stones: shorter version (1.3× odds)'
+  phenotype: 'Kidney stones: shorter version ×1.3 odds'
   conclusion: >-
     At this spot, in or beside the gene PRKAR2A, there is a run of the letter T that is nine letters long in most
     people and ten in some. Here you carry one copy of the nine-letter version and one of the ten-letter version.

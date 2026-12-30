@@ -15,18 +15,78 @@ The curator's order of work for this module, and why that order.
   2026-12-25: `curate fetch` (no text), the literature tools (no open copy), a headless browser (the publisher's
   robot check, not passed). A person with library access is asked in the dog_traits topic.
 - **The rest of the survey's list.** `scout/leads/rm48-dog-candidates.tsv` names 87 changes for which the survey found a dog
-  with two copies. Most of the top of it has rows now. Next: KLKB1, CAT, ANO6 and ADAMTS10, then IQCB1, PDE6A and P2RY12, then on
-  by the number of such dogs. CHRNE (pmid-28508416) has no text yet.
+  with two copies. The top of it has rows now; go on down by the number of such dogs.
+- **CHRNE in Heideterriers and Smooth Fox Terriers (5:31707449 A>AG, 12 dogs with two copies) waits for its papers**,
+  pmid-28508416 and pmid-38853290, and so does the English Springer Spaniels' change (5:31707451 C>A). Tried 2026-12-29: `curate
+  fetch` (no text, and neither has an abstract), and a headless browser (Wiley answered 403 to both). Library access would settle it.
 - **ENAM's five-letter deletion (Italian Greyhounds) has a note and no row.** The summary counts no dogs by their copies
   (pmid-23638899); the full text is wanted. On CanFam3.1 it is 13:59946492 ACTTTC>A.
 - **The first paper on VWF's type 1 change is still to find.** The row stands on one later study of one breed.
-- **Read on CanFam3.1 and give the change their paper prints:** KLKB1 and CAT.
 - **SOD1 is written; ASIP and MLPH, the other two genes once above the chromosome limit, are not.** The installed library
   names all 38 dog chromosomes, so nothing blocks them. They are coat colours and come after the illnesses.
-- **The README needs a heritability line for each of the thirteen newest sections** (the module seat's; the lines are in
+- **A male's single copy on the X chromosome must be read (F8).** The survey counts a male's one copy as a pair, and the row's text does the same. A file that
+  writes one letter for a male, and not two, may match no genotype of the row. The module seat and just-dna-lite should try it on a male dog before a release.
+- **The README needs a heritability line for each of the sections added on 2026-12-29** (the module seat's; the lines are in
   the dog_traits topic).
 
 ## Done
+
+- **Five more rows, 2026-12-30, the ninth batch**, which makes 84 rows. Tier F: GUSB, HCRTR2 (Labrador). Tier S: CLN8. Tier A: TPO, RHO. Each has one dog with two copies in the survey. What to know about them:
+  - **Four of the five rest on abstracts** (GUSB, TPO and HCRTR2 wholly, CLN8 for its first paper): the publishers' pages refused the headless browser. RHO was read whole on PubMed Central.
+  - **HCRTR2**: neither abstract prints the letters. That this place is the Labrador's change rests on the survey and OMIA. The Doberman's change, a long piece of DNA put in, is not read.
+  - **RHO is the one where a single copy is marked as risk.** The survey's two dogs with one copy were not yet judged ("Pending").
+  - **GUSB**: the survey's one dog with two copies was ill and put to sleep young, and had no German Shepherd in its descent (Supplementary Table 4).
+  - **No real dog shows them:** none of the 219 public dogs (ERZ483497) has a change at any of the five places.
+  - **VWF 27:38868880 CT>C (Shetland Sheepdog) waits**: the papers found on the breed (26347307, 15368744) are case reports that name no change.
+
+- **Nine more rows, 2026-12-29, the eighth batch**, which makes 79 rows. Tier F: PIGN. Tier S: MKLN1, RAB24. Tier A: BBS2, MOCOS, FNIP2, TECPR2, PTPRQ, SLC3A1's Newfoundland change. Each has one dog with
+  two copies in the survey. What to know about them:
+  - **L2HGDH waits, no row.** The change is two letters, 8:26723472 A>G and 8:26723470 G>A, always seen together; the paper says that both together do the harm, or the second alone (pmid-17475916#q4). It needs a result that
+    reads both places at once, or evidence on the second alone. The survey's one-piece spelling, GAA>AAG, matches few files.
+  - **PTPRQ rests on one puppy**, deaf in one ear only. **MOCOS**: the paper prints a place that is not this base on CanFam3.1. **FNIP2** does not speak for Chow Chows.
+  - **SLC3A1 (Newfoundland)** is not marked for males alone: females with two copies leak cystine too, though only males were blocked by stones.
+  - **Two real dogs carry two copies** in the public file ERZ483497: BT012 at MKLN1 and PE002 at TECPR2. The other places of this batch have no change in that file.
+
+- **Seven more rows, 2026-12-29, the seventh batch**, which makes 70 rows. Tier F: LGI2, NME5. Tier S: MFSD8, SBF2. Tier A: SLC5A5, BEST1's second change, CNGB1. Each place gives the
+  change its paper prints. SLC5A5's paper and two of MFSD8's three rest on abstracts; BEST1's was read whole on PMC through the headless browser.
+  - SLC5A5 is one sick dog tested and eight healthy relatives.
+  - LGI2 stays neutral for one copy, and the text says that now and then such a puppy has seizures too.
+  - CNGB1 exchanges three letters for eight. A caller that writes it in two pieces will not match the row.
+  - None of the seven is in the survey's follow-up table, so nothing is known of its dogs with two copies.
+  - **RASGRP2 waits** (18:52417310 CCTT>C in the Basset Hound, 18:52417255 G>GA in the American Eskimo Dog): the abstract of pmid-17656327 gives no count and does not say which breed has which
+    change; sciencedirect.com answered the headless browser with an error page, and pmid-27037855, on one bleeding puppy, is an abstract.
+  - None of the seven has been run on a real dog.
+
+- **Eight more rows, 2026-12-29, the sixth batch**, which makes 63 rows. Tier F: PFKM's Spaniel stop. Tier S: VPS13B, RAB3GAP1, GJA9, FAM83G. Tier A: SCARF2,
+  PFKM's Wachtelhund change, MYO7A. Each place gives the change its paper prints when the gene is translated on CanFam3.1. RAB3GAP1's first paper and PFKM's rest on abstracts;
+  MYO7A's was read whole on PMC through the headless browser.
+  - GJA9 marks one copy as a risk: the illness needs only one, and 110 of 137 dogs with the change showed it. Half of the sick Leonbergers have neither known change.
+  - PFKM's Wachtelhund change is not in the survey, so nothing counts it outside its breed. A woman with the same change in two copies has the same enzyme missing.
+  - The survey followed up one dog with two copies of PFKM's Spaniel stop and marks it pending. That is unknown, not a well dog.
+  - SCARF2 rests on six dogs of one breed. The paper counts on a shorter transcript (serine 289, here 625).
+  - None of the eight has been run on a real dog.
+
+- **Ten more rows, 2026-12-29, the fifth batch**, which makes 55 rows. Tier F: ITGA10, ADAMTSL2, RBP4, NDRG1. Tier S: CLN5, LOXHD1. Tier A: F8, ATP13A2,
+  FAM20C, FERMT3. The first papers on F8 and CLN5 are held as abstracts.
+  - Each place gives the change its paper prints when the gene is translated on CanFam3.1. F8's first paper counts from the finished protein (548 is 567),
+    FAM20C's from a start 87 amino acids later (300 is 387), and CLN5's first abstract is one off (206 is 207). ADAMTSL2's paper writes c.660 where the letter is
+    c.661. FERMT3's paper was read through the university library.
+  - F8: every dog described was ill, but nobody counts well dogs, so tier A.
+  - LOXHD1's second set is four owners' word on the hearing of their dogs.
+  - RBP4: 17 of 18 puppies with two copies had small eyes when the mother had two copies, and none of nine when she had one.
+  - NDRG1: the sick dogs of the 1970s come from the same breed and region, so they are not counted as an independent set.
+  - None of the ten has been run on a real dog.
+
+- **Eight more rows, 2026-12-29, the fourth batch**, which makes 45 rows. Tier F: CAT, ANO6, P2RY12, ADAMTS10, IQCB1, PDE6A, CHRNE (Jack
+  Russell Terrier). Tier B: KLKB1, one dog. ANO6, P2RY12, IQCB1 and CHRNE rest on abstracts for the change itself, and none of those abstracts
+  counts dogs by their copies.
+  - Each place gives the change its paper prints when the gene is translated on CanFam3.1, but two: KLKB1's abstract names only the exon
+    and the part of the protein, which fit, and ANO6's says only that a splice site is changed, which the place is.
+  - The survey prints IQCB1's added letter as the gene reads it (C). The gene runs on the reverse strand, so the row is T>TG.
+  - ADAMTS10's second study is of the same illness in dogs bred for research, so it is not counted as an independent set.
+  - P2RY12 marks one copy as a risk: one dog with one copy bled after surgery, and her platelets failed the test. A sire with two
+    copies was not known to bleed. The text says both.
+  - CHRNE: the survey met no dog with two copies, so the text asks for a second test when a grown, strong dog reads so.
 
 - **Eight more rows, 2026-12-29, the third batch**, which makes 37 rows. Tier F: GDNF. Tier S: KCNJ10. Tier A: SUV39H2, VPS11, TTC8, ADAMTS17's
   six-letter deletion, COL11A2, SLC3A1. ADAMTS17's paper is held as an abstract; the others were read whole.
@@ -36,7 +96,8 @@ The curator's order of work for this module, and why that order.
     pending, SUV39H2 one pending. The proportions printed beside them (0 %) count pending dogs as if they were well.
   - GDNF: the two clear dogs are of other breeds than the four in the first paper, and one was 11 years old. The row's text says so. Its tier
     rests on GDNF being less active in two sick dogs and on what binds at the letter; a test in cultured cells showed no difference.
-  - SLC3A1 marks one copy as a risk too. No larger group of well dogs was tested for it, and the text says so.
+  - SLC3A1 marks one copy as a risk too, for males. A later family (pmid-41600767, found by the reviewer) had high cystine or a
+    stone in three males with one copy and in none of five females. How many dogs with one copy form stones is not known.
   - COL11A2 is neutral at every genotype: it is a matter of build. A change in LTA travels with it.
   - TTC8 explains 22 of 29 sick Golden Retrievers, so no copies is not a clear result, and the text says so.
   - None of the eight has been run on a real dog.

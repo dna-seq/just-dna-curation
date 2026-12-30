@@ -78,7 +78,7 @@ genotypes:
     and cannot tell you whether you will develop osteoarthritis in any joint: age, weight, injury and the work a
     joint has done matter more than any one spot, and hundreds of spots like this one each add a little.
 flags:
-- token: 'locus_overlap: carpal_tunnel_syndrome'
+- token: 'locus_overlap:carpal_tunnel_syndrome'
   cites:
   - pmid-35332129#q36
 studies:

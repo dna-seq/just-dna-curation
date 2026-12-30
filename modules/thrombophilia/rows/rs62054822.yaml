@@ -30,7 +30,7 @@ genotypes:
     result says nothing useful about you on its own.
 - genotype: A/G
   state: neutral
-  phenotype: 'Blood clots: 1 G, 1.05× odds'
+  phenotype: 'Blood clots: G version ×1.05 odds'
   conclusion: >-
     At this spot near the MAPT-AS1 gene you carry one copy of the G version and one of the A version. In a
     large genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of
@@ -41,7 +41,7 @@ genotypes:
     and hormones matter far more, and this result says nothing useful about you on its own.
 - genotype: G/G
   state: neutral
-  phenotype: 'Blood clots: 2 G, 1.05× odds'
+  phenotype: 'Blood clots: G version ×1.05 odds'
   conclusion: >-
     At this spot near the MAPT-AS1 gene you carry two copies of the G version. In a large genetic study of
     blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30

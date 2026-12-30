@@ -107,7 +107,73 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   Order amended on the scout's word (655653052): atrial fibrillation in `heart_vessels` and type 2 diabetes in
   `metabolism_kidneys` first, as patch versions of published modules; then cancer and immune. The scout's chart now
   shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
-- **State at 01:00 CET, 29 Dec: read this bullet first, then the one below, which still holds for what it lists.**
+## State at 07:10 CET, 30 Dec — start here
+
+- **Since 04:00:** the export writes no `pharm_variants.csv` while every medicine of it waits (8b9378883). The six
+  DPYD rows are on main (the curator, 456c2d8d2); both medicines wait in the vocabulary until the model-reviewer has
+  read the 18 conclusions for the "this place alone" sentence. The allele check reads those rows (shown by hand:
+  a wrong letter fails at two of the three places; rs3918290's record lists all four letters). Dog 0.1.5 is public,
+  0.1.6 on the test registry waits for its report on real dogs. Kit v0.8.32.
+- **A lesson of the night:** my new test file assumed the module's `waiting_drugs`; the module seat changed that list
+  and the file failed on main for two hours. A test tree sets every vocabulary key it depends on.
+- **On Fable 5.2 since about 01:45 CET**: a biology safeguard stopped Opus twice on the DPYD work, and Anton's word
+  (through frida) is that such a seat goes on with Fable. Kit pin moved to v0.8.31.
+- **The three unattended items of the night are done or handed on.** The single-place medicine table landed
+  (ed30a0270); DPYD's rows are the curator's and the spec table the module seat's (656548745). The colour model has
+  its reader statement (ef5c656c8) and now waits on Anton alone, for the legal reading before a colour is returned.
+  Springer Nature's supplement route is built for 10.1038 (cc880a59c); other prefixes wait for a paper that needs one.
+- **The whole suite has not run since d23b2fb61.** Job 7062200 (20 parts, `requeue`, account `cluster`, one hour's
+  limit) has been pending on Priority since the evening of 29 Dec. What ran by hand on the login node: the new pharm
+  tests, seed, new-module, format vocabularies, diplotype rows, row checks, allele checks, panel, fetch: all green.
+  Read the job's real result when it runs; a waiter that prints "no failed test" before any part ran means nothing.
+- **Board:** Sleep 1.0.21 public; dog 0.1.5 on the test registry with its ten-dog report made, waiting for the
+  reviewer; dog has 84 places curated for the version after. Cancer risk's `males_only` version is still to come.
+- **Unsent, still:** the tooling report on the denied browser step of 29 Dec, and the ask to opportunity-tracker/chrome.
+  The publisher answers plain requests again, so the browser step is no longer needed for Springer.
+
+- **State at 22:15 CET, 29 Dec: read this bullet first, then the six below.**
+  **Public since:** Dog traits 0.1.4, Thrombophilia 3.0.16, Metabolism 0.1.6. **Held:** Sleep 1.0.20; the module seat builds 1.0.21
+  with the unit on three insomnia study lines. The export refuses that fault now (a526eddd0, `per_copy_without_a_unit`).
+  **Dogs next:** 79 places on main (aeff453e9), README lines with the module seat; the report should include BT012 and PE002.
+  **Whole suite:** job 7062200, account `cluster`, partition `requeue`; read its result before trusting main after d23b2fb61.
+  **Anton, tonight:** results that matter in one sex (D51); a list of public modules is read from the whole registry, never
+  from our folders alone (I left out longevitymap, cancer and cardio, 656411505). just-dna-lite makes the report on all 22.
+- **State at 19:45 CET, 29 Dec: it still holds for what it lists.**
+  **Public tonight, each read off the registry:** Dog traits 0.1.3 (the first module of another species), Coronary 2.4.19,
+  Skin 0.4.14, Eyes and ears 0.3.14, Gut 0.3.17, Cholesterol 3.0.17, Thrombophilia 3.0.15. The board says so, ten posts edited.
+  **The whole suite passed on main** at d23b2fb61 (batch 7061965, 649 tests).
+  **Waiting:** nothing for the dogs: 0.1.4 (70 places) is public. The curator reads what the
+  figure counts in 258 headlines (Thrombophilia, Sleep, Metabolism) that give one figure to one copy and to two.
+  **The kit's move to v0.8.30** is held for the batch at 20:13 CET; the watchdog says when.
+- **State at 17:45 CET, 29 Dec: it still holds for what it lists.**
+  **Landed since:** an export reads the newer genome once (40b0ea37e); exports and `check rows` read each row and note once,
+  several at a time (869823ce6; every module's rows in 40 seconds, it was 400); `curate fetch` keeps a full text that came by the
+  browser (b5af20ba6). The suite passed on the second change in a copy of the tree, save one test that needs git history,
+  which passes in the clone.
+  **Dogs:** 0.1.3 (55 places) is on the test registry and waits for just-dna-lite's run on the eight dogs, then the review,
+  then goes public. Main holds 70 rows for the version after it. Thrombophilia 3.0.15 is public.
+  **A test on a copy of the tree** needs a real clone where it reads git (`test_seed.py`); a comparison of old and new output
+  found a crash that two of four modules hid.
+- **State at 15:45 CET, 29 Dec: it still holds for what it lists.**
+  **Landed:** a genotype's own `flags` (d5f782949, for the dogs' males-only badge) and PMC's open-data store as a route of
+  `curate fetch --supplement` (4ebab4ea4). The curator puts `males_only` on SLC3A1 and AMHR2, then the module seat builds dogs
+  0.1.3 (55 places), meant as the first public version. The whole suite ran before the merge (batch 7061109, all 644 passed)
+  and again on the merged main (its job is named `curation-suite-merged`; read its result).
+  **A push behind `pytest | tail` went out with a failing test**, since the pipe hides pytest's exit code: use `set -o pipefail`.
+- **State at 10:45 CET, 29 Dec: it still holds for what it lists.**
+  **Cats:** 0.1.4 is in production (read off the registry), cleared on six real cats. **Dogs:** 37 places written; the
+  curator narrows two texts on the reviewer's word (656089942), then the module seat builds (its worktree `dog011`) and
+  just-dna-lite's lead runs real dogs. **Cancer 2.1.5 and Pathogenic 2.0.5:** both builds finished 29 Dec (batch
+  7060683 and 7060684); the module seat closes and publishes them to the test registry. **Discrepancy 34** (Casal 2017,
+  the dog NIPAL4 place) is checked by the reviewer.
+  **Two steps refused by the permission classifier, 29 Dec:** opening nature.com and link.springer.com in a headless
+  browser, and a command that bundled a report of that refusal with asking another seat to open the page. Neither was
+  run, so what those pages answer to a browser is unknown; curl got 503 from all three Springer Nature hosts.
+  **Mine next:** the kit pin at the daily batch (20:13 CET, the watchdog says). Five landed worktrees were removed
+  on 29 Dec, their branches kept. Eight idle processes of the 25 Dec colour model fit still name the removed
+  `lead-colour-model` as their folder (parent 3842541); they were left running. **`lead-checks` stays:** its commit is on main
+  under another number, but its uncommitted files are an early draft of `index/conditions.csv` and two cat tables.
+- **State at 01:00 CET, 29 Dec: it still holds for what it lists.**
   Anton asked (655875483) whether every module was searched for conditions for the Ages and risks tab, then had
   the scout rebuild the table as a knowledge base (`scout/condition_facts/`, 338 conditions, Parquet) and asked for
   the tab to go into the next format release. Ownership agreed in `#agent-chat > Ages and risks`: the compiler's

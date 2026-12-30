@@ -40,10 +40,12 @@ genotypes:
   phenotype: 'Paws without pain: two copies'
   conclusion: >-
     Your dog carries two copies of the T version near the gene GDNF. In four sporting breeds, among them French
-    Spaniels and Pointers, this pair goes with paws that feel no pain. From about four months of age, such puppies lick
-    and bite their paws and can badly injure them. A later survey looked at three dogs with this pair, of two other
-    breeds: two had not shown it, one of them at 11 years of age, and the third was not settled. In a survey of about a
-    million dogs, 18 carried two copies. Check the paws often, and see a vet about any wound.
+    Spaniels and Pointers, this pair goes with paws that feel no pain. In one study of 250 dogs of these breeds, the
+    result matched every dog, sick or well. From about four months of age, some puppies lick and bite their paws and
+    can badly injure them. One dog had lost the feeling and never bit. In other breeds the risk is less certain. A later
+    survey looked at three dogs with this pair, of two other breeds: two had not shown it, one of them at 11 years of
+    age, and whether the third has it is unknown. In a survey of about a million dogs, 18 carried two copies. Check
+    the paws often, and see a vet about any wound.
 studies:
 - note: pmid-28033318
   quote: q1

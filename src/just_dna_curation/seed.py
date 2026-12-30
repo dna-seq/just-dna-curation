@@ -14,6 +14,9 @@ SEED_TABLES = ("variants.csv", "studies.csv")
 # a star-allele panel's tables (format 0.11 pgx): seeded where the spec has them; diplotypes.csv is what diplotype rows
 # replace lines of, the other two are carried to the export unchanged
 PANEL_TABLES = ("diplotypes.csv", "haplotypes.csv", "allele_function.csv")
+# a result read at one place of a gene, per medicine (just-dna-format's pharm-variant table): seeded where the spec
+# has it, alone or beside the others; pharm-variant rows replace lines of it
+PHARM_TABLE = "pharm_variants.csv"
 
 
 PULL_RECORD = "PULL.json"  # seed/PULL.json: where the module was pulled from, read by `curate check seed` (RM33)
@@ -52,14 +55,15 @@ class SeedTableExists(Exception):
 def seed_tables(spec: Path) -> list[str]:
     """The tables a spec directory seeds: variants.csv and studies.csv together, and a panel's tables where it has
     diplotypes.csv. Raises FileNotFoundError when it has neither, or one of the variant pair without the other."""
-    have = {t for t in (*SEED_TABLES, *PANEL_TABLES) if (spec / t).is_file()}
+    have = {t for t in (*SEED_TABLES, *PANEL_TABLES, PHARM_TABLE) if (spec / t).is_file()}
     pair = [t for t in SEED_TABLES if t in have]
     if len(pair) == 1:
         raise FileNotFoundError(f"{spec} has {pair[0]} without {next(t for t in SEED_TABLES if t not in have)}: "
                                 "nothing to seed from")
-    if not pair and "diplotypes.csv" not in have:
-        raise FileNotFoundError(f"{spec} lacks variants.csv and studies.csv, and diplotypes.csv: nothing to seed from")
-    return [t for t in (*SEED_TABLES, *PANEL_TABLES) if t in have and (pair or t in PANEL_TABLES)]
+    if not pair and "diplotypes.csv" not in have and PHARM_TABLE not in have:
+        raise FileNotFoundError(f"{spec} lacks variants.csv and studies.csv, diplotypes.csv and {PHARM_TABLE}: "
+                                "nothing to seed from")
+    return [t for t in (*SEED_TABLES, *PANEL_TABLES, PHARM_TABLE) if t in have and (pair or t not in SEED_TABLES)]
 
 
 def add_to_seed(module_dir: Path) -> list[str]:
@@ -76,7 +80,8 @@ def add_to_seed(module_dir: Path) -> list[str]:
     if not seed.is_dir():
         raise FileNotFoundError(f"{seed} does not exist: `curate seed` freezes a module's first tables")
     have = {p.name for p in seed.iterdir()}
-    missing = [t for t in (*SEED_TABLES, *PANEL_TABLES) if (module_dir / "spec" / t).is_file() and t not in have]
+    missing = [t for t in (*SEED_TABLES, *PANEL_TABLES, PHARM_TABLE)
+               if (module_dir / "spec" / t).is_file() and t not in have]
     pair = [t for t in SEED_TABLES if t in missing]
     if len(pair) == 1:
         other = next(t for t in SEED_TABLES if t != pair[0])

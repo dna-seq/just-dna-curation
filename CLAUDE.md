@@ -153,7 +153,7 @@ verdicts only.
 - `uv run curate pull NAMESPACE/NAME [--version V] [--registry URL]`: a published module brought in as its
   editable spec (the test registry by default), its seed frozen at once.
 - `uv run curate seed MODULE`: the module's `spec/variants.csv` and `studies.csv` (and a star-allele panel's
-  `diplotypes.csv`, `haplotypes.csv`, `allele_function.csv`) frozen into `seed/`, once (exit 1 when it exists); the
+  `diplotypes.csv`, `haplotypes.csv`, `allele_function.csv`, and `pharm_variants.csv` where the spec has one) frozen into `seed/`, once (exit 1 when it exists); the
   input `curate export` writes from, never edited. With `--add`, a seed that exists grows instead: every spec table
   it lacks is copied in, every table it holds is left untouched (a module that gains a kind of table it did not have,
   as statin_response gains a gene keyed on an allele pair).
@@ -170,9 +170,12 @@ verdicts only.
   a chart reads as one nobody studied. `--check` exits 1 when the committed
   copy is stale.
 - `uv run curate export MODULE [--out DIR]`: the rows and the seed written as `variants.csv` and `studies.csv`
-  (default the module's `spec/`), and a panel module's diplotype rows as `diplotypes.csv` with its other two tables carried, every line parsed by the installed just-dna-format (exit 1 refused, nothing written); and
+  (default the module's `spec/`), and a panel module's diplotype rows as `diplotypes.csv` with its other two tables carried,
+  and pharm-variant rows (a result read at one place of a gene, per medicine: DPYD) as `pharm_variants.csv`, every line parsed by the installed just-dna-format (exit 1 refused, nothing written); and
   `modules/<name>/quote_sources.csv`, the cached file each exported quote was located in, and
   `modules/<name>/heritability.csv`, each report section's heritability as figures rather than as the README's sentences.
+  It refuses a place whose headline gives a figure per copy while no study line of it says per copy in `effect_unit`: the
+  compiled weights take the unit from the study line, and a row that counts the other allele than its study carries none over.
 - `uv run curate check rows [MODULE ...]`: each row against `docs/FORMATS.md`, its module's `vocab.yaml`, the
   closed vocabularies just-dna-format itself declares (read from the library, never copied: `sample_unit: people`
   once passed this check on 496 rows and refused every line at export) and the
@@ -270,15 +273,20 @@ verdicts only.
   `$CURATION_CACHE` (exit 3: unreachable, retry; **exit 4: it arrived as the abstract alone**, cached, with whatever
   the paper says beyond its abstract unknown — a supplement, a coefficient table and a methods figure are all out of
   reach at exit 4, so a reading that needs one is not done). It once exited 0 for an abstract, and three agents in one
-  morning read that as success. Every line also says what Europe PMC holds by way of supplementary files, and
+  morning read that as success. **An abstract never replaces a longer text already in the cache**, such as one that came
+  by the browser: the line says that it stayed, and exits 0 where its sidecar records it as the full text. Every line also says what Europe PMC holds by way of supplementary files, and
   `--supplement` fetches a held archive into the cache beside the text, and where Europe PMC will not serve one,
-  asks the article's own publisher: Crossref gives the publisher's identifier for the article and its static host
+  asks PMC's open-data store, which holds the files of an open-access article one by one (they land as
+  `<key>.suppl-<name>`, the article's own pictures left out and counted), and after it
+  the article's own publisher: Crossref gives the publisher's identifier for the article and its static host
   is asked for the files numbered under it, which lands them as `<key>.suppl-mmc<N>.<ext>`. **`not_in_europepmc` is
   not "the article has no supplement"**: Europe PMC serves an archive only for what it calls open access, and Walsh
   2014 carries `hasSuppl: N` while its publisher serves its supplementary files to anyone who asks — four of them,
   fetched this way 2026-12-24. **A file's name says which of the article's files it is and never which table it
-  holds**, so the file itself is opened before a row cites it. Only Elsevier's pattern is measured; another
-  publisher answers `no supplementary-file pattern is known`, which is unknown rather than none (RM47).
+  holds**, so the file itself is opened before a row cites it. Two routes are measured: Elsevier's, and Springer
+  Nature's for DOIs beginning `10.1038`, whose file names cannot be built and are read off the article's own page,
+  that one page and no other. Another publisher answers `no supplementary-file pattern is known`, which is unknown
+  rather than none (RM47).
 
 **Run the commands yourself** rather than telling the person to run them, except where a command
 needs an interactive terminal: then hand over the exact line.

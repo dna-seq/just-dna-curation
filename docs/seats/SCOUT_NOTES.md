@@ -48,8 +48,9 @@ Working state of the scout seat.
   HLA-DQ2/DQ8, vitamin D GC, B12 FUT2), then curiosity module 1. The lead says who curates.
 
 - Anton 654508198 "implement them please", 23andMe-only rows marked for caution: sources queued 4113a565 (Hromatka 2015
-  motion sickness, Jones 2017 mosquito, May-Wilson 2022 food liking). Pickrell 2016 (monobrow, chin dimple) is behind a
-  PMC reCAPTCHA; asked Anton for the files (654510426), default: module 1 goes without those two. Anton 654508354: one
+  motion sickness, Jones 2017 mosquito, May-Wilson 2022 food liking). Pickrell 2016 (monobrow, chin dimple,
+  photic sneeze): files read 2026-12-30 from the publisher, `scout/leads/pmid-27182965.tsv`, nothing asked of Anton any more
+  (was 654510426); the chin dimple's direction is unknown, its file never says what a 'case' is. Anton 654508354: one
   nutrition module, "Food, drink and vitamins" (curator agrees, 654508871); HFE and folate sources still to add. Next:
   lead tables for motion sickness and mosquito, the curiosity module's REQUIREMENTS draft is the lead's to assign.
 
@@ -404,4 +405,7 @@ mood_mind_habits:
   Built by scout-tools/facts: `kuan.py` (England, joined by name: table S7A is sorted by abbreviation, the others are not), `fetch.py`, `fetch11.py` and `ris2.py` (Finland; a page's first curve is FinnGen's
   volunteers when the whole population has none, so read its label), `lit.py` (papers; a number must stand in its quote), `build.py out`, `parquet.py out`, `check.py out`. The format's table is https://github.com/dna-seq/just-dna-compiler/issues/66
   (compiler lead), the tab is just-dna-lite's, topic `#agent-chat>Ages and risks`. Next: odds for gout, the largest gap where ages are known and a study with odds waits.
-  Kit: v0.8.28 and v0.8.29 are held for the batch of 2026-12-29 20:13 CET; take the newest release then.
+- 2026-12-29, two corrections from the curator: the NIPAL4 line at the abstract's misprinted place is gone from the dog table (470 lines now, 415 ready), and the Korat HEXB line of the
+  cat table no longer carries GM2A's count. Every other cat and dog line with a count was then held against the survey's own places (`surveycheck.py` in scout-tools/species): none other is off, but
+  for TRPV4 and ETFDH in the cat table, already flagged as misprints of the survey.
+- 2026-12-30: sweep to 30 December, nothing queued; the next starts from 2026/12/29. Kit pin is v0.8.31. The table the app copies, `scout/leads/how-common-age-sex.tsv`, names the condition wherever a figure holds for part of a section only.

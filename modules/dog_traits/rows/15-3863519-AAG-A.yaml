@@ -1,0 +1,83 @@
+gene: GJA9
+group: nerve_weakness_lead
+trait: nerve_weakness
+verdict: added
+verdict_reason: >-
+  Two missing letters in GJA9 behind a nerve illness of Leonbergers, where one copy is enough. Tier S: two groups
+  gathered apart (pmid-28841859#q1). In the first, 49 of 176 sick dogs carried it and 7 of 138 well dogs of eight years
+  or more; in the second, 61 of 296 and 20 of 312. The paper's printed totals for sick dogs are two too high. Not every
+  dog with it falls ill: 110 of these 137 did (pmid-28841859#q4), a share of dogs gathered as sick and well, so no
+  forecast. The protein is not tested, and half of the sick dogs have neither known change (pmid-28841859#q5). The
+  place is the survey's (pmid-36848397#q67) and the codon's: on XM_005628921.3, forward strand, glutamic acid 370
+  changes and the protein stops at 382, as the paper prints. The row is the leftmost spelling.
+tier:
+  value: S
+  cites:
+  - pmid-28841859#q1
+  - pmid-28841859#q2
+  - pmid-28841859#q4
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-28841859#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q67
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Nerve weakness (Leonberger): two copies'
+  conclusion: >-
+    Your dog carries two copies of two missing letters in the gene GJA9. In Leonbergers, one copy is already enough to
+    raise the chance that the nerves slowly fail. In the study, seven sick dogs had two copies, and none of 450 healthy
+    old dogs did. Signs began at six years of age on average, and in some dogs as early as one. In a survey of about a
+    million dogs, 4 carried two copies. Watch for a changed bark, noisy breathing and weak hind legs, and tell your vet
+    about this result. Hard breathing needs a vet at once.
+- genotype: A/AAG
+  state: risk
+  phenotype: 'Nerve weakness (Leonberger): one copy'
+  conclusion: >-
+    Your dog carries one copy of two missing letters in the gene GJA9. In Leonbergers, one copy is enough to raise the
+    chance that the nerves slowly fail. Not every dog with one copy falls ill. In this study, 110 of 137 dogs with the
+    change showed signs, but the study had looked for sick dogs, so this is no forecast for your dog. Signs began at
+    six years of age on average. Watch for a changed bark, noisy breathing and weak hind legs, and tell your vet about
+    this result. Hard breathing needs a vet at once. About half of the puppies get the change.
+- genotype: AAG/AAG
+  state: neutral
+  phenotype: 'Nerve weakness (Leonberger): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene GJA9, and none of the two missing letters. About half of the sick
+    Leonbergers in the study had neither this change nor the other one known in the breed, so this result does not rule
+    the illness out. Weak legs or noisy breathing still need a vet.
+studies:
+- note: pmid-28841859
+  quote: q1
+  role: anchor
+  trait: nerve_weakness
+  population: >-
+    Leonbergers in two groups: 176 sick and 138 healthy, then 296 sick and 312 healthy; the healthy dogs were eight
+    years or older
+  study_design: case-control
+  statistical_test: >-
+    Finding the stretch of DNA linked with the illness, then counting copies of the change in a second group
+  curator: claude-opus-5-6
+- note: pmid-28841859
+  quote: q4
+  role: other
+  trait: nerve_weakness
+  population: >-
+    137 Leonbergers with the change
+  study_design: follow-up
+  statistical_test: >-
+    Asking when signs began
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q67
+  role: other
+  trait: nerve_weakness
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

@@ -1,0 +1,108 @@
+pharm_variant:
+  gene: DPYD
+  rsid: rs67376798
+gene: DPYD
+drug: fluorouracil
+group: fluoropyrimidine_cpic
+verdict: kept
+verdict_reason: >-
+  c.2846A>T is A at rs67376798 on the forward strand (db-cpic-2026-12-30#q6; the guideline names the rs number, pmid-29152729#q2,
+  and writes its letters on the gene's own strand, pmid-29152729#q7). CPIC gives it decreased function, activity value 0.5
+  (db-cpic-2026-12-30#q5). Read at this place alone, with the other copy taken as working, one changed copy scores 1.5 and
+  two score 1 (pmid-29152729#q5): the advice is CPIC's for those scores (db-cpic-2026-12-30#q10, db-cpic-2026-12-30#q11),
+  and for no change the label's dose (db-cpic-2026-12-30#q9). For a score of 1.5 the paper printed a reduction of 25% to
+  50% (pmid-29152729#q24, pmid-29152729#q14) and CPIC's database now says 50%; the row follows the database and says both.
+  The tier is A because the commonest carried result, one copy, has moderate advice; two copies have strong advice. A second
+  change at another place puts a person in a lower score than this row says (pmid-29152729#q6, pmid-29152729#q22), and every
+  conclusion with a working copy left says so; the wording of each is the model-reviewer's request (656594407): no dose
+  for the usual pair, the advice dated and tied to the combined result, and the finding in the headline. The row replaces
+  the seed's lines for this place and medicine, which are ClinPGx's sentences on risk, effect and enzyme activity; the annotation
+  number and the level 1A on each call are those of the seed's own toxicity line, carried and not graded by us. Compared
+  against production just-dna-seq/pharmgkb 1.0.3 on drug and claim: it holds this place for this medicine from the same
+  annotation and says the risk is higher; what this row adds is the dose step.
+tier:
+  value: A
+  cites:
+  - db-cpic-2026-12-30#q10
+flags:
+- token: limited_panel
+  cites:
+  - pmid-29152729#q20
+calls:
+- genotype: T/T
+  phenotype_category: toxicity
+  annotation_id: '981203618'
+  evidence_level: 1A
+  requires_callable: true
+  phenotype: No change at this DPYD place
+  conclusion: >-
+    This is about fluorouracil given by infusion or injection as cancer treatment; it says nothing about fluorouracil cream
+    for the skin, which the guideline read here does not discuss. The body breaks most of each dose down, and an enzyme
+    called DPD, made by the gene DPYD, does the first step; when DPD works less, more of the medicine stays in the body
+    and its side effects can be severe or even fatal. At this place in DPYD (rs67376798, c.2846A>T) neither of your copies
+    has this change. This result cannot tell you that the usual dose is safe. This test checks only three places of DPYD
+    and can miss other changes that reduce DPD activity. This result is for this place alone, and a change at another place
+    of DPYD lowers the enzyme's activity whatever this place shows. People with no DPYD change found can still have severe
+    side effects from this medicine for other reasons. What you are given and at what dose is the treating team's to decide.
+- genotype: A/T
+  phenotype_category: toxicity
+  annotation_id: '981203618'
+  evidence_level: 1A
+  phenotype: 'Fluorouracil: reduced breakdown expected'
+  conclusion: >-
+    This is about fluorouracil given by infusion or injection as cancer treatment; it says nothing about fluorouracil cream
+    for the skin, which the guideline read here does not discuss. The body breaks most of each dose down, and an enzyme
+    called DPD, made by the gene DPYD, does the first step; when DPD works less, more of the medicine stays in the body
+    and its side effects can be severe or even fatal. At this place in DPYD (rs67376798, c.2846A>T) one of your two copies
+    carries the changed letter, A. A copy with this change makes DPD that works less well than usual, so your body is expected
+    to break the medicine down more slowly, and at the usual dose the risk of severe or even fatal side effects is higher.
+    This result is for this place alone. A change at another place of DPYD lowers activity further: a second change that
+    reduces DPD activity may make the risk higher. The guideline assumes that two different harmful changes affect different
+    copies of the gene, and this test cannot tell whether they do. CPIC's advice goes by the combined result of all the
+    places tested. As CPIC's database stood in December 2026, where this is the only change found, the advice is to start
+    at half the usual dose, advice it calls moderate, the grade below its strongest; the guideline as printed in 2017 allowed
+    a reduction of a quarter to a half. The dose is then adjusted: raised in later cycles when the first two are tolerated,
+    because not everyone with this change has severe side effects, and lowered when the starting dose is not tolerated.
+    Where a second change is found the advice is stricter, up to avoiding the medicine. This test checks only three places
+    of DPYD and can miss other changes that reduce DPD activity. If you are ever offered capecitabine, or fluorouracil by
+    infusion or injection, tell the treating team about this result before the first dose. What you are given and at what
+    dose is theirs to decide, and nothing here is a reason to change or stop a medicine on your own.
+- genotype: A/A
+  phenotype_category: toxicity
+  annotation_id: '981203618'
+  evidence_level: 1A
+  phenotype: 'Fluorouracil: breakdown reduced on both copies'
+  conclusion: >-
+    This is about fluorouracil given by infusion or injection as cancer treatment; it says nothing about fluorouracil cream
+    for the skin, which the guideline read here does not discuss. The body breaks most of each dose down, and an enzyme
+    called DPD, made by the gene DPYD, does the first step; when DPD works less, more of the medicine stays in the body
+    and its side effects can be severe or even fatal. At this place in DPYD (rs67376798, c.2846A>T) both of your copies
+    carry the changed letter, A. A copy with this change makes DPD that works less well than usual, so with both copies
+    changed your body is expected to break the medicine down more slowly still, and at the usual dose the risk of severe
+    or even fatal side effects is higher. This result is for this place alone. If another place of DPYD also carries a change
+    that takes away more of the enzyme's work, the risk may be higher still, and with a change that leaves no working enzyme
+    the advice is to avoid the medicine. As CPIC's database stood in December 2026, where this is the only change found,
+    the advice is to start at half the usual dose, advice it calls strong, and it adds that people with this change on both
+    copies may need the dose lowered by more than half. The dose is then adjusted by how the treatment is tolerated. This
+    test checks only three places of DPYD and can miss other changes that reduce DPD activity. If you are ever offered capecitabine,
+    or fluorouracil by infusion or injection, tell the treating team about this result before the first dose. What you are
+    given and at what dose is theirs to decide, and nothing here is a reason to change or stop a medicine on your own.
+studies:
+- note: pmid-29152729
+  quote: q24
+  role: anchor
+  population: >-
+    The guideline's own evidence review for DPYD and the fluoropyrimidines, drawn from cohorts and trials of people with
+    cancer treated with fluorouracil or capecitabine
+  study_design: clinical_guideline
+  analysis_note: CPIC's graded recommendation by DPYD activity score, Table 2, 2017 update
+  statistical_test: The prescribing guideline's own graded advice on the starting dose, as printed in 2017
+  curator: claude-fable-5
+- note: pmid-29152729
+  quote: q10
+  role: other
+  population: 7,365 patients treated with a fluoropyrimidine, in eight cohort studies combined
+  study_design: clinical_guideline
+  analysis_note: The guideline's report of a meta-analysis of severe side effects by DPYD change
+  statistical_test: Relative risk of severe side effects in carriers against non-carriers, as the guideline reports it
+  curator: claude-fable-5

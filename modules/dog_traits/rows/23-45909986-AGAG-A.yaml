@@ -1,0 +1,95 @@
+gene: P2RY12
+group: platelet_bleeding_lead
+trait: platelet_bleeding
+verdict: added
+verdict_reason: >-
+  Three missing letters in P2RY12, which take one serine out of a receptor on platelets (pmid-21554368#q5), in Greater
+  Swiss Mountain Dogs. Tier F: the platelets of a dog that bled after being spayed did not answer to ADP
+  (pmid-21554368#q1, #q3), and nor did those of a second dog, with one copy, that bled into the belly after the same
+  operation (pmid-28800150#q1, #q2, #q3). So one copy is marked a risk too, as its authors advise (pmid-28800150#q4),
+  as a precaution: whether this change alone made that dog bleed is not known. Few dogs: a sire with two copies was not
+  known to bleed (pmid-21554368#q2). The place is the survey's (pmid-36848397#q46) and the codon's: on XM_014106476.2,
+  reverse strand, serine 173 is lost. The row is the leftmost spelling.
+tier:
+  value: F
+  cites:
+  - pmid-21554368#q3
+  - pmid-28800150#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-21554368#q1
+- token: 'abstract_only'
+  cites:
+  - pmid-21554368#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q46
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Bleeding after surgery (platelets): two copies'
+  conclusion: >-
+    Your dog carries two copies of three missing letters in the gene P2RY12. Platelets are the blood cells that plug a
+    wound. With this change, they miss one of the signals that make them clump. The change is known from Greater Swiss
+    Mountain Dogs. Such a dog seldom bleeds by itself, but it can bleed heavily after an operation or an injury. One
+    dog of the first family needed several transfusions after she was spayed. Her father had two copies and was not
+    known to bleed. In a survey of about a million dogs, 14 carried two copies. Tell your vet before any operation or
+    tooth extraction, so that the vet can prepare for bleeding.
+- genotype: A/AGAG
+  state: risk
+  phenotype: 'Possible bleeding after surgery: one copy'
+  conclusion: >-
+    Your dog carries one copy of three missing letters in the gene P2RY12. Platelets are the blood cells that plug a
+    wound. One Greater Swiss Mountain Dog with one copy bled into the belly after she was spayed, and her platelets
+    missed one of the signals that make them clump. That is a single dog, and we do not know whether this change alone
+    caused the bleeding. How often one copy leads to bleeding is not known either. Tell your vet before any operation
+    or tooth extraction, so that the vet can prepare for bleeding.
+- genotype: AGAG/AGAG
+  state: neutral
+  phenotype: 'Bleeding after surgery (platelets): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene P2RY12, and none of the three missing letters found in Greater
+    Swiss Mountain Dogs that bled after surgery. Bleeding that does not stop has other causes, and it needs a vet at
+    once.
+studies:
+- note: pmid-21554368
+  quote: q1
+  role: anchor
+  trait: platelet_bleeding
+  population: >-
+    One Greater Swiss Mountain Dog that bled, five of her relatives and two unrelated dogs
+  study_design: family study
+  statistical_test: >-
+    Testing the platelets and reading the gene
+  curator: claude-opus-5-6
+- note: pmid-28800150
+  quote: q2
+  role: replication
+  trait: platelet_bleeding
+  population: >-
+    One Greater Swiss Mountain Dog with one copy that bled after surgery
+  study_design: case report
+  statistical_test: >-
+    Testing the platelets and reading the gene in one dog
+  curator: claude-opus-5-6
+- note: pmid-36815741
+  quote: q2
+  role: other
+  trait: platelet_bleeding
+  population: >-
+    One Greater Swiss Mountain Dog with a heavy nosebleed
+  study_design: case report
+  statistical_test: >-
+    Giving platelets before a procedure in the nose
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q46
+  role: other
+  trait: platelet_bleeding
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

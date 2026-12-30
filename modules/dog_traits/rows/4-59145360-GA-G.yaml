@@ -1,0 +1,92 @@
+gene: PDE6A
+group: early_blindness_lead
+trait: early_blindness
+verdict: added
+verdict_reason: >-
+  A deleted letter in PDE6A behind an early loss of sight (rcd3) in Cardigan Welsh Corgis. Tier F: it fitted every dog
+  of a large family (pmid-10393029#q1), and dogs with two copies have none of the protein in the eye (pmid-18775863#q1)
+  and never answer to dim light as other puppies do (pmid-18775863#q2). Five puppies with one copy had ordinary answers
+  (pmid-18775863#q4). The drug note for one copy rests on three dogs at a high dose, compared with archived tissue and
+  not with themselves before (pmid-31884640#q1, #q2). The place is the survey's (pmid-36848397#q45) and the codon's: on
+  NM_001003073.1, forward strand, asparagine 616 is the first residue to change, the codon the paper names
+  (pmid-10393029#q2). The row is the leftmost spelling.
+tier:
+  value: F
+  cites:
+  - pmid-10393029#q1
+  - pmid-18775863#q1
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-10393029#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q45
+genotypes:
+- genotype: G/G
+  state: risk
+  phenotype: 'Early sight loss (Corgi): two copies'
+  conclusion: >-
+    Your dog carries two copies of a missing letter in the gene PDE6A. In Cardigan Welsh Corgis, this pair goes with a
+    loss of sight that starts in puppyhood. The eye cannot use dim light from the first weeks, and what it sees in
+    bright light fades with age. In one large family, the change fitted every dog. In a survey of about a million dogs,
+    13 carried two copies. Have a vet look at your dog's eyes. A dog that sees badly in the dark is helped by a light
+    at night and by furniture that stays in its place.
+- genotype: G/GA
+  state: neutral
+  phenotype: 'Early sight loss (Corgi): one copy'
+  conclusion: >-
+    Your dog carries one copy of a missing letter in the gene PDE6A, found in Cardigan Welsh Corgis that lose their
+    sight early. Five puppies with one copy had ordinary eye tests, so one copy is a carrier. A dog with one copy
+    passes it to about half of its puppies, and two carriers can have sick puppies. In one small study, three dogs with
+    one copy were given a high dose of the medicine sildenafil for 16 weeks. Their light-sensing layer was thinner than
+    in stored tissue from untreated dogs with one copy. The study cannot tell us whether usual doses affect sight. Tell
+    your vet about this result if that medicine is ever planned.
+- genotype: GA/GA
+  state: neutral
+  phenotype: 'Early sight loss (Corgi): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene PDE6A, and none of the missing letter found in Cardigan Welsh
+    Corgis that lose their sight early. Dogs lose their sight for many other reasons, several of them inherited, so a
+    dog that bumps into things still needs a vet.
+studies:
+- note: pmid-10393029
+  quote: q1
+  role: anchor
+  trait: early_blindness
+  population: >-
+    A large family of Cardigan Welsh Corgis
+  study_design: family study
+  statistical_test: >-
+    Reading the gene in sick dogs and following the change through the family
+  curator: claude-opus-5-6
+- note: pmid-18775863
+  quote: q1
+  role: other
+  trait: early_blindness
+  population: >-
+    77 puppies bred for research, 37 of them with two copies, 21 with one and 19 with none
+  study_design: functional study
+  statistical_test: >-
+    Testing the answer of the eye to light and looking for the protein in it
+  curator: claude-opus-5-6
+- note: pmid-31884640
+  quote: q2
+  role: other
+  trait: early_blindness
+  population: >-
+    Three dogs with one copy given the medicine, and stored tissue from untreated dogs with one copy
+  study_design: functional study
+  statistical_test: >-
+    Measuring the layers of the eye after 16 weeks of a high dose and comparing them with the stored tissue
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q45
+  role: other
+  trait: early_blindness
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

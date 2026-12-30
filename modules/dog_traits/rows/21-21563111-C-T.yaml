@@ -1,0 +1,63 @@
+gene: MYO7A
+group: early_deafness_lead
+trait: early_deafness
+verdict: added
+verdict_reason: >-
+  MYO7A arginine 1240 to glutamine behind deafness with loss of balance in Dobermans. Tier A: 15 sick dogs had two
+  copies (pmid-31097876#q1), beside 17 of the scan that shared the stretch around it, and none of 632 others of the
+  breed did (pmid-31097876#q2); some of the 15 were relatives of the 17, there is no second set, and the change to the
+  protein is predicted. The paper prints the place, and it is the survey's (pmid-36848397#q66): on XM_022407643.1,
+  reverse strand, it is c.3719G>A.
+tier:
+  value: A
+  cites:
+  - pmid-31097876#q1
+  - pmid-31097876#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-31097876#q2
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Deafness and poor balance: no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene MYO7A, the ordinary pair, and none of the change found in
+    deaf Dobermans. Deafness has many other causes, so a dog that does not hear still needs a vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Deafness and poor balance: one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene MYO7A. In the study, 62 of 632 Dobermans had one copy, and
+    the deaf dogs had two, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and
+    two carriers can have deaf puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Deafness and poor balance: two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene MYO7A. In Dobermans, this pair goes with deafness in both
+    ears from birth and with poor balance. The puppy sways its head and falls when it starts to walk. The balance gets
+    better with age, but the deafness stays. The dogs could see well. All 15 deaf dogs tested for the change had this
+    pair, and none of 632 other Dobermans did. In a survey of about a million dogs, 4 carried two copies. A vet can
+    test the hearing. A deaf dog can learn hand signs, and it is safer on a lead near traffic.
+studies:
+- note: pmid-31097876
+  quote: q2
+  role: anchor
+  trait: early_deafness
+  population: >-
+    Dobermans: 32 deaf and 632 others
+  study_design: case-control
+  statistical_test: >-
+    Finding the stretch of DNA the deaf dogs share, reading one whole genome and counting copies of the change
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q66
+  role: other
+  trait: early_deafness
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

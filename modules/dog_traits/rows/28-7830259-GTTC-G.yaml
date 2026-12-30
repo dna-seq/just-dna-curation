@@ -1,0 +1,69 @@
+gene: RBP4
+group: small_eyes_lead
+trait: small_eyes
+verdict: added
+verdict_reason: >-
+  Eyes too small from birth in Irish soft-coated Wheaten Terriers, three missing letters in RBP4 that take out one
+  lysine. Tier F: less of the changed protein leaves the liver (pmid-29847795#q4), and 17 of 18 puppies with two copies
+  from a mother with two had small eyes (pmid-29847795#q1), against none of nine from a mother with one
+  (pmid-29847795#q2). So two copies are a risk to a puppy only where its mother has two, and the text says so. Two dogs
+  with one copy and such a mother had a thin layer at the back of the eye (pmid-29847795#q3). The place is the survey's
+  (pmid-36848397#q57) and the codon's: on XM_534969.6, reverse strand, one of lysines 30 and 31 is lost, 12 of the
+  finished protein. The row is the leftmost spelling.
+tier:
+  value: F
+  cites:
+  - pmid-29847795#q1
+  - pmid-29847795#q4
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-29847795#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q57
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Small eyes: two copies, mother matters'
+  conclusion: >-
+    Your dog carries two copies of three missing letters in the gene RBP4, which brings vitamin A to the growing eye.
+    This result alone cannot tell whether a puppy is born with small eyes, because that depends on its mother. The dogs
+    studied were Irish soft-coated Wheaten Terriers. When the mother had two copies as well, 17 of 18 puppies with this
+    pair were born with eyes that were too small. When the mother had one copy, none of nine were. It happens before
+    birth, so a grown dog with ordinary eyes will not get it. A female with this pair can have puppies with small eyes
+    if the father carries the change too. In a survey of about a million dogs, 5 carried two copies.
+- genotype: G/GTTC
+  state: neutral
+  phenotype: 'Small eyes: one copy'
+  conclusion: >-
+    Your dog carries one copy of three missing letters in the gene RBP4. Small eyes were seen only in puppies with two
+    copies. Two dogs with one copy had a thin layer at the back of the eye, and their mothers had two copies. The
+    others examined had normal eyes. A dog with one copy passes it to about half of its puppies.
+- genotype: GTTC/GTTC
+  state: neutral
+  phenotype: 'Small eyes: no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene RBP4, and none of the three missing letters found in Irish
+    soft-coated Wheaten Terriers with small eyes. Small eyes have other causes, so a puppy with them still needs a vet.
+studies:
+- note: pmid-29847795
+  quote: q1
+  role: anchor
+  trait: small_eyes
+  population: >-
+    Irish soft-coated Wheaten Terriers from one large family, 17 of them with small eyes
+  study_design: family study
+  statistical_test: >-
+    Finding the stretch of DNA, following the change through mothers and puppies, and measuring the protein
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q57
+  role: other
+  trait: small_eyes
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

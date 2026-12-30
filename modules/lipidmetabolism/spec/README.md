@@ -1,4 +1,4 @@
-# Cholesterol and blood fats (version 3.0.15)
+# Cholesterol and blood fats (version 3.0.17)
 
 **Read first: the 21 lipoprotein(a) spots lie close together in one gene and share one signal. Never add their effects up.**
 
@@ -25,22 +25,12 @@ section holds rows of more than one trait, its row names each.
 | Lipoprotein(a), a fat particle you inherit | about 94 % (a study of women twins) | not yet found | High (genes overall; common spots not yet found) |
 | Rare strong changes to cholesterol and heart risk | bad cholesterol: about 66 % (Chinese adult twins); heart disease: 40 to 60 % (twins, deaths from heart disease) | heart disease: 30 to 36 % (a share of the underlying risk, in the Million Veteran Program) | Moderate |
 
-## How common is it
+## What changed in 3.0.17
 
-How many people have the condition at all, so that "higher odds" means something. The figure is for the people named beside it, and it may
-differ where you live. Do not multiply a percentage here by the odds of a DNA spot: the answer would be wrong. The other sections have no
-line, because a level of fat in the blood is something everyone has.
-
-| Report section | How common | Population | Source |
-|---|---|---|---|
-| Rare strong changes to cholesterol and heart risk | about 1 in 300 carry inherited very high cholesterol, one of the conditions in this section | 42 studies of the general population | PMID 32468833 |
-
-## What changed in 3.0.15
-
-- **Two lipoprotein(a) results now name a step for relatives.** At rs10455872 and rs3798220, people with the version that raises lipoprotein(a) read that,
-  if a blood test shows a raised level, parents, brothers, sisters and children are worth testing too. The advice is the US National Lipid Association's.
-- **A new table says how common inherited very high cholesterol is.**
-- No spot, figure or direction of a result changed.
+- **The two lipoprotein(a) results with a step to take are now marked.** For people with the version that raises lipoprotein(a) at rs10455872 or
+  rs3798220, the report can list the result among those to confirm with a doctor, with the step beside it: one blood test, and tests for close
+  relatives if the level is raised. The advice on relatives is the US National Lipid Association's.
+- No spot, figure or direction of a result changed since 3.0.14. The public version 3.0.15 is 3.0.14, rebuilt by the registry with the same content.
 
 ## What changed in 3.0.14
 

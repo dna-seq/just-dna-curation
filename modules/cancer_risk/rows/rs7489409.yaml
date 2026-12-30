@@ -21,6 +21,7 @@ tier:
   - pmid-37945903#q46
   - pmid-37945903#q47
 flags:
+- token: males_only
 - token: study_estimate_only
 effect:
   effect_allele: C

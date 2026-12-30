@@ -35,6 +35,34 @@ traits:
   short_legs: null             # legs shorter than usual on an ordinary body
   cystine_stones: null         # bladder stones of cystine (cystinuria)
   numb_paws: null              # paws that feel no pain (acral mutilation syndrome)
+  clotting_test: null          # a clotting test that runs slow in a dog that does not bleed (prekallikrein deficiency)
+  mouth_sores: null            # painful sores of the mouth and gums (catalase deficiency)
+  platelet_bleeding: null      # bleeding after surgery or injury, from platelets that do not work
+  tiring_muscles: null         # muscles that tire from early life (congenital myasthenic syndrome)
+  haemophilia: null            # bleeding because clotting factor VIII is missing (haemophilia A)
+  brain_decline: null          # the brain failing in youth or middle age (neuronal ceroid lipofuscinosis)
+  early_deafness: null         # deafness in both ears from early life
+  dwarfism: null               # short, bent legs on an ordinary body (chondrodysplasia)
+  worn_teeth: null             # soft teeth that wear down (dental hypomineralisation)
+  stiff_skin: null             # tight skin and stiff joints (Musladin-Lueke syndrome)
+  small_eyes: null             # eyes too small from birth (microphthalmia)
+  nerve_weakness: null         # nerves that fail from youth (polyneuropathy)
+  infections_bleeding: null    # white blood cells and platelets that cannot hold on (leucocyte adhesion deficiency III)
+  puppy_infections: null       # white blood cells that stay in the bone marrow (trapped neutrophil syndrome)
+  jaw_and_knees: null          # a short upper jaw and loose kneecaps from birth (van den Ende-Gupta syndrome)
+  exercise_anaemia: null       # red blood cells that break after exercise (phosphofructokinase deficiency)
+  cracked_pads: null           # paw pads that grow thick and crack (footpad hyperkeratosis)
+  puppy_seizures: null         # seizures of puppies that stop by themselves (benign juvenile epilepsy)
+  thyroid_goitre: null         # a thyroid that takes up no iodine from birth (congenital hypothyroidism)
+  airway_infections: null      # the fine hairs of the airways not sweeping (primary ciliary dyskinesia)
+  xanthine_stones: null        # stones of xanthine in the urinary tract (hereditary xanthinuria)
+  paw_sores: null              # sores, infections and poor growth of puppies (lethal acrodermatitis)
+  puppy_tremor: null           # a tremor of puppies that usually fades (hypomyelination)
+  nerve_fibre_decline: null    # nerve fibres that swell and fail in youth (neuroaxonal dystrophy)
+  movement_attacks: null       # attacks of unwilled movement in a waking dog (paroxysmal dyskinesia)
+  deaf_tilted_head: null       # deafness with a balance organ that fails from birth
+  bent_bones: null             # bent bones and weak legs from waste in the cells (mucopolysaccharidosis VII)
+  sleep_attacks: null          # sleepiness by day and sudden weakness (narcolepsy)
 
 tiers:
   - name: F
@@ -95,8 +123,8 @@ groups:
     method: expert-curated
     category: "Sight that fails in adult life, from the light-sensing cells dying"
     source: >-
-      the papers with PMID 16938425, 30889179, 31117272, 21738669 and 26401321, with positions and counted dogs from
-      Donner 2023 (PMID 36848397)
+      the papers with PMID 16938425, 30889179, 31117272, 21738669, 26401321, 24015210, 34828377 and 11972042, with
+      positions and counted dogs from Donner 2023 (PMID 36848397)
   retina_blisters_lead:
     method: expert-curated
     category: "Raised patches of fluid at the back of the eye, from puppyhood (multifocal retinopathy)"
@@ -175,13 +203,13 @@ groups:
     method: expert-curated
     category: "An unsteady walk that begins in youth (hereditary ataxia)"
     source: >-
-      the papers with PMID 29945969, 24708069, 25998802 and 37905444, with positions and counted dogs from Donner 2023
-      (PMID 36848397)
+      the papers with PMID 29945969, 24708069, 25998802, 37905444 and 24516392, with positions and counted dogs from
+      Donner 2023 (PMID 36848397)
   eye_pressure_lead:
     method: expert-curated
     category: "High pressure in the eye, which hurts and can blind (glaucoma)"
     source: >-
-      the paper with PMID 29287154, with positions and counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 29287154 and 21379321, with positions and counted dogs from Donner 2023 (PMID 36848397)
   short_legs_lead:
     method: expert-curated
     category: "Legs a little shorter than usual on a body of ordinary length"
@@ -191,12 +219,162 @@ groups:
     method: expert-curated
     category: "Bladder stones of cystine, from a leak the kidney cannot stop (cystinuria)"
     source: >-
-      the paper with PMID 24001348, with positions and counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 24001348, 41600767, 11129328 and 7493896, with positions and counted dogs from Donner 2023
+      (PMID 36848397)
   numb_paws_lead:
     method: expert-curated
-    category: "Paws that feel no pain, which a dog then injures (acral mutilation syndrome)"
+    category: "Paws that feel no pain and can be injured (acral mutilation syndrome)"
     source: >-
       the paper with PMID 28033318, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  clotting_test_lead:
+    method: expert-curated
+    category: "A clotting test that is slow in a dog that does not bleed (prekallikrein deficiency)"
+    source: >-
+      the paper with PMID 20736516, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  mouth_sores_lead:
+    method: expert-curated
+    category: "Painful sores in the mouth, with gums that draw back and lost teeth (catalase deficiency)"
+    source: >-
+      the papers with PMID 11137458 and 27525650, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  platelet_bleeding_lead:
+    method: expert-curated
+    category: "Heavy bleeding after surgery or injury, from platelets that do not work well"
+    source: >-
+      the papers with PMID 26414452, 23061683, 21554368 and 28800150, with positions and counted dogs from Donner 2023
+      (PMID 36848397)
+  tiring_muscles_lead:
+    method: expert-curated
+    category: "Muscles that tire and grow weak from early life (congenital myasthenic syndrome)"
+    source: >-
+      the paper with PMID 26429099, with positions and counted dogs from Donner 2023 (PMID 36848397)
+
+  haemophilia_lead:
+    method: expert-curated
+    category: "Bleeding that is hard to stop, because a clotting protein is missing (haemophilia A)"
+    source: >-
+      the papers with PMID 25040606 and 42339522, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  brain_decline_lead:
+    method: expert-curated
+    category: "A slow failing of the brain that ends in death (ceroid lipofuscinosis)"
+    source: >-
+      the papers with PMID 16033706, 27203721, 31101435, 30956123, 25551667, 26762174, 27211611, 24953404 and
+      31687336, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  early_deafness_lead:
+    method: expert-curated
+    category: "Deafness in both ears from early life"
+    source: >-
+      the papers with PMID 33983508 and 31097876, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  dwarfism_lead:
+    method: expert-curated
+    category: "Short and often bent legs on a body of ordinary size (dwarfism)"
+    source: >-
+      the paper with PMID 24086591, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  worn_teeth_lead:
+    method: expert-curated
+    category: "Soft teeth that wear down and hurt"
+    source: >-
+      the paper with PMID 27187611, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  stiff_skin_lead:
+    method: expert-curated
+    category: "Tight skin and stiff joints from puppyhood (Musladin-Lueke syndrome)"
+    source: >-
+      the papers with PMID 20862248, 28158899, 35850448 and 42324135, with positions and counted dogs from Donner 2023
+      (PMID 36848397)
+  small_eyes_lead:
+    method: expert-curated
+    category: "Eyes that are too small from birth"
+    source: >-
+      the paper with PMID 29847795, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  nerve_weakness_lead:
+    method: expert-curated
+    category: "Weak legs, a changed bark and noisy breathing, from nerves that fail (polyneuropathy)"
+    source: >-
+      the papers with PMID 23393557, 33334662, 28464941, 35019187, 26607784, 26968732, 28841859, 31772832 and
+      32738000, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  infections_bleeding_lead:
+    method: expert-curated
+    category: "Infections that keep coming back, with bleeding (leucocyte adhesion deficiency)"
+    source: >-
+      the papers with PMID 20126836 and 24954630, with positions and counted dogs from Donner 2023 (PMID 36848397)
+
+  puppy_infections_lead:
+    method: expert-curated
+    category: "Fever and infections in young dogs, because white blood cells do not leave the bone marrow (trapped neutrophil syndrome)"
+    source: >-
+      the papers with PMID 21605373 and 38622907, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  jaw_and_knees_lead:
+    method: expert-curated
+    category: "A short upper jaw and loose kneecaps from birth (van den Ende-Gupta syndrome)"
+    source: >-
+      the paper with PMID 27187611, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  exercise_anaemia_lead:
+    method: expert-curated
+    category: "Dark urine and weakness after hard exercise, because red blood cells break (phosphofructokinase deficiency)"
+    source: >-
+      the papers with PMID 8702726, 19228357, 21311071 and 22446493, with positions and counted dogs from Donner 2023
+      (PMID 36848397)
+  cracked_pads_lead:
+    method: expert-curated
+    category: "Paw pads that grow thick and crack (footpad hyperkeratosis)"
+    source: >-
+      the papers with PMID 24832243 and 26747202, with positions and counted dogs from Donner 2023 (PMID 36848397)
+
+  puppy_seizures_lead:
+    method: expert-curated
+    category: "Puppy seizures that usually stop by four months (juvenile epilepsy)"
+    source: >-
+      the papers with PMID 21829378 and 25945683, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  thyroid_goitre_lead:
+    method: expert-curated
+    category: "A thyroid gland that fails from birth and swells (hypothyroidism with goitre)"
+    source: >-
+      the papers with PMID 29777899, 12564727 and 17197623, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  airway_infections_lead:
+    method: expert-curated
+    category: "A running nose, cough and lung infections from the first weeks of life (primary ciliary dyskinesia)"
+    source: >-
+      the paper with PMID 31479451, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  xanthine_stones_lead:
+    method: expert-curated
+    category: "Stones of xanthine in the bladder and kidneys, from a missing step in the body (xanthinuria)"
+    source: >-
+      the paper with PMID 34584846, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  paw_sores_lead:
+    method: expert-curated
+    category: "Sore paws, infections and poor growth from the first weeks of life (lethal acrodermatitis)"
+    source: >-
+      the papers with PMID 29565995 and 3710872, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  puppy_tremor_lead:
+    method: expert-curated
+    category: "A whole-body tremor of puppies that usually fades by four months (hypomyelination)"
+    source: >-
+      the paper with PMID 24272703, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  nerve_fibre_decline_lead:
+    method: expert-curated
+    category: "Failing nerve fibres, with a changed walk and mood before one year of age (neuroaxonal dystrophy)"
+    source: >-
+      the paper with PMID 26555167, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  movement_attacks_lead:
+    method: expert-curated
+    category: "Attacks of cramping legs in a dog that stays awake (paroxysmal dyskinesia)"
+    source: >-
+      the papers with PMID 27891564 and 33593494, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  deaf_tilted_head_lead:
+    method: expert-curated
+    category: "Deafness with a tilted head, from an inner ear that fails in puppies"
+    source: >-
+      the paper with PMID 29460419, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  bent_bones_lead:
+    method: expert-curated
+    category: "Bent bones, cloudy eyes and weak legs in puppies, from an enzyme that is missing (mucopolysaccharidosis)"
+    source: >-
+      the papers with PMID 9521879, 14989549 and 9736382, with positions and counted dogs from Donner 2023 (PMID
+      36848397)
+  sleep_attacks_lead:
+    method: expert-curated
+    category: "Sleepiness by day and sudden collapse, from a wakefulness signal that does not arrive (narcolepsy)"
+    source: >-
+      the papers with PMID 10458611 and 11282968, with positions and counted dogs from Donner 2023 (PMID 36848397)
 
 directions: [higher, lower, unknown]
 
@@ -213,7 +391,15 @@ weight_scales:
       scaly_skin_lead, easy_bleeding_lead, b12_uptake_lead, male_with_womb_lead,
       puppy_jaw_swelling_lead, tooth_enamel_lead, large_platelets_lead,
       dry_nose_lead, unsteady_walk_lead, eye_pressure_lead, short_legs_lead,
-      cystine_stones_lead, numb_paws_lead]
+      cystine_stones_lead, numb_paws_lead, clotting_test_lead, mouth_sores_lead,
+      platelet_bleeding_lead, tiring_muscles_lead,
+      haemophilia_lead, brain_decline_lead, early_deafness_lead, dwarfism_lead,
+      worn_teeth_lead, stiff_skin_lead, small_eyes_lead, nerve_weakness_lead, infections_bleeding_lead,
+      puppy_infections_lead, jaw_and_knees_lead, exercise_anaemia_lead, cracked_pads_lead,
+      puppy_seizures_lead, thyroid_goitre_lead, airway_infections_lead,
+      xanthine_stones_lead, paw_sores_lead, puppy_tremor_lead, nerve_fibre_decline_lead,
+      movement_attacks_lead, deaf_tilted_head_lead,
+      bent_bones_lead, sleep_attacks_lead]
 
 significance:
   # Not the human bars: 5e-8 belongs to a scan of a million tests, and these papers test one change in a few
@@ -229,6 +415,7 @@ flags:
   - position_from_elsewhere  # the position comes from a paper other than the one that did the work
   - abstract_only          # only the summary of the paper that found the change could be read
   - position_from_codon    # no paper prints the position; it was worked out from the codon the paper names, on the row's build
+  - males_only             # on one genotype: the warning is for male dogs, and the report's badge says so
 
 heritability: []
 
@@ -306,5 +493,89 @@ heritability_unknown:
     Not yet found. This is a single change that a dog carries none, one or two copies of; the study is small, and no
     study held here measured how much of it runs in families
   numb_paws_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  clotting_test_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  mouth_sores_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  platelet_bleeding_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  tiring_muscles_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  haemophilia_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  brain_decline_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  early_deafness_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  dwarfism_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  worn_teeth_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  stiff_skin_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  small_eyes_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  nerve_weakness_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  infections_bleeding_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  puppy_infections_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  jaw_and_knees_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  exercise_anaemia_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  cracked_pads_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  puppy_seizures_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  thyroid_goitre_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  airway_infections_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  xanthine_stones_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  paw_sores_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  puppy_tremor_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  nerve_fibre_decline_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  movement_attacks_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  deaf_tilted_head_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  bent_bones_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  sleep_attacks_lead: >-
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs

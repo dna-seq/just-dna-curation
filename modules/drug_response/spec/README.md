@@ -47,6 +47,7 @@ people comes from genes. This one gives none, and the reason is not a gap in the
 | Anti-inflammatory painkillers: how fast your body clears them | not applicable | not applicable | This report interprets a tested allele pair. It does not estimate how much response varies across a population |
 | Phenytoin for seizures: how fast your body clears it | not applicable | not applicable | This report interprets a tested allele pair. It does not estimate how much response varies across a population |
 | Warfarin, a blood thinner: how fast your body clears it | not applicable | not applicable | This report interprets a tested allele pair. It does not estimate how much response varies across a population |
+| Fluorouracil and capecitabine: how well your body clears them | not applicable | not applicable | This report interprets single places of one gene. It does not estimate how much response varies across a population |
 
 ## What is in it
 

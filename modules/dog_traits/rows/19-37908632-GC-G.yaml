@@ -1,0 +1,79 @@
+gene: RAB3GAP1
+group: nerve_weakness_lead
+trait: nerve_weakness
+verdict: added
+verdict_reason: >-
+  One missing letter in RAB3GAP1 behind failing nerves and small eyes in Black Russian Terriers and Rottweilers. Tier
+  S: 13 sick Black Russian Terriers had two copies and none of 249 others did (pmid-26607784#q1, #q2, #q3, an
+  abstract); in Rottweilers all eight sick dogs had two and none of 128 others did (pmid-26968732#q1). No paper tests
+  the protein. The place is the survey's (pmid-36848397#q64) and the codon's: on XM_851254.5, forward strand, it is
+  c.743delC as the papers print. The row is the leftmost spelling.
+tier:
+  value: S
+  cites:
+  - pmid-26607784#q2
+  - pmid-26607784#q3
+  - pmid-26968732#q1
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-26607784#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q64
+genotypes:
+- genotype: G/G
+  state: risk
+  phenotype: 'Nerve weakness from puppyhood: two copies'
+  conclusion: >-
+    Your dog carries two copies of one missing letter in the gene RAB3GAP1. In Rottweilers and Black Russian Terriers,
+    this pair goes with nerves that fail early. In Rottweilers the signs began at three to four months of age, with
+    hard breathing and weak, unsteady hind legs. Some dogs also have small or cloudy eyes. All 21 sick dogs in the two
+    studies had this pair, and none of the 377 others of these breeds did. In a survey of about a million dogs, 4
+    carried two copies. If your dog is grown and healthy, ask for the test to be repeated. Noisy or hard breathing
+    needs a vet at once.
+- genotype: G/GC
+  state: neutral
+  phenotype: 'Nerve weakness from puppyhood: one copy'
+  conclusion: >-
+    Your dog carries one copy of one missing letter in the gene RAB3GAP1. In one study, 23 Rottweilers with one copy
+    had no early signs, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two
+    carriers can have sick puppies.
+- genotype: GC/GC
+  state: neutral
+  phenotype: 'Nerve weakness from puppyhood: no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene RAB3GAP1, and not the missing letter found in sick Rottweilers and
+    Black Russian Terriers. Older dogs of these breeds can have failing nerves for other reasons. Weak legs or noisy
+    breathing still need a vet.
+studies:
+- note: pmid-26607784
+  quote: q3
+  role: anchor
+  trait: nerve_weakness
+  population: >-
+    Black Russian Terriers: 13 sick and 249 without signs
+  study_design: case-control
+  statistical_test: >-
+    Reading the whole genome of one dog and counting copies of the change in the others
+  curator: claude-opus-5-6
+- note: pmid-26968732
+  quote: q1
+  role: replication
+  trait: nerve_weakness
+  population: >-
+    Rottweilers: 8 sick and 128 without early signs; 468 dogs of other breeds
+  study_design: case-control
+  statistical_test: >-
+    Counting copies of the change
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q64
+  role: other
+  trait: nerve_weakness
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

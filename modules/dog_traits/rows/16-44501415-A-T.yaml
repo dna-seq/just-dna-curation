@@ -1,0 +1,66 @@
+gene: KLKB1
+group: clotting_test_lead
+trait: clotting_test
+verdict: added
+verdict_reason: >-
+  A change in KLKB1 found in one dog with almost no prekallikrein, a clotting protein. Tier B: one dog, no counts and
+  no test of the changed protein in the abstract. The dog's clotting test ran long and it did not bleed
+  (pmid-20736516#q1), so no pair is marked a risk; the result is worth knowing because the test looks alarming. The
+  place is the survey's (pmid-36848397#q40) and the codon's: on NM_001242717.1, reverse strand, codon 330 is TTT with
+  its first letter at 16:44501415, phenylalanine to isoleucine, in the part of the protein the paper names
+  (pmid-20736516#q2).
+tier:
+  value: B
+  cites:
+  - pmid-20736516#q1
+  - pmid-20736516#q2
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-20736516#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q40
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Slow clotting test: no copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene KLKB1, the ordinary pair, and none of this change. A slow
+    clotting test has other causes, and some of them do make a dog bleed.
+- genotype: A/T
+  state: neutral
+  phenotype: 'Slow clotting test: one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene KLKB1. The study we could read describes a single dog and
+    does not say what one copy does.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Slow clotting test: two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene KLKB1. This change was found in one dog with almost none
+    of a clotting protein called prekallikrein. A common blood test, the aPTT, was slow in that dog, and yet it did not
+    bleed. We have read only the study's summary. In a survey of about a million dogs, 319 carried two copies. Tell
+    your vet about this result if a clotting test is ever slow. The vet should still look for other causes, because
+    some of them do make a dog bleed.
+studies:
+- note: pmid-20736516
+  quote: q1
+  role: anchor
+  trait: clotting_test
+  population: >-
+    One dog with a slow clotting test
+  study_design: case report
+  statistical_test: >-
+    Measuring clotting proteins and reading the gene in one dog
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q40
+  role: other
+  trait: clotting_test
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

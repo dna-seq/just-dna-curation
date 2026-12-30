@@ -1,0 +1,67 @@
+gene: SLC5A5
+group: thyroid_goitre_lead
+trait: thyroid_goitre
+verdict: added
+verdict_reason: >-
+  A splice change in SLC5A5 behind a thyroid that takes up no iodine, in one family of Shih Tzus. Tier A, on very
+  little: one sick dog tested, with two copies (pmid-29777899#q1), and eight healthy relatives, five with one and three
+  with none (pmid-29777899#q2). The sick dogs' glands took up no tracer (pmid-29777899#q3), which is the work of this
+  gene's protein; the change itself was not tested. Both sick dogs also had heart disease, which nobody can assign.
+  Read as an abstract, which prints the place; it is the survey's (pmid-36848397#q72).
+tier:
+  value: A
+  cites:
+  - pmid-29777899#q1
+  - pmid-29777899#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-29777899#q1
+- token: 'abstract_only'
+  cites:
+  - pmid-29777899#q1
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Thyroid failure from birth: no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in this part of the gene SLC5A5, the ordinary pair, and none of the
+    change found in Shih Tzus. Dogs often get a slow thyroid later in life for other reasons, and a blood test shows
+    it.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Thyroid failure from birth: one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in this part of the gene SLC5A5. In the study, five Shih Tzus with one
+    copy were healthy, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two
+    carriers can have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Thyroid failure from birth: two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in this part of the gene SLC5A5. In one family of Shih Tzus, this
+    pair goes with a thyroid gland that cannot take up iodine from birth. The gland then makes too little hormone and
+    swells, and the dog may grow slowly. The evidence is small: one sick dog tested and eight healthy relatives, none
+    of which had this pair. In a survey of about a million dogs, 3 carried two copies. Ask your vet for a thyroid
+    blood test, because the missing hormone can be given as a tablet.
+studies:
+- note: pmid-29777899
+  quote: q2
+  role: anchor
+  trait: thyroid_goitre
+  population: >-
+    One family of Shih Tzus: one sick dog and eight healthy relatives
+  study_design: family study
+  statistical_test: >-
+    Reading the gene and scanning the thyroid gland
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q72
+  role: other
+  trait: thyroid_goitre
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

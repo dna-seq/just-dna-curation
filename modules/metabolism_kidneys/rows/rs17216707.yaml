@@ -93,7 +93,7 @@ genotypes:
     a blood test measures. Kidney function, body weight, alcohol and some medicines move the level too. This is
     not a diagnosis.
 flags:
-- token: 'locus_overlap: kidney_stones'
+- token: 'locus_overlap:kidney_stones'
   cites:
   - pmid-37980427#q100
   - pmid-37980427#q117

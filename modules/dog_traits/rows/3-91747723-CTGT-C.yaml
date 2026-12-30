@@ -19,7 +19,7 @@ tier:
   value: B
   cites:
   - pmid-24045995#q1
-  - pmid-24045995#q2
+  - pmid-24045995#q5
 flags:
 - token: 'breed_limited'
   cites:
@@ -56,7 +56,7 @@ genotypes:
     dogs carried none of it, as your dog does.
 studies:
 - note: pmid-24045995
-  quote: q2
+  quote: q5
   role: anchor
   trait: early_blindness
   population: >-

@@ -48,6 +48,7 @@ flags:
 
 study_units:   # a paper's stated model, written on its OR study lines without effect_unit (lead c921a25); papers not listed stay unknown
   - {pmid: "35710621", measure: OR, unit: "odds ratio per copy of the effect allele", cites: [pmid-35710621#q7]}   # logistic regression under an additive genetic model
+  - {pmid: "32989287", measure: OR, unit: "odds ratio per copy of the effect allele", cites: [pmid-32989287#q72]}   # 23andMe: logistic regression assuming additive allelic effects
 
 heritability:   # how heritable each reported trait is: twin/family = genetic at all, snp = common variants (scout, 2026-12-16, Anton: 'If it is low heritable the user must know')
   - {trait: "daytime napping", kind: "twin", value: "0.65", cites: ["pmid-33568662#q241"], groups: [napping_lead], short: "Daytime napping, twin study", note: "from a twin study, which the napping scan quotes rather than measures itself"}

@@ -1,0 +1,66 @@
+gene: SCARF2
+group: jaw_and_knees_lead
+trait: jaw_and_knees
+verdict: added
+verdict_reason: >-
+  Two missing letters in SCARF2 behind a bone illness of Wire Fox Terriers, van den Ende-Gupta syndrome. Tier A: five
+  sick dogs had two copies (pmid-27187611#q13), and a sixth, found by the test, had the illness when it was examined
+  (pmid-27187611#q14); one breed, no second set, and the shortened protein is predicted. The place is the survey's
+  (pmid-36848397#q63) and the codon's: on XM_022410347.1, reverse strand, serine 625 changes and the protein stops
+  fifteen residues on, the length of the paper's own shift, which it counts from serine 289 on a shorter transcript.
+tier:
+  value: A
+  cites:
+  - pmid-27187611#q13
+  - pmid-27187611#q14
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-27187611#q13
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q63
+genotypes:
+- genotype: C/C
+  state: risk
+  phenotype: 'Jaw and knee faults: two copies'
+  conclusion: >-
+    Your dog carries two copies of two missing letters in the gene SCARF2. In Wire Fox Terriers, this pair goes with
+    bones that form wrongly before birth. The upper jaw is short, so the lower teeth stand in front, and the kneecaps
+    slip out of place. The evidence is six dogs with this pair, and all six had the illness. Some of them lived past
+    ten years. In a survey of about a million dogs, 4 carried two copies. Ask your vet to look at the bite and the
+    knees.
+- genotype: C/CGA
+  state: neutral
+  phenotype: 'Jaw and knee faults: one copy'
+  conclusion: >-
+    Your dog carries one copy of two missing letters in the gene SCARF2. The sick dogs in the study had two copies, so
+    one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can have sick
+    puppies.
+- genotype: CGA/CGA
+  state: neutral
+  phenotype: 'Jaw and knee faults: no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene SCARF2, and none of the two missing letters found in Wire Fox
+    Terriers with this illness. An underbite and loose kneecaps are found in many breeds for other reasons.
+studies:
+- note: pmid-27187611
+  quote: q13
+  role: anchor
+  trait: jaw_and_knees
+  population: >-
+    57 Wire Fox Terriers, five of them known to be sick
+  study_design: case-control
+  statistical_test: >-
+    Finding the stretch of DNA the sick dogs share, reading it and counting copies of the change
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q63
+  role: other
+  trait: jaw_and_knees
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

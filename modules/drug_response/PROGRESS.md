@@ -105,6 +105,23 @@ their later sentences; restore them from git if it is run. What follows is the s
 then fails on the four seed pairs naming `*2`, which no authority defines any more (it became a sub-allele of `*3`;
 panel_additions/SOURCES.md). Rerun `thio_rows.py --write` once that is settled; the rows pass every other check.
 
+## DPYD: six rows written 2026-12-30, waiting for review
+
+Three places of the gene, each for fluorouracil and for capecitabine: rs3918290 (c.1905+1G>A) and rs55886062 (c.1679T>G),
+which leave no working enzyme, and rs67376798 (c.2846A>T), which leaves a weaker one. Each row has three results, read at
+its place alone with the other copy taken as working. The advice is CPIC's for the score that gives: the label's dose with
+no change, half the starting dose with one copy, and avoiding both medicines with two copies of a no-function change.
+
+**The section below was wrong on one point.** It says no newer update of the 2017 guideline exists. No newer paper exists,
+but CPIC's database, read 2026-12-30 (`db-cpic-2026-12-30`), advises half the starting dose for one copy of c.2846A>T, where
+the paper printed 25% to 50%, and says that two copies of it may need more than half. The rows follow the database and say
+what the paper printed.
+
+Every conclusion says that its result is for its place alone and that a change at another place lowers activity further;
+the model-reviewer reads for that before release. The level 1A and the annotation number on each call are the seed's own
+toxicity line, carried and not graded here. Both medicines stand in `waiting_drugs`. The module's README needs a
+heritability line for the new section, which is the module seat's.
+
 ## DPYD, read 2026-12-27 and not written: the module has no variant table
 
 DPYD is answered per place in the gene, and `spec/` holds only the three panel tables, so `seed/` has nothing for a

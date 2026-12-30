@@ -301,6 +301,12 @@ def export_cmd(
         typer.echo(f"wrote {target / 'diplotypes.csv'} ({c['diplotypes.csv lines']} lines, seed lines unchanged "
                    f"{c['seed diplotype lines kept']}), each line parsed by just-dna-format {format_version()}"
                    + "".join(f"; carried {target / t} unchanged" for t in sorted(result.carried)))
+    if result.pharm_variants is not None:
+        typer.echo(f"wrote {target / 'pharm_variants.csv'} ({c['pharm_variants.csv lines']} lines, seed lines unchanged "
+                   f"{c['seed pharm-variant lines kept']}), each line parsed by just-dna-format {format_version()}")
+    if result.pharm_empty:
+        typer.echo(f"no pharm_variants.csv written: no line of it is in this release, and the compiler refuses the "
+                   f"table with none; an older {target / 'pharm_variants.csv'} is removed")
     results = Counter(r["result"] for r in csv.DictReader(io.StringIO(result.quote_sources)))
     typer.echo(f"wrote {sources_dir / QUOTE_SOURCES}: " + (", ".join(f"{k} {n}" for k, n in sorted(results.items())) or "no quotes"))
     typer.echo(f"wrote {sources_dir / HERITABILITY}: {c['heritability lines written']} lines")
@@ -547,8 +553,8 @@ def index_cmd(
 def fetch_cmd(
     pmids: list[str] = typer.Argument(..., help="PMIDs, or preprints' Europe PMC ids (PPR...), to fetch"),
     supplement: bool = typer.Option(False, "--supplement",
-                                    help="Also fetch the supplementary files: Europe PMC's archive, else the "
-                                         "publisher's own, for this one article."),
+                                    help="Also fetch the supplementary files: Europe PMC's archive, else PMC's "
+                                         "open-data store, else the publisher's own, for this one article."),
 ) -> None:
     """Fetch articles into $CURATION_CACHE: Europe PMC's open full text where there is one, else the abstract, with
     a <key>.source.json sidecar. Exit 0 all fetched as full text, 1 one has no record, no text, was refused or
@@ -559,7 +565,8 @@ def fetch_cmd(
     whether the article has any: `not_in_europepmc` means Europe PMC holds none, and the publisher of a paywalled
     paper commonly serves its supplement openly all the same (RM40).
 
-    With --supplement, an article Europe PMC will not serve one for is asked of its publisher: Crossref gives the
+    With --supplement, an article Europe PMC will not serve one for is asked of PMC's open-data store, which holds
+    the files of an open-access article one by one, and then of its publisher: Crossref gives the
     publisher's own identifier for the article and its host is asked for the files numbered under it, this one
     article's and no other's. A name there says which of the article's files it is, never which table it holds."""
     cache = _cache()
@@ -567,12 +574,17 @@ def fetch_cmd(
     for r in results:
         typer.echo(f"{r.outcome.value:12} {r.key}  {r.source.value if r.source else ''}  "
                    f"supplement:{r.supplement.value}  {r.title or r.detail}".rstrip())
+        if r.kept:
+            typer.echo(f"             only the abstract could be fetched; {r.kept}")
         for name in r.supplement_files:
             # which supplementary table a file holds is what the file says, never what the route says: the
             # publisher's host names its files by number, and the number is not a title (RM40)
-            typer.echo(f"             {cache / (r.key + '.suppl-' + name)}  the publisher's file {name}"
-                       if r.supplement_from == "publisher" else
+            whose = {"publisher": "the publisher's file", "pmc-open-data": "from PMC's open-data store:"}
+            typer.echo(f"             {cache / (r.key + '.suppl-' + name)}  {whose[r.supplement_from]} {name}"
+                       if r.supplement_from in whose else
                        f"             {cache / (r.key + '.supplement.zip')} holds {name}")
+        if r.open_data_detail:
+            typer.echo(f"             PMC's open-data store: {r.open_data_detail}")
         if r.supplement_detail:
             typer.echo(f"             the publisher's own route found none: {r.supplement_detail}")
         # a reading that stops at the abstract stops with the next step in front of it, not with a dead end: the
@@ -588,7 +600,7 @@ def fetch_cmd(
                        if supplement else
                        f"             Europe PMC holds supplementary files for {r.key}: fetch --supplement brings them")
         if r.supplement is Supplement.UNREACHABLE:
-            typer.echo(f"             Europe PMC's supplementary archive for {r.key} did not arrive whole: run it again")
+            typer.echo(f"             the supplementary files for {r.key} did not all arrive: run it again")
     if any(r.outcome is Outcome.UNREACHABLE or r.supplement is Supplement.UNREACHABLE for r in results):
         raise typer.Exit(3)
     if not all(results):

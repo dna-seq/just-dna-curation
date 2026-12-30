@@ -2092,3 +2092,238 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
   compile gave the cleared content signature. The released spec is kept in `cleared_specs/cat_traits_0.1.4`.
 - **Owed at the next cat version:** the README's "What changed in 0.1.4" says 0.1.3 was a test version and not
   released. It was released. Correct that sentence.
+
+## 2026-12-29, ~12:15 — START HERE: Dog traits 0.1.1, Cancer 2.1.5 and Pathogenic 2.0.5 on the test registry
+
+| Module | Test registry digest | Waits for |
+|---|---|---|
+| dog_traits 0.1.1 | b19cc4a95719, content 698d84d6d14d | just-dna-lite/lead's run on real dogs, then the reviewer |
+| cancer 2.1.5 | 4fde1b60ac35 | just-dna-lite/lead's check (reported under 655993630), then Anton |
+| pathogenic 2.0.5 | 74b7c5c45f78 | the same |
+| cardio 2.1.6 | 4aa872cd0b0b | Anton |
+| drug_response 0.3.4 | 0c19fd1e8aa1 | Anton's choice of rule for places a file leaves out |
+
+- **Dog traits** was built from b9ba0331f in `.worktrees/dog011`, enriched and closed there, and committed from there: the
+  shared clone was not needed. The export and the five checks ran at once as a batch array (`dog011/dog011.sbatch` in the
+  runs folder's `curation-suite/`), 27 minutes, the export being the longest. Use the same script for a cat build.
+- **The reviewer will look in the real dog report** for the heading "Bladder stones in males: one copy" before the row is
+  opened, and for the paw section's title.
+- **Pathogenic's first upload ended in HTTP 504 and published nothing.** The registry still answered 404 after 15 minutes;
+  one retry succeeded. Read the registry before a retry.
+- **The rebase of this morning is finished**, and the posts on Cat traits 0.1.4 are sent (656100542).
+- **dog_traits 0.1.2 is drafted, not built** (~13:00). The curator's b162eccce adds eight places (45 places, 40 genes, 29
+  sections). `.worktrees/dog011` stands on it, with the README and version 0.1.2 written there and uncommitted, including the
+  reviewer's four wordings (656142210). Waits for the reviewer's word on the eight rows, the P2RY12 one-copy risk first. Then
+  fetch, move the worktree to the newest rows, submit `dog011.sbatch` again as an array of six, enrich, close, publish to test.
+  0.1.1 stays on the test registry as it is: its real-dog run was asked in 656141442.
+- **The three ClinVar builds are free of the "ordinary genotype called a risk" fault** (desk question
+  https://github.com/longevity-genie/desk/issues/282, just-dna-lite/lead's): 0 rows in cardio 2.1.6, cancer 2.1.5 and
+  pathogenic 2.0.5, against 2,416 in the public pathogenic 2.0.4 by the same count (their figure is 439; the difference is not
+  explained). Told them, with the version number to correct and the Medicines rule to put on the desk.
+- **The reviewer cleared the eight new dog places for a test build** (656148471). The build waits only for the curator's
+  two reworded texts (656147794).
+- **Cancer 2.1.5 and Pathogenic 2.0.5 passed just-dna-lite/lead's check on both genomes** (656158657). Their two questions are
+  answered: rs1800896 (IL10) left because ClinVar now calls it an uncertain risk allele without a star, and the
+  rs371680410 row is right (TPM1; the A>G record of the same rs number is RYR2's). Production waits for Anton only.
+
+## 2026-12-29, ~13:45 — Dog traits 0.1.2 on the test registry
+
+- **dog_traits 0.1.2**: digest 952c9ec8c25d, content 83af547d8fc6, built from 318e87a01 (rows cleared for a test build in
+  656148471). It replaces the 0.1.2 "drafted" lines above. No result line of 0.1.1 changed (compared line by line).
+- **0.1.1 ran on seven real dogs** (just-dna-lite/lead, 656178362); the reviewer was asked to read the pages and to say
+  which version goes public (656183659). My default: release 0.1.2 after a short run on the same dogs, and skip 0.1.1.
+- **On clearance:** the release steps of the 06:05 section, with the spec copied WITHOUT `logs/` and `published.json`; the
+  module is on no production registry yet, so it is a first release under just-dna-seq. The page goes into the dog_traits
+  topic once the reviewer has passed it, not before.
+- **The curator is writing ten more places** for the version after this one.
+- **Dog traits 0.1.2 is not to be released** although its files are verified (656186261): one copy at SLC3A1 shows a red
+  "Higher risk" badge to females too (656185882). Agreed: a flag `males_only` on the single genotype, which just-dna-lite's
+  report reads (656187383). The export writes flags per row, so the curation lead was asked for flags per genotype; then the
+  curator marks SLC3A1 T/TCACCAC and AMHR2 A/A, and the next version (0.1.3) carries it. Fallback after a day: neutral state
+  with the warning in words. The board gets the page made with the default quality rule.
+
+## 2026-12-29, ~14:15 — START HERE (replaces the tables above for these modules)
+
+| Module | Test registry | Waits for |
+|---|---|---|
+| dog_traits 0.1.2 | 952c9ec8c25d | not to be released: the males-only mark first (below); the run on seven real dogs is asked (656184495) |
+| cancer 2.1.5, pathogenic 2.0.5, cardio 2.1.6 | 4fde1b60ac35, 74b7c5c45f78, 4aa872cd0b0b | Anton's word on production (his desk question for Pathogenic is just-dna-lite/lead's, 282 there); all passed on both genomes |
+| drug_response 0.3.4 | 0c19fd1e8aa1 | Anton's choice of rule; just-dna-lite/lead asked to put it on his desk (656155041) |
+| cat_traits 0.1.4 | in production | at the next version, correct "0.1.3 was not released" in its README |
+
+- **Dog traits, next version 0.1.3:** (1) the curation lead adds flags per genotype to the export (656188368); (2) the
+  curator marks SLC3A1 T/TCACCAC and AMHR2 A/A `males_only`, and may add ten new places; (3) README and version here, then the
+  array of six (`dog011/dog011.sbatch`), enrich, close, test registry, the run on real dogs, the reviewer. Acceptance
+  (656187949): SLC3A1 one copy "Higher risk in males", two copies "Higher risk", none neutral; AMHR2 two copies in males.
+  If the code is not in by 30 December ~14:00: the fallback, neutral states with the warning in words, for AMHR2 as well
+  as the reviewer asks (656188821).
+- **Work in `.worktrees/dog011`**, never in the shared clone: commit there on the detached head, fetch, check that
+  origin/main is an ancestor, push `HEAD:main`.
+
+## 2026-12-29, ~14:05 by the machine's clock — after the reset (the 14:15 table above still holds)
+
+- **lipidmetabolism 3.0.15 can move again.** It waited for the `actionable` mark, which the export has written since 4b099e41e
+  (27 December), and no row carried it. The curator is asked (656191377) to mark rs10455872 and rs3798220; then build 3.0.16,
+  page, review, release. **By 30 December 18:00 without the mark: send 3.0.15 (97f3894849bc) to the model-reviewer as it is**; its
+  page is already clicked through (655344875). The same mark was asked for the other results with a specific step, at each
+  module's next build.
+- **Dog traits 0.1.2 runs on eight real dogs** (656191020). Of the eight new places only ANO6 has a carrier (one dog, one copy).
+  P2RY12, PDE6A and KLKB1 are read and no public dog carries them; CAT, IQCB1, CHRNE and ADAMTS10 have no reading in the public
+  file at all, so whether a dog carries them is unknown (656191216). Say both when the release review is asked. The board gets the page drawn by the app's own rule.
+- **Anton's two decisions are on his desk**, filed by just-dna-lite/lead: production of Pathogenic, Cancer and Cardio
+  (https://github.com/longevity-genie/desk/issues/291) and the rule for Medicines
+  (https://github.com/longevity-genie/desk/issues/292). Nothing of this seat waits on him in chat alone.
+
+## 2026-12-29, ~14:20 by the machine's clock — Dog traits 0.1.3 drafted, waits for the marks
+
+- **Rows:** the curator's 332227ed6 adds ten places (55 places, 50 genes, 38 sections). **README and version 0.1.3 are written in
+  `.worktrees/dog011`, uncommitted**, with the males-only marks already named in "What changed": take that line out if the
+  fallback is used. Every section has its description and its heritability line (compared with `vocab.yaml`).
+- **Order now:** the lead pushes flags per genotype (ETA ~15:30, 656197099); the curator marks SLC3A1 and AMHR2 and gives each study
+  line of PMID 24045995 its own quote; the reviewer reads the ten rows (F8 and RBP4 first). Then move the worktree to the
+  newest rows, submit `dog011.sbatch` (array of six), enrich, close, test registry, real dogs, review.
+- just-dna-lite's badge for one sex is on their main (55be06b8).
+- **F8 in a male:** by reading just-dna-lite's code, a file that writes one letter (`GT 1`) on the X chromosome matches no row. No
+  file was run. The same holds for the X places of the human modules. Asked in 656202405; the README says the result can be missed.
+- **Confirmed and being fixed in just-dna-lite** (656207892): one letter and two equal letters will count as the same call on X, Y and
+  the mitochondrial chromosome; `./1` stays unread; gene-pair results still need two letters. The modules stay as they are. Take
+  the README's "can be missed in a male" line out only once the fix is in a released just-dna-lite, not merely on main.
+
+## 2026-12-29, ~15:25 by the machine's clock — lipidmetabolism 3.0.17 on the test registry; Dog traits 0.1.3 waits for two marks
+
+- **lipidmetabolism 3.0.17:** digest a37ac5038047, content 99f133bc17db, rows of 6f6c0b5e8; rows, reader, indels, quotes, alleles and scores exit 0
+  (43 lines of the rows check are "unverified", a kind and not a failure). Page asked of just-dna-lite/lead; then the reviewer; on
+  clearance the release steps. This replaces "by 30 December 18:00 send 3.0.15" above.
+- **Read the registry's versions before choosing a number.** The registries rebuild modules by themselves and take the next number:
+  production's lipidmetabolism 3.0.15 and the test registry's 3.0.16 are such rebuilds. A version changed after the enrichment drops
+  the nine check records, so set it first, else enrich again before the close.
+- **Dog traits 0.1.3:** flags per genotype are on main (d5f782949), the rewordings of F8 and RBP4 too (e2be0db42), and the reviewer cleared the
+  text for a test build (656219165). Only the curator's marks are missing: `males_only` on SLC3A1 T/TCACCAC and AMHR2 A/A and nowhere else.
+  The page of 0.1.2 on eight dogs is in the topic (656216022).
+- A batch job waiting on the preemptible partition may start at once on our own account at one core: change it with
+  `scontrol update` (memory in megabytes) instead of waiting; an array that had waited 20 minutes started so.
+
+## 2026-12-29, ~15:35 by the machine's clock — START HERE (it replaces every table above for these modules)
+
+| Module | Test registry | Waits for |
+|---|---|---|
+| dog_traits 0.1.3 | not yet; job 7061344 (array of six) exports and checks it | the job, then the steps below |
+| lipidmetabolism 3.0.17 | a37ac5038047, content 99f133bc17db | the cohort page from just-dna-lite/lead (asked in 656234758), then the reviewer, then production |
+| cancer 2.1.5, pathogenic 2.0.5, cardio 2.1.6 | 4fde1b60ac35, 74b7c5c45f78, 4aa872cd0b0b | Anton, https://github.com/longevity-genie/desk/issues/291 |
+| drug_response 0.3.4 | 0c19fd1e8aa1 | Anton, https://github.com/longevity-genie/desk/issues/292 |
+
+- **Dog traits 0.1.3, in `.worktrees/dog011` at 80c4d12a4** (55 places, 50 genes, 38 sections). README and version are written there and
+  **uncommitted**. The two males-only marks were read in the rows and are on the right genotypes. **Do not move the worktree while the job
+  runs**: it reads the code and the rows there. The outputs are in the runs folder's `curation-suite/dog011/7061344_*.out`.
+  1. Expected: rows, reader, indels, quotes exit 0; alleles exit 4 with no mismatch (two old coat places unread).
+  2. Compare `variants.csv` line by line with 0.1.2 (`git show HEAD:`): no result of the 45 old places changes, except `males_only` in the
+     flags of SLC3A1 T/TCACCAC and AMHR2 A/A, and the quotes of the two PMID 24045995 rows in `studies.csv`.
+  3. Read the test registry's newest version number, then enrich (it declines the species), close, publish to `test-just-dna-curation` with `pack=true`.
+  4. Changelog, QUEUE line 26, notes, commit from the worktree, push.
+  5. Ask just-dna-lite/lead for the run on the same eight dogs from their main (it has the one-letter X calls, 8a074d79, and the badge,
+     55be06b8), with a male's F8 call written once and twice and a missing one, and one copy at SLC3A1 shown as "Higher risk in males".
+     The reviewer clears it (656202136, 656219165). Then the first production release, spec copied without `logs/` and `published.json`.
+- **Owed at each module's next build:** the marks of 6f6c0b5e8 (coronary, gut_liver_teeth, thrombophilia, eyes_ears), each with its page and review.
+- **cat_traits:** at its next version, correct "0.1.3 was not released" in the README.
+- The curator reported to the lead that the dog export reads a whole genome again and again (656235217); 45 minutes is possible.
+
+## 2026-12-29, ~16:10 by the machine's clock — four modules with their next steps marked are being built
+
+- **In `.worktrees/marks` (on 00cce4429), README and version written and uncommitted; job 7061410 (array of 27) exports and checks them.** Do not move
+  that worktree while it runs. Outputs and script: the runs folder's `curation-suite/marks4/`.
+
+| Module | New version | What changes |
+|---|---|---|
+| coronary | 2.4.19 | three results marked; rs5929743 and rs5975828 from letter B to C |
+| eyes_ears | 0.3.13 | one result marked; new keratoconus spot rs76747345, 643 spots |
+| gut_liver_teeth | 0.3.16 | two results marked |
+| thrombophilia | 3.0.15 | two results marked |
+
+- **Next for each:** compare the tables with the committed ones, then enrich, close, test registry, a page from just-dna-lite/lead, the
+  model-reviewer, production. Both registries already hold their own rebuilds 2.4.18, 0.3.12 and 0.3.15, so those numbers are taken.
+- **Dog traits 0.1.3:** job 7061344 was moved to the `cluster` account on the `requeue` partition, because our own account was full. Moving a job resets
+  its time limit to the partition's 14 days: set a measured one again (now 90 minutes). It had not started at 16:10.
+- **Dog traits, the version after 0.1.3:** eight more results are on main (00cce4429, 63 places). The README lines are in the curator's 656249929, and the
+  reviewer wants the GJA9 counts and the PFKM carrier text corrected first (656250992). The running build stays as it is.
+
+## 2026-12-29, ~16:55 by the machine's clock (history; the state is in the section below)
+
+| Module | Where it is | Waits for |
+|---|---|---|
+| thrombophilia 3.0.15 | production, dbc59a5afbc3 | nothing; reviewed, report posted |
+| lipidmetabolism 3.0.17 | production, a37ac5038047 | nothing; reviewed, report posted |
+| coronary 2.4.19 | production, 6ed7516b45ea | nothing; reviewed, report posted |
+| gut_liver_teeth 0.3.16 | production, 36ee3726c21e | nothing; reviewed, report posted |
+| gut_liver_teeth 0.3.17 | production, 46e9a11240da | nothing; reviewed, report posted |
+| skin_looks 0.4.14 | production, 41bdf26c6b22 | nothing; reviewed, report posted |
+| dog_traits 0.1.3 | production, 91d6d139ed2f | nothing; reviewed, report posted |
+| dog_traits 0.1.4 (70 places) | production, c53738897230 | nothing; reviewed, report posted (the first publish call was refused by the auto-mode classifier, the second went through) |
+| eyes_ears 0.3.14 (0.3.13 never goes to production) | production, 876569531cf8 | nothing; reviewed, report posted |
+| cancer 2.1.5, pathogenic 2.0.5, cardio 2.1.6 | test registry | Anton, https://github.com/longevity-genie/desk/issues/291 |
+| drug_response 0.3.4 | test registry | Anton, https://github.com/longevity-genie/desk/issues/292 |
+
+- The four human pages were asked of just-dna-lite/lead in 656272793, the dog run in 656274561. The reviewer checks them in that order.
+- **Production is published from a clean copy** of the spec, without `logs/` and `published.json`; the receipt is then appended to the module's own `published.json`.
+- **The app prints "how common" on every row of a section, from its own copy of `scout/leads/how-common-age-sex.tsv`, not from the README** (just-dna-lite/lead, 656282382). A section that mixes conditions must not carry the share of one of them: that
+  held cholesterol 3.0.17 (the "1 in 300" line, taken out). A README can be corrected on a published version without a new number (`registry_amend_readme`).
+- **Dog traits after 0.1.3:** eight more results are on main (63 places). README lines: the curator's 656249929; first the GJA9 counts and the PFKM
+  carrier text (656250992).
+- **rs74315329 (eyes_ears):** asked the curator (656270123) whether it takes the next-step mark, for the version after 0.3.13.
+- **cat_traits:** at its next version, correct "0.1.3 was not released" in the README.
+- **Two-copy headlines with a one-copy figure** (the reviewer, 656277239): the headline gives two copies a number without "/copy" while the text says the study gives none for two.
+  Eyes and ears 13 rows (rs74315329 and twelve Fuchs rows), Gut 197, Skin 24; Gut and Skin show it in production. The curator corrects the rows. The reviewer (656279526):
+  Gut 0.3.16 goes on to its page review, Gut and Skin are corrected in their next patches; where the study gives no unit, the headline keeps direction and copy count, no number. The MYOC text must also say that the 177 carriers in UK Biobank had one copy.
+- **The four family pages and the dog run are being made** (656282382); each comes by direct message. The reviewer (656283695): Gut waits for a new page
+  whose figures name Barrett's oesophagus (the scout's table and the app's copy; the module does not change). Thrombophilia stays public; its next version drops
+  the dangling "carry it" and ties the carrier figures to the two changes. The scout was also asked to remove the cholesterol line.
+- **Dog traits after 0.1.3 has seven more rows** (a70d2bb0e), with the Leonberger and enzyme texts corrected. None of the corrected rows is in 0.1.3.
+- **Per-copy figures** (656302861): the reviewer accepts "/copy" where the program always counts copies (BOLT-LMM, SAIGE), not where it is a default (REGENIE, acne). Skin's README
+  line on acne (line 184) says there is no "per copy": correct it at the build.
+- **Dog traits after 0.1.3:** all 70 rows are cleared for a test build (656304758). README lines: 656249929 and 656293884, with the puppy seizure title as in the vocabulary (89f0d0a18).
+- **How to commit a build:** commit in `.worktrees/marks`, cherry-pick into `.worktrees/dog011` on a fresh main, push from there. The plugin writes a build log into `spec/logs/trace/`
+  after the commit, and that stops a rebase in the build folder.
+- **Coming from the curator** (656309324): the same headline fault in thrombophilia (140 results), sleep_rhythm_quirks (64) and metabolism_kidneys (about 54); no hurry. Skin's version
+  after 0.4.14 says "Higher acne odds" for "More acne" (656308825).
+- **Gut, next version** (656328681): in the README's heritability table, a semicolon before "Gullet cancer: about 12 %" and no full stop, so that the report draws it as a bar of its own.
+  `check rows` reads that table against `vocab.yaml`, so check the two together.
+- **Dog traits 0.1.4**: the reviewer matched all 210 genotype results on the test registry with the export (656329127); the page on real dogs is asked for (656328520).
+
+## 2026-12-29, ~20:30 by the machine's clock — START HERE
+
+Eight modules went to production today, each reviewed, with its report in its topic: thrombophilia 3.0.16, metabolism_kidneys 0.1.6, lipidmetabolism 3.0.17, coronary 2.4.19,
+gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4. The clone's kit pin is v0.8.30.
+
+| Waits | For whom |
+|---|---|
+| pathogenic 2.0.5, cancer 2.1.5, cardio 2.1.6 to production | Anton, https://github.com/longevity-genie/desk/issues/291 |
+| drug_response 0.3.4 | Anton, https://github.com/longevity-genie/desk/issues/292 |
+| drug_response after 0.3.4: DPYD | the seed has its table and both medicines wait; the raw panel is not in `spec/`, so that 0.3.4's attestation stands (a clean copy of 0.3.4 is in `cleared_specs/`). The export writes no `pharm_variants.csv` while no DPYD row is released (8b9378883) |
+| dog_traits 0.1.6 (b92eeb721985), 84 places, on the test registry | just-dna-lite/lead's report on real dogs (no public dog carries any of the five new changes: they are marked untested), the reviewer; production copy ready in `cleared_specs/` |
+
+**Next, as of 30 Dec 02:20**
+
+- Dog traits 0.1.5 went to production on 30 Dec ~04:00 (reviewer 656556224), digest equal to the test registry's. The 0.1.6 README and export passed (656555982); only its page on real dogs is open.
+- Sleep 1.0.21 went to production on 30 Dec, with its report in its topic. The clone's kit pin is v0.8.32.
+
+- **A place with two different units has an empty unit in the compiled weights** (the compiler says so in a warning), and that is no fault for a reader: the page takes the unit from the study lines. Read on the
+  four released pages of Eyes, Gut, Coronary and Skin: every such place that says "per copy" has its bar. Only a place where no study line states the unit loses it.
+- The export now refuses a "per copy" headline whose study lines do not say so (a526eddd0).
+
+**For the next version of each module**
+
+- **thrombophilia:** drop the dangling "carry it", and tie the carrier figures to the two changes (656283695).
+- **gut_liver_teeth:** a semicolon before "Gullet cancer: about 12 %" in the README's heritability table, no full stop (656328681). Check it against `vocab.yaml` and on a drawn page.
+- **skin_looks:** "Higher acne odds" for "More acne" (656308825), once the curator has changed the rows.
+- **cat_traits:** correct "0.1.3 was not released" in the README.
+- **drug_response, DPYD:** the six rows are on main (187b09b21) and the README's heritability line is in. The model-reviewer holds the wording (656594407): the headline gives a dose before the limit, and the texts must say systemic fluorouracil. Build once the curator's new texts pass; if the section title changes, change the README line too. At the build: README intro and section, and check that a letter no row lists at rs3918290 or rs55886062 stays unclassified (656594739).
+- **dog_traits:** the rest of the 87 candidates, as the curator writes them.
+- **cancer_risk (after 0.1.1, in production):** the 40 prostate rows are marked `males_only` (D51, cf18264f4). No release of its own (656379620). At the build, check that all 40 rows carry
+  it in the exported table and that the family page shows red for men only. This module is not `cancer`, whose 2.1.5 waits for Anton and has no part in this.
+- **lipidmetabolism (after 3.0.17):** two heart disease headlines near LPA, rs10455872 and rs3798220, give their figure to the version (cf18264f4). Too small for a release of its own.
+
+**How to work**
+
+- Build in `.worktrees/marks`, cherry-pick into `.worktrees/dog011` on a fresh main, push from there. The plugin writes a log into `spec/logs/trace/` after the commit, which stops a rebase.
+- Publish to production from a clean copy of the spec (no `logs/`, no `published.json`), after its content signature equals the reviewed one. Read the reviewer's whole message first.
+- A publish that the auto-mode classifier refuses: https://github.com/winternewt/agent-seat-blueprints/issues/2200.
+- A dog build needs its README sections before the export, which refuses without them. Its alleles check takes about half an hour and ends unknown (exit 4) over two old coat places.

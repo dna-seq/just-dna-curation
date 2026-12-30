@@ -4,32 +4,21 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
-## RM66 — A result read at one place of a gene, per medicine: the export and the checks learn the pharm-variant table
+## RM66 — DPYD's rows: the curator writes them, now that the table is known to the checks and the export
 **State:** unattended
-**Owner:** lead (the export and the checks), curator (the rows after it), module (the spec table and the build)
-**ETA:** 2026-12-30
+**Owner:** curator (the rows), module (the spec table, `curate seed drug_response --add`, the build)
+**ETA:** 2026-12-31
 
-DPYD's advice for fluorouracil and capecitabine is read at single places of the gene, not from a pair of star
-alleles, and just-dna-format has a table for exactly that (`pharm_variants.csv`: one line per place, genotype and
-medicine). `curate` does not know the table: nothing would write a curated row into it or check one. The module seat
-laid out two ways (655573963) and the lead chose the first on 2026-12-27:
-
-- **Chosen:** the export and `check rows` learn the table, so the report shows DPYD beside the other medicines, each
-  medicine its own answer. The cost is new export code and tests before any DPYD row is built.
-- **Rejected:** DPYD's places as plain `variants.csv` lines, as statin_response has. Such a line has no medicine
-  column, so the two medicines would be told apart only in the text, in another kind of table than every other medicine.
-
-What it needs: a row kind keyed on place, genotype and drug (`docs/FORMATS.md`); its check (the alleles at the
-place, the genotype's spelling, the drug in `release_drugs` or `waiting_drugs`); the export writing the table with
-every line parsed by the installed format; tests on a fixture and on the first real rows. No DPYD row is added to a
-spec until it lands.
+The export and the checks know `pharm_variants.csv` since 2026-12-30 (`docs/FORMATS.md`, "A pharm-variant row"). What
+is left is the rows themselves: three places of DPYD, each for fluorouracil and for capecitabine, from the 30 lines of
+the panel we pulled and CPIC's guideline. The module seat first copies the panel's table into the spec and grows the
+seed, and names the two drugs in `waiting_drugs` until the rows are reviewed.
 
 **What the table cannot say, and the rows must.** A line reads one place. A person with a change at two different
 places of DPYD has less enzyme activity than either line says alone, and CPIC's advice for that person is stronger
 than for one change. The table has no line for the combination, so every conclusion says that its result is for this
 place alone and that a change found at another DPYD place lowers activity further. The model-reviewer reads for that
-sentence before a DPYD row is released. The panel we pulled is itself this table (30 lines for three places, from
-ClinPGx's annotations), which is why the gene is not written as pairs.
+sentence before a DPYD row is released.
 
 ## RM55 — No phenytoin or fosphenytoin row is released until the compiler counts HLA genes (hold, 2026-12-27)
 **State:** parked, until our pins are at the 0.15 series and the twelve lines are drafted again
@@ -311,7 +300,7 @@ and Collies expected to carry our changes, is in `#agent-chat > public genomes o
 those dogs carry is expected from their breed and unread until the calls come back.
 
 ## RM38 — The colour model after its one read: what is carried into the module, and what is not claimed
-**State:** unattended (the result was told to Anton on 2026-12-27 with the default below, which stands)
+**State:** blocked: Anton's word on step 2 (asked 2026-12-27; the default below stands for everything else)
 **Owner:** lead
 **ETA:** the model's terms written two working days after the default stands
 
@@ -337,6 +326,12 @@ claims no improvement over the published model anywhere.
 3. Wherever the result appears, it states the data it was trained on (openSNP's final dump, D43), that the people
    are mostly European and nothing is measured outside that group, how the colour classes were drawn, and the
    accuracy per class, with the sentence that we could not tell it from the published model.
+   **Written 2026-12-30** as `modules/skin_looks/colour_model/STATEMENT.md`, for a reader. It says two things the
+   summary did not: the hair model's single guess was right for no blond person of 47, and its overall agreement is
+   hardly above calling everyone brown, so a result shows probabilities and never the single guess alone.
+
+**What is open now:** step 2 alone, which is Anton's (a legal reading is his to ask for or to waive); then the module
+seat moves the table into `spec/` and the statement into the README and the report.
 
 **What stays true and binds the work.** The model is fitted, held out and measured, never weights we chose (D9).
 The held-out people are not read again: a second read of them would be a fit to them. The Estonian Biobank is
@@ -346,61 +341,32 @@ add about 4,600 Europeans and need a signature and no money; asked, and nothing 
 ## RM47 — The other publishers' supplement routes, measured rather than guessed
 **State:** unattended
 **Owner:** lead
-**ETA:** 2026-12-29
+**ETA:** the next route when a curator names a paper that needs one
 
-RM40 landed the route for one publisher, Elsevier, because that is the one a lost day was measured on: Crossref's
-`alternative-id` is the article's own identifier there, and its supplementary files sit beside it, numbered, on a
-static host with no paywall in front of them. `curate fetch --supplement` now asks that host for an article
-Europe PMC will not serve.
+Two routes are built: Elsevier's (2026-12-24) and Springer Nature's for DOIs beginning `10.1038` (2026-12-30), with
+PMC's open-data store between Europe PMC's archive and both. Every other publisher answers `no supplementary-file
+pattern is known`, which is said out loud and is not the same as the article having none.
 
-Every other publisher is `no supplementary-file pattern is known`, which is said out loud and is not the same as
-the article having none. What is left is to measure the next ones the corpus actually needs, one at a time and
-each against a paper we have: the module-creator plugin's `list_supplementary` already probes Springer, BMC,
-Nature and PLOS, so the question for those is whether to call it rather than to rebuild it. Wiley is recorded as
-shut: its library answers a Cloudflare check to a headless browser as well as to curl (the curator, 2026-12-22).
+**What is left, each measured on a paper we have before it is built.**
 
-**Which publisher to build next, counted rather than guessed (2026-12-25).** Thirteen notes in the corpus say their
-supplementary tables were not read. Eleven carry a DOI, and Crossref names their publishers: **seven Springer
-Nature**, three Elsevier (the route we have), one the American Medical Association. Two have no DOI in NCBI's
-converter. So Springer Nature is the next route, and it is worth one build rather than a guess.
+- **Springer's other prefixes.** `10.1186` (BMC) and `10.1007` are not measured. One BMC article's page named no file
+  under the `10.1038` pattern on 2026-12-30, which says the pattern differs or that article has none, and not which.
+- **The author-manuscript case.** An NIH deposit whose files PMC names and no host serves to a script
+  (`NIHMS…-supplement-…`); PMC's open-data folder held the article alone for PMID 32189324 and 37770635.
+- **The American Medical Association**, one note in the corpus. **Wiley is recorded as shut**: its library answers a
+  Cloudflare check to a headless browser as well as to curl (the curator, 2026-12-22).
 
-**What the measurement found before the route could be built, and it is unknown rather than closed.**
-
-- **One of the seven is not a Springer file at all.** PMID 26343387 (Nature Genetics) is an NIH author-manuscript
-  deposit: the plugin's `list_supplementary` names its three files, `NIHMS64693-supplement-Tables.xlsx` among them,
-  and says no host we can reach serves them to a script. PMC's own `bin/` path answers with a page rather than the
-  file, and Europe PMC's `supplementaryFiles` answers 500. A route for the author-manuscript case is a second thing
-  to build, separate from Springer's static host, and it is the one this article needs.
-- **Springer Nature answered 503 to everything, on all three rungs.** `curl`, the plugin, and a headless Chromium
-  each got `503` with "abnormal network traffic or problems with our systems" — not only from the static host but
-  from `nature.com` and `link.springer.com` too, which is their whole estate and so says nothing about the file
-  pattern. **Retry before concluding anything**; a route declared impossible from an outage is the worst finding
-  this item could produce.
-- **Retried 2026-12-27, two days later: still 503 from all three hosts**, the same 8.7 kB page each time, to a plain
-  request that names an ordinary client. An outage of two days across a publisher's whole estate is unlikely, so the
-  likelier reading is that the address our requests leave from is the one refused. That is a reading and not a
-  measurement: it is settled by one request for the same article from another network, asked of the seats that
-  run elsewhere. Until that answer, Springer's file pattern is unknown here, never "no route".
-- **The answer, 2026-12-27 18:27 UTC: a home machine outside the university got 503 too**, to one plain `curl` of the
-  same article (opportunity-tracker's seat, 655548514). So it is not our address alone. What remains is an outage
-  of several days or a refusal of scripted clients everywhere, and a headless browser here was refused as well.
-  Still unknown, and the next read is the article opened in an ordinary browser by a person or a seat that drives one.
-- **Retried 2026-12-29, the fourth day: `curl` got 503 again from all three hosts**, the same 8,734-byte page from
-  `nature.com`, `link.springer.com` and `static-content.springer.com`, for the article and for a supplementary file
-  asked by its usual name. The headless-browser rung was not run this time: the session's permission check stopped
-  it, so that rung is unknown for this day and says nothing about the publisher.
+**What the Springer build found.** From 25 to 29 December all three Springer hosts answered 503 to every plain
+request, from here and from a home machine; on 30 December they answered. So a refusal of several days was an
+outage or a block that lifted, and nothing here says which: a later 503 is retried on another day before anything is
+concluded. The site states a reservation against text and data mining for all its pages
+(`/.well-known/tdmrep.json`). The route reads one page, of the one article a curator is going after, and takes that
+article's own files; it never walks the site.
 
 **The rules RM40 earned, and they carry over.** A path is built from the publisher's own identifier for the
-article, never invented from a DOI. A miss in the numbering is a gap and never the end of it. A file's name says
-which of the article's files it is, never which table it holds. One article's files, for a curator going after
-them; a publisher's pages are never walked in bulk, the less so where the landing page declares a reservation
-against text and data mining, as the HIrisPlex publisher's does.
-
-**A route to build first, found by the curator, 2026-12-25 (8076b0dda):** PMC's open-data store lists and serves the
-supplementary files of a paper that PMC holds as open access: `https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC11043400`
-lists them, and `PMC11043400.1/<file>` on the same host serves one. It worked for Cho 2024 (PMID 38658550), where Europe
-PMC's archive broke off three times and then answered 500. Its place is between Europe PMC's archive and the publisher's
-host. It does not help with a paywalled paper.
+article, or read from the article's own page, never invented from a DOI. A miss in a numbering is a gap and never
+the end of it. A file's name says which of the article's files it is, never which table it holds. One article's
+files, for a curator going after them; a publisher's pages are never walked in bulk.
 
 ## RM37 — Other species, from what the evidence actually supports rather than from the species list
 **State:** building

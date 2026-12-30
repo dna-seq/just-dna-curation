@@ -1,0 +1,97 @@
+gene: ADAMTSL2
+group: stiff_skin_lead
+trait: stiff_skin
+verdict: added
+verdict_reason: >-
+  Musladin-Lueke syndrome, stiff skin and joints in Beagles, ADAMTSL2 arginine 221 to cysteine. Tier F: the changed
+  protein sticks together in abnormal pairs and less of it leaves the cell (pmid-20862248#q4), all 30 sick dogs had the
+  change, and dogs with one copy had no signs (pmid-20862248#q1, #q2). Four later Beagles were told by the same change
+  (pmid-28158899#q1, pmid-42324135#q1, pmid-35850448#q3). The place is the survey's (pmid-36848397#q56) and the
+  codon's: on XM_014116955.2, forward strand, codon 221 is CGC with its first letter at 9:49931561.
+tier:
+  value: F
+  cites:
+  - pmid-20862248#q1
+  - pmid-20862248#q4
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-20862248#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q56
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Stiff skin and joints: no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene ADAMTSL2, the ordinary pair, and none of the change found
+    in Beagles with stiff skin and joints. Stiff joints have many other causes, so they still need a vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Stiff skin and joints: one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene ADAMTSL2. In the study, Beagles with one copy had no signs,
+    so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can have
+    sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Stiff skin and joints: two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene ADAMTSL2. In Beagles, this pair goes with thick, tight
+    skin and stiff joints, known as Musladin-Lueke syndrome. All 30 sick dogs in the study had this change. The puppies
+    grow poorly and walk on tiptoe, and they have a broad skull. It usually stops getting worse by one year of age, and
+    arthritis often follows. One dog was followed for two years and lived well, and boots made to measure helped
+    another. Changes in the heart were seen in some dogs. In a survey of about a million dogs, 6 carried two copies.
+    Ask your vet to check the joints and to listen to the heart.
+studies:
+- note: pmid-20862248
+  quote: q1
+  role: anchor
+  trait: stiff_skin
+  population: >-
+    Beagles, 30 of them with the syndrome
+  study_design: case-control
+  statistical_test: >-
+    Finding the stretch of DNA, reading the genes in it and making the changed protein in cells
+  curator: claude-opus-5-6
+- note: pmid-28158899
+  quote: q1
+  role: other
+  trait: stiff_skin
+  population: >-
+    Two Beagles with the syndrome
+  study_design: case report
+  statistical_test: >-
+    Examining the dogs and reading the change
+  curator: claude-opus-5-6
+- note: pmid-35850448
+  quote: q1
+  role: other
+  trait: stiff_skin
+  population: >-
+    One Beagle with the syndrome, followed for two years
+  study_design: case report
+  statistical_test: >-
+    Examining the dog and testing for the change
+  curator: claude-opus-5-6
+- note: pmid-42324135
+  quote: q1
+  role: other
+  trait: stiff_skin
+  population: >-
+    One Beagle with the syndrome in Japan
+  study_design: case report
+  statistical_test: >-
+    Examining the dog and reading the change
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q56
+  role: other
+  trait: stiff_skin
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

@@ -22,56 +22,65 @@ effect:
   effect_size: 7.15
   effect_measure: OR
   effect_unit: >-
-    odds ratio of Fuchs endothelial corneal dystrophy for the effect allele
-  effect_model: unknown
+    odds ratio of Fuchs endothelial corneal dystrophy per copy of the effect allele; additive logistic regression
+  effect_model: per_allele
   direction: higher
   weight_scale: none
   cites:
   - pmid-38582945#q24
   - pmid-38582945#q3
+  - pmid-38582945#q37
+  - pmid-38582945#q38
+  - pmid-28358029#q1
 genotypes:
 - genotype: A/A
   state: risk
-  phenotype: 'Higher Fuchs odds: 2 A (×7.15)'
+  phenotype: 'Higher Fuchs odds: 2 A (×7.15/copy)'
+  actionability: actionable
+  conclusion_concise: >-
+    Mention this result at your next eye check, so that the specialist looks at the cornea.
   conclusion: >-
-    At this spot near the TCF4 gene you carry two copies of the A version. Fuchs dystrophy slowly clouds the
-    cornea, the clear front of the eye, mostly after middle age. In a study of 3,655 people with it and 254,909
-    without, the A version went with 7.15 times the odds of the disease against the T version; above 1 means
-    higher odds, below 1 lower. It was found separately in people of European, African and Hispanic ancestry. The
-    A version is the less common one, on about 5 % of chromosomes. This spot is a marker for a repeated stretch of
-    DNA in the TCF4 gene that is thought to drive the disease; this result does not read the repeat itself, so
-    some carriers have a normal-length repeat and some people without the marker have a long one. It gives no
-    separate figure for two copies. Since you carry it, mention this result at your next eye check. If you are
-    ever found to have Fuchs dystrophy and plan cataract surgery, the surgeon checks the inner layer of the cornea
-    first. This is not a diagnosis: an eye specialist finds the disease by examining the cornea.
+    At this spot near the TCF4 gene you carry two copies of the A version. Fuchs dystrophy slowly clouds the cornea,
+    the clear front of the eye, mostly after middle age. In a study of 3,655 people with it and 254,909 without, each
+    copy of the A version went with 7.15 times the odds of the disease against the T version; above 1 means higher
+    odds, below 1 lower. It was found separately in people of European, African and Hispanic ancestry. The A version
+    is the less common one, on about 5 % of chromosomes. This spot is a marker for a repeated stretch of DNA in the
+    TCF4 gene that is thought to drive the disease; this result does not read the repeat itself, so some carriers have
+    a normal-length repeat and some people without the marker have a long one. The study worked out one figure for
+    each copy and did not test two copies apart. Since you carry it, mention this result at your next eye check. If
+    you are ever found to have Fuchs dystrophy and plan cataract surgery, the surgeon checks the inner layer of the
+    cornea first. This is not a diagnosis: an eye specialist finds the disease by examining the cornea.
 - genotype: A/T
   state: risk
-  phenotype: 'Higher Fuchs odds: 1 A (×7.15)'
+  phenotype: 'Higher Fuchs odds: 1 A (×7.15/copy)'
+  actionability: actionable
+  conclusion_concise: >-
+    Mention this result at your next eye check, so that the specialist looks at the cornea.
   conclusion: >-
     At this spot near the TCF4 gene you carry one copy of the A version and one of the T version. Fuchs dystrophy
-    slowly clouds the cornea, the clear front of the eye, mostly after middle age. In a study of 3,655 people with
-    it and 254,909 without, the A version went with 7.15 times the odds of the disease against the T version;
-    above 1 means higher odds, below 1 lower. It was found separately in people of European, African and Hispanic
-    ancestry. The A version is the less common one, on about 5 % of chromosomes. This spot is a marker for a
+    slowly clouds the cornea, the clear front of the eye, mostly after middle age. In a study of 3,655 people with it
+    and 254,909 without, each copy of the A version went with 7.15 times the odds of the disease against the T
+    version; above 1 means higher odds, below 1 lower. It was found separately in people of European, African and
+    Hispanic ancestry. The A version is the less common one, on about 5 % of chromosomes. This spot is a marker for a
     repeated stretch of DNA in the TCF4 gene that is thought to drive the disease; this result does not read the
-    repeat itself, so some carriers have a normal-length repeat and some people without the marker have a long
-    one. It gives no separate figure for two copies. Since you carry it, mention this result at your next eye
-    check. If you are ever found to have Fuchs dystrophy and plan cataract surgery, the surgeon checks the inner
-    layer of the cornea first. This is not a diagnosis: an eye specialist finds the disease by examining the
-    cornea.
+    repeat itself, so some carriers have a normal-length repeat and some people without the marker have a long one.
+    The study worked out one figure for each copy and did not test two copies apart. Since you carry it, mention this
+    result at your next eye check. If you are ever found to have Fuchs dystrophy and plan cataract surgery, the
+    surgeon checks the inner layer of the cornea first. This is not a diagnosis: an eye specialist finds the disease
+    by examining the cornea.
 - genotype: T/T
   state: neutral
   phenotype: 'Fuchs dystrophy odds: 0 A copies'
   conclusion: >-
-    At this spot near the TCF4 gene you carry two copies of the T version. Fuchs dystrophy slowly clouds the
-    cornea, the clear front of the eye, mostly after middle age. In a study of 3,655 people with it and
-    254,909 without, the A version went with 7.15 times the odds of the disease against the T version; above 1
-    means higher odds, below 1 lower. It was found separately in people of European, African and Hispanic
-    ancestry. The A version is the less common one, on about 5 % of chromosomes. This spot is a marker for a
-    repeated stretch of DNA in the TCF4 gene that is thought to drive the disease; this result does not read
-    the repeat itself, so some carriers have a normal-length repeat and some people without the marker have a
-    long one. It gives no separate figure for two copies. This is not a diagnosis: an eye specialist finds the
-    disease by examining the cornea.
+    At this spot near the TCF4 gene you carry two copies of the T version. Fuchs dystrophy slowly clouds the cornea,
+    the clear front of the eye, mostly after middle age. In a study of 3,655 people with it and 254,909 without, each
+    copy of the A version went with 7.15 times the odds of the disease against the T version; above 1 means higher
+    odds, below 1 lower. It was found separately in people of European, African and Hispanic ancestry. The A version
+    is the less common one, on about 5 % of chromosomes. This spot is a marker for a repeated stretch of DNA in the
+    TCF4 gene that is thought to drive the disease; this result does not read the repeat itself, so some carriers have
+    a normal-length repeat and some people without the marker have a long one. The study worked out one figure for
+    each copy and did not test two copies apart. This is not a diagnosis: an eye specialist finds the disease by
+    examining the cornea.
 studies:
 - note: pmid-38582945
   quote: q24
@@ -88,7 +97,7 @@ studies:
   effect_size: 7.15
   effect_measure: OR
   effect_unit: >-
-    odds ratio of Fuchs endothelial corneal dystrophy for the effect allele
+    odds ratio of Fuchs endothelial corneal dystrophy per copy of the effect allele; additive logistic regression
   ci: 6.60-7.74
   study_design: gwas_meta_analysis
   analysis_note: "mixed-model logistic regression (SAIGE) per cohort, fixed-effect inverse-variance meta-analysis; Table 2"

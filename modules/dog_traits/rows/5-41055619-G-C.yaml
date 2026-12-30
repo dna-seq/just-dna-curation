@@ -1,0 +1,70 @@
+gene: FAM83G
+group: cracked_pads_lead
+trait: cracked_pads
+verdict: added
+verdict_reason: >-
+  FAM83G arginine 52 to proline behind hereditary footpad hyperkeratosis. Tier S: all 36 sick Kromfohrlaenders and
+  Irish Terriers had two copies and none of 201 well dogs of these breeds did (the counts at pmid-24832243#q1); a
+  second group found the same in nine sick and 16 well Kromfohrlaenders (pmid-26747202#q2), and all three mixed dogs
+  the survey followed up had hard pads (the reading at pmid-36848397#q62). The change to the protein is predicted. The
+  paper prints the place, and it is the survey's (pmid-36848397#q68).
+tier:
+  value: S
+  cites:
+  - pmid-24832243#q1
+  - pmid-26747202#q2
+flags:
+genotypes:
+- genotype: C/C
+  state: risk
+  phenotype: 'Thick, cracked paw pads: two copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene FAM83G. In Kromfohrlaenders and Irish Terriers, this pair
+    goes with paw pads that grow thick and hard from about five months of age and then crack. All 36 sick dogs in the
+    study had it, and none of 201 well dogs of these breeds did. Three dogs of mixed breed with this pair had hard,
+    rough pads too. Cracks can become infected and make a dog lame. In a survey of about a million dogs, 4 carried two
+    copies. Look at the pads often, and ask your vet how to keep them trimmed and soft.
+- genotype: C/G
+  state: neutral
+  phenotype: 'Thick, cracked paw pads: one copy'
+  conclusion: >-
+    Your dog carries one copy of the C version in the gene FAM83G. In the study, 32 dogs with one copy had healthy
+    pads, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can
+    have sick puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Thick, cracked paw pads: no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene FAM83G, the ordinary pair, and none of the change found in
+    Kromfohrlaenders and Irish Terriers. Pads can be hard or cracked for other reasons, so sore feet still need a vet.
+studies:
+- note: pmid-24832243
+  quote: q1
+  role: anchor
+  trait: cracked_pads
+  population: >-
+    43 Kromfohrlaenders, 194 Irish Terriers and 288 dogs of other breeds
+  study_design: case-control
+  statistical_test: >-
+    Finding the stretch of DNA the sick dogs share, reading one whole genome and counting copies of the change
+  curator: claude-opus-5-6
+- note: pmid-26747202
+  quote: q2
+  role: replication
+  trait: cracked_pads
+  population: >-
+    Kromfohrlaenders in Sweden: nine sick and 16 healthy
+  study_design: family study
+  statistical_test: >-
+    Reading the whole genomes of a dog and its parents, then testing more dogs
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q68
+  role: other
+  trait: cracked_pads
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

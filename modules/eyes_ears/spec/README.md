@@ -1,4 +1,4 @@
-# Eyes and ears (version 0.3.11)
+# Eyes and ears (version 0.3.14)
 
 This module reads places in your DNA linked to three eye conditions, to the thickness of the cornea (the clear front of the
 eye) and how it springs back under a puff of air, and to two ear and balance conditions: otosclerosis and vertigo.
@@ -12,7 +12,7 @@ check finds glaucoma early whatever your DNA says.
 |---|---|---|---|
 | Open-angle glaucoma | 121 | S 1, A 113, B 7 | Gharahkhani 2021 (PMID 33627673) |
 | Corneal thickness | 86 | A 36, B 50 | Choquet 2020 (PMID 32528159) |
-| Keratoconus | 34 | A 6, B 28 | Hardcastle 2021 (PMID 33649486) |
+| Keratoconus | 35 | A 6, B 29 | Hardcastle 2021 (PMID 33649486) |
 | Fuchs corneal dystrophy | 12 | S 1, A 6, B 5 | Gorman 2024 (PMID 38582945) |
 | Open-angle glaucoma in studies across several continents | 2 | B 2 | Lo Faro 2024 (PMID 38382466) |
 | Otosclerosis | 27 | B 27 | Ramo 2023 (PMID 36653343) |
@@ -73,8 +73,8 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 
 ## The large effects
 
-- **MYOC rs74315329, glaucoma:** 5.47 times the odds with the rare version.
-- **TCF4 rs11659764, Fuchs dystrophy:** 7.15 times the odds with the less common version. This spot is a marker. It does not show the length of the
+- **MYOC rs74315329, glaucoma:** 5.47 times the odds per copy of the rare version. What two copies do is not known.
+- **TCF4 rs11659764, Fuchs dystrophy:** 7.15 times the odds per copy of the less common version. This spot is a marker. It does not show the length of the
   DNA repeat thought to cause the disease.
 
 Three more spots at least double the odds, and each rests on one study, so they are less certain:
@@ -129,6 +129,23 @@ section holds rows of more than one trait, its row names each.
 | Keratoconus | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for keratoconus |
 | Fuchs corneal dystrophy | 30 to 39 % (322 families picked for having it: 30 % for severe disease, 37 to 39 % for how far it has gone) | about 43 % (very uncertain: the true share could be far lower or higher; partly one gene, TCF4) | Moderate, and uncertain: the figure for common spots is higher than the one from families, and it could be far off |
 | Open-angle glaucoma in studies across several continents | 17 to 81 % (family studies, range across the studies in a systematic review; no pooled figure in its abstract) | not yet found | Uncertain: studies disagree |
+
+## What changed in 0.3.14
+
+- **One keratoconus spot is new: rs76747345.** Each copy of its G version, found on about 1.5 % of European chromosomes, went with 1.72 times the odds. Separate groups
+  of people did not clearly show it, so it is less certain. The study's main table prints the wrong chromosome band beside this spot; its text and its other
+  tables place it on chromosome 21. The module now has 643 spots.
+- **Two results now have their next step marked.** The report can list each with the step beside it. For people with the version that raises the odds of Fuchs corneal
+  dystrophy at rs11659764: mention it at the next eye check, so that the specialist looks at the cornea. For people with the rare version at rs74315329 in the MYOC
+  gene: book an eye examination with pressure and optic nerve checks, and show the eye doctor the result.
+- **The glaucoma result at rs74315329 (MYOC) now says why an eye examination is worth booking early.** Of 177 people in UK Biobank with one copy whose eye photographs
+  could be assessed, about one in four showed signs of probable or definite glaucoma, and about seven in ten of those had never been diagnosed (PMID 33713785). It also
+  says that close relatives may carry the change.
+- **Two copies no longer get a figure that no study counted.** At rs74315329 the headline for two copies now says that the risk is uncertain. The headlines of twelve
+  Fuchs dystrophy spots now say that their figure is for each copy.
+- No other spot, figure or direction of a result changed since 0.3.11.
+
+Version 0.3.13 was only on the test registry. The public version 0.3.12 is 0.3.11, rebuilt by the registry with the same content.
 
 ## What changed in 0.3.11
 
@@ -231,7 +248,8 @@ in a single group with nothing confirming it, which is too little to tell a read
 ## Limits
 
 - Four glaucoma spots on the X chromosome are left out until the report can show a man's single copy.
-- For Fuchs dystrophy and for MYOC the studies do not say how two copies differ from one, so no figure is given per copy.
+- For Fuchs dystrophy and for MYOC the figures are per copy, and the studies give no separate figure for people with two copies. For most of the Fuchs spots, that one of the
+  two pooled studies counted copies is read from its method, not from a sentence about each spot.
 - Twenty-four spots have a letter pair that reads the same on both DNA strands, and are marked so.
 
 Made with AI help; no human has reviewed the rows.

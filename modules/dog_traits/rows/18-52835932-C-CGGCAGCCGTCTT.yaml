@@ -1,0 +1,88 @@
+gene: FERMT3
+group: infections_bleeding_lead
+trait: infections_bleeding
+verdict: added
+verdict_reason: >-
+  Twelve added letters in FERMT3 (kindlin-3), leucocyte adhesion deficiency III, first found in a German Shepherd that
+  bled and had infections from six months of age (pmid-20126836#q1, #q5). Tier A: he and the three dogs with two copies
+  that the survey followed up were all ill (pmid-36848397#q60), and so was a German Shepherd cross positive in the DNA
+  test (pmid-24954630#q1). Nobody counts well dogs, the changed protein was not tested (pmid-20126836#q3), and the
+  first paper does not say how many copies its dog had. The place is the survey's (pmid-36848397#q59) and the codon's:
+  on XM_003639655.3, reverse strand, four amino acids, RRLP, are added after leucine 449, as the first paper says. The
+  row is the leftmost spelling.
+tier:
+  value: A
+  cites:
+  - pmid-20126836#q1
+  - pmid-36848397#q59
+  - pmid-36848397#q60
+flags:
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q59
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Infections and bleeding: no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene FERMT3, and none of the twelve added letters that go with
+    infections and bleeding. Infections that keep coming back have other causes, so they still need a vet.
+- genotype: C/CGGCAGCCGTCTT
+  state: neutral
+  phenotype: 'Infections and bleeding: one copy'
+  conclusion: >-
+    Your dog carries one copy of twelve added letters in the gene FERMT3. The sick dogs with a known result had two
+    copies, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can
+    have sick puppies.
+- genotype: CGGCAGCCGTCTT/CGGCAGCCGTCTT
+  state: risk
+  phenotype: 'Infections and bleeding: two copies'
+  conclusion: >-
+    Your dog carries two copies of twelve added letters in the gene FERMT3. The white blood cells then cannot reach an
+    infection, and the cells that plug a wound fail too. The three dogs with this pair that a survey looked at were all
+    ill. The signs were sick gums and lost teeth, bleeding, lameness and far too many white cells in the blood. The
+    first dog described, a German Shepherd, was ill from six months of age and lived for six years. No study counts
+    well dogs with this pair. In a survey of about a million dogs, 5 carried two copies. Tell your vet about this
+    result now. Fever, a wound that does not heal or any bleeding needs a vet quickly, and an operation needs
+    preparation for bleeding.
+studies:
+- note: pmid-20126836
+  quote: q1
+  role: anchor
+  trait: infections_bleeding
+  population: >-
+    One sick German Shepherd and several well ones
+  study_design: case report
+  statistical_test: >-
+    Testing the blood over five years and reading four genes
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q60
+  role: replication
+  trait: infections_bleeding
+  population: >-
+    Three dogs of mixed breed with two copies
+  study_design: case series
+  statistical_test: >-
+    Reading the dogs' veterinary records
+  curator: claude-opus-5-6
+- note: pmid-24954630
+  quote: q1
+  role: replication
+  trait: infections_bleeding
+  population: >-
+    One dog, German Shepherd crossed with Rottweiler
+  study_design: case report
+  statistical_test: >-
+    Examining one dog and testing its DNA
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q59
+  role: other
+  trait: infections_bleeding
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

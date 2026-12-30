@@ -73,10 +73,10 @@ genotypes:
     and cannot tell you whether you will develop osteoarthritis in any joint: age, weight, injury and the work a
     joint has done matter more than any one spot, and hundreds of spots like this one each add a little.
 flags:
-- token: 'locus_overlap: muscle_weakness'
+- token: 'locus_overlap:muscle_weakness'
   cites:
   - pmid-33510174#q13
-- token: 'locus_overlap: chronic_back_pain'
+- token: 'locus_overlap:chronic_back_pain'
   cites:
   - pmid-39934103#q49
 studies:

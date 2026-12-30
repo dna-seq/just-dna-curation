@@ -1,5 +1,166 @@
+## 2026-12-30
+
+- **drug_response: DPYD's six rows are written** (curated, waiting for review): three places of the gene, each for fluorouracil and for capecitabine, the first rows keyed on one place of a gene and a medicine.
+  The advice is CPIC's by activity score. Its database, read today, advises half the starting dose for one copy of c.2846A>T, where the 2017 paper printed 25% to 50%; the rows follow the database and say both. Two new notes.
+- **dog_traits 0.1.5 is in production** (just-dna-seq), 79 places, cleared by the model-reviewer on its report on ten public dogs, with the digest of the test registry.
+- **dog_traits 0.1.6 is on the test registry:** five more places, 84 in all, two new sections. 15 new variant lines and 15 study lines; no earlier line changed. In English Mastiffs one copy of the
+  RHO change counts as a risk. The README and the description now say that the changes "have been linked to illness in dogs".
+- **The export writes no `pharm_variants.csv` when every medicine of it waits**, and removes one an earlier export left: the compiler
+  refuses the table present with no line (found by the module seat on the first trial export).
+- **drug_response's seed holds DPYD's table** (`pharm_variants.csv`, 30 lines, equal to the pulled panel), and fluorouracil and capecitabine stand in `waiting_drugs` until their rows are
+  reviewed. A trial export leaves all 30 lines out and writes the other three tables as in 0.3.4. It also writes a `pharm_variants.csv` with a header and no line, which the compiler refuses.
+- **`curate fetch --supplement` reaches Springer Nature's files for a Nature-family article** (DOIs beginning 10.1038). Their hosts
+  answered a plain request again today, after refusing every one since 25 December. The file names carry a journal number, a year and a
+  numbering that starts anywhere, so they are read off the article's own page, and only links under that article's DOI are taken. Run on
+  Nikpay 2015 (PMID 26343387) it brought five files, four workbooks and a PDF. Other Springer prefixes are not measured.
+- **The eye and hair colour model has the text a reader is given with it** (`modules/skin_looks/colour_model/STATEMENT.md`): the people
+  it was fitted and tested on, how the colours were sorted, how often it agrees with each colour, what could not be checked and what is
+  not claimed. Counted per colour, the hair model's single guess was right for no blond person of 47, so a result shows probabilities.
+- **Dog traits: five more places, 84 in all, with two new sections** (curated, not yet built). New sections: bent bones and weak legs of puppies (GUSB) and sleep attacks (HCRTR2, the Labrador's change). New in older
+  sections: a fourth change behind the failing brain (CLN8), a second behind thyroid failure from birth (TPO), and a loss of sight in Mastiffs that one copy brings (RHO). Ten new notes; three genes are read as abstracts only.
+- **dog_traits 0.1.5 is on the test registry:** nine more places, 79 in all, in six new sections and three older ones. 27 new variant lines and 22 study lines; no earlier line changed.
+  Two old coat places have a position the alleles check cannot read on the newest assembly, as before.
+- **sleep_rhythm_quirks 1.0.21 is in production** (just-dna-seq), cleared by the model-reviewer on its family page, with the digest of the test registry.
+- **sleep_rhythm_quirks 1.0.21 is on the test registry**, in place of 1.0.20, which is held. The study lines of rs55946513, rs6664467 and rs9845387 now state that their figure is per copy;
+  nothing else changed. In the compiled table all 424 entries that say "per copy" carry their unit.
+- **`curate` knows the table for a medicine read at one place of a gene** (`pharm_variants.csv`), which DPYD needs for
+  fluorouracil and capecitabine. A new kind of row, named by gene, rs number and drug, holds one entry per genotype and
+  kind of effect; `check rows` reads its spelling, its drug and its file name, `check alleles` holds its genotypes
+  against the record of the place, `seed` takes the table from the spec, and `export` writes it with every line parsed
+  by the installed format. A row replaces every seed line of its place and drug. No DPYD row exists yet: the tests
+  build one from the DPYD panel's own lines. The words "for this place alone" stay the reviewer's to read for.
+
 ## 2026-12-29
 
+- **Dog traits, three texts after the model-reviewer's reading:** the Weimaraner tremor "usually" fades by four months, in its section title too, and the text no longer says that its time is over; none of the other Spanish
+  Water Dogs tested had two copies of the TECPR2 change; carriers of the Newfoundland stone change showed no signs in the study.
+- **Dog traits: nine more places, 79 in all, with six new sections** (curated, not yet built). New sections: xanthine stones (MOCOS), sore paws and poor growth of Bull Terrier puppies (MKLN1), the tremor of Weimaraner puppies
+  (FNIP2), failing nerve fibres in Spanish Water Dogs (TECPR2), movement attacks in Wheaten Terriers (PIGN), possible deafness with a tilted head in the Doberman (PTPRQ).
+  BBS2 joins late loss of sight, RAB24 the unsteady walk, and the Newfoundland change in SLC3A1 the cystine stones. L2HGDH (Staffordshire Bull Terriers) was written and taken out on the model-reviewer's reading: the harm belongs to two neighbouring letters together or to the second alone, and the row read the first. Fourteen new notes; two of the papers came as the publisher's PDF through the headless browser.
+- **Left-handedness: 108 texts say the figure once** (the model-reviewer's edit), and the mark for a shared spot is written `locus_overlap:trait` in every module: 21 rows had a stray space. No figure changed.
+- **`curate export` refuses a headline that gives a figure per copy when no study line of that place says so.** Three insomnia
+  places reached the test registry that way in Sleep 1.0.20: their rows count the other allele than the study, so the row's unit
+  was not carried to the study line, and nothing said so. Read on the committed tables, the rule named those three places in
+  twenty modules and no other. The fix is the curator's: the unit on the study's own line, or the paper's in `study_units`.
+- **thrombophilia 3.0.16 and metabolism_kidneys 0.1.6 are in production** (just-dna-seq), each cleared by the model-reviewer on its family page, with the digests of the test registry.
+- **Sleep: three insomnia places state "per copy" on their study line** (rs55946513, rs6664467, rs9845387). Our rows count the less common version and the study counted the other one, so the export did not carry
+  the unit across. The study's figures and ours stay as they were; a trial export differs from the held 1.0.20 in these three cells only.
+- **thrombophilia 3.0.16, sleep_rhythm_quirks 1.0.20 and metabolism_kidneys 0.1.6 are on the test registry.** A headline no longer gives one copy and two copies the same figure without
+  a unit. Blood clots (140 spots), kidney stones (55) and restless legs (24) give it to the version; insomnia (56) and handedness (40) say "per copy", as their studies state. Compared with
+  the committed tables, no spot, number or direction changed. Two rare variants each in Thrombophilia and Metabolism have no record the alleles check could read.
+- **Clots, kidney stones and restless legs: 437 results give their figure to the version** ("Blood clots: G version ×1.11 odds"), no longer the same figure to one and to two copies. The articles, and the
+  supplements we could read, do not settle what the figure counts; each note says what was read and what is still unknown. Two places near LPA in Fats and heart are among them.
+  **Left-handedness says "per copy"** (40 places): the article states an additive model, and our texts had wrongly said that it does not. Restless legs at rs113851554 gains the same word. No number and no direction changed.
+- **Cancer risk: the 40 prostate places carry `males_only`**, so that the report can show them for men and tell women that they can pass them on. They wait for the module's next version.
+- **A result that matters in one sex is marked `males_only` or `females_only` from now on** (D51), so that the report can
+  show it red for that sex only. Dog traits has the marks; Cancer risk's 40 prostate places get theirs in its next version.
+- **dog_traits 0.1.4 is in production** (just-dna-seq) with 70 places, digest c53738897230 as on the test registry. The model-reviewer cleared it on 13 real dogs; the warning for one
+  copy at GJA9 was seen on invented dogs only.
+- **eyes_ears 0.3.14, gut_liver_teeth 0.3.17 and skin_looks 0.4.14 are in production** (just-dna-seq), each cleared by the model-reviewer on its family page, with the digests of the
+  test registry (876569531cf8, 46e9a11240da, 41bdf26c6b22).
+- **dog_traits 0.1.4 is on the test registry** with 15 more places, 70 in all, and seven new sections. The export's comparison with 0.1.3 shows 45 new variant lines, 42 new study lines
+  and no change to an old one. The two old coat places still cannot be read by the alleles check. It waits for its run on real dogs.
+- **dog_traits 0.1.3 is in production** (just-dna-seq), the first public module of another species: 55 places in 50 genes. The model-reviewer cleared its report on eight real dogs.
+  No public dog has a reading at F8 or SLC3A1, so those results were seen on invented dogs only.
+- **coronary 2.4.19 is in production** (just-dna-seq), cleared by the model-reviewer on the family page, with the digest of the test registry (6ed7516b45ea).
+- **skin_looks 0.4.14 is on the test registry**: 23 acne headlines give their figure to the version, six other results say "per copy", and the MITF melanoma result says when a family
+  history is worth raising with a doctor. Compared line by line with 0.4.12, only these 30 results differ, and no figure or direction changed.
+- **gut_liver_teeth 0.3.17 is on the test registry**: 209 results for diverticular disease, inguinal hernia and irritable bowel say that their figure is for each copy.
+  Compared line by line with 0.3.16, only their headlines, texts and units differ, and no number changed.
+- **Dog traits, two texts after the reviewer's reading:** puppy seizures (LGI2) are said to usually stop by four months, and a few dogs with two copies may never have them. The thyroid text (SLC5A5) states its
+  whole evidence: one sick dog and eight healthy relatives.
+- **Gut and Skin: 215 results say that their figure is per copy.** Diverticular disease, inguinal hernia, irritable bowel and hand eczema had a figure in the headline and a text that said the
+- **eyes_ears 0.3.14 is on the test registry** and takes the place of 0.3.13, which never goes to production. Compared line by line, exactly the thirteen corrected results differ.
+  At rs74315329 (MYOC) two copies no longer show a figure, and the next step is marked. The README no longer says that these results have no figure per copy.
+- **gut_liver_teeth 0.3.16 is in production** (just-dna-seq), cleared by the model-reviewer on the family page, with the digest of the test registry (36ee3726c21e).
+- **Gut and Skin: 239 results say that their figure is per copy.** Diverticular disease, inguinal hernia, irritable bowel, acne and hand eczema had a figure in the headline and a text that said the
+  study does not state how two copies compare with one. The studies name their programs (SAIGE, BOLT-LMM), and each program's own paper or manual says that it counts copies; the notes quote it.
+  Five of them were already read as per copy and now say so in the headline (melanoma, red hair, atopic dermatitis).
+  **Acne gives its figure to the version** (23 results, "More acne: A version ×1.07 odds"), not to one or two copies: its program can run other models, and neither the article nor its supplement says which was used.
+- **lipidmetabolism 3.0.17 is in production** (just-dna-seq), cleared by the model-reviewer on the family page. It is byte for byte the version of the test registry (digest a37ac5038047).
+  **thrombophilia 3.0.15 passed its review** after the release.
+- **`curate fetch` no longer writes an abstract over an article.** A full text that came by the browser is served by no
+  route of the command, so fetching that paper again ended at the abstract and replaced it (PMID 17460247, found by the
+  curator). A text its sidecar records as the full text now stays, and the command says so and exits 0. A longer text
+  with no matching sidecar stays too, with exit 4, since whether it is whole is unknown.
+- **Exports and the row check read each file once, several at a time**, where an export read every module's rows twice, one
+  file after another, and most of that was waiting for the disk. The same rows gave the same output, compared whole:
+  `check rows` on every module went from 400 to 40 seconds, and the exports of cat_traits from 398 to 106, coronary from
+  531 to 21 and drug_response from 599 to 34. The YAML is read by libyaml where it is built in. Nothing is kept between
+  runs, so an edited row is never read stale.
+- **Eyes and ears: no headline gives two copies a figure that its study did not count.** The twelve Fuchs dystrophy results now say that their figure is per copy: both scans that the paper pools counted copies. The
+  strong glaucoma result (rs74315329) says that the risk with two copies is uncertain, because the study of its carriers found nobody with two. It also carries the mark for a step to take.
+- **Dog traits gains seven more results and three new sections**, which make 70 rows: a fatal brain illness in Chihuahuas (MFSD8), seizures of Lagotto Romagnolo puppies that stop by
+  themselves (LGI2), failing nerves in Miniature Schnauzers (SBF2), a thyroid that fails from birth in Shih Tzus (SLC5A5), a second change behind blisters under the retina (BEST1),
+  night blindness in Papillons (CNGB1), and nose and lung infections in Alaskan Malamutes (NME5). The rows are not in any published version yet.
+- **The Leonberger result gives each study group's own count**, because the paper's printed totals are two too high, and says that its share of sick dogs is no forecast. One copy of
+  either PFKM change is no longer described by what such a dog can do. The slip in the paper is entry 35 of `docs/PAPER_DISCREPANCIES.md`, a minor one.
+- **eyes_ears 0.3.13 is on the test registry**: 643 places, with the new keratoconus spot rs76747345, the next step marked at rs11659764, and a new text at rs74315329 (MYOC).
+  Compared line by line with 0.3.11, no figure or direction of an earlier result changed. The alleles of three rows have no public record that could be read.
+- **dog_traits 0.1.3 is on the test registry**: 55 places in 50 genes, ten of them new. One copy at SLC3A1 and two at AMHR2 are flagged `males_only`. Compared line by line with
+  0.1.2, no other result of the 45 older places changed. It waits for a run on eight real dogs and the review before a first release.
+- **An export that carries positions to a newer assembly reads the genome file once**, where it read it from the first
+  letter once per chromosome. The curator reported the slow dog export. On the real cat module, 14 chromosomes took 24
+  seconds instead of 141, and both tables came out the same, byte for byte. The whole cat export went from 15 to 11
+  minutes, so most of its time is spent elsewhere, which is not traced yet.
+- **Seven tests on Coronary's rows no longer break when a real result is marked with a step for the reader.** They
+  compare lines with the seed's, and the marks of 29 December add columns the seed lacks; the shared copy now leaves
+  the marks out, and the tests of the marks write their own.
+- **coronary 2.4.19 and gut_liver_teeth 0.3.16 are on the test registry**, with their next steps marked. In coronary, rs5929743 and rs5975828 moved from letter B to C.
+  Compared line by line with the public versions, nothing else changed but `also_in` tags. The alleles of eight rows (seven and one) have no public record that could be read.
+- **lipidmetabolism 3.0.17 no longer prints "about 1 in 300"**, the share of people with inherited very high cholesterol. The report showed it beside LPA, APOC3 and CETP
+  results, where it read as the share who carry that change (the model-reviewer). Only the README changed, so the digest is the same. No public version had the line.
+- **thrombophilia 3.0.15 is in production** (just-dna-seq), with the mark for a next step on factor V Leiden and the prothrombin version. Compared line by line
+  with 3.0.14, only those four lines changed. Two rare rows (rs2468376955, rs2526594866) have no public record that could be read, so their alleles stay unchecked.
+- **Dog traits gains eight more results, in eight new rows and four new sections**, which make 63 rows: infections in young Border Collies (VPS13B), a short jaw and loose
+  kneecaps in Wire Fox Terriers (SCARF2), failing nerves in Rottweilers and Black Russian Terriers (RAB3GAP1) and in Leonbergers (GJA9), dark urine after exercise in Spaniels and
+  Whippets and in Wachtelhunds (PFKM, two changes), deafness with poor balance in Dobermans (MYO7A), and cracked paw pads (FAM83G). In Leonbergers one copy is enough to raise the
+  chance, and the result says so. The rows are not in any published version yet.
+- **Two dog results are marked as warnings for males only**, so that the report does not show every dog the same red badge: one copy at SLC3A1 (bladder
+  stones) and two copies at AMHR2 (a womb in a male). Two copies at SLC3A1 stay a warning for every dog.
+- **lipidmetabolism 3.0.17 is on the test registry.** The two lipoprotein(a) results with a step are marked `actionable`, the first build to carry
+  the mark, and it replaces 3.0.15 there. Compared line by line with 3.0.15, only those four lines and the `also_in` tags of seven spots changed.
+  The numbers 3.0.15 (production) and 3.0.16 (test registry) belong to the registries' own rebuilds of 27 December, without a change in content.
+- **Ten places in five modules now carry a mark for a step the reader can take, with the step in words**, the first use of `actionability: actionable`. They
+  are the two lipoprotein(a) spots in lipidmetabolism, three spots in coronary (APOB and LPA), HFE and SERPINA1 with two copies in gut_liver_teeth, factor V Leiden and
+  prothrombin in thrombophilia, and the Fuchs dystrophy spot in eyes_ears. Only results whose text already named the step are marked. PNPLA3, UGT1A1, HFE H63D,
+  one copy of C282Y or of SERPINA1, and the statin row at LPA carry no mark, because their sources give a carrier of the result nothing to do that others need not.
+- **Two dog rows on early blindness quote their own half of a shared sentence** (PDE6B and IQCB1, PMID 24045995).
+- **Dog traits gains ten more results, in ten new rows and nine new sections**, which makes 55 rows: haemophilia A in German Shepherds (F8), two slow and
+  fatal failings of the brain in Border Collies and Australian Cattle Dogs (CLN5, ATP13A2), deafness in Rottweilers (LOXHD1), dwarfism in Norwegian Elkhounds
+  and Karelian Bear Dogs (ITGA10), soft teeth in Border Collies (FAM20C), stiff skin and joints in Beagles (ADAMTSL2), small eyes in Irish soft-coated Wheaten
+  Terriers (RBP4), failing nerves in Alaskan Malamutes (NDRG1), and infections with bleeding (FERMT3). F8 is the module's first gene on the X chromosome, where a
+  male has a single copy. RBP4 harms a puppy only when its mother carries two copies as well,
+  so its heading says that the mother matters and the result is marked neutral. The rows are not in any published version yet.
+- **One genotype of a row can carry flags of its own.** A genotype's `flags` are added to the row's on that line of `variants.csv`
+  alone. The module seat asked for it (656188368): one copy at SLC3A1 is a warning for male dogs only, two copies are one for every
+  dog, and just-dna-lite writes "Higher risk in males" where a line's flags hold `males_only`. `curate check rows` holds the
+  tokens against the module's vocabulary and refuses one the row carries already. A module whose rows use none exports as before.
+- **Dog traits 0.1.2 is on the test registry**, with 45 places in 40 genes and 29 sections. No result of 0.1.1 changed. The
+  README now says that the scaly skin change in PNPLA1 can be missed, because a file may write it as several smaller changes;
+  the run of 0.1.1 on seven real dogs showed this in a Golden Retriever. The allele check stays unknown for the same two coat
+  places. This version has not been run on a real dog yet.
+- **Two cautions for dogs with one copy are worded more exactly**, on the model-reviewer's reading. P2RY12: the heading says "possible bleeding", and
+  the text says that nobody knows whether this change alone made the one dog bleed. PDE6A: the thinner layer in the eye after a high dose of sildenafil was
+  measured against stored tissue from untreated dogs, not before and after, and the study cannot speak about usual doses.
+- **`curate fetch --supplement` has a third source of supplementary files: PMC's open-data store.** It is asked after Europe
+  PMC's archive and before the publisher, and serves the files of an open-access article one by one. On Cho 2024 (PMID 38658550)
+  its five files are the same, byte for byte, as Europe PMC's archive holds; they came in 5 seconds, where the whole fetch through
+  the archive took 99. A file that breaks off makes the run a retry (exit 3), never "none". Pictures in the folder are left out
+  and counted, since one may be a supplementary figure. Asked for the seven notes that say a supplement was not read, it holds files
+  for three: PMID 30867560 and 31168069, which were read since by another way, and 32049305, which was not. The curator found
+  the store on 25 December.
+- **Dog traits gains eight more results, in eight new rows and four new sections**, which makes 45 rows: painful sores of the mouth (CAT),
+  heavy bleeding after surgery in German Shepherds (ANO6) and Greater Swiss Mountain Dogs (P2RY12), high pressure in the eye in Beagles
+  (ADAMTS10), early blindness in Pit Bull Terriers (IQCB1) and Cardigan Welsh Corgis (PDE6A), muscles that tire in Jack Russell Terriers
+  (CHRNE), and a clotting test that is slow in a dog that does not bleed (KLKB1). One copy of the P2RY12 change is marked a risk too, because a
+  dog with one copy bled after surgery. The large survey prints the added letter of IQCB1 as the gene reads it, so the row carries its partner
+  on the genome's own strand. The Heideterriers' change in CHRNE waits: both of its papers are closed to us. The rows are not in any
+  published version yet.
+- **Dog traits 0.1.1 is on the test registry**, with all 37 places in 32 genes and 25 sections. It is the module's first
+  version on any registry. The export, row, reader, indel and quote checks pass. The allele check finds no mismatch and stays
+  unknown for two coat places (CBD103 and MC1R), where the newest dog genome carries the other version. Nobody has run this
+  version on a real dog yet, and that run comes before any public release.
 - **Dog traits gains eight more results, in eight new rows and six new sections**, which makes 37 rows: a dry, crusted nose in
   Labradors (SUV39H2), an unsteady walk in Rottweilers (VPS11) and in terriers (KCNJ10), a loss of sight in Golden Retrievers (TTC8),
   high pressure in the eye in Shar-Pei (ADAMTS17), bladder stones of cystine (SLC3A1), paws that feel no pain (GDNF) and short legs in

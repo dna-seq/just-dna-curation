@@ -16,7 +16,8 @@ import re
 import unicodedata
 from collections import Counter, defaultdict
 from itertools import product
-from collections.abc import Callable
+from collections.abc import Callable, Iterable
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from datetime import date
 from enum import StrEnum
@@ -25,7 +26,7 @@ from pathlib import Path
 import yaml
 from just_dna_format.base import field_vocabularies, genotype_allele_ok
 from just_dna_format.normalize import parse_p_value
-from just_dna_format.pgx import DiplotypeRow
+from just_dna_format.pgx import DiplotypeRow, PharmVariantRow
 from just_dna_format.spec import StudyRow, VariantRow
 
 from just_dna_curation.headline import abstract_unit
@@ -106,6 +107,35 @@ class Quote:
     depth: str
 
 
+_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)  # libyaml's, some ten times faster, where it is built in
+
+
+def read_ahead(paths: Iterable[Path]) -> dict[Path, str]:
+    """The text of each file, read several at a time. On a network disk a small file is mostly waiting: an export read
+    8,428 rows twice, one after another, and that was two thirds of its time (2026-12-29).
+
+    A file that cannot be read is absent, so whoever needs it reads it again and meets the error itself. The texts
+    belong to one run and are passed along: nothing is kept between runs, so an edited file is never read stale."""
+    def read(path: Path) -> str | None:
+        try:
+            return path.read_text(encoding="utf-8")
+        except (OSError, UnicodeDecodeError):
+            return None
+    paths = list(paths)
+    with ThreadPoolExecutor(16) as pool:
+        return {p: t for p, t in zip(paths, pool.map(read, paths)) if t is not None}
+
+
+def rows_and_notes(root: Path) -> dict[Path, str]:
+    """Every module's rows and every note, as `read_ahead` gives them: what a check or an export of any module reads."""
+    return read_ahead([*sorted((root / "modules").glob("*/rows/*.yaml")), *sorted((root / "corpus").glob("*.md"))])
+
+
+def text_of(path: Path, texts: dict[Path, str] | None) -> str:
+    held = texts.get(path) if texts else None
+    return path.read_text(encoding="utf-8") if held is None else held
+
+
 @dataclass
 class Note:
     path: Path
@@ -123,16 +153,16 @@ def _front_matter(text: str) -> tuple[dict, list[str]]:
         end = lines.index("---", 1)
     except ValueError:
         raise ValueError("the front matter block is not closed by '---'") from None
-    head = yaml.safe_load("\n".join(lines[1:end])) or {}
+    head = yaml.load("\n".join(lines[1:end]), _LOADER) or {}
     if not isinstance(head, dict):
         raise ValueError("the front matter is not a mapping")
     return head, lines[end + 1 :]
 
 
-def load_note(path: Path) -> Note:
+def load_note(path: Path, texts: dict[Path, str] | None = None) -> Note:
     """A note: front matter, then readings (`## Reading YYYY-MM-DD, <depth>[, <module>]`, oldest first), each
     holding one-line `> [qN] text` quotes."""
-    head, body = _front_matter(path.read_text(encoding="utf-8"))
+    head, body = _front_matter(text_of(path, texts))
     key = head.get("key")
     if key != path.stem:
         raise ValueError(f"key is {key!r}; the file is named {path.stem!r}")
@@ -186,7 +216,7 @@ def load_note(path: Path) -> Note:
     return note
 
 
-def load_corpus(corpus: Path) -> tuple[dict[str, Note], dict[str, str]]:
+def load_corpus(corpus: Path, texts: dict[Path, str] | None = None) -> tuple[dict[str, Note], dict[str, str]]:
     """The notes that parse, by key, and the reason each that does not parse was refused, by key."""
     if not corpus.is_dir():
         raise FileNotFoundError(f"no corpus directory: {corpus}")
@@ -194,7 +224,7 @@ def load_corpus(corpus: Path) -> tuple[dict[str, Note], dict[str, str]]:
     broken: dict[str, str] = {}
     for path in sorted(corpus.glob("*.md")):
         try:
-            notes[path.stem] = load_note(path)
+            notes[path.stem] = load_note(path, texts)
         except (ValueError, yaml.YAMLError, UnicodeDecodeError) as e:
             broken[path.stem] = str(e).replace("\n", " ")[:240]
     return notes, broken
@@ -712,6 +742,7 @@ def format_vocabularies(model) -> dict[str, frozenset[str]]:
 STUDY_VOCABULARIES = format_vocabularies(StudyRow)
 VARIANT_VOCABULARIES = format_vocabularies(VariantRow)
 DIPLOTYPE_VOCABULARIES = format_vocabularies(DiplotypeRow)
+PHARM_VOCABULARIES = format_vocabularies(PharmVariantRow)
 # Two reasons a field is left out of the sweep, and both matter.
 #
 # Checked field by field above, with their own message or their own shape (a list, a bool), so the sweep
@@ -760,10 +791,34 @@ STUDY_FIELDS = frozenset({"note", "quote", "quote_absent", "role", "trait", "pop
 EFFECT_FIELDS = frozenset({"effect_allele", "effect_size", "effect_measure", "effect_unit", "effect_model",
                            "oriented_from", "direction", "weight_scale", "cites"})
 GENOTYPE_FIELDS = frozenset({"genotype", "state", "phenotype", "conclusion", "weight", "effect_size",
-                             "actionability", "conclusion_concise"})
+                             "actionability", "conclusion_concise", "flags"})
 # a diplotype row (docs/FORMATS.md): keyed on gene, allele pair and drug, one entry per clinical context
 DIPLOTYPE_ROW_FIELDS = (ROW_FIELDS - {"rsid", "effect", "genotypes", "clinvar"}) | {"diplotype", "drug", "phenotype_call", "contexts"}
 CONTEXT_FIELDS = frozenset({"clinical_context", "recommendation_strength", "state", "phenotype", "conclusion", "response"})
+# a pharm-variant row (docs/FORMATS.md): keyed on one place of a gene and a drug, one entry per genotype and kind of effect
+PHARM_ROW_FIELDS = (ROW_FIELDS - {"rsid", "effect", "genotypes", "clinvar"}) | {"pharm_variant", "drug", "calls"}
+CALL_FIELDS = frozenset({"genotype", "phenotype_category", "annotation_id", "evidence_level", "requires_callable",
+                         "phenotype", "conclusion", "response"})
+
+
+def row_kind(row: dict) -> str:
+    """`diplotype`, `pharm` or `variant`: which of the three row shapes of docs/FORMATS.md a row is written in."""
+    return "diplotype" if "diplotype" in row else "pharm" if "pharm_variant" in row else "variant"
+
+
+def pharm_file_stem(gene: str, rsid: str, drug: str) -> str:
+    """`dpyd_rs3918290_fluorouracil`: the gene, the place and the drug; lower-cased, any other run of characters one
+    underscore."""
+    return "_".join(re.sub(r"[^a-z0-9]+", "_", x.lower()).strip("_") for x in (gene, rsid, drug))
+
+
+def pharm_key(row: dict) -> tuple[str, str, str] | None:
+    """(gene, rsid, drug) of a pharm-variant row, or None when the row does not state them."""
+    d = row.get("pharm_variant")
+    if not isinstance(d, dict):
+        return None
+    parts = (d.get("gene"), d.get("rsid"), row.get("drug"))
+    return parts if all(isinstance(x, str) and x.strip() for x in parts) else None  # type: ignore[return-value]
 
 
 def diplotype_file_stem(gene: str, a: str, b: str, drug: str) -> str:
@@ -779,6 +834,50 @@ def diplotype_key(row: dict) -> tuple[str, str, str, str] | None:
         return None
     parts = (d.get("gene"), d.get("haplotype_a"), d.get("haplotype_b"), row.get("drug"))
     return parts if all(isinstance(x, str) and x.strip() for x in parts) else None  # type: ignore[return-value]
+
+
+def _flag_tokens(flags: object) -> set[str]:
+    """The tokens of a `flags` list, written as {token, cites} or bare."""
+    tokens = [f.get("token") if isinstance(f, dict) else f for f in (flags if isinstance(flags, list) else [])]
+    return {t.strip() for t in tokens if isinstance(t, str)}
+
+
+def _check_flags(c: "_RowCheck", flags: object, vocab: Vocab, at: str, of_row: set[str] | None = None) -> None:
+    """A row's `flags`, or with `of_row` (the row's own tokens) one genotype's, which the export adds to the row's on
+    that line alone. A token the row carries already is on every line; and the two that say which copies a figure
+    belongs to are read on the row, so on a genotype they would be written and change nothing."""
+    if not flags:
+        return
+    if not isinstance(flags, list):
+        c.add(Kind.MALFORMED, at, "a list of {token, cites}")
+        return
+    for i, f in enumerate(flags):
+        where = f"{at}[{i}]"
+        entry = f if isinstance(f, dict) else {"token": f}
+        token = entry.get("token")
+        if not isinstance(token, str) or not token.strip():
+            c.add(Kind.MISSING, f"{where}.token", "required")
+            continue
+        name, colon, value = token.partition(":")
+        name = name.strip()
+        if name in COMPUTED_FLAGS:
+            c.add(Kind.RULE, where, f"{name} is computed by the check, never written")
+            continue
+        if colon:
+            if name not in vocab.flags_valued:
+                c.add(Kind.VOCAB, where, f"{name}: is not a value-taking token of the vocabulary")
+            elif not value.strip():
+                c.add(Kind.RULE, where, f"{name}: takes a value")
+        elif name in vocab.flags_valued:
+            c.add(Kind.RULE, where, f"{name}: takes a value, written {name}:<value>")
+        elif name not in vocab.flags_plain:
+            c.add(Kind.VOCAB, where, f"{name!r} is not a token of the vocabulary")
+        if of_row is not None and token.strip() in of_row:
+            c.add(Kind.RULE, where, f"{token.strip()} is on the row, so on every genotype already")
+        if of_row is not None and name in NO_VALUE_PER_GENOTYPE:
+            c.add(Kind.RULE, where, f"{name} is written on the row: it says what holds for all its genotypes")
+        if isinstance(f, dict):
+            c.take_cites(f, f"{where}.", required=False)
 
 
 def _check_diplotype(c: "_RowCheck", path: Path, row: dict, vocab: Vocab, dropped: bool) -> None:
@@ -855,6 +954,79 @@ def _check_diplotype(c: "_RowCheck", path: Path, row: dict, vocab: Vocab, droppe
                  f"{where}recommendation_strength", Kind.VOCAB)
         c.closed(c.need(e, "state", where), STATES, f"{where}state")
         c.format_vocab(e, DIPLOTYPE_VOCABULARIES, where)
+        headline = c.need(e, "phenotype", where)
+        if isinstance(headline, str):
+            if len(headline.split()) > 6:
+                c.add(Kind.RULE, f"{where}phenotype", f"{len(headline.split())} words; at most six")
+            if OR_ACRONYM.search(headline):
+                c.add(Kind.RULE, f"{where}phenotype", "names OR or HR: write the multiple, \"1.08× odds/copy\"")
+        c.need(e, "conclusion", where)
+
+
+def _check_pharm(c: "_RowCheck", path: Path, row: dict, vocab: Vocab, dropped: bool) -> None:
+    """What a pharm-variant row has in place of rsid, effect and genotypes: the place, the drug and one entry per
+    genotype and kind of effect."""
+    for k in ("effect", "genotypes", "rsid"):
+        if k in row:
+            c.add(Kind.RULE, k, "a pharm-variant row carries pharm_variant, drug and calls instead")
+    d = row.get("pharm_variant")
+    if not isinstance(d, dict):
+        c.add(Kind.MALFORMED, "pharm_variant", "a map with gene and rsid")
+        return
+    c.unknown_fields(d, frozenset({"gene", "rsid"}), "pharm_variant.")
+    rsid = c.need(d, "rsid", "pharm_variant.")
+    if rsid is not None and (not isinstance(rsid, str) or not RSID.match(rsid)):
+        c.add(Kind.RULE, "pharm_variant.rsid", f"{rsid!r} is not rs<digits>")
+    gene = c.need(d, "gene", "pharm_variant.")
+    if isinstance(gene, str) and isinstance(row.get("gene"), str) and gene != row["gene"]:
+        c.add(Kind.RULE, "pharm_variant.gene", f"{gene}, but the row's gene is {row['gene']}")
+    drug = c.need(row, "drug", "")
+    if drug is not None and (not isinstance(drug, str) or drug != drug.strip().lower()):
+        c.add(Kind.RULE, "drug", f"{drug!r}: one medicine, lower-cased")
+    elif isinstance(drug, str) and vocab.release_drugs is not None and drug not in vocab.release_drugs \
+            and drug not in vocab.waiting_drugs and not dropped:
+        c.add(Kind.RULE, "drug", f"{drug} is not in vocab.yaml release_drugs ({', '.join(vocab.release_drugs)}) "
+                                 "nor in waiting_drugs: the export would leave this row out without saying so")
+    key = pharm_key(row)
+    if key is not None and path.stem != pharm_file_stem(*key):
+        c.add(Kind.MISNAMED, "", f"holds {key[0]} {key[1]} {key[2]}; the file is named {path.name}, "
+                                 f"not {pharm_file_stem(*key)}.yaml")
+    calls = row.get("calls")
+    if calls is None:
+        if not dropped:
+            c.add(Kind.MISSING, "calls", "required")
+        return
+    if not isinstance(calls, list) or not calls:
+        c.add(Kind.MALFORMED, "calls", "a list, one entry per genotype and kind of effect the row has read")
+        return
+    seen: set[tuple[str, str, str]] = set()
+    for i, e in enumerate(calls):
+        where = f"calls[{i}]."
+        if not isinstance(e, dict):
+            c.add(Kind.MALFORMED, f"calls[{i}]", "a map")
+            continue
+        c.unknown_fields(e, CALL_FIELDS, where)
+        genotype = c.need(e, "genotype", where)
+        if genotype is not None:
+            alleles = genotype.split("/") if isinstance(genotype, str) else []
+            if not 1 <= len(alleles) <= 2 or not all(ALLELE.match(a) for a in alleles):
+                c.add(Kind.RULE, f"{where}genotype", f"{genotype!r}: one or two alleles of A, C, G, T, joined by a slash")
+            elif alleles != sorted(alleles):
+                c.add(Kind.RULE, f"{where}genotype", f"{genotype}: just-dna-format keys a genotype sorted, "
+                                                     f"{'/'.join(sorted(alleles))}")
+        category = c.need(e, "phenotype_category", where)
+        c.format_vocab(e, PHARM_VOCABULARIES, where)
+        annotation = e.get("annotation_id")
+        if annotation is not None and not isinstance(annotation, str):
+            c.add(Kind.RULE, f"{where}annotation_id", f"{annotation!r} is not a string: quote the source's accession")
+        if "requires_callable" in e and not isinstance(e["requires_callable"], bool):
+            c.add(Kind.RULE, f"{where}requires_callable", "true or false")
+        k = (str(genotype), str(category), str(annotation or ""))
+        if genotype is not None and category is not None:
+            if k in seen:
+                c.add(Kind.RULE, f"{where}genotype", f"{genotype} {category} is written twice"
+                                                     + (f" for annotation {annotation}" if annotation else ""))
+            seen.add(k)
         headline = c.need(e, "phenotype", where)
         if isinstance(headline, str):
             if len(headline.split()) > 6:
@@ -1293,6 +1465,15 @@ def _pair_key(gene: str, a: str, b: str, drug: str) -> tuple[str, str, str, str]
     return (gene, *sorted((a, b)), drug.strip().lower())
 
 
+def seed_pharm_variants(module_dir: Path) -> set[tuple[str, str]] | None:
+    """The (rsid, drug) keys of the seed's pharm_variants.csv lines; None without one."""
+    path = module_dir / "seed" / "pharm_variants.csv"
+    if not path.is_file():
+        return None
+    with path.open(encoding="utf-8", newline="") as fh:
+        return {((r.get("rsid") or "").strip(), (r.get("drug") or "").strip().lower()) for r in csv.DictReader(fh)}
+
+
 def seed_diplotypes(module_dir: Path) -> set[tuple[str, str, str, str]] | None:
     """The (gene, pair sorted, drug) keys of the seed's diplotypes.csv lines that name a drug; None without one."""
     path = module_dir / "seed" / "diplotypes.csv"
@@ -1694,10 +1875,11 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
     """Every rule of docs/FORMATS.md a row can break on its own; cites are resolved by the caller."""
     c = _RowCheck(module, path, vocab)
     diplo = "diplotype" in row
-    c.unknown_fields(row, DIPLOTYPE_ROW_FIELDS if diplo else ROW_FIELDS, "")
+    pharm = not diplo and "pharm_variant" in row
+    c.unknown_fields(row, DIPLOTYPE_ROW_FIELDS if diplo else PHARM_ROW_FIELDS if pharm else ROW_FIELDS, "")
     rsid = row.get("rsid")
-    if diplo:
-        pass  # named by its pair and drug: _check_diplotype
+    if diplo or pharm:
+        pass  # named by its pair, or its place, and its drug: _check_diplotype, _check_pharm
     elif _present(rsid):
         if not isinstance(rsid, str) or not RSID.match(rsid):
             c.add(Kind.RULE, "rsid", f"{rsid!r} is not rs<digits>")
@@ -1728,6 +1910,13 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
             c.add(Kind.UNVERIFIED, "verdict", "added: no seed diplotypes.csv to confirm it lacks the pair and drug")
         elif dk is not None and _pair_key(*dk) in pairs:
             c.add(Kind.RULE, "verdict", f"added, yet the seed's diplotypes.csv holds {dk[1]}/{dk[2]} for {dk[3]}")
+    elif verdict == "added" and pharm:
+        places = seed_pharm_variants(path.parent.parent)
+        pk = pharm_key(row)
+        if places is None:
+            c.add(Kind.UNVERIFIED, "verdict", "added: no seed pharm_variants.csv to confirm it lacks the place and drug")
+        elif pk is not None and (pk[1], pk[2]) in places:
+            c.add(Kind.RULE, "verdict", f"added, yet the seed's pharm_variants.csv holds {pk[1]} for {pk[2]}")
     elif verdict == "added":
         key = rsid if isinstance(rsid, str) and _present(rsid) else path.stem
         if seed is None:
@@ -1768,6 +1957,8 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
 
     if diplo:
         _check_diplotype(c, path, row, vocab, dropped)
+    elif pharm:
+        _check_pharm(c, path, row, vocab, dropped)
     else:
         # the scale, and the effect
         scale = _row_scale(row, vocab)
@@ -1878,6 +2069,7 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
                                 c.per_copy_pending.append((f"{where}{field}", records))
                             else:
                                 c.add(PER_COPY_KIND, f"{where}{field}", PER_COPY_DETAIL)
+                _check_flags(c, g.get("flags"), vocab, f"{where}flags", of_row=_flag_tokens(row.get("flags")))
                 if "effect_size" in g:
                     for detail in own_figure_problems(g, row, unweighted):
                         c.add(Kind.RULE, f"{where}effect_size", detail)
@@ -1892,33 +2084,7 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
                     c.add(Kind.MISSING, f"{where}weight", f"required on a legacy row (scale {scale})")
 
     # flags
-    flags = row.get("flags") or []
-    if not isinstance(flags, list):
-        c.add(Kind.MALFORMED, "flags", "a list of {token, cites}")
-        flags = []
-    for i, f in enumerate(flags):
-        where = f"flags[{i}]"
-        entry = f if isinstance(f, dict) else {"token": f}
-        token = entry.get("token")
-        if not isinstance(token, str) or not token.strip():
-            c.add(Kind.MISSING, f"{where}.token", "required")
-            continue
-        name, colon, value = token.partition(":")
-        name = name.strip()
-        if name in COMPUTED_FLAGS:
-            c.add(Kind.RULE, where, f"{name} is computed by the check, never written")
-            continue
-        if colon:
-            if name not in vocab.flags_valued:
-                c.add(Kind.VOCAB, where, f"{name}: is not a value-taking token of the vocabulary")
-            elif not value.strip():
-                c.add(Kind.RULE, where, f"{name}: takes a value")
-        elif name in vocab.flags_valued:
-            c.add(Kind.RULE, where, f"{name}: takes a value, written {name}:<value>")
-        elif name not in vocab.flags_plain:
-            c.add(Kind.VOCAB, where, f"{name!r} is not a token of the vocabulary")
-        if isinstance(f, dict):
-            c.take_cites(f, f"{where}.", required=False)
+    _check_flags(c, row.get("flags"), vocab, "flags")
 
     # clinvar, negatives
     clinvar = row.get("clinvar")
@@ -2037,10 +2203,10 @@ def eur_only_evidence(row: dict) -> str:
     return "true" if all(set(a) == {"EUR"} for a in ancestries) else "false"
 
 
-def _load_row(path: Path) -> dict | str:
+def _load_row(path: Path, texts: dict[Path, str] | None = None) -> dict | str:
     """The row as a mapping, or why it is not one."""
     try:
-        raw = yaml.safe_load(path.read_text(encoding="utf-8"))
+        raw = yaml.load(text_of(path, texts), _LOADER)
     except (yaml.YAMLError, UnicodeDecodeError) as e:
         return str(e).replace("\n", " ")[:240]
     return raw if isinstance(raw, dict) else "the row is not a mapping"
@@ -2057,19 +2223,20 @@ def module_names(root: Path) -> list[str]:
                   if d.is_dir() and ((d / "vocab.yaml").is_file() or any((d / "rows").glob("*.yaml"))))
 
 
-def check_rows(root: Path, modules: list[str] | None = None) -> list[Finding]:
+def check_rows(root: Path, modules: list[str] | None = None, files: dict[Path, str] | None = None) -> list[Finding]:
     """Each named module's rows (every module with a vocabulary or a row when none is named) against the format,
     the module's vocabulary and the corpus. Two values computed per row, reported as information: eur_only_evidence
-    and also_in (the other modules whose rows hold the same rsid)."""
+    and also_in (the other modules whose rows hold the same rsid). `files` is `rows_and_notes`, where the caller has it."""
     modules_dir, corpus = root / "modules", root / "corpus"
     if not modules_dir.is_dir():
         raise FileNotFoundError(f"no modules directory: {modules_dir}")
-    notes, broken = load_corpus(corpus)
+    files = rows_and_notes(root) if files is None else files
+    notes, broken = load_corpus(corpus, files)
     names = module_names(root) if not modules else sorted(set(modules))
     holders: dict[str, set[str]] = defaultdict(set)  # rsid -> modules with a row for it
     for d in sorted(p for p in modules_dir.iterdir() if p.is_dir()):
         for path in sorted((d / "rows").glob("*.yaml")):
-            holders[_row_id(path, _load_row(path))].add(d.name)
+            holders[_row_id(path, _load_row(path, files))].add(d.name)
     findings: list[Finding] = []
     for module in names:
         folder = modules_dir / module
@@ -2120,7 +2287,7 @@ def check_rows(root: Path, modules: list[str] | None = None) -> list[Finding]:
                                              yaml.safe_load(vocab_path.read_text(encoding="utf-8")) or {})
         seed = seed_tiers(folder)
         for path in rows:
-            row = _load_row(path)
+            row = _load_row(path, files)
             if isinstance(row, str):
                 findings.append(Finding(Kind.MALFORMED, module, path, detail=row))
                 continue

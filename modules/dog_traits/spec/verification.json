@@ -1,12 +1,12 @@
 {
-  "module_hash": "sha256:bf097457f30953a44042b1acc7c8ce005dcf27fe63fd44bc70444f74e57bfa2a",
+  "module_hash": "sha256:8ec7033b31fe6177869bbad7280732fc5431e7b6b09f7ebb847d5477c5603496",
   "signature": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "difficulty": 20,
-  "nonce": 878383,
+  "nonce": 773063,
   "producer": null,
   "produced_at": null,
   "closure": {
-    "closed_at": "2026-12-27T18:41:44Z",
+    "closed_at": "2026-12-30T02:53:56Z",
     "closed_by": "just-dna-curation/module",
     "signature": null
   },

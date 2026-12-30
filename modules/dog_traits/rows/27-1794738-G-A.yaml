@@ -24,6 +24,8 @@ genotypes:
 - genotype: A/A
   state: risk
   phenotype: 'Persistent womb in males: two copies'
+  flags:
+  - token: 'males_only'
   conclusion: >-
     Your dog carries two copies of the A version in the gene AMHR2. This matters only in males. A male with this pair
     is born with a womb beside his male organs. He looks like any male, but in about half of such dogs one or both

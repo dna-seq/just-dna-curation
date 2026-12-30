@@ -750,3 +750,12 @@ Anton said “I forbid suggesting changes that are grounded in bioethical, legal
 usually ruin user experience. Such recommendations must be reviewed by me before implementing.”
 The reviewer brings such a proposal to Anton first. Sending it straight to the builder as a routine usability fix
 would skip his review. Continue to report observed faults in navigation, wording and evidence directly.
+
+## D51 — A result that matters in one sex is red only for that sex (2026-12-29)
+
+Anton, on the [report's steps](https://longevity-genie.zulipchat.com/#narrow/channel/656392/near/656376504): “We have the
+sex of the sample, meaning that if something is sex specific we show as red only if the sex matches, otherwise it is just
+carrier for kids risks.” The report draws it (just-dna-lite's); it can only do so where our row says so. So a result that
+harms one sex only carries `males_only` or `females_only`, on the row, or on the one genotype it holds for. Among the
+modules for people that is Cancer risk's 40 prostate places today, found by searching every exported text. Rejected:
+leaving it to the row's sentences, which a program cannot read; that would show the red to everyone.

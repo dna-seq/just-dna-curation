@@ -1,0 +1,69 @@
+gene: MOCOS
+group: xanthine_stones_lead
+trait: xanthine_stones
+verdict: added
+verdict_reason: >-
+  One missing letter in MOCOS behind xanthine stones in Cavalier King Charles Spaniels and one English Cocker Spaniel.
+  Tier A: three sick Cavaliers and the Cocker had two copies, and of 109 other Cavaliers 105 had none
+  (pmid-34584846#q1); a fourth Cavalier with stones had two as well (pmid-34584846#q3). The Cocker is a second breed,
+  but one dog, so not tier S. The one other Cavalier with two copies has no records (pmid-34584846#q2), so it is not
+  known to be well. The loss of the protein is predicted. The place is the survey's (pmid-36848397#q77) and the
+  codon's: on XM_547604.6, reverse strand, it is codon 128. The paper prints another number for it, which is not this
+  base on CanFam3.1. The row is the leftmost spelling.
+tier:
+  value: A
+  cites:
+  - pmid-34584846#q1
+  - pmid-34584846#q4
+flags:
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q77
+genotypes:
+- genotype: C/C
+  state: risk
+  phenotype: 'Xanthine stones: two copies'
+  conclusion: >-
+    Your dog carries two copies of one missing letter in the gene MOCOS. In Cavalier King Charles Spaniels and one
+    English Cocker Spaniel, this pair goes with a substance called xanthine that gathers in the urine and forms stones.
+    The stones can block the urine and harm the kidneys, sometimes in the first year of life. In the study's main
+    comparison, all four sick dogs of these breeds had this pair, and so did another sick Cavalier found later. In a
+    survey of about a million dogs, one carried two copies. Ask your vet to test the urine and to plan food low in
+    purines, and give plenty of water. The medicine allopurinol, given for other stones, can contribute to xanthine
+    stones, so tell your vet of this result before it is used. A dog that strains and passes no urine needs a vet at
+    once.
+- genotype: C/CG
+  state: neutral
+  phenotype: 'Xanthine stones: one copy'
+  conclusion: >-
+    Your dog carries one copy of one missing letter in the gene MOCOS. In the study, three Cavalier King Charles
+    Spaniels with one copy had no known stones, so one copy is a carrier. A dog with one copy passes it to about half
+    of its puppies, and two carriers can have sick puppies.
+- genotype: CG/CG
+  state: neutral
+  phenotype: 'Xanthine stones: no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene MOCOS, and not the missing letter found in spaniels with xanthine
+    stones. Other changes and other kinds of stones exist, so a dog that strains to pass urine needs a vet at once.
+studies:
+- note: pmid-34584846
+  quote: q1
+  role: anchor
+  trait: xanthine_stones
+  population: >-
+    Cavalier King Charles Spaniels: 3 with stones and 109 others; English Cocker Spaniels: 1 with stones and 42 others;
+    813 dogs of a database
+  study_design: case-control
+  statistical_test: >-
+    Reading the genes of dogs with xanthine stones and counting copies of the change
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q77
+  role: other
+  trait: xanthine_stones
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

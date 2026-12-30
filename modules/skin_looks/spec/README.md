@@ -1,4 +1,4 @@
-# Skin and looks, version 0.4.12
+# Skin and looks, version 0.4.14
 
 A module about how skin, hair and eyes look, and about some common skin conditions. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **Most
@@ -90,6 +90,16 @@ section holds rows of more than one trait, its row names each.
 | Skin colour (European) | not yet found | not yet found | Unknown, because it depends on the patch of skin: in one study of 134 twin pairs, genes mattered most on the upper arm, less on the forearm and not at all on the forehead, where sun made the difference |
 | Hand eczema | about 41 % (Danish twins, after allowing for atopic dermatitis) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Rough scaly patches from years of sun, which can turn into a skin cancer | not yet found | not yet found | Unknown: the study these rows come from measures no inherited share of its own, and its risk runs largely through skin colour and skin cancer. Of the skin cancers, this module reports only melanoma |
+
+## What changed in 0.4.14
+
+- **The 23 acne headlines no longer seem to give one copy and two copies a figure of their own.** They now give it to the version, as in "More acne: A version ×1.07 odds".
+  The study does not say which model it ran, so nobody can tell how two copies compare with one, and each text says so.
+- **The hand eczema result now says that its figure is for each copy.** The program behind it, a version of SAIGE, counts copies. Five more results, for melanoma, red
+  hair and atopic dermatitis, were already per copy, and all their headlines now say so.
+- **The melanoma result at rs149617956 (MITF) says when to talk to a doctor.** This is worth doing where melanoma, kidney cancer or pancreatic cancer runs in the family.
+  The evidence is thin: one hospital followed 12 carriers for about two years (PMID 40623218).
+- No spot, figure or direction of a result changed. Version 0.4.13 is 0.4.12, rebuilt by the registry with the same content.
 
 ## What changed in 0.4.12
 

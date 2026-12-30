@@ -12,6 +12,7 @@ import zipfile
 from collections.abc import Iterator
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from urllib.parse import unquote
 
 import pytest
 from typer.testing import CliRunner
@@ -28,6 +29,14 @@ JATS = ('<?xml version="1.0"?><!DOCTYPE article><article><body><sec><title>Resul
         "<table><tr><td>rs1</td><td>0.6</td></tr></table></sec></body><back><ref-list>refs</ref-list></back></article>")
 
 
+def listing(store: dict[str, bytes], prefix: str) -> bytes:
+    """The store's own answer to a list request: every key under the prefix with its size (S3's ListObjectsV2)."""
+    rows = "".join(f"<Contents><Key>{k}</Key><Size>{len(v)}</Size></Contents>"
+                   for k, v in sorted(store.items()) if k.startswith(prefix))
+    return ('<?xml version="1.0"?><ListBucketResult xmlns="http://s3.amazonaws.com/doc/2006-03-01/">'
+            f"<IsTruncated>false</IsTruncated>{rows}</ListBucketResult>").encode()
+
+
 class Service:
     """Answers by path: the search, and the full text, each a (status, body)."""
 
@@ -38,6 +47,8 @@ class Service:
         self.supplementary: tuple[int, bytes] = (404, b"")  # Europe PMC's archive of supplementary files
         self.crossref: tuple[int, bytes] = (404, b"")  # the publisher's own record of the article
         self.cdn: dict[str, bytes] = {}  # the publisher's static host, by path; anything else answers 404
+        self.store: dict[str, bytes] = {}  # PMC's open-data store, by key; its list is written from these
+        self.store_status = 200  # what its list answers
         self.requests: list[str] = []
         self.agents: set[str] = set()  # the User-Agent of each request, so a silent client is seen
 
@@ -55,6 +66,14 @@ def service(monkeypatch: pytest.MonkeyPatch) -> Iterator[tuple[Service, str]]:
             if "-mmc" in self.path:  # the publisher's static host: only the paths it was given
                 body = state.cdn.get(self.path)
                 return (200, body) if body is not None else (404, b"")
+            if self.path.startswith(("/doi/", "/esm/")):  # an article's page and Springer Nature's static host
+                body = state.cdn.get(self.path)
+                return (200, body) if body is not None else (404, b"")
+            if self.path.startswith("/open-data/?"):
+                return state.store_status, listing(state.store, self.path.split("prefix=")[1])
+            if self.path.startswith("/open-data/"):
+                body = state.store.get(unquote(self.path.removeprefix("/open-data/")))
+                return (200, body) if body is not None else (503, b"")
             return (state.full if self.path.endswith("/fullTextXML") else
                     state.supplementary if "/supplementaryFiles" in self.path else
                     state.crossref if self.path.startswith("/crossref") else
@@ -79,7 +98,9 @@ def service(monkeypatch: pytest.MonkeyPatch) -> Iterator[tuple[Service, str]]:
     server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
     thread = threading.Thread(target=server.serve_forever, daemon=True)
     thread.start()
-    yield state, f"http://127.0.0.1:{server.server_address[1]}"
+    base = f"http://127.0.0.1:{server.server_address[1]}"
+    monkeypatch.setattr("just_dna_curation.fetch.OPEN_DATA", base + "/open-data")  # no test reaches the real store
+    yield state, base
     server.shutdown()
     server.server_close()
 
@@ -155,6 +176,44 @@ def test_an_unreachable_service_keeps_the_cached_text(service, tmp_path: Path) -
     state.full = (503, b"")
     assert fetch(PMID, tmp_path, base=base + '/rest', ncbi=base + '/efetch').outcome is Outcome.UNREACHABLE
     assert cached(tmp_path) == before
+
+
+def _by_browser(cache: Path, text: str, **side: object) -> None:
+    """A text put into the cache by another route than `fetch`, with the sidecar its curator wrote."""
+    (cache / f"pmid-{PMID}.txt").write_text(text, encoding="utf-8")
+    record = {"source": "full_text", "via": "headless browser", "sha256": hashlib.sha256(text.encode()).hexdigest(), **side}
+    (cache / f"pmid-{PMID}.source.json").write_text(json.dumps(record), encoding="utf-8")
+
+
+def test_an_abstract_never_replaces_a_full_text_that_came_by_another_route(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search = search([HIT])
+    _by_browser(tmp_path, "short")  # recorded as the full text: it stays even where the abstract is longer
+    before = {p.name: p.read_bytes() for p in tmp_path.iterdir()}
+    got = fetch(PMID, tmp_path, base=base + '/rest', ncbi=base + '/efetch')
+    assert (got.outcome, got.source) == (Outcome.FETCHED, Source.FULL_TEXT) and "headless browser" in got.kept
+    assert {p.name: p.read_bytes() for p in tmp_path.iterdir()} == before
+
+
+def test_a_longer_text_its_sidecar_does_not_describe_stays_and_is_not_called_whole(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search = search([HIT])
+    abstract = strip_tags(HIT["abstractText"])
+    _by_browser(tmp_path, abstract + " and more", sha256="0")
+    got = fetch(PMID, tmp_path, base=base + '/rest', ncbi=base + '/efetch')
+    assert got.source is Source.ABSTRACT and got.kept
+    assert (tmp_path / f"pmid-{PMID}.txt").read_text() == abstract + " and more"
+    _by_browser(tmp_path, "x", sha256="0")  # nothing is lost with a shorter one
+    assert not fetch(PMID, tmp_path, base=base + '/rest', ncbi=base + '/efetch').kept
+    assert cached(tmp_path)[0] == abstract
+
+
+def test_a_served_full_text_still_replaces_one_that_came_by_another_route(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search, state.full = search([HIT]), (200, JATS.encode())
+    _by_browser(tmp_path, "the page as a browser shows it, menus included " * 9)
+    got = fetch(PMID, tmp_path, base=base + '/rest', ncbi=base + '/efetch')
+    assert got.source is Source.FULL_TEXT and not got.kept and "Full text." in cached(tmp_path)[0]
 
 
 def test_nothing_listens_is_unreachable(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
@@ -477,11 +536,70 @@ def test_the_publisher_is_not_asked_unless_the_supplement_was(service, tmp_path:
 
 def test_a_publisher_whose_pattern_is_unknown_is_said_so_rather_than_guessed_at(service, tmp_path: Path) -> None:
     state, base = service
-    state.search = search([{**PAYWALLED, "doi": "10.1038/ng.3021"}])
+    state.search = search([{**PAYWALLED, "doi": "10.1001/jama.2016.0291"}])
     got = run(base, tmp_path, supplement=True)
     assert got.supplement is Supplement.NOT_IN_EUROPEPMC
     assert "no supplementary-file pattern is known" in got.supplement_detail
     assert not any("/crossref" in r or "-mmc" in r for r in state.requests), "nothing is probed on a guess"
+
+
+# Springer Nature's route (RM47), measured 2026-12-30 on Nikpay 2015 (DOI 10.1038/ng.3396): the article's page names
+# five files under its DOI on the static host, numbered 54 to 58, four workbooks and a PDF.
+SN_DOI = "10.1038/ng.3396"
+SN_FOLDER = "/esm/art%3A10.1038%2Fng.3396/MediaObjects/"
+SN_NAMES = ("41588_2015_BFng3396_MOESM54_ESM.xlsx", "41588_2015_BFng3396_MOESM57_ESM.pdf")
+
+
+def sn_page(*links: str) -> bytes:
+    return ("<html><body>" + "".join(f'<a href="https://static-content.springer.com{x}">file</a>' for x in links)
+            + "</body></html>").encode()
+
+
+def sn_run(base: str, tmp_path: Path, **kw):
+    return fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch", crossref=base + "/crossref",
+                 cdn=base + "/cdn", resolver=base + "/doi", esm=base + "/esm", **kw)
+
+
+def test_springer_natures_files_are_read_off_the_articles_own_page(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search = search([{**PAYWALLED, "doi": SN_DOI}])
+    other = "/esm/art%3A10.1038%2Fng.9999/MediaObjects/41588_2015_BFng9999_MOESM1_ESM.xlsx"  # another article's file
+    picture = SN_FOLDER + "41588_2015_BFng3396_Fig1_ESM.jpg"
+    state.cdn = {"/doi/" + SN_DOI: sn_page(*(SN_FOLDER + n for n in SN_NAMES), other, picture, SN_FOLDER + SN_NAMES[0]),
+                 **{SN_FOLDER + n: f"body of {n}".encode() for n in SN_NAMES},
+                 other: b"not ours", picture: b"a picture"}
+    got = sn_run(base, tmp_path, supplement=True)
+    assert (got.supplement, got.supplement_from) == (Supplement.IN_HAND, "publisher")
+    assert got.supplement_files == SN_NAMES, "each file once, in name order; no other article's file and no picture"
+    for n in SN_NAMES:
+        assert (tmp_path / f"pmid-{PMID}.suppl-{n}").read_bytes() == f"body of {n}".encode()
+    asked = [r for r in state.requests if r.startswith(("/doi/", "/esm/"))]
+    assert asked == ["/doi/" + SN_DOI, *(SN_FOLDER + n for n in SN_NAMES)], "one page, then its files, and nothing else"
+    assert not any("/crossref" in r for r in state.requests)
+
+
+def test_a_page_that_names_no_file_says_so_and_asks_the_host_for_nothing(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search = search([{**PAYWALLED, "doi": SN_DOI}])
+    state.cdn = {"/doi/" + SN_DOI: sn_page()}
+    got = sn_run(base, tmp_path, supplement=True)
+    assert got.supplement is Supplement.NOT_IN_EUROPEPMC and got.supplement_files == ()
+    assert "names no supplementary file" in got.supplement_detail
+    assert not any(r.startswith("/esm/") for r in state.requests)
+
+
+def test_a_page_that_does_not_answer_is_said_so_and_is_not_no_supplement(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search = search([{**PAYWALLED, "doi": SN_DOI}])
+    got = sn_run(base, tmp_path, supplement=True)
+    assert got.supplement_files == () and "page did not answer (HTTP 404" in got.supplement_detail
+
+
+def test_a_file_the_page_names_and_the_host_does_not_serve_is_left_out_and_the_rest_kept(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search = search([{**PAYWALLED, "doi": SN_DOI}])
+    state.cdn = {"/doi/" + SN_DOI: sn_page(*(SN_FOLDER + n for n in SN_NAMES)), SN_FOLDER + SN_NAMES[1]: b"%PDF-1.4"}
+    assert sn_run(base, tmp_path, supplement=True).supplement_files == (SN_NAMES[1],)
 
 
 def test_no_publisher_identifier_means_no_path_is_built(service, tmp_path: Path) -> None:
@@ -542,3 +660,85 @@ def test_a_download_that_stops_early_is_unreachable_rather_than_a_crash(monkeypa
     reply = mod._request("https://example.invalid/table.xlsx", timeout=5)
     assert reply.outcome is mod.Outcome.UNREACHABLE          # retry, never "the paper has no supplement"
     assert "IncompleteRead" in (reply.detail or "")
+
+
+# PMC's open-data store (RM47), measured on Cho 2024 (PMC11043400): the article under `<PMC id>.<version>.`, its
+# figures as jpg, and its supplementary files under the publisher's names, all in one folder.
+def folder(version: int, files: dict[str, bytes], pmcid: str = PMCID) -> dict[str, bytes]:
+    own = {f"{pmcid}.{version}.{ext}": b"the article" for ext in ("json", "pdf", "txt", "xml")}
+    return {f"{pmcid}.{version}/{name}": body for name, body in (own | files).items()}
+
+
+def in_cache(cache: Path) -> dict[str, bytes]:
+    head = f"pmid-{PMID}.suppl-"
+    return {p.name.removeprefix(head): p.read_bytes() for p in cache.glob(head + "*")}
+
+
+TABLES = {"41467_MOESM1_ESM.pdf": b"%PDF methods", "Table S4 (all).xlsx": b"PK table"}
+
+
+@pytest.mark.parametrize("answer", [(503, b""), (200, b'<?xml version="1.0"?><ns4:fullTextXMLBean/>')])
+def test_the_open_data_store_serves_what_europe_pmc_does_not(service, tmp_path: Path, answer) -> None:
+    state, base = service
+    state.search, state.full, state.supplementary = search([HIT | {"hasSuppl": "Y"}]), (200, JATS.encode()), answer
+    state.store = (folder(1, {"old.xlsx": b"first version"}) | folder(2, TABLES | {"a_Fig1_HTML.jpg": b"a figure"})
+                   | folder(1, {"other.xlsx": b"another article"}, PMCID + "0"))
+    got = run(base, tmp_path, supplement=True)
+    assert (got.supplement, got.supplement_from) == (Supplement.IN_HAND, "pmc-open-data")
+    assert in_cache(tmp_path) == TABLES, "the newest version's supplement: no article, no figure, no other article"
+    assert got.supplement_files == tuple(sorted(TABLES))
+    assert "1 picture(s) left out" in got.open_data_detail
+    assert not any(r.startswith("/crossref") for r in state.requests), "nothing is left to ask the publisher for"
+
+
+def test_a_file_the_store_breaks_off_is_a_retry_and_never_the_whole_supplement(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search, state.full = search([HIT]), (200, JATS.encode())
+    whole = folder(1, TABLES)
+    lost = f"{PMCID}.1/41467_MOESM1_ESM.pdf"
+
+    class Lossy(dict):  # listed, and answering 503 when asked for
+        def get(self, k, default=None):
+            return default if k == lost else super().get(k, default)
+
+    state.store = Lossy(whole)
+    got = run(base, tmp_path, supplement=True)
+    assert got.supplement is Supplement.UNREACHABLE
+    assert set(in_cache(tmp_path)) == set(got.supplement_files) == set(TABLES) - {"41467_MOESM1_ESM.pdf"}
+    assert "41467_MOESM1_ESM.pdf did not arrive" in got.open_data_detail
+
+
+@pytest.mark.parametrize(("store", "status", "said", "known"), [
+    ({}, 200, "does not hold", Supplement.NOT_IN_EUROPEPMC),
+    (folder(1, {}), 200, "no supplementary file", Supplement.NOT_IN_EUROPEPMC),
+    (folder(1, TABLES), 503, "did not arrive", Supplement.UNREACHABLE)])
+def test_a_store_that_gives_nothing_says_which_nothing_and_the_publisher_is_asked(
+        service, tmp_path: Path, store, status, said, known) -> None:
+    state, base = service
+    state.search = search([PAYWALLED | {"pmcid": PMCID}])
+    state.supplementary = (200, b'<?xml version="1.0"?><ns4:fullTextXMLBean/>')
+    state.store, state.store_status, state.crossref = store, status, crossref(IDENT)
+    got = run(base, tmp_path, supplement=True)
+    assert said in got.open_data_detail and got.supplement is known and got.supplement_files == ()
+    state.cdn = {cdn_path(1, ".pdf"): b"%PDF-1.4"}
+    got = run(base, tmp_path, supplement=True)
+    assert (got.supplement, got.supplement_from) == (Supplement.IN_HAND, "publisher")
+
+
+def test_the_store_is_not_asked_unless_the_supplement_was(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search, state.full, state.store = search([HIT]), (200, JATS.encode()), folder(1, TABLES)
+    run(base, tmp_path)
+    assert not any(r.startswith("/open-data") for r in state.requests)
+
+
+def test_the_command_says_where_the_stores_files_landed(service, tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    state, base = service
+    state.search, state.full, state.store = search([HIT]), (200, JATS.encode()), folder(1, TABLES)
+    monkeypatch.setenv("CURATION_CACHE", str(tmp_path))
+    monkeypatch.setattr("just_dna_curation.cli.fetch",
+                        lambda p, cache, supplement=False: run(base, cache, supplement=supplement))
+    out = CliRunner().invoke(app, ["fetch", "--supplement", str(PMID)])
+    assert out.exit_code == 0, out.stdout
+    for name in TABLES:
+        assert f"{tmp_path / f'pmid-{PMID}.suppl-{name}'}  from PMC's open-data store" in out.stdout

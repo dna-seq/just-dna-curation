@@ -1,0 +1,88 @@
+gene: GUSB
+group: bent_bones_lead
+trait: bent_bones
+verdict: added
+verdict_reason: >-
+  A change in GUSB, arginine 166 to histidine, behind mucopolysaccharidosis type VII in dogs of German Shepherd
+  descent. Tier F: it nearly ends the enzyme's work in cells (pmid-9521879#q1), and it was found in the first sick dog,
+  a mixed breed likely of German Shepherd descent, and again in a sick German Shepherd puppy 20 years later
+  (pmid-14989549#q3). The abstracts give no counts by copies. In the survey's follow-up one dog with two copies, of
+  other breeds, was ill (Supplementary Table 4). All three papers are read as abstracts. The place is the survey's
+  (pmid-36848397#q87) and the codon's: on NM_001003191.1, reverse strand, it is codon 166, as printed.
+tier:
+  value: F
+  cites:
+  - pmid-9521879#q1
+  - pmid-14989549#q3
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-9521879#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q87
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Bent bones, weak legs: no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene GUSB, the ordinary pair, and none of the change found in
+    German Shepherds. A puppy that cannot walk well can have many other illnesses. A dog with these signs still needs a
+    vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Bent bones, weak legs: one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene GUSB. In a study of crosses of German Shepherd and Beagle,
+    dogs with one copy were healthy, so one copy is a carrier. A dog with one copy passes it to about half of its
+    puppies, and two carriers can have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Bent bones, weak legs: two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene GUSB. The body then almost lacks an enzyme that breaks
+    down worn material, and the material gathers in the cells. In puppies, this pair goes with bent bones, cloudy eyes
+    and legs that grow too weak to walk. A German Shepherd puppy showed this at nine weeks of age and was put to sleep.
+    In a survey of about a million dogs, one carried two copies: a mixed-breed puppy that was stunted and lame, and was
+    put to sleep at four to five months. Ask your vet about this result soon.
+studies:
+- note: pmid-9521879
+  quote: q1
+  role: anchor
+  trait: bent_bones
+  population: >-
+    Healthy dogs and dogs with the illness; the abstract gives no numbers
+  study_design: laboratory study
+  statistical_test: >-
+    Reading the gene in sick and healthy dogs and testing the change in cells
+  curator: claude-opus-5-6
+- note: pmid-14989549
+  quote: q3
+  role: replication
+  trait: bent_bones
+  population: >-
+    One sick German Shepherd puppy
+  study_design: case report
+  statistical_test: >-
+    Measuring the enzyme and testing for the known change
+  curator: claude-opus-5-6
+- note: pmid-9736382
+  quote: q1
+  role: other
+  trait: bent_bones
+  population: >-
+    45 crosses of German Shepherd and Beagle, healthy or sick
+  study_design: laboratory study
+  statistical_test: >-
+    Trying two tests for the change
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q87
+  role: other
+  trait: bent_bones
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

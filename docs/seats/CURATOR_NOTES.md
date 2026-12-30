@@ -2,6 +2,65 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-30, ninth dog batch)
+
+**Dog traits: 84 rows.** The eighth batch is in 0.1.5 on the test registry (79 places), waiting for its report on real dogs. The ninth (CLN8, GUSB, TPO, HCRTR2 Labrador, RHO; two sections) is for the version after and with the reviewer; limits are in
+`modules/dog_traits/PROGRESS.md`, and its README lines are in the curator's `dog/readme/d9.txt`.
+**Next:** the tenth batch from `scout/leads/rm48-dog-candidates.tsv`, illness first, then the coats (ASIP, MLPH). Waiting for a paper: VWF (Shetland Sheepdog), RASGRP2. Waiting for a way to read two places as one change: L2HGDH.
+**`dog/dogs_at.py CHROM POS ...`** says who of the 219 public dogs carries a change.
+**Two single letters printed as one exchange** are written apart by most callers. A row on one of them is wrong unless the study shows that this one does the harm (L2HGDH, my error, caught by the reviewer).
+**`land.sh` once printed a hash while a rebase stood stopped**: it now refuses that state; still look at the commit on origin/main before posting a link.
+**Sleep 1.0.21** is on the test registry, built from 547c8f5da; the shorter handedness texts come after it.
+**A public file of 219 dogs can be read by place** with the scout's `tbi_range.py` and the index kept in the curator's `dog/d8` folder.
+
+## Seventh dog batch (2026-12-29)
+
+**Cleared by the reviewer:** the seventh batch, with the texts for LGI2 and SLC5A5 changed in 89f0d0a18. The module seat takes batches six and seven into the version after 0.1.3.
+**A figure in a headline says what it counts.** "/copy" only where the study, or the paper or manual of the program it names, says that it counts copies: SAIGE and BOLT-LMM do, REGENIE can run other
+models, so its default alone is not enough. Where it stays unknown the figure goes to the version ("More acne: A version ×1.07 odds"), because Anton wants a value in every headline and the check asks
+for one. Done for Eyes and ears (ba7ecc10e), Gut (4b89c3fb2) and Skin (4ab9b7edd). The same fault is now corrected in
+thrombophilia (140 places), kidney stones (54), restless legs (23) and two LPA places, all to the version; left-handedness (40) is per copy by its own article (`version_figures_2026_12_29.py`).
+Not touched: lipidmetabolism's carrier rows (0.60× and 0.70×), which give two copies the figure measured in carriers.
+If the closed clot paper (pmid-36658437, desk question 284) or Table S1 of pmid-36154123 arrives, read there whether the model is additive: those 138 places could then say "per copy".
+**Cancer risk's 40 prostate places are marked `males_only`**; a new row whose result harms one sex only gets its mark when written, dogs and cats included.
+**Push with `land.sh` from the curator's script folder** and post the hash it prints: I posted a link once before checking that the push had gone through.
+**Dog traits: 70 rows**; the seventh batch (MFSD8, LGI2, SBF2, SLC5A5, BEST1's second change, CNGB1, NME5) adds three sections. RASGRP2 waits for its paper.
+**`curate fetch` keeps a longer cached text** since b5af20ba6; exports are fast since 869823ce6.
+**A share of "dogs with the change that fell ill" in a study that sought out sick dogs is no forecast** (GJA9, 110 of 137); add up a table's groups before quoting its total.
+
+## Sixth dog batch (2026-12-29)
+
+**63 rows.** 0.1.3 is the module seat's to build from the first 55, with the males-only marks (80c4d12a4) and the reviewer's texts for F8 and RBP4 (e2be0db42).
+The sixth batch (eight rows, four new sections) is for the version after.
+**The step marks** (`actionability: actionable`, 6f6c0b5e8) stand on ten spots in five human modules; the script is `mark_steps.py`.
+**A dog export took 20 to 45 minutes**, reading the genome once per chromosome; 40b0ea37e reads it once. Do not edit rows while one runs.
+**Try the PMC page in the browser** when `curate fetch` gives an abstract and the module-creator's fetcher names a PMC number.
+
+## State (2026-12-29, fifth dog batch)
+
+**Dog traits: 55 rows.** The fourth batch (eight rows, b162eccce) was cleared by the model-reviewer for a test build, with two one-copy texts narrowed in 318e87a01;
+the module seat builds 0.1.2 from that. The fifth batch (ten rows) is for the version after, in nine new sections; its README lines are in `#just-dna-curation>dog_traits`.
+ASIP and MLPH (coat colours) come after the illnesses.
+**A comparison with stored tissue is not "before and after".** I wrote "thinner afterwards" of the sildenafil study; the reviewer caught it. Name what was compared.
+**One sick dog with one copy does not show that one copy did it**: ask whether the authors looked for a second change.
+**Some publishers know this machine as the university library's** (Thieme does): the headless browser then gets the PDF by the page's own link. Try it before
+calling a paper closed.
+**On the X chromosome a male has one copy**, and tables count it as a pair.
+
+## State (2026-12-29, third dog batch)
+
+**Dog traits: 37 rows on main** (d9ceac05d, narrowed on the model-reviewer's reading in 6febde2ee). The eight new ones: SUV39H2, VPS11, KCNJ10,
+TTC8, ADAMTS17's six-letter deletion, COL11A2, SLC3A1, GDNF. The module seat is asked to build from 6febde2ee or later, with the
+README lines in `#just-dna-curation>dog_traits` (656109593).
+**Checks on the 37 rows:** rows, quotes (265), reader and export pass on the final text; indels pass, and `check alleles` ends at exit 4 with no
+mismatch and the same two older coat rows unread, both run just before the last rewording. pytest not run. No real dog yet.
+**Fourth batch, papers fetched and partly read, nothing written:** KLKB1, CAT, ANO6, ADAMTS10, IQCB1, PDE6A, P2RY12, then CHRNE.
+**Search for later studies of a change before writing its row, not only for its first paper.** SLC3A1's one-copy risk holds for males
+only, and a 2026 family study said so; the reviewer found it, not I.
+**"Not tested" about function is searched for in the paper before it is written.** I wrote it of GDNF from memory, and the paper had three tests.
+**The survey's follow-up table prints a pending dog as if it were a well one** (0 of 3). Read its second sheet, dog by dog.
+**The quote check fails across a dash at a line's end**, so a table quote is cut to start after the dash.
+
 ## State (2026-12-29, later the same day, unattended)
 
 **Dog traits: 19 illness rows written in two batches**, which makes 29 rows. The first ten are pushed (a920ee2ef, reworded in
@@ -1595,3 +1654,24 @@ separately, not by my own arithmetic agreeing with itself.
   A table's `C:CA` is not "reference then change": it may be alphabetical. Before writing such a row, compare the paper's
   frequency for each version with 1000 Genomes, and read which length the reference has. An rs number that covers both a
   lost and a gained letter gets a row named on its position.
+
+## 2026-12-30, about 04:30 CET: DPYD rows drafted, not checked, not pushed
+
+- Six rows `modules/drug_response/rows/dpyd_rs*_{fluorouracil,capecitabine}.yaml`, the notes `corpus/pmid-29152729.md` and
+  `corpus/db-cpic-2026-12-30.md`, and the vocabulary section `fluoropyrimidine_cpic` are in one local commit in the worktree
+  `cur-push`, not on main. All of it is written by `drugs_dpyd/gen.py` in the curator's scripts folder (`--write`).
+- Finding: CPIC's database today says half the starting dose for an activity score of 1.5, where the 2017 paper printed 25% to
+  50%; and for c.2846A>T on both copies "may require >50% reduction". The rows follow the database and say both. PROGRESS's
+  line "no newer update exists" is wrong and is to be corrected.
+- Left to do: read the four checks (rows, reader, quotes, alleles; logs `dp_*.log` in the session scratchpad, may be gone),
+  a trial export, PROGRESS and CHANGELOG, then land. The README needs a heritability line for the new section: the module
+  seat's, to be handed over. Then tell the lead what the first row tripped over, and the model-reviewer to read for the
+  sentence "for this place alone".
+- After that: the tenth dog batch.
+- 04:40 CET, the four checks read on the draft: rows exit 1 with one failure only, the README's heritability table lacking the
+  new section (the module seat's line, handed in the drug_response topic); reader exit 0; quotes exit 0 (756 located); alleles
+  exit 4 with seven seed haplotype records not read and nothing said against a DPYD row. Still to do: trial export, PROGRESS,
+  CHANGELOG, land.
+- 05:55 CET: the DPYD rows are on main (456c2d8d2, 187b09b21) and announced in the drug_response topic (656593399). A trial
+  export with both medicines released wrote 18 lines. Waiting on: the module seat's README line (main's rows check fails on it
+  until then) and the model-reviewer's reading of the 18 conclusions. Next for the curator: the tenth dog batch.

@@ -80,7 +80,7 @@ flags:
 - token: 'stricter_threshold'
   cites:
   - pmid-38689001#q5
-- token: 'locus_overlap: systolic_blood_pressure'
+- token: 'locus_overlap:systolic_blood_pressure'
   cites:
   - pmid-38689001#q54
 studies:

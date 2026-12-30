@@ -1,0 +1,70 @@
+gene: CHRNE
+group: tiring_muscles_lead
+trait: tiring_muscles
+verdict: added
+verdict_reason: >-
+  An added letter in CHRNE behind muscles that tire in Jack Russell Terriers. Tier F: two sick littermates had about a
+  tenth of the receptor that muscles need (pmid-26429099#q1), and the change stood in kept tissue of unrelated sick
+  dogs too (pmid-26429099#q2). It takes two copies (pmid-26429099#q4). No number of well dogs is in the abstract, and
+  the survey met no dog with two copies (pmid-36848397#q47). The place is the survey's (pmid-36848397#q47) and the
+  codon's: on XM_014113502.2, forward strand, the change starts at glycine 244. The row is the leftmost spelling. Two
+  more changes of this gene, in Heideterriers and English Springer Spaniels, wait for their papers.
+tier:
+  value: F
+  cites:
+  - pmid-26429099#q1
+  - pmid-26429099#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-26429099#q1
+- token: 'abstract_only'
+  cites:
+  - pmid-26429099#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q47
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Tiring muscles (Jack Russell): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene CHRNE, and none of the added letter found in Jack Russell Terriers
+    with tiring muscles. Weakness after a short walk has other causes, and it still needs a vet.
+- genotype: G/GC
+  state: neutral
+  phenotype: 'Tiring muscles (Jack Russell): one copy'
+  conclusion: >-
+    Your dog carries one copy of an added letter in the gene CHRNE, found in Jack Russell Terriers with tiring muscles.
+    The illness takes two copies, so one copy is a carrier. A dog with one copy passes it to about half of its puppies,
+    and two carriers can have sick puppies.
+- genotype: GC/GC
+  state: risk
+  phenotype: 'Tiring muscles (Jack Russell): two copies'
+  conclusion: >-
+    Your dog carries two copies of an added letter in the gene CHRNE. In Jack Russell Terriers, this pair goes with
+    muscles that tire and grow weak, beginning early in life. Two sick littermates had about a tenth of the receptor
+    through which nerves tell muscles to move. We have read only the study's summary, which does not count well dogs.
+    In a survey of about a million dogs, none carried two copies, so if your dog is grown and strong, ask for the test
+    to be repeated. A puppy that tires after a few steps needs a vet soon.
+studies:
+- note: pmid-26429099
+  quote: q1
+  role: anchor
+  trait: tiring_muscles
+  population: >-
+    Two sick Jack Russell Terriers from one litter, and kept tissue of unrelated sick ones
+  study_design: case series
+  statistical_test: >-
+    Reading two genes in sick dogs and measuring the receptor in muscle
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q47
+  role: other
+  trait: tiring_muscles
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

@@ -77,7 +77,7 @@ genotypes:
     70 % and 66 % of them pointed the same way there, where chance alone would give about half. The paper's text
     does not say how this one spot did.
 flags:
-- token: 'locus_overlap: pulse_pressure'
+- token: 'locus_overlap:pulse_pressure'
   cites:
   - pmid-38689001#q27
 studies:
