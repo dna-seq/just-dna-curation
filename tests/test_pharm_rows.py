@@ -103,6 +103,22 @@ def test_a_drug_outside_the_release_has_its_seed_lines_left_out_and_counted(tree
     assert left, "the lines left out are said, by drug"
 
 
+def test_with_no_line_released_no_table_is_written_and_an_older_one_is_removed(tree: Path) -> None:
+    """The compiler refuses the table present with no line (the module seat, 2026-12-30)."""
+    vocab_path = tree / "modules" / MODULE / "vocab.yaml"
+    vocab = yaml.safe_load(vocab_path.read_text())
+    vocab["release_drugs"] = [d for d in vocab["release_drugs"] if d not in (DRUG, OTHER_DRUG)]
+    vocab["waiting_drugs"] = [*(vocab.get("waiting_drugs") or []), DRUG, OTHER_DRUG]
+    vocab_path.write_text(yaml.safe_dump(vocab, sort_keys=False, allow_unicode=True))
+    out = export_module(tree, MODULE)
+    assert out.pharm_variants is None and out.pharm_empty
+    target = tree / "out"
+    target.mkdir()
+    (target / PHARM_TABLE).write_text("left by an earlier export\n")
+    write(out, target, tree / "modules" / MODULE)
+    assert not (target / PHARM_TABLE).exists() and (target / "diplotypes.csv").is_file()
+
+
 def test_a_built_row_passes_and_replaces_every_seed_line_of_its_place_and_drug(tree: Path) -> None:
     row = built_row(tree)
     put(tree, row)
@@ -134,7 +150,7 @@ def test_the_export_command_writes_the_table(tree: Path) -> None:
     out = export_module(tree, MODULE)
     target = tree / "out"
     write(out, target, tree / "modules" / MODULE)
-    assert (target / PHARM_TABLE).read_bytes().decode("utf-8") == out.pharm_variants
+    assert (target / PHARM_TABLE).read_bytes().decode("utf-8") == out.pharm_variants and not out.pharm_empty
     assert (target / "diplotypes.csv").is_file()
 
 

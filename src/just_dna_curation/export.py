@@ -155,7 +155,8 @@ class Export:
     variants: str | None = ""  # None: a panel module with no variant tables, so none is written
     studies: str | None = ""
     diplotypes: str | None = None  # None: the module has no diplotypes.csv
-    pharm_variants: str | None = None  # None: the module has no pharm_variants.csv
+    pharm_variants: str | None = None  # None: the module has no pharm_variants.csv, or this release leaves it no line
+    pharm_empty: bool = False  # the seed has the table and no line of it is released: no file, and an older one removed
     carried: dict[str, bytes] = field(default_factory=dict)  # haplotypes.csv, allele_function.csv: the seed's, unchanged
     quote_sources: str = ""
     heritability: str = ""
@@ -1196,6 +1197,10 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
         marked = markdown_in_reader_text(out.pharm_variants, PHARM_TABLE)
         if marked:
             raise Refused(marked)
+        if not out.counts[f"{PHARM_TABLE} lines"]:
+            # every medicine of the table waits or is outside the release: the compiler refuses a table that is
+            # present with no line, so none is written, and one an earlier export left is removed
+            out.pharm_variants, out.pharm_empty = None, True
     out.quote_sources = quote_sources({**rows, **drows, **prows}, ctx, root, cache)
     # The heritability table is the vocabulary's, and no row is needed to read it: a module whose rows are not
     # written yet still reports which of its sections have a figure. Before this, the export of a module with no row
@@ -1648,6 +1653,8 @@ def write(result: Export, out_dir: Path, sources_dir: Path) -> None:
         (out_dir / "diplotypes.csv").write_text(result.diplotypes, encoding="utf-8", newline="")
     if result.pharm_variants is not None:
         (out_dir / PHARM_TABLE).write_text(result.pharm_variants, encoding="utf-8", newline="")
+    elif result.pharm_empty:
+        (out_dir / PHARM_TABLE).unlink(missing_ok=True)
     for name, text in sorted(result.carried.items()):
         (out_dir / name).write_bytes(text)
     sources_dir.mkdir(parents=True, exist_ok=True)

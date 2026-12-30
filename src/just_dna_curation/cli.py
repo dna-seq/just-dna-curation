@@ -304,6 +304,9 @@ def export_cmd(
     if result.pharm_variants is not None:
         typer.echo(f"wrote {target / 'pharm_variants.csv'} ({c['pharm_variants.csv lines']} lines, seed lines unchanged "
                    f"{c['seed pharm-variant lines kept']}), each line parsed by just-dna-format {format_version()}")
+    if result.pharm_empty:
+        typer.echo(f"no pharm_variants.csv written: no line of it is in this release, and the compiler refuses the "
+                   f"table with none; an older {target / 'pharm_variants.csv'} is removed")
     results = Counter(r["result"] for r in csv.DictReader(io.StringIO(result.quote_sources)))
     typer.echo(f"wrote {sources_dir / QUOTE_SOURCES}: " + (", ".join(f"{k} {n}" for k, n in sorted(results.items())) or "no quotes"))
     typer.echo(f"wrote {sources_dir / HERITABILITY}: {c['heritability lines written']} lines")

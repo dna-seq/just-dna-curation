@@ -381,7 +381,9 @@ takes the seed's place in the table; a place and drug the seed lacks goes after 
 when the seed's table already holds the place and drug, and a dropped row removes its lines. `release_drugs` and
 `waiting_drugs` act as they do for a diplotype row: seed lines of a drug outside the release are left out and
 counted, a row of a waiting drug is checked and left out aloud, and a row of a drug in neither list fails. Every
-line is parsed by the installed just-dna-format, and a refusal writes nothing.
+line is parsed by the installed just-dna-format, and a refusal writes nothing. Where no line is left, because every
+medicine of the table waits, no file is written and one an earlier export left is removed, since the compiler
+refuses the table present with no line.
 
 The seed's `pharm_variants.csv` comes from the spec as the other tables do: `curate seed` takes it where the spec
 has it, alone or beside the others, and `curate seed MODULE --add` grows a seed that lacks it. A pharm-variant row

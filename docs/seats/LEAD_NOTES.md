@@ -109,6 +109,11 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
 ## State at 04:00 CET, 30 Dec — start here
 
+- **In hand when the session paused at about 04:15 CET:** the export writes no `pharm_variants.csv` when every
+  medicine of it waits, and removes an older one (the module seat's ask, 656554196). It is committed on
+  `lead/format-0153` and **not pushed**: four tests of `tests/test_pharm_rows.py` were running
+  (`-k "no_line_released or export_command or without_a_row or waiting"`). Run them, push when green, then answer
+  the module seat under 656554196.
 - **On Fable 5.2 since about 01:45 CET**: a biology safeguard stopped Opus twice on the DPYD work, and Anton's word
   (through frida) is that such a seat goes on with Fable. Kit pin moved to v0.8.31.
 - **The three unattended items of the night are done or handed on.** The single-place medicine table landed
