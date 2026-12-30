@@ -2298,7 +2298,6 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 | pathogenic 2.0.5, cancer 2.1.5, cardio 2.1.6 to production | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | Anton, https://github.com/longevity-genie/desk/issues/292 |
 | drug_response 0.3.5: fluorouracil and capecitabine | on the test registry; just-dna-lite/lead redraws its page after a fix on their side (656642026: the module is right, their table does not show the DPYD results well). The reviewer is told to hold. No cohort person carries a change, so the page with carriers is invented and marked so |
-| dog_traits 0.1.7: 92 places | on the test registry since 30 Dec 05:59 UTC, content signature d76ad3c986b5, clean copy in `cleared_specs/dog_traits_0.1.7`. Its alleles check ended exit 4 over the two old coat places alone. Drawn on twelve public dogs (656641935; both pages saved under the kit's attachments folder for that message); **the model-reviewer is asked for production (656642506)**. Report had JT007 (two copies, ACADVL) and DH126 (one copy, SERPINH1), whose breeds are not to be inferred from their names |
 
 **Medicines 0.3.5 is on the test registry since 30 Dec 06:03 UTC**, content signature d9922ec76b2d, clean copy in `cleared_specs/drug_response_0.3.5`. It adds fluorouracil and
 capecitabine (DPYD, 18 lines). `check alleles` ended unknown (exit 4) over seven older reference records. It waits for just-dna-lite/lead's report and the review, and it cannot go to
@@ -2307,7 +2306,7 @@ recorded checks: enrich again, then refresh `resolution.csv`, then close.
 
 **Next, as of 30 Dec 02:20**
 
-- Dog traits 0.1.5 and 0.1.6 went to production on 30 Dec (reviewer 656556224, 656615219), digests equal to the test registry's.
+- Dog traits 0.1.5, 0.1.6 and 0.1.7 went to production on 30 Dec (reviewer 656556224, 656615219, 656644264), digests equal to the test registry's. 0.1.7's report is on twelve public dogs.
 - Sleep 1.0.21 went to production on 30 Dec, with its report in its topic. The clone's kit pin is v0.8.32.
 
 - **A place with two different units has an empty unit in the compiled weights** (the compiler says so in a warning), and that is no fault for a reader: the page takes the unit from the study lines. Read on the
