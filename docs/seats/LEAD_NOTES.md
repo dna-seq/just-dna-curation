@@ -107,8 +107,15 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   Order amended on the scout's word (655653052): atrial fibrillation in `heart_vessels` and type 2 diabetes in
   `metabolism_kidneys` first, as patch versions of published modules; then cancer and immune. The scout's chart now
   shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
-## State at 04:00 CET, 30 Dec — start here
+## State at 07:10 CET, 30 Dec — start here
 
+- **Since 04:00:** the export writes no `pharm_variants.csv` while every medicine of it waits (8b9378883). The six
+  DPYD rows are on main (the curator, 456c2d8d2); both medicines wait in the vocabulary until the model-reviewer has
+  read the 18 conclusions for the "this place alone" sentence. The allele check reads those rows (shown by hand:
+  a wrong letter fails at two of the three places; rs3918290's record lists all four letters). Dog 0.1.5 is public,
+  0.1.6 on the test registry waits for its report on real dogs. Kit v0.8.32.
+- **A lesson of the night:** my new test file assumed the module's `waiting_drugs`; the module seat changed that list
+  and the file failed on main for two hours. A test tree sets every vocabulary key it depends on.
 - **On Fable 5.2 since about 01:45 CET**: a biology safeguard stopped Opus twice on the DPYD work, and Anton's word
   (through frida) is that such a seat goes on with Fable. Kit pin moved to v0.8.31.
 - **The three unattended items of the night are done or handed on.** The single-place medicine table landed
