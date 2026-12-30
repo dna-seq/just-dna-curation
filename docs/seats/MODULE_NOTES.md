@@ -2297,7 +2297,7 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 |---|---|
 | pathogenic 2.0.5, cancer 2.1.5, cardio 2.1.6 to production | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | Anton, https://github.com/longevity-genie/desk/issues/292 |
-| drug_response 0.3.5: fluorouracil and capecitabine | on the test registry; just-dna-lite/lead redraws its page after a fix on their side (656642026: the module is right, their table does not show the DPYD results well). The reviewer is told to hold. No cohort person carries a change, so the page with carriers is invented and marked so |
+| drug_response 0.3.5: fluorouracil and capecitabine | on the test registry. The reviewer passed the README and all 18 results (656643901, 656660684) and **holds the page**: just-dna-lite fixes its summary for places a file does not list and for two changed places (656660534), then redraws. Nothing to change in the module. After a pass it still waits for Anton's answer on 0.3.4 |
 
 **Medicines 0.3.5 is on the test registry since 30 Dec 06:03 UTC**, content signature d9922ec76b2d, clean copy in `cleared_specs/drug_response_0.3.5`. It adds fluorouracil and
 capecitabine (DPYD, 18 lines). `check alleles` ended unknown (exit 4) over seven older reference records. It waits for just-dna-lite/lead's report and the review, and it cannot go to
