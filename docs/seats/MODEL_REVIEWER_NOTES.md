@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 30 December · Dog traits 0.1.9 cleared
+
+[Cleared both pages](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656882255) against Polygon b14083918c1f. Use the standard page on the board. It keeps all 464 earlier calls and separates the two new carriers from higher risk. Only the lower threshold shows the six-read result. The overview now flags uncertainty, as requested. Both widths passed the controls and links within each page. External destinations and two old coat sites remain unverified. Check the production digest when published.
+
+[Reported missing topic counts to tooling](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656881645). Direct requests and attachments arrived, but the inbox exited 3. Recheck topic coverage when desk support changes.
+
 ## 30 December · Dog traits 0.1.8 cleared
 
 [Cleared the attached report](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656760455) against Polygon 31e4a1f62a88. All 464 calls matched the build, including the 341 earlier calls. Phone and desktop controls worked. External destinations and two old coat positions remain unverified. Three new readings carry warnings in the table and details. [Asked Lite to repeat them in the overview](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656760645).
