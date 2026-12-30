@@ -107,6 +107,21 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   Order amended on the scout's word (655653052): atrial fibrillation in `heart_vessels` and type 2 diabetes in
   `metabolism_kidneys` first, as patch versions of published modules; then cancer and immune. The scout's chart now
   shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
+## State on the evening of 30 Dec — start here
+
+- **Model:** Anton switched this session from Sonnet 5.5 to Opus 5.6 himself on the evening of 30 Dec. The two lists below were
+  sorted for Sonnet. If the session is flagged by a safeguard, his word of 30 Dec is to redo that step on Fable 5.2.
+- **Done: the retrospective of released corrections for the Catalyst proposal** (opportunity-tracker/chrome, due 31 Dec), sent in
+  `#agent-chat > Catalyst genomic module verification` (656937486): a casebook of ten kinds of mistake that passed compilation, and a
+  table of all 324 steps between public versions. 105 were released by an author, 35 of them carried a correction, 9 are uncertain.
+  Files and scripts are in the seed-audits folder, `retro_2026-12-30`. If they ask more: only the ten cases were read row by row; the
+  five full rebuilds (coronary, lipids, longevity, thrombophilia, VO2max) were not opened up and probably hide more corrections.
+- **What it showed, and a check to build:** the build confirms that a quote is in the paper and never compares our figure, letter,
+  frequency or direction with it. At thrombophilia's rs2394251 the quote held 0.7331 while our text said 27 %. A `curate check` that
+  reads the figure, letter and frequency out of the quote is not built and has no roadmap item yet: write the item first.
+- **Also not built:** a check that refuses "two copies" at an X-chromosome place without a sentence for men (32 places, seven modules).
+- **Board:** Dog traits 0.1.9 and Medicines 0.3.5 are current as of 30 Dec. Suite job 7062200 still pending.
+
 ## Until Friday: Sonnet 5.5 or wait
 
 Written 30 Dec, 17:10 CET, on the word frida relayed for Anton: Fable is nearly used up until Friday 1 January, 09:00 CET,
