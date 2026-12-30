@@ -31,6 +31,15 @@ The curator's order of work for this module, and why that order.
 
 ## Done
 
+- **Five more rows, 2026-12-30, the thirteenth batch**, which makes 113 rows, in two new sections and one older one. Tier F: COL6A3's deletion (two American Staffordshire Terriers). Tier A: COL6A1, CARMIL2, CDH23.
+  Tier B: COL6A3's early stop found in one litter of Labradors, where no pair is marked a risk. What to know about them:
+  - **All five papers were read whole.**
+  - **COL6A3's deletion** is marked a risk on two littermates, because the protein was shown missing from their muscle; nobody else of the family was tested, so its one-copy text says the effect is not known from the study.
+  - **CARMIL2**: three sick dogs with two copies, and the study does not say how many dogs with the pair stay well; the text says so.
+  - **A real dog carries two copies:** LN048 of the public file ERZ483497 at COL6A1. CK023 has one copy at CARMIL2. The lookup failed for COL6A3's early stop (the file's index did not answer), which is unknown and not none.
+  - **Left out, with the reason.** COL6A3 c.6210+1G>A and COL5A1 c.3038del were each found as a single copy in one sick dog, a new change in that dog (pmid-32439203, pmid-31546637): a result for them would tell an
+    owner nothing a second dog has shown. CNP's Weimaraner change (pmid-38397235, two dogs) has no section that names its illness rightly yet. AKNA's deletion reads codon 904 on the assembly where the paper prints 906.
+
 - **Seven more rows, 2026-12-30, the twelfth batch**, which makes 108 rows, in five new sections and one older one. Tier F: COL7A1. Tier A: ALPL, ANLN, AGRN, ARSB's Miniature Pinscher change. Tier B: ARSB's change
   found in one Great Dane, and CLN6's found in two Australian Shepherds, where no pair is marked a risk. What to know about them:
   - **All seven papers were read whole.**

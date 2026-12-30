@@ -77,6 +77,8 @@ traits:
   cloudy_eyes_bent_bones: null  # cloudy eyes, bent bones and stunted growth from waste in the cells (mucopolysaccharidosis VI)
   skin_blisters: null          # skin and a mouth that blister from birth (epidermolysis bullosa)
   dancing_hind_legs: null      # weak hind legs in grown dogs, with a shifting or crouched stance
+  weak_muscles_young: null     # muscles that weaken in the first year, with stiff or loose joints (collagen VI muscular dystrophy)
+  weak_defence_lungs: null     # lung infections from a weak defence (an inherited immune deficiency)
 
 tiers:
   - name: F
@@ -277,7 +279,8 @@ groups:
     method: expert-curated
     category: "Deafness in both ears from early life"
     source: >-
-      the papers with PMID 33983508 and 31097876, with positions and counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 33983508, 31097876 and 36308003, with positions and counted dogs from Donner 2023 (PMID
+      36848397)
   dwarfism_lead:
     method: expert-curated
     category: "Short and often bent legs on a body of ordinary size (dwarfism)"
@@ -459,6 +462,17 @@ groups:
     category: "Weak hind legs in grown dogs, with a shifting or crouched stance (a myasthenic syndrome of Dobermans)"
     source: >-
       the paper with PMID 42650767
+  weak_muscles_young_lead:
+    method: expert-curated
+    category: "Muscles that weaken in the first year, with stiff or loose joints (collagen VI muscular dystrophy)"
+    source: >-
+      the papers with PMID 26438297, 32439203 and 37706358, with positions and counted dogs from Donner 2023 (PMID
+      36848397)
+  weak_defence_lungs_lead:
+    method: expert-curated
+    category: "Lung infections that healthy dogs do not get, from a weak defence (an inherited immune deficiency)"
+    source: >-
+      the paper with PMID 38535207
 
 directions: [higher, lower, unknown]
 
@@ -488,7 +502,8 @@ weight_scales:
       fragile_skin_lead, cleft_lip_lead,
       day_blindness_lead, wasting_muscles_lead, short_legs_eye_defects_lead, puppy_brain_illness_lead,
       soft_bones_lead, failing_lungs_lead, cloudy_eyes_bent_bones_lead,
-      skin_blisters_lead, dancing_hind_legs_lead]
+      skin_blisters_lead, dancing_hind_legs_lead,
+      weak_muscles_young_lead, weak_defence_lungs_lead]
 
 significance:
   # Not the human bars: 5e-8 belongs to a scan of a million tests, and these papers test one change in a few
@@ -708,5 +723,11 @@ heritability_unknown:
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs
   dancing_hind_legs_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  weak_muscles_young_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  weak_defence_lungs_lead: >-
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs

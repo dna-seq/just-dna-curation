@@ -1,5 +1,7 @@
 ## 2026-12-30
 
+- **Dog traits: five more places, 113 in all, with two new sections** (curated, not yet built). New sections: muscles that weaken in the first year (COL6A1 in Landseers, two changes of COL6A3 in single litters) and lung
+  infections from a weak defence (CARMIL2, Cavalier King Charles Spaniels). New in an older section: deafness of Beauceron puppies (CDH23). Five new notes, all papers read whole.
 - **Dog traits: seven more places, 108 in all, with five new sections** (curated, not yet built). New sections: bones that do not harden in puppies (ALPL, Karelian Bear Dogs), lungs that fail in young dogs (ANLN, Dalmatians),
   cloudy eyes and bent bones (ARSB, two changes: Miniature Pinschers, one Great Dane), skin that blisters from birth (COL7A1, Central Asian Shepherd Dogs) and weak hind legs of grown Dobermans (AGRN). New in an older section: a
   change of CLN6 found in two Australian Shepherds. Seven new notes, all papers read whole.

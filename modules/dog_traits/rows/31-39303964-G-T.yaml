@@ -1,0 +1,61 @@
+gene: COL6A1
+group: weak_muscles_young_lead
+trait: weak_muscles_young
+verdict: added
+verdict_reason: >-
+  An early stop in COL6A1, at glutamate 97, behind muscles that weaken in Landseer puppies. Tier A: five sick Landseers
+  had two copies, 20 of 53 healthy ones one and none two, and no Newfoundland of 404 or dog of 63 other breeds had it
+  (pmid-26438297#q1, #q2). One study of one breed; the harm is predicted. The survey met ten dogs with one copy and
+  none with two (pmid-36848397#q101). The paper prints the place (pmid-26438297#q4).
+tier:
+  value: A
+  cites:
+  - pmid-26438297#q1
+  - pmid-26438297#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-26438297#q1
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Weak muscles (Landseer): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version here in the gene COL6A1, the ordinary pair, and none of the change
+    found in Landseers. Weak muscles in a young dog have other causes. A dog with these signs still needs a vet.
+- genotype: G/T
+  state: neutral
+  phenotype: 'Weak muscles (Landseer): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene COL6A1. In the study, 20 of 53 healthy Landseers had one
+    copy, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can
+    have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Weak muscles (Landseer): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene COL6A1. In Landseers, this pair goes with muscles that
+    weaken from a few weeks of age. The weakness grew until the dogs were put to sleep, between 5 and 15 months of age.
+    All five sick dogs in the study had this pair and no healthy Landseer of 53 did. In a survey of about a million
+    dogs, none carried two copies, so if your dog is grown and strong, ask for the test to be repeated.
+studies:
+- note: pmid-26438297
+  quote: q1
+  role: anchor
+  trait: weak_muscles_young
+  population: >-
+    Landseers: 5 sick dogs and 53 healthy ones; 404 Newfoundlands and 473 dogs of 63 other breeds
+  study_design: family study
+  statistical_test: >-
+    Finding the stretch of DNA the sick dogs share, reading the whole genome of one and counting copies of the change
+  curator: claude-fable-5-2
+- note: pmid-36848397
+  quote: q101
+  role: other
+  trait: weak_muscles_young
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-fable-5-2

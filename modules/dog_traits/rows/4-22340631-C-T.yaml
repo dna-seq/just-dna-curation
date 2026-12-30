@@ -1,0 +1,55 @@
+gene: CDH23
+group: early_deafness_lead
+trait: early_deafness
+verdict: added
+verdict_reason: >-
+  A change in CDH23, proline 234 to serine, behind deafness from puppyhood in Beaucerons. Tier A: all 12 deaf dogs had
+  two copies and all five known carriers one (pmid-36308003#q1, #q2); about 3 in 100 of 90 other Beaucerons had one
+  copy (pmid-36308003#q3). One study of one breed; no test of the protein. The paper prints no place that was read
+  here: 4:22340631 C>T is codon 234 on XM_022417544.1, forward strand, proline to serine, as printed.
+tier:
+  value: A
+  cites:
+  - pmid-36308003#q1
+  - pmid-36308003#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-36308003#q1
+- token: 'position_from_codon'
+  cites:
+  - pmid-36308003#q1
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Deaf from puppyhood (Beauceron): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version here in the gene CDH23, the ordinary pair, and none of the change
+    found in Beaucerons. Deafness has other causes, some tied to a white or merle coat. A dog with these signs still
+    needs a vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Deaf from puppyhood (Beauceron): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene CDH23. In the study, the five parents known to carry it had
+    one copy and could hear, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and
+    two carriers can have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Deaf from puppyhood (Beauceron): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene CDH23. In Beaucerons, this pair goes with deafness in both
+    ears from puppyhood, which has nothing to do with coat colour. All 12 deaf dogs in the study had this pair. A deaf
+    puppy shows it in how it behaves, and a hearing test at a vet's settles it. If your dog hears well, ask for the
+    test to be repeated.
+studies:
+- note: pmid-36308003
+  quote: q1
+  role: anchor
+  trait: early_deafness
+  population: >-
+    Beaucerons: 12 deaf dogs, 5 known carriers and 90 other dogs of the breed
+  study_design: family study
+  statistical_test: >-
+    Finding the stretch of DNA the deaf dogs share, reading the whole genome of one and counting copies of the change
+  curator: claude-fable-5-2

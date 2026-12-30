@@ -1,0 +1,58 @@
+gene: COL6A3
+group: weak_muscles_young_lead
+trait: weak_muscles_young
+verdict: added
+verdict_reason: >-
+  A one-letter deletion in COL6A3 found in two American Staffordshire Terrier littermates with a muscle illness. Tier
+  F: collagen VI was missing from the muscle of both dogs (pmid-37706358#q5), and both had two copies
+  (pmid-37706358#q1). Two dogs of one litter; the parents and the healthy littermates were not tested
+  (pmid-37706358#q2), which the one-copy text says. The paper prints a place on another assembly (pmid-37706358#q6): on
+  CanFam3.1, 25:48005970 CG>C shifts the frame at codon 2133 of XM_022409537.1, reverse strand, with a stop 109 codons
+  on, as printed.
+tier:
+  value: F
+  cites:
+  - pmid-37706358#q5
+  - pmid-37706358#q1
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-37706358#q1
+- token: 'position_from_codon'
+  cites:
+  - pmid-37706358#q6
+genotypes:
+- genotype: C/C
+  state: risk
+  phenotype: 'Weak muscles (American Staffordshire): two copies'
+  conclusion: >-
+    Your dog carries two copies of a missing letter in the gene COL6A3. In two American Staffordshire Terrier
+    littermates with this pair, the walk changed and the joints stiffened from six to seven months of age, and a
+    protein that holds muscle together was missing from their muscle. Both were alive at about 20 months, getting up
+    and walking without help. Only these two dogs are known. If your dog is grown and moves freely, ask for the test to
+    be repeated; if its joints stiffen, show your vet this result.
+- genotype: C/CG
+  state: neutral
+  phenotype: 'Weak muscles (American Staffordshire): one copy'
+  conclusion: >-
+    Your dog carries one copy of a missing letter in the gene COL6A3. The study tested only the two sick dogs, so what
+    one copy does is not known from it. Their parents showed no signs, and in people and other dogs illnesses of this
+    kind mostly take two changed copies.
+- genotype: CG/CG
+  state: neutral
+  phenotype: 'Weak muscles (American Staffordshire): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene COL6A3, and none of the missing letter found in two American
+    Staffordshire Terriers. Other changes, in this gene and others, bring weak muscles, and this result does not read
+    them all.
+studies:
+- note: pmid-37706358
+  quote: q5
+  role: anchor
+  trait: weak_muscles_young
+  population: >-
+    Two sick American Staffordshire Terrier littermates
+  study_design: case report
+  statistical_test: >-
+    Reading the whole genome of one dog and staining the muscle of both for the protein
+  curator: claude-fable-5-2

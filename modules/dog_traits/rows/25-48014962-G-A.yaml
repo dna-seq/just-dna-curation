@@ -1,0 +1,52 @@
+gene: COL6A3
+group: weak_muscles_young_lead
+trait: weak_muscles_young
+verdict: added
+verdict_reason: >-
+  An early stop in COL6A3, at arginine 1576, found in one family of Labrador Retrievers with a muscle illness. Tier B:
+  two sick littermates with two copies, and the healthy parents and a healthy brother with one (pmid-32439203#q1, #q2);
+  none of 105 unrelated Labradors had a copy (pmid-32439203#q3). One litter, so no pair is marked a risk. The harm is
+  predicted. The paper prints the place (pmid-32439203#q6).
+tier:
+  value: B
+  cites:
+  - pmid-32439203#q2
+  - pmid-32439203#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-32439203#q2
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Possible muscle weakness (Labrador): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene COL6A3. This change was found in one litter of Labrador
+    Retrievers: two puppies with this pair had bent and loose joints and weak muscles from five to six months of age,
+    slowly getting worse, and one was alive and walking at 31 months. The change cuts the protein short. One litter is
+    little to go on. If your dog moves freely, ask for the test to be repeated; if its joints stiffen or it tires, show
+    your vet this result.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Possible muscle weakness (Labrador): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene COL6A3. In the one family studied, the father, the mother
+    and a brother of the sick puppies had one copy and were healthy.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Possible muscle weakness (Labrador): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version here in the gene COL6A3, the ordinary pair, and none of the change
+    found in one family of Labrador Retrievers. Other changes, in this gene and others, bring weak muscles, and this
+    result does not read them all.
+studies:
+- note: pmid-32439203
+  quote: q2
+  role: anchor
+  trait: weak_muscles_young
+  population: >-
+    One family of Labrador Retrievers with two sick littermates, and 105 unrelated Labradors
+  study_design: family study
+  statistical_test: >-
+    Reading the whole genome of one sick dog and counting copies of the change
+  curator: claude-fable-5-2

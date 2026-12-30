@@ -1696,3 +1696,7 @@ separately, not by my own arithmetic agreeing with itself.
   Still whole in the cache for a thirteenth batch: COL6A1, COL6A3's three, COL5A1, CARD9, CARMIL2, AKNA, ASPRV1, ALOXE3, CASR, CDH23, CLCN1, CNP, COL11A1, AMPD2, ARHGEF10, ADAMTS3, ATP7B with ATP7A.
   14:00 CET: the twelfth batch's logs are read: rows, reader, indels and quotes exit 0 (786 quotes located); alleles exit 4 (106 computed, the two old coat places unread, 6 unverified, one more than before and not yet looked at);
   trial export exit 0 (324 variant lines, 259 study lines). The module seat's files are restored and the batch landed. Dog traits 0.1.8 (101 places) is on the test registry (the module seat, 656713920).
+- 2026-12-30, about 15:30 CET: the twelfth dog batch is on main (24df8ebda) and announced (656719203). The thirteenth is written: five rows (`dog/notes_d13.py`, `dog/rows_d13.py`, `dog/places_d13.py`, README lines in
+  `dog/readme/d13.txt`), one local commit in the worktree `cur-push`; its checks run from `r13/run.sh` in the session scratchpad. The module seat's three files are changed for the run only: restore them with git before landing.
+  Open: which label the alleles check newly counts as unverified (six where it counted five); the public-dog lookup at 25:48014962, which failed. The kit pin is at v0.8.36 (the machine's batch).
+  Still whole in the cache: CARD9, ASPRV1, ALOXE3 (places checked in `places_d13.py`), CASR, CLCN1, COL11A1, AMPD2, ARHGEF10, ADAMTS3, ATP7B with ATP7A, CNP.
