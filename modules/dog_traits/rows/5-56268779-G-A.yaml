@@ -1,0 +1,56 @@
+gene: AGRN
+group: dancing_hind_legs_lead
+trait: dancing_hind_legs
+verdict: added
+verdict_reason: >-
+  A change in AGRN, arginine 1710 to histidine, behind weak hind legs in Doberman Pinschers, in dogs that lift their
+  hind legs in turn and in dogs that walk crouched. Tier A: all 28 sick Dobermans had two copies (pmid-42650767#q1) and
+  25 healthy ones one or none (pmid-42650767#q2); of 31 dogs with two copies 28 were sick (pmid-42650767#q3, #q4); no
+  dog of 53 other breeds had it (pmid-42650767#q6). One study of one breed; no test of the protein. Among 1,047
+  Dobermans whose health was not known, 34 had two copies (pmid-42650767#q5), which the text says. The paper prints the
+  place (pmid-42650767#q10).
+tier:
+  value: A
+  cites:
+  - pmid-42650767#q1
+  - pmid-42650767#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-42650767#q1
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Weak hind legs (Doberman): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene AGRN. In Doberman Pinschers, this pair goes with weak hind
+    legs in grown dogs, in one of two forms: the dog lifts and shifts its hind legs in turn while standing and sits
+    down often, or it stands crouched and hops with both hind legs. The hind legs lose muscle and tire, and the front
+    legs can follow. All 28 sick Dobermans in the study had this pair; of 31 dogs with the pair 28 were sick, at ages
+    from 11 months to 8 years. About 3 in 100 Dobermans of unknown health carried the pair, so how many of them fall
+    ill is not known. Tell your vet about this result if your dog begins to shift or crouch on its hind legs.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Weak hind legs (Doberman): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene AGRN. In the study, healthy Dobermans had one copy or none
+    and the sick dogs all had two, so one copy is a carrier. A dog with one copy passes it to about half of its
+    puppies, and two carriers can have sick puppies. About one Doberman in four carried one copy.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Weak hind legs (Doberman): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene AGRN, the ordinary pair, and none of the change found in
+    Doberman Pinschers. Weak hind legs have many other causes. A dog with these signs still needs a vet.
+studies:
+- note: pmid-42650767
+  quote: q1
+  role: anchor
+  trait: dancing_hind_legs
+  population: >-
+    Doberman Pinschers: 28 sick dogs and 28 others with a health record, and 1,047 of unknown health; 536 dogs of 53
+    other breeds
+  study_design: case-control
+  statistical_test: >-
+    Reading the whole genome of four sick dogs and counting copies of the change
+  curator: claude-fable-5-2

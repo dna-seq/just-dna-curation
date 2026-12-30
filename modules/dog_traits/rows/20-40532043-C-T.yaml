@@ -1,0 +1,65 @@
+gene: COL7A1
+group: skin_blisters_lead
+trait: skin_blisters
+verdict: added
+verdict_reason: >-
+  An early stop in COL7A1, at arginine 1527, behind skin that blisters in newborn Central Asian Shepherd Dogs. Tier F:
+  the protein was missing from the sick puppies' skin (pmid-28493971#q5); both sick littermates had two copies and the
+  parents and healthy littermates one (pmid-28493971#q1); 13 of 47 dogs of the breed had one copy, and no dog of five
+  related breeds any (pmid-28493971#q2). Two sick puppies of one litter only. The survey met one dog with one copy and
+  none with two (pmid-36848397#q100). The paper prints the place (pmid-28493971#q6).
+tier:
+  value: F
+  cites:
+  - pmid-28493971#q5
+  - pmid-28493971#q1
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-28493971#q1
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Blistering skin from birth: no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version here in the gene COL7A1, the ordinary pair, and none of the change
+    found in Central Asian Shepherd Dogs. Golden Retrievers have another change of this gene, which this result does
+    not read.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Blistering skin from birth: one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene COL7A1. In the study, the parents and healthy littermates of
+    the sick puppies and 13 of 47 Central Asian Shepherd Dogs had one copy, so one copy is a carrier. A dog with one
+    copy passes it to about half of its puppies, and two carriers can have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Blistering skin from birth: two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene COL7A1. In Central Asian Shepherd Dogs, this pair goes
+    with skin and a mouth that blister from birth. Two newborn puppies of one litter had this pair and severe blisters,
+    and were put to sleep soon after birth; the protein that anchors the skin was missing from their skin. Only these
+    two sick puppies are known. The blisters show at birth, so a grown dog with sound skin and this result should have
+    the test repeated.
+studies:
+- note: pmid-28493971
+  quote: q5
+  role: anchor
+  trait: skin_blisters
+  population: >-
+    Central Asian Shepherd Dogs: 2 sick newborn littermates, their family and 47 dogs of the breed; 143 dogs of five
+    related breeds
+  study_design: family study
+  statistical_test: >-
+    Reading the whole genome of one sick puppy, counting copies of the change and staining the skin for the protein
+  curator: claude-fable-5-2
+- note: pmid-36848397
+  quote: q100
+  role: other
+  trait: skin_blisters
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-fable-5-2

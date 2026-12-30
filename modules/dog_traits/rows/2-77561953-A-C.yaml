@@ -1,0 +1,68 @@
+gene: ALPL
+group: soft_bones_lead
+trait: soft_bones
+verdict: added
+verdict_reason: >-
+  A change in ALPL, valine 434 to glycine, behind bones that do not harden in Karelian Bear Dog puppies. Tier A: all
+  seven sick puppies, of three litters, had two copies (pmid-30700765#q1); no healthy dog of 502 of the breed had two
+  (pmid-30700765#q2, #q3) and no dog of 303 of other breeds had the change (pmid-30700765#q4). One study of one breed,
+  and no test of the changed protein. The survey met 23 dogs with one copy and none with two (pmid-36848397#q98). The
+  place is the survey's (pmid-36848397#q98) and the codon's: on XM_005617214.3, reverse strand, it is codon 434, as
+  printed.
+tier:
+  value: A
+  cites:
+  - pmid-30700765#q1
+  - pmid-30700765#q4
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-30700765#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q98
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Soft bones in puppies: no copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene ALPL, the ordinary pair, and none of the change found in
+    Karelian Bear Dogs. Poor growth and weak bones in a puppy have other causes. A dog with these signs still needs a
+    vet.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Soft bones in puppies: one copy'
+  conclusion: >-
+    Your dog carries one copy of the C version in the gene ALPL. About 17 in 100 Karelian Bear Dogs in the study had
+    one copy and none of them was ill, so one copy is a carrier. A dog with one copy passes it to about half of its
+    puppies, and two carriers can have sick puppies.
+- genotype: C/C
+  state: risk
+  phenotype: 'Soft bones in puppies: two copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene ALPL. In Karelian Bear Dogs, this pair goes with bones
+    that do not harden in puppies. All seven sick puppies in the study had this pair and no healthy dog did. In two
+    litters the puppies had seizures and did not thrive, and were put to sleep before three weeks of age; in a third
+    the illness showed after a month of age, as bones that did not harden. In a survey of about a million dogs, none
+    carried two copies, so if your dog is grown and well, ask for the test to be repeated.
+studies:
+- note: pmid-30700765
+  quote: q1
+  role: anchor
+  trait: soft_bones
+  population: >-
+    Karelian Bear Dogs: 7 sick puppies of three litters and 502 healthy dogs; 303 dogs of eight other breeds
+  study_design: case-control
+  statistical_test: >-
+    Reading the coding DNA of one sick puppy and counting copies of the change
+  curator: claude-fable-5-2
+- note: pmid-36848397
+  quote: q98
+  role: other
+  trait: soft_bones
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-fable-5-2

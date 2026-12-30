@@ -1,0 +1,68 @@
+gene: ANLN
+group: failing_lungs_lead
+trait: failing_lungs
+verdict: added
+verdict_reason: >-
+  An early stop in ANLN, at arginine 11, behind lungs that fail in young Dalmatians. Tier A: all seven sick dogs had
+  two copies, with a parent and a grandparent carrying one (pmid-28222102#q1); of 176 healthy Dalmatians three had one
+  copy and none two (pmid-28222102#q2, #q3); no Pointer of 31 had it (pmid-28222102#q4). One study of one breed and one
+  family; the harm is predicted. The survey met nine dogs with one copy and none with two (pmid-36848397#q99). The
+  place is the survey's (pmid-36848397#q99) and the codon's: on XM_539518.5, forward strand, it is codon 11, a stop, as
+  printed.
+tier:
+  value: A
+  cites:
+  - pmid-28222102#q1
+  - pmid-28222102#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-28222102#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q99
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Failing lungs (Dalmatian): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene ANLN, the ordinary pair, and none of the change found in
+    Dalmatians. Laboured breathing has many other causes, and it needs a vet at once.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Failing lungs (Dalmatian): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene ANLN. In the study, a parent and a grandparent of sick dogs
+    and three of 176 healthy Dalmatians had one copy, so one copy is a carrier. A dog with one copy passes it to about
+    half of its puppies, and two carriers can have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Failing lungs (Dalmatian): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene ANLN. In Dalmatians, this pair goes with lungs that fail
+    in young dogs: fast and laboured breathing that gets worse until the dog has to be put to sleep. All seven sick
+    dogs in the study had this pair and no healthy Dalmatian of 176 did. Some of the sick dogs also had water on the
+    brain or a missing kidney. In a survey of about a million dogs, none carried two copies, so if your dog is grown
+    and well, ask for the test to be repeated. A young dog with this result that breathes fast or with effort needs a
+    vet at once.
+studies:
+- note: pmid-28222102
+  quote: q1
+  role: anchor
+  trait: failing_lungs
+  population: >-
+    Dalmatians: 7 sick dogs and 5 relatives of one family, and 176 healthy dogs; 31 Pointers
+  study_design: family study
+  statistical_test: >-
+    Finding the stretch of DNA the sick dogs share, reading the whole genome of one and counting copies of the change
+  curator: claude-fable-5-2
+- note: pmid-36848397
+  quote: q99
+  role: other
+  trait: failing_lungs
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-fable-5-2

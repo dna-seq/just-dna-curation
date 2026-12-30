@@ -1,0 +1,57 @@
+gene: ARSB
+group: cloudy_eyes_bent_bones_lead
+trait: cloudy_eyes_bent_bones
+verdict: added
+verdict_reason: >-
+  An early stop in ARSB, at glutamine 99, found in one Great Dane puppy with mucopolysaccharidosis VI. Tier B: one sick
+  dog with two copies, its healthy parents and a grandmother with one (pmid-29157190#q1), and no copy in 200 healthy
+  dogs, 15 Great Danes among them (pmid-29157190#q2), so no pair is marked a risk. A stop this early is expected to
+  leave no enzyme (pmid-29157190#q5), and other changes of this gene bring the same illness in other breeds. The paper
+  prints no place: 3:27870445 C>T is codon 99 on NM_001048133.1, forward strand, a stop, as printed.
+tier:
+  value: B
+  cites:
+  - pmid-29157190#q1
+  - pmid-29157190#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-29157190#q1
+- token: 'position_from_codon'
+  cites:
+  - pmid-29157190#q5
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Possible storage illness (ARSB): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version here in the gene ARSB, the ordinary pair, and none of the change found
+    in one Great Dane. Other changes of this gene bring the same illness in other breeds, and this result does not read
+    them all.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Possible storage illness (ARSB): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene ARSB. The study describes one sick dog with two copies, so
+    what one copy does rests on its healthy relatives alone. The puppy's father, mother and grandmother had one copy
+    and were healthy.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Possible storage illness (ARSB): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene ARSB. This change was found in one Great Dane puppy with
+    an illness in which a waste product builds up in the cells, bending the bones and clouding the eyes; the puppy was
+    put to sleep at six months of age. The change cuts the protein short, and other changes of this gene bring the same
+    illness in other breeds. One dog is little to go on. If your dog is grown and well, ask for the test to be
+    repeated; if a puppy grows poorly or its eyes turn cloudy, show your vet this result.
+studies:
+- note: pmid-29157190
+  quote: q1
+  role: anchor
+  trait: cloudy_eyes_bent_bones
+  population: >-
+    One sick Great Dane puppy, its relatives and 200 healthy dogs
+  study_design: case report
+  statistical_test: >-
+    Reading the gene in one sick puppy and counting copies of the change in relatives and healthy dogs
+  curator: claude-fable-5-2

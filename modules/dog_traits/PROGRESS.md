@@ -31,6 +31,16 @@ The curator's order of work for this module, and why that order.
 
 ## Done
 
+- **Seven more rows, 2026-12-30, the twelfth batch**, which makes 108 rows, in five new sections and one older one. Tier F: COL7A1. Tier A: ALPL, ANLN, AGRN, ARSB's Miniature Pinscher change. Tier B: ARSB's change
+  found in one Great Dane, and CLN6's found in two Australian Shepherds, where no pair is marked a risk. What to know about them:
+  - **All seven papers were read whole.**
+  - **AGRN**: of 31 Dobermans with two copies 28 were sick, and 34 of 1,047 Dobermans of unknown health had two copies (pmid-42650767#q3, #q5); the text says that how many fall ill is not known.
+  - **CLN6**: no healthy Australian Shepherd of 637 had even one copy, and other sick dogs of the breed had none (pmid-21234413#q2, #q4), so the one-copy text says its effect is not known.
+  - **ARSB's Miniature Pinscher change**: the paper counts 18 dogs with two copies over 17 years and does not say that each was sick.
+  - **Three are in the survey** (ALPL, ANLN, COL7A1), none with a dog carrying two copies.
+  - **Real dogs:** DO242 of the public file has one copy at AGRN. None of the 219 public dogs has a change at the other places; at ANLN and COL7A1 the file lists the place and every dog read has none.
+  - **CYB5R3 (blue gums, Pit Bull Terriers) waits, no row.** The assembly's one transcript of the gene is not whole (883 coding letters), and the scout's place reads codon 212 on it where the paper prints 219.
+
 - **Nine more rows, 2026-12-30, the eleventh batch**, which makes 101 rows, in four new sections and three older ones. Tier F: CNGA3's two changes, BIN1, CCDC39. Tier S: CNTNAP1. Tier A: ATG4D, CAPN1, COL9A3, ALDH5A1.
   What to know about them:
   - **All eight papers were read whole.** They came by `curate fetch` from the part of the scout's table that rests on OMIA alone.

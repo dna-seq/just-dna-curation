@@ -72,6 +72,11 @@ traits:
   wasting_muscles: null        # muscles that waste from about six months of age (centronuclear myopathy)
   short_legs_eye_defects: null  # short, bent legs with eye defects from puppyhood (oculoskeletal dysplasia)
   puppy_brain_illness: null    # seizures, crying out and deep sleep in young puppies
+  soft_bones: null             # bones that do not harden in puppies (hypophosphatasia)
+  failing_lungs: null          # lungs that fail in young dogs (acute respiratory distress syndrome)
+  cloudy_eyes_bent_bones: null  # cloudy eyes, bent bones and stunted growth from waste in the cells (mucopolysaccharidosis VI)
+  skin_blisters: null          # skin and a mouth that blister from birth (epidermolysis bullosa)
+  dancing_hind_legs: null      # weak hind legs in grown dogs, with a shifting or crouched stance
 
 tiers:
   - name: F
@@ -266,8 +271,8 @@ groups:
     method: expert-curated
     category: "A slow failing of the brain that ends in death (ceroid lipofuscinosis)"
     source: >-
-      the papers with PMID 16033706, 27203721, 31101435, 30956123, 25551667, 26762174, 27211611, 24953404 and
-      31687336, with positions and counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 16033706, 27203721, 31101435, 30956123, 25551667, 26762174, 27211611, 24953404, 31687336 and
+      21234413, with positions and counted dogs from Donner 2023 (PMID 36848397)
   early_deafness_lead:
     method: expert-curated
     category: "Deafness in both ears from early life"
@@ -429,6 +434,31 @@ groups:
     category: "Seizures, crying out and deep sleep in young puppies (succinic semialdehyde dehydrogenase deficiency)"
     source: >-
       the paper with PMID 32887425
+  soft_bones_lead:
+    method: expert-curated
+    category: "Bones that do not harden in puppies, with poor growth and seizures (hypophosphatasia)"
+    source: >-
+      the paper with PMID 30700765, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  failing_lungs_lead:
+    method: expert-curated
+    category: "Lungs that fail in young dogs (acute respiratory distress syndrome)"
+    source: >-
+      the paper with PMID 28222102, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  cloudy_eyes_bent_bones_lead:
+    method: expert-curated
+    category: "Cloudy eyes, bent bones and stunted growth, from waste in the cells (mucopolysaccharidosis VI)"
+    source: >-
+      the papers with PMID 32985704 and 29157190
+  skin_blisters_lead:
+    method: expert-curated
+    category: "Skin and a mouth that blister from birth (epidermolysis bullosa)"
+    source: >-
+      the paper with PMID 28493971, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  dancing_hind_legs_lead:
+    method: expert-curated
+    category: "Weak hind legs in grown dogs, with a shifting or crouched stance (a myasthenic syndrome of Dobermans)"
+    source: >-
+      the paper with PMID 42650767
 
 directions: [higher, lower, unknown]
 
@@ -456,7 +486,9 @@ weight_scales:
       bent_bones_lead, sleep_attacks_lead,
       brittle_bones_lead, young_heart_death_lead, exercise_muscle_pain_lead,
       fragile_skin_lead, cleft_lip_lead,
-      day_blindness_lead, wasting_muscles_lead, short_legs_eye_defects_lead, puppy_brain_illness_lead]
+      day_blindness_lead, wasting_muscles_lead, short_legs_eye_defects_lead, puppy_brain_illness_lead,
+      soft_bones_lead, failing_lungs_lead, cloudy_eyes_bent_bones_lead,
+      skin_blisters_lead, dancing_hind_legs_lead]
 
 significance:
   # Not the human bars: 5e-8 belongs to a scan of a million tests, and these papers test one change in a few
@@ -661,5 +693,20 @@ heritability_unknown:
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs
   puppy_brain_illness_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  soft_bones_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  failing_lungs_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  cloudy_eyes_bent_bones_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  skin_blisters_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  dancing_hind_legs_lead: >-
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs

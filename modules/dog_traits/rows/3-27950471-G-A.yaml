@@ -1,0 +1,59 @@
+gene: ARSB
+group: cloudy_eyes_bent_bones_lead
+trait: cloudy_eyes_bent_bones
+verdict: added
+verdict_reason: >-
+  A change in ARSB, glycine 304 to arginine, behind mucopolysaccharidosis VI in Miniature Pinschers. Tier A: every
+  tested Miniature Pinscher with the signs had two copies (pmid-32985704#q2) and healthy dogs one or none
+  (pmid-32985704#q3); over 17 years 18 of 427 dogs tested had two copies (pmid-32985704#q1). One laboratory's testing
+  of one breed; the paper does not say that each of the 18 was sick, and no test of the protein was made in dogs. The
+  paper prints no place: 3:27950471 G>A is codon 304 on NM_001048133.1, forward strand, glycine to arginine, as
+  printed.
+tier:
+  value: A
+  cites:
+  - pmid-32985704#q1
+  - pmid-32985704#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-32985704#q1
+- token: 'position_from_codon'
+  cites:
+  - pmid-32985704#q1
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Cloudy eyes, bent bones: two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene ARSB. In Miniature Pinschers, this pair goes with an
+    illness in which a waste product builds up in the cells: cloudy eyes early in life, a misshapen face, spine and
+    legs, and stunted growth. Every tested Miniature Pinscher with these signs had this pair, and healthy dogs did not.
+    Sick dogs need much nursing and are put to sleep as puppies or young adults. Over 17 years one laboratory found 18
+    dogs with the pair, two of them of mixed breed. If your dog is grown and well, ask for the test to be repeated.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Cloudy eyes, bent bones: one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene ARSB. Of 427 dogs tested, 78 had one copy, and healthy
+    Miniature Pinschers had one copy or none, so one copy is a carrier. A dog with one copy passes it to about half of
+    its puppies, and two carriers can have sick puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Cloudy eyes, bent bones: no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version here in the gene ARSB, the ordinary pair, and none of the change found
+    in Miniature Pinschers. Miniature Schnauzers and other breeds have other changes of this gene, which this result
+    does not read.
+studies:
+- note: pmid-32985704
+  quote: q1
+  role: anchor
+  trait: cloudy_eyes_bent_bones
+  population: >-
+    425 Miniature Pinschers and two dogs of mixed breed tested by one laboratory over 17 years, three sick dogs read in
+    full
+  study_design: case series
+  statistical_test: >-
+    Reading the gene in sick dogs and counting copies of the change in dogs sent for testing
+  curator: claude-fable-5-2

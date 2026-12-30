@@ -1,5 +1,8 @@
 ## 2026-12-30
 
+- **Dog traits: seven more places, 108 in all, with five new sections** (curated, not yet built). New sections: bones that do not harden in puppies (ALPL, Karelian Bear Dogs), lungs that fail in young dogs (ANLN, Dalmatians),
+  cloudy eyes and bent bones (ARSB, two changes: Miniature Pinschers, one Great Dane), skin that blisters from birth (COL7A1, Central Asian Shepherd Dogs) and weak hind legs of grown Dobermans (AGRN). New in an older section: a
+  change of CLN6 found in two Australian Shepherds. Seven new notes, all papers read whole.
 - **dog_traits 0.1.8 is on the test registry:** nine more places, 101 in all, four new sections. 27 new variant lines and 14 study lines; no earlier line changed, and each text equals its row.
   The alleles check ended unknown over the two old coat places alone. Not yet read on real dogs.
 - **Dog traits: nine more places, 101 in all, with four new sections** (curated, not yet built). New sections: blindness in daylight (CNGA3, two changes: a German Shepherd, Labradors), muscles that waste (BIN1, Great Danes),
