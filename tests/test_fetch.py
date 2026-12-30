@@ -66,6 +66,9 @@ def service(monkeypatch: pytest.MonkeyPatch) -> Iterator[tuple[Service, str]]:
             if "-mmc" in self.path:  # the publisher's static host: only the paths it was given
                 body = state.cdn.get(self.path)
                 return (200, body) if body is not None else (404, b"")
+            if self.path.startswith(("/doi/", "/esm/")):  # an article's page and Springer Nature's static host
+                body = state.cdn.get(self.path)
+                return (200, body) if body is not None else (404, b"")
             if self.path.startswith("/open-data/?"):
                 return state.store_status, listing(state.store, self.path.split("prefix=")[1])
             if self.path.startswith("/open-data/"):
@@ -533,11 +536,70 @@ def test_the_publisher_is_not_asked_unless_the_supplement_was(service, tmp_path:
 
 def test_a_publisher_whose_pattern_is_unknown_is_said_so_rather_than_guessed_at(service, tmp_path: Path) -> None:
     state, base = service
-    state.search = search([{**PAYWALLED, "doi": "10.1038/ng.3021"}])
+    state.search = search([{**PAYWALLED, "doi": "10.1001/jama.2016.0291"}])
     got = run(base, tmp_path, supplement=True)
     assert got.supplement is Supplement.NOT_IN_EUROPEPMC
     assert "no supplementary-file pattern is known" in got.supplement_detail
     assert not any("/crossref" in r or "-mmc" in r for r in state.requests), "nothing is probed on a guess"
+
+
+# Springer Nature's route (RM47), measured 2026-12-30 on Nikpay 2015 (DOI 10.1038/ng.3396): the article's page names
+# five files under its DOI on the static host, numbered 54 to 58, four workbooks and a PDF.
+SN_DOI = "10.1038/ng.3396"
+SN_FOLDER = "/esm/art%3A10.1038%2Fng.3396/MediaObjects/"
+SN_NAMES = ("41588_2015_BFng3396_MOESM54_ESM.xlsx", "41588_2015_BFng3396_MOESM57_ESM.pdf")
+
+
+def sn_page(*links: str) -> bytes:
+    return ("<html><body>" + "".join(f'<a href="https://static-content.springer.com{x}">file</a>' for x in links)
+            + "</body></html>").encode()
+
+
+def sn_run(base: str, tmp_path: Path, **kw):
+    return fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch", crossref=base + "/crossref",
+                 cdn=base + "/cdn", resolver=base + "/doi", esm=base + "/esm", **kw)
+
+
+def test_springer_natures_files_are_read_off_the_articles_own_page(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search = search([{**PAYWALLED, "doi": SN_DOI}])
+    other = "/esm/art%3A10.1038%2Fng.9999/MediaObjects/41588_2015_BFng9999_MOESM1_ESM.xlsx"  # another article's file
+    picture = SN_FOLDER + "41588_2015_BFng3396_Fig1_ESM.jpg"
+    state.cdn = {"/doi/" + SN_DOI: sn_page(*(SN_FOLDER + n for n in SN_NAMES), other, picture, SN_FOLDER + SN_NAMES[0]),
+                 **{SN_FOLDER + n: f"body of {n}".encode() for n in SN_NAMES},
+                 other: b"not ours", picture: b"a picture"}
+    got = sn_run(base, tmp_path, supplement=True)
+    assert (got.supplement, got.supplement_from) == (Supplement.IN_HAND, "publisher")
+    assert got.supplement_files == SN_NAMES, "each file once, in name order; no other article's file and no picture"
+    for n in SN_NAMES:
+        assert (tmp_path / f"pmid-{PMID}.suppl-{n}").read_bytes() == f"body of {n}".encode()
+    asked = [r for r in state.requests if r.startswith(("/doi/", "/esm/"))]
+    assert asked == ["/doi/" + SN_DOI, *(SN_FOLDER + n for n in SN_NAMES)], "one page, then its files, and nothing else"
+    assert not any("/crossref" in r for r in state.requests)
+
+
+def test_a_page_that_names_no_file_says_so_and_asks_the_host_for_nothing(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search = search([{**PAYWALLED, "doi": SN_DOI}])
+    state.cdn = {"/doi/" + SN_DOI: sn_page()}
+    got = sn_run(base, tmp_path, supplement=True)
+    assert got.supplement is Supplement.NOT_IN_EUROPEPMC and got.supplement_files == ()
+    assert "names no supplementary file" in got.supplement_detail
+    assert not any(r.startswith("/esm/") for r in state.requests)
+
+
+def test_a_page_that_does_not_answer_is_said_so_and_is_not_no_supplement(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search = search([{**PAYWALLED, "doi": SN_DOI}])
+    got = sn_run(base, tmp_path, supplement=True)
+    assert got.supplement_files == () and "page did not answer (HTTP 404" in got.supplement_detail
+
+
+def test_a_file_the_page_names_and_the_host_does_not_serve_is_left_out_and_the_rest_kept(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search = search([{**PAYWALLED, "doi": SN_DOI}])
+    state.cdn = {"/doi/" + SN_DOI: sn_page(*(SN_FOLDER + n for n in SN_NAMES)), SN_FOLDER + SN_NAMES[1]: b"%PDF-1.4"}
+    assert sn_run(base, tmp_path, supplement=True).supplement_files == (SN_NAMES[1],)
 
 
 def test_no_publisher_identifier_means_no_path_is_built(service, tmp_path: Path) -> None:

@@ -1,5 +1,9 @@
 ## 2026-12-30
 
+- **`curate fetch --supplement` reaches Springer Nature's files for a Nature-family article** (DOIs beginning 10.1038). Their hosts
+  answered a plain request again today, after refusing every one since 25 December. The file names carry a journal number, a year and a
+  numbering that starts anywhere, so they are read off the article's own page, and only links under that article's DOI are taken. Run on
+  Nikpay 2015 (PMID 26343387) it brought five files, four workbooks and a PDF. Other Springer prefixes are not measured.
 - **The eye and hair colour model has the text a reader is given with it** (`modules/skin_looks/colour_model/STATEMENT.md`): the people
   it was fitted and tested on, how the colours were sorted, how often it agrees with each colour, what could not be checked and what is
   not claimed. Counted per colour, the hair model's single guess was right for no blond person of 47, so a result shows probabilities.

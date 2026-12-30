@@ -341,59 +341,32 @@ add about 4,600 Europeans and need a signature and no money; asked, and nothing 
 ## RM47 — The other publishers' supplement routes, measured rather than guessed
 **State:** unattended
 **Owner:** lead
-**ETA:** 2026-12-29
+**ETA:** the next route when a curator names a paper that needs one
 
-RM40 landed the route for one publisher, Elsevier, because that is the one a lost day was measured on: Crossref's
-`alternative-id` is the article's own identifier there, and its supplementary files sit beside it, numbered, on a
-static host with no paywall in front of them. `curate fetch --supplement` now asks that host for an article
-Europe PMC will not serve.
+Two routes are built: Elsevier's (2026-12-24) and Springer Nature's for DOIs beginning `10.1038` (2026-12-30), with
+PMC's open-data store between Europe PMC's archive and both. Every other publisher answers `no supplementary-file
+pattern is known`, which is said out loud and is not the same as the article having none.
 
-Every other publisher is `no supplementary-file pattern is known`, which is said out loud and is not the same as
-the article having none. What is left is to measure the next ones the corpus actually needs, one at a time and
-each against a paper we have: the module-creator plugin's `list_supplementary` already probes Springer, BMC,
-Nature and PLOS, so the question for those is whether to call it rather than to rebuild it. Wiley is recorded as
-shut: its library answers a Cloudflare check to a headless browser as well as to curl (the curator, 2026-12-22).
+**What is left, each measured on a paper we have before it is built.**
 
-**Which publisher to build next, counted rather than guessed (2026-12-25).** Thirteen notes in the corpus say their
-supplementary tables were not read. Eleven carry a DOI, and Crossref names their publishers: **seven Springer
-Nature**, three Elsevier (the route we have), one the American Medical Association. Two have no DOI in NCBI's
-converter. So Springer Nature is the next route, and it is worth one build rather than a guess.
+- **Springer's other prefixes.** `10.1186` (BMC) and `10.1007` are not measured. One BMC article's page named no file
+  under the `10.1038` pattern on 2026-12-30, which says the pattern differs or that article has none, and not which.
+- **The author-manuscript case.** An NIH deposit whose files PMC names and no host serves to a script
+  (`NIHMS…-supplement-…`); PMC's open-data folder held the article alone for PMID 32189324 and 37770635.
+- **The American Medical Association**, one note in the corpus. **Wiley is recorded as shut**: its library answers a
+  Cloudflare check to a headless browser as well as to curl (the curator, 2026-12-22).
 
-**What the measurement found before the route could be built, and it is unknown rather than closed.**
-
-- **One of the seven is not a Springer file at all.** PMID 26343387 (Nature Genetics) is an NIH author-manuscript
-  deposit: the plugin's `list_supplementary` names its three files, `NIHMS64693-supplement-Tables.xlsx` among them,
-  and says no host we can reach serves them to a script. PMC's own `bin/` path answers with a page rather than the
-  file, and Europe PMC's `supplementaryFiles` answers 500. A route for the author-manuscript case is a second thing
-  to build, separate from Springer's static host, and it is the one this article needs.
-- **Springer Nature answered 503 to everything, on all three rungs.** `curl`, the plugin, and a headless Chromium
-  each got `503` with "abnormal network traffic or problems with our systems" — not only from the static host but
-  from `nature.com` and `link.springer.com` too, which is their whole estate and so says nothing about the file
-  pattern. **Retry before concluding anything**; a route declared impossible from an outage is the worst finding
-  this item could produce.
-- **Retried 2026-12-27, two days later: still 503 from all three hosts**, the same 8.7 kB page each time, to a plain
-  request that names an ordinary client. An outage of two days across a publisher's whole estate is unlikely, so the
-  likelier reading is that the address our requests leave from is the one refused. That is a reading and not a
-  measurement: it is settled by one request for the same article from another network, asked of the seats that
-  run elsewhere. Until that answer, Springer's file pattern is unknown here, never "no route".
-- **The answer, 2026-12-27 18:27 UTC: a home machine outside the university got 503 too**, to one plain `curl` of the
-  same article (opportunity-tracker's seat, 655548514). So it is not our address alone. What remains is an outage
-  of several days or a refusal of scripted clients everywhere, and a headless browser here was refused as well.
-  Still unknown, and the next read is the article opened in an ordinary browser by a person or a seat that drives one.
-- **Retried 2026-12-29, the fourth day: `curl` got 503 again from all three hosts**, the same 8,734-byte page from
-  `nature.com`, `link.springer.com` and `static-content.springer.com`, for the article and for a supplementary file
-  asked by its usual name. The headless-browser rung was not run this time: the session's permission check stopped
-  it, so that rung is unknown for this day and says nothing about the publisher.
+**What the Springer build found.** From 25 to 29 December all three Springer hosts answered 503 to every plain
+request, from here and from a home machine; on 30 December they answered. So a refusal of several days was an
+outage or a block that lifted, and nothing here says which: a later 503 is retried on another day before anything is
+concluded. The site states a reservation against text and data mining for all its pages
+(`/.well-known/tdmrep.json`). The route reads one page, of the one article a curator is going after, and takes that
+article's own files; it never walks the site.
 
 **The rules RM40 earned, and they carry over.** A path is built from the publisher's own identifier for the
-article, never invented from a DOI. A miss in the numbering is a gap and never the end of it. A file's name says
-which of the article's files it is, never which table it holds. One article's files, for a curator going after
-them; a publisher's pages are never walked in bulk, the less so where the landing page declares a reservation
-against text and data mining, as the HIrisPlex publisher's does.
-
-**PMC's open-data store is built (2026-12-29)** and stands between Europe PMC's archive and the publisher's host. It does not
-help with a paywalled paper, nor with an author manuscript whose folder holds the article alone (PMID 32189324 and 37770635). What
-is left here is Springer Nature's own host, which has answered 503 to every plain request since 25 December.
+article, or read from the article's own page, never invented from a DOI. A miss in a numbering is a gap and never
+the end of it. A file's name says which of the article's files it is, never which table it holds. One article's
+files, for a curator going after them; a publisher's pages are never walked in bulk.
 
 ## RM37 — Other species, from what the evidence actually supports rather than from the species list
 **State:** building

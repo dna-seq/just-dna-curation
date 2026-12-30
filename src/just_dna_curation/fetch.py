@@ -56,7 +56,15 @@ PICTURES = (".jpg", ".jpeg", ".gif", ".png", ".tif", ".tiff")  # the article's f
 # wrong extension answers 404 rather than something else's file.
 CROSSREF = "https://api.crossref.org/works"
 ELSEVIER_CDN = "https://ars.els-cdn.com/content/image"
-PUBLISHER_BY_PREFIX = {"10.1016": "elsevier"}  # by DOI prefix, which is exact, rather than by a publisher's name
+# by DOI prefix, which is exact, rather than by a publisher's name; only a prefix a route was measured on is here
+PUBLISHER_BY_PREFIX = {"10.1016": "elsevier", "10.1038": "springer_nature"}
+# Springer Nature (measured 2026-12-30 on Nikpay 2015, DOI 10.1038/ng.3396): the files sit on a static host under the
+# article's DOI, named `<journal>_<year>_<identifier>_MOESM<N>_ESM.<ext>`. The journal's number and the year are
+# nowhere in Crossref's record, and the numbering does not start at one (that paper's run 54 to 58), so a path
+# cannot be built and a scan would be a crawl. The article's own page names its files, so that one page is read,
+# through the DOI resolver, and only links under this article's DOI are taken from it.
+DOI_RESOLVER = "https://doi.org"
+SPRINGER_ESM = "https://static-content.springer.com/esm"
 SUPPLEMENT_EXTENSIONS = (".pdf", ".xlsx", ".xls", ".docx", ".doc", ".zip")
 # The numbering has gaps: Walsh 2014's files are mmc4 to mmc7 while mmc1 to mmc3 answer 404, so a scan that
 # stopped at the first miss would find nothing at all. Nothing in the numbering says where it ends either, so the
@@ -283,8 +291,41 @@ def _publisher_identifier(doi: str, timeout: float, crossref: str) -> tuple[str 
     return (ident, "") if ident else (None, "Crossref's record carries no publisher identifier for it")
 
 
+def _springer_supplement(doi: str, key: str, cache: Path, timeout: float, resolver: str,
+                         esm: str) -> tuple[tuple[str, ...], str]:
+    """Springer Nature's supplementary files for one article: its own page read once for their names, then each
+    file from the static host. A link under another article's DOI is not this article's file and is not taken."""
+    page = _request(f"{resolver.rstrip('/')}/{urllib.parse.quote(doi)}", timeout)
+    if page.outcome is not None:
+        return (), f"the article's page did not answer ({page.detail})"
+    folder = f"art%3A{urllib.parse.quote(doi, safe='')}"
+    found = re.findall(rf"/esm/{re.escape(folder)}/MediaObjects/([A-Za-z0-9_.-]+)",
+                       page.body.decode("utf-8", "replace"), flags=re.IGNORECASE)
+    wanted = sorted({n for n in found if n.lower().endswith(SUPPLEMENT_EXTENSIONS)})
+    other = sorted(set(found) - set(wanted))
+    if other:
+        log.info("%s: %d file(s) of another kind left on the publisher's host: %s", key, len(other), ", ".join(other))
+    if not wanted:
+        return (), f"the article's page names no supplementary file on the publisher's host for {doi}"
+    names: list[str] = []
+    for name in wanted:
+        body = _request(f"{esm.rstrip('/')}/{folder}/MediaObjects/{name}", timeout)
+        if body.outcome is not None:
+            log.info("%s: %s was named on the page and not served (%s)", key, name, body.detail)
+            continue
+        if len(body.body) > SUPPLEMENT_MAX_BYTES:
+            log.info("%s: %s is %d bytes, past the limit; not written", key, name, len(body.body))
+            continue
+        path = cache / f"{key}.suppl-{name}"
+        tmp = path.with_name(path.name + ".part")
+        tmp.write_bytes(body.body)
+        os.replace(tmp, path)
+        names.append(name)
+    return tuple(names), "" if names else f"the publisher's host served none of the {len(wanted)} file(s) the page names"
+
+
 def _publisher_supplement(doi: str | None, key: str, cache: Path, timeout: float, crossref: str,
-                          cdn: str) -> tuple[tuple[str, ...], str]:
+                          cdn: str, resolver: str = DOI_RESOLVER, esm: str = SPRINGER_ESM) -> tuple[tuple[str, ...], str]:
     """The supplementary files the publisher itself serves for this article, into the cache; the names and why not.
 
     This is the rung the HIrisPlex day was lost for: the article is paywalled, Europe PMC has no copy of it, and
@@ -293,7 +334,9 @@ def _publisher_supplement(doi: str | None, key: str, cache: Path, timeout: float
     if not doi:
         return (), "the record carries no DOI, so nothing identifies the article to its publisher"
     publisher = PUBLISHER_BY_PREFIX.get(doi.split("/")[0])
-    if publisher != "elsevier":  # the only pattern measured; another publisher's is unknown, not absent
+    if publisher == "springer_nature":
+        return _springer_supplement(doi, key, cache, timeout, resolver, esm)
+    if publisher != "elsevier":  # a pattern not measured is unknown, not absent
         return (), f"no supplementary-file pattern is known for the publisher of {doi}"
     ident, why = _publisher_identifier(doi, timeout, crossref)
     if not ident:
@@ -350,7 +393,7 @@ def _held_text(key: str, cache: Path, abstract: str) -> tuple[str, bool, dict] |
 
 def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_PMC, ncbi: str = NCBI_EFETCH,
           supplement: bool = False, crossref: str = CROSSREF, cdn: str = ELSEVIER_CDN,
-          open_data: str | None = None) -> Fetched:
+          open_data: str | None = None, resolver: str = DOI_RESOLVER, esm: str = SPRINGER_ESM) -> Fetched:
     """Fetch one article's text into the cache; the open full text when Europe PMC has one, else PMC's own copy at
     NCBI where the article is in PMC (the sidecar's `via` says which), else the abstract.
     A full text Europe PMC does not serve (404) falls back to the abstract; a busy or failing service does not
@@ -426,7 +469,7 @@ def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_
     if supplement and not supp_files:
         # Europe PMC would not serve one, which says nothing about the publisher: its own host is the next rung,
         # and the one this item was written for, since it is the paywalled article that lands here (RM40)
-        found, supp_detail = _publisher_supplement(hit.get("doi"), key, cache, timeout, crossref, cdn)
+        found, supp_detail = _publisher_supplement(hit.get("doi"), key, cache, timeout, crossref, cdn, resolver, esm)
         if found:
             supp, supp_files, supp_from, supp_detail = Supplement.IN_HAND, found, "publisher", ""
     abstract = strip_tags(hit.get("abstractText") or "")

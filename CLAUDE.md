@@ -283,8 +283,10 @@ verdicts only.
   not "the article has no supplement"**: Europe PMC serves an archive only for what it calls open access, and Walsh
   2014 carries `hasSuppl: N` while its publisher serves its supplementary files to anyone who asks — four of them,
   fetched this way 2026-12-24. **A file's name says which of the article's files it is and never which table it
-  holds**, so the file itself is opened before a row cites it. Only Elsevier's pattern is measured; another
-  publisher answers `no supplementary-file pattern is known`, which is unknown rather than none (RM47).
+  holds**, so the file itself is opened before a row cites it. Two routes are measured: Elsevier's, and Springer
+  Nature's for DOIs beginning `10.1038`, whose file names cannot be built and are read off the article's own page,
+  that one page and no other. Another publisher answers `no supplementary-file pattern is known`, which is unknown
+  rather than none (RM47).
 
 **Run the commands yourself** rather than telling the person to run them, except where a command
 needs an interactive terminal: then hand over the exact line.
