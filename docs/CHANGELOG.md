@@ -1,5 +1,8 @@
 ## 2026-12-30
 
+- **A note's quote that is a piece of its article's title is refused**, where only the whole title was, and a full stop more or less no longer
+  hides it. None of the 13,483 quotes on main is one, and none of the 94,549 quoted study rows in the public registry's versions. The gap in the
+  enricher and the compiler is reported to them.
 - **Two checks are planned, not built** (roadmap): one compares a row's figure, letter and frequency with its own quote, and one
   refuses "two copies" at an X-chromosome place without a sentence for men. The first was measured on 6,599 rows: 5,736 hold their figure in the quote as written.
 - **dog_traits 0.1.9 is in production** (just-dna-seq), 113 places, cleared by the model-reviewer on its report on nineteen public dogs, with the digest of the test registry. Two of the three

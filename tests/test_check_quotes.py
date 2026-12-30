@@ -188,3 +188,29 @@ def test_normalisation_and_word_boundaries() -> None:
     assert not located("he risk was", forms)  # starts inside a word
     assert not located("in carrier", forms)  # ends inside a word
     assert not located("the risk is", forms)
+
+
+@pytest.mark.parametrize("cut", [
+    lambda title: title, lambda title: title.rstrip(".") + ".", lambda title: title.upper(),
+    lambda title: " ".join(title.split()[:5]), lambda title: " ".join(title.split()[2:]),
+], ids=["whole", "with a full stop", "in capitals", "its first words", "its last words"])
+def test_a_quote_that_is_the_title_or_a_piece_of_it_is_refused(tmp_path: Path, cut) -> None:
+    """A title stands in its own article, so the quote check can never fail on one: 40 rows quoting only their
+    paper's title validated and compiled clean (2026-12-30)."""
+    real = REPO / "corpus" / "pmid-36154123.md"
+    note = load_note(real)
+    quote = next(iter(note.quotes.values()))
+    path = tmp_path / real.name
+    path.write_text(real.read_text().replace(f"> [{quote.qid}] {quote.text}", f"> [{quote.qid}] {cut(note.title)}", 1))
+    with pytest.raises(ValueError, match=f"quote {quote.qid} is the article's title"):
+        load_note(path)
+
+
+def test_a_passage_that_names_the_title_is_a_quote(tmp_path: Path) -> None:
+    real = REPO / "corpus" / "pmid-36154123.md"
+    note = load_note(real)
+    quote = next(iter(note.quotes.values()))
+    path = tmp_path / real.name
+    longer = f"{note.title} {quote.text}"
+    path.write_text(real.read_text().replace(f"> [{quote.qid}] {quote.text}", f"> [{quote.qid}] {longer}", 1))
+    assert load_note(path).quotes[quote.qid].text == longer.strip()

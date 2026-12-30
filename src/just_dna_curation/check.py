@@ -203,8 +203,8 @@ def load_note(path: Path, texts: dict[Path, str] | None = None) -> Note:
             text = normalise(m["text"]).strip('"').strip()
             if not text:
                 raise ValueError(f"quote {m['qid']} is empty")
-            if note.title and text.casefold() == normalise(note.title).casefold():
-                raise ValueError(f"quote {m['qid']} is the article's title, which locates nothing")
+            if note.title and text.rstrip(".").casefold() in normalise(note.title).casefold():
+                raise ValueError(f"quote {m['qid']} is the article's title or a piece of it, which locates nothing")
             note.quotes[m["qid"]] = Quote(m["qid"], m["text"].strip(), reading, reading_depth)
             after_quote = True
         elif line.startswith(">") and after_quote:
