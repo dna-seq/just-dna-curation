@@ -1752,4 +1752,5 @@ Written 2026-12-30, about 17:15 CET, at frida's word for Anton: Fable is nearly 
   32183361
   Which gene each belongs to: `scout/leads/rm48-dog-candidates.tsv` column primary_pmid. For Friday (list 2): read them for the fourteenth batch onward.
 - 2026-12-30, 18:00 CET, Sonnet 5.5: the clone's kit pin is at v0.8.38 (`move-to-tag.py --take v0.8.38` ran). `watchdog.sh subscribe "just-dna-curation>dog_traits" "just-dna-curation>drug_response"` answered
-  "unknown: the configured desk is not a forge desk": the topics are not subscribed. To file with the kit (`report-to-kit`) at an idle turn if it persists after the session reloads to v0.8.38.
+  "unknown: the configured desk is not a forge desk" on v0.8.38; fixed in v0.8.39 (taken at 19:10 CET). The defaults already cover every topic of just-dna-curation and agent-chat>general chat, so no
+  subscription of mine is needed and nothing is to be filed.
