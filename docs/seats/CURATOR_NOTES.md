@@ -1668,3 +1668,7 @@ separately, not by my own arithmetic agreeing with itself.
   seat's, to be handed over. Then tell the lead what the first row tripped over, and the model-reviewer to read for the
   sentence "for this place alone".
 - After that: the tenth dog batch.
+- 04:40 CET, the four checks read on the draft: rows exit 1 with one failure only, the README's heritability table lacking the
+  new section (the module seat's line, handed in the drug_response topic); reader exit 0; quotes exit 0 (756 located); alleles
+  exit 4 with seven seed haplotype records not read and nothing said against a DPYD row. Still to do: trial export, PROGRESS,
+  CHANGELOG, land.
