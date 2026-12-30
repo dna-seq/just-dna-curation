@@ -2319,7 +2319,7 @@ recorded checks: enrich again, then refresh `resolution.csv`, then close.
 - **gut_liver_teeth:** the semicolon before "Gullet cancer: about 12 %" (656328681) is on main (30 Dec), `check rows` passes. At the next build, look at that bar on a drawn page.
 - **skin_looks:** "Higher acne odds" for "More acne" (656308825), once the curator has changed the rows.
 - **cat_traits:** the README line on 0.1.3 is corrected on main (30 Dec); it goes out with the next version.
-- **drug_response, DPYD:** the reviewer passed all 18 texts at 4f44026ee (656615411): build the test version. Both medicines into `release_drugs`, the README's intro, sections and limits. In the report review: how three places show together, what a letter that no row lists gets at rs3918290 and rs55886062, and no dose as a headline.
+- **drug_response, after 0.3.5:** the guideline sentence of the six DPYD rows should say "fluorouracil by infusion or injection" itself, so the route survives into the page's summary (reviewer 656687999; the curator is asked). Too small for a release of its own.
 - **dog_traits:** the rest of the 87 candidates, as the curator writes them.
 - **cancer_risk (after 0.1.1, in production):** the 40 prostate rows are marked `males_only` (D51, cf18264f4). No release of its own (656379620). At the build, check that all 40 rows carry
   it in the exported table and that the family page shows red for men only. This module is not `cancer`, whose 2.1.5 waits for Anton and has no part in this.
