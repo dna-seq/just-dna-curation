@@ -1,3 +1,8 @@
+## 2026-12-30
+
+- **sleep_rhythm_quirks 1.0.21 is on the test registry**, in place of 1.0.20, which is held. The study lines of rs55946513, rs6664467 and rs9845387 now state that their figure is per copy;
+  nothing else changed. In the compiled table all 424 entries that say "per copy" carry their unit.
+
 ## 2026-12-29
 
 - **Dog traits: nine more places, 79 in all, with six new sections** (curated, not yet built). New sections: xanthine stones (MOCOS), sore paws and poor growth of Bull Terrier puppies (MKLN1), the tremor of Weimaraner puppies

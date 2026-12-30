@@ -8,7 +8,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 |---|---|---|---|
 | 1 | coronary | | 2.4.19 in production, 351 spots (29 Dec), with three next steps marked |
 | 2 | big_five_personality_snps | | 3.2.20 in production (27 Dec) |
-| 3 | sleep_rhythm_quirks | | 1.0.18 in production (just-dna-seq, 27 Dec); 1.0.20 on the test registry is held: three insomnia places lack their per-copy unit, corrected in 1.0.21 |
+| 3 | sleep_rhythm_quirks | | 1.0.18 in production (just-dna-seq, 27 Dec); 1.0.21 on the test registry (30 Dec) waits for its page and review; 1.0.20 is held and never goes to production |
 | 4 | skin_looks | curator | 0.4.14 in production (just-dna-seq, 29 Dec); no wrinkles section: the paper that could have reopened it reports perceived facial age (1bee3752); "Higher acne odds" for "More acne" comes with the next version |
 | 5 | eyes_ears | curator | 0.3.14 in production, 643 spots (29 Dec), with two next steps marked |
 | 6 | gut_liver_teeth | curator | 0.3.17 in production (29 Dec), with two next steps marked and "per copy" in the headlines at 209 more spots |

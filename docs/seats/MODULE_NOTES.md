@@ -2297,14 +2297,13 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 |---|---|
 | pathogenic 2.0.5, cancer 2.1.5, cardio 2.1.6 to production | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | Anton, https://github.com/longevity-genie/desk/issues/292 |
-| sleep_rhythm_quirks 1.0.21 (1.0.20 is held and never goes to production, 656399501) | being built from 547c8f5da in `.worktrees/marks`: checks, test registry, the nine genotype entries of rs55946513, rs6664467 and rs9845387 in the compiled weights, a new page, review. The shorter left-handedness texts come with the version after it (656406410) |
+| sleep_rhythm_quirks 1.0.21 (1f1765f8f7dc) on the test registry (1.0.20 is held, never to production) | just-dna-lite/lead's family page, then the reviewer; production copy ready in `cleared_specs/`. The shorter left-handedness texts come with the version after it (656406410) |
 | dog_traits 0.1.5: 79 places, nine new, six new sections (aeff453e9; L2HGDH is out) | the curator's three last wording edits (656412981, 656414383); then the build below |
 
-**Stopped at ~22:20 on 29 Dec for the quota, go on here**
+**Next, as of 30 Dec 01:45**
 
-- **Sleep 1.0.21:** SLURM job 7062271 (six tasks, moved to the shared account because the group's cores were all in use) exports and checks it in `.worktrees/marks`. **That folder stays at its commit until the
-  job is done**, 391088eee, local branch `module-sleep-1.0.21`: the README and the version on 547c8f5da. Outputs: the folder `sleep21` of the suite runs. Expected against 1.0.20: three `effect_unit` cells in
-  `studies.csv` and nothing else. Then enrich, close, test registry, the nine entries in the compiled weights, a page, review. The newer left-handedness texts (2f36227cf) are not in it.
+- **A place with two different units has an empty unit in the compiled weights** (the compiler says so in a warning), and that is no fault for a reader: the page takes the unit from the study lines. Read on the
+  four released pages of Eyes, Gut, Coronary and Skin: every such place that says "per copy" has its bar. Only a place where no study line states the unit loses it.
 - **Dog traits 0.1.5:** wait for the curator's commit with the three edits. README lines: `dog_readme_lines_batch8_corrected.txt`, attached to 656413948 and kept in the folder `dog015` of the suite runs, with "carriers in the study showed no signs" for
   Newfoundland SLC3A1, and a tremor that "usually" fades by four months. Write the README before the export. Ask for the usual eight dogs plus BT012 (MKLN1) and PE002 (TECPR2).
 - The export now refuses a "per copy" headline whose study lines do not say so (a526eddd0).
