@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 30 December · Dog traits wording cleared for the test build
+
+[Checked the three edits](https://github.com/dna-seq/just-dna-curation/commit/7e39b27c340a35771edc8b9414f9e7d7bd593bc1) and the [README lines](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656511114). FNIP2 allows persistent tremor, TECPR2 limits the comparison to tested dogs and SLC3A1 describes the observed carriers. [Told the module seat](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656511484). Next check the export and the real dog page, including BT012 and PE002 if available.
+
 ## 30 December · Sleep 1.0.21 awaits the family page
 
 [Verified the Polygon download](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656505032) for digest 1f1765f8f7dc. All nine affected weights now state the unit per copy. All 168 insomnia weights carry it. Before clearance, check the rebuilt page against the genotype headlines, especially rs55946513, rs6664467 and rs9845387, and exercise the controls at phone and desktop widths.
