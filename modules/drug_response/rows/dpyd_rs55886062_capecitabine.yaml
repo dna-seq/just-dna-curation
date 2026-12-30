@@ -56,13 +56,13 @@ calls:
     is higher. This result is for this place alone. A second change that reduces DPD activity may make the risk higher.
     The guideline assumes that two different harmful changes affect different copies of the gene, and this test cannot tell
     whether they do. CPIC's advice goes by the combined result of all the places tested. As CPIC's database stood in December
-    2026, where this is the only change found, the advice is to start at half the usual dose, advice it calls strong. The
-    dose is then adjusted: raised in later cycles when the first two are tolerated, because not everyone with this change
-    has severe side effects, and lowered when the starting dose is not tolerated. A second harmful change can alter the
-    recommendation. This test checks only three places of DPYD and can miss other changes that reduce DPD activity. If you
-    are ever offered capecitabine, or fluorouracil by infusion or injection, tell the treating team about this result before
-    the first dose. What you are given and at what dose is theirs to decide, and nothing here is a reason to change or stop
-    a medicine on your own.
+    2026, where this is the only change found, the advice is to start capecitabine at half the usual dose, advice it calls
+    strong. The dose is then adjusted: raised in later cycles when the first two are tolerated, because not everyone with
+    this change has severe side effects, and lowered when the starting dose is not tolerated. A second harmful change can
+    alter the recommendation. This test checks only three places of DPYD and can miss other changes that reduce DPD activity.
+    If you are ever offered capecitabine, or fluorouracil by infusion or injection, tell the treating team about this result
+    before the first dose. What you are given and at what dose is theirs to decide, and nothing here is a reason to change
+    or stop a medicine on your own.
 - genotype: C/C
   phenotype_category: toxicity
   annotation_id: '1451276160'
@@ -75,10 +75,10 @@ calls:
     *13) both of your copies carry the changed letter, C. A copy with this change makes no working DPD, so the medicine
     would stay in the body far longer than intended: the guideline describes complete DPD deficiency, with a risk of severe
     or even fatal side effects. This result is for this place alone, and this result alone predicts no working DPD. As CPIC's
-    database stood in December 2026, the advice for this result is to avoid fluorouracil and capecitabine, advice it calls
-    strong. If you are ever offered capecitabine, or fluorouracil by infusion or injection, tell the treating team about
-    this result before the first dose. What you are given and at what dose is theirs to decide, and nothing here is a reason
-    to change or stop a medicine on your own.
+    database stood in December 2026, the advice for this result is to avoid capecitabine, and fluorouracil by infusion or
+    injection, advice it calls strong. If you are ever offered capecitabine, or fluorouracil by infusion or injection, tell
+    the treating team about this result before the first dose. What you are given and at what dose is theirs to decide,
+    and nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-29152729
   quote: q24
