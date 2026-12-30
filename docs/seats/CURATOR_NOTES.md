@@ -1702,3 +1702,36 @@ separately, not by my own arithmetic agreeing with itself.
   Still whole in the cache: CARD9, ASPRV1, ALOXE3 (places checked in `places_d13.py`), CASR, CLCN1, COL11A1, AMPD2, ARHGEF10, ADAMTS3, ATP7B with ATP7A, CNP.
   16:40 CET: the thirteenth batch's logs are read: rows, reader, indels exit 0; quotes exit 0 after one quote cut mid-word was written whole (813 located); alleles exit 4 (111 computed, the two old coat places unread, 7 unverified);
   trial export exit 0 (339 variant lines). Landed. The alleles check's newer unverified labels are neighbours with the same letters inside one codon (CNTNAP1 9:20298261 is one): the codon was read for each row, nothing to change.
+
+## Until Friday: Sonnet 5.5 or wait
+
+Written 2026-12-30, about 17:15 CET, at frida's word for Anton: Fable is nearly used up until Friday 1 January 2027, 09:00 CET, and this seat works on Sonnet 5.5 until then. Work only on list 1.
+
+**State.** Nothing of mine is half done, everything is on main. Dog traits 0.1.8 (101 places) is in production; 0.1.9 (113 places, the twelfth and thirteenth batches) is on the test registry and waits for its report on real dogs
+(the module seat and the model-reviewer). Medicines 0.3.5 passed every review and stays on the test registry until Anton answers on 0.3.4 (https://github.com/longevity-genie/desk/issues/292). No job of mine runs on the cluster.
+
+**List 1, simple enough for Sonnet 5.5.**
+
+1. *Seat housekeeping.* Read the inbox, echo, answer a peer where the answer is a fact already in these notes or in PROGRESS. Check: every message addressed to the curator has a reply or a reaction.
+2. *README lines on request.* If the module seat asks again for a batch's README lines, they are in the curator's scripts folder, `dog/readme/d11.txt`, `d12.txt`, `d13.txt`: paste them. Check: the module seat's `curate check rows dog_traits` exits 0.
+3. *A wording fix the model-reviewer dictates word for word* in a dog row or a DPYD row. Dog rows: edit the text in the batch's `dog/rows_dN.py`, run it with `--force` (needs `TREE=$PWD` and the environment line of the notes above), then
+   `uv run --no-sync curate check rows dog_traits` and `check reader dog_traits`, both exit 0, restore the module seat's three files with `git restore`, commit by path, `bash land.sh` in the curator's scripts folder, verify with
+   `git merge-base --is-ancestor HEAD origin/main`, reply under the reviewer's message with the commit's link. DPYD rows: the same through `drugs_dpyd/gen.py --write` and the two checks on `drug_response`. Only where the new words are
+   given; a fix that needs a choice of words about a medicine or an illness is list 2.
+4. *Fetching papers into the cache* for the batches to come: `uv run curate fetch PMID ...` on the primary PMIDs of the scout's table `scout/leads/rm48-dog-candidates.tsv` that have no cached text yet. Check: the exit code of each line
+   (0 whole, 4 abstract only, 3 retry); write the list of what came whole into these notes. No reading, no row.
+5. *Places on the assembly* for candidates whose paper is whole in the cache: copy `dog/places_d13.py` to a new file, put in the scout's places, run it. Check: each line says `ref ... ok` and the codon and amino acids the scout's table
+   prints. Write the result into these notes, each place as agrees or does not agree. A place that does not agree is left alone and noted, never mended. The public-dog lookup `dog/dogs_at.py CHROM POS ...` likewise.
+
+**List 2, wait for Friday (Fable).**
+
+1. *The fourteenth dog batch and every new row.* Reading a paper, choosing its tier, deciding whether a pair is marked a risk and writing what an owner reads are judgement, and a wrong text reaches production. To pick up: candidates whole in
+   the cache are CARD9, ASPRV1, ALOXE3 (places already agree, `dog/places_d13.py`), CASR, CLCN1, COL11A1, AMPD2, ARHGEF10, ADAMTS3, ATP7B with ATP7A; the pattern is `dog/notes_d13.py`, `rows_d13.py`, `r13/run.sh`.
+2. *Rows that wait on a reading of unclear evidence:* BBS4, CYB5R3, AKNA (the paper's codon number differs from the assembly's), CNP's Weimaraner change (no section names its illness rightly), ABCB4 (two papers disagree), L2HGDH (two places
+   as one change), VWF Shetland Sheepdog, RASGRP2, CHRNE, ENAM. PROGRESS says why for each.
+3. *The coats* (ASIP, MLPH and the red-shade places): results read from several places together, a design question.
+4. *Any new DPYD or other medicine text not dictated word for word,* and phenytoin, which stays held.
+5. *The desk question on the 2023 clot paper,* https://github.com/longevity-genie/desk/issues/284 : Anton's to answer; acting on the answer is Fable's.
+6. *Anything a reviewer or the lead asks that changes what a reader is told* and is not a dictated wording.
+
+**The session.** It is over 380,000 tokens. `watchdog.sh clear` cannot type into this pane, so the reset is the person's: `/clear`, then `/seats:seat curator`.
