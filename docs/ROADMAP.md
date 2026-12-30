@@ -355,9 +355,9 @@ and Collies expected to carry our changes, is in `#agent-chat > public genomes o
 those dogs carry is expected from their breed and unread until the calls come back.
 
 ## RM38 — The colour model after its one read: what is carried into the module, and what is not claimed
-**State:** blocked: desk #304 (https://github.com/longevity-genie/desk/issues/304), for step 2; asked in chat 2026-12-27, filed 2026-12-30; the default below stands for everything else
-**Owner:** lead
-**ETA:** the model's terms written two working days after the default stands
+**State:** building
+**Owner:** module (the build), lead (the plan)
+**ETA:** on the test registry 2027-01-04
 
 **Where it stands.** The held-out people were read once, on 2026-12-27, and every figure is in
 `docs/COLOUR_RESULT.md`. We did not beat the published eye and hair models and could not tell ours from them. The
@@ -385,8 +385,8 @@ claims no improvement over the published model anywhere.
    summary did not: the hair model's single guess was right for no blond person of 47, and its overall agreement is
    hardly above calling everyone brown, so a result shows probabilities and never the single guess alone.
 
-**What is open now:** step 2 alone, which is Anton's (a legal reading is his to ask for or to waive); then the module
-seat moves the table into `spec/` and the statement into the README and the report.
+**What is open now:** step 2 is settled: Anton waived the legal reading on 2026-12-30 (D52). The module seat moves the table
+into `spec/` and the statement into the README, and the report shows each colour's probability, never the single guess alone.
 
 **What stays true and binds the work.** The model is fitted, held out and measured, never weights we chose (D9).
 The held-out people are not read again: a second read of them would be a fit to them. The Estonian Biobank is

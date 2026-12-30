@@ -759,3 +759,13 @@ carrier for kids risks.” The report draws it (just-dna-lite's); it can only do
 harms one sex only carries `males_only` or `females_only`, on the row, or on the one genotype it holds for. Among the
 modules for people that is Cancer risk's 40 prostate places today, found by searching every exported text. Rejected:
 leaving it to the row's sentences, which a program cannot read; that would show the red to everyone.
+
+## D52 — Skin and looks shows a predicted eye and hair colour, without a legal reading first (2026-12-30)
+
+Anton, on [the desk's question](https://github.com/longevity-genie/desk/issues/304) whether the module may show one while the
+eye-colour patent may still be alive: "if its validation on real genomes more or less passed - yet" ("yet" read as "yes").
+
+The lead read the condition as met for eyes: 67 % of 497 held-out people got the colour they say they have. For hair the
+single best guess is hardly better than calling everyone brown, so hair is shown as a probability for each colour and never
+as one guess. The leakage check could not run, and `modules/skin_looks/colour_model/STATEMENT.md` says so to the reader.
+Rejected: waiting for an hour of legal advice, and waiting until the patent ends on 2027-08-20.
