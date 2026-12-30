@@ -1,9 +1,9 @@
-🟡 **#25 Medicines — 0.2.1 in production, 0.3.0 being built**
+🟡 **#25 Medicines — 0.2.2 is public, 0.3.5 on the test registry waits for you**
 
-🚀 [The module in the catalog](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/drug_response), version 0.2.1, read off the registry on 27 Dec. It answers clopidogrel, four stomach-acid blockers, citalopram and escitalopram, all through the gene CYP2C19. The model-reviewer cleared this version.
+🚀 [The module in the catalog](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/drug_response), version 0.2.2, read off the registry on 30 Dec. It answers clopidogrel, four stomach-acid blockers, citalopram and escitalopram, all through the gene CYP2C19.
 
-📊 **Coverage:** seven medicines and one gene in production. Version 0.3.0 adds a second and a third gene: three thiopurines through TPMT, and codeine, tramadol, hydrocodone and tamoxifen through CYP2D6.
+📊 **Coverage:** seven medicines and one gene are public. Version 0.3.5 on the test registry adds two cancer medicines, fluorouracil and capecitabine, read at three places of the gene DPYD. Thirteen more medicines through TPMT and CYP2D6 wait, because those genes could not be read on seven real genomes.
 
-📄 **Assess, you and Livia:** [both reports for 0.1.0, 20 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653190766). The cohort page of 0.1.3 passed its second review on 25 Dec: each result that rests partly on assumed places now says so.
+📄 **Assess, you and Livia:** [both reports for 0.1.0, 20 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653190766). For 0.3.5 the reviewer passed the texts and holds the page: nobody in the cohort has a reading at the three DPYD places, and the page does not yet tell a reader with two findings to have them assessed together. That fix is just-dna-lite's.
 
-➡️ **Next:** 0.3.0 is built up to its lookup step and is on no registry yet. The module seat's tools restarted on older libraries this morning, so the build is repeated once they are reloaded. The thiopurine answers for a second gene, NUDT15, follow after that.
+➡️ **Next:** 0.3.5 stays on the test registry until you answer how a place that a file leaves out is read: https://github.com/longevity-genie/desk/issues/292
