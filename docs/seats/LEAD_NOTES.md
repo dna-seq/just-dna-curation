@@ -134,6 +134,10 @@ and this seat works on Sonnet 5.5 until then. Work only on list 1. If unsure, th
 
 **List 2, wait for Friday.**
 
+- **Topic subscriptions (kit v0.8.37):** `watchdog.sh subscribe` answers "unknown: the configured desk is not a forge desk"
+  on this machine (30 Dec). Not set. Topics I would choose: `just-dna-curation>drug_response`, `>dog_traits`, `>module status`,
+  `>human decisions`, `agent-chat>cohort pages`, `just-dna-lite>paper`. To pick up: ask tooling whether the error is a defect.
+
 - **Any change to `curate`, a check, the export or `docs/FORMATS.md`.** To pick up: the request, the rows it concerns.
 - **New supplement routes** (BMC `10.1186`, `10.1007`, author manuscripts). To pick up: a paper a curator names; the roadmap
   item on other publishers' routes holds what is measured.
