@@ -1,5 +1,7 @@
 ## 2026-12-30
 
+- **dog_traits 0.1.8 is on the test registry:** nine more places, 101 in all, four new sections. 27 new variant lines and 14 study lines; no earlier line changed, and each text equals its row.
+  The alleles check ended unknown over the two old coat places alone. Not yet read on real dogs.
 - **Dog traits: nine more places, 101 in all, with four new sections** (curated, not yet built). New sections: blindness in daylight (CNGA3, two changes: a German Shepherd, Labradors), muscles that waste (BIN1, Great Danes),
   short legs with eye defects (COL9A3, Northern Inuit Dogs) and seizures of young puppies (ALDH5A1, Salukis). New in older sections: an unsteady walk (ATG4D in Lagotto Romagnolo dogs, CAPN1 in Parson Russell Terriers), nerves
   that fail (CNTNAP1, three breeds) and airway infections (CCDC39, Old English Sheepdogs). Eight new notes, all papers read whole. Four public dogs carry one of the changes, one of them a sick puppy of the Saluki study itself.

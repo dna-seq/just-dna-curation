@@ -2297,6 +2297,7 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 |---|---|
 | pathogenic 2.0.5, cancer 2.1.5, cardio 2.1.6 to production | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | Anton, https://github.com/longevity-genie/desk/issues/292 ; superseded by 0.3.5 once that can go out |
+| dog_traits 0.1.8: 101 places (curator 2da885511, 656701112) | on the test registry since 30 Dec 09:40 UTC, content signature fcc9e80d456d, clean copy in `cleared_specs/dog_traits_0.1.8`. Waits for just-dna-lite/lead's report (carriers in the public file: SL006 two copies ALDH5A1, LR494 and LR753 two copies ATG4D, GR0859 one copy CNTNAP1), then the reviewer. README script: `runs/curation-suite/dog018/readme.py` |
 | drug_response 0.3.5: fluorouracil and capecitabine | on the test registry, **passed by the reviewer**: results (656643901), README (656660684), report (656687950, which says "report clearance only"). Waits for Anton on https://github.com/longevity-genie/desk/issues/292 ; on a yes to keeping inferred results, ask the reviewer for the production word on digest 5ca5346ae156, then publish 0.3.5 from `cleared_specs/drug_response_0.3.5` and skip 0.3.4 |
 
 **Medicines 0.3.5 is on the test registry since 30 Dec 06:03 UTC**, content signature d9922ec76b2d, clean copy in `cleared_specs/drug_response_0.3.5`. It adds fluorouracil and
