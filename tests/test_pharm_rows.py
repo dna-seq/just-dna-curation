@@ -53,7 +53,9 @@ def tree(tmp_path: Path) -> Path:
     m = tmp_path / "modules" / MODULE
     shutil.copytree(REPO / "modules" / MODULE / "rows", m / "rows")
     vocab = yaml.safe_load((REPO / "modules" / MODULE / "vocab.yaml").read_text())
-    vocab["release_drugs"] = [*vocab["release_drugs"], DRUG, OTHER_DRUG]
+    # the module may hold these two as waiting or released, as its own state moves: the tree releases both
+    vocab["release_drugs"] = [*(d for d in vocab["release_drugs"] if d not in (DRUG, OTHER_DRUG)), DRUG, OTHER_DRUG]
+    vocab["waiting_drugs"] = [d for d in vocab.get("waiting_drugs") or [] if d not in (DRUG, OTHER_DRUG)]
     (m / "vocab.yaml").write_text(yaml.safe_dump(vocab, sort_keys=False, allow_unicode=True))
     (m / "spec").mkdir()
     for t in (*PANEL_TABLES, "module_spec.yaml"):
