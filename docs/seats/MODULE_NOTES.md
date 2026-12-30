@@ -2303,7 +2303,7 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 **Next, as of 30 Dec 02:20**
 
 - Dog traits 0.1.5 went to production on 30 Dec ~04:00 (reviewer 656556224), digest equal to the test registry's. The 0.1.6 README and export passed (656555982); only its page on real dogs is open.
-- Sleep 1.0.21 went to production on 30 Dec, with its report in its topic. The clone's kit pin is v0.8.31.
+- Sleep 1.0.21 went to production on 30 Dec, with its report in its topic. The clone's kit pin is v0.8.32.
 
 - **A place with two different units has an empty unit in the compiled weights** (the compiler says so in a warning), and that is no fault for a reader: the page takes the unit from the study lines. Read on the
   four released pages of Eyes, Gut, Coronary and Skin: every such place that says "per copy" has its bar. Only a place where no study line states the unit loses it.
