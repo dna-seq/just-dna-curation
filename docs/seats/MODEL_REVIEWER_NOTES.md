@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 30 December · Dog traits 0.1.8 cleared
+
+[Cleared the attached report](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656760455) against Polygon 31e4a1f62a88. All 464 calls matched the build, including the 341 earlier calls. Phone and desktop controls worked. External destinations and two old coat positions remain unverified. Three new readings carry warnings in the table and details. [Asked Lite to repeat them in the overview](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656760645).
+
+[Next twelve sites reviewed for scope](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656760972). Recheck when the next report arrives. Look for separate COL6A3 changes and check the new dogs against the source calls. The six revised Medicines rows now specify the drug and the route for injected or infused fluorouracil. Check that the summary retains those words at the next build.
+
 ## 30 December · Medicines 0.3.5 report cleared
 
 [Passed the rebuilt pair](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656687999) at 5ca5346ae156. Both widths separate assumed from direct readings. Six details opened on each page. The labelled invented cases cover the positive and two-site displays, with no single-site dose on the latter card. Unlisted letters remain undecided. The short words sit under prescriber guidance. The route appears only in details, requested in the summary at the next update. External sites untested. This does not resolve [the production decision](https://github.com/longevity-genie/desk/issues/292).
