@@ -1,5 +1,6 @@
 ## 2026-12-30
 
+- **drug_response 0.3.5 passed its review** on the test registry: the 18 new results, the README and the report on seven people. Nobody of the cohort has a reading at the three DPYD places, so a carrier's result was seen on invented people only. It waits for Anton's answer on results from places a file does not prove were read.
 - **dog_traits 0.1.7 is in production** (just-dna-seq), 92 places, cleared by the model-reviewer on its report on twelve public dogs, with the digest of the test registry. Five of the eight
   new places have no record in the public files, so their positive results were not seen on a real dog.
 - **drug_response 0.3.5 is on the test registry:** fluorouracil and capecitabine, read at three places of the gene DPYD, 18 new lines, each equal to its row. The other three tables equal

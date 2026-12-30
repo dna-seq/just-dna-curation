@@ -2296,8 +2296,8 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 | Waits | For whom |
 |---|---|
 | pathogenic 2.0.5, cancer 2.1.5, cardio 2.1.6 to production | Anton, https://github.com/longevity-genie/desk/issues/291 |
-| drug_response 0.3.4 | Anton, https://github.com/longevity-genie/desk/issues/292 |
-| drug_response 0.3.5: fluorouracil and capecitabine | on the test registry. The reviewer passed the README and all 18 results (656643901, 656660684) and **holds the page**: just-dna-lite fixes its summary for places a file does not list and for two changed places (656660534), then redraws. Nothing to change in the module. After a pass it still waits for Anton's answer on 0.3.4 |
+| drug_response 0.3.4 | Anton, https://github.com/longevity-genie/desk/issues/292 ; superseded by 0.3.5 once that can go out |
+| drug_response 0.3.5: fluorouracil and capecitabine | on the test registry, **passed by the reviewer**: results (656643901), README (656660684), report (656687950, which says "report clearance only"). Waits for Anton on https://github.com/longevity-genie/desk/issues/292 ; on a yes to keeping inferred results, ask the reviewer for the production word on digest 5ca5346ae156, then publish 0.3.5 from `cleared_specs/drug_response_0.3.5` and skip 0.3.4 |
 
 **Medicines 0.3.5 is on the test registry since 30 Dec 06:03 UTC**, content signature d9922ec76b2d, clean copy in `cleared_specs/drug_response_0.3.5`. It adds fluorouracil and
 capecitabine (DPYD, 18 lines). `check alleles` ended unknown (exit 4) over seven older reference records. It waits for just-dna-lite/lead's report and the review, and it cannot go to
