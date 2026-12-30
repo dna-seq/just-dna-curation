@@ -156,7 +156,7 @@ section holds rows of more than one trait, its row names each.
 | Primary biliary cholangitis | not yet found, though among identical twins both are affected in 63 % of pairs, so what is inherited is far larger than what common spots see | 21 % (a share of the underlying risk, from common spots in a Japanese sample; this module's rows come from European studies) | Moderate |
 | Tooth decay or dentures (self-reported), lower confidence | not yet found | about 9 % (decayed or filled tooth surfaces combined with denture use) | Low |
 | Fatty liver | about 52 % (twins, liver fat measured by MRI; the true figure could be from 31 to 73 %) | not yet found | Moderate (genes overall; common spots not yet found) |
-| Barrett's oesophagus or gullet cancer | not yet found | Barrett's oesophagus: about 17 % (a share of the underlying risk, if 1.6 % of people get it in their lifetime). Gullet cancer: about 12 % | Low to moderate |
+| Barrett's oesophagus or gullet cancer | not yet found | Barrett's oesophagus: about 17 % (a share of the underlying risk, if 1.6 % of people get it in their lifetime); Gullet cancer: about 12 % | Low to moderate |
 | Liver iron | not yet found | about 7 % | Low |
 | Eosinophilic oesophagitis | 14.5 % (63 affected twins and triplets) | about 19 % | Low: what the family shared explained 81 % in that small study, far more than genes |
 | Tooth decay | 49.1 % to 62.7 % (up to 41,678 Swedish twins aged 7 to 97, their decay read from dental records) | not yet found for decay alone, and the same twin study says the known spots account for under 2 % of it | High overall, and common spots see very little of it |

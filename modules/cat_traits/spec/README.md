@@ -143,7 +143,7 @@ divide up.
 - **Ten more places, in three new sections:** a fatal brain disease of young cats (five places), Niemann-Pick disease of
   kittens (two) and an illness of stunted growth, bad joints and cloudy eyes (three). A cat needs two copies of a change to
   be ill with any of them.
-- No earlier result changed. Version 0.1.3 was a test version and was not released.
+- No earlier result changed. Version 0.1.3 was the first one released, earlier the same day.
 
 ## What changed in 0.1.3
 

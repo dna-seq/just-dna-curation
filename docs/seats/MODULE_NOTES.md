@@ -2312,10 +2312,10 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 **For the next version of each module**
 
 - **thrombophilia:** drop the dangling "carry it", and tie the carrier figures to the two changes (656283695).
-- **gut_liver_teeth:** a semicolon before "Gullet cancer: about 12 %" in the README's heritability table, no full stop (656328681). Check it against `vocab.yaml` and on a drawn page.
+- **gut_liver_teeth:** the semicolon before "Gullet cancer: about 12 %" (656328681) is on main (30 Dec), `check rows` passes. At the next build, look at that bar on a drawn page.
 - **skin_looks:** "Higher acne odds" for "More acne" (656308825), once the curator has changed the rows.
-- **cat_traits:** correct "0.1.3 was not released" in the README.
-- **drug_response, DPYD:** the six rows are on main (187b09b21) and the README's heritability line is in. The model-reviewer holds the wording (656594407): the headline gives a dose before the limit, and the texts must say systemic fluorouracil. Build once the curator's new texts pass; if the section title changes, change the README line too. At the build: README intro and section, and check that a letter no row lists at rs3918290 or rs55886062 stays unclassified (656594739).
+- **cat_traits:** the README line on 0.1.3 is corrected on main (30 Dec); it goes out with the next version.
+- **drug_response, DPYD:** the six rows are on main, reworded after the model-reviewer's hold (59feba5a3), with the README's heritability line. Build the test version once the reviewer passes the new texts (656594407, 656595792). At the build: both medicines into `release_drugs`, the README's intro, sections and limits, the letter that no row lists at rs3918290 and rs55886062 (656594739), and a scan for a usual pair that a genome file does not list.
 - **dog_traits:** the rest of the 87 candidates, as the curator writes them.
 - **cancer_risk (after 0.1.1, in production):** the 40 prostate rows are marked `males_only` (D51, cf18264f4). No release of its own (656379620). At the build, check that all 40 rows carry
   it in the exported table and that the family page shows red for men only. This module is not `cancer`, whose 2.1.5 waits for Anton and has no part in this.
