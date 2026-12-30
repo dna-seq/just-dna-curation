@@ -2297,8 +2297,14 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 |---|---|
 | pathogenic 2.0.5, cancer 2.1.5, cardio 2.1.6 to production | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | Anton, https://github.com/longevity-genie/desk/issues/292 |
-| drug_response after 0.3.4: DPYD | the seed has its table and both medicines wait; the raw panel is not in `spec/`, so that 0.3.4's attestation stands (a clean copy of 0.3.4 is in `cleared_specs/`). The export writes no `pharm_variants.csv` while no DPYD row is released (8b9378883) |
-| dog_traits 0.1.7: 92 places, eight new (8ff23994b), five new sections; the reviewer passed the rows (656615262) | the alleles check, the enrichment, the test registry; then a report on real dogs with JT007 (two copies, ACADVL) and DH126 (one copy, SERPINH1), whose breeds are not to be inferred from their names |
+| drug_response 0.3.5: fluorouracil and capecitabine | drafted, on the local branch `meds-0.3.5-draft` (worktree `.worktrees/meds`), not on main. See the next paragraph for what is left |
+| dog_traits 0.1.7: 92 places | enriched and closed in `.worktrees/marks`, uncommitted there. Its alleles check (job 7062650, task 5) ran at 05:55 UTC on 30 Dec; if it ends with exit 4 over the two old coat places alone, publish to the test registry, commit, push, and ask for the report with JT007 (two copies, ACADVL) and DH126 (one copy, SERPINH1), whose breeds are not to be inferred from their names |
+
+**Medicines 0.3.5, as of 30 Dec 05:55 UTC.** Done: the export (18 new lines, equal to the rows), `check rows`, `check reader` and `check quotes` (exit 0), the enrichment
+(strict, 14 places), and all 14 positions derived again with no change. `check alleles` ended unknown (exit 4) over seven older reference records. The other three tables equal
+0.3.4's. Left, in this order: close, strict compile, publish to the test registry, the records, the request for the report. The session was stopped at close and compile
+(a safeguard, as the machine's bosun reported); neither was run again by that session. Any edit of `module_spec.yaml` drops the recorded checks: enrich again, then refresh
+`resolution.csv`, then close. 0.3.4 is a separate version and still waits for Anton; its clean copy is in `cleared_specs/`.
 
 **Next, as of 30 Dec 02:20**
 
