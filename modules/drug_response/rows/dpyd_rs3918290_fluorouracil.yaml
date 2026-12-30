@@ -1,0 +1,97 @@
+pharm_variant:
+  gene: DPYD
+  rsid: rs3918290
+gene: DPYD
+drug: fluorouracil
+group: fluoropyrimidine_cpic
+verdict: kept
+verdict_reason: >-
+  c.1905+1G>A is T at rs3918290 on the forward strand (db-cpic-2026-12-30#q2; the guideline names the rs number, pmid-29152729#q2,
+  and writes its letters on the gene's own strand, pmid-29152729#q7). CPIC gives it no function, activity value 0 (db-cpic-2026-12-30#q1).
+  Read at this place alone, with the other copy taken as working, one changed copy scores 1 and two score 0 (pmid-29152729#q5):
+  the advice is CPIC's for those scores (db-cpic-2026-12-30#q11, db-cpic-2026-12-30#q13), and for no change the label's
+  dose (db-cpic-2026-12-30#q9). A second change at another place puts a person in a lower score than this row says (pmid-29152729#q6,
+  pmid-29152729#q22), and every conclusion says so. The row replaces the seed's lines for this place and medicine, which
+  are ClinPGx's sentences on risk, effect and enzyme activity; the annotation number and the level 1A on each call are those
+  of the seed's own toxicity line, carried and not graded by us. Compared against production just-dna-seq/pharmgkb 1.0.3
+  on drug and claim: it holds this place for this medicine from the same annotation and says the risk is higher; what this
+  row adds is the dose step.
+tier:
+  value: S
+  cites:
+  - db-cpic-2026-12-30#q11
+flags:
+- token: limited_panel
+  cites:
+  - pmid-29152729#q20
+calls:
+- genotype: C/C
+  phenotype_category: toxicity
+  annotation_id: '827843617'
+  evidence_level: 1A
+  requires_callable: true
+  phenotype: No change at this DPYD place
+  conclusion: >-
+    Fluorouracil is a cancer medicine. The body breaks most of each dose down, and an enzyme called DPD, made by the gene
+    DPYD, does the first step; when DPD works less, more of the medicine stays in the body and its side effects can be severe
+    or even fatal. At this place in DPYD (rs3918290, c.1905+1G>A, also written *2A) both of your copies carry the usual
+    letter, C. On its own, this place gives no reason to change the dose: for a person with no change found in DPYD, the
+    CPIC guideline advises the dose on the medicine's label, advice it calls strong. This result is for this place alone.
+    A change at another place of DPYD lowers the enzyme's activity whatever this place shows, and this test reads only three
+    places of the gene while many rare changes exist that it cannot see, so this result cannot rule out low DPD activity.
+    People with no DPYD change found can still have severe side effects from this medicine for other reasons. What you are
+    given and at what dose is the treating team's to decide.
+- genotype: C/T
+  phenotype_category: toxicity
+  annotation_id: '827843617'
+  evidence_level: 1A
+  phenotype: 'Fluorouracil: half starting dose advised'
+  conclusion: >-
+    Fluorouracil is a cancer medicine. The body breaks most of each dose down, and an enzyme called DPD, made by the gene
+    DPYD, does the first step; when DPD works less, more of the medicine stays in the body and its side effects can be severe
+    or even fatal. At this place in DPYD (rs3918290, c.1905+1G>A, also written *2A) one of your two copies carries the changed
+    letter, T. A copy with this change makes no working DPD, so your body is expected to break the medicine down more slowly,
+    and at the usual dose the risk of severe or even fatal side effects is higher. For this result the CPIC guideline advises
+    starting at half the usual dose, advice it calls strong, and then adjusting: the dose is raised in later cycles when
+    the first two are tolerated, because not everyone with this change has severe side effects, and lowered when the starting
+    dose is not tolerated. This result is for this place alone. A change at another place of DPYD lowers activity further,
+    and for changes at two places the guideline's advice is to avoid the medicine. This test reads only three places of
+    DPYD; many rare changes exist that it cannot see. If you are ever offered fluorouracil or capecitabine, tell the treating
+    team about this result before the first dose. What you are given and at what dose is theirs to decide, and nothing here
+    is a reason to change or stop a medicine on your own.
+- genotype: T/T
+  phenotype_category: toxicity
+  annotation_id: '827843617'
+  evidence_level: 1A
+  phenotype: 'Fluorouracil: guideline advises avoiding it'
+  conclusion: >-
+    Fluorouracil is a cancer medicine. The body breaks most of each dose down, and an enzyme called DPD, made by the gene
+    DPYD, does the first step; when DPD works less, more of the medicine stays in the body and its side effects can be severe
+    or even fatal. At this place in DPYD (rs3918290, c.1905+1G>A, also written *2A) both of your copies carry the changed
+    letter, T. A copy with this change makes no working DPD, so little or no working enzyme is expected and the medicine
+    would stay in the body far longer than intended: the guideline describes complete DPD deficiency, with a risk of severe
+    or even fatal side effects. For this result the CPIC guideline advises avoiding fluorouracil and capecitabine, advice
+    it calls strong. This result is for this place alone. A change at another place of DPYD lowers activity further in a
+    person who has some left; here this place alone already predicts none, so no result at another place makes this one
+    milder. This test reads only three places of DPYD; many rare changes exist that it cannot see. If you are ever offered
+    fluorouracil or capecitabine, tell the treating team about this result before the first dose. What you are given and
+    at what dose is theirs to decide, and nothing here is a reason to change or stop a medicine on your own.
+studies:
+- note: pmid-29152729
+  quote: q24
+  role: anchor
+  population: >-
+    The guideline's own evidence review for DPYD and the fluoropyrimidines, drawn from cohorts and trials of people with
+    cancer treated with fluorouracil or capecitabine
+  study_design: clinical_guideline
+  analysis_note: CPIC's graded recommendation by DPYD activity score, Table 2, 2017 update
+  statistical_test: The prescribing guideline's own graded advice on the starting dose, as printed in 2017
+  curator: claude-fable-5
+- note: pmid-29152729
+  quote: q10
+  role: other
+  population: 7,365 patients treated with a fluoropyrimidine, in eight cohort studies combined
+  study_design: clinical_guideline
+  analysis_note: The guideline's report of a meta-analysis of severe side effects by DPYD change
+  statistical_test: Relative risk of severe side effects in carriers against non-carriers, as the guideline reports it
+  curator: claude-fable-5

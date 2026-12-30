@@ -69,6 +69,10 @@ groups:
     method: clinical-guideline
     category: "Warfarin, a blood thinner: how fast your body clears it"
     source: "the CPIC guideline for pharmacogenetics-guided warfarin dosing, 2017 update (pmid-28198005)"
+  fluoropyrimidine_cpic:
+    method: clinical-guideline
+    category: "Fluorouracil and capecitabine: how well your body clears them"
+    source: "the CPIC guideline for DPYD genotype and fluoropyrimidine dosing, 2017 update (pmid-29152729), with CPIC's database as read 2026-12-30 (db-cpic-2026-12-30)"
 
 directions: [higher, lower, unknown]
 orientation: "the allele pair written as the panel's own diplotypes.csv writes it, which orders the two as text and
@@ -77,7 +81,7 @@ orientation: "the allele pair written as the panel's own diplotypes.csv writes i
 weight_scales:
   none:
     compute: none
-    groups: [clopidogrel_cpic, acid_blocker_cpic, citalopram_cpic, thiopurine_cpic, opioid_cpic, tamoxifen_cpic, tricyclic_cpic, paroxetine_venlafaxine_cpic, atomoxetine_cpic, metoprolol_cpic, anti_inflammatory_cpic, phenytoin_cpic, warfarin_cpic]
+    groups: [clopidogrel_cpic, acid_blocker_cpic, citalopram_cpic, thiopurine_cpic, opioid_cpic, tamoxifen_cpic, tricyclic_cpic, paroxetine_venlafaxine_cpic, atomoxetine_cpic, metoprolol_cpic, anti_inflammatory_cpic, phenytoin_cpic, warfarin_cpic, fluoropyrimidine_cpic]
 
 significance:
   significant: 5.0e-8
@@ -201,4 +205,7 @@ heritability_unknown:
     which is what a heritability figure measures."
   warfarin_cpic: "a share for a population does not apply here. This section reads the two gene versions you
     carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
+    which is what a heritability figure measures."
+  fluoropyrimidine_cpic: "a share for a population does not apply here. This section reads single places of one
+    gene and says what the letters you carry there do to the drug; it does not compare people with each other,
     which is what a heritability figure measures."

@@ -1654,3 +1654,17 @@ separately, not by my own arithmetic agreeing with itself.
   A table's `C:CA` is not "reference then change": it may be alphabetical. Before writing such a row, compare the paper's
   frequency for each version with 1000 Genomes, and read which length the reference has. An rs number that covers both a
   lost and a gained letter gets a row named on its position.
+
+## 2026-12-30, about 04:30 CET: DPYD rows drafted, not checked, not pushed
+
+- Six rows `modules/drug_response/rows/dpyd_rs*_{fluorouracil,capecitabine}.yaml`, the notes `corpus/pmid-29152729.md` and
+  `corpus/db-cpic-2026-12-30.md`, and the vocabulary section `fluoropyrimidine_cpic` are in one local commit in the worktree
+  `cur-push`, not on main. All of it is written by `drugs_dpyd/gen.py` in the curator's scripts folder (`--write`).
+- Finding: CPIC's database today says half the starting dose for an activity score of 1.5, where the 2017 paper printed 25% to
+  50%; and for c.2846A>T on both copies "may require >50% reduction". The rows follow the database and say both. PROGRESS's
+  line "no newer update exists" is wrong and is to be corrected.
+- Left to do: read the four checks (rows, reader, quotes, alleles; logs `dp_*.log` in the session scratchpad, may be gone),
+  a trial export, PROGRESS and CHANGELOG, then land. The README needs a heritability line for the new section: the module
+  seat's, to be handed over. Then tell the lead what the first row tripped over, and the model-reviewer to read for the
+  sentence "for this place alone".
+- After that: the tenth dog batch.
