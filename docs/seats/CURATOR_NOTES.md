@@ -1751,3 +1751,5 @@ Written 2026-12-30, about 17:15 CET, at frida's word for Anton: Fable is nearly 
   30927068, 31207931, 23469184, 31594244, 35886006, 26506231, 27566131, 22781464, 31584937, 32028618, 25668033,
   32183361
   Which gene each belongs to: `scout/leads/rm48-dog-candidates.tsv` column primary_pmid. For Friday (list 2): read them for the fourteenth batch onward.
+- 2026-12-30, 18:00 CET, Sonnet 5.5: the clone's kit pin is at v0.8.38 (`move-to-tag.py --take v0.8.38` ran). `watchdog.sh subscribe "just-dna-curation>dog_traits" "just-dna-curation>drug_response"` answered
+  "unknown: the configured desk is not a forge desk": the topics are not subscribed. To file with the kit (`report-to-kit`) at an idle turn if it persists after the session reloads to v0.8.38.
