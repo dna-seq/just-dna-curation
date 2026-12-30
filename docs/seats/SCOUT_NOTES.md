@@ -48,8 +48,9 @@ Working state of the scout seat.
   HLA-DQ2/DQ8, vitamin D GC, B12 FUT2), then curiosity module 1. The lead says who curates.
 
 - Anton 654508198 "implement them please", 23andMe-only rows marked for caution: sources queued 4113a565 (Hromatka 2015
-  motion sickness, Jones 2017 mosquito, May-Wilson 2022 food liking). Pickrell 2016 (monobrow, chin dimple) is behind a
-  PMC reCAPTCHA; asked Anton for the files (654510426), default: module 1 goes without those two. Anton 654508354: one
+  motion sickness, Jones 2017 mosquito, May-Wilson 2022 food liking). Pickrell 2016 (monobrow, chin dimple,
+  photic sneeze): files read 2026-12-30 from the publisher, `scout/leads/pmid-27182965.tsv`, nothing asked of Anton any more
+  (was 654510426); the chin dimple's direction is unknown, its file never says what a 'case' is. Anton 654508354: one
   nutrition module, "Food, drink and vitamins" (curator agrees, 654508871); HFE and folate sources still to add. Next:
   lead tables for motion sickness and mosquito, the curiosity module's REQUIREMENTS draft is the lead's to assign.
 
