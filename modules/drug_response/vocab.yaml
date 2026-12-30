@@ -158,7 +158,8 @@ release_drugs: [clopidogrel, omeprazole, lansoprazole, pantoprazole, dexlansopra
 # HLA genes first); warfarin waits on the model-reviewer's recheck. The ten CYP2D6 medicines wait for a smaller
 # release first (the module seat, 655596285; the model-reviewer agreed, 655596490); their rows stay as written. The three
 # thiopurines wait because TPMT is called for none of the seven cohort genomes (the module seat, 655722091).
-waiting_drugs: [mercaptopurine, azathioprine, thioguanine, celecoxib, flurbiprofen, ibuprofen, meloxicam, piroxicam, phenytoin, warfarin, codeine, tramadol, hydrocodone, tamoxifen, nortriptyline, desipramine, paroxetine, venlafaxine, atomoxetine, metoprolol]
+# Fluorouracil and capecitabine (DPYD, read at one place at a time) wait until their rows are written and reviewed (656548745).
+waiting_drugs: [mercaptopurine, azathioprine, thioguanine, celecoxib, flurbiprofen, ibuprofen, meloxicam, piroxicam, phenytoin, warfarin, codeine, tramadol, hydrocodone, tamoxifen, nortriptyline, desipramine, paroxetine, venlafaxine, atomoxetine, metoprolol, fluorouracil, capecitabine]
 
 heritability:
 heritability_unknown:

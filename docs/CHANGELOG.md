@@ -1,5 +1,7 @@
 ## 2026-12-30
 
+- **drug_response's seed holds DPYD's table** (`pharm_variants.csv`, 30 lines, equal to the pulled panel), and fluorouracil and capecitabine stand in `waiting_drugs` until their rows are
+  reviewed. A trial export leaves all 30 lines out and writes the other three tables as in 0.3.4. It also writes a `pharm_variants.csv` with a header and no line, which the compiler refuses.
 - **`curate fetch --supplement` reaches Springer Nature's files for a Nature-family article** (DOIs beginning 10.1038). Their hosts
   answered a plain request again today, after refusing every one since 25 December. The file names carry a journal number, a year and a
   numbering that starts anywhere, so they are read off the article's own page, and only links under that article's DOI are taken. Run on
