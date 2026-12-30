@@ -2297,14 +2297,13 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 |---|---|
 | pathogenic 2.0.5, cancer 2.1.5, cardio 2.1.6 to production | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | Anton, https://github.com/longevity-genie/desk/issues/292 |
-| drug_response 0.3.5: fluorouracil and capecitabine | drafted, on the local branch `meds-0.3.5-draft` (worktree `.worktrees/meds`), not on main. See the next paragraph for what is left |
+| drug_response 0.3.5: fluorouracil and capecitabine | on the test registry; just-dna-lite/lead for the report, then the model-reviewer |
 | dog_traits 0.1.7: 92 places | on the test registry since 30 Dec 05:59 UTC, content signature d76ad3c986b5, clean copy in `cleared_specs/dog_traits_0.1.7`. Its alleles check ended exit 4 over the two old coat places alone. Waits for just-dna-lite/lead's report with JT007 (two copies, ACADVL) and DH126 (one copy, SERPINH1), whose breeds are not to be inferred from their names |
 
-**Medicines 0.3.5, as of 30 Dec 05:55 UTC.** Done: the export (18 new lines, equal to the rows), `check rows`, `check reader` and `check quotes` (exit 0), the enrichment
-(strict, 14 places), and all 14 positions derived again with no change. `check alleles` ended unknown (exit 4) over seven older reference records. The other three tables equal
-0.3.4's. Left, in this order: close, strict compile, publish to the test registry, the records, the request for the report. The session was stopped at close and compile
-(a safeguard, as the machine's bosun reported); neither was run again by that session. Any edit of `module_spec.yaml` drops the recorded checks: enrich again, then refresh
-`resolution.csv`, then close. 0.3.4 is a separate version and still waits for Anton; its clean copy is in `cleared_specs/`.
+**Medicines 0.3.5 is on the test registry since 30 Dec 06:03 UTC**, content signature d9922ec76b2d, clean copy in `cleared_specs/drug_response_0.3.5`. It adds fluorouracil and
+capecitabine (DPYD, 18 lines). `check alleles` ended unknown (exit 4) over seven older reference records. It waits for just-dna-lite/lead's report and the review, and it cannot go to
+production before Anton answers on 0.3.4 (https://github.com/longevity-genie/desk/issues/292), because it carries the same seven medicines. Any edit of `module_spec.yaml` drops the
+recorded checks: enrich again, then refresh `resolution.csv`, then close.
 
 **Next, as of 30 Dec 02:20**
 

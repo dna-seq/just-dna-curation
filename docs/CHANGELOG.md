@@ -1,5 +1,7 @@
 ## 2026-12-30
 
+- **drug_response 0.3.5 is on the test registry:** fluorouracil and capecitabine, read at three places of the gene DPYD, 18 new lines, each equal to its row. The other three tables equal
+  0.3.4's. The rows, reader and quotes checks passed, and the alleles check ended unknown over seven older reference records. 0.3.4 still waits for Anton, so 0.3.5 stays on the test registry.
 - **dog_traits 0.1.7 is on the test registry:** eight more places, 92 in all, five new sections. 24 new variant lines and 10 study lines; no earlier line changed, and each of the 276 texts
   equals its row. The alleles check ended unknown over the two old coat places alone, as before. Not yet read on real dogs.
 - **dog_traits 0.1.6 is in production** (just-dna-seq), 84 places, cleared by the model-reviewer, with the digest of the test registry. No public dog carries any of the five new changes, so their
