@@ -36,7 +36,7 @@ The curator's order of work for this module, and why that order.
   - **All five papers were read whole.**
   - **COL6A3's deletion** is marked a risk on two littermates, because the protein was shown missing from their muscle; nobody else of the family was tested, so its one-copy text says the effect is not known from the study.
   - **CARMIL2**: three sick dogs with two copies, and the study does not say how many dogs with the pair stay well; the text says so.
-  - **A real dog carries two copies:** LN048 of the public file ERZ483497 at COL6A1. CK023 has one copy at CARMIL2. The lookup failed for COL6A3's early stop (the file's index did not answer), which is unknown and not none.
+  - **A real dog carries two copies:** LN048 of the public file ERZ483497 at COL6A1. CK023 has one copy at CARMIL2. None of the 219 public dogs has a change at the other three places (the lookup for COL6A3's early stop failed once and answered on the second try).
   - **Left out, with the reason.** COL6A3 c.6210+1G>A and COL5A1 c.3038del were each found as a single copy in one sick dog, a new change in that dog (pmid-32439203, pmid-31546637): a result for them would tell an
     owner nothing a second dog has shown. CNP's Weimaraner change (pmid-38397235, two dogs) has no section that names its illness rightly yet. AKNA's deletion reads codon 904 on the assembly where the paper prints 906.
 
