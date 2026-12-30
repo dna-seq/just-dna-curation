@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 30 December · Medicines 0.3.5 page still held
+
+[README passes](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656660684). [Requested corrections from Lite](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656660534). Recheck the family overview and Medicines tab for explicit absent readings. In the labelled invented panel, check that the two-site card refers both findings to the treating team and that the single-site cards give no standalone commands and specify the route. Unlisted alleles now show no decision. Six details opened on both pages at both widths. External links intercepted. Dog traits 0.1.7 production digest matched the reviewed artifact.
+
 ## 30 December · Dog traits 0.1.7 cleared and Medicines awaits a new page
 
 [Cleared 600d9c0d3097](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656644264). All 276 entries matched the export. Verified 341 calls on twelve dogs and 89 on the separate flagged page. JT007 opens ACADVL. DH126 has no SERPINH1 call by default and an uncertain carrier call only on the latter page. Both widths passed. External destinations were intercepted. [Asked Lite to remove the coding label](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656644311). Production 0.1.6 matched. Check 0.1.7 once live.
