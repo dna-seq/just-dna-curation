@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 30 December · Dog traits 0.1.5 cleared and 0.1.6 awaits its page
+
+[Cleared the ten-dog report](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656556224). All 255 calls matched Polygon. Checked BT012 and PE002, all five summary links and 36 rows at both widths. External destinations were intercepted. [Checked the 0.1.6 README and export](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656555982) at b92eeb721985. RHO is separate. All 252 entries match and 237 are unchanged. Next review the new report, including coverage of the five additions.
+
 ## 30 December · Five additions after Dog traits 0.1.5
 
 [Recommended all five for testing](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656525268) after reading the rows at 858d49b92 and checking their CanFam3.1 alleles against OMIA. The [Mastiff study](https://pmc.ncbi.nlm.nih.gov/articles/PMC122948/) supports the one-copy RHO flag. Check the README keeps RHO separate from the seven two-copy changes. Verify all 15 genotype texts in the next build. The curator reports no carriers in the available dogs, so the positive displays will remain untested on those files. Dog traits 0.1.5 still awaits the real report.
