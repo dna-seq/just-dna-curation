@@ -7,6 +7,12 @@
 - **sleep_rhythm_quirks 1.0.21 is in production** (just-dna-seq), cleared by the model-reviewer on its family page, with the digest of the test registry.
 - **sleep_rhythm_quirks 1.0.21 is on the test registry**, in place of 1.0.20, which is held. The study lines of rs55946513, rs6664467 and rs9845387 now state that their figure is per copy;
   nothing else changed. In the compiled table all 424 entries that say "per copy" carry their unit.
+- **`curate` knows the table for a medicine read at one place of a gene** (`pharm_variants.csv`), which DPYD needs for
+  fluorouracil and capecitabine. A new kind of row, named by gene, rs number and drug, holds one entry per genotype and
+  kind of effect; `check rows` reads its spelling, its drug and its file name, `check alleles` holds its genotypes
+  against the record of the place, `seed` takes the table from the spec, and `export` writes it with every line parsed
+  by the installed format. A row replaces every seed line of its place and drug. No DPYD row exists yet: the tests
+  build one from the DPYD panel's own lines. The words "for this place alone" stay the reviewer's to read for.
 
 ## 2026-12-29
 

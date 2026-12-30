@@ -23,14 +23,14 @@ from pathlib import Path
 
 import yaml
 from just_dna_compiler.compiler.load import load_csv_rows
-from just_dna_format.pgx import DiplotypeRow
+from just_dna_format.pgx import DiplotypeRow, PharmVariantRow
 from just_dna_format.spec import StudyRow, VariantRow
 
 from just_dna_curation.check import (
     FAILING, INPUT_MISSING, Kind, Note, Vocab, _front_matter, check_quotes, genotype_headline, check_scales, _load_row, _number, _row_scale,
     check_rows, load_corpus, rows_and_notes, text_of, load_vocab, NO_ESTIMATE, NOT_APPLICABLE, NOT_FOUND,
 )
-from just_dna_curation.seed import PANEL_TABLES, SEED_TABLES, authored_headers
+from just_dna_curation.seed import PANEL_TABLES, PHARM_TABLE, SEED_TABLES, authored_headers
 
 # The variants' curator cell on a curated line: this repository's curator seat, which wrote the row. A study's own
 # `curator` (who located its quote) goes on its studies.csv line.
@@ -155,6 +155,7 @@ class Export:
     variants: str | None = ""  # None: a panel module with no variant tables, so none is written
     studies: str | None = ""
     diplotypes: str | None = None  # None: the module has no diplotypes.csv
+    pharm_variants: str | None = None  # None: the module has no pharm_variants.csv
     carried: dict[str, bytes] = field(default_factory=dict)  # haplotypes.csv, allele_function.csv: the seed's, unchanged
     quote_sources: str = ""
     heritability: str = ""
@@ -954,9 +955,11 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
         raise InputMissing(f"no module folder: {folder}")
     has_variants = all((folder / "seed" / t).is_file() for t in SEED_TABLES)
     has_diplotypes = (folder / "seed" / "diplotypes.csv").is_file()
-    if not has_variants and not has_diplotypes:
+    has_pharm = (folder / "seed" / PHARM_TABLE).is_file()
+    if not has_variants and not has_diplotypes and not has_pharm:
         missing = [t for t in SEED_TABLES if not (folder / "seed" / t).is_file()]
-        raise InputMissing(f"{folder / 'seed'} lacks {', '.join(missing)} (and diplotypes.csv): run `curate seed {module}` first")
+        raise InputMissing(f"{folder / 'seed'} lacks {', '.join(missing)} (and diplotypes.csv, and {PHARM_TABLE}): "
+                           f"run `curate seed {module}` first")
     out = Export(module)
     if has_variants:
         v_header, v_seed = read_table(folder / "seed" / "variants.csv")
@@ -975,6 +978,7 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
     row_paths = sorted((folder / "rows").glob("*.yaml"))
     rows: dict[str, tuple[Path, dict]] = {}
     drows: dict[str, tuple[Path, dict]] = {}  # diplotype rows, by file stem
+    prows: dict[str, tuple[Path, dict]] = {}  # pharm-variant rows, by file stem
     ctx = None
     if row_paths:
         texts = rows_and_notes(root)  # read once here, for the check, the notes and the other modules' rows
@@ -1004,12 +1008,17 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
             assert isinstance(row, dict)  # the check refuses a row that does not parse
             if "diplotype" in row:
                 drows[path.stem] = (path, row)
+            elif "pharm_variant" in row:
+                prows[path.stem] = (path, row)
             else:
                 rows[row.get("rsid") or path.stem] = (path, row)
         if rows and not has_variants:
             raise Refused([f"{len(rows)} variant row(s), but the seed has no variants.csv and studies.csv to write them into"])
         if drows and not has_diplotypes:
             raise Refused([f"{len(drows)} diplotype row(s), but the seed has no diplotypes.csv to write them into"])
+        if prows and not has_pharm:
+            raise Refused([f"{len(prows)} pharm-variant row(s), but the seed has no {PHARM_TABLE} to write them into: "
+                           f"`curate seed {module} --add` once the spec holds the table"])
 
     seed_by_rsid: dict[str, list[dict[str, str]]] = defaultdict(list)
     for d in v_dicts:
@@ -1172,7 +1181,22 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
                 raw_t = (folder / "seed" / t).read_bytes()
                 raw_t = raw_t if genes is None else lines_of_genes(raw_t, genes, t, out)
                 out.carried[t] = with_additions(folder, t, with_fills(folder, t, raw_t, out, genes), genes, out)
-    out.quote_sources = quote_sources({**rows, **drows}, ctx, root, cache)
+    if has_pharm:
+        p_header, p_seed = read_table(folder / "seed" / PHARM_TABLE)
+        release = release_drugs(folder)
+        if release is not None:
+            waiting = waiting_drugs(folder)
+            for stem in sorted(s for s, (_, r) in prows.items() if r["verdict"] != "dropped" and str(r["drug"]) in waiting):
+                out.gap(Gap.WAITING, f"{prows.pop(stem)[1]['drug']}")
+            p_seed = released_pharm_lines(p_header, p_seed, prows, release, out)
+        out.pharm_variants = pharm_variants_table(p_header, p_seed, prows, ctx, out)
+        errors = _validate_table(out.pharm_variants, PHARM_TABLE, PharmVariantRow, build)
+        if errors:
+            raise Refused([f"just-dna-format {format_version()} refuses {e}" for e in errors])
+        marked = markdown_in_reader_text(out.pharm_variants, PHARM_TABLE)
+        if marked:
+            raise Refused(marked)
+    out.quote_sources = quote_sources({**rows, **drows, **prows}, ctx, root, cache)
     # The heritability table is the vocabulary's, and no row is needed to read it: a module whose rows are not
     # written yet still reports which of its sections have a figure. Before this, the export of a module with no row
     # died on an unbound name (RM31's line ran whether or not the block that binds it had), and the one test that
@@ -1388,6 +1412,83 @@ def released_lines(header: list[str], seed: list[list[str]], drows: dict[str, tu
     return kept, genes
 
 
+def released_pharm_lines(header: list[str], seed: list[list[str]], prows: dict[str, tuple[Path, dict]],
+                         release: list[str], out: Export) -> list[list[str]]:
+    """The seed's pharm_variants.csv lines a release writes: each line of a listed drug. Each line left out is counted
+    by drug. A curated row of a drug in neither list is refused, as `curate check rows` already fails it; a row of a
+    waiting drug never reaches here."""
+    stray = sorted(stem for stem, (_, r) in prows.items() if r["verdict"] != "dropped" and str(r["drug"]) not in release)
+    if stray:
+        raise Refused([f"{s}: its drug is not in vocab.yaml release_drugs ({', '.join(release)})" for s in stray])
+    di = header.index("drug")
+    kept = []
+    for line in seed:
+        if line[di].strip().lower() in release:
+            kept.append(line)
+        else:
+            out.gap(Gap.NOT_RELEASED, f"{PHARM_TABLE} {line[di].strip().lower()}")
+    return kept
+
+
+def pharm_lines(row: dict, ctx: _Context) -> list[dict[str, str]]:
+    """One pharm_variants.csv line per `calls` entry of a pharm-variant row (docs/FORMATS.md). The citation is the
+    row's anchor study, else its first: the format's line cites one work."""
+    d = row["pharm_variant"]
+    trait_id = ctx.trait_ids.get(row.get("trait"), ctx.trait_ids.get(None))
+    studies = [s for s in row.get("studies") or [] if isinstance(s, dict) and s.get("note") in ctx.heads]
+    cited = next((s for s in studies if s.get("role") == "anchor"), studies[0] if studies else None)
+    head = ctx.heads[cited["note"]] if cited else {}
+    pmid, doi = head.get("pmid"), head.get("doi")
+    lines = []
+    for e in row["calls"]:
+        callable_ = e.get("requires_callable")
+        lines.append({
+            "rsid": str(d["rsid"]), "gene": str(d["gene"]), "genotype": str(e["genotype"]), "drug": row["drug"],
+            "requires_callable": "" if callable_ is None else "true" if callable_ else "false",
+            "phenotype_category": str(e["phenotype_category"]), "annotation_id": str(e.get("annotation_id") or ""),
+            "response": " ".join(str(e.get("response") or "").split()),
+            "evidence_level": str(e.get("evidence_level") or ""),
+            "pmid": str(pmid) if pmid else ("NONE" if doi else ""), "doi": str(doi) if doi else "",
+            "trait_efo_id": trait_id or "",
+            "conclusion": " ".join(str(e["conclusion"]).split()),
+            "conclusion_concise": " ".join(str(e["phenotype"]).split()),
+        })
+    return lines
+
+
+def pharm_variants_table(header: list[str], seed: list[list[str]], prows: dict[str, tuple[Path, dict]],
+                         ctx: _Context | None, out: Export) -> str:
+    """The seed's pharm_variants.csv with each curated (rsid, drug) in place of every seed line for it, whatever its
+    genotype, kind of effect or annotation: the row is the whole claim for that place and drug. A place and drug the
+    seed lacks goes after the seed, sorted."""
+    built: dict[tuple[str, str], list[list[str]]] = {}
+    for _stem, (_, row) in sorted(prows.items()):
+        k = (str(row["pharm_variant"]["rsid"]), str(row["drug"]).strip().lower())
+        if row["verdict"] == "dropped":
+            out.counts["dropped"] += 1
+            built[k] = []
+            continue
+        out.counts[row["verdict"]] += row["verdict"] != "added"
+        assert ctx is not None
+        built[k] = [_as_line(x, header, PHARM_TABLE) for x in pharm_lines(row, ctx)]
+    ri, di = header.index("rsid"), header.index("drug")
+    lines: list[list[str]] = []
+    placed: set[tuple[str, str]] = set()
+    for line in seed:
+        k = (line[ri].strip(), line[di].strip().lower())
+        if k not in built:
+            lines.append(line)
+            out.counts["seed pharm-variant lines kept"] += 1
+        elif k not in placed:
+            placed.add(k)
+            lines += built[k]
+    for k in sorted(set(built) - placed):
+        lines += built[k]
+        out.counts["added"] += bool(built[k])
+    out.counts[f"{PHARM_TABLE} lines"] = len(lines)
+    return render(header, lines)
+
+
 def lines_of_genes(raw: bytes, genes: set[str], table: str, out: Export) -> bytes:
     """A carried table's header and its lines whose gene column a released drug uses, each line's bytes as the seed
     has them."""
@@ -1545,6 +1646,8 @@ def write(result: Export, out_dir: Path, sources_dir: Path) -> None:
         (out_dir / "studies.csv").write_text(result.studies, encoding="utf-8", newline="")
     if result.diplotypes is not None:
         (out_dir / "diplotypes.csv").write_text(result.diplotypes, encoding="utf-8", newline="")
+    if result.pharm_variants is not None:
+        (out_dir / PHARM_TABLE).write_text(result.pharm_variants, encoding="utf-8", newline="")
     for name, text in sorted(result.carried.items()):
         (out_dir / name).write_bytes(text)
     sources_dir.mkdir(parents=True, exist_ok=True)

@@ -153,7 +153,7 @@ verdicts only.
 - `uv run curate pull NAMESPACE/NAME [--version V] [--registry URL]`: a published module brought in as its
   editable spec (the test registry by default), its seed frozen at once.
 - `uv run curate seed MODULE`: the module's `spec/variants.csv` and `studies.csv` (and a star-allele panel's
-  `diplotypes.csv`, `haplotypes.csv`, `allele_function.csv`) frozen into `seed/`, once (exit 1 when it exists); the
+  `diplotypes.csv`, `haplotypes.csv`, `allele_function.csv`, and `pharm_variants.csv` where the spec has one) frozen into `seed/`, once (exit 1 when it exists); the
   input `curate export` writes from, never edited. With `--add`, a seed that exists grows instead: every spec table
   it lacks is copied in, every table it holds is left untouched (a module that gains a kind of table it did not have,
   as statin_response gains a gene keyed on an allele pair).
@@ -170,7 +170,8 @@ verdicts only.
   a chart reads as one nobody studied. `--check` exits 1 when the committed
   copy is stale.
 - `uv run curate export MODULE [--out DIR]`: the rows and the seed written as `variants.csv` and `studies.csv`
-  (default the module's `spec/`), and a panel module's diplotype rows as `diplotypes.csv` with its other two tables carried, every line parsed by the installed just-dna-format (exit 1 refused, nothing written); and
+  (default the module's `spec/`), and a panel module's diplotype rows as `diplotypes.csv` with its other two tables carried,
+  and pharm-variant rows (a result read at one place of a gene, per medicine: DPYD) as `pharm_variants.csv`, every line parsed by the installed just-dna-format (exit 1 refused, nothing written); and
   `modules/<name>/quote_sources.csv`, the cached file each exported quote was located in, and
   `modules/<name>/heritability.csv`, each report section's heritability as figures rather than as the README's sentences.
   It refuses a place whose headline gives a figure per copy while no study line of it says per copy in `effect_unit`: the

@@ -4,32 +4,21 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
-## RM66 — A result read at one place of a gene, per medicine: the export and the checks learn the pharm-variant table
+## RM66 — DPYD's rows: the curator writes them, now that the table is known to the checks and the export
 **State:** unattended
-**Owner:** lead (the export and the checks), curator (the rows after it), module (the spec table and the build)
-**ETA:** 2026-12-30
+**Owner:** curator (the rows), module (the spec table, `curate seed drug_response --add`, the build)
+**ETA:** 2026-12-31
 
-DPYD's advice for fluorouracil and capecitabine is read at single places of the gene, not from a pair of star
-alleles, and just-dna-format has a table for exactly that (`pharm_variants.csv`: one line per place, genotype and
-medicine). `curate` does not know the table: nothing would write a curated row into it or check one. The module seat
-laid out two ways (655573963) and the lead chose the first on 2026-12-27:
-
-- **Chosen:** the export and `check rows` learn the table, so the report shows DPYD beside the other medicines, each
-  medicine its own answer. The cost is new export code and tests before any DPYD row is built.
-- **Rejected:** DPYD's places as plain `variants.csv` lines, as statin_response has. Such a line has no medicine
-  column, so the two medicines would be told apart only in the text, in another kind of table than every other medicine.
-
-What it needs: a row kind keyed on place, genotype and drug (`docs/FORMATS.md`); its check (the alleles at the
-place, the genotype's spelling, the drug in `release_drugs` or `waiting_drugs`); the export writing the table with
-every line parsed by the installed format; tests on a fixture and on the first real rows. No DPYD row is added to a
-spec until it lands.
+The export and the checks know `pharm_variants.csv` since 2026-12-30 (`docs/FORMATS.md`, "A pharm-variant row"). What
+is left is the rows themselves: three places of DPYD, each for fluorouracil and for capecitabine, from the 30 lines of
+the panel we pulled and CPIC's guideline. The module seat first copies the panel's table into the spec and grows the
+seed, and names the two drugs in `waiting_drugs` until the rows are reviewed.
 
 **What the table cannot say, and the rows must.** A line reads one place. A person with a change at two different
 places of DPYD has less enzyme activity than either line says alone, and CPIC's advice for that person is stronger
 than for one change. The table has no line for the combination, so every conclusion says that its result is for this
 place alone and that a change found at another DPYD place lowers activity further. The model-reviewer reads for that
-sentence before a DPYD row is released. The panel we pulled is itself this table (30 lines for three places, from
-ClinPGx's annotations), which is why the gene is not written as pairs.
+sentence before a DPYD row is released.
 
 ## RM55 — No phenytoin or fosphenytoin row is released until the compiler counts HLA genes (hold, 2026-12-27)
 **State:** parked, until our pins are at the 0.15 series and the twelve lines are drafted again

@@ -365,6 +365,11 @@ def check_alleles(root: Path, modules: list[str] | None, cache: Path, get: Calla
                 wanted |= {(gene, str(dip.get(k) or "")) for k in ("haplotype_a", "haplotype_b")}
                 findings.append(Finding(Kind.ROW, name, path))
                 continue
+            pv = row.get("pharm_variant")
+            if isinstance(pv, dict):  # a pharm-variant row: its calls' genotypes, at the place it names
+                at = {"rsid": str(pv.get("rsid") or ""), "genotypes": row.get("calls"), "flags": row.get("flags")}
+                findings += row_findings(at, record(at["rsid"], cache, get), name, path)
+                continue
             findings += row_findings(row, record(str(row.get("rsid", path.stem)), cache, get), name, path)
         fills = fill_findings(d, name)
         fill_path = d / "panel_additions" / "fills" / "haplotypes.csv"

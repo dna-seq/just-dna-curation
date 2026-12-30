@@ -301,6 +301,9 @@ def export_cmd(
         typer.echo(f"wrote {target / 'diplotypes.csv'} ({c['diplotypes.csv lines']} lines, seed lines unchanged "
                    f"{c['seed diplotype lines kept']}), each line parsed by just-dna-format {format_version()}"
                    + "".join(f"; carried {target / t} unchanged" for t in sorted(result.carried)))
+    if result.pharm_variants is not None:
+        typer.echo(f"wrote {target / 'pharm_variants.csv'} ({c['pharm_variants.csv lines']} lines, seed lines unchanged "
+                   f"{c['seed pharm-variant lines kept']}), each line parsed by just-dna-format {format_version()}")
     results = Counter(r["result"] for r in csv.DictReader(io.StringIO(result.quote_sources)))
     typer.echo(f"wrote {sources_dir / QUOTE_SOURCES}: " + (", ".join(f"{k} {n}" for k, n in sorted(results.items())) or "no quotes"))
     typer.echo(f"wrote {sources_dir / HERITABILITY}: {c['heritability lines written']} lines")

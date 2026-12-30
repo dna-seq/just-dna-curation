@@ -337,6 +337,57 @@ A panel module's seed is its spec's `diplotypes.csv`, `haplotypes.csv` and `alle
 other two byte for byte, and writes no variant table for a module that has none. A diplotype row's `studies` stay
 in the row and in `quote_sources.csv`: the format's diplotype table has no study columns.
 
+## A pharm-variant row: `modules/<name>/rows/<gene>_<rsid>_<drug>.yaml`
+
+Some medicines are advised on from **one place of a gene**, read genotype by genotype, and not from a pair of gene
+versions: DPYD for fluorouracil and capecitabine is the first here. just-dna-format has a table for that,
+`pharm_variants.csv`, one line per place, genotype, medicine and kind of effect. A pharm-variant row is the curated
+claim for one place and one medicine, whole. It may sit in one `rows/` folder with the other two kinds.
+
+The file name is the gene, the rs number and the drug, lower-cased: `dpyd_rs3918290_fluorouracil.yaml`.
+
+Instead of `rsid`:
+
+- `pharm_variant`: `gene` and `rsid`, the place. `gene` is repeated at the top level, as every row carries it.
+- `drug`: the medicine this row is about, lower-cased.
+
+`group`, `trait`, `verdict`, `verdict_reason`, `tier`, `flags` and `studies` are a diplotype row's. There is no
+`effect` and no weight: the table has no column for a direction or a figure, so the claim is in the words.
+
+Instead of `genotypes`:
+
+- `calls`: one entry per genotype and kind of effect, each with
+  - `genotype`: one or two alleles, sorted and joined by a slash (`C/T`), as just-dna-format keys it;
+  - `phenotype_category`: what kind of effect, from the format's own closed list (read from the library);
+  - `phenotype`: the reader's headline, at most six words, naming no OR or HR;
+  - `conclusion`: the reader's text;
+  - optional `annotation_id` (the source's accession, quoted as a string), `evidence_level` (the source's grade,
+    from the format's list), `response` (the source's own sentence, exported unaltered) and `requires_callable`
+    (true where a reader's file must prove the place was read before this genotype is concluded, which is the case
+    of two reference copies; left out, the cell stays empty, which says nothing either way).
+  A genotype and kind of effect is written once, or once per `annotation_id` where the source holds several.
+
+**A line reads one place, and the words must say so.** A person with a change at two places of one gene has less
+activity than either line says alone, and the table has no line for the combination. Every conclusion of such a
+gene says that its result is for this place alone and that a change at another place of the gene lowers activity
+further. `curate check rows` does not read for that sentence: it is the model-reviewer's, before a row is released.
+
+`curate export` writes one `pharm_variants.csv` line per `calls` entry: `rsid` and `gene` from `pharm_variant`,
+`drug` from the row, `conclusion_concise` from the entry's `phenotype`, the other cells as the entry writes them,
+`trait_efo_id` from the vocabulary, and `pmid` and `doi` from the note of the row's anchor study (its first study
+where none is the anchor), since a line of this table cites one work. The row stands for its place and drug whole:
+every seed line for that rs number and drug is replaced, whatever its genotype, kind of effect or annotation, and
+takes the seed's place in the table; a place and drug the seed lacks goes after the seed. `verdict: added` fails
+when the seed's table already holds the place and drug, and a dropped row removes its lines. `release_drugs` and
+`waiting_drugs` act as they do for a diplotype row: seed lines of a drug outside the release are left out and
+counted, a row of a waiting drug is checked and left out aloud, and a row of a drug in neither list fails. Every
+line is parsed by the installed just-dna-format, and a refusal writes nothing.
+
+The seed's `pharm_variants.csv` comes from the spec as the other tables do: `curate seed` takes it where the spec
+has it, alone or beside the others, and `curate seed MODULE --add` grows a seed that lacks it. A pharm-variant row
+with no such seed table is refused. `curate check alleles` holds the genotypes of a row's `calls` against the
+record of its rs number, as it holds a variant row's.
+
 ## The report every module shares: columns and words
 
 Every module's report reads the same way, coronary 2.4.0's being the prototype (Anton, 2026-12-14: "after we came to some
