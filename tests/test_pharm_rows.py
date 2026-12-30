@@ -1,6 +1,6 @@
 """Pharm-variant rows (docs/FORMATS.md): a result read at one place of a gene, per medicine. The tree is drug_response's
 real rows, vocabulary and corpus with the CYP2C19 panel's tables and the DPYD panel's own `pharm_variants.csv` as the
-spec. No curated row of this kind exists yet, so each test builds one at run time from the panel's own lines for a
+spec. The module's own curated rows of this kind are left out of the tree, and each test builds one at run time from the panel's own lines for a
 place and medicine (its genotypes, kinds of effect, annotation ids and words) and a real row's tier and studies."""
 
 from __future__ import annotations
@@ -23,6 +23,7 @@ PANELS = REPO / "modules" / MODULE / "panels"
 BORROWED = "cyp2c19_17_2_clopidogrel"  # a real row whose group, tier, flags and studies the built row carries
 RSID, DRUG, OTHER_DRUG = "rs3918290", "fluorouracil", "capecitabine"
 STEM = pharm_file_stem("DPYD", RSID, DRUG)
+REAL = shutil.ignore_patterns("*_rs[0-9]*_*.yaml")  # the curated rows of this kind, which one test below puts back
 
 
 def table(text: str) -> list[dict[str, str]]:
@@ -51,7 +52,7 @@ def put(tree: Path, row: dict, stem: str = STEM) -> None:
 @pytest.fixture()
 def tree(tmp_path: Path) -> Path:
     m = tmp_path / "modules" / MODULE
-    shutil.copytree(REPO / "modules" / MODULE / "rows", m / "rows")
+    shutil.copytree(REPO / "modules" / MODULE / "rows", m / "rows", ignore=REAL)
     vocab = yaml.safe_load((REPO / "modules" / MODULE / "vocab.yaml").read_text())
     # the module may hold these two as waiting or released, as its own state moves: the tree releases both
     vocab["release_drugs"] = [*(d for d in vocab["release_drugs"] if d not in (DRUG, OTHER_DRUG)), DRUG, OTHER_DRUG]
@@ -79,6 +80,19 @@ def test_the_seed_takes_the_table_beside_a_panel_and_alone(tree: Path, tmp_path:
     (alone / "spec").mkdir(parents=True)
     shutil.copy(PANELS / "dpyd" / PHARM_TABLE, alone / "spec" / PHARM_TABLE)
     assert seed_tables(alone / "spec") == [PHARM_TABLE]
+
+
+def test_the_modules_own_rows_pass_and_reach_the_export(tree: Path) -> None:
+    real = sorted((REPO / "modules" / MODULE / "rows").glob("*_rs[0-9]*_*.yaml"))
+    assert real
+    for p in real:
+        put(tree, {**yaml.safe_load(p.read_text()), "verdict": "kept"}, p.stem)
+    assert failing(tree) == []
+    said = {(d["rsid"], d["drug"], d["genotype"]): d["conclusion"] for d in table(export_module(tree, MODULE).pharm_variants)}
+    for p in real:
+        row = yaml.safe_load(p.read_text())
+        for call in row["calls"]:
+            assert said[row["pharm_variant"]["rsid"], row["drug"], call["genotype"]] == " ".join(call["conclusion"].split())
 
 
 def test_a_seed_that_lacks_the_table_grows_it(tree: Path) -> None:

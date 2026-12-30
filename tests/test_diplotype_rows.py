@@ -26,12 +26,13 @@ ROW = "cyp2c19_17_2_clopidogrel"
 @pytest.fixture()
 def tree(tmp_path: Path) -> Path:
     m = tmp_path / "modules" / MODULE
-    shutil.copytree(REPO / "modules" / MODULE / "rows", m / "rows")
+    # the panel here has pairs alone: a row read at one place has a table and a test file of its own (test_pharm_rows.py)
+    shutil.copytree(REPO / "modules" / MODULE / "rows", m / "rows", ignore=shutil.ignore_patterns("*_rs[0-9]*_*.yaml"))
     shutil.copy(REPO / "modules" / MODULE / "vocab.yaml", m / "vocab.yaml")
     (m / "spec").mkdir()
     for t in (*PANEL_TABLES, "module_spec.yaml"):
         shutil.copy(PANEL / t, m / "spec" / t)
-    shutil.copytree(REPO / "corpus", tmp_path / "corpus")
+    (tmp_path / "corpus").symlink_to(REPO / "corpus", target_is_directory=True)  # read, never changed here
     seed_module(m)
     for p in sorted((m / "rows").glob("*.yaml")):  # the panel's seed holds each pair and drug: a curated one is kept
         p.write_text(p.read_text().replace("verdict: added", "verdict: kept"))

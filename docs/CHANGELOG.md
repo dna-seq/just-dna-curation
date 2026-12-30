@@ -1,5 +1,7 @@
 ## 2026-12-30
 
+- **25 tests of the pair and single-place medicine exports pass again.** They had failed on main since the six DPYD rows landed, because their
+  trees copied those rows without the table they need. The six real rows now have a test of their own.
 - **`curate check rows` refuses "two copies" at an X-chromosome place that says nothing for a person with one X**, and a headline that counts two there. It
   fails on thrombophilia's rs12388118 as it stood before 26 December; all 33 such places of the human modules pass. Six rows of
   mood_mind_habits have no place yet and are said as unverified.
