@@ -109,6 +109,11 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
 ## State at 07:10 CET, 30 Dec — start here
 
+- **After the reset, 30 Dec about 08:00 CET:** the rule-gap report on the browser step is sent (656596586). The shared
+  clone's 43 unpushed commits of the model-reviewer's notes are on main by a merge (32314cb97). **To measure:** the scout says
+  `curate fetch --supplement` ran past 110 seconds for two papers that PMC also holds (656595850); the publisher step alone took 12.
+  Suite job 7062200 still pending; our own account is at its core cap.
+
 - **Since 04:00:** the export writes no `pharm_variants.csv` while every medicine of it waits (8b9378883). The six
   DPYD rows are on main (the curator, 456c2d8d2); both medicines wait in the vocabulary until the model-reviewer has
   read the 18 conclusions for the "this place alone" sentence. The allele check reads those rows (shown by hand:
