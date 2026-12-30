@@ -1688,3 +1688,5 @@ separately, not by my own arithmetic agreeing with itself.
   AMPD2, ARHGEF10, ADAMTS3, ATP7B with ATP7A); `dog/d11/genes.gtf` already holds the coding lines of seven of them. BBS4 waits (PROGRESS says why).
   State at 11:05 CET: the batch is one local commit in the worktree `cur-push`, not on main. Rows, reader and indels checks passed (exit 0) with four README lines added for the run; quotes, alleles and a trial export
   were still running (`r11/run.sh` in the session scratchpad, logs beside it). `modules/dog_traits/spec/README.md` is changed for the run only: `git restore` it, read the three logs, then land and hand the module seat `dog/readme/d11.txt`.
+  11:50 CET: the three logs are read: quotes exit 0 (734 located), alleles exit 4 (98 computed, the same two old coat places unread, 5 unverified), trial export exit 0 (303 variant lines, 249 study lines). The README is restored and the batch landed.
+  Owed at the next edit of the six DPYD rows (the module seat, 656689083): write "fluorouracil by infusion or injection" in the guideline sentence too. No build for that alone.
