@@ -2307,7 +2307,7 @@ recorded checks: enrich again, then refresh `resolution.csv`, then close.
 **Next, as of 30 Dec 02:20**
 
 - Dog traits 0.1.5, 0.1.6 and 0.1.7 went to production on 30 Dec (reviewer 656556224, 656615219, 656644264), digests equal to the test registry's. 0.1.7's report is on twelve public dogs.
-- Sleep 1.0.21 went to production on 30 Dec, with its report in its topic. The clone's kit pin is v0.8.32.
+- Sleep 1.0.21 went to production on 30 Dec, with its report in its topic. The clone's kit pin is v0.8.34 (30 Dec), and this session runs it.
 
 - **A place with two different units has an empty unit in the compiled weights** (the compiler says so in a warning), and that is no fault for a reader: the page takes the unit from the study lines. Read on the
   four released pages of Eyes, Gut, Coronary and Skin: every such place that says "per copy" has its bar. Only a place where no study line states the unit loses it.
