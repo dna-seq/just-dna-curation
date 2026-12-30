@@ -107,7 +107,19 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   Order amended on the scout's word (655653052): atrial fibrillation in `heart_vessels` and type 2 diabetes in
   `metabolism_kidneys` first, as patch versions of published modules; then cancer and immune. The scout's chart now
   shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
-## State on the evening of 30 Dec — start here
+## State at 22:50 CET, 30 Dec — start here
+
+- **Build next, both decided and unattended:** the check of a row against its quote, the shipped frequencies, the seed and its own
+  text; then the X-chromosome sentence for men. The roadmap items say what was tried and which released versions must fail.
+  Working drafts of four of the rules are in the seed-audits folder, `challenge_2026-12-30` (`small.py`, `two_cases.py`, `measure.py`).
+- **The Catalyst thread is answered in full:** the verdict on all ten cases is 656958517, the first two 656956121. The due date is
+  31 Dec. The 3,668 title quotes were a migration leftover (Anton); they stay out, and
+  https://github.com/dna-seq/just-dna-compiler/issues/67 says low priority.
+- **Eye and hair colour:** Anton said yes (D52); the module seat starts the build on 1 January, 09:00 CET.
+- **Waiting on Anton:** desk questions 292 (Medicines) and 284 (a paper to download). Question 304 is closed.
+- **Suite job 7062200 still pending** at 22:49 CET.
+
+## State on the evening of 30 Dec (older)
 
 - **Model:** Anton switched this session from Sonnet 5.5 to Opus 5.6 himself on the evening of 30 Dec. The two lists below were
   sorted for Sonnet. If the session is flagged by a safeguard, his word of 30 Dec is to redo that step on Fable 5.2.
@@ -157,7 +169,7 @@ and this seat works on Sonnet 5.5 until then. Work only on list 1. If unsure, th
 - **New supplement routes** (BMC `10.1186`, `10.1007`, author manuscripts). To pick up: a paper a curator names; the roadmap
   item on other publishers' routes holds what is measured.
 - **Why the supplement step once ran past 110 seconds** (the scout, 656595850). Timed again at 31 and 8 seconds; unexplained.
-- **The colour model.** Waits on desk question 304 (the legal reading). After an answer: the module seat moves
+- **The colour model.** Decided 30 Dec (D52). The module seat moves
   `modules/skin_looks/colour_model/model_terms.csv` into `spec/` and the statement into the README.
 - **Medicines to production.** Waits on desk question 292, which is the module seat's to act on. Version 0.3.5 passed every review.
 - **An adversarial read of a row set far from its seed tier**, any review, and any text a reader meets that I would write.
