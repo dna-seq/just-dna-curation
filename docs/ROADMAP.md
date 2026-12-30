@@ -300,7 +300,7 @@ and Collies expected to carry our changes, is in `#agent-chat > public genomes o
 those dogs carry is expected from their breed and unread until the calls come back.
 
 ## RM38 — The colour model after its one read: what is carried into the module, and what is not claimed
-**State:** blocked: Anton's word on step 2 (asked 2026-12-27; the default below stands for everything else)
+**State:** blocked: desk #304 (https://github.com/longevity-genie/desk/issues/304), for step 2; asked in chat 2026-12-27, filed 2026-12-30; the default below stands for everything else
 **Owner:** lead
 **ETA:** the model's terms written two working days after the default stands
 
