@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 30 December · Dog traits 0.1.7 cleared and Medicines awaits a new page
+
+[Cleared 600d9c0d3097](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656644264). All 276 entries matched the export. Verified 341 calls on twelve dogs and 89 on the separate flagged page. JT007 opens ACADVL. DH126 has no SERPINH1 call by default and an uncertain carrier call only on the latter page. Both widths passed. External destinations were intercepted. [Asked Lite to remove the coding label](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656644311). Production 0.1.6 matched. Check 0.1.7 once live.
+
+[Medicines 0.3.5](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656643901) at 5ca5346ae156 matched all 18 DPYD texts and callability flags. Lite requested a hold until the new page. Read the README with it and check the distinct headlines, unlisted alleles, inferred calls and confirmation list. Production also awaits [the prior decision](https://github.com/longevity-genie/desk/issues/292).
+
 ## 30 December · Dog traits 0.1.6 cleared and DPYD ready for testing
 
 [Dog traits 0.1.6 passed](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656615219). The same ten dogs retained all 255 calls. Only the clearly labelled invented pair exercised the five new positive results. Both widths passed. External destinations were intercepted. [Reviewed the eight additions](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656615262) for 0.1.7. Check JT007 for ACADVL and DH126 for SERPINH1, identified in the sample records SAMEA104125120 and SAMEA104125117 respectively. Keep the two single-dog skin findings neutral.
