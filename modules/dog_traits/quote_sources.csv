@@ -13,6 +13,9 @@ rsid,pmid,note,quote,depth,result,file
 11-33317810-T-A,12140685,pmid-12140685,q4,abstract,located,pmid-12140685.txt
 11-33326685-C-T,12140685,pmid-12140685,q4,abstract,located,pmid-12140685.txt
 11-33326726-ACCT-A,12140685,pmid-12140685,q4,abstract,located,pmid-12140685.txt
+12-22620881-G-A,10458611,pmid-10458611,q1,abstract,located,pmid-10458611.txt
+12-22620881-G-A,11282968,pmid-11282968,q2,abstract,located,pmid-11282968.txt
+12-22620881-G-A,36848397,pmid-36848397,q89,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
 12-2652874-C-G,23527306,pmid-23527306,q3,full_text,located,pmid-23527306.txt
 12-2652874-C-G,36848397,pmid-36848397,q31,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
 12-5417388-ACC-TACTACTA,22246504,pmid-22246504,q1,abstract,located,pmid-22246504.txt
@@ -52,6 +55,9 @@ rsid,pmid,note,quote,depth,result,file
 17-58703935-G-A,24086591,pmid-24086591,q3,full_text,located,pmid-24086591.txt
 17-58703935-G-A,36848397,pmid-36848397,q54,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
 17-58703935-G-A,36848397,pmid-36848397,q61,supplement,located,pmid-36848397.txt
+17-784624-C-T,12564727,pmid-12564727,q1,abstract,located,pmid-12564727.txt
+17-784624-C-T,17197623,pmid-17197623,q2,abstract,located,pmid-17197623.txt
+17-784624-C-T,36848397,pmid-36848397,q88,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
 18-33397548-C-T,11137458,pmid-11137458,q2,abstract,located,pmid-11137458.txt
 18-33397548-C-T,27525650,pmid-27525650,q1,full_text,located,pmid-27525650.txt
 18-33397548-C-T,36848397,pmid-36848397,q41,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
@@ -89,6 +95,8 @@ rsid,pmid,note,quote,depth,result,file
 20-53096339-C-T,36848397,pmid-36848397,q43,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
 20-53096339-C-T,38130820,pmid-38130820,q1,full_text,located,pmid-38130820.txt
 20-53096339-C-T,42958933,pmid-42958933,q1,abstract,located,pmid-42958933.txt
+20-5637394-G-C,11972042,pmid-11972042,q1,full_text,located,pmid-11972042.txt
+20-5637394-G-C,36848397,pmid-36848397,q90,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
 21-21563111-C-T,31097876,pmid-31097876,q2,full_text,located,pmid-31097876.txt
 21-21563111-C-T,36848397,pmid-36848397,q66,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
 21-33080022-C-A,31772832,pmid-31772832,q1,full_text,located,pmid-31772832.txt
@@ -152,6 +160,9 @@ rsid,pmid,note,quote,depth,result,file
 33-25078908-T-TG,36848397,pmid-36848397,q48,supplement,located,pmid-36848397.txt
 37-26145745-A-AC,21738669,pmid-21738669,q7,full_text,located,pmid-21738669.txt
 37-26145745-A-AC,36848397,pmid-36848397,q22,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
+37-30883950-G-A,24953404,pmid-24953404,q1,abstract,located,pmid-24953404.txt
+37-30883950-G-A,31687336,pmid-31687336,q5,full_text,located,pmid-31687336.txt
+37-30883950-G-A,36848397,pmid-36848397,q86,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
 38-22140300-C-G,24708069,pmid-24708069,q1,full_text,located,pmid-24708069.txt
 38-22140300-C-G,25998802,pmid-25998802,q1,full_text,located,pmid-25998802.txt
 38-22140300-C-G,36848397,pmid-36848397,q33,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
@@ -183,6 +194,10 @@ rsid,pmid,note,quote,depth,result,file
 6-16452327-G-A,36848397,pmid-36848397,q55,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
 6-55146549-T-TC,30889179,pmid-30889179,q1,full_text,located,pmid-30889179.txt
 6-55146549-T-TC,36848397,pmid-36848397,q11,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
+6-741429-C-T,14989549,pmid-14989549,q3,abstract,located,pmid-14989549.txt
+6-741429-C-T,36848397,pmid-36848397,q87,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
+6-741429-C-T,9521879,pmid-9521879,q1,abstract,located,pmid-9521879.txt
+6-741429-C-T,9736382,pmid-9736382,q1,abstract,located,pmid-9736382.txt
 7-44806821-G-C,33983508,pmid-33983508,q1,full_text,located,pmid-33983508.txt
 7-44806821-G-C,33983508,pmid-33983508,q3,full_text,located,pmid-33983508.txt
 7-44806821-G-C,36848397,pmid-36848397,q53,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
