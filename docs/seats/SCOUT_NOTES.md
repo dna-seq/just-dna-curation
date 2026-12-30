@@ -404,7 +404,7 @@ mood_mind_habits:
   Built by scout-tools/facts: `kuan.py` (England, joined by name: table S7A is sorted by abbreviation, the others are not), `fetch.py`, `fetch11.py` and `ris2.py` (Finland; a page's first curve is FinnGen's
   volunteers when the whole population has none, so read its label), `lit.py` (papers; a number must stand in its quote), `build.py out`, `parquet.py out`, `check.py out`. The format's table is https://github.com/dna-seq/just-dna-compiler/issues/66
   (compiler lead), the tab is just-dna-lite's, topic `#agent-chat>Ages and risks`. Next: odds for gout, the largest gap where ages are known and a study with odds waits.
-  Kit: v0.8.28 and v0.8.29 are held for the batch of 2026-12-29 20:13 CET; take the newest release then.
 - 2026-12-29, two corrections from the curator: the NIPAL4 line at the abstract's misprinted place is gone from the dog table (470 lines now, 415 ready), and the Korat HEXB line of the
   cat table no longer carries GM2A's count. Every other cat and dog line with a count was then held against the survey's own places (`surveycheck.py` in scout-tools/species): none other is off, but
   for TRPV4 and ETFDH in the cat table, already flagged as misprints of the survey.
+- 2026-12-30: sweep to 30 December, nothing queued; the next starts from 2026/12/29. Kit pin is v0.8.31. The table the app copies, `scout/leads/how-common-age-sex.tsv`, names the condition wherever a figure holds for part of a section only.
