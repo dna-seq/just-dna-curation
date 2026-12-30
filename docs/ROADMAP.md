@@ -4,6 +4,61 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
+## RM67 — A check that compares a row with its own quote: figure, letter, frequency
+**State:** unattended
+**Owner:** lead
+**ETA:** 2027-01-04
+
+The build confirms that a quote stands in the paper. Nothing compares the row with what the quote says. Two released
+rows were wrong while their quote was right: at rs2394251 (thrombophilia 3.0.13) the quote gave the tested version a
+frequency of 0.7331 while our text said 27 %, and the direction was reversed; at ACTN3 (bodybuilding 2.0.7) a figure
+about how common a letter is was given as a figure per copy.
+
+**Measured 2026-12-30**, by a throwaway script over every kept row whose `effect` holds a figure and cites a quote
+(6,599 rows; a number counts as found when it agrees to about the second decimal):
+
+| What the cited quote holds | Rows |
+|---|---|
+| the row's figure as written | 5,736 |
+| its logarithm or exponent | 410 |
+| its inverse (the other letter counted) | 195 |
+| none of these | 258 |
+
+Most of the 258 (226) are in gut_liver_teeth. Of the five opened, two print a figure there scaled by 100, two are rounding
+at the script's tolerance, and one cites a sentence that holds no figure (rs12444195). None is known to be a mistake.
+A number found somewhere in a table line is weak evidence: the line holds many numbers.
+
+**What to build**, as `curate check claims [MODULE ...]`:
+
+1. **The figure.** It stands in a cited quote, as written or by a conversion the check names (logarithm, inverse, scaled
+   by 100). An inverse is reported with the letter it implies, since it is right only when the row counts the other letter.
+2. **The frequency.** Where the text says "the C version is on about 73 % of chromosomes", a number of the quote agrees.
+   When only its complement does, the row fails: that is the rs2394251 case.
+3. **The letter.** The row's effect letter is one the quote names, or its pair on the other strand, which is said aloud.
+4. **What a figure counts.** A quote whose sentence says "allele frequency was higher" beside a row stating "per copy" is
+   a warning a person reads.
+
+A row whose quote cannot be read this way is unknown and is counted, never passed. The first run is a list for a person;
+it becomes a failure only after the curator has gone through that list.
+
+**Done when** the check fails on both rows as they stood before their fixes (the parents of 972ea1902 and 0cfa901d7),
+passes on them now, and the curator has the list of the rest.
+
+## RM68 — A result at an X-chromosome place says what it means for men
+**State:** unattended
+**Owner:** lead
+**ETA:** 2027-01-04
+
+Most men have one X, so a file's "A/A" there is one copy. Thirty-two places in seven modules told them "two copies" and
+were corrected on 26 and 27 December. Nothing stops the next row from saying it again.
+
+`curate check rows` refuses a row of a human module on chromosome X, outside the two ends shared with Y, whose text for
+two of the same letter says "two copies" and has no sentence for a person with one X. A row named by rs number is read
+at its place in `spec/resolution.csv`; one whose place is not known is unknown.
+
+**Done when** the check fails on coronary's rs7884019 as it stood in 2.4.14 and passes on every module now, or names the
+rows that still need the sentence.
+
 ## RM66 — DPYD's rows: the curator writes them, now that the table is known to the checks and the export
 **State:** unattended
 **Owner:** curator (the rows), module (the spec table, `curate seed drug_response --add`, the build)
