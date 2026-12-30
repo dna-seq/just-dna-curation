@@ -2297,7 +2297,8 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 |---|---|
 | pathogenic 2.0.5, cancer 2.1.5, cardio 2.1.6 to production | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | Anton, https://github.com/longevity-genie/desk/issues/292 ; superseded by 0.3.5 once that can go out |
-| dog_traits 0.1.8: 101 places (curator 2da885511, 656701112) | on the test registry since 30 Dec 09:40 UTC, content signature fcc9e80d456d, clean copy in `cleared_specs/dog_traits_0.1.8`. Waits for just-dna-lite/lead's report (carriers in the public file: SL006 two copies ALDH5A1, LR494 and LR753 two copies ATG4D, GR0859 one copy CNTNAP1), then the reviewer. README script: `runs/curation-suite/dog018/readme.py` |
+| dog_traits 0.1.8: 101 places | **in production since 30 Dec 11:40 UTC**, cleared in 656760455 on the sixteen-dog report. Nothing waits. |
+| dog_traits 0.1.9: 113 places (curator's twelfth and thirteenth batches, 656719203 and 656752010) | being built in `.worktrees/marks`; README written by `runs/curation-suite/dog019/readme.py` then `readme13.py`; export and quick checks ran on the login node (`dog019/local_N.out`) because both queues were full; alleles is job 7063227 task 5. Public dogs to ask for: DO242 one copy AGRN, LN048 two copies COL6A1, CK023 one copy CARMIL2. Reviewer (656760972): keep the two COL6A3 changes separate; Great Dane ARSB, CLN6 and Labrador COL6A3 stay neutral. |
 | drug_response 0.3.5: fluorouracil and capecitabine | on the test registry, **passed by the reviewer**: results (656643901), README (656660684), report (656687950, which says "report clearance only"). Waits for Anton on https://github.com/longevity-genie/desk/issues/292 ; on a yes to keeping inferred results, ask the reviewer for the production word on digest 5ca5346ae156, then publish 0.3.5 from `cleared_specs/drug_response_0.3.5` and skip 0.3.4 |
 
 **Medicines 0.3.5 is on the test registry since 30 Dec 06:03 UTC**, content signature d9922ec76b2d, clean copy in `cleared_specs/drug_response_0.3.5`. It adds fluorouracil and
@@ -2308,7 +2309,7 @@ recorded checks: enrich again, then refresh `resolution.csv`, then close.
 **Next, as of 30 Dec 02:20**
 
 - Dog traits 0.1.5, 0.1.6 and 0.1.7 went to production on 30 Dec (reviewer 656556224, 656615219, 656644264), digests equal to the test registry's. 0.1.7's report is on twelve public dogs.
-- Sleep 1.0.21 went to production on 30 Dec, with its report in its topic. The clone's kit pin is v0.8.34 (30 Dec), and this session runs it.
+- Sleep 1.0.21 went to production on 30 Dec, with its report in its topic. The clone's kit pin is v0.8.36 (30 Dec); the session runs it once the kit has typed the plugin reload.
 
 - **A place with two different units has an empty unit in the compiled weights** (the compiler says so in a warning), and that is no fault for a reader: the page takes the unit from the study lines. Read on the
   four released pages of Eyes, Gut, Coronary and Skin: every such place that says "per copy" has its bar. Only a place where no study line states the unit loses it.

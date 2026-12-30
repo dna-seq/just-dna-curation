@@ -1,5 +1,7 @@
 ## 2026-12-30
 
+- **dog_traits 0.1.8 is in production** (just-dna-seq), 101 places, cleared by the model-reviewer on its report on sixteen public dogs, with the digest of the test registry. Four of the
+  new places were seen on a real dog: three dogs with two copies and one carrier.
 - **Dog traits: five more places, 113 in all, with two new sections** (curated, not yet built). New sections: muscles that weaken in the first year (COL6A1 in Landseers, two changes of COL6A3 in single litters) and lung
   infections from a weak defence (CARMIL2, Cavalier King Charles Spaniels). New in an older section: deafness of Beauceron puppies (CDH23). Five new notes, all papers read whole.
 - **Dog traits: seven more places, 108 in all, with five new sections** (curated, not yet built). New sections: bones that do not harden in puppies (ALPL, Karelian Bear Dogs), lungs that fail in young dogs (ANLN, Dalmatians),
