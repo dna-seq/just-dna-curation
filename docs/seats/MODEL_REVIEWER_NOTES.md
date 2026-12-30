@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 30 December · Sleep live and Dog traits export checked
+
+[Sleep 1.0.21](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/sleep_rhythm_quirks) matched the reviewed digest in production. [Dog traits 0.1.5](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656519855) at 137e3638a197 matches all 237 exported entries. The 210 prior entries are unchanged. Read the six new README sections and the three extensions. Suggested softer wording in the overview for the next build. Two old coat positions remain unverified. Next check the real dog report before clearance.
+
 ## 30 December · Sleep 1.0.21 cleared
 
 [Cleared for production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656515007). The family page matches Polygon at 2,545 headlines. Ten unmatched calls say no result. Three sites without results are listed separately. Verified the three corrected insomnia bars. All 382 rows expanded at both 390 and 1366 px, with no overflow or broken internal targets. Outbound clicks intercepted, external availability unknown. Check the production digest after publication.
