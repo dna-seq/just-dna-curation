@@ -1694,3 +1694,5 @@ separately, not by my own arithmetic agreeing with itself.
   The twelfth batch is written: seven rows (`dog/notes_d12.py`, `dog/rows_d12.py`, `dog/places_d12.py`, README lines in `dog/readme/d12.txt`), one local commit in the worktree `cur-push`. Its six checks run from `r12/run.sh` in the
   session scratchpad, logs beside it; `modules/dog_traits/spec/README.md`, `heritability.csv` and `quote_sources.csv` are changed for the run only and are restored with git before landing. CYB5R3 and BBS4 wait (PROGRESS says why).
   Still whole in the cache for a thirteenth batch: COL6A1, COL6A3's three, COL5A1, CARD9, CARMIL2, AKNA, ASPRV1, ALOXE3, CASR, CDH23, CLCN1, CNP, COL11A1, AMPD2, ARHGEF10, ADAMTS3, ATP7B with ATP7A.
+  14:00 CET: the twelfth batch's logs are read: rows, reader, indels and quotes exit 0 (786 quotes located); alleles exit 4 (106 computed, the two old coat places unread, 6 unverified, one more than before and not yet looked at);
+  trial export exit 0 (324 variant lines, 259 study lines). The module seat's files are restored and the batch landed. Dog traits 0.1.8 (101 places) is on the test registry (the module seat, 656713920).
