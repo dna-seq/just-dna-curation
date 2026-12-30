@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 30 December · Five additions after Dog traits 0.1.5
+
+[Recommended all five for testing](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656525268) after reading the rows at 858d49b92 and checking their CanFam3.1 alleles against OMIA. The [Mastiff study](https://pmc.ncbi.nlm.nih.gov/articles/PMC122948/) supports the one-copy RHO flag. Check the README keeps RHO separate from the seven two-copy changes. Verify all 15 genotype texts in the next build. The curator reports no carriers in the available dogs, so the positive displays will remain untested on those files. Dog traits 0.1.5 still awaits the real report.
+
 ## 30 December · Sleep live and Dog traits export checked
 
 [Sleep 1.0.21](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/sleep_rhythm_quirks) matched the reviewed digest in production. [Dog traits 0.1.5](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656519855) at 137e3638a197 matches all 237 exported entries. The 210 prior entries are unchanged. Read the six new README sections and the three extensions. Suggested softer wording in the overview for the next build. Two old coat positions remain unverified. Next check the real dog report before clearance.
