@@ -1,7 +1,7 @@
-# Dog traits, version 0.1.6
+# Dog traits, version 0.1.7
 
-A module about one dog, for the person who lives with it. It reads 84 places in the dog's DNA, in 76 genes, and says what
-each is known to do. Of them, 76 have been linked to illness in dogs. They concern the eyes and ears, the brain, nerves and
+A module about one dog, for the person who lives with it. It reads 92 places in the dog's DNA, in 82 genes, and says what
+each is known to do. Of them, 84 have been linked to illness in dogs. They concern the eyes and ears, the heart, the brain, nerves and
 muscles, the bones and joints, the bladder, the blood, the skin, the jaw, mouth and teeth, the paws, and the way a dog handles
 some common medicines. One more
 goes with legs a little shorter than usual, and two with a blood test that can be misread in a healthy dog. Five decide the
@@ -131,9 +131,11 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
 - **Painful sores in the mouth, with gums that draw back and lost teeth (catalase deficiency):** a change in the gene CAT. In
   some dogs with two copies sores form in the mouth and teeth are lost. No study we read tells how many such dogs stay well.
   Early care of the gums matters, and a vet should know of the result before teeth are pulled.
-- **Muscles that tire and grow weak from early life (congenital myasthenic syndrome):** a change in the gene CHRNE, linked to
+- **Muscles that tire and grow weak from early life (congenital myasthenic syndrome):** two changes, in the genes CHRNE and COLQ. The one in CHRNE is linked to
   the illness in Jack Russell Terriers with two copies. We have read only the study's summary, which does not count well
-  dogs. A puppy that tires after a few steps needs a vet soon.
+  dogs. The one in COLQ is known
+  from one family of Labradors, in which two puppies with two copies grew weak at two to three weeks of age. A medicine that helps other dogs with
+  tiring muscles made those two worse, so a vet should know which change a puppy has. A puppy that tires after a few steps needs a vet soon.
 - **Bleeding that is hard to stop, because a clotting protein is missing (haemophilia A):** a change in the gene F8, known
   from German Shepherds. The gene is on the X chromosome. A male has one X, so one copy is enough to make him ill. A female
   with one copy usually shows no signs, and about half of her sons are ill. All four dogs described with the change and no
@@ -221,6 +223,23 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
 - **Sleepiness by day and sudden collapse, from a wakefulness signal that does not arrive (narcolepsy):** a change in the gene HCRTR2,
   known from Labradors with two copies. We have read only the studies' summaries, which do not count the dogs. Dobermans and Dachshunds
   have other changes, which this module does not read. A dog that collapses needs a vet, because a faint or a seizure can look the same.
+- **Bones and teeth that break easily, from puppyhood (osteogenesis imperfecta):** a change in the gene SERPINH1, known from
+  Dachshunds. All 11 sick dogs in the study had two copies, and none of 66 other healthy Dachshunds did. A dog with one copy is a carrier.
+- **Sudden death of young dogs, from a diseased heart muscle (dilated cardiomyopathy):** a change in the gene ABCC9, known from
+  Manchester Terriers and English Toy Terriers. All 26 sick dogs in the study had two copies, and none of 398 healthy adults did.
+  The dogs look well beforehand and most often die by six months of age, some of them after an anaesthetic or exercise. A vet should know
+  of two copies before any anaesthetic.
+- **Collapse, muscle pain and dark urine after long exercise, from fats the muscles cannot burn:** a change in the gene ACADVL, known
+  from German Hunting Terriers. All ten sick dogs in the study had two copies, and none of 110 healthy ones did. Signs came after 30 to
+  120 minutes of exercise. A dog that collapses or passes dark urine needs a vet at once.
+- **Skin that tears and scars easily, with loose joints (Ehlers-Danlos syndrome):** three changes in the gene ADAMTS2. The first is known
+  from Alapaha Blue Blood Bulldogs and Pit Bull Terriers. Eleven dogs had two copies. Six of them are described, and all six were put to
+  sleep before 13 weeks of age because of their wounds. The study does not say how the other five fared. The other two changes were each found
+  in a single sick dog, a Doberman Pinscher and a Catahoula Leopard Dog, and no other dog was tested. So the module marks no result
+  for those two as a risk.
+- **A cleft of the lip and palate from birth, with joined toes:** a change in the gene ADAMTS20, known from Nova Scotia Duck Tolling
+  Retrievers. All 13 puppies with both signs in the study had two copies. Two others with a cleft palate alone did not carry
+  the change, so a cleft has other causes too. A puppy with a cleft palate cannot suckle well and needs a vet at once.
 - **Coat colour: brown, solid black, or red to yellow:** five changes that are read together. Brown needs two changes, from
   any of three places. One copy of the solid black change is enough. Two copies of the red change hide the other two in the coat,
   though not in the nose. A coat colour is neither good nor bad for the dog.
@@ -261,7 +280,7 @@ puppies, and the bladder stones of cystine.
 | Heavy bleeding after surgery or injury, from platelets that do not work well | not applicable | not applicable | One change goes with it in German Shepherds that carry it twice, and another in Greater Swiss Mountain Dogs, where a dog with one copy bled too |
 | A clotting test that is slow in a dog that does not bleed (prekallikrein deficiency) | not applicable | not applicable | One change was found in a single dog; it is not known to make a dog ill |
 | Painful sores in the mouth, with gums that draw back and lost teeth (catalase deficiency) | not applicable | not applicable | One change goes with it in some dogs that carry it twice; how many such dogs stay well is not known |
-| Muscles that tire and grow weak from early life (congenital myasthenic syndrome) | not applicable | not applicable | One change goes with it in Jack Russell Terriers that carry it twice |
+| Muscles that tire and grow weak from early life (congenital myasthenic syndrome) | not applicable | not applicable | One change goes with it in Jack Russell Terriers that carry it twice; a second change, in COLQ, goes with it in one family of Labrador Retrievers |
 | Bleeding that is hard to stop, because a clotting protein is missing (haemophilia A) | not applicable | not applicable | One change goes with it in German Shepherds; a male needs only one copy, and other changes cause the same illness |
 | A slow failing of the brain that ends in death (ceroid lipofuscinosis) | not applicable | not applicable | Four changes go with it in dogs that carry one of them twice: one from about one year of age in Border Collies and Australian Cattle Dogs, one from about six years in Australian Cattle Dogs, one from about one year in Chihuahuas, and one from eight to eleven months in Australian Shepherds and one German Shorthaired Pointer |
 | Deafness in both ears from early life | not applicable | not applicable | One change goes with it in Rottweilers and mixed dogs that carry it twice, and another, with poor balance, in Dobermans; deafness has many other causes |
@@ -286,13 +305,18 @@ puppies, and the bladder stones of cystine.
 | Deafness with a tilted head, from an inner ear that fails in puppies | not applicable | not applicable | One change was found in one sick Doberman puppy; whether it causes the condition is still uncertain |
 | Bent bones, cloudy eyes and weak legs in puppies, from an enzyme that is missing (mucopolysaccharidosis) | not applicable | not applicable | One change goes with it in German Shepherds and their crosses that carry it twice, and in one mixed-breed puppy of other descent |
 | Sleepiness by day and sudden collapse, from a wakefulness signal that does not arrive (narcolepsy) | not applicable | not applicable | One change goes with it in Labradors that carry it twice; Dobermans and Dachshunds have other changes, which the module does not read |
+| Bones and teeth that break easily, from puppyhood (osteogenesis imperfecta) | not applicable | not applicable | One change goes with it in Dachshunds that carry it twice |
+| Sudden death of young dogs, from a diseased heart muscle (dilated cardiomyopathy) | not applicable | not applicable | One change goes with it in Manchester Terriers and English Toy Terriers that carry it twice |
+| Collapse, muscle pain and dark urine after long exercise, from fats the muscles cannot burn | not applicable | not applicable | One change goes with it in German Hunting Terriers that carry it twice |
+| Skin that tears and scars easily, with loose joints (Ehlers-Danlos syndrome) | not applicable | not applicable | One change goes with it in Alapaha Blue Blood Bulldogs and Pit Bull Terriers that carry it twice; two more were each found in a single dog, a Doberman Pinscher and a Catahoula Leopard Dog |
+| A cleft of the lip and palate from birth, with joined toes | not applicable | not applicable | One change goes with it in Nova Scotia Duck Tolling Retrievers that carry it twice; the breed has clefts from other causes too |
 | Coat colour: brown, solid black, or red to yellow | not applicable | not applicable | Each change sets the colour by itself or together with one of the others |
 
 ## What this module cannot tell you
 
 - **Nothing about how common a version is.** No reference collection for dogs supports a word such as "rare". Where a count is
   given, it is a count of the dogs in one named study or screen.
-- **Nothing about the genes left out.** This is an early version with 84 places. Many more inherited illnesses
+- **Nothing about the genes left out.** This is an early version with 92 places. Many more inherited illnesses
   are known and not yet in it, and so are the coat's pattern (ASIP) and the diluted blue or fawn coat (MLPH). Their absence
   says nothing about your dog.
 - **A place missing from a dog's file is not a result.** Many files list only the places where the dog differs from the reference
@@ -304,6 +328,13 @@ puppies, and the bladder stones of cystine.
   letters. We have not seen a dog's file with this change.
 - **The haemophilia result can be missed in a male.** He has one X chromosome, and some files write one letter there instead of
   two. The place may then be shown as not read, even in a dog that has the change.
+
+## What changed in 0.1.7
+
+- **Eight more places.** Five sections are new: bones and teeth that break easily, sudden death of young dogs from the heart, collapse
+  and muscle pain after long exercise, skin that tears, and a cleft of the lip and palate.
+- The section on muscles that tire gained a place.
+- No earlier result changed.
 
 ## What changed in 0.1.6
 
@@ -379,7 +410,8 @@ The first release: ten places in the DNA, in four sections.
   for BBS2; PMID 34584846 for MOCOS; PMIDs 29565995 and 3710872 for MKLN1; PMID 24516392 for RAB24; PMID 24272703 for FNIP2; PMID
   26555167 for TECPR2; PMIDs 27891564 and 33593494 for PIGN; PMID 29460419 for PTPRQ; PMIDs 11129328 and 7493896 for the Newfoundland
   change in SLC3A1; PMIDs 24953404 and 31687336 for CLN8; PMIDs 9521879, 9736382 and 14989549 for GUSB; PMIDs 12564727 and 17197623
-  for TPO; PMIDs 10458611 and 11282968 for HCRTR2; PMID 11972042 for RHO. Positions and dog counts of the disease changes: Donner 2023 (PMID 36848397).
+  for TPO; PMIDs 10458611 and 11282968 for HCRTR2; PMID 11972042 for RHO; PMID 19629171 for SERPINH1; PMID 37239348 for
+  ABCC9; PMID 29491033 for ACADVL; PMIDs 31294848 and 36421833 for ADAMTS2; PMID 25798845 for ADAMTS20; PMID 25166616 for COLQ. Positions and dog counts of the disease changes: Donner 2023 (PMID 36848397).
 - **Positions.** The rows stand on CanFam3.1, the assembly their papers use. For the published tables each position is recomputed on
   the newest assembly, ROS_Cfam_1.0, and its letters are checked there. The papers for the brown and red changes print no position,
   so those four were worked out from the protein change on CanFam3.1; the solid black one comes from a later paper (PMID 31658272).
