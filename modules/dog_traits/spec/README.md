@@ -1,8 +1,8 @@
-# Dog traits, version 0.1.8
+# Dog traits, version 0.1.9
 
-A module about one dog, for the person who lives with it. It reads 101 places in the dog's DNA, in 90 genes, and says what
-each is known to do. Of them, 93 have been linked to illness in dogs. They concern the eyes and ears, the heart, the brain, nerves and
-muscles, the bones and joints, the bladder, the blood, the skin, the jaw, mouth and teeth, the paws, and the way a dog handles
+A module about one dog, for the person who lives with it. It reads 113 places in the dog's DNA, in 100 genes, and says what
+each is known to do. Of them, 105 have been linked to illness in dogs. They concern the eyes and ears, the heart, the lungs, the brain, nerves and
+muscles, the bones and joints, the bladder, the blood, the skin, the jaw, mouth and teeth, the paws, the defence against infections, and the way a dog handles
 some common medicines. One more
 goes with legs a little shorter than usual, and two with a blood test that can be misread in a healthy dog. Five decide the
 colour of the coat.
@@ -143,17 +143,20 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
   from German Shepherds. The gene is on the X chromosome. A male has one X, so one copy is enough to make him ill. A female
   with one copy usually shows no signs, and about half of her sons are ill. All four dogs described with the change and no
   ordinary copy had the illness. A vet should know before any operation, tooth extraction or injection into a muscle.
-- **A slow failing of the brain that ends in death (ceroid lipofuscinosis):** four changes, linked to the illness when a dog has
+- **A slow failing of the brain that ends in death (ceroid lipofuscinosis):** five changes. Four are linked to the illness when a dog has
   two copies of the same change. The one in the gene CLN5 is known from Border Collies and Australian Cattle Dogs and begins at
   about one year of age. The one in the gene ATP13A2 begins at about six years; its evidence is three closely related
   Australian Cattle Dogs. The one in the gene MFSD8 is known from Chihuahuas and one Chinese Crested and begins at about one year.
   The one in the gene CLN8 is known from Australian Shepherds and one German Shorthaired Pointer and begins at eight to eleven
   months. All five dogs with two copies in the two studies were ill.
+  The fifth, in the gene CLN6, was found in two sick Australian Shepherds, whose sight and balance failed before two years of age. No
+  healthy dog of 637 of that breed had even one copy. Two dogs are little to go on, so the module marks no result for it as a risk.
   The studies we read describe no cure. A change in a dog's behaviour, balance or sight has many other
   causes, so it needs a vet.
-- **Deafness in both ears from early life:** two changes, linked to deafness when a dog has two copies of the same change. The one in
+- **Deafness in both ears from early life:** three changes, linked to deafness when a dog has two copies of the same change. The one in
   the gene LOXHD1 was studied in Rottweilers. Four deaf dogs from one litter had two copies, and none of 581 Rottweilers that could
-  hear did. The one in the gene MYO7A was studied in Dobermans. It also goes with poor balance, which gets better with age. A deaf dog can learn hand signs, and it is safer on a lead
+  hear did. The one in the gene MYO7A was studied in Dobermans. It also goes with poor balance, which gets better with age. The one in the gene CDH23 was studied in Beaucerons: all 12 deaf dogs
+  had two copies, and the five parents known to carry it had one copy and could hear. A deaf dog can learn hand signs, and it is safer on a lead
   near traffic.
 - **Short and often bent legs on a body of ordinary size (dwarfism):** a change in the gene ITGA10, studied in Norwegian
   Elkhounds and Karelian Bear Dogs. All 21 dwarfed dogs in the study had two copies. The short legs of most breeds come from
@@ -264,6 +267,35 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
 - **Seizures, crying out and deep sleep in young puppies (succinic semialdehyde dehydrogenase deficiency):** a change in the gene
   ALDH5A1, known from Salukis. All seven sick puppies in the study had two copies, and none of 65 healthy Salukis did. The signs began at
   six to ten weeks of age and did not get worse, but all seven were put to sleep by nine months of age.
+- **Bones that do not harden in puppies, with poor growth and seizures (hypophosphatasia):** a change in the gene ALPL, known from
+  Karelian Bear Dogs. All seven sick puppies in the study had two copies and no healthy dog did. In two litters the puppies had seizures
+  and were put to sleep before three weeks of age; in a third the illness showed after a month, as bones that did not harden.
+- **Lungs that fail in young dogs (acute respiratory distress syndrome):** a change in the gene ANLN, known from Dalmatians. All seven
+  sick dogs in the study had two copies, and none of 176 healthy Dalmatians did. The breathing turns fast and laboured and gets worse
+  until the dog has to be put to sleep. A young dog that breathes fast or with effort needs a vet at once.
+- **Cloudy eyes, bent bones and stunted growth, from waste in the cells (mucopolysaccharidosis VI):** two changes in the gene ARSB.
+  One is known from Miniature Pinschers: every tested dog of the breed with these signs had two copies, and healthy dogs did not. Sick
+  dogs need much nursing and are put to sleep as puppies or young adults. The other was found in a single Great Dane puppy, so the
+  module marks no result for it as a risk. Miniature Schnauzers have a third change, which this module does not read.
+- **Skin and a mouth that blister from birth (epidermolysis bullosa):** a change in the gene COL7A1, known from Central Asian Shepherd
+  Dogs. The evidence is two newborn puppies of one litter with two copies and severe blisters, in whose skin the anchoring protein was
+  missing. Golden Retrievers have another change of this gene, which this module does not read.
+- **Weak hind legs in grown dogs, with a shifting or crouched stance (a myasthenic syndrome of Dobermans):** a change in the gene AGRN,
+  known from Doberman Pinschers. The dog lifts and shifts its hind legs in turn while standing, or stands crouched and hops. All 28 sick
+  Dobermans in the study had two copies, and of 31 dogs with two copies 28 were sick, at ages from 11 months to 8 years. About 3 in 100
+  Dobermans of unknown health carried two copies, so how many of them fall ill is not known.
+- **Muscles that weaken in the first year, with stiff or loose joints (collagen VI muscular dystrophy):** three changes in two genes.
+  The one in the gene COL6A1 is known from Landseers: all five sick dogs in the study had two copies and no healthy Landseer of 53
+  did. Their weakness began at a few weeks of age and grew until they were put to sleep, between 5 and 15 months. The two others are
+  in the gene COL6A3, each found in one litter. In two American Staffordshire Terrier littermates the walk changed and the joints
+  stiffened from six to seven months of age, and a protein that holds muscle together was missing from their muscle. In two Labrador
+  Retriever littermates the joints were bent and loose and the muscles weak from five to six months of age; one litter is little to go
+  on, so the module marks no result for that change as a risk.
+- **Lung infections that healthy dogs do not get, from a weak defence (an inherited immune deficiency):** a change in the gene CARMIL2,
+  known from Cavalier King Charles Spaniels. Three dogs with two copies had such infections of the lungs, two by a fungus and one by
+  bacteria that would not clear, and no healthy dog of 115 of the breed had two copies. Three dogs are few, and the study does not say
+  how many dogs with the pair stay well. Nine more dogs of the breed with a suspected weak defence did not carry the change, so the
+  breed has other causes too. A dog that coughs or breathes with effort needs a vet.
 - **Coat colour: brown, solid black, or red to yellow:** five changes that are read together. Brown needs two changes, from
   any of three places. One copy of the solid black change is enough. Two copies of the red change hide the other two in the coat,
   though not in the nose. A coat colour is neither good nor bad for the dog.
@@ -306,8 +338,8 @@ puppies, and the bladder stones of cystine.
 | Painful sores in the mouth, with gums that draw back and lost teeth (catalase deficiency) | not applicable | not applicable | One change goes with it in some dogs that carry it twice; how many such dogs stay well is not known |
 | Muscles that tire and grow weak from early life (congenital myasthenic syndrome) | not applicable | not applicable | One change goes with it in Jack Russell Terriers that carry it twice; a second change, in COLQ, goes with it in one family of Labrador Retrievers |
 | Bleeding that is hard to stop, because a clotting protein is missing (haemophilia A) | not applicable | not applicable | One change goes with it in German Shepherds; a male needs only one copy, and other changes cause the same illness |
-| A slow failing of the brain that ends in death (ceroid lipofuscinosis) | not applicable | not applicable | Four changes go with it in dogs that carry one of them twice: one from about one year of age in Border Collies and Australian Cattle Dogs, one from about six years in Australian Cattle Dogs, one from about one year in Chihuahuas, and one from eight to eleven months in Australian Shepherds and one German Shorthaired Pointer |
-| Deafness in both ears from early life | not applicable | not applicable | One change goes with it in Rottweilers and mixed dogs that carry it twice, and another, with poor balance, in Dobermans; deafness has many other causes |
+| A slow failing of the brain that ends in death (ceroid lipofuscinosis) | not applicable | not applicable | Four changes go with it in dogs that carry one of them twice: one from about one year of age in Border Collies and Australian Cattle Dogs, one from about six years in Australian Cattle Dogs, one from about one year in Chihuahuas, and one from eight to eleven months in Australian Shepherds and one German Shorthaired Pointer; one more change, in CLN6, was found in two Australian Shepherds, and no healthy dog of that breed carried it |
+| Deafness in both ears from early life | not applicable | not applicable | One change goes with it in Rottweilers and mixed dogs that carry it twice, and another, with poor balance, in Dobermans; one more change goes with it in Beaucerons that carry it twice; deafness has many other causes |
 | Short and often bent legs on a body of ordinary size (dwarfism) | not applicable | not applicable | One change goes with it in Norwegian Elkhounds and Karelian Bear Dogs that carry it twice |
 | Soft teeth that wear down and hurt | not applicable | not applicable | One change goes with it in Border Collies that carry it twice |
 | Tight skin and stiff joints from puppyhood (Musladin-Lueke syndrome) | not applicable | not applicable | One change goes with it in Beagles that carry it twice |
@@ -338,13 +370,20 @@ puppies, and the bladder stones of cystine.
 | Muscles that waste from about six months of age (centronuclear myopathy) | not applicable | not applicable | One change goes with it in Great Danes that carry it twice; the evidence is five sick dogs |
 | Short, bent legs with eye defects from puppyhood (oculoskeletal dysplasia) | not applicable | not applicable | One change goes with it in Northern Inuit Dogs that carry it twice; Labrador Retrievers and Samoyeds have other changes, which this module does not read |
 | Seizures, crying out and deep sleep in young puppies (succinic semialdehyde dehydrogenase deficiency) | not applicable | not applicable | One change goes with it in Salukis that carry it twice |
+| Bones that do not harden in puppies, with poor growth and seizures (hypophosphatasia) | not applicable | not applicable | One change goes with it in Karelian Bear Dogs that carry it twice |
+| Lungs that fail in young dogs (acute respiratory distress syndrome) | not applicable | not applicable | One change goes with it in Dalmatians that carry it twice |
+| Cloudy eyes, bent bones and stunted growth, from waste in the cells (mucopolysaccharidosis VI) | not applicable | not applicable | One change goes with it in Miniature Pinschers that carry it twice; another was found in a single Great Dane; Miniature Schnauzers have a third, which this module does not read |
+| Skin and a mouth that blister from birth (epidermolysis bullosa) | not applicable | not applicable | One change goes with it in Central Asian Shepherd Dogs that carry it twice; the evidence is two puppies of one litter |
+| Weak hind legs in grown dogs, with a shifting or crouched stance (a myasthenic syndrome of Dobermans) | not applicable | not applicable | One change goes with it in Doberman Pinschers that carry it twice; how many dogs with the pair fall ill is not known |
+| Muscles that weaken in the first year, with stiff or loose joints (collagen VI muscular dystrophy) | not applicable | not applicable | One change goes with it in Landseers that carry it twice; two more were each found in one litter, of American Staffordshire Terriers and of Labrador Retrievers |
+| Lung infections that healthy dogs do not get, from a weak defence (an inherited immune deficiency) | not applicable | not applicable | One change goes with it in Cavalier King Charles Spaniels that carry it twice; the evidence is three sick dogs |
 | Coat colour: brown, solid black, or red to yellow | not applicable | not applicable | Each change sets the colour by itself or together with one of the others |
 
 ## What this module cannot tell you
 
 - **Nothing about how common a version is.** No reference collection for dogs supports a word such as "rare". Where a count is
   given, it is a count of the dogs in one named study or screen.
-- **Nothing about the genes left out.** This is an early version with 101 places. Many more inherited illnesses
+- **Nothing about the genes left out.** This is an early version with 113 places. Many more inherited illnesses
   are known and not yet in it, and so are the coat's pattern (ASIP) and the diluted blue or fawn coat (MLPH). Their absence
   says nothing about your dog.
 - **A place missing from a dog's file is not a result.** Many files list only the places where the dog differs from the reference
@@ -356,6 +395,14 @@ puppies, and the bladder stones of cystine.
   letters. We have not seen a dog's file with this change.
 - **The haemophilia result can be missed in a male.** He has one X chromosome, and some files write one letter there instead of
   two. The place may then be shown as not read, even in a dog that has the change.
+
+## What changed in 0.1.9
+
+- **Twelve more places.** Seven sections are new: bones that do not harden in puppies, lungs that fail in young dogs, cloudy eyes
+  with bent bones, skin that blisters from birth, weak hind legs of grown Dobermans, muscles that weaken in the first year, and lung
+  infections from a weak defence.
+- The sections on a slow failing of the brain and on deafness in both ears from early life gained a place each.
+- No earlier result changed.
 
 ## What changed in 0.1.8
 
@@ -448,7 +495,9 @@ The first release: ten places in the DNA, in four sections.
   for TPO; PMIDs 10458611 and 11282968 for HCRTR2; PMID 11972042 for RHO; PMID 19629171 for SERPINH1; PMID 37239348 for
   ABCC9; PMID 29491033 for ACADVL; PMIDs 31294848 and 36421833 for ADAMTS2; PMID 25798845 for ADAMTS20; PMID 25166616 for COLQ; PMID 26407004 for CNGA3; PMID 23754947 for BIN1;
   PMID 31415586 for COL9A3; PMID 32887425 for ALDH5A1; PMID 25875846 for ATG4D; PMID 23741357 for CAPN1; PMID 33261176 for CNTNAP1;
-  PMID 21131972 for CCDC39. Positions and dog counts of the disease changes: Donner 2023 (PMID 36848397).
+  PMID 21131972 for CCDC39; PMID 30700765 for ALPL; PMID 28222102 for ANLN; PMIDs 32985704 and 29157190 for ARSB;
+  PMID 28493971 for COL7A1; PMID 42650767 for AGRN; PMID 21234413 for CLN6; PMID 26438297 for COL6A1;
+  PMIDs 37706358 and 32439203 for COL6A3; PMID 38535207 for CARMIL2; PMID 36308003 for CDH23. Positions and dog counts of the disease changes: Donner 2023 (PMID 36848397).
 - **Positions.** The rows stand on CanFam3.1, the assembly their papers use. For the published tables each position is recomputed on
   the newest assembly, ROS_Cfam_1.0, and its letters are checked there. The papers for the brown and red changes print no position,
   so those four were worked out from the protein change on CanFam3.1; the solid black one comes from a later paper (PMID 31658272).
