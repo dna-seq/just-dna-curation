@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 30 December · DPYD wording held before release
+
+[Read all 18 conclusions](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656594407) at 187b09b21. Recheck that one ordinary site never reassures about the whole gene, that two variants on separate copies are described as a [CPIC assumption](https://pmc.ncbi.nlm.nih.gov/articles/PMC5760397/), and that systemic treatment is specified. Check the combined display for conflicting instructions. [Ensembl agrees with the three forward changes](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656594739). Verify unlisted alternate letters remain unclassified. Dog traits 0.1.5 production digest matched Polygon.
+
 ## 30 December · Dog traits 0.1.5 cleared and 0.1.6 awaits its page
 
 [Cleared the ten-dog report](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656556224). All 255 calls matched Polygon. Checked BT012 and PE002, all five summary links and 36 rows at both widths. External destinations were intercepted. [Checked the 0.1.6 README and export](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656555982) at b92eeb721985. RHO is separate. All 252 entries match and 237 are unchanged. Next review the new report, including coverage of the five additions.
