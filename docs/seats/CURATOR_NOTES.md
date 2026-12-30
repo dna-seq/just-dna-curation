@@ -4,7 +4,7 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 
 ## State (2026-12-30, ninth dog batch)
 
-**Dog traits: 84 rows.** The eighth batch (nine rows, six sections) goes into the next version, which the module seat builds from 7e39b27c3. The ninth (CLN8, GUSB, TPO, HCRTR2 Labrador, RHO; two sections) is for the version after; limits are in
+**Dog traits: 84 rows.** The eighth batch is in 0.1.5 on the test registry (79 places), waiting for its report on real dogs. The ninth (CLN8, GUSB, TPO, HCRTR2 Labrador, RHO; two sections) is for the version after and with the reviewer; limits are in
 `modules/dog_traits/PROGRESS.md`, and its README lines are in the curator's `dog/readme/d9.txt`.
 **Next:** the tenth batch from `scout/leads/rm48-dog-candidates.tsv`, illness first, then the coats (ASIP, MLPH). Waiting for a paper: VWF (Shetland Sheepdog), RASGRP2. Waiting for a way to read two places as one change: L2HGDH.
 **`dog/dogs_at.py CHROM POS ...`** says who of the 219 public dogs carries a change.
