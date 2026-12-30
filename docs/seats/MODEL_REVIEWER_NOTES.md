@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 30 December · Dog traits 0.1.6 cleared and DPYD ready for testing
+
+[Dog traits 0.1.6 passed](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656615219). The same ten dogs retained all 255 calls. Only the clearly labelled invented pair exercised the five new positive results. Both widths passed. External destinations were intercepted. [Reviewed the eight additions](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656615262) for 0.1.7. Check JT007 for ACADVL and DH126 for SERPINH1, identified in the sample records SAMEA104125120 and SAMEA104125117 respectively. Keep the two single-dog skin findings neutral.
+
+[DPYD wording cleared for testing](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656615411) after all 18 conclusions at 4f44026ee passed recheck. Next check combined results and unlisted letters on the rendered page.
+
 ## 30 December · DPYD wording held before release
 
 [Read all 18 conclusions](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656594407) at 187b09b21. Recheck that one ordinary site never reassures about the whole gene, that two variants on separate copies are described as a [CPIC assumption](https://pmc.ncbi.nlm.nih.gov/articles/PMC5760397/), and that systemic treatment is specified. Check the combined display for conflicting instructions. [Ensembl agrees with the three forward changes](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656594739). Verify unlisted alternate letters remain unclassified. Dog traits 0.1.5 production digest matched Polygon.
