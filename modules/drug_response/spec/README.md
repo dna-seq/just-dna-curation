@@ -1,9 +1,10 @@
-# Medicines (version 0.3.4)
+# Medicines (version 0.3.5)
 
 How inherited differences in the genes that switch a medicine on, or clear it away, change what that medicine does.
-This version answers for seven medicines that one gene, CYP2C19, helps to handle: the anti-clotting medicine **clopidogrel**, the stomach-acid
-blockers **omeprazole, lansoprazole, pantoprazole and dexlansoprazole**, and the antidepressants **citalopram and escitalopram**. It says what this
-test can tell about each of them, and what is worth discussing with whoever prescribes it.
+This version answers for nine medicines. The gene CYP2C19 helps to handle seven of them: the anti-clotting medicine **clopidogrel**, the stomach-acid
+blockers **omeprazole, lansoprazole, pantoprazole and dexlansoprazole**, and the antidepressants **citalopram and escitalopram**. The gene DPYD
+helps to break down the other two, the cancer medicines **fluorouracil and capecitabine**. The report says what this test can tell about each
+medicine, and what is worth discussing with whoever prescribes it.
 
 **Not medical advice.** Nothing here decides whether somebody takes, changes or stops a medicine. That is the
 prescriber's to decide, with the whole picture in front of them. Nothing here is added up: each medicine, and each
@@ -26,6 +27,12 @@ reason a medicine is given, is its own separate answer.
   depends on the reason, such as treating the stomach bacterium H. pylori.
 - **Citalopram and escitalopram: how fast your body clears them:** CYP2C19 breaks these antidepressants down too. The section gives CPIC's advice of 2023
   for each pair, among them when the prescriber may consider another antidepressant or a lower dose. Each result is answered once.
+- **Fluorouracil and capecitabine: how well your body clears them:** both are cancer medicines, and the body turns capecitabine into
+  fluorouracil. An enzyme called DPD, made by the gene DPYD, does the first step of breaking fluorouracil down. When DPD works less, more of the
+  medicine stays in the body, and its side effects can be severe or even fatal. This section reads three single places of DPYD, and it answers
+  each place on its own. It does not add them up. If more than one place shows a change, the treating team has to look at all of them
+  together. The results are about fluorouracil given by infusion or injection, not about fluorouracil cream for the skin. A result with no
+  change found does not show that the usual dose is safe.
 
 ## How heritable is it
 
@@ -57,11 +64,24 @@ people comes from genes. This one gives none, and the reason is not a gap in the
 | Stomach-acid blockers: how fast your body clears them | CYP2C19 | *1, *2, *3, *4, *8, *9, *17, *38, *39 | 45 for each medicine | the CPIC guideline for CYP2C19 and the acid blockers, 2020 (PMID 32770672) |
 | Citalopram and escitalopram: how fast your body clears them | CYP2C19 | *1, *2, *3, *4, *8, *9, *17, *38, *39 | 45 for each medicine | the CPIC guideline for these antidepressants, 2023 update (PMID 37032427) |
 
+Fluorouracil and capecitabine are read another way, at single places and not as pairs of gene versions:
+
+| Section | Gene | Places read | Answers | Evidence |
+|---|---|---|---|---|
+| Fluorouracil and capecitabine: how well your body clears them | DPYD | rs3918290 (*2A), rs55886062 (*13), rs67376798 (c.2846A>T) | 9 for each medicine: no, one or two copies at each place | the CPIC guideline for DPYD and these medicines, 2017 update (PMID 29152729), and CPIC's database as it stood on 30 December 2026 |
+
 For clopidogrel, each of the forty-five pairs is answered in all three clinical settings, so that section holds 135 answers:
 forty-two where the guideline's advice is strong, forty-four where it is moderate, and forty-nine with no advice. The guideline
 gives none for one of the settings and says why, and none is given for a pair with *39, whose effect is not known.
-The six other medicines have forty-five answers each. Thirty-six of each carry the guideline's advice. The nine pairs with *39
+The six other medicines that CYP2C19 handles have forty-five answers each. Thirty-six of each carry the guideline's advice. The nine pairs with *39
 name the pair and say that its effect is unknown, with no advice.
+
+## What changed in 0.3.5
+
+- **Two cancer medicines are new: fluorouracil and capecitabine**, read at three places of the gene DPYD.
+- For one copy of the change c.2846A>T, CPIC's database now advises half the usual starting dose. The guideline as printed in 2017 allowed a
+  reduction of a quarter to a half. The text follows the database and says both.
+- No answer for the seven earlier medicines changed.
 
 ## What changed in 0.3.4
 
@@ -131,10 +151,17 @@ all nine as places that must be shown to have been read, and the report software
 One of the nine places, rs3758581, is a spot where most people differ from the reference genome, which is why "missing"
 is never simply read as "ordinary".
 
+**For the gene DPYD, this test reads three places only.** Many other changes in DPYD can lower the enzyme's work, and most of them are rare. This
+test cannot see them, so "no change at this place" never means that the enzyme works normally. When two places each show one changed copy, this
+test cannot tell whether both changes sit on the same copy of the gene. The guideline assumes that they do not. People with no change
+in DPYD can still have severe side effects for other reasons.
+
 ## Where the evidence comes from
 
 - **The prescribing advice** is CPIC's, quoted in each row's source note. It is read from the 2022 update of the guideline for clopidogrel, by clinical
   setting, from the 2020 guideline for the acid blockers, and from the 2023 update of the guideline for the antidepressants.
+  For fluorouracil and capecitabine it is read from the 2017 update of the guideline and from CPIC's database as it stood on 30 December 2026.
+  The grade 1A beside each of these two medicines' results is ClinPGx's own, and we did not grade it.
 - **The gene version definitions and the pair-to-result tables** are CPIC's and PharmVar's, as published.
 - No finding here is this project's own measurement.
 
