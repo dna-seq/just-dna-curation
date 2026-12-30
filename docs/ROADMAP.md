@@ -4,22 +4,6 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
-## RM68 — A result at an X-chromosome place says what it means for men
-**State:** unattended
-**Owner:** lead
-**ETA:** 2027-01-04
-
-Most men have one X, so a file's "A/A" there is one copy. Twenty-two places in five modules told them "two copies" with
-no word on that (ten more, in coronary and sleep_rhythm_quirks, did explain it), and all were rewritten by 27 December.
-Nothing stops the next row from saying it again.
-
-`curate check rows` refuses a row of a human module on chromosome X, outside the two ends shared with Y, whose text for
-two of the same letter says "two copies" and has no sentence for a person with one X. A row named by rs number is read
-at its place in `spec/resolution.csv`; one whose place is not known is unknown.
-
-**Done when** the check fails on thrombophilia's rs12388118 as it stood in 3.0.10 and passes on every module now, or names the
-rows that still need the sentence.
-
 ## RM66 — DPYD's rows: the curator writes them, now that the table is known to the checks and the export
 **State:** unattended
 **Owner:** curator (the rows), module (the spec table, `curate seed drug_response --add`, the build)

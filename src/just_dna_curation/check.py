@@ -1390,6 +1390,50 @@ AGAINST = {"higher": "protective", "lower": "risk"}
 A_MULTIPLE = re.compile(r"\d\s?×|×\s?\d")
 
 
+X_SHARED = 2_781_479, 155_701_383  # GRCh38: below the first and from the second, X carries what Y does, two copies in anyone
+TWO_COPIES = re.compile(r"\btwo (?:\w+ )?copies\b", re.I)
+TWO_IN_HEADLINE = re.compile(r"\b2 (?:copies|[ACGT]+)\b")
+ONE_X = re.compile(r"\bone X\b|\bX chromosome\b")
+
+
+def named_places(folder: Path) -> dict[str, tuple[str, int]]:
+    """Each rs number's chromosome and position, from the module's enriched `spec/resolution.csv`."""
+    path, out = folder / "spec" / "resolution.csv", {}
+    if path.is_file():
+        with path.open(encoding="utf-8", newline="") as fh:
+            for r in csv.DictReader(fh):
+                if r.get("rsid") and (r.get("start") or "").isdigit():
+                    out[r["rsid"]] = r["chrom"].removeprefix("chr"), int(r["start"])
+    return out
+
+
+def one_x_findings(path: Path, module: str, row: dict, places: dict[str, tuple[str, int]]) -> list[Finding]:
+    """A row on the X chromosome whose words for two of one letter say two copies and nothing for a person with one X.
+
+    Most men have one X, and a file may write its one letter twice: twenty-two places of five modules told them "two
+    copies" until 27 December 2026. A row with an rs number no `resolution.csv` places is unverified, never passed."""
+    said = [(g, str(g.get("phenotype") or ""), str(g.get("conclusion") or "")) for g in row.get("genotypes") or []
+            if isinstance(g, dict) and len(a := str(g.get("genotype") or "").split("/")) == 2 and a[0] == a[1]]
+    faults = [(g.get("genotype"), field) for g, head, text in said
+              for field, bad in (("conclusion", TWO_COPIES.search(text) and not ONE_X.search(text)),
+                                 ("phenotype", TWO_IN_HEADLINE.search(head))) if bad]
+    if not faults:
+        return []
+    named = POSITION_NAME.match(path.stem)
+    place = places.get(str(row["rsid"])) if row.get("rsid") else (
+        (path.stem.split("-")[0].removeprefix("chr"), int(path.stem.split("-")[1])) if named else None)
+    if place is None:
+        return [Finding(Kind.UNVERIFIED, module, path, "genotypes", "no place is known for this variant yet, so whether it is "
+                        "on the X chromosome, where most men have one copy, is unknown")]
+    if place[0] != "X" or not X_SHARED[0] < place[1] < X_SHARED[1]:
+        return []
+    return [Finding(Kind.RULE, module, path, f"genotypes[{gt}].{field}",
+                    "this spot is on the X chromosome, of which most men have one copy, and a file may write that letter "
+                    "twice: " + ("say what the file shows, then what it means with two X chromosomes and with one"
+                                 if field == "conclusion" else "write the letters the file shows, not a count of two"))
+            for gt, field in faults]
+
+
 def headline_result_problems(headline: object, state: object, row: dict) -> list[str]:
     """Where a headline and the result under it disagree (the review of coronary 2.4.6, 2026-12-25).
 
@@ -2288,6 +2332,7 @@ def check_rows(root: Path, modules: list[str] | None = None, files: dict[Path, s
         findings += check_heritability_table(folder, module, vocab,
                                              yaml.safe_load(vocab_path.read_text(encoding="utf-8")) or {})
         seed = seed_tiers(folder)
+        places = named_places(folder) if non_human_build(folder) is None else None
         for path in rows:
             row = _load_row(path, files)
             if isinstance(row, str):
@@ -2296,6 +2341,8 @@ def check_rows(root: Path, modules: list[str] | None = None, files: dict[Path, s
             c = check_row(path, module, row, vocab, seed)
             findings.append(Finding(Kind.ROW, module, path))
             findings += c.findings
+            if places is not None and row.get("verdict") != "dropped":
+                findings += one_x_findings(path, module, row, places)
             for where, cite in c.cites:
                 m = CITE.match(cite)
                 assert m is not None  # take_cites admits no other shape

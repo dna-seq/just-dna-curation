@@ -495,6 +495,11 @@ refuses, by kind:
   `independent_of_anchor` on a study that is not a replication, a `p_value_num` outside 0 to 1, and a
   `stat_significance` that disagrees with `p_value_num` by the vocabulary's `significance`: `significant` below its
   bound, `suggestive` below its bound, else `not_significant` (a p-value at a bound is not below it).
+- `rule`, on a human row at a place on the X chromosome outside the two ends it shares with Y (GRCh38, below 2,781,479 and from
+  155,701,383): most men have one X, and a file may write its letter twice. So for a genotype of two equal letters a conclusion that says
+  "two copies" says too what the letters mean with one X ("Your file shows C and C. This spot is on the X chromosome: with two X chromosomes
+  that is two copies of C; with one X, as most men have, it is one copy"), and its headline counts no two copies. A row named by rs number is
+  placed by `spec/resolution.csv`; one with no place there is `unverified`.
 - `no_note`, `no_quote`: a cite (`tier`, `effect`, `flags`, `clinvar`, `negatives`, and each study's `note#quote`)
   that the corpus does not resolve. A dropped row needs no tier cites, effect or genotypes; what it has is checked.
 

@@ -1,5 +1,8 @@
 ## 2026-12-30
 
+- **`curate check rows` refuses "two copies" at an X-chromosome place that says nothing for a person with one X**, and a headline that counts two there. It
+  fails on thrombophilia's rs12388118 as it stood before 26 December; all 33 such places of the human modules pass. Six rows of
+  mood_mind_habits have no place yet and are said as unverified.
 - **`curate check claims`: each row against its own quote, the frequencies it can be read beside, its seed and its text.** It fails on thrombophilia's
   rs2394251 and cognitive_intelligence's rs7594645 as they stood before their fixes, warns on ACTN3's "per copy", and passes on all three now. On main,
   8,484 rows give ten lines for the curator: two failures (two PCSK9 headlines with a figure for two copies that were not studied apart) and eight warnings,

@@ -186,6 +186,8 @@ verdicts only.
   **At a mirror-letter spot** (A/T or C/G, flagged `strand_unconfirmed`) two of the same letter may be two copies of the
   studied version or none: such a genotype is neutral and its headline says "cannot be matched", or the row fails. One of
   each is one copy on either strand and keeps its direction.
+  **A row on the X chromosome says what two of one letter means for a person with one X** (most men): a text that says "two copies" there without
+  it fails, and so does a headline that counts two. A row whose rs number `spec/resolution.csv` does not place yet is unverified.
   **A headline agrees with its result**: "Lower odds" on a result marked risk fails, and so does a multiple in the headline
   of a row whose `effect_size` is empty. A neutral result is left alone.
 - **A module of another species publishes on its species' newest assembly, with coordinates recomputed** (D44).
