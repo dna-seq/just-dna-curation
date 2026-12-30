@@ -1,0 +1,69 @@
+gene: RHO
+group: adult_sight_loss_lead
+trait: adult_sight_loss
+verdict: added
+verdict_reason: >-
+  A change in RHO behind a loss of sight in English Mastiffs that one copy brings. Tier A: all 26 sick Mastiffs had it,
+  23 once and three twice, and none of 21 healthy relatives did (pmid-11972042#q1); nor did 156 dogs of 17 other breeds
+  (pmid-11972042#q2). One study and no second set. The survey followed two mixed-breed dogs with one copy, and the
+  illness was neither shown nor ruled out in them (Supplementary Table 4). That light hastens the loss is the authors'
+  question, so the text does not say it. The place is the survey's (pmid-36848397#q90) and the codon's: on
+  NM_001008276.1, reverse strand, it is codon 4, as printed.
+tier:
+  value: A
+  cites:
+  - pmid-11972042#q1
+  - pmid-11972042#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-11972042#q1
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q90
+genotypes:
+- genotype: C/C
+  state: risk
+  phenotype: 'Sight loss (Mastiff): two copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene RHO. In English Mastiffs, one copy is already enough for
+    the light-sensing cells of the eye to die slowly, and two copies may be faster: a puppy with two had poor eye tests
+    at three months of age. All 26 sick dogs in the study carried the change, three of them twice. In a survey of about
+    a million dogs, one carried two copies. A vet for eyes can check the retina. Every puppy of this dog gets one copy.
+- genotype: C/G
+  state: risk
+  phenotype: 'Sight loss (Mastiff): one copy'
+  conclusion: >-
+    Your dog carries one copy of the C version in the gene RHO. In English Mastiffs, one copy is enough for the
+    light-sensing cells of the eye to die slowly. All 26 sick dogs in the study carried the change, 23 of them once,
+    and none of 21 healthy relatives did. The eyes work normally in the first months. Tests were clearly worse at 12 to
+    18 months of age, and the damage was advanced in dogs of four years and more. How it goes in other breeds is not
+    known. A vet for eyes can check the retina. Keep your dog on a lead after dark if it sees badly. About half of its
+    puppies get the change.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Sight loss (Mastiff): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene RHO, the ordinary pair, and none of the change found in
+    English Mastiffs. Many other changes make dogs lose their sight. A dog with these signs still needs a vet.
+studies:
+- note: pmid-11972042
+  quote: q1
+  role: anchor
+  trait: adult_sight_loss
+  population: >-
+    English Mastiffs: 26 with loss of sight and 21 healthy relatives; 156 healthy dogs of 17 other breeds
+  study_design: family study
+  statistical_test: >-
+    Reading the gene, a test mating and measuring how the eye answers light
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q90
+  role: other
+  trait: adult_sight_loss
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

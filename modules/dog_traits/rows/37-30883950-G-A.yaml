@@ -1,0 +1,76 @@
+gene: CLN8
+group: brain_decline_lead
+trait: brain_decline
+verdict: added
+verdict_reason: >-
+  An early stop in CLN8 behind neuronal ceroid lipofuscinosis in Australian Shepherds, a cross of that breed and a
+  German Shorthaired Pointer. Tier S: found in one sick mixed-breed dog, then looked for in 1,488 stored samples of the
+  breed, where the three with two copies were all ill (pmid-24953404#q1, #q2), and found again with two copies in a
+  sick Pointer (pmid-31687336#q5) and in none of 512 others of that breed (pmid-31687336#q2). The two first dogs share
+  one ancestor for it (pmid-31687336#q3). Five sick dogs in all; the harm to the protein is predicted. The first paper
+  is read as an abstract. The later one prints the place (pmid-31687336#q1), and it is the survey's
+  (pmid-36848397#q86).
+tier:
+  value: S
+  cites:
+  - pmid-24953404#q1
+  - pmid-24953404#q2
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-24953404#q1
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Brain decline (Australian Shepherd): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene CLN8. In Australian Shepherds and one German Shorthaired
+    Pointer, this pair goes with a brain illness that begins at eight to eleven months of age. The dog grows clumsy and
+    confused and loses its sight, and some have seizures. All five dogs with this pair in the two studies were ill, and
+    two of them were put to sleep at 21 months of age. There is no cure. In a survey of about a million dogs, one
+    carried two copies. Ask your vet about this result, and tell them of any change in sight, walk or behaviour.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Brain decline (Australian Shepherd): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene CLN8. The sick dogs in the studies had two copies, and a
+    sister of one of them with one copy was healthy at two years, so one copy is a carrier. A dog with one copy passes
+    it to about half of its puppies, and two carriers can have sick puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Brain decline (Australian Shepherd): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene CLN8, the ordinary pair, and none of the change found in
+    sick Australian Shepherds. Other changes in other genes bring a like illness. A dog with these signs still needs a
+    vet.
+studies:
+- note: pmid-24953404
+  quote: q1
+  role: anchor
+  trait: brain_decline
+  population: >-
+    1,488 Australian Shepherds and 133 Blue Heelers, and one sick cross of the two breeds
+  study_design: case-control
+  statistical_test: >-
+    Reading the whole genome of one dog and counting copies of the change
+  curator: claude-opus-5-6
+- note: pmid-31687336
+  quote: q5
+  role: replication
+  trait: brain_decline
+  population: >-
+    One sick German Shorthaired Pointer, its healthy sister and 512 others of the breed
+  study_design: case report
+  statistical_test: >-
+    Reading the whole genome and counting copies of the change
+  curator: claude-opus-5-6
+- note: pmid-36848397
+  quote: q86
+  role: other
+  trait: brain_decline
+  population: >-
+    1,054,293 dogs, most of mixed breed, from a commercial testing laboratory
+  study_design: survey
+  statistical_test: >-
+    Counting dogs with none, one and two copies; most were not examined for the illness
+  curator: claude-opus-5-6

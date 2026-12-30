@@ -61,6 +61,8 @@ traits:
   nerve_fibre_decline: null    # nerve fibres that swell and fail in youth (neuroaxonal dystrophy)
   movement_attacks: null       # attacks of unwilled movement in a waking dog (paroxysmal dyskinesia)
   deaf_tilted_head: null       # deafness with a balance organ that fails from birth
+  bent_bones: null             # bent bones and weak legs from waste in the cells (mucopolysaccharidosis VII)
+  sleep_attacks: null          # sleepiness by day and sudden weakness (narcolepsy)
 
 tiers:
   - name: F
@@ -121,8 +123,8 @@ groups:
     method: expert-curated
     category: "Sight that fails in adult life, from the light-sensing cells dying"
     source: >-
-      the papers with PMID 16938425, 30889179, 31117272, 21738669, 26401321, 24015210 and 34828377, with positions and
-      counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 16938425, 30889179, 31117272, 21738669, 26401321, 24015210, 34828377 and 11972042, with
+      positions and counted dogs from Donner 2023 (PMID 36848397)
   retina_blisters_lead:
     method: expert-curated
     category: "Raised patches of fluid at the back of the eye, from puppyhood (multifocal retinopathy)"
@@ -255,8 +257,8 @@ groups:
     method: expert-curated
     category: "A slow failing of the brain that ends in death (ceroid lipofuscinosis)"
     source: >-
-      the papers with PMID 16033706, 27203721, 31101435, 30956123, 25551667, 26762174 and 27211611, with positions and
-      counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 16033706, 27203721, 31101435, 30956123, 25551667, 26762174, 27211611, 24953404 and
+      31687336, with positions and counted dogs from Donner 2023 (PMID 36848397)
   early_deafness_lead:
     method: expert-curated
     category: "Deafness in both ears from early life"
@@ -326,7 +328,7 @@ groups:
     method: expert-curated
     category: "A thyroid gland that fails from birth and swells (hypothyroidism with goitre)"
     source: >-
-      the paper with PMID 29777899, with positions and counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 29777899, 12564727 and 17197623, with positions and counted dogs from Donner 2023 (PMID 36848397)
   airway_infections_lead:
     method: expert-curated
     category: "A running nose, cough and lung infections from the first weeks of life (primary ciliary dyskinesia)"
@@ -362,6 +364,17 @@ groups:
     category: "Deafness with a tilted head, from an inner ear that fails in puppies"
     source: >-
       the paper with PMID 29460419, with positions and counted dogs from Donner 2023 (PMID 36848397)
+  bent_bones_lead:
+    method: expert-curated
+    category: "Bent bones, cloudy eyes and weak legs in puppies, from an enzyme that is missing (mucopolysaccharidosis)"
+    source: >-
+      the papers with PMID 9521879, 14989549 and 9736382, with positions and counted dogs from Donner 2023 (PMID
+      36848397)
+  sleep_attacks_lead:
+    method: expert-curated
+    category: "Sleepiness by day and sudden collapse, from a wakefulness signal that does not arrive (narcolepsy)"
+    source: >-
+      the papers with PMID 10458611 and 11282968, with positions and counted dogs from Donner 2023 (PMID 36848397)
 
 directions: [higher, lower, unknown]
 
@@ -385,7 +398,8 @@ weight_scales:
       puppy_infections_lead, jaw_and_knees_lead, exercise_anaemia_lead, cracked_pads_lead,
       puppy_seizures_lead, thyroid_goitre_lead, airway_infections_lead,
       xanthine_stones_lead, paw_sores_lead, puppy_tremor_lead, nerve_fibre_decline_lead,
-      movement_attacks_lead, deaf_tilted_head_lead]
+      movement_attacks_lead, deaf_tilted_head_lead,
+      bent_bones_lead, sleep_attacks_lead]
 
 significance:
   # Not the human bars: 5e-8 belongs to a scan of a million tests, and these papers test one change in a few
@@ -557,5 +571,11 @@ heritability_unknown:
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs
   deaf_tilted_head_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  bent_bones_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  sleep_attacks_lead: >-
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs

@@ -31,6 +31,14 @@ The curator's order of work for this module, and why that order.
 
 ## Done
 
+- **Five more rows, 2026-12-30, the ninth batch**, which makes 84 rows. Tier F: GUSB, HCRTR2 (Labrador). Tier S: CLN8. Tier A: TPO, RHO. Each has one dog with two copies in the survey. What to know about them:
+  - **Four of the five rest on abstracts** (GUSB, TPO and HCRTR2 wholly, CLN8 for its first paper): the publishers' pages refused the headless browser. RHO was read whole on PubMed Central.
+  - **HCRTR2**: neither abstract prints the letters. That this place is the Labrador's change rests on the survey and OMIA. The Doberman's change, a long piece of DNA put in, is not read.
+  - **RHO is the one where a single copy is marked as risk.** The survey's two dogs with one copy were not yet judged ("Pending").
+  - **GUSB**: the survey's one dog with two copies was ill and put to sleep young, and had no German Shepherd in its descent (Supplementary Table 4).
+  - **No real dog shows them:** none of the 219 public dogs (ERZ483497) has a change at any of the five places.
+  - **VWF 27:38868880 CT>C (Shetland Sheepdog) waits**: the papers found on the breed (26347307, 15368744) are case reports that name no change.
+
 - **Nine more rows, 2026-12-29, the eighth batch**, which makes 79 rows. Tier F: PIGN. Tier S: MKLN1, RAB24. Tier A: BBS2, MOCOS, FNIP2, TECPR2, PTPRQ, SLC3A1's Newfoundland change. Each has one dog with
   two copies in the survey. What to know about them:
   - **L2HGDH waits, no row.** The change is two letters, 8:26723472 A>G and 8:26723470 G>A, always seen together; the paper says that both together do the harm, or the second alone (pmid-17475916#q4). It needs a result that

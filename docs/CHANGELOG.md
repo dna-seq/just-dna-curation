@@ -1,5 +1,7 @@
 ## 2026-12-30
 
+- **Dog traits: five more places, 84 in all, with two new sections** (curated, not yet built). New sections: bent bones and weak legs of puppies (GUSB) and sleep attacks (HCRTR2, the Labrador's change). New in older
+  sections: a fourth change behind the failing brain (CLN8), a second behind thyroid failure from birth (TPO), and a loss of sight in Mastiffs that one copy brings (RHO). Ten new notes; three genes are read as abstracts only.
 - **dog_traits 0.1.5 is on the test registry:** nine more places, 79 in all, in six new sections and three older ones. 27 new variant lines and 22 study lines; no earlier line changed.
   Two old coat places have a position the alleles check cannot read on the newest assembly, as before.
 - **sleep_rhythm_quirks 1.0.21 is in production** (just-dna-seq), cleared by the model-reviewer on its family page, with the digest of the test registry.
