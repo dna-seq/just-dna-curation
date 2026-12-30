@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 30 December · Medicines 0.3.5 report cleared
+
+[Passed the rebuilt pair](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656687999) at 5ca5346ae156. Both widths separate assumed from direct readings. Six details opened on each page. The labelled invented cases cover the positive and two-site displays, with no single-site dose on the latter card. Unlisted letters remain undecided. The short words sit under prescriber guidance. The route appears only in details, requested in the summary at the next update. External sites untested. This does not resolve [the production decision](https://github.com/longevity-genie/desk/issues/292).
+
 ## 30 December · Medicines 0.3.5 page still held
 
 [README passes](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656660684). [Requested corrections from Lite](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656660534). Recheck the family overview and Medicines tab for explicit absent readings. In the labelled invented panel, check that the two-site card refers both findings to the treating team and that the single-site cards give no standalone commands and specify the route. Unlisted alleles now show no decision. Six details opened on both pages at both widths. External links intercepted. Dog traits 0.1.7 production digest matched the reviewed artifact.
