@@ -9,10 +9,11 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 **Owner:** lead
 **ETA:** 2027-01-04
 
-The build confirms that a quote stands in the paper. Nothing compares the row with what the quote says. Two released
-rows were wrong while their quote was right: at rs2394251 (thrombophilia 3.0.13) the quote gave the tested version a
-frequency of 0.7331 while our text said 27 %, and the direction was reversed; at ACTN3 (bodybuilding 2.0.7) a figure
-about how common a letter is was given as a figure per copy.
+The build confirms that a quote stands in the paper. Nothing compares the row with what the quote says, or with the
+second sources the module already ships. At rs2394251 (thrombophilia 3.0.0 to 3.0.13) the direction was reversed while the
+quote was found and the row agreed with it: the table's G is the other strand's name for C. What contradicted the row was
+the gnomAD table shipped in the same module (C on 73 %, our text 27 %) and our own frozen seed (C at odds 0.957). At
+rs7594645 (cognitive_intelligence 3.0.0 and 3.0.1) the headline said "lower" and the row's own text "better".
 
 **Measured 2026-12-30**, by a throwaway script over every kept row whose `effect` holds a figure and cites a quote
 (6,599 rows; a number counts as found when it agrees to about the second decimal):
@@ -32,31 +33,37 @@ A number found somewhere in a table line is weak evidence: the line holds many n
 
 1. **The figure.** It stands in a cited quote, as written or by a conversion the check names (logarithm, inverse, scaled
    by 100). An inverse is reported with the letter it implies, since it is right only when the row counts the other letter.
-2. **The frequency.** Where the text says "the C version is on about 73 % of chromosomes", a number of the quote agrees.
-   When only its complement does, the row fails: that is the rs2394251 case.
+2. **The frequency, against gnomAD and not against the quote.** Where the text says "the C version is on about 27 % of
+   chromosomes" and the module's own frequency table fits only the other letter, the row fails: that is rs2394251. The
+   quote cannot decide it, since a complement there is right whenever the row counts the other letter. Tried on released
+   files: one of 135 texts flagged in 3.0.13, none in 3.0.14. A module that ships no frequency table is unknown.
 3. **The letter.** The row's effect letter is one the quote names, or its pair on the other strand, which is said aloud.
 4. **What a figure counts.** A quote whose sentence says "allele frequency was higher" beside a row stating "per copy" is
-   a warning a person reads.
+   a warning a person reads, and often sound: ACTN3's genotype figures fit its 1.28 per copy (2026-12-30).
+5. **The seed.** Where the seed holds a study line for the same variant and paper, its letter and direction agree with the row's.
+6. **The headline against its own text.** "Lower" over a text that says "went with better" fails, and so does a figure over
+   two copies whose text says that only one was measured (72 headlines of thrombophilia 3.0.7, none of 3.0.8).
 
 A row whose quote cannot be read this way is unknown and is counted, never passed. The first run is a list for a person;
 it becomes a failure only after the curator has gone through that list.
 
-**Done when** the check fails on both rows as they stood before their fixes (the parents of 972ea1902 and 0cfa901d7),
-passes on them now, and the curator has the list of the rest.
+**Done when** the check fails on rs2394251 and rs7594645 as they stood before their fixes (the parents of 972ea1902 and
+64b6b1561), passes on them now, and the curator has the list of the rest.
 
 ## RM68 — A result at an X-chromosome place says what it means for men
 **State:** unattended
 **Owner:** lead
 **ETA:** 2027-01-04
 
-Most men have one X, so a file's "A/A" there is one copy. Thirty-two places in seven modules told them "two copies" and
-were corrected on 26 and 27 December. Nothing stops the next row from saying it again.
+Most men have one X, so a file's "A/A" there is one copy. Twenty-two places in five modules told them "two copies" with
+no word on that (ten more, in coronary and sleep_rhythm_quirks, did explain it), and all were rewritten by 27 December.
+Nothing stops the next row from saying it again.
 
 `curate check rows` refuses a row of a human module on chromosome X, outside the two ends shared with Y, whose text for
 two of the same letter says "two copies" and has no sentence for a person with one X. A row named by rs number is read
 at its place in `spec/resolution.csv`; one whose place is not known is unknown.
 
-**Done when** the check fails on coronary's rs7884019 as it stood in 2.4.14 and passes on every module now, or names the
+**Done when** the check fails on thrombophilia's rs12388118 as it stood in 3.0.10 and passes on every module now, or names the
 rows that still need the sentence.
 
 ## RM66 — DPYD's rows: the curator writes them, now that the table is known to the checks and the export

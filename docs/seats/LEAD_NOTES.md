@@ -117,7 +117,9 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   Files and scripts are in the seed-audits folder, `retro_2026-12-30`. If they ask more: only the ten cases were read row by row; the
   five full rebuilds (coronary, lipids, longevity, thrombophilia, VO2max) were not opened up and probably hide more corrections.
 - **What it showed, and a check to build:** the build confirms that a quote is in the paper and never compares our figure, letter,
-  frequency or direction with it. At thrombophilia's rs2394251 the quote held 0.7331 while our text said 27 %. A `curate check` that
+  frequency or direction with it. **The casebook was challenged the same evening (the Catalyst thread, 30 Dec) and half of it weakened:** use cases 1, 3, 4
+  and 5; drop ACTN3, the missing letters and the X-chromosome example as written. The quote at rs2394251 never contradicted our text;
+  the module's own gnomAD table did. A `curate check` that
   reads the figure, letter and frequency out of the quote is not built. **Both items are in the roadmap since 30 Dec, 20:30 CET** (the
   row against its quote, and the X-chromosome sentence): build them next. The Catalyst thread had nothing open for us then.
 - **Board:** Dog traits 0.1.9 and Medicines 0.3.5 are current as of 30 Dec. Suite job 7062200 still pending.
