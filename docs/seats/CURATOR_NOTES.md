@@ -1672,3 +1672,6 @@ separately, not by my own arithmetic agreeing with itself.
   new section (the module seat's line, handed in the drug_response topic); reader exit 0; quotes exit 0 (756 located); alleles
   exit 4 with seven seed haplotype records not read and nothing said against a DPYD row. Still to do: trial export, PROGRESS,
   CHANGELOG, land.
+- 05:55 CET: the DPYD rows are on main (456c2d8d2, 187b09b21) and announced in the drug_response topic (656593399). A trial
+  export with both medicines released wrote 18 lines. Waiting on: the module seat's README line (main's rows check fails on it
+  until then) and the model-reviewer's reading of the 18 conclusions. Next for the curator: the tenth dog batch.
