@@ -1,5 +1,7 @@
 ## 2026-12-30
 
+- **dog_traits 0.1.6 is on the test registry:** five more places, 84 in all, two new sections. 15 new variant lines and 15 study lines; no earlier line changed. In English Mastiffs one copy of the
+  RHO change counts as a risk. The README and the description now say that the changes "have been linked to illness in dogs".
 - **drug_response's seed holds DPYD's table** (`pharm_variants.csv`, 30 lines, equal to the pulled panel), and fluorouracil and capecitabine stand in `waiting_drugs` until their rows are
   reviewed. A trial export leaves all 30 lines out and writes the other three tables as in 0.3.4. It also writes a `pharm_variants.csv` with a header and no line, which the compiler refuses.
 - **`curate fetch --supplement` reaches Springer Nature's files for a Nature-family article** (DOIs beginning 10.1038). Their hosts

@@ -2298,8 +2298,8 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 | pathogenic 2.0.5, cancer 2.1.5, cardio 2.1.6 to production | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | Anton, https://github.com/longevity-genie/desk/issues/292 |
 | drug_response after 0.3.4: DPYD | the seed has its table and both medicines wait; the raw panel is not in `spec/`, so that 0.3.4's attestation stands (a clean copy of 0.3.4 is in `cleared_specs/`). The export writes an empty `pharm_variants.csv` while no DPYD row is released, and the compiler refuses it: the lead's to fix (656548745), else delete the file before the enrichment |
-| dog_traits 0.1.5 (137e3638a197), 79 places, on the test registry; the reviewer passed the export and the sections (656519855) | just-dna-lite/lead's report on real dogs with BT012 (MKLN1) and PE002 (TECPR2), then the reviewer; production copy ready in `cleared_specs/` |
-| dog_traits 0.1.6: 84 places, five new (858d49b92: CLN8, GUSB, TPO, HCRTR2, RHO), two new sections | the reviewer's reading of them (656524656), then the build, compared with 0.1.5. README lines: `dog_readme_lines_batch9.txt`, attached there and in the folder `dog016` of the suite runs. "N have been linked to illness in dogs" replaces "N are changes that can make a dog ill", in the README and in `module_spec.yaml`. No public dog carries any of the five |
+| dog_traits 0.1.5 (137e3638a197), 79 places, on the test registry | the reviewer's word on the report on ten real dogs (656541292); the export and the sections passed (656519855); production copy ready in `cleared_specs/` |
+| dog_traits 0.1.6 (b92eeb721985), 84 places, on the test registry | just-dna-lite/lead's report on real dogs (no public dog carries any of the five new changes: they are marked untested), the reviewer; after 0.1.5; production copy ready in `cleared_specs/` |
 
 **Next, as of 30 Dec 02:20**
 
