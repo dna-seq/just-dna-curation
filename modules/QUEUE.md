@@ -31,7 +31,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 23 | smell | | not assessed: antonkulaga/smell 0.1.3 |
 | 24 | statin_response | curator | 0.3.8 in production (just-dna-seq, 26 Dec); next: the direction of the SLCO1B1 medicine rows |
 | 25 | drug_response | curator | seven medicines through CYP2C19 in production (0.2.1 of 27 Dec, republished by the registry as 0.2.2); no new release: on seven real genomes CYP2D6 cannot be read and TPMT gives no called pair, so their thirteen medicines wait (0.3.3 on the test registry is the record) |
-| 26 | dog_traits | curator | 0.1.4 in production (29 Dec), the first module of another species: 70 places, read on 13 real dogs; the rest of 87 candidates follow; 0.1.5 on the test registry (30 Dec), 79 places, its report on ten real dogs is with the reviewer; 0.1.6 on the test registry, 84 places, waits for its report |
+| 26 | dog_traits | curator | 0.1.5 in production (30 Dec), the first module of another species: 79 places, its report read on ten public dogs; the rest of 87 candidates follow; 0.1.6 on the test registry, 84 places, waits for its report |
 | 27 | cat_traits | curator | 0.1.4 in production 29 Dec (38 places, 26 genes; 0.1.3 was the first release the same day), cleared on a run of six real cats |
 | 28 | reproductive_health | | on hold on Anton's word (28 Dec: the chart's figures and the cat and dog reports come first); then waits for REQUIREMENTS.md: endometriosis, uterine fibroids, polycystic ovary syndrome, heavy periods, prolapse and enlarged prostate fit no module (the scout, 28 Dec); studies in `scout/leads/largest-study-per-illness.tsv`; the name is a working one |
 

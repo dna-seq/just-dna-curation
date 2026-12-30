@@ -2298,11 +2298,11 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 | pathogenic 2.0.5, cancer 2.1.5, cardio 2.1.6 to production | Anton, https://github.com/longevity-genie/desk/issues/291 |
 | drug_response 0.3.4 | Anton, https://github.com/longevity-genie/desk/issues/292 |
 | drug_response after 0.3.4: DPYD | the seed has its table and both medicines wait; the raw panel is not in `spec/`, so that 0.3.4's attestation stands (a clean copy of 0.3.4 is in `cleared_specs/`). The export writes an empty `pharm_variants.csv` while no DPYD row is released, and the compiler refuses it: the lead's to fix (656548745), else delete the file before the enrichment |
-| dog_traits 0.1.5 (137e3638a197), 79 places, on the test registry | the reviewer's word on the report on ten real dogs (656541292); the export and the sections passed (656519855); production copy ready in `cleared_specs/` |
-| dog_traits 0.1.6 (b92eeb721985), 84 places, on the test registry | just-dna-lite/lead's report on real dogs (no public dog carries any of the five new changes: they are marked untested), the reviewer; after 0.1.5; production copy ready in `cleared_specs/` |
+| dog_traits 0.1.6 (b92eeb721985), 84 places, on the test registry | just-dna-lite/lead's report on real dogs (no public dog carries any of the five new changes: they are marked untested), the reviewer; production copy ready in `cleared_specs/` |
 
 **Next, as of 30 Dec 02:20**
 
+- Dog traits 0.1.5 went to production on 30 Dec ~04:00 (reviewer 656556224), digest equal to the test registry's. The 0.1.6 README and export passed (656555982); only its page on real dogs is open.
 - Sleep 1.0.21 went to production on 30 Dec, with its report in its topic. The clone's kit pin is v0.8.31.
 
 - **A place with two different units has an empty unit in the compiled weights** (the compiler says so in a warning), and that is no fault for a reader: the page takes the unit from the study lines. Read on the
@@ -2315,6 +2315,7 @@ gut_liver_teeth 0.3.17, skin_looks 0.4.14, eyes_ears 0.3.14 and dog_traits 0.1.4
 - **gut_liver_teeth:** a semicolon before "Gullet cancer: about 12 %" in the README's heritability table, no full stop (656328681). Check it against `vocab.yaml` and on a drawn page.
 - **skin_looks:** "Higher acne odds" for "More acne" (656308825), once the curator has changed the rows.
 - **cat_traits:** correct "0.1.3 was not released" in the README.
+- **drug_response, once the DPYD rows land (~05:40 CET, 30 Dec):** a heritability line in the README for `fluoropyrimidine_cpic`, "Fluorouracil and capecitabine: how well your body clears them", with no figure and the reason (656555647).
 - **dog_traits:** the rest of the 87 candidates, as the curator writes them.
 - **cancer_risk (after 0.1.1, in production):** the 40 prostate rows are marked `males_only` (D51, cf18264f4). No release of its own (656379620). At the build, check that all 40 rows carry
   it in the exported table and that the family page shows red for men only. This module is not `cancer`, whose 2.1.5 waits for Anton and has no part in this.
