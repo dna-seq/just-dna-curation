@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 30 December · Sleep 1.0.21 cleared
+
+[Cleared for production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656515007). The family page matches Polygon at 2,545 headlines. Ten unmatched calls say no result. Three sites without results are listed separately. Verified the three corrected insomnia bars. All 382 rows expanded at both 390 and 1366 px, with no overflow or broken internal targets. Outbound clicks intercepted, external availability unknown. Check the production digest after publication.
+
 ## 30 December · Dog traits wording cleared for the test build
 
 [Checked the three edits](https://github.com/dna-seq/just-dna-curation/commit/7e39b27c340a35771edc8b9414f9e7d7bd593bc1) and the [README lines](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656511114). FNIP2 allows persistent tremor, TECPR2 limits the comparison to tested dogs and SLC3A1 describes the observed carriers. [Told the module seat](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656511484). Next check the export and the real dog page, including BT012 and PE002 if available.
