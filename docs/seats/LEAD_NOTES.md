@@ -107,7 +107,20 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   Order amended on the scout's word (655653052): atrial fibrillation in `heart_vessels` and type 2 diabetes in
   `metabolism_kidneys` first, as patch versions of published modules; then cancer and immune. The scout's chart now
   shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
-## State at 22:50 CET, 30 Dec — start here
+## State at 23:30 CET, 30 Dec — start here
+
+- **Both planned checks are built:** `curate check claims` (a row against its quote, frequencies, seed and text) and the
+  X-chromosome rule inside `curate check rows`. The first list is ten lines, sent to the curator; two are failures (the PCSK9
+  headlines rs28362286 and rs67608943). Once the curator has settled them, ask whether the warnings should fail too.
+- **Whole suite:** array 7064187 (24 tasks), pending on the core cap. Output in the runs folder,
+  `curation-suite-7c4cf8a2b`, one `out_N.txt` each, last line `exit 0` when it passed. It replaces 7062200, cancelled unrun.
+- **Lesson:** the first draft of `check claims` printed ten failures in Big Five; all ten were the check's own misreading.
+  Open the rows a new check flags before telling anyone.
+- **Next:** supplement routes of other publishers wait for a paper a curator names. The colour build is the module seat's, 1 January, 09:00 CET.
+- **Waiting on Anton:** desk questions 292 (Medicines) and 284 (a paper to download).
+- Kit v0.8.41 is announced; the pin move is ours when the watchdog gives its batch line.
+
+## State at 22:50 CET, 30 Dec (older)
 
 - **Build next, both decided and unattended:** the check of a row against its quote, the shipped frequencies, the seed and its own
   text; then the X-chromosome sentence for men. The roadmap items say what was tried and which released versions must fail.
