@@ -112,6 +112,9 @@ blocks of the night of 27 Dec; what they held and is still open is here.
 - **After the reset, 30 Dec about 08:00 CET:** the rule-gap report on the browser step is sent (656596586). The shared
   clone's 43 unpushed commits of the model-reviewer's notes are on main by a merge (32314cb97). **To measure:** the scout says
   `curate fetch --supplement` ran past 110 seconds for two papers that PMC also holds (656595850); the publisher step alone took 12.
+  **Measured 30 Dec, 08:40 CET:** a second run of the supplement step took 31 seconds for Li 2023 (PMID 37945807) and 8 for
+  Jiang 2021 (PMID 34737426), so the scout's 110 seconds did not repeat; each request waits up to 60 seconds, and two slow
+  answers would give that. Not reproduced is not explained. The colour model's legal reading is desk question 304.
   Suite job 7062200 still pending; our own account is at its core cap.
 
 - **Since 04:00:** the export writes no `pharm_variants.csv` while every medicine of it waits (8b9378883). The six
