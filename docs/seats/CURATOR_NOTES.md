@@ -1679,3 +1679,6 @@ separately, not by my own arithmetic agreeing with itself.
   `dog/readme/d10.txt`). The model-reviewer rewrote DPYD's wording once (656594407) and has the new texts for a recheck (656595792).
   ABCB4 waits for a later study the curator recalls and has not found. The fetch of 70 more dog papers ran slowly; its log is `d10_fetch.log`
   in the session scratchpad, and what arrived whole is in the cache.
+- 2026-12-30, about 09:30 CET: the tenth dog batch is on main (8ff23994b) and announced (656614057); the module seat owes five README lines. ABCB4's
+  later study is found and disagrees with the first; no row (PROGRESS says why). 47 more dog papers sit whole in the cache for the eleventh batch:
+  the scratchpad's `d10_fetch.log` lists them, or run `curate fetch` on the scout's table again, which answers from the cache.

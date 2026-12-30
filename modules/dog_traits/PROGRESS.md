@@ -39,7 +39,9 @@ The curator's order of work for this module, and why that order.
   - **SERPINH1**: the paper's abstract prints c.977C>T and its Results c.977T>C. The Results are right. It changes no result.
   - **ADAMTS2's deletion**: eleven dogs with two copies were found and six are described; the paper does not say how the other five fared.
   - **A real dog carries two copies:** JT007 of the public file ERZ483497 at ACADVL, by its name a German Hunting Terrier. DH126 has one copy at SERPINH1 and AU178 one at ADAMTS2's Catahoula change.
-  - **ABCB4 (gallbladder, Shetland Sheepdogs) waits, no row.** Its paper was read whole (pmid-20598156: every carrier had one copy, 14 of 15 sick), but the curator recalls a later study that did not find the link, and it is not yet found or read. No row before it is.
+  - **ABCB4 (gallbladder, Shetland Sheepdogs) has no row, and the two papers disagree.** The first (pmid-20598156, read whole) found one copy in 14 of 15 sick Shetland Sheepdogs and in one of 21 healthy ones. The second
+    (pmid-24760133, abstract only) found it in 4 of 8 sick and 9 of 12 healthy Shetland Sheepdogs, and in 23 of 37 healthy dogs of other breeds, and no link. None of the 219 public dogs has a change at the scout's place, 14:13584928,
+    which does not fit a change that six healthy dogs in ten carry: the two papers may not have read the same thing. No row until that is understood.
 
 - **Five more rows, 2026-12-30, the ninth batch**, which makes 84 rows. Tier F: GUSB, HCRTR2 (Labrador). Tier S: CLN8. Tier A: TPO, RHO. Each has one dog with two copies in the survey. What to know about them:
   - **Four of the five rest on abstracts** (GUSB, TPO and HCRTR2 wholly, CLN8 for its first paper): the publishers' pages refused the headless browser. RHO was read whole on PubMed Central.
