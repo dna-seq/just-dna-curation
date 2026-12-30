@@ -1,5 +1,7 @@
 ## 2026-12-30
 
+- **dog_traits 0.1.7 is on the test registry:** eight more places, 92 in all, five new sections. 24 new variant lines and 10 study lines; no earlier line changed, and each of the 276 texts
+  equals its row. The alleles check ended unknown over the two old coat places alone, as before. Not yet read on real dogs.
 - **dog_traits 0.1.6 is in production** (just-dna-seq), 84 places, cleared by the model-reviewer, with the digest of the test registry. No public dog carries any of the five new changes, so their
   positive results were seen on two invented dogs only.
 - **Dog traits: eight more places, 92 in all, with five new sections** (curated, not yet built). New sections: bones and teeth that break easily (SERPINH1, Dachshunds), sudden death of young dogs from the heart (ABCC9, Manchester and English Toy Terriers), collapse and muscle pain after long exercise (ACADVL, German Hunting Terriers),
