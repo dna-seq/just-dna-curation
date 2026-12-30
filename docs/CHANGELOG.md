@@ -1,5 +1,7 @@
 ## 2026-12-30
 
+- **dog_traits 0.1.9 is in production** (just-dna-seq), 113 places, cleared by the model-reviewer on its report on nineteen public dogs, with the digest of the test registry. Two of the three
+  new real dogs are carriers; the third has two copies at one place covered by too few reads, so the first page shows no result there.
 - **dog_traits 0.1.9 is on the test registry**: 113 places, twelve more than 0.1.8 (the curator's twelfth and thirteenth batches), in seven new sections and two that were
   there before. No earlier line of the export changed. It waits for its report on real dogs and the review.
 - **dog_traits 0.1.8 is in production** (just-dna-seq), 101 places, cleared by the model-reviewer on its report on sixteen public dogs, with the digest of the test registry. Four of the
