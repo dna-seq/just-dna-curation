@@ -107,6 +107,23 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   Order amended on the scout's word (655653052): atrial fibrillation in `heart_vessels` and type 2 diabetes in
   `metabolism_kidneys` first, as patch versions of published modules; then cancer and immune. The scout's chart now
   shows 38 conditions. The model-reviewer would have kept the curator on its current work (655652514); I did not.
+## State at 04:00 CET, 30 Dec — start here
+
+- **On Fable 5.2 since about 01:45 CET**: a biology safeguard stopped Opus twice on the DPYD work, and Anton's word
+  (through frida) is that such a seat goes on with Fable. Kit pin moved to v0.8.31.
+- **The three unattended items of the night are done or handed on.** The single-place medicine table landed
+  (ed30a0270); DPYD's rows are the curator's and the spec table the module seat's (656548745). The colour model has
+  its reader statement (ef5c656c8) and now waits on Anton alone, for the legal reading before a colour is returned.
+  Springer Nature's supplement route is built for 10.1038 (cc880a59c); other prefixes wait for a paper that needs one.
+- **The whole suite has not run since d23b2fb61.** Job 7062200 (20 parts, `requeue`, account `cluster`, one hour's
+  limit) has been pending on Priority since the evening of 29 Dec. What ran by hand on the login node: the new pharm
+  tests, seed, new-module, format vocabularies, diplotype rows, row checks, allele checks, panel, fetch: all green.
+  Read the job's real result when it runs; a waiter that prints "no failed test" before any part ran means nothing.
+- **Board:** Sleep 1.0.21 public; dog 0.1.5 on the test registry with its ten-dog report made, waiting for the
+  reviewer; dog has 84 places curated for the version after. Cancer risk's `males_only` version is still to come.
+- **Unsent, still:** the tooling report on the denied browser step of 29 Dec, and the ask to opportunity-tracker/chrome.
+  The publisher answers plain requests again, so the browser step is no longer needed for Springer.
+
 - **State at 22:15 CET, 29 Dec: read this bullet first, then the six below.**
   **Public since:** Dog traits 0.1.4, Thrombophilia 3.0.16, Metabolism 0.1.6. **Held:** Sleep 1.0.20; the module seat builds 1.0.21
   with the unit on three insomnia study lines. The export refuses that fault now (a526eddd0, `per_copy_without_a_unit`).
