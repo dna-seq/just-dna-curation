@@ -409,3 +409,6 @@ mood_mind_habits:
   cat table no longer carries GM2A's count. Every other cat and dog line with a count was then held against the survey's own places (`surveycheck.py` in scout-tools/species): none other is off, but
   for TRPV4 and ETFDH in the cat table, already flagged as misprints of the survey.
 - 2026-12-30: sweep to 30 December, nothing queued; the next starts from 2026/12/29. Kit pin is v0.8.31. The table the app copies, `scout/leads/how-common-age-sex.tsv`, names the condition wherever a figure holds for part of a section only.
+- 2026-12-31, Anton (657073966) asked for the mistakes in papers and databases by type. Papers: `docs/PAPER_DISCREPANCIES.md` has a table by type now, and three entries on the cat survey (35709088) that
+  wait for the model-reviewer. **Edit that file by hand**: `discrep.py` is older than it and would delete entries 34 to 38. Databases: `scout/database-discrepancies.tsv`, one line per record, started with
+  44 OMIA dog records that are open questions, not proven mistakes; the human databases are the lead's or curator's to add. The sweep from 2026/12/29 found nothing yet; run the same dates again. Kit pin is v0.8.40.
