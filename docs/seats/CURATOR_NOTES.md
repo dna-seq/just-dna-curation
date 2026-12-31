@@ -1763,3 +1763,5 @@ Written 2026-12-30, about 17:15 CET, at frida's word for Anton: Fable is nearly 
   Eight warnings: the cited quote is a table's title (gut_liver_teeth rs12444195, rs6967145, rs7156439); the quoted line stops before the figure (brain_ageing rs28648524; thrombophilia rs112106699, rs11224340);
   the record gives 0.0371 where the row has 1.037 (thrombophilia rs28519971); the quote names only A and the row counts G (cholesterol rs67608943). `--csv FILE` writes the list again.
   Also new: `check rows` wants, at an X-chromosome place, the sentence for people with one X beside "two copies"; every module passes, six mood_mind_habits rows are unverified.
+- 2026-12-31, 00:15 CET: the lead corrects one count in the claims check message (657006339): the first SEVEN warnings are about a figure, not six. For thrombophilia rs28519971 the record gives a logarithm,
+  0.0371, which is 1.038 as odds, so the row's 1.037 looks cut and not rounded. Dog traits 0.1.9, all 113 places, is in production (the lead read the production registry). Kit v0.8.42 is held for the batch due 20:13 CET today.
