@@ -1,0 +1,63 @@
+# Counts that other teams of ours reported, for scripts/mistakes_pdf.py. Each is that team's own count, not checked here.
+sections:
+  - title: Datasets of the ENCODE project
+    reported_by: just-pipelines
+    reported: 2026-12-31
+    source: https://github.com/dna-seq/just-pipelines/blob/main/docs/VALIDATION.md#mistakes-found-in-encodes-data-counted
+    finding: Of 880 experiments run again from their raw reads, 27 have a confirmed mistake and 26 more a suspected one.
+    source_says: every experiment is named there
+    columns: [What is wrong, Confirmed, Suspected, Repaired by the new run]
+    rows:
+      - [Reads of another tissue in one of the files, 1, 0, "yes"]
+      - [Most reads lost in ENCODE's processing, 3, 0, "yes"]
+      - [Sample barcode left on the reads, 5, 0, "yes"]
+      - [Sample is another tissue or cell than its name, 5, 5, "no"]
+      - [Sex of the reads does not fit the donor, 13, 6, "no"]
+      - [A second tissue mixed into the sample, 0, 15, "no"]
+    notes:
+      - Confirmed means here that ENCODE's own files or a second assay show it too. ENCODE has not been told yet.
+      - All 880 were run from the raw reads anyway, and the mistakes were found on the way. None was run again because of a mistake.
+      - These are lowest numbers, because not every check fits every kind of data. Several experiments share a sample.
+  - title: Published polygenic scores (PGS Catalog)
+    reported_by: just-prs
+    reported: 2026-12-31
+    finding: 14 published scores have a confirmed mistake and 49 more a suspected one. The team read 4,080 scores from 455 publications.
+    source: https://github.com/dna-seq/just-prs/tree/main/curation/publications
+    source_says: the reading of each publication is there
+    columns: [What is wrong in the score's file, Confirmed, Suspected]
+    rows:
+      - [Practically the same weight on every variant, 12, 0]
+      - [The same letter given as both versions of every variant, 1, 0]
+      - [Twelve variants written on the opposite DNA strand, 1, 0]
+      - [Weights that look reversed on the whole score, 0, 37]
+      - [Weights that look reversed on some variants, 0, 9]
+      - [Weights that are nearly all empty, 0, 2]
+      - ["One weight left blank, seen by one reader", 0, 1]
+    notes:
+      - The confirmed ones were read twice in the source file. The PGS Catalog has not been told, as far as the files show.
+      - This is no rate. Only 632 of the 4,080 scores were tested for reversed weights, and nobody searched every file for the other mistakes.
+      - The twelve scores with one weight are PGS003771, PGS003776, PGS003781, PGS003788, PGS003793, PGS003798, PGS003805, PGS003810, PGS003815, PGS003822, PGS003827 and PGS003832, all from one publication. The other two are PGS005228 (same letter twice) and PGS003429 (opposite strand).
+      - The mistake may lie in the authors' file or in the catalogue's copy of it. That was not settled.
+  - title: Published papers reviewed by our manuscript tool
+    reported_by: manuscript-skills
+    reported: 2026-12-31
+    finding: Of four published papers, one had serious factual mistakes, two had smaller ones that nobody has confirmed, and one had none. That is 4 confirmed mistakes and 4 suspected.
+    source: https://github.com/dna-seq/manuscript-skills/tree/main/docs/paper/benchmark
+    source_says: the records of each review are there
+    columns: [What the paper prints and what shows that it is wrong, Confirmed, Suspected]
+    rows:
+      - ["Language test: F tests with 1728 error degrees of freedom, because 600 children were each counted three times", 1, 0]
+      - ["Language test: r = 0.88 with p = 0.15 and r = 0.48 with p = 0.17, while 129 children put both far below 0.001", 1, 0]
+      - ["Language test: the retest sample is 122 in the abstract and 129 in the results", 1, 0]
+      - ["Language test: the social gap is said to close at 7 years, while its own test gives p = 0.066", 1, 0]
+      - ["Language test: a retest difference of -1.7 is called non-significant, while its own limits give p of about 0.0002", 0, 1]
+      - ["CARS1 case report, not confirmed: a buffer with 25 mol/L KCl, about 1.9 kg of salt a litre, and cysteine with four carbon-13 atoms where it has three carbons", 0, 1]
+      - ["CARS1 case report, not confirmed: all 37 genes of the family are linked to recessive disease, while we read 34 in the review it cites", 0, 1]
+      - ["Bladder cancer index, not confirmed: 268 samples chosen at a ratio of 3:2, which would give about 242 of the 403 samples we infer", 0, 1]
+    notes:
+      - This is no error rate. All four papers were picked to test the tool because they had been retracted.
+      - Confirmed means here that the paper's retraction notice (DOI 10.1111/1460-6984.70366) says it too.
+      - The papers are the language test TECS-E (DOI 10.1111/1460-6984.70079), the CARS1 case report (DOI 10.1002/mgg3.70078), the bladder cancer index (DOI 10.1038/s41698-024-00510-3) and a Norwegian treatment study without a mistake found (DOI 10.1111/apa.17530).
+      - The last three were retracted over consent or ethics approval, and not over the mistakes listed here.
+      - Six preprints were reviewed too, and nobody counted factual mistakes in them.
+waiting: []
