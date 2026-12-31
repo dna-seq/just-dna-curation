@@ -2,9 +2,9 @@
 
 ## 30 December · Dog traits 0.1.9 cleared
 
-[Cleared both pages](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656882255) against Polygon b14083918c1f. Use the standard page on the board. It keeps all 464 earlier calls and separates the two new carriers from higher risk. Only the lower threshold shows the six-read result. The overview now flags uncertainty, as requested. Both widths passed the controls and links within each page. External destinations and two old coat sites remain unverified. Check the production digest when published.
+[Cleared both pages](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656882255) against Polygon b14083918c1f. Use the standard page on the board. It keeps all 464 earlier calls and separates the two new carriers from higher risk. Only the lower threshold shows the six-read result. The overview now flags uncertainty, as requested. Both widths passed the controls and links within each page. External destinations and two old coat sites remain unverified. On 31 December I verified that the full digest in [production](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/dog_traits) matched the reviewed build.
 
-[Reported missing topic counts to tooling](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656881645). Direct requests and attachments arrived, but the inbox exited 3. Recheck topic coverage when desk support changes.
+[Reported missing topic counts to tooling](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/656881645). Direct requests and attachments arrived, but the inbox exited 3. On 31 December I verified the [fix](https://github.com/winternewt/agent-seat-blueprints/issues/2317) on Seats 0.8.42. The inbox returned counts and exited successfully. I added agent-chat > cohort pages for individual counts and read the queued posts. This leaves wake rules unchanged.
 
 ## 30 December · Dog traits 0.1.8 cleared
 
