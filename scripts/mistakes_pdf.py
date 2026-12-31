@@ -1,6 +1,6 @@
 """The mistakes found in published papers and databases as one PDF, grouped by type.
 
-Everything is read from docs/PAPER_DISCREPANCIES.md, scout/database-discrepancies.tsv, the corpus notes and the modules'
+Everything is read from docs/PAPER_DISCREPANCIES.md, scout/database-discrepancies.tsv, scout/mistakes_reported.yaml (other teams' counts), the corpus notes and the modules'
 validation.csv; no count is typed here. It refuses when the list's own table by type does not cover its entries.
 
     uv run --no-project --with playwright --with pyyaml --with markdown-it-py python scripts/mistakes_pdf.py OUT.pdf
@@ -97,7 +97,7 @@ def page() -> str:
     o = [f"<h1>Mistakes found in published papers and databases</h1><p class=by>just-dna-curation, {date.today():%d %B %Y}</p>"]
     o.append(f"<p><b>We found {len(checked)} confirmed mistakes in {len(papers)} published papers, and {len(suspected)} more are "
              f"suspected.</b> {sum(result(standing[n]) for n in checked)} of the confirmed ones change a result, such as which "
-             "version of a gene raises a risk. For databases we have open questions and no confirmed mistake yet.</p>")
+             "version of a gene raises a risk. For databases we have open questions and no confirmed mistake yet. The counts of our other teams follow after them.</p>")
     o.append("<h2>Papers, by type of mistake</h2>")
     rows = [[k, len(checked & set(ns)), len(suspected & set(ns)), sum(result(standing[n]) for n in ns if n in checked)]
             for k, ns in kinds.items()]
@@ -119,6 +119,16 @@ def page() -> str:
         ["GWAS Catalog, results of genome scans", gwas, f"The probability is more than ten times away from ours, out of {compared} entries "
          "compared. None points in the opposite direction. Another analysis in the same paper could explain it."],
         *([html.escape(r["database"]), 1, said(f"{r['record']}: {r['kind']}")] for r in records if r["database"] != "OMIA")]))
+    told = yaml.safe_load((REPO / "scout/mistakes_reported.yaml").read_text())
+    for t in told["sections"]:
+        sums = [sum(r[i] for r in t["rows"]) for i in (1, 2)]
+        o.append(f"<h2>{html.escape(t['title'])}</h2><p><b>Of {t['looked_at']} {html.escape(t['of'])}, {sums[0]} have a confirmed mistake "
+                 f"and {sums[1]} more a suspected one.</b> Counted by {t['reported_by']}, {t['reported']:%d %B %Y}; "
+                 f"<a href='{html.escape(t['source'])}'>every experiment is named there</a>.</p>")
+        o.append(table(t["columns"], [*t["rows"], ["All", *sums, ""]], True))
+        o.append("<ul>" + "".join(f"<li>{html.escape(n)}</li>" for n in t["notes"]) + "</ul>")
+    if told["waiting"]:
+        o.append("<h2>Still missing from this document</h2><ul>" + "".join(f"<li>{html.escape(w)}: asked, no answer yet</li>" for w in told["waiting"]) + "</ul>")
     for i, (kind, ns) in enumerate(kinds.items()):
         o.append(f"<h2{' class=new' if not i else ''}>{kind}</h2>")
         for n in sorted(ns, key=lambda n: (n not in checked, not result(standing[n]), n)):

@@ -1,0 +1,23 @@
+# Counts that other teams of ours reported, for scripts/mistakes_pdf.py. Each is that team's own count, not checked here.
+sections:
+  - title: Datasets of the ENCODE project
+    reported_by: just-pipelines
+    reported: 2026-12-31
+    source: https://github.com/dna-seq/just-pipelines/blob/main/docs/VALIDATION.md#mistakes-found-in-encodes-data-counted
+    looked_at: 880
+    of: experiments run again from their raw reads
+    columns: [What is wrong, Confirmed, Suspected, Repaired by the new run]
+    rows:
+      - [Reads of another tissue in one of the files, 1, 0, "yes"]
+      - [Most reads lost in ENCODE's processing, 3, 0, "yes"]
+      - [Sample barcode left on the reads, 5, 0, "yes"]
+      - [Sample is another tissue or cell than its name, 5, 5, "no"]
+      - [Sex of the reads does not fit the donor, 13, 6, "no"]
+      - [A second tissue mixed into the sample, 0, 15, "no"]
+    notes:
+      - Confirmed means here that ENCODE's own files or a second assay show it too. ENCODE has not been told yet.
+      - All 880 were run from the raw reads anyway, and the mistakes were found on the way. None was run again because of a mistake.
+      - These are lowest numbers, because not every check fits every kind of data. Several experiments share a sample.
+waiting:
+  - Polygenic scores (just-prs)
+  - Published papers reviewed by our manuscript tool (manuscript-skills)
