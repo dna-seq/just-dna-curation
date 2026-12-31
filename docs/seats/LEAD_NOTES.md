@@ -112,8 +112,10 @@ blocks of the night of 27 Dec; what they held and is still open is here.
 - **Both planned checks are built:** `curate check claims` (a row against its quote, frequencies, seed and text) and the
   X-chromosome rule inside `curate check rows`. The first list is ten lines, sent to the curator; two are failures (the PCSK9
   headlines rs28362286 and rs67608943). Once the curator has settled them, ask whether the warnings should fail too.
-- **Whole suite:** array 7064187 (24 tasks), pending on the core cap. Output in the runs folder,
-  `curation-suite-7c4cf8a2b`, one `out_N.txt` each, last line `exit 0` when it passed. It replaces 7062200, cancelled unrun.
+- **Whole suite, read 31 Dec:** 736 tests in 24 parts; all passed but two, which had failed since the DPYD rows landed (as 25 others
+  had) and are fixed. Tests that copy a module's real rows break when it gains a new kind of row. The recipe that ran within hours:
+  one core a task, 45 minutes, the node ids split round-robin; `job.sbatch` in the runs folder, `curation-suite-7c4cf8a2b`.
+- **The ten lines** wait with the curator for Friday, 1 January, 09:00 CET (87a98403c).
 - **Lesson:** the first draft of `check claims` printed ten failures in Big Five; all ten were the check's own misreading.
   Open the rows a new check flags before telling anyone.
 - **Next:** supplement routes of other publishers wait for a paper a curator names. The colour build is the module seat's, 1 January, 09:00 CET.

@@ -22,7 +22,8 @@ PANEL = REPO / "modules" / MODULE / "panels" / "cyp2c19"
 @pytest.fixture()
 def tree(tmp_path: Path) -> Path:
     m = tmp_path / "modules" / MODULE
-    shutil.copytree(REPO / "modules" / MODULE / "rows", m / "rows")
+    # rows read at one place name their rsid themselves, and are looked up by it: these tests are of the pairs
+    shutil.copytree(REPO / "modules" / MODULE / "rows", m / "rows", ignore=shutil.ignore_patterns("*_rs[0-9]*_*.yaml"))
     shutil.copy(REPO / "modules" / MODULE / "vocab.yaml", m / "vocab.yaml")
     (m / "seed").mkdir()
     for t in ("diplotypes.csv", "haplotypes.csv"):
