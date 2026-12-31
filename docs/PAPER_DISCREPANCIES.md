@@ -10,10 +10,10 @@ the just-dna-seq paper (Anton, 2026-12-27; D47).
 |---|---|
 | Papers | 25 |
 | Entries | 38 |
-| Checked a second time against the paper | 21 |
-| Candidates, waiting for that second check or for the authors' explanation | 14 |
+| Checked a second time against the paper | 24 |
+| Candidates, waiting for that second check or for the authors' explanation | 11 |
 | Withdrawn, no mistake shown | 3 |
-| Change a result: checked, and candidates | 6, and 12 |
+| Change a result: checked, and candidates | 9, and 9 |
 | Sent | 0 |
 | Confirmed by the authors | 0 |
 
@@ -21,13 +21,16 @@ the just-dna-seq paper (Anton, 2026-12-27; D47).
 
 | What is wrong in the paper | Checked | Candidate | Entries |
 |---|---|---|---|
-| Place or name of a variant or gene | 7 | 4 | 4, 5, 11, 14, 16, 18, 24, 34, 36, 37, 38 |
+| Place or name of a variant or gene | 10 | 1 | 4, 5, 11, 14, 16, 18, 24, 34, 36, 37, 38 |
 | Counts of people or of findings do not add up | 6 | 0 | 8, 9, 10, 23, 27, 35 |
 | Effect, its interval and its probability do not fit together | 3 | 3 | 3, 15, 21, 22, 26, 33 |
 | A column or legend is labelled wrongly | 3 | 0 | 6, 7, 20 |
 | Which DNA letter or gene version raises the risk | 2 | 6 | 1, 2, 12, 13, 17, 28, 29, 30 |
 | Frequency far from the reference data | 0 | 1 | 31 |
-| **All** | **21** | **14** | |
+| **All** | **24** | **11** | |
+
+**Out of how many.** Of the 416 papers our notes say were read in full (96 of them with the supplement), 16 have a checked entry, about 4 in 100. One more paper with a checked entry (Jones 2017) has no note of ours.
+We read these papers to build modules and did not check every table for mistakes, so the true share may be higher. The 253 papers read as an abstract only are not counted.
 
 **How to read an entry.** "Checked" means that a second reader confirmed that the paper prints the contradiction. It does not mean
 that the authors agree, nor that our suggested value is right. Only entries that are "checked" may be counted in a paper. A state is
@@ -69,6 +72,9 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 | 27 | [Stanaway 2025](https://pubmed.ncbi.nlm.nih.gov/39934103/) | The ancestry shares do not match the counts | minor | checked |
 | 34 | [Casal 2017](https://doi.org/10.1371/journal.pone.0170708) | The abstract and the main text place one dog skin deletion 100 letters apart | changes a result | checked |
 | 35 | [Becker 2017](https://pubmed.ncbi.nlm.nih.gov/28841859/) | The totals for sick Leonbergers are two higher than the groups | minor | checked |
+| 36 | [Anderson 2022](https://pubmed.ncbi.nlm.nih.gov/35709088/) | The cat survey exchanges the places of two ARSB variants | changes a result | checked |
+| 37 | [Anderson 2022](https://pubmed.ncbi.nlm.nih.gov/35709088/) | The cat survey places the folded-ear variant 31 letters off | changes a result | checked |
+| 38 | [Anderson 2022](https://pubmed.ncbi.nlm.nih.gov/35709088/) | The cat survey places an ETFDH variant 342 letters off | changes a result | checked |
 | 12 | [Epilepsy consortium (ILAE) 2023](https://pubmed.ncbi.nlm.nih.gov/37653029/) | A supplement calls the opposite version the risk version at three places | would change a result | candidate |
 | 13 | [Piryaei 2015](https://pubmed.ncbi.nlm.nih.gov/26629484/) | The two versions of rs6725887 are swapped | would change a result | candidate |
 | 14 | [Donner 2023](https://pubmed.ncbi.nlm.nih.gov/36848397/) | A dog blindness test may be placed one letter off | would change a result | candidate |
@@ -80,9 +86,6 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 | 30 | [Hill 2020](https://pubmed.ncbi.nlm.nih.gov/30867560/) | The two letter columns may be exchanged | would change a result | candidate |
 | 31 | [Epilepsy consortium (ILAE) 2023](https://pubmed.ncbi.nlm.nih.gov/37653029/) | The printed frequency of one epilepsy variant is far from reference data | would change a result | candidate |
 | 33 | [Tcheandjieu 2022](https://pubmed.ncbi.nlm.nih.gov/35915156/) | The odds ratio and the logarithm do not match at three variants | would change a result | candidate |
-| 36 | [Anderson 2022](https://pubmed.ncbi.nlm.nih.gov/35709088/) | The cat survey exchanges the places of two ARSB variants | would change a result | candidate |
-| 37 | [Anderson 2022](https://pubmed.ncbi.nlm.nih.gov/35709088/) | The cat survey places the folded-ear variant 31 letters off | would change a result | candidate |
-| 38 | [Anderson 2022](https://pubmed.ncbi.nlm.nih.gov/35709088/) | The cat survey places an ETFDH variant 342 letters off | would change a result | candidate |
 | 19 | [Riesmeijer 2024](https://pubmed.ncbi.nlm.nih.gov/38172110/) | Two variants carry a letter from the opposite strand | minor | withdrawn |
 | 25 | [Patel 2022](https://pubmed.ncbi.nlm.nih.gov/36043126/) | The number of patients may be counted two ways | minor | withdrawn |
 | 32 | [Aragam 2022](https://pubmed.ncbi.nlm.nih.gov/36474045/) | Reference panels disagree on how common one heart disease variant is | minor | withdrawn |
@@ -369,6 +372,42 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Second check:** found by the model-reviewer, repeated by the curator with the text's own count, 2026-12-29
 - **State:** checked
 
+### 36. The cat survey exchanges the places of two ARSB variants
+
+- **Paper:** Anderson 2022, PLOS Genetics, PMID 35709088, DOI 10.1371/journal.pgen.1009804
+- **Where:** S2 Table, the two ARSB lines, against the main text
+- **Printed:** Mucopolysaccharidosis type VI at A1:145138738, G to A, and its "Modifier" at A1:145138869, T to C
+- **Probably should say:** The disease at A1:145138869 and the modifier at A1:145138738
+- **How we know:** On Felis_catus_9.0, A1:145138738 is the letter of D520N and A1:145138869 that of L476P. The main text calls L476P the disease and D520N the "MPS VI Modifier". Its counts follow the text: the common one, 2.5 %, is the modifier.
+- **Our results it touches:** the two ARSB lines of the scout's cat table, which carry no count because of this
+- **Class:** changes a result
+- **Second check:** the model-reviewer, 2026-12-31: confirms the misprint on Felis_catus_9.0; which place the laboratory tested stays unknown
+- **State:** checked
+
+### 37. The cat survey places the folded-ear variant 31 letters off
+
+- **Paper:** Anderson 2022, PLOS Genetics, PMID 35709088, DOI 10.1371/journal.pgen.1009804
+- **Where:** S2 Table, the TRPV4 line (Earfold and Osteochondrodysplasia)
+- **Printed:** D3:18884250, G to T
+- **Probably should say:** D3:18884219
+- **How we know:** On Felis_catus_9.0 the change V342F (c.1024G>T) is at D3:18884219. The printed place is letter 993 of the gene, in another codon.
+- **Our results it touches:** the TRPV4 line of the scout's cat table, written at the place we computed
+- **Class:** changes a result
+- **Second check:** the model-reviewer, 2026-12-31: confirms the misprint on Felis_catus_9.0; which place the laboratory tested stays unknown
+- **State:** checked
+
+### 38. The cat survey places an ETFDH variant 342 letters off
+
+- **Paper:** Anderson 2022, PLOS Genetics, PMID 35709088, DOI 10.1371/journal.pgen.1009804
+- **Where:** S2 Table, the ETFDH line (Glutaric Aciduria Type II)
+- **Printed:** B1:71374289, T to G
+- **Probably should say:** B1:71374631
+- **How we know:** On Felis_catus_9.0 the change F231C (c.692T>G) is at B1:71374631. The printed place is outside that codon. The survey found no cat with the variant, and we cannot tell which place it tested.
+- **Our results it touches:** the ETFDH line of the scout's cat table
+- **Class:** changes a result
+- **Second check:** the model-reviewer, 2026-12-31: confirms the misprint on Felis_catus_9.0; which place the laboratory tested stays unknown
+- **State:** checked
+
 ## Candidates
 
 ### 12. A supplement calls the opposite version the risk version at three places
@@ -501,42 +540,6 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Our results it touches:** rs7177107 in Coronary, carried from the older version of the module
 - **Class:** would change a result
 - **Second check:** the model-reviewer, 2026-12-27, confirms what is printed; the explanation is open
-- **State:** candidate
-
-### 36. The cat survey exchanges the places of two ARSB variants
-
-- **Paper:** Anderson 2022, PLOS Genetics, PMID 35709088, DOI 10.1371/journal.pgen.1009804
-- **Where:** S2 Table, the two ARSB lines, against the main text
-- **Printed:** Mucopolysaccharidosis type VI at A1:145138738, G to A, and its "Modifier" at A1:145138869, T to C
-- **Probably should say:** The disease at A1:145138869 and the modifier at A1:145138738
-- **How we know:** On Felis_catus_9.0, A1:145138738 is the letter of D520N and A1:145138869 that of L476P. The main text calls L476P the disease and D520N the "MPS VI Modifier". Its counts follow the text: the common one, 2.5 %, is the modifier.
-- **Our results it touches:** the two ARSB lines of the scout's cat table, which carry no count because of this
-- **Class:** would change a result
-- **Second check:** not yet
-- **State:** candidate
-
-### 37. The cat survey places the folded-ear variant 31 letters off
-
-- **Paper:** Anderson 2022, PLOS Genetics, PMID 35709088, DOI 10.1371/journal.pgen.1009804
-- **Where:** S2 Table, the TRPV4 line (Earfold and Osteochondrodysplasia)
-- **Printed:** D3:18884250, G to T
-- **Probably should say:** D3:18884219
-- **How we know:** On Felis_catus_9.0 the change V342F (c.1024G>T) is at D3:18884219. The printed place is letter 993 of the gene, in another codon.
-- **Our results it touches:** the TRPV4 line of the scout's cat table, written at the place we computed
-- **Class:** would change a result
-- **Second check:** not yet
-- **State:** candidate
-
-### 38. The cat survey places an ETFDH variant 342 letters off
-
-- **Paper:** Anderson 2022, PLOS Genetics, PMID 35709088, DOI 10.1371/journal.pgen.1009804
-- **Where:** S2 Table, the ETFDH line (Glutaric Aciduria Type II)
-- **Printed:** B1:71374289, T to G
-- **Probably should say:** B1:71374631
-- **How we know:** On Felis_catus_9.0 the change F231C (c.692T>G) is at B1:71374631. The printed place is outside that codon. The survey found no cat with the variant, and we cannot tell which place it tested.
-- **Our results it touches:** the ETFDH line of the scout's cat table
-- **Class:** would change a result
-- **Second check:** not yet
 - **State:** candidate
 
 ## Withdrawn: looked at, and no mistake shown
