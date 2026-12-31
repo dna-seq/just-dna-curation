@@ -347,7 +347,7 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 
 ### 34. The abstract and the main text place one dog skin deletion 100 letters apart
 
-- **Paper:** Casal 2017, PLOS ONE, DOI 10.1371/journal.pone.0170708
+- **Paper:** Casal 2017, PLOS ONE, PMID 28122049, DOI 10.1371/journal.pone.0170708
 - **Where:** the abstract and the main text, the deletion of one C in NIPAL4 that goes with scaly skin in American Bulldogs
 - **Printed:** the abstract gives 4:52737379 and the main text 4:52737279, both on CanFam3.1
 - **Probably should say:** 4:52737279 in both places

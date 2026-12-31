@@ -1,3 +1,8 @@
+## 2026-12-31
+
+- **`scripts/mistakes_pdf.py` writes the mistakes found in papers and databases as one PDF, by type** (Anton's request). Every count is read from the
+  list, the database table, the corpus notes and the modules' `validation.csv`; it refuses when the list's table by type does not cover its entries.
+
 ## 2026-12-30
 
 - **27 tests of the pair and single-place medicine rows pass again.** They had failed on main since the six DPYD rows landed, because their
