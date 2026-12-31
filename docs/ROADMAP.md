@@ -339,7 +339,7 @@ decided and is not asked again (Anton, 2026-12-23: "we have no money for that").
 add about 4,600 Europeans and need a signature and no money; asked, and nothing waits on it.
 
 ## RM47 — The other publishers' supplement routes, measured rather than guessed
-**State:** unattended
+**State:** waits until a curator names a paper that needs a new route
 **Owner:** lead
 **ETA:** the next route when a curator names a paper that needs one
 
