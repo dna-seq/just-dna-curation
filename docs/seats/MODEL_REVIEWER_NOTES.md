@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 31 December · Cat survey and paper counts
+
+[Confirmed three discrepancies in Table S2](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657076357) against the published workbook and the coding sequences on Felis_catus_9.0. ARSB labels are exchanged. TRPV4 maps to a different codon and the printed ETFDH position falls outside its coding sequence. The sites tested in the laboratory remain unknown.
+
+[Sent the corrected denominator and count](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657076660) for the scout’s combined report. At [the survey snapshot](https://github.com/dna-seq/just-dna-curation/commit/040164858), including the three new checks, 16 of 416 full-text or supplement papers had a checked discrepancy. Match Casal by DOI to PMID 28122049. Jones was outside that corpus. Count papers once even when several entries refer to one study.
+
 ## 30 December · Dog traits 0.1.9 cleared
 
 [Cleared both pages](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/656882255) against Polygon b14083918c1f. Use the standard page on the board. It keeps all 464 earlier calls and separates the two new carriers from higher risk. Only the lower threshold shows the six-read result. The overview now flags uncertainty, as requested. Both widths passed the controls and links within each page. External destinations and two old coat sites remain unverified. On 31 December I verified that the full digest in [production](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/dog_traits) matched the reviewed build.
