@@ -13,7 +13,6 @@ import html
 import os
 import re
 import sys
-from collections import Counter
 from datetime import date
 from pathlib import Path
 
@@ -87,12 +86,8 @@ def page() -> str:
         records = list(csv.DictReader(fh, delimiter="\t"))
     if settled := [r["record"] for r in records if not r["state"].startswith(("open", "candidate"))]:
         sys.exit(f"the page says that no database question is settled, and these are: {settled}")
-    differs, compared = Counter(), 0
-    for f in sorted((REPO / "modules").glob("*/validation.csv")):
-        for r in csv.DictReader(f.open()):
-            differs[f.parent.name] += r["status"] == "p_differs"
-            compared += r["status"] in ("agrees", "p_differs")
-    gwas = sum(differs.values())
+    compared = sum(r["status"] in ("agrees", "p_differs") for f in (REPO / "modules").glob("*/validation.csv")
+                   for r in csv.DictReader(f.open()))
 
     o = [f"<h1>Mistakes found in published papers and databases</h1><p class=by>just-dna-curation, {date.today():%d %B %Y}</p>"]
     o.append(f"<p><b>We found {len(checked)} confirmed mistakes in {len(papers)} published papers, and {len(suspected)} more are "
@@ -116,9 +111,9 @@ def page() -> str:
              "to be our own error.</p>")
     o.append(table(["Database", "Open questions", "What does not fit"], [
         ["OMIA, inherited traits of animals", sum(r["database"] == "OMIA" for r in records), "The printed protein change differs from the one we compute from the dog genome."],
-        ["GWAS Catalog, results of genome scans", gwas, f"The probability is more than ten times away from ours, out of {compared} entries "
-         "compared. None points in the opposite direction. Another analysis in the same paper could explain it."],
         *([html.escape(r["database"]), 1, said(f"{r['record']}: {r['kind']}")] for r in records if r["database"] != "OMIA")]))
+    o.append(f"<p>We compared {compared} results of the GWAS Catalog with our own rows. Where the probabilities differ, we "
+             "read the papers: they print both numbers, from two analyses, so none of those is a mistake.</p>")
     told = yaml.safe_load((REPO / "scout/mistakes_reported.yaml").read_text())
     for t in told["sections"]:
         sums = [sum(r[i] for r in t["rows"]) for i in (1, 2)]

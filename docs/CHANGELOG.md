@@ -2,6 +2,8 @@
 
 - **`scripts/mistakes_pdf.py` writes the mistakes found in papers and databases as one PDF, by type** (Anton's request). Every count is read from the
   list, the database table, the corpus notes and the modules' `validation.csv`; it refuses when the list's table by type does not cover its entries.
+  The current copy is `docs/MISTAKES_FOUND.pdf`, one address to cite; build it again in the commit that changes a list. Other teams' counts stand in
+  `scout/mistakes_reported.yaml`.
 
 ## 2026-12-30
 
