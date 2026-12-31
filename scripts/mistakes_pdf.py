@@ -117,10 +117,11 @@ def page() -> str:
     told = yaml.safe_load((REPO / "scout/mistakes_reported.yaml").read_text())
     for t in told["sections"]:
         sums = [sum(r[i] for r in t["rows"]) for i in (1, 2)]
-        o.append(f"<h2>{html.escape(t['title'])}</h2><p><b>Of {t['looked_at']} {html.escape(t['of'])}, {sums[0]} have a confirmed mistake "
-                 f"and {sums[1]} more a suspected one.</b> Counted by {t['reported_by']}, {t['reported']:%d %B %Y}; "
-                 f"<a href='{html.escape(t['source'])}'>every experiment is named there</a>.</p>")
-        o.append(table(t["columns"], [*t["rows"], ["All", *sums, ""]], True))
+        if not all(re.search(rf"\b{n}\b", t["finding"]) for n in sums):
+            sys.exit(f"{t['title']}: its finding does not state the sums of its own table, {sums}")
+        o.append(f"<h2>{html.escape(t['title'])}</h2><p><b>{html.escape(t['finding'])}</b> Counted by {t['reported_by']}, "
+                 f"{t['reported']:%d %B %Y}; <a href='{html.escape(t['source'])}'>{html.escape(t['source_says'])}</a>.</p>")
+        o.append(table(t["columns"], [*t["rows"], ["All", *sums, *[""] * (len(t["columns"]) - 3)]], True))
         o.append("<ul>" + "".join(f"<li>{html.escape(n)}</li>" for n in t["notes"]) + "</ul>")
     if told["waiting"]:
         o.append("<h2>Still missing from this document</h2><ul>" + "".join(f"<li>{html.escape(w)}: asked, no answer yet</li>" for w in told["waiting"]) + "</ul>")

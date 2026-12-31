@@ -4,8 +4,8 @@ sections:
     reported_by: just-pipelines
     reported: 2026-12-31
     source: https://github.com/dna-seq/just-pipelines/blob/main/docs/VALIDATION.md#mistakes-found-in-encodes-data-counted
-    looked_at: 880
-    of: experiments run again from their raw reads
+    finding: Of 880 experiments run again from their raw reads, 27 have a confirmed mistake and 26 more a suspected one.
+    source_says: every experiment is named there
     columns: [What is wrong, Confirmed, Suspected, Repaired by the new run]
     rows:
       - [Reads of another tissue in one of the files, 1, 0, "yes"]
@@ -18,6 +18,25 @@ sections:
       - Confirmed means here that ENCODE's own files or a second assay show it too. ENCODE has not been told yet.
       - All 880 were run from the raw reads anyway, and the mistakes were found on the way. None was run again because of a mistake.
       - These are lowest numbers, because not every check fits every kind of data. Several experiments share a sample.
+  - title: Published polygenic scores (PGS Catalog)
+    reported_by: just-prs
+    reported: 2026-12-31
+    finding: 14 published scores have a confirmed mistake and 49 more a suspected one. The team read 4,080 scores from 455 publications.
+    source: https://github.com/dna-seq/just-prs/tree/main/curation/publications
+    source_says: the reading of each publication is there
+    columns: [What is wrong in the score's file, Confirmed, Suspected]
+    rows:
+      - [Practically the same weight on every variant, 12, 0]
+      - [The same letter given as both versions of every variant, 1, 0]
+      - [Twelve variants written on the opposite DNA strand, 1, 0]
+      - [Weights that look reversed on the whole score, 0, 37]
+      - [Weights that look reversed on some variants, 0, 9]
+      - [Weights that are nearly all empty, 0, 2]
+      - ["One weight left blank, seen by one reader", 0, 1]
+    notes:
+      - The confirmed ones were read twice in the source file. The PGS Catalog has not been told, as far as the files show.
+      - This is no rate. Only 632 of the 4,080 scores were tested for reversed weights, and nobody searched every file for the other mistakes.
+      - The twelve scores with one weight are PGS003771, PGS003776, PGS003781, PGS003788, PGS003793, PGS003798, PGS003805, PGS003810, PGS003815, PGS003822, PGS003827 and PGS003832, all from one publication. The other two are PGS005228 (same letter twice) and PGS003429 (opposite strand).
+      - The mistake may lie in the authors' file or in the catalogue's copy of it. That was not settled.
 waiting:
-  - Polygenic scores (just-prs)
   - Published papers reviewed by our manuscript tool (manuscript-skills)
