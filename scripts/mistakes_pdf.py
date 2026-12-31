@@ -85,8 +85,8 @@ def page() -> str:
     hit = pmids & full
     with (REPO / "scout/database-discrepancies.tsv").open() as fh:
         records = list(csv.DictReader(fh, delimiter="\t"))
-    if settled := [r["record"] for r in records if not r["state"].startswith("open")]:
-        sys.exit(f"the page says that every database question is open, and these are not: {settled}")
+    if settled := [r["record"] for r in records if not r["state"].startswith(("open", "candidate"))]:
+        sys.exit(f"the page says that no database question is settled, and these are: {settled}")
     differs, compared = Counter(), 0
     for f in sorted((REPO / "modules").glob("*/validation.csv")):
         for r in csv.DictReader(f.open()):
@@ -117,7 +117,8 @@ def page() -> str:
     o.append(table(["Database", "Open questions", "What does not fit"], [
         ["OMIA, inherited traits of animals", sum(r["database"] == "OMIA" for r in records), "The printed protein change differs from the one we compute from the dog genome."],
         ["GWAS Catalog, results of genome scans", gwas, f"The probability is more than ten times away from ours, out of {compared} entries "
-         "compared. None points in the opposite direction. Another analysis in the same paper could explain it."]]))
+         "compared. None points in the opposite direction. Another analysis in the same paper could explain it."],
+        *([html.escape(r["database"]), 1, said(f"{r['record']}: {r['kind']}")] for r in records if r["database"] != "OMIA")]))
     for i, (kind, ns) in enumerate(kinds.items()):
         o.append(f"<h2{' class=new' if not i else ''}>{kind}</h2>")
         for n in sorted(ns, key=lambda n: (n not in checked, not result(standing[n]), n)):
