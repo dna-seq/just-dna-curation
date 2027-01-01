@@ -29,7 +29,7 @@ the just-dna-seq paper (Anton, 2026-12-27; D47).
 | Frequency far from the reference data | 0 | 1 | 31 |
 | **All** | **30** | **10** | |
 
-**Out of how many.** Of the 416 papers our notes say were read in full (96 of them with the supplement), 17 have a checked entry, about 4 in 100. Five more papers with a checked entry (Jones 2017, Jaffey 2020, Tsuboi 2017, Mandigers 2021, Flatland 2011) have no note of ours.
+**Out of how many.** Of the 425 papers our notes say were read in full (96 of them with the supplement), 17 have a checked entry, about 4 in 100. Five more papers with a checked entry (Jones 2017, Jaffey 2020, Tsuboi 2017, Mandigers 2021, Flatland 2011) have no note of ours.
 We read these papers to build modules and did not check every table for mistakes, so the true share may be higher. The 253 papers read as an abstract only are not counted.
 
 **How to read an entry.** "Checked" means that a second reader confirmed that the paper prints the contradiction. It does not mean
@@ -415,7 +415,7 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 
 ### 43. The million-dog study places the Sloughi blindness change two letters off
 
-- **Paper:** Donner 2023, PLoS genetics, PMID 36848397, DOI 10.1371/journal.pgen.1010651
+- **Paper:** Donner 2023, PLOS Genetics, PMID 36848397, DOI 10.1371/journal.pgen.1010651
 - **Where:** S1 Table, the line of Rod-Cone Dysplasia 1a (Sloughi)
 - **Printed:** chr3:91747685_91747686insACTTCAGG
 - **Probably should say:** chr3:91747685_91747686insGGACTTCA
@@ -439,7 +439,7 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 
 ### 39. The DNA change of a dog CYB5R3 variant cannot give its protein change
 
-- **Paper:** Jaffey 2020, Scientific reports, PMID 33293645, DOI 10.1038/s41598-020-78391-2
+- **Paper:** Jaffey 2020, Scientific Reports, PMID 33293645, DOI 10.1038/s41598-020-78391-2
 - **Where:** The table of CYB5R3 variants, the line at 10:22,836,975
 - **Printed:** Genome change A>G, c.604A>C, p.Thr202Ala
 - **Probably should say:** c.604A>G
@@ -451,7 +451,7 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 
 ### 40. A table writes protein changes from new to old
 
-- **Paper:** Tsuboi 2017, PloS one, PMID 28107443, DOI 10.1371/journal.pone.0169002
+- **Paper:** Tsuboi 2017, PLOS ONE, PMID 28107443, DOI 10.1371/journal.pone.0169002
 - **Where:** Table 2, the column "Protein level"; shown for the three lines below
 - **Printed:** c.1579G>A beside T527A, c.1516G>A beside I506V, c.2024T>C beside T675M
 - **Probably should say:** A527T, V506I and M675T
@@ -463,7 +463,7 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 
 ### 41. The protein change of a dog SOD1 variant names the wrong residue
 
-- **Paper:** Mandigers 2021, Human genetics, PMID 33677640, DOI 10.1007/s00439-021-02271-6
+- **Paper:** Mandigers 2021, Human Genetics, PMID 33677640, DOI 10.1007/s00439-021-02271-6
 - **Where:** Results, the annotation of the indel
 - **Printed:** c.12delinsCAC, p.Lys4Aspfs*6
 - **Probably should say:** p.(Lys4Asnfs*7)
@@ -475,7 +475,7 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 
 ### 42. The abstract names glutamine where the gene has glutamate
 
-- **Paper:** Flatland 2011, Veterinary clinical pathology, PMID 21554370, DOI 10.1111/j.1939-165X.2011.00320.x
+- **Paper:** Flatland 2011, Veterinary Clinical Pathology, PMID 21554370, DOI 10.1111/j.1939-165X.2011.00320.x
 - **Where:** Abstract (the full text was not read)
 - **Printed:** "substitution of lysine for glutamine at the 1841 amino acid position"
 - **Probably should say:** lysine for glutamate
