@@ -419,3 +419,7 @@ mood_mind_habits:
   liver). The next sweep starts from 2027/01/01. The mistakes document is the lead's (`scripts/mistakes_pdf.py`, `docs/MISTAKES_FOUND.pdf`), complete with all four teams. Kit pin is v0.8.49.
 - 2027-01-01, `scout/leads/how-common-age-sex.tsv` has atrial fibrillation, type 2 diabetes and prostate cancer now (65 lines). **Edit that file by adding lines**: `strip.py` is older than its
   hand edits of 29 December and would undo them. Five modules have figures there and no "How common is it" table in their README; told to the curator and the lead (657804025).
+- 2027-01-01, the 44 OMIA dog records settled with `settle.py` and `settle2.py` in scout-tools/species (whole protein rebuilt on every transcript, from the place and from OMIA's own coding
+  change; then the genetic code alone): 12 were no mistake, 13 differ only in the distance to the new stop, 8 contradict themselves, 11 stay open for the paper (ADAMTS17, ASPRV1, three in COL5A1, DSP, FOXI3,
+  GUCY2D, RS1, SLC6A5, SOD1). The first comparison named one residue only, so it called good deletions and duplications wrong. `scout/database-discrepancies.tsv` holds the 19 that are left and rs67622553; the
+  dog table has 440 ready and 29 to settle. The 8 and rs67622553 wait for the model-reviewer's second read. Next: the 11 papers, then OMIA's 158 records not placed.
