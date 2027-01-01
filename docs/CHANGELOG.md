@@ -1,5 +1,7 @@
 ## 2027-01-01
 
+- **Dog traits 0.1.11 is in production**, cleared by the model-reviewer at the test registry's digest. It corrects the Sloughi blindness place, which every version up to
+  0.1.9 missed. Read on four invented dogs (the corrected letters give a result, the old ones none) and on nineteen public dogs, where all 625 results equal 0.1.9.
 - **Four finished items leave the roadmap**, each checked against the files: the 31 either-letter panel positions (28 in drug_response's additions, 3 in
   statin_response's), the sun-patch section of skin_looks (77 rows, in production since 0.4.14 at the latest), DPYD's six rows (in 0.3.5 on the test registry), and
   statin_response's sentence on places a file leaves out with its reference letters (0.3.8, in production).

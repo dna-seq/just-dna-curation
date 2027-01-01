@@ -2386,3 +2386,4 @@ recorded checks: enrich again, then refresh `resolution.csv`, then close.
 - **Before choosing a version number, ask both registries for the latest one.** The production registry rebuilds a version by itself after a format change ("Automated upgrade"), so Brain ageing 0.1.5 already existed with the content of 0.1.4.
 - **Clots: never run `refresh_sidecar` on its resolution table.** It adds rs1572088853 a second time as T>TC and drops a line ending in `licensing.csv`; restore both files from git and enrich again.
 - When both cluster queues wait on priority for over an hour, the export and checks of a small module run on the login node, one core, `nice -n 15` (`runs/curation-suite/patch0101/local.sh`).
+- **Dog traits 0.1.11 went to production on 1 Jan** (reviewer 657907131, digest `d9efd47ea5b9` equal to the test registry's). 0.1.10 was never released. Next is 0.1.12 with the fourteenth batch; its README script is `runs/curation-suite/dog0111/readme14.py`.
