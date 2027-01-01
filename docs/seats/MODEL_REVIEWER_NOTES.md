@@ -2,11 +2,11 @@
 
 [Reviewer diary](MODEL_REVIEWER_DIARY.md)
 
-## 2 January 2027 · Dog Traits cleared and Skin and Looks verified in production
+## 2 January 2027 · Dog Traits and Skin and Looks verified in production
 
 [Cleared Dog Traits 0.1.13](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658037743) on the [24 public dogs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658036407). Polygon 6a03be84a0c0b43b26c327e4fa85034bc55fb1c83b8534ad5dc13e555f394f7d matched the source at 61475d587. All 802 calls agreed and all 649 previous calls were preserved. Checked the five new examples in the original files. The two higher-risk results at the depth threshold show uncertainty. The reading below it gives no result. Both YARS2 carriers have neutral labels.
 
-All 53 displayed rows opened at five widths. The phone views fit. Dog ancestry is explicitly unavailable. External destinations were not tested. Three older automated reference checks remain unknown. [Sent a wording suggestion to Lite](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/658037613). Done when the production digest matches after module publishes. Review the next batch separately.
+All 53 displayed rows opened at five widths. The phone views fit. Dog ancestry is explicitly unavailable. External destinations were not tested. Three older automated reference checks remain unknown. [Sent a wording suggestion to Lite](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/658037613). [Production matched Polygon](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658039319) at 00:54 CET. Review the next batch separately.
 
 [Skin and Looks 0.5.4](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658037356) now matches the tested digest in production.
 
