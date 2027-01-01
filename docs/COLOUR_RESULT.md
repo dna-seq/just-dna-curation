@@ -259,7 +259,7 @@ What a reader of the table should know:
 
 - **Since 2027-01-01 it is in the module's `spec/`**, on Anton's word (https://github.com/longevity-genie/desk/issues/304), and version 0.5.0 on the test registry compiles it. What this point said until then: **It was not in the module's `spec/`, on purpose.** A build would compile it, and a version that returns a colour
   class is not published before the legal reading the roadmap names.
-- **It has fewer places than the published model.** The eye model stands on five of the published six, and the hair
+- **It has fewer places than the published model.** The eye model stands on four of the published six (five until 2027-01-01, see the last section), and the hair
   model on sixteen of the published twenty-two. The others were not typed or not filled in well enough in these
   people, and the script prints which.
 - **A place is named by its rs number alone.** The fit's positions are the older genome build's, as openSNP's files
@@ -272,3 +272,25 @@ What a reader of the table should know:
   one place in ten missing, and stops when a probability differs. A table and a fitted model that agree say the
   rewriting is right, and nothing about whether the model is.
 
+## The eye model without rs1393350, 2027-01-01
+
+**Why.** In version 0.5.0 four of the seven people of the cohort got no eye colour. Their files say nothing at rs1393350, which lies in a stretch
+of chromosome 11 that short reads place poorly, and the format gives no probability when one place is missing.
+
+**What was compared.** `scripts/colour_model/drop_place.py`, on the 995 training people and the 25 folds of the first choice; its rule was written
+before its first run. No held-out person was read. The five-place line repeats the first fit's 0.6595.
+
+| Model | Log loss (lower is better) | Above the five places | One standard error | As good by the rule |
+|---|---|---|---|---|
+| Five places, as in 0.5.0 | 0.6595 | | | |
+| Four, without rs1393350 | 0.6628 | 0.0034 | 0.0040 | yes, narrowly |
+| Four and rs72963135, its closest stand-in (r² 0.95) | 0.6591 | -0.0004 | 0.0012 | yes |
+
+**Taken: the four places.** The stand-in costs nothing in fit, but none of the 995 files holds it (93 % hold rs1393350), and a file without it would get no answer.
+
+**How often its single most likely colour is the one people said**, each person predicted by models that had not seen them (cross-validation):
+blue 257 of 287, intermediate 124 of 376, brown 285 of 332, all 666 of 995 (67 %). The five places gave 43 % for intermediate and 78 % for blue, so the four
+name "intermediate" less often. **These are not held-out figures.** The held-out read above (497 people) was of the five-place model, and so
+was the comparison with the published one; neither may be quoted for this model.
+
+The hair model is unchanged, line for line. The fit is kept in the run folder `colour-model-eye-four-places`.

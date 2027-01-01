@@ -53,3 +53,8 @@ def test_each_place_and_its_letter_are_the_published_models():
             continue
         letter = published[r["model"]][r["rsid"]]                        # a KeyError is a place the published model lacks
         assert r["effect_allele"] in (letter, letter.translate(FLIP)), r
+
+
+def test_the_eye_model_needs_no_place_that_short_reads_cannot_give():
+    eye = {r["rsid"] for r in lines(TABLE) if r["model"] == "refitted_eye" and r["rsid"]}
+    assert eye == {"rs12913832", "rs1800407", "rs12896399", "rs16891982"}  # rs1393350 left four of seven people without an answer
