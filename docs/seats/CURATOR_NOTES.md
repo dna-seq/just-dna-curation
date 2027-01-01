@@ -1794,3 +1794,14 @@ Written 2026-12-30, about 17:15 CET, at frida's word for Anton: Fable is nearly 
 - **Public dogs that carry a new change** (file ERZ483497): EU008 (VLDLR, two copies), EU035 (VLDLR, one), LB1919 (NAPEPLD's Leonberger change, two), MA008 and MA094 (YARS2, one each). Told to the module seat for its page of public
   dogs.
 - The check folder `r15` in the scratchpad held files of an older round when this one began; only the logs `run.sh` writes are this round's.
+- **Landed 2027-01-01 about 22:00 CET: the fifteenth batch, 986244b1d**, announced in the dog topic with its README lines (657961311). `check rows` on main fails on five lines until the module seat adds the five new sections to
+  the README table; that is expected and said in the announcement. Alleles: 132 computed, the same three older rows unread.
+- **The sixteenth batch is read and not yet written.** Sixteen muscle and skin papers were read by four helpers; their reports are the files `r16/E.md`, `F.md`, `G.md`, `H.md` in the scratchpad (if the scratchpad is gone, read
+  the papers again with `r15/brief.md`'s text, which PROGRESS's pattern describes). Places are checked: `dog/places_d18.py`, log `dog/d18/places.log`, all reference letters agree. Public dogs are not asked yet (`dogs_at.py`).
+  - Write: SGCA 9:26166312 G>A (protein absent, about 12 dogs), LARGE1 10:30357716 C>T (enzyme absent, 4 puppies), MTM1 X:118903496 C>T (Boykin Spaniel, protein absent; the paper prints c.1467C>T and p.Arg512X, which do not
+    fit each other, and the place fits codon 461), MTM1 X:118901282 A>C (Rottweiler, one family), GAA 9:1603730 C>T (Lapphunds), ABHD5 23:2586997 (Golden Retriever, 14 sick), SLC27A4 9:55168916 C>T (Great Dane, 15 sick,
+    message and protein tested; the paper prints g.8684G>A only), UNC93B1 18:49834825 C>A (23 of 24 sick pointers), DNM2 20:50423497 G>A (acts with one copy; one Border Collie and his crossbred litter), LAMA2 1:67883271 G>A
+    (one Italian Greyhound, protein absent), and the blistering-skin litters LAMA3 7:64427161 T>A (paper prints c.8615T>A beside p.Asp2867Val, which fits c.8600), LAMB3 7:8286613 A>G, PLEC 13:37461941 C>T (paper prints no name;
+    a product of 1,315 residues fits a stop at 1316).
+  - Weigh before writing: DSG1 (one Rottweiler, no family) and SGCD (one Lagotto, protein absent, none of 770 others carries it) as one-dog rows where no pair is marked a risk; KRT1 arose new in one Shar-Pei and is left out as
+    ASPRV1 was. Both MTM1 rows are on the X chromosome: the text must say what one letter means for a male.
