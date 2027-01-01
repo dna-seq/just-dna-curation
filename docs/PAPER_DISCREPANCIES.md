@@ -10,10 +10,10 @@ the just-dna-seq paper (Anton, 2026-12-27; D47).
 |---|---|
 | Papers | 29 |
 | Entries | 43 |
-| Checked a second time against the paper | 24 |
-| Candidates, waiting for that second check or for the authors' explanation | 16 |
+| Checked a second time against the paper | 26 |
+| Candidates, waiting for that second check or for the authors' explanation | 14 |
 | Withdrawn, no mistake shown | 3 |
-| Change a result: checked, and candidates | 9, and 10 |
+| Change a result: checked, and candidates | 11, and 8 |
 | Sent | 0 |
 | Confirmed by the authors | 0 |
 
@@ -21,15 +21,15 @@ the just-dna-seq paper (Anton, 2026-12-27; D47).
 
 | What is wrong in the paper | Checked | Candidate | Entries |
 |---|---|---|---|
-| Place or name of a variant or gene | 10 | 5 | 4, 5, 11, 14, 16, 18, 24, 34, 36, 37, 38, 39, 41, 42, 43 |
+| Place or name of a variant or gene | 12 | 3 | 4, 5, 11, 14, 16, 18, 24, 34, 36, 37, 38, 39, 41, 42, 43 |
 | Counts of people or of findings do not add up | 6 | 0 | 8, 9, 10, 23, 27, 35 |
 | Effect, its interval and its probability do not fit together | 3 | 3 | 3, 15, 21, 22, 26, 33 |
 | A column or legend is labelled wrongly | 3 | 1 | 6, 7, 20, 40 |
 | Which DNA letter or gene version raises the risk | 2 | 6 | 1, 2, 12, 13, 17, 28, 29, 30 |
 | Frequency far from the reference data | 0 | 1 | 31 |
-| **All** | **24** | **16** | |
+| **All** | **26** | **14** | |
 
-**Out of how many.** Of the 416 papers our notes say were read in full (96 of them with the supplement), 16 have a checked entry, about 4 in 100. One more paper with a checked entry (Jones 2017) has no note of ours.
+**Out of how many.** Of the 416 papers our notes say were read in full (96 of them with the supplement), 17 have a checked entry, about 4 in 100. One more paper with a checked entry (Jones 2017) has no note of ours.
 We read these papers to build modules and did not check every table for mistakes, so the true share may be higher. The 253 papers read as an abstract only are not counted.
 
 **How to read an entry.** "Checked" means that a second reader confirmed that the paper prints the contradiction. It does not mean
@@ -75,14 +75,14 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 | 36 | [Anderson 2022](https://pubmed.ncbi.nlm.nih.gov/35709088/) | The cat survey exchanges the places of two ARSB variants | changes a result | checked |
 | 37 | [Anderson 2022](https://pubmed.ncbi.nlm.nih.gov/35709088/) | The cat survey places the folded-ear variant 31 letters off | changes a result | checked |
 | 38 | [Anderson 2022](https://pubmed.ncbi.nlm.nih.gov/35709088/) | The cat survey places an ETFDH variant 342 letters off | changes a result | checked |
+| 14 | [Donner 2023](https://pubmed.ncbi.nlm.nih.gov/36848397/) | A dog blindness test is placed one letter off | changes a result | checked |
+| 43 | [Donner 2023](https://pubmed.ncbi.nlm.nih.gov/36848397/) | The million-dog study places the Sloughi blindness change two letters off | changes a result | checked |
 | 39 | [Jaffey 2020](https://pubmed.ncbi.nlm.nih.gov/33293645/) | The DNA change of a dog CYB5R3 variant cannot give its protein change | minor | candidate |
 | 40 | [Tsuboi 2017](https://pubmed.ncbi.nlm.nih.gov/28107443/) | The column of protein changes is written from new to old | minor | candidate |
 | 41 | [Mandigers 2021](https://pubmed.ncbi.nlm.nih.gov/33677640/) | The protein change of a dog SOD1 variant names the wrong residue | minor | candidate |
 | 42 | [Flatland 2011](https://pubmed.ncbi.nlm.nih.gov/21554370/) | The abstract names glutamine where the gene has glutamate | minor | candidate |
-| 43 | [Donner 2023](https://pubmed.ncbi.nlm.nih.gov/36848397/) | The million-dog study places two PDE6B blindness changes off | changes a result | candidate |
 | 12 | [Epilepsy consortium (ILAE) 2023](https://pubmed.ncbi.nlm.nih.gov/37653029/) | A supplement calls the opposite version the risk version at three places | would change a result | candidate |
 | 13 | [Piryaei 2015](https://pubmed.ncbi.nlm.nih.gov/26629484/) | The two versions of rs6725887 are swapped | would change a result | candidate |
-| 14 | [Donner 2023](https://pubmed.ncbi.nlm.nih.gov/36848397/) | A dog blindness test may be placed one letter off | would change a result | candidate |
 | 17 | [Kim 2024](https://pubmed.ncbi.nlm.nih.gov/38155330/) | One frequency belongs to the other version | minor | candidate |
 | 21 | [Tcheandjieu 2022](https://pubmed.ncbi.nlm.nih.gov/35915156/) | Two probabilities do not follow from the printed effects | would change a result | candidate |
 | 22 | [Schunkert 2008](https://pubmed.ncbi.nlm.nih.gov/18362232/) | A probability does not follow from the printed interval | minor | candidate |
@@ -413,6 +413,30 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Second check:** the model-reviewer, 2026-12-31: confirms the misprint on Felis_catus_9.0; which place the laboratory tested stays unknown
 - **State:** checked
 
+### 43. The million-dog study places the Sloughi blindness change two letters off
+
+- **Paper:** Donner 2023, PLoS genetics, PMID 36848397, DOI 10.1371/journal.pgen.1010651
+- **Where:** S1 Table, the line of Rod-Cone Dysplasia 1a (Sloughi)
+- **Printed:** chr3:91747685_91747686insACTTCAGG
+- **Probably should say:** chr3:91747685_91747686insGGACTTCA
+- **How we know:** Two reviews (PMID 30050836 and 32260251) print the Sloughi insertion as TGAAGTCC after codon 816, and the first says that the protein loses 40 residues. On CanFam3.1 only the second spelling gives a stop there. We cannot tell which letters the laboratory tested.
+- **Our results it touches:** the Sloughi row of Dog traits, which took this place and is wrong in version 0.1.9 (corrected on main, 8d961a055)
+- **Class:** changes a result
+- **Second check:** the model-reviewer, 2027-01-01: confirms it, rebuilt on CanFam3.1; the counts of dogs in that line cannot be given to the corrected letters
+- **State:** checked
+
+### 14. A dog blindness test is placed one letter off
+
+- **Paper:** Donner 2023, PLOS Genetics, PMID 36848397, DOI 10.1371/journal.pgen.1010651
+- **Where:** Supplementary Table 1, PDE6B, Irish Setter
+- **Printed:** chr3:91747713 C>T
+- **Probably should say:** chr3:91747714, the change described in the 1993 paper (PMID 8387203)
+- **How we know:** The first paper writes TGG to TAG. The printed position gives TGA, a different stop. The authors must say which one their test reads.
+- **Our results it touches:** 3-91747714-C-T in Dog traits, which uses no figure from this paper
+- **Class:** changes a result
+- **Second check:** the model-reviewer, 2027-01-01: confirms that the paper of 1993 and the printed place differ; which letter the laboratory tested stays unknown
+- **State:** checked
+
 ## Candidates
 
 ### 12. A supplement calls the opposite version the risk version at three places
@@ -437,18 +461,6 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Our results it touches:** rs6725887 in Coronary, kept as a study without a finding
 - **Class:** would change a result
 - **Second check:** not yet
-- **State:** candidate
-
-### 14. A dog blindness test may be placed one letter off
-
-- **Paper:** Donner 2023, PLOS Genetics, PMID 36848397, DOI 10.1371/journal.pgen.1010651
-- **Where:** Supplementary Table 1, PDE6B, Irish Setter
-- **Printed:** chr3:91747713 C>T
-- **Probably should say:** Possibly chr3:91747714, the change described in the 1993 paper (PMID 8387203)
-- **How we know:** The first paper writes TGG to TAG. The printed position gives TGA, a different stop. The authors must say which one their test reads.
-- **Our results it touches:** 3-91747714-C-T in Dog traits, which uses no figure from this paper
-- **Class:** would change a result
-- **Second check:** raised again by the model-reviewer; needs a check of the test itself
 - **State:** candidate
 
 ### 17. One frequency belongs to the other version
@@ -592,18 +604,6 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **How we know:** Codon 1841 of the dog gene reads for glutamate, and OMIA gives c.5521G>A, p.E1841. Glutamine cannot become lysine by G>A.
 - **Our results it touches:** the MYH9 line of the scout's dog table
 - **Class:** minor
-- **Second check:** none yet (found by the scout, 2027-01-01)
-- **State:** candidate
-
-### 43. The million-dog study places two PDE6B blindness changes off
-
-- **Paper:** Donner 2023, PLoS genetics, PMID 36848397, DOI 10.1371/journal.pgen.1010651
-- **Where:** S1 Table, the lines of Rod-Cone Dysplasia 1a (Sloughi) and Rod-Cone Dysplasia 1 (Irish Setter)
-- **Printed:** chr3:91747685_91747686insACTTCAGG, and chr3:91747713 C>T
-- **Probably should say:** chr3:91747685_91747686insGGACTTCA, and chr3:91747714 C>T
-- **How we know:** Two reviews (PMID 30050836 and 32260251) print the Sloughi insertion as TGAAGTCC after codon 816, and the first says that the protein loses 40 residues. On CanFam3.1 only the second spelling gives a stop there. The Irish Setter paper (PMID 8387203) prints TGG to TAG, which is the letter at 91747714; the printed place gives TGA. We cannot tell which letters the laboratory tested.
-- **Our results it touches:** the Sloughi row of Dog traits, which took this place and is wrong in version 0.1.9; the Irish Setter row is right
-- **Class:** changes a result
 - **Second check:** none yet (found by the scout, 2027-01-01)
 - **State:** candidate
 
