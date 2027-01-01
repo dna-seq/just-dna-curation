@@ -163,6 +163,16 @@ def test_a_letter_named_in_small_print_or_on_the_other_strand_counts() -> None:
     assert named_letters("a study of people that didn't carry it") == set()
 
 
+def test_the_article_before_a_number_is_no_letter() -> None:
+    notes, _ = load_corpus(ROOT / "corpus")
+    for rsid in ("rs67608943", "rs28362286"):  # one was warned of an A nobody printed, the other passed on it
+        quotes = claims.cited_quotes(_now("lipidmetabolism", rsid)["effect"]["cites"], notes)
+        assert any(" a 28 percent" in q for q in quotes)
+        assert set().union(*map(named_letters, quotes)) == set()
+    assert named_letters("a 1.3-fold rise, a 95% interval, a 15-year follow-up") == set()
+    assert named_letters("rs1\ta\t0.21") == named_letters("rs1 a 0.21 0.021") == named_letters("rs1 a 0.21") == {"A"}
+
+
 @pytest.mark.parametrize("text, way", [
     ("the G version went with better immediate recall.", ("G", 1)),
     ("each copy of the less common T version went with 0.96 times the odds of a clot.", ("T", -1)),

@@ -271,7 +271,8 @@ OTHER_STRAND = str.maketrans("ACGT", "TGCA")
 LETTERS = re.compile(r"(?<![A-Za-z0-9])[ACGT](?![A-Za-z0-9'’])")
 GLUED = re.compile(r"(?<![A-Za-z0-9])(?:rs|[cgm]\.)?\d+[-_:]?([ACGT])(?:[>/:_-]([ACGT]))?(?![A-Za-z0-9])"  # 1424C>T, rs1-A; never FCGR2A
                    r"|(?<![A-Za-z0-9])([ACGT])(?:[>/]|\d+)?([ACGT])(?![A-Za-z0-9])")  # A/G, AG, G20210A
-SMALL = re.compile(r"(?<![A-Za-z0-9'’])(?:([cgt])(?![A-Za-z0-9'’])|(a)(?=\t|[:/]|\s+[-−–]?\d))")  # a table's; "a" is also a word
+SMALL = re.compile(r"(?<![A-Za-z0-9'’])(?:([cgt])(?![A-Za-z0-9'’])|(a)(?=\t|[:/]|\s+[-−–]?\d)(?!\s+[-−–]?[\d.,]+\s*(?:%|[-–]?\s*[a-z]{2})))")
+# a table's small letters; "a" is also a word, in "a study" and in "a 28 percent reduction"
 
 
 def named_letters(text: str) -> set[str]:

@@ -1,5 +1,7 @@
 ## 2027-01-01
 
+- **`curate check claims` no longer reads the word "a" in "a 28 percent reduction" as the letter A.** Of 6,610 letter readings on main two change,
+  both PCSK9 stop changes: one false warning, and one row that had passed on that word alone. Both say now that their quotes name no letter.
 - **Two PCSK9 rows of the cholesterol module no longer print a figure for two copies** (rs28362286, rs67608943). The study's hazard 0.11 is for
   carriers, nearly all with one copy, and the text already said two copies were not studied apart: the headline for two copies now says
   "not measured", and its text says the change sits on both copies. Found by `curate check claims`. Its one remaining warning there, that the
