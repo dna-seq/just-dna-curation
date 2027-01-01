@@ -105,7 +105,7 @@ the adult colour, and any answer naming red counts as red.
 
 **Who it was tested on.** For hair, 272 people set aside and looked at once. For eyes, 995 people, each predicted by a model
 that had not seen them; this is a weaker test than the one for hair. Nearly all of these people are of
-European descent. Every other group had under 30 people, so for them nothing is measured and the guess is untested.
+European descent (911 of the 995, for eyes). Every other group had too few people, 34 at most, so for them the guess is as good as untested.
 
 **How often it is right, by the colour people said they have.**
 
@@ -126,7 +126,7 @@ result shows each colour's probability and never the single guess alone.
 
 **What we could not check.** For hair, we meant to repeat the test without people related to someone in the training group.
 The method marked almost everyone as related, which reflects shared European ancestry and not family, and too few
-people were left to compute anything. So we do not know whether the hair figures above are flattered by relatives. The eye figures were not checked for relatives at all.
+people were left to compute anything. So we do not know whether the hair figures above are flattered by relatives. For eyes, close relatives were kept together, so nobody was predicted by a model fitted on a close relative. More distant relatives were not looked for.
 
 **What is not claimed.** That the hair model is better than the published one: the difference was too small to tell either
 way. Anything about how the eye model compares with the published one. That it works outside European descent. Anything about skin colour, for which no model was fitted.

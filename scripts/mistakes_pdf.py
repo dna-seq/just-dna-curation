@@ -84,15 +84,17 @@ def page() -> str:
     hit = pmids & full
     with (REPO / "scout/database-discrepancies.tsv").open() as fh:
         records = list(csv.DictReader(fh, delimiter="\t"))
-    if settled := [r["record"] for r in records if not r["state"].startswith("open") and "waits for a second reader" not in r["state"].replace("the second", "a second")]:
-        sys.exit(f"the page says that no second reader has checked a database record, and these are settled: {settled}")
+    sure = [r for r in records if "confirmed by" in r["state"] and "on hold" not in r["state"]]
+    if other := [r["record"] for r in records if r not in sure and not r["state"].startswith("open") and "on hold" not in r["state"]
+                 and "waits for a second reader" not in r["state"].replace("the second", "a second")]:
+        sys.exit(f"a database record is confirmed, open or waits for a second reader, and these are none of them: {other}")
     compared = sum(r["status"] in ("agrees", "p_differs") for f in (REPO / "modules").glob("*/validation.csv")
                    for r in csv.DictReader(f.open()))
 
     o = [f"<h1>Mistakes found in published papers and databases</h1><p class=by>just-dna-curation, {date.today():%d %B %Y}</p>"]
     o.append(f"<p><b>We found {len(checked)} confirmed mistakes in {len(papers)} published papers, and {len(suspected)} more are "
              f"suspected.</b> {sum(result(standing[n]) for n in checked)} of the confirmed ones change a result, such as which "
-             f"version of a gene raises a risk. For databases we have {len(records)} suspected mistakes and no confirmed one yet. The counts of our other teams follow after them.</p>")
+             f"version of a gene raises a risk. In the records of two databases we confirmed {len(sure)} and suspect {len(records) - len(sure)} more. The counts of our other teams follow after them.</p>")
     o.append("<h2>Papers, by type of mistake</h2>")
     rows = [[k, len(checked & set(ns)), len(suspected & set(ns)), sum(result(standing[n]) for n in ns if n in checked)]
             for k, ns in kinds.items()]
@@ -107,11 +109,11 @@ def page() -> str:
     o.append(f"<p>That is about {100 * len(hit) / len(full):.0f} in 100 papers read in full. The true share may be higher: we read "
              "the papers to build gene modules and did not check every table for mistakes. "
              f"Papers with a confirmed mistake and no reading note, left out of this share: {len(papers) - len(hit)}.</p>")
-    o.append("<h2>Databases</h2><p>One reader found each of these by comparing the record with the paper behind it or with the genome. A second "
-             "reader has not checked them yet, so some may turn out to be our own error.</p>")
-    o.append(table(["Database", "Suspected mistakes", "What does not fit"], [
-        ["OMIA, inherited traits of animals", sum(r["database"] == "OMIA" for r in records), "The record of a dog variant differs from its paper, or from what the genome allows. Most often a residue name was turned into the wrong letter."],
-        *([html.escape(r["database"]), 1, said(f"{r['record']}: {r['kind']}")] for r in records if r["database"] != "OMIA")]))
+    o.append("<h2>Databases</h2><p>One reader found each of these by comparing the record with the paper behind it or with the genome. A confirmed one "
+             "was checked by a second reader. A suspected one was not yet, so some may turn out to be our own error.</p>")
+    o.append(table(["Database", "Confirmed", "Suspected", "What does not fit"], [
+        ["OMIA, inherited traits of animals", *(sum(r["database"] == "OMIA" and (r in sure) == c for r in records) for c in (True, False)), "The record of a dog variant differs from its paper, or from what the genome allows. Most often a residue name was turned into the wrong letter."],
+        *([html.escape(r["database"]), int(r in sure), int(r not in sure), said(f"{r['record']}: {r['kind']}")] for r in records if r["database"] != "OMIA")]))
     o.append(f"<p>We compared {compared} results of the GWAS Catalog with our own rows. Where the probabilities differ, we "
              "read the papers: they print both numbers, from two analyses, so none of those is a mistake.</p>")
     told = yaml.safe_load((REPO / "scout/mistakes_reported.yaml").read_text())

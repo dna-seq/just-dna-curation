@@ -290,7 +290,7 @@ before its first run. No held-out person was read. The five-place line repeats t
 
 **How often its single most likely colour is the one people said**, each person predicted by models that had not seen them (cross-validation):
 blue 257 of 287, intermediate 124 of 376, brown 285 of 332, all 666 of 995 (67 %). The five places gave 43 % for intermediate and 78 % for blue, so the four
-name "intermediate" less often. **These are not held-out figures.** The held-out read above (497 people) was of the five-place model, and so
+name "intermediate" less often. Families (to the second degree) were kept in one fold. By ancestry 911 of the 995 are European, 34 American, 19 African, 18 South Asian and 13 East Asian. **These are not held-out figures.** The held-out read above (497 people) was of the five-place model, and so
 was the comparison with the published one; neither may be quoted for this model.
 
 The hair model is unchanged, line for line. The fit is kept in the run folder `colour-model-eye-four-places`.
