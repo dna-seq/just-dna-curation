@@ -1,8 +1,8 @@
 members,trait_efo_id,phenotype,link,versus,training_ancestry
-model_terms[model=refitted_eye],EFO_0003949,blue,multinomial_logit,,multi
-model_terms[model=refitted_eye],EFO_0003949,intermediate,multinomial_logit,blue,multi
-model_terms[model=refitted_eye],EFO_0003949,brown,multinomial_logit,blue,multi
-model_terms[model=refitted_hair],EFO_0003924,blond,multinomial_logit,,multi
-model_terms[model=refitted_hair],EFO_0003924,brown,multinomial_logit,blond,multi
-model_terms[model=refitted_hair],EFO_0003924,red,multinomial_logit,blond,multi
-model_terms[model=refitted_hair],EFO_0003924,black,multinomial_logit,blond,multi
+model_terms[model=eye_colour],EFO_0003949,blue,multinomial_logit,,multi
+model_terms[model=eye_colour],EFO_0003949,intermediate,multinomial_logit,blue,multi
+model_terms[model=eye_colour],EFO_0003949,brown,multinomial_logit,blue,multi
+model_terms[model=hair_colour],EFO_0003924,blond,multinomial_logit,,multi
+model_terms[model=hair_colour],EFO_0003924,brown,multinomial_logit,blond,multi
+model_terms[model=hair_colour],EFO_0003924,red,multinomial_logit,blond,multi
+model_terms[model=hair_colour],EFO_0003924,black,multinomial_logit,blond,multi

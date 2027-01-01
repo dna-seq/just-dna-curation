@@ -28,9 +28,9 @@ def test_each_class_of_a_model_carries_one_constant_and_the_same_places():
     by = defaultdict(lambda: defaultdict(list))
     for r in lines(TABLE):
         by[r["model"]][r["phenotype"]].append(r)
-    assert set(by) == {"refitted_eye", "refitted_hair"}
-    assert set(by["refitted_eye"]) == {"intermediate", "brown"}          # blue is the class the others stand against
-    assert set(by["refitted_hair"]) == {"brown", "red", "black"}         # blond likewise
+    assert set(by) == {"eye_colour", "hair_colour"}
+    assert set(by["eye_colour"]) == {"intermediate", "brown"}          # blue is the class the others stand against
+    assert set(by["hair_colour"]) == {"brown", "red", "black"}         # blond likewise
     for model, classes in by.items():
         places = None
         for cls, rs in classes.items():
@@ -47,7 +47,7 @@ def test_each_place_and_its_letter_are_the_published_models():
     published = defaultdict(dict)
     for r in lines(REPO / "scripts/colour_model/published_model.csv"):
         if r["rsid"]:
-            published[r["model"].replace("hirisplex_", "refitted_")][r["rsid"]] = r["effect_allele"]
+            published[r["model"].replace("hirisplex_", "") + "_colour"][r["rsid"]] = r["effect_allele"]
     for r in lines(TABLE):
         if r["covariate"] == "constant":
             continue
@@ -56,5 +56,5 @@ def test_each_place_and_its_letter_are_the_published_models():
 
 
 def test_the_eye_model_needs_no_place_that_short_reads_cannot_give():
-    eye = {r["rsid"] for r in lines(TABLE) if r["model"] == "refitted_eye" and r["rsid"]}
+    eye = {r["rsid"] for r in lines(TABLE) if r["model"] == "eye_colour" and r["rsid"]}
     assert eye == {"rs12913832", "rs1800407", "rs12896399", "rs16891982"}  # rs1393350 left four of seven people without an answer

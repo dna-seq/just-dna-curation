@@ -1,8 +1,8 @@
-# Skin and looks, version 0.5.3
+# Skin and looks, version 0.5.4
 
 A module about how skin, hair and eyes look, and about some common skin conditions. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **Most
-associations are small. A few spots have stronger links to eye colour, red hair or melanoma. No single result predicts your colouring.** Since version 0.5.0 the module also carries a small model that gives the probability of each eye colour and each hair colour; how far to trust it is said below, under "Predicted eye and hair colour". Not a diagnosis.
+associations are small. A few spots have stronger links to eye colour, red hair or melanoma. No single result predicts your colouring.** Since version 0.5.0 the module also carries a small model that gives the probability of each eye colour and each hair colour; how far to trust it is said below, under "Predicted eye and hair colour". Two limits matter most. For people who described their eyes as neither blue nor brown, the most likely colour matched their answer only about a third of the time. For hair, the model is seldom better than calling everyone brown. Not a diagnosis.
 
 Curated in just-dna-curation from `modules/skin_looks/`: what the module reports and what counts as evidence are in
 its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`. Wrinkles come in a later version.
@@ -144,6 +144,12 @@ The hair model was tested once, on 272 people set aside beforehand. Nearly all t
 For hair, the most likely colour matched for 69 % of people. That is little, because 65 % of the training people have brown hair, so calling everyone brown would do almost as well.
 It matched for 98 % of people with brown hair and for 45 % of people with black hair. It matched for 19 % of people with red hair and for none of the 47 blond people.
 These figures were measured with a missing DNA place filled in by the training people's average. A result here is given only when every place was read, so the figures describe it only roughly.
+
+## What changed in 0.5.4
+
+- **The main limit of the eye prediction now stands in the introduction:** for people who described their eyes as neither blue nor brown, the most likely colour matched their answer only about a third of the time (124 of 376).
+- **The two models are named "eye colour" and "hair colour"** in the module's tables, where they were named "refitted eye" and "refitted hair". A report shows these names.
+- No figure of the models and no row changed.
 
 ## What changed in 0.5.3
 

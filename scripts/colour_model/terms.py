@@ -70,9 +70,9 @@ def terms(trait, z):
             if counted == ref:                            # copies of ref are two minus copies of alt
                 b0, b, f = b0 + 2 * slope[k, i], -slope[k, i], 1 - f_alt
             # the table's positions are the older build's, as openSNP's files are: a place is named by its rs number alone
-            own.append([f"refitted_{trait}", classes[k], rs, "", "", "", "", genes().get(rs, ""), counted, "",
+            own.append([f"{trait}_colour", classes[k], rs, "", "", "", "", genes().get(rs, ""), counted, "",
                         repr(round(float(b), 7)), repr(round(float(f), 4))])
-        lines.append([f"refitted_{trait}", classes[k], "", "", "", "", "", "", "", "constant", repr(round(float(b0), 7)), ""])
+        lines.append([f"{trait}_colour", classes[k], "", "", "", "", "", "", "", "constant", repr(round(float(b0), 7)), ""])
         lines += own
     check(trait, fitted, places, lines, len(classes))
     return lines, len(places), sorted(set(wanted) - {p[0] for p in places})

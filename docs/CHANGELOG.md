@@ -1,5 +1,8 @@
 ## 2027-01-01
 
+- **Skin and looks 0.5.4 is on the test registry.** Its two models are named `eye_colour` and `hair_colour` (they were `refitted_eye` and `refitted_hair`), so a report heads
+  their tables "Eye colour" and "Hair colour"; `scripts/colour_model/terms.py` writes the new names. The introduction and the description give the main limit of the eye
+  prediction: for in-between eyes the most likely colour matched about a third of the time.
 - **Brain ageing 0.1.6 and Clots 3.0.17 are in production**, each cleared by the model-reviewer on its cohort page, with digests equal to the test registry's.
 - **Dog traits 0.1.12 is on the test registry** with the curator's fourteenth batch: seven more places, 120 in 107 genes, five new sections. The export added 21 variant
   lines and 7 study lines and changed none of 0.1.11.
