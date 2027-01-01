@@ -1,5 +1,7 @@
 ## 2027-01-01
 
+- **Dog traits 0.1.12 is in production**, cleared by the model-reviewer on its page of nineteen public dogs: 120 places. No public dog carries one of the seven new changes,
+  so a carrier's result at them has not been seen on a page.
 - **Skin and looks 0.5.4 is on the test registry.** Its two models are named `eye_colour` and `hair_colour` (they were `refitted_eye` and `refitted_hair`), so a report heads
   their tables "Eye colour" and "Hair colour"; `scripts/colour_model/terms.py` writes the new names. The introduction and the description give the main limit of the eye
   prediction: for in-between eyes the most likely colour matched about a third of the time.
