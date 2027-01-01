@@ -8,7 +8,7 @@ tier:
   - db-gwas-catalog-2026-12-08#q29
 effect:
   effect_allele: C
-  effect_size: 1.037
+  effect_size: 1.038
   effect_measure: OR
   effect_model: unknown
   oriented_from: T
@@ -23,7 +23,7 @@ genotypes:
   conclusion: >-
     At this spot near the RCOR1 gene you carry two copies of the T version. In a large genetic study of blood
     clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
-    studies), the C version went with higher odds of a clot than the T version (odds ratio 1.037, as the GWAS
+    studies), the C version went with higher odds of a clot than the T version (odds ratio 1.038, as the GWAS
     Catalog records it; the paper's own table does not print this variant; the paper does not say how it
     depends on the number of copies). The C version is on about 38 % of chromosomes in that study. The effect
     is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this
@@ -35,7 +35,7 @@ genotypes:
     At this spot near the RCOR1 gene you carry one copy of the C version and one of the T version. In a large
     genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several
     ancestries, from 30 studies), the C version went with higher odds of a clot than the T version (odds ratio
-    1.037, as the GWAS Catalog records it; the paper's own table does not print this variant; the paper does
+    1.038, as the GWAS Catalog records it; the paper's own table does not print this variant; the paper does
     not say how it depends on the number of copies). The C version is on about 38 % of chromosomes in that
     study. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter
     far more, and this result says nothing useful about you on its own.
@@ -45,7 +45,7 @@ genotypes:
   conclusion: >-
     At this spot near the RCOR1 gene you carry two copies of the C version. In a large genetic study of blood
     clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
-    studies), the C version went with higher odds of a clot than the T version (odds ratio 1.037, as the GWAS
+    studies), the C version went with higher odds of a clot than the T version (odds ratio 1.038, as the GWAS
     Catalog records it; the paper's own table does not print this variant; the paper does not say how it
     depends on the number of copies). The C version is on about 38 % of chromosomes in that study. The effect
     is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this

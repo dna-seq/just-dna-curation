@@ -24,7 +24,7 @@ effect:
   direction: lower
   weight_scale: none
   cites:
-  - pmid-36437532#q6
+  - pmid-36437532#q9
   - pmid-36437532#q1
 genotypes:
 - genotype: C/C

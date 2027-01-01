@@ -4,6 +4,10 @@
   carriers, nearly all with one copy, and the text already said two copies were not studied apart: the headline for two copies now says
   "not measured", and its text says the change sits on both copies. Found by `curate check claims`. Its one remaining warning there, that the
   quote "names only A" at rs67608943, is the check reading the article "a" as a letter.
+- **Seven rows the claims check warned about now show their figure in a quote, and two figures moved by one in the last place.** The Parkinson's row
+  rs28648524 said 0.93 per copy of T, from turning the rounded 1.07 over; from the paper's own logarithm it is 0.94, with an interval of 0.92 to 0.96.
+  The clot row rs28519971 said 1.037 where the record's logarithm 0.0371 gives 1.038. Three rows on tooth development cited the table's title and
+  now cite the table's own lines (new quotes in the note), and two clot rows' quotes now run on to the odds and the P value.
 - **The mistakes document counts 12 suspected database mistakes, not 45 open questions**, and 15 suspected ones in papers. The scout read the
   papers behind the OMIA dog records: 34 of 44 doubts were our own comparison's or are settled, and one new slip was found. `scripts/mistakes_pdf.py`
   takes the state "mistake shown", and refuses a database line that does not wait for a second reader.
