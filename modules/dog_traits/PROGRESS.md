@@ -33,7 +33,7 @@ The curator's order of work for this module, and why that order.
 
 - **One published place corrected, 2027-01-01: PDE6B, the Sloughi's insertion.** The row is now `3-91747685-T-TGGACTTCA`; it was `3-91747685-T-TACTTCAGG`, the spelling of the survey's table (pmid-36848397#q5), two letters off.
   The scout found it against OMIA and two reviews. Held here on the assembly: on NM_001002934.1 the new letters make a stop at codon 817 of 856, 40 residues lost, as pmid-30050836#q1 prints; the old ones made it at 821.
-  The survey's count for this change (19 dogs with one copy) was made with the survey's own test, so it stays. Other rows that took a small insertion or deletion from that table: the scout compared them with OMIA and found no other wrong.
+  The survey's counts for this change are no longer printed: its table spells the insertion two places off, so its counts cannot be given to the corrected change (the model-reviewer). Other rows that took a small insertion or deletion from that table: the scout compared them with OMIA and found no other wrong.
 
 - **Five more rows, 2026-12-30, the thirteenth batch**, which makes 113 rows, in two new sections and one older one. Tier F: COL6A3's deletion (two American Staffordshire Terriers). Tier A: COL6A1, CARMIL2, CDH23.
   Tier B: COL6A3's early stop found in one litter of Labradors, where no pair is marked a risk. What to know about them:

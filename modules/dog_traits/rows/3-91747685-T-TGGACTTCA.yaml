@@ -11,9 +11,9 @@ verdict_reason: >-
   the breed's blindness prints it (pmid-30050836#q1). Donner 2023's Supplementary Table 1 (pmid-36848397#q5) prints
   the same place with the letters ACTTCAGG, which would land inside codon 817 and put the stop five codons on; its
   letters are two places off, and the row carried them until 2027-01-01 (found by the scout). The table states the build on the line; the paper that did the work prints its change in the gene's own numbering and
-  never on a build, so the position and the evidence come from different papers and the row names both. The counts a
-  reader meets come from Donner's screen of 1,054,293 dogs (pmid-36848397#q1), not from the study that found the
-  change. No weight: this is one change a dog either carries twice or does not. Tier B is neutral here, so the report shows no warning colour: what the paper states is in the row's own words instead, and the colour follows once a study we can read counts the dogs.
+  never on a build, so the position and the evidence come from different papers and the row names both. The row
+  prints no counts from Donner's screen of a million dogs: its table spells the insertion two places off, so nobody can
+  say which letters its test read, and its counts cannot be given to the corrected change (the model-reviewer, 2027-01-01). No weight: this is one change a dog either carries twice or does not. Tier B is neutral here, so the report shows no warning colour: what the paper states is in the row's own words instead, and the colour follows once a study we can read counts the dogs.
 tier:
   value: B
   cites:
@@ -23,9 +23,6 @@ flags:
 - token: 'breed_limited'
   cites:
   - pmid-11124530#q1
-- token: 'counted_elsewhere'
-  cites:
-  - pmid-36848397#q5
 - token: 'position_from_elsewhere'
   cites:
   - pmid-36848397#q5
@@ -38,21 +35,20 @@ genotypes:
     with an inherited blindness: eight extra letters land in the middle of the gene and the protein the rod cells
     need is not built properly. The same work looked for this change in eleven other breeds with a similar blindness
     and found that it is not the answer there, so what it means for a dog that is not a Sloughi is much less
-    certain. In a later screen of 1,054,293 dogs, 0 carried two copies.
+    certain.
 - genotype: T/TGGACTTCA
   state: neutral
   phenotype: 'Early blindness: one copy'
   conclusion: >-
     Your dog carries one copy of the lengthened version and one ordinary copy in the gene PDE6B. One copy is a
     carrier: the blindness this change causes needs two, and a carrier sees normally. It matters for breeding rather
-    than for the dog. In that same screen, 19 dogs carried one copy.
+    than for the dog.
 - genotype: T/T
   state: neutral
   phenotype: 'Early blindness: no copies'
   conclusion: >-
     Your dog carries two ordinary copies in the gene PDE6B and none of the lengthened version. This one cause of
-    inherited blindness is ruled out; others are not. In that screen, 1053864 of the 1,054,293 dogs carried none of
-    it, as your dog does.
+    inherited blindness is ruled out; others are not.
 studies:
 - note: pmid-11124530
   quote: q2
