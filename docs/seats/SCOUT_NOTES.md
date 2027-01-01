@@ -428,5 +428,5 @@ mood_mind_habits:
   (`lift.py`, `lift_all.py` in scout-tools/species; OMIA's whole list is beside them): 91 such rows, 27 rows of the table edited, three ready ones among the moved (VWF, DMD, SERPINE1). None of the wrong places was in
   dog_traits. Not checked this way: EPS8L2 (Zoey genome), SACS and SERAC1 (no place in OMIA), AMN and LHX3 (not found on CanFam3.1). The dog table has 459 ready, 8 to settle, 2 not on CanFam3.1.
   OMIA's own slips: 11 in `scout/database-discrepancies.tsv`; six turn a three-letter residue into a wrong single letter (Lys to L, Glu to G, Asp to N, Trp to T). Four small mistakes in the papers
-  are entries 39 to 42 of `docs/PAPER_DISCREPANCIES.md`, candidates. All wait for the model-reviewer's second read. Kit v0.8.50 is held for the batch of 2027-01-02, 10:05; the pin is v0.8.49.
+  are entries 39 to 42 of `docs/PAPER_DISCREPANCIES.md`, candidates. All wait for the model-reviewer's second read. Kit pin is v0.8.51.
   Next: OMIA's 158 records not placed, with `lift.py`, which needs only OMIA's place.
