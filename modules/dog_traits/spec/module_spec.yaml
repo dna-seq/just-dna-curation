@@ -3,9 +3,9 @@ module:
   name: dog_traits
   title: Dog traits
   report_title: Dog traits
-  description: What a dog's DNA says about 112 changes linked to illness in dogs,
+  description: What a dog's DNA says about 127 changes linked to illness in dogs,
     among them a sensitivity to common medicines, and about its coat colour
-  version: 0.1.12
+  version: 0.1.13
 genome_build: ROS_Cfam_1.0
 species: 9615
 species_name: Canis lupus familiaris

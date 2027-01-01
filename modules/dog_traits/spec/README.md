@@ -1,8 +1,8 @@
-# Dog traits, version 0.1.12
+# Dog traits, version 0.1.13
 
-A module about one dog, for the person who lives with it. It reads 120 places in the dog's DNA, in 107 genes, and says what
-each is known to do. Of them, 112 have been linked to illness in dogs. They concern the eyes and ears, the heart, the lungs, the brain, nerves and
-muscles, the bones and joints, the bladder, the blood, the skin, the jaw, mouth and teeth, the paws, the defence against infections, and the way a dog handles
+A module about one dog, for the person who lives with it. It reads 135 places in the dog's DNA, in 121 genes, and says what
+each is known to do. Of them, 127 have been linked to illness in dogs. They concern the eyes and ears, the heart, the lungs, the brain, nerves and
+muscles, the bones and joints, the bladder, the gut, the blood, the skin, the jaw, mouth and teeth, the paws, the defence against infections, and the way a dog handles
 some common medicines. One more
 goes with legs a little shorter than usual, and two with a blood test that can be misread in a healthy dog. Five decide the
 colour of the coat.
@@ -37,8 +37,8 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
   Two copies raise the chance of the illness, and they are a risk, not a diagnosis. In a study of five breeds, 96 of 100
   sick dogs had two copies, but so did 148 of 437 dogs not found to be ill. Signs usually begin at eight years or later.
   Other illnesses of the back look the same and some can be treated, so a dog with weak hind legs needs a vet.
-- **Sight that fails in adult life, from the light-sensing cells dying:** eight changes. Seven are in the genes PRCD, ABCA4, SLC4A3,
-  TTC8, NECAP1, CNGB1 and BBS2, and the eighth is in RHO. The seven are linked to
+- **Sight that fails in adult life, from the light-sensing cells dying:** ten changes. Nine are in the genes PRCD, ABCA4, SLC4A3,
+  TTC8, NECAP1, CNGB1, BBS2, SAG and IFT122, and the tenth is in RHO. The nine are linked to
   the loss of sight when a dog has two copies of the same change. Other causes are possible. The PRCD change was found in sick dogs of 18 breeds, among them
   Poodles, Cocker Spaniels and Labradors. The ABCA4 change was studied in Labradors, which kept some sight for life. The
   SLC4A3 and TTC8 changes were studied in Golden Retrievers. The loss was most often found at about six years of age with the
@@ -46,6 +46,12 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
   copies lose their sight. The CNGB1 change was studied in Papillons and Phalenes. Its first sign is trouble seeing in dim light,
   at five to six years of age on average, and many of these dogs seem to see well by day for all their lives. The BBS2 change was studied in Shetland Sheepdogs. Four
   dogs with two copies were losing their sight, and two others with two copies were not ill at one and at seven years of age.
+  The SAG change was studied in Basenjis. Of 19 dogs with failing retinas 17 had two copies, and so did one of 18 dogs with healthy eyes, a dog
+  of six years. The first changes show at the back of the eye at about five years of age, and many dogs keep their daylight sight for years.
+  Two of the sick Basenjis had none of the change, so the breed has another cause too. The IFT122 change was studied in Lapponian Herders.
+  All 10 dogs with failing retinas in the first group had two copies, and none of 34 dogs with healthy eyes at ten years or older did. The
+  illness was found at about nine years of age on average, and the loss is slow. Finnish Lapphunds carry the change too, and whether it
+  harms them is not known.
   In English Mastiffs, even one copy of the RHO change was linked to loss of sight. All 26 sick dogs in the study carried it, 23 of
   them once, and none of 21 healthy relatives did.
 - **Raised patches of fluid at the back of the eye, from puppyhood (multifocal retinopathy):** two changes in the gene
@@ -97,14 +103,22 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
 - **A dry nose that crusts and cracks from a young age (nasal parakeratosis):** a change in the gene SUV39H2, studied in
   Labradors. All 26 sick dogs in one study had two copies, and none of the 375 others did. The sick dogs were otherwise
   healthy.
-- **An unsteady walk that begins in youth (hereditary ataxia):** five changes, linked to the condition when a dog has two copies
+- **An unsteady walk that begins in youth (hereditary ataxia):** nine changes, linked to the condition when a dog has two copies
   of the same change. Other causes are possible. The one in the gene VPS11 was studied in Rottweilers, where the walk becomes high-stepping in young adult life and slowly gets
   worse. The one in the gene KCNJ10 was studied in terriers, where it began at two to six months of age; many of those dogs
   also have twitching muscles, and some have seizures. The one in the gene RAB24 was studied in Old English Sheepdogs and Gordon Setters, where it began between six
   months and four years of age and slowly grew worse. The one in the gene ATG4D was studied in Lagotto Romagnolo dogs: 22 of 25 dogs with two
   copies had the unsteady walk, which began at about two years of age on average, and three showed no clear signs. The one in the gene CAPN1
   was studied in Parson Russell Terriers, where the walk is seen from 6 to 12 months of age; 23 of 27 sick dogs had two copies, and none of
-  200 healthy ones did. A seizure or a stiff, overheated dog needs a vet at once.
+  200 healthy ones did. The one in the gene VLDLR was studied in Eurasiers, which walk unsteadily from the time they first walk and do not
+  grow worse with age; all 9 sick dogs had two copies, and none of 25 healthy ones did. The one in the gene SEL1L was studied in Finnish
+  Hounds, where the walk fails at 4 to 12 weeks of age and grows worse fast; all 13 sick puppies had two copies, and none of 241 healthy
+  dogs of the breed did. The one in the gene SNX14 is known from one litter of Hungarian Vizslas: a brother and a sister with two copies
+  were unsteady from two to three months of age, and none of 133 other Vizslas had two copies. The one in the gene SCN8A is known from one
+  family of Alpine Dachsbracke dogs: four puppies with two copies were unsteady from about three weeks of age, and none of 212 healthy
+  dogs of the breed had two copies. The puppies with the SEL1L, SNX14 and SCN8A changes were put to sleep while young. So a grown dog that
+  walks well does not fit the picture of those three, and two copies of one of them in such a dog should be tested again. A seizure or a
+  stiff, overheated dog needs a vet at once.
 - **High pressure in the eye, which hurts and can blind (glaucoma):** two changes, linked to the condition when a dog has two
   copies of the same change. Other causes are possible. The one in the gene ADAMTS17 was studied in Shar-Pei; it is not the
   ADAMTS17 change of the section on the lens, and we have read only the study's summary. The one in the gene ADAMTS10 was
@@ -113,13 +127,15 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
 - **Legs a little shorter than usual on a body of ordinary length:** a change in the gene COL11A2, studied in Labradors from
   working lines. It takes two copies and does not show in every dog. The owners in the study reported no joint disease, so it
   is a matter of build and not an illness.
-- **Bladder stones of cystine, from a leak the kidney cannot stop (cystinuria):** two changes in the gene SLC3A1.
+- **Bladder stones of cystine, from a leak the kidney cannot stop (cystinuria):** three changes, two in the gene SLC3A1 and one in the gene SLC7A9.
   The first was studied in Australian Cattle Dogs. Four of six sick dogs in one study had two copies. One copy of it is a warning for males only, above all
   males that are not castrated. In two small studies three males with one copy had had stones, and two more had much cystine
   in the urine but no stones.
   Five females with one copy had neither, so the risk for a female is uncertain. How many dogs with one copy ever form
   stones is not known. The second was studied in Newfoundlands. All 12 sick dogs tested had two copies, and carriers in the study showed
-  no signs. A dog that strains and passes no urine needs a vet at once.
+  no signs. The third is known from one family of Miniature Pinschers, where one copy was enough to leak cystine into the urine: all eight
+  dogs with one copy did, males and females alike, and four of them had formed stones. No dog with two copies was seen. One family is
+  little to go on, so the module marks no result for the third change as a risk. A dog that strains and passes no urine needs a vet at once.
 - **Paws that feel no pain and can be injured (acral mutilation syndrome):** a change near the gene GDNF, studied
   in 250 dogs of four sporting breeds, among them French Spaniels and Pointers. In the four breeds
   studied, dogs with two copies had reduced pain sensation in their paws. Some puppies lick and bite them from about four months of age and can badly injure them, and one dog that had lost the
@@ -222,9 +238,12 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
 - **A whole-body tremor of puppies that usually fades by four months (hypomyelination):** a change in the gene FNIP2, studied in
   Weimaraners. All 14 sick puppies in the study had two copies. Some dogs keep a fine tremor of the hind legs. A puppy that trembles
   needs a vet, because other causes can be treated.
-- **Failing nerve fibres, with a changed walk and mood before one year of age (neuroaxonal dystrophy):** a change in the gene TECPR2,
-  studied in Spanish Water Dogs. The evidence is four sick dogs, which all had two copies, while none of the other dogs tested did.
-  No treatment is known from the study.
+- **Failing nerve fibres, with a changed walk and mood before one year of age (neuroaxonal dystrophy):** two changes. The one in the gene TECPR2
+  was studied in Spanish Water Dogs. The evidence is four sick dogs, which all had two copies, while none of the other dogs tested did.
+  No treatment is known from the study. The one in the gene PLA2G6 was found in Papillons. All four sick dogs tested had two copies, one
+  of them a cross with a Chihuahua, and none of 250 healthy dogs did. The sick puppies trembled and overreached from three to four months of
+  age, then could no longer stand and lost sight and hearing. Four dogs are few, and what the change does to the protein was not tested, so
+  the module marks no result for it as a risk.
 - **Attacks of cramping legs in a dog that stays awake (paroxysmal dyskinesia):** a change in the gene PIGN, studied in Soft-Coated
   Wheaten Terriers and their crosses with Poodles. All 25 sick dogs had two copies, and none of 1,185 others did. The attacks look
   like epilepsy, but medicines for epilepsy often do not help. In a small study, the medicine acetazolamide helped nine of 11 dogs.
@@ -240,10 +259,12 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
   have other changes, which this module does not read. A dog that collapses needs a vet, because a faint or a seizure can look the same.
 - **Bones and teeth that break easily, from puppyhood (osteogenesis imperfecta):** a change in the gene SERPINH1, known from
   Dachshunds. All 11 sick dogs in the study had two copies, and none of 66 other healthy Dachshunds did. A dog with one copy is a carrier.
-- **Sudden death of young dogs, from a diseased heart muscle (dilated cardiomyopathy):** a change in the gene ABCC9, known from
+- **Sudden death of young dogs, from a diseased heart muscle (dilated cardiomyopathy):** two changes. The one in the gene ABCC9 is known from
   Manchester Terriers and English Toy Terriers. All 26 sick dogs in the study had two copies, and none of 398 healthy adults did.
   The dogs look well beforehand and most often die by six months of age, some of them after an anaesthetic or exercise. A vet should know
-  of two copies before any anaesthetic.
+  of two copies before any anaesthetic. The one in the gene YARS2 was found in Belgian Shepherds: three puppies with two copies died at
+  about eight weeks of age with a damaged heart muscle. Among 471 other Belgian Shepherds 128 had one copy and none had two. One copy is
+  common in the breed, above all in Malinois, and the study ties no illness to it; two dogs with one copy can have puppies that die young.
 - **Collapse, muscle pain and dark urine after long exercise, from fats the muscles cannot burn:** a change in the gene ACADVL, known
   from German Hunting Terriers. All ten sick dogs in the study had two copies, and none of 110 healthy ones did. Signs came after 30 to
   120 minutes of exercise. A dog that collapses or passes dark urine needs a vet at once.
@@ -320,6 +341,33 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
   related French Bulldogs with two copies. As puppies they had thick neck muscles, a large tongue and trouble swallowing. The study did
   not test whether their muscles stayed tense, and two related dogs are little to go on, so no result is marked a risk. A puppy that
   chokes or struggles to swallow needs a vet.
+- **Weak, unsteady legs in young dogs, from the white matter of the spinal cord wasting (leukoencephalomyelopathy):** two changes in
+  the gene NAPEPLD. The white matter is the sheathed nerve fibres that carry signals to the legs. The first was studied in Leonbergers, where
+  all 27 sick dogs had two copies. They fell ill between about one and four years of age: they grew weak and unsteady and no longer knew
+  where their feet were. Not every dog with two copies falls ill, since 6 of 574 Leonbergers with no nerve trouble by eight years of age had
+  two copies as well. The second was found in Rottweilers: all four sick dogs had two copies, and none of 229 other Rottweilers did. Four
+  dogs are few, so the module marks no result for the second change as a risk. Great Danes carry it too, and no Great Dane with two copies
+  has been seen. A dog that stumbles or drags its feet needs a vet.
+- **A short, malformed spine and ribs at birth (spondylocostal dysostosis):** a change in the gene HES7, found in one litter of Miniature
+  Schnauzers. Three puppies with two copies were born with a short body, misshapen bones of the spine and few, fused ribs, and were
+  stillborn or died within hours. Both parents had one copy and showed no outward sign, and none of 117 other Miniature Schnauzers carried
+  the change. One litter is little to go on, so no result is marked a risk. No living dog with two copies has been described, so such a
+  result in a living dog should be tested again. What matters for breeding is one copy: two dogs with one copy can have puppies that die
+  at birth.
+- **Skin that peels from birth, with a thin coat (skin fragility syndrome):** a change in the gene PKP1, found in one family of
+  Chesapeake Bay Retrievers. Puppies with two copies had skin that came off from birth, first on the nose and the paw pads, and a thin
+  coat. Their skin lacked a protein that holds skin cells together. Nine puppies of the family were sick: six died within days, and the
+  three that were tested, all with two copies, were put to sleep at three months. Their parents and other relatives with one copy had
+  healthy skin. A grown dog with healthy skin does not fit this picture, so two copies in such a dog should be tested again.
+- **Lungs that fail in newborn puppies:** a change in the gene LAMP3, studied in Airedale Terriers. The newborn puppy is weak, will not
+  suckle and struggles for breath. All 25 sick puppies in the study had two copies, and all died or were put to sleep, most within four
+  days. Their parents had one copy and were well. One grown Airedale with two copies is known, a mother of sick puppies that was healthy
+  at six years, so a grown dog can carry two copies and be well. A dog with two copies passes one copy to every puppy.
+- **A gut that loses protein, with diarrhoea and weight loss (Lundehund syndrome):** a change in the gene P3H2, studied in Norwegian
+  Lundehunds. The dog has diarrhoea, vomits and loses weight, with first signs between two and a half and ten and a half years of age.
+  All 15 sick Lundehunds in the study had two copies, and so did 7 of 15 healthy ones. So two copies do not tell a sick Lundehund from a
+  healthy one, and the module marks no result as a risk. Whether the healthy dogs with two copies fall ill later is not known. A dog with
+  diarrhoea that does not pass, or one that loses weight, needs a vet.
 - **Coat colour: brown, solid black, or red to yellow:** five changes that are read together. Brown needs two changes, from
   any of three places. One copy of the solid black change is enough. Two copies of the red change hide the other two in the coat,
   though not in the nose. A coat colour is neither good nor bad for the dog.
@@ -337,7 +385,7 @@ puppies, and the bladder stones of cystine.
 | Urate stones in the bladder, from a leak the kidney cannot stop | not applicable | not applicable | One change causes the leak when a dog carries it twice; water and diet affect whether a stone forms |
 | Blindness that begins in the first months of life, from the light-sensing cells failing | not applicable | not applicable | Each change acts by itself when a dog carries it twice |
 | Weak, wobbly hind legs in old age, from a failing spinal cord (degenerative myelopathy) | not yet found | not yet found | Two copies raise the chance of this illness, and other genes shift it; nobody here has a figure for how much of it runs in families |
-| Sight that fails in adult life, from the light-sensing cells dying | not applicable | not applicable | The changes in PRCD and ABCA4 cause it when a dog carries one twice; the one in SLC4A3 and the one in TTC8 go with it in Golden Retrievers that carry one of them twice; the one in CNGB1 goes with night blindness in Papillons and Phalenes that carry it twice; the one in BBS2 goes with late loss of sight in Shetland Sheepdogs that carry it twice; the one in RHO goes with it in English Mastiffs that carry it even once; the evidence for the one in NECAP1 is a single litter, and other changes cause the same loss |
+| Sight that fails in adult life, from the light-sensing cells dying | not applicable | not applicable | The changes in PRCD and ABCA4 cause it when a dog carries one twice; the one in SLC4A3 and the one in TTC8 go with it in Golden Retrievers that carry one of them twice; the one in CNGB1 goes with night blindness in Papillons and Phalenes that carry it twice; the one in BBS2 goes with late loss of sight in Shetland Sheepdogs that carry it twice; the one in RHO goes with it in English Mastiffs that carry it even once; the evidence for the one in NECAP1 is a single litter, and other changes cause the same loss; two more changes go with it, in Basenjis and in Lapponian Herders that carry one of them twice; a few Basenjis do not fit |
 | Raised patches of fluid at the back of the eye, from puppyhood (multifocal retinopathy) | not applicable | not applicable | Two changes go with it, one in mastiff breeds and Great Pyrenees and one in the Coton de Tulear; a dog needs two copies of the same one |
 | A lens that slips out of place in the eye, which hurts and can blind (lens luxation) | not applicable | not applicable | One change causes it when a dog carries it twice, and one copy carries a low risk; some breeds have another cause |
 | Collapse after hard exercise, with weak hind legs | not applicable | not applicable | One change brings it to most dogs that carry it twice; dogs also collapse for other reasons |
@@ -352,10 +400,10 @@ puppies, and the bladder stones of cystine.
 | Teeth with poor enamel, the hard outer layer | not applicable | not applicable | One change goes with it in one litter of Parson Russell Terriers |
 | Few but large platelets in a healthy dog, which a blood test can misread | not applicable | not applicable | One change goes with it in Norfolk and Cairn Terriers that carry it twice |
 | A dry nose that crusts and cracks from a young age (nasal parakeratosis) | not applicable | not applicable | One change goes with it in Labradors that carry it twice |
-| An unsteady walk that begins in youth (hereditary ataxia) | not applicable | not applicable | One change goes with it in Rottweilers, another in Jack Russell and related terriers, and another in Old English Sheepdogs and Gordon Setters, in dogs that carry one of them twice; two more changes go with it, in Lagotto Romagnolo dogs and in Parson Russell Terriers, in dogs that carry one of them twice; three of 25 such Lagotto dogs had no clear signs; there are many other causes |
+| An unsteady walk that begins in youth (hereditary ataxia) | not applicable | not applicable | One change goes with it in Rottweilers, another in Jack Russell and related terriers, and another in Old English Sheepdogs and Gordon Setters, in dogs that carry one of them twice; two more changes go with it, in Lagotto Romagnolo dogs and in Parson Russell Terriers, in dogs that carry one of them twice; three of 25 such Lagotto dogs had no clear signs; there are many other causes; four more changes go with it in dogs that carry one of them twice: in Finnish Hounds, in Eurasiers, in one litter of Hungarian Vizslas and in one family of Alpine Dachsbracke dogs |
 | High pressure in the eye, which hurts and can blind (glaucoma) | not applicable | not applicable | One change goes with it in Shar-Pei and another in Beagles, in dogs that carry one of them twice |
 | Legs a little shorter than usual on a body of ordinary length | not applicable | not applicable | One change goes with it in working Labradors that carry it twice; it is a matter of build, not an illness |
-| Bladder stones of cystine, from a leak the kidney cannot stop (cystinuria) | not yet found | not yet found | One change goes with the stones in Australian Cattle Dogs that carry it twice, and in some males that carry it once; for females with one copy the risk is uncertain, and how many dogs with one copy form stones is not known; another change goes with the stones in Newfoundlands that carry it twice, and carriers in the study showed no signs |
+| Bladder stones of cystine, from a leak the kidney cannot stop (cystinuria) | not yet found | not yet found | One change goes with the stones in Australian Cattle Dogs that carry it twice, and in some males that carry it once; for females with one copy the risk is uncertain, and how many dogs with one copy form stones is not known; another change goes with the stones in Newfoundlands that carry it twice, and carriers in the study showed no signs; one more change goes with a leak of cystine in one family of Miniature Pinschers that carry it once |
 | Paws that feel no pain and can be injured (acral mutilation syndrome) | not applicable | not applicable | One change goes with it in four sporting breeds, in dogs that carry it twice; in other breeds the risk is less certain |
 | Heavy bleeding after surgery or injury, from platelets that do not work well | not applicable | not applicable | One change goes with it in German Shepherds that carry it twice, and another in Greater Swiss Mountain Dogs, where a dog with one copy bled too |
 | A clotting test that is slow in a dog that does not bleed (prekallikrein deficiency) | not applicable | not applicable | One change was found in a single dog; it is not known to make a dog ill |
@@ -380,13 +428,13 @@ puppies, and the bladder stones of cystine.
 | Stones of xanthine in the bladder and kidneys, from a missing step in the body (xanthinuria) | not applicable | not applicable | One change goes with it in Cavalier King Charles Spaniels, and in one English Cocker Spaniel, that carry it twice; the main comparison had four sick dogs, and another sick Cavalier was found later |
 | Sore paws, infections and poor growth from the first weeks of life (lethal acrodermatitis) | not applicable | not applicable | One change goes with it in Bull Terriers and Miniature Bull Terriers that carry it twice |
 | A whole-body tremor of puppies that usually fades by four months (hypomyelination) | not applicable | not applicable | One change goes with it in Weimaraners that carry it twice |
-| Failing nerve fibres, with a changed walk and mood before one year of age (neuroaxonal dystrophy) | not applicable | not applicable | One change goes with it in Spanish Water Dogs that carry it twice; the evidence is four sick dogs |
+| Failing nerve fibres, with a changed walk and mood before one year of age (neuroaxonal dystrophy) | not applicable | not applicable | One change goes with it in Spanish Water Dogs that carry it twice; the evidence is four sick dogs; one more change was found in four sick Papillons that carry it twice |
 | Attacks of cramping legs in a dog that stays awake (paroxysmal dyskinesia) | not applicable | not applicable | One change goes with it in Soft-Coated Wheaten Terriers and their Poodle crosses that carry it twice |
 | Deafness with a tilted head, from an inner ear that fails in puppies | not applicable | not applicable | One change was found in one sick Doberman puppy; whether it causes the condition is still uncertain |
 | Bent bones, cloudy eyes and weak legs in puppies, from an enzyme that is missing (mucopolysaccharidosis) | not applicable | not applicable | One change goes with it in German Shepherds and their crosses that carry it twice, and in one mixed-breed puppy of other descent |
 | Sleepiness by day and sudden collapse, from a wakefulness signal that does not arrive (narcolepsy) | not applicable | not applicable | One change goes with it in Labradors that carry it twice; Dobermans and Dachshunds have other changes, which the module does not read |
 | Bones and teeth that break easily, from puppyhood (osteogenesis imperfecta) | not applicable | not applicable | One change goes with it in Dachshunds that carry it twice |
-| Sudden death of young dogs, from a diseased heart muscle (dilated cardiomyopathy) | not applicable | not applicable | One change goes with it in Manchester Terriers and English Toy Terriers that carry it twice |
+| Sudden death of young dogs, from a diseased heart muscle (dilated cardiomyopathy) | not applicable | not applicable | One change goes with it in Manchester Terriers and English Toy Terriers that carry it twice; one more change was found in three Belgian Shepherd puppies that carried it twice |
 | Collapse, muscle pain and dark urine after long exercise, from fats the muscles cannot burn | not applicable | not applicable | One change goes with it in German Hunting Terriers that carry it twice |
 | Skin that tears and scars easily, with loose joints (Ehlers-Danlos syndrome) | not applicable | not applicable | One change goes with it in Alapaha Blue Blood Bulldogs and Pit Bull Terriers that carry it twice; two more were each found in a single dog, a Doberman Pinscher and a Catahoula Leopard Dog |
 | A cleft of the lip and palate from birth, with joined toes | not applicable | not applicable | One change goes with it in Nova Scotia Duck Tolling Retrievers that carry it twice; the breed has clefts from other causes too |
@@ -406,13 +454,18 @@ puppies, and the bladder stones of cystine.
 | Sight loss with attacks of tremor in grown dogs | not applicable | not applicable | One change was found in one litter of Cirneco dell'Etna; the evidence is two sick brothers |
 | Blood calcium that stays high in a dog with few signs | not applicable | not applicable | One change is known from a single dog |
 | Thick muscles and trouble swallowing in puppies, from a gene that lets muscle relax | not applicable | not applicable | One change was found in two related French Bulldogs |
+| Weak, unsteady legs in young dogs, from the white matter of the spinal cord wasting (leukoencephalomyelopathy) | not applicable | not applicable | One change goes with it in Leonbergers that carry it twice, though a few dogs with two copies stay well; another was found in four sick Rottweilers |
+| A short, malformed spine and ribs at birth (spondylocostal dysostosis) | not applicable | not applicable | One change was found in one litter of Miniature Schnauzers; puppies with two copies died at birth |
+| Skin that peels from birth, with a thin coat (skin fragility syndrome) | not applicable | not applicable | One change goes with it in one family of Chesapeake Bay Retrievers, in puppies that carry it twice |
+| Lungs that fail in newborn puppies | not applicable | not applicable | One change goes with it in Airedale Terriers that carry it twice; one grown dog with two copies was well |
+| A gut that loses protein, with diarrhoea and weight loss (Lundehund syndrome) | not applicable | not applicable | One change is carried twice by every sick Norwegian Lundehund studied and by about half of the healthy ones, so it does not tell them apart |
 | Coat colour: brown, solid black, or red to yellow | not applicable | not applicable | Each change sets the colour by itself or together with one of the others |
 
 ## What this module cannot tell you
 
 - **Nothing about how common a version is.** No reference collection for dogs supports a word such as "rare". Where a count is
   given, it is a count of the dogs in one named study or screen.
-- **Nothing about the genes left out.** This is an early version with 120 places. Many more inherited illnesses
+- **Nothing about the genes left out.** This is an early version with 135 places. Many more inherited illnesses
   are known and not yet in it, and so are the coat's pattern (ASIP) and the diluted blue or fawn coat (MLPH). Their absence
   says nothing about your dog.
 - **A place missing from a dog's file is not a result.** Many files list only the places where the dog differs from the reference
@@ -424,6 +477,17 @@ puppies, and the bladder stones of cystine.
   letters. We have not seen a dog's file with this change.
 - **The haemophilia result can be missed in a male.** He has one X chromosome, and some files write one letter there instead of
   two. The place may then be shown as not read, even in a dog that has the change.
+
+## What changed in 0.1.13
+
+- **Fifteen more places.** Five sections are new: weak legs from a wasting of the spinal cord's white matter, a short, malformed spine at
+  birth, skin that peels from birth, lungs that fail in newborn puppies, and a gut that loses protein.
+- The section on an unsteady walk gained four places and the one on sight that fails in adult life two. The sections on failing nerve
+  fibres, cystine stones and sudden death of young dogs gained one each.
+- Eight of the fifteen changes are known from puppies that died or were put to sleep young. A grown, healthy dog with two copies of one
+  of them does not fit that picture, and its text asks for the test to be repeated.
+- Five of the fifteen mark no result as a risk, because the evidence is one family or a few dogs, or because two copies do not tell sick
+  dogs from healthy ones.
 
 ## What changed in 0.1.12
 
@@ -549,7 +613,10 @@ The first release: ten places in the DNA, in four sections.
   PMID 28493971 for COL7A1; PMID 42650767 for AGRN; PMID 21234413 for CLN6; PMID 26438297 for COL6A1;
   PMIDs 37706358 and 32439203 for COL6A3; PMID 38535207 for CARMIL2; PMID 36308003 for CDH23;
   PMID 38710903 for CARD9; PMID 25275565 for ARHGEF10; PMID 38153936 for COL11A1; PMID 38397227 for AMPD2; PMID 38473107 for CLCN1;
-  PMID 41742529 for CASR; PMID 41057024 for ALOXE3. Positions and dog counts of the disease changes: Donner 2023 (PMID 36848397).
+  PMID 41742529 for CASR; PMID 41057024 for ALOXE3;
+  PMID 22719266 for SEL1L; PMID 25668033 for VLDLR; PMID 27566131 for SNX14; PMID 31083464 for SCN8A; PMID 24019744 for SAG;
+  PMID 33606121 for IFT122; PMID 29643404 for NAPEPLD; PMID 32150563 for LAMP3; PMID 22384142 for PKP1; PMID 25659135 for HES7;
+  PMID 27485430 for P3H2; PMID 32183361 for YARS2; PMID 28107443 for PLA2G6; PMID 24001348 for SLC7A9. Positions and dog counts of the disease changes: Donner 2023 (PMID 36848397).
 - **Positions.** The rows stand on CanFam3.1, the assembly their papers use. For the published tables each position is recomputed on
   the newest assembly, ROS_Cfam_1.0, and its letters are checked there. The papers for the brown and red changes print no position,
   so those four were worked out from the protein change on CanFam3.1; the solid black one comes from a later paper (PMID 31658272).
