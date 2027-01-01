@@ -1,7 +1,7 @@
-# Dog traits, version 0.1.13
+# Dog traits, version 0.1.14
 
-A module about one dog, for the person who lives with it. It reads 135 places in the dog's DNA, in 121 genes, and says what
-each is known to do. Of them, 127 have been linked to illness in dogs. They concern the eyes and ears, the heart, the lungs, the brain, nerves and
+A module about one dog, for the person who lives with it. It reads 150 places in the dog's DNA, in 135 genes, and says what
+each is known to do. Of them, 142 have been linked to illness in dogs. They concern the eyes and ears, the heart, the lungs, the brain, nerves and
 muscles, the bones and joints, the bladder, the gut, the blood, the skin, the jaw, mouth and teeth, the paws, the defence against infections, and the way a dog handles
 some common medicines. One more
 goes with legs a little shorter than usual, and two with a blood test that can be misread in a healthy dog. Five decide the
@@ -75,11 +75,16 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
 - **Loss of balance in adult life, from waste that builds up in the brain (ceroid lipofuscinosis):** a change in the gene
   ARSG, studied in American Staffordshire Terriers. All 138 sick dogs in one study had two copies, and so did 4 of 181
   well ones. In most, it began between three and five years of age with stumbling on turns, slopes or stairs.
-- **Scaly, flaking skin from puppyhood (ichthyosis):** three changes. Two are linked to the condition when a dog has two copies of the
+- **Scaly, flaking skin from puppyhood (ichthyosis):** five changes. Four are linked to the condition when a dog has two copies of the
   same change. Other causes are possible. The one in the gene PNPLA1 was studied in Golden Retrievers, where it is often mild. The one in the gene NIPAL4 was studied in American
   Bulldogs: all 40 sick dogs had two copies, and none of the 760 well ones did. Skin and ear infections can follow, and a
   vet can treat them. The third, in the gene ALOXE3, is known from one Chihuahua with two copies, whose skin shed large white scales from 12
-  weeks of age. The study's authors call its meaning uncertain, so the module marks no result for that change as a risk.
+  weeks of age. The study's authors call its meaning uncertain, so the module marks no result for that change as a risk. The one in the
+  gene ABHD5 was studied in one wide family of Golden Retrievers in North America: all 14 sick dogs had two copies, and none of 72 healthy
+  relatives did. Its scales are large and white to grey, and breeders found it worse than the breed's better-known scaly skin. None of
+  396 Golden Retrievers from Europe carried it. The one in the gene SLC27A4 was studied in Great Danes: all 15 sick puppies had two copies,
+  and none of 234 other Great Danes did. Their skin was thick, deeply wrinkled and scaling from birth, and all were put to sleep within
+  six weeks. So a grown Great Dane with sound skin does not fit that picture, and two copies in such a dog should be tested again.
 - **Bleeding that is slow to stop (von Willebrand disease type 1):** a change in the gene VWF leaves the blood with little of a
   protein that helps wounds stop bleeding. In a study of Kromfohrländer dogs, 45.5 % of those with two copies had shown
   bleeding signs, and so had 23.2 % of those with one. In most other breeds the illness is said to take two copies. A vet
@@ -212,9 +217,11 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
   American Cocker Spaniels, Whippets and mixed dogs, and no study counts how many dogs with two copies stay well. The evidence for the
   other is four sick Wachtelhunds from one line. Hard exercise, heat, panting and long barking can bring on an attack. Dark urine, pale
   gums or sudden weakness needs a vet at once.
-- **Paw pads that grow thick and crack (footpad hyperkeratosis):** a change in the gene FAM83G, studied in Kromfohrlaenders and Irish
+- **Paw pads that grow thick and crack (footpad hyperkeratosis):** two changes. The one in the gene FAM83G was studied in Kromfohrlaenders and Irish
   Terriers. All 36 sick dogs in the study had two copies, and none of 201 well dogs of these breeds did. Cracks can become infected
-  and make a dog lame.
+  and make a dog lame. The one in the gene DSG1 was found in one Rottweiler with two copies, whose pads were thick with hard horn and
+  cracked by six months of age. None of 15 other Rottweilers carried it. No family and no second dog has been studied, so it is not
+  settled that this change was the cause, and the module marks no result for it as a risk.
 - **Puppy seizures that usually stop by four months (juvenile epilepsy):** a change in the gene LGI2, studied in Lagotto Romagnolo
   dogs. With two copies most puppies have seizures, which begin at five to nine weeks of age. A few dogs with one copy have them too:
   in one group it was one of 14. A puppy with seizures needs a vet, and so does a grown dog that has one.
@@ -281,9 +288,13 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
   study read here does not say how many dogs were sick. The other was found in a single German Shepherd. In laboratory tests the light
   channel did not work with either change. The eye looks ordinary when a vet examines it, so the illness shows in how the dog finds its
   way in bright light.
-- **Muscles that waste from about six months of age (centronuclear myopathy):** a change in the gene BIN1, known from Great Danes.
+- **Muscles that waste from about six months of age (centronuclear myopathy):** two changes. The one in the gene BIN1 is known from Great Danes.
   All five sick dogs in the study had two copies, and none of 112 healthy Great Danes had the change. The dogs tire and cannot keep up.
-  The study does not say how they fared.
+  The study does not say how they fared. The one in the gene DNM2 was found in one Border Collie and in the litter bred from him for
+  research. In that family one copy was enough: the father collapsed on his hind legs after exercise from about one year of age, and all
+  four puppies with one copy lost muscle and walked slightly hampered, while the one puppy without it stayed healthy. The illness was mild
+  and grew worse slowly. No second family is known and no dog with two copies has been described, so the module marks no result for this
+  change as a risk; the text for one copy tells what was found.
 - **Short, bent legs with eye defects from puppyhood (oculoskeletal dysplasia):** a change in the gene COL9A3, known from Northern
   Inuit Dogs. All seven sick dogs in the study had two copies, and none of 116 healthy dogs of the breed did. The eyes are large, the
   lens can be clouded, and the retina can come loose and leave the eye blind, as it had in five of the seven. Labrador Retrievers and
@@ -302,9 +313,16 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
   One is known from Miniature Pinschers: every tested dog of the breed with these signs had two copies, and healthy dogs did not. Sick
   dogs need much nursing and are put to sleep as puppies or young adults. The other was found in a single Great Dane puppy, so the
   module marks no result for it as a risk. Miniature Schnauzers have a third change, which this module does not read.
-- **Skin and a mouth that blister from birth (epidermolysis bullosa):** a change in the gene COL7A1, known from Central Asian Shepherd
+- **Skin and a mouth that blister from birth (epidermolysis bullosa):** four changes. The one in the gene COL7A1 is known from Central Asian Shepherd
   Dogs. The evidence is two newborn puppies of one litter with two copies and severe blisters, in whose skin the anchoring protein was
   missing. Golden Retrievers have another change of this gene, which this module does not read.
+  The other three are each known from one litter. The one in the gene PLEC was found in Eurasiers: three puppies with two copies had
+  ulcers on the lips, tongue, nose, pads and belly, and the protein the gene makes was weak or missing in their skin. The one in the gene
+  LAMA3 was found in Australian Cattle Dog crosses: two puppies with two copies had raw, blistered skin from birth. The one in the gene
+  LAMB3 was found in Australian Shepherds: two puppies with two copies had ulcers of the skin, paw pads and mouth from their first weeks,
+  and none of 245 healthy Australian Shepherds had two copies. All these puppies were put to sleep young. For the LAMA3 and LAMB3 changes
+  the module marks no result as a risk, because one litter is little to go on. A grown dog with sound skin does not fit the picture of any
+  of the three, so two copies in such a dog should be tested again.
 - **Weak hind legs in grown dogs, with a shifting or crouched stance (a myasthenic syndrome of Dobermans):** a change in the gene AGRN,
   known from Doberman Pinschers. The dog lifts and shifts its hind legs in turn while standing, or stands crouched and hops. All 28 sick
   Dobermans in the study had two copies, and of 31 dogs with two copies 28 were sick, at ages from 11 months to 8 years. About 3 in 100
@@ -368,6 +386,37 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
   All 15 sick Lundehunds in the study had two copies, and so did 7 of 15 healthy ones. So two copies do not tell a sick Lundehund from a
   healthy one, and the module marks no result as a risk. Whether the healthy dogs with two copies fall ill later is not known. A dog with
   diarrhoea that does not pass, or one that loses weight, needs a vet.
+- **Muscles that break down and waste from puppyhood or youth (muscular dystrophy):** four changes in four genes. The one in the gene
+  SGCA was studied in Miniature Dachshunds: every sick dog tested had two copies, in families from Australia and in single dogs from South
+  Africa and California, and none of 110 other dachshunds carried the change. The signs began at 7 to 17 months of age and differed from
+  dog to dog: weakness and dark urine after a long walk, trouble swallowing, or no outward sign at all, with only a very high muscle
+  enzyme in the blood. The one in the gene LARGE1 is known from one family of Labrador Retrievers: all four sick puppies tested had two
+  copies, and none of 87 close relatives did. The puppies gained little weight in their first week, could not suckle or swallow well, and
+  those that lived to six weeks were put to sleep. The one in the gene LAMA2 was found in one Italian Greyhound with two copies, which
+  lost muscle all over and grew poorly from two months of age; none of 14 healthy Italian Greyhounds had two copies. The one in the gene
+  SGCD was found in one Lagotto Romagnolo with two copies, which moved unwillingly at seven months, could not walk a month later and was put to sleep; none of 770 other
+  dogs of the breed carried it. No family of that dog was studied, so it is not settled that the change was the cause, and the module
+  marks no result for it as a risk. For a dog with two copies of the SGCA change, a blood test for the muscle enzyme creatine kinase is a
+  first step at the vet.
+- **Male puppies that grow weak in their first weeks and die young (X-linked myotubular myopathy):** two changes in the gene MTM1, which
+  lies on the X chromosome. A male has one X chromosome and so one copy of this gene; a female has two. The first was found in one family
+  of Rottweilers: all four male puppies with the change grew weak from 7 to 11 weeks of age, could not hold their heads up, and were put
+  to sleep at about three months or sooner. None of 76 unrelated Rottweilers carried it. The second was found in one family of Boykin
+  Spaniels: all four male puppies with the change fell ill in their first weeks, and three died within two weeks of birth. Females with one
+  changed copy and one ordinary copy were healthy in both families. About half of such a female's sons get the change and fall ill, and
+  about half of her daughters carry it as she does. No female with two changed copies has been described. A grown, strong dog whose
+  result shows only the changed version does not fit this picture, and its test should be repeated.
+- **A stored sugar that fills muscle and heart, with vomiting and weakness (Pompe disease):** a change in the gene GAA, studied in
+  Finnish and Swedish Lapphunds. The body cannot break down a stored sugar, glycogen, which then fills muscle and heart. All three sick
+  dogs tested had two copies, and no healthy dog did. The two Finnish Lapphunds fell ill at 7 and 12 months of age: they vomited mucus,
+  brought food back up, panted and grew weaker. About 5 in 100 healthy Finnish Lapphunds in the study had one copy, and about 2 in 100
+  Lapponian Herders. The parents of the sick dogs had one copy and were healthy.
+- **Scaling skin, hair loss and sore joints from the dog's own defence (exfoliative cutaneous lupus erythematosus):** a change in the gene
+  UNC93B1, studied in German Shorthaired Pointers. The dog's own defence against infections attacks its skin. In the study, 23 of 24 sick
+  pointers had two copies, and none of 520 pointers without the illness did. One sick Vizsla had two copies too. One sick pointer had no
+  copy at all, so the illness has another cause as well. It starts in young dogs with hair loss, crusts and red patches of skin, and later
+  the joints often hurt badly. Medicines that calm the defence often help only for a time. About 12 in 100 German Shorthaired Pointers
+  without the illness had one copy in the study, and no dog with one copy had the illness.
 - **Coat colour: brown, solid black, or red to yellow:** five changes that are read together. Brown needs two changes, from
   any of three places. One copy of the solid black change is enough. Two copies of the red change hide the other two in the coat,
   though not in the nose. A coat colour is neither good nor bad for the dog.
@@ -392,7 +441,7 @@ puppies, and the bladder stones of cystine.
 | Slow blood clotting, with a mild tendency to bleed (factor VII deficiency) | not applicable | not applicable | One change causes it when a dog carries it twice |
 | Bouts of fever and swollen joints in Shar-Pei | not yet found | not yet found | One change goes with the illness in Shar-Pei, already with one copy; nobody here has a figure for how much of it runs in families |
 | Loss of balance in adult life, from waste that builds up in the brain (ceroid lipofuscinosis) | not applicable | not applicable | One change causes it in most dogs that carry it twice |
-| Scaly, flaking skin from puppyhood (ichthyosis) | not applicable | not applicable | One change in Golden Retrievers and another in American Bulldogs cause it when a dog carries one of them twice; in Golden Retrievers it is often mild; one more change is known from a single dog, a Chihuahua |
+| Scaly, flaking skin from puppyhood (ichthyosis) | not applicable | not applicable | One change in Golden Retrievers and another in American Bulldogs cause it when a dog carries one of them twice; in Golden Retrievers it is often mild; one more change is known from a single dog, a Chihuahua; two more changes go with it in dogs that carry one of them twice: in one family of Golden Retrievers and in Great Dane puppies |
 | Bleeding that is slow to stop (von Willebrand disease type 1) | not yet found | not yet found | One change raises the chance of bleeding, already with one copy in one breed; nobody here has a figure for how much of it runs in families |
 | Vitamin B12 that the gut cannot take up, which can be treated | not applicable | not applicable | One change goes with it in Border Collies that carry it twice; other changes cause the same illness |
 | Males born with a womb beside their male organs (persistent Müllerian duct syndrome) | not applicable | not applicable | One change causes it in male Miniature Schnauzers that carry it twice |
@@ -421,7 +470,7 @@ puppies, and the bladder stones of cystine.
 | Fever and infections in young dogs, because white blood cells do not leave the bone marrow (trapped neutrophil syndrome) | not applicable | not applicable | One change goes with it in Border Collies, their crosses and mixed dogs that carry it twice; a few of them are only mildly ill |
 | A short upper jaw and loose kneecaps from birth (van den Ende-Gupta syndrome) | not applicable | not applicable | One change goes with it in Wire Fox Terriers that carry it twice; the evidence is six dogs |
 | Dark urine and weakness after hard exercise, because red blood cells break (phosphofructokinase deficiency) | not applicable | not applicable | One change goes with it in Spaniels, Whippets and mixed dogs that carry it twice, and another in Wachtelhunds |
-| Paw pads that grow thick and crack (footpad hyperkeratosis) | not applicable | not applicable | One change goes with it in Kromfohrlaenders, Irish Terriers and mixed dogs that carry it twice |
+| Paw pads that grow thick and crack (footpad hyperkeratosis) | not applicable | not applicable | One change goes with it in Kromfohrlaenders, Irish Terriers and mixed dogs that carry it twice; one more change was found in one Rottweiler |
 | Puppy seizures that usually stop by four months (juvenile epilepsy) | not applicable | not applicable | One change causes it in most Lagotto Romagnolo puppies that carry it twice, and now and then in one that carries it once |
 | A thyroid gland that fails from birth and swells (hypothyroidism with goitre) | not applicable | not applicable | One change goes with it in one family of Shih Tzus; the evidence is one sick dog and eight healthy relatives. Another goes with it in Toy Fox Terriers and Rat Terriers that carry it twice |
 | A running nose, cough and lung infections from the first weeks of life (primary ciliary dyskinesia) | not applicable | not applicable | One change goes with it in Alaskan Malamutes that carry it twice; the evidence is three sick dogs; a second change goes with it in Old English Sheepdogs that carry it twice |
@@ -439,13 +488,13 @@ puppies, and the bladder stones of cystine.
 | Skin that tears and scars easily, with loose joints (Ehlers-Danlos syndrome) | not applicable | not applicable | One change goes with it in Alapaha Blue Blood Bulldogs and Pit Bull Terriers that carry it twice; two more were each found in a single dog, a Doberman Pinscher and a Catahoula Leopard Dog |
 | A cleft of the lip and palate from birth, with joined toes | not applicable | not applicable | One change goes with it in Nova Scotia Duck Tolling Retrievers that carry it twice; the breed has clefts from other causes too |
 | Blindness in daylight from the first months of life, with sight kept in dim light (achromatopsia) | not applicable | not applicable | Two changes of one gene go with it in dogs that carry one of them twice: one in a family of Labrador Retrievers, one found in a single German Shepherd |
-| Muscles that waste from about six months of age (centronuclear myopathy) | not applicable | not applicable | One change goes with it in Great Danes that carry it twice; the evidence is five sick dogs |
+| Muscles that waste from about six months of age (centronuclear myopathy) | not applicable | not applicable | One change goes with it in Great Danes that carry it twice; the evidence is five sick dogs; one more change was found in one Border Collie and the litter bred from him, where one copy was enough |
 | Short, bent legs with eye defects from puppyhood (oculoskeletal dysplasia) | not applicable | not applicable | One change goes with it in Northern Inuit Dogs that carry it twice; Labrador Retrievers and Samoyeds have other changes, which this module does not read |
 | Seizures, crying out and deep sleep in young puppies (succinic semialdehyde dehydrogenase deficiency) | not applicable | not applicable | One change goes with it in Salukis that carry it twice |
 | Bones that do not harden in puppies, with poor growth and seizures (hypophosphatasia) | not applicable | not applicable | One change goes with it in Karelian Bear Dogs that carry it twice |
 | Lungs that fail in young dogs (acute respiratory distress syndrome) | not applicable | not applicable | One change goes with it in Dalmatians that carry it twice |
 | Cloudy eyes, bent bones and stunted growth, from waste in the cells (mucopolysaccharidosis VI) | not applicable | not applicable | One change goes with it in Miniature Pinschers that carry it twice; another was found in a single Great Dane; Miniature Schnauzers have a third, which this module does not read |
-| Skin and a mouth that blister from birth (epidermolysis bullosa) | not applicable | not applicable | One change goes with it in Central Asian Shepherd Dogs that carry it twice; the evidence is two puppies of one litter |
+| Skin and a mouth that blister from birth (epidermolysis bullosa) | not applicable | not applicable | One change goes with it in Central Asian Shepherd Dogs that carry it twice; the evidence is two puppies of one litter; three more changes were each found in one litter: of Australian Cattle Dog crosses, of Australian Shepherds and of Eurasiers |
 | Weak hind legs in grown dogs, with a shifting or crouched stance (a myasthenic syndrome of Dobermans) | not applicable | not applicable | One change goes with it in Doberman Pinschers that carry it twice; how many dogs with the pair fall ill is not known |
 | Muscles that weaken in the first year, with stiff or loose joints (collagen VI muscular dystrophy) | not applicable | not applicable | One change goes with it in Landseers that carry it twice; two more were each found in one litter, of American Staffordshire Terriers and of Labrador Retrievers |
 | Lung infections that healthy dogs do not get, from a weak defence (an inherited immune deficiency) | not applicable | not applicable | One change goes with it in Cavalier King Charles Spaniels that carry it twice; the evidence is three sick dogs |
@@ -459,13 +508,17 @@ puppies, and the bladder stones of cystine.
 | Skin that peels from birth, with a thin coat (skin fragility syndrome) | not applicable | not applicable | One change goes with it in one family of Chesapeake Bay Retrievers, in puppies that carry it twice |
 | Lungs that fail in newborn puppies | not applicable | not applicable | One change goes with it in Airedale Terriers that carry it twice; one grown dog with two copies was well |
 | A gut that loses protein, with diarrhoea and weight loss (Lundehund syndrome) | not applicable | not applicable | One change is carried twice by every sick Norwegian Lundehund studied and by about half of the healthy ones, so it does not tell them apart |
+| Muscles that break down and waste from puppyhood or youth (muscular dystrophy) | not applicable | not applicable | Three changes go with it in dogs that carry one of them twice: in Miniature Dachshunds, in one family of Labrador Retrievers and in one Italian Greyhound; a fourth was found in one sick Lagotto Romagnolo |
+| Male puppies that grow weak in their first weeks and die young (X-linked myotubular myopathy) | not applicable | not applicable | Two changes on the X chromosome go with it in male puppies, one in a family of Rottweilers and one in a family of Boykin Spaniels; females with one copy were healthy |
+| A stored sugar that fills muscle and heart, with vomiting and weakness (Pompe disease) | not applicable | not applicable | One change goes with it in Finnish and Swedish Lapphunds that carry it twice |
+| Scaling skin, hair loss and sore joints from the dog's own defence (exfoliative cutaneous lupus erythematosus) | not applicable | not applicable | One change goes with it in German Shorthaired Pointers and Vizslas that carry it twice; one sick dog of 24 did not carry it |
 | Coat colour: brown, solid black, or red to yellow | not applicable | not applicable | Each change sets the colour by itself or together with one of the others |
 
 ## What this module cannot tell you
 
 - **Nothing about how common a version is.** No reference collection for dogs supports a word such as "rare". Where a count is
   given, it is a count of the dogs in one named study or screen.
-- **Nothing about the genes left out.** This is an early version with 135 places. Many more inherited illnesses
+- **Nothing about the genes left out.** This is an early version with 150 places. Many more inherited illnesses
   are known and not yet in it, and so are the coat's pattern (ASIP) and the diluted blue or fawn coat (MLPH). Their absence
   says nothing about your dog.
 - **A place missing from a dog's file is not a result.** Many files list only the places where the dog differs from the reference
@@ -477,6 +530,17 @@ puppies, and the bladder stones of cystine.
   letters. We have not seen a dog's file with this change.
 - **The haemophilia result can be missed in a male.** He has one X chromosome, and some files write one letter there instead of
   two. The place may then be shown as not read, even in a dog that has the change.
+
+## What changed in 0.1.14
+
+- **Fifteen more places,** all of them about muscles or skin. Four sections are new: muscles that break down and waste from puppyhood
+  or youth, male puppies that grow weak and die young, a stored sugar that fills muscle and heart, and a skin illness in which the dog's
+  own defence attacks the skin.
+- The section on skin that blisters from birth gained three places and the one on scaly skin two. The sections on cracked paw pads and
+  on muscles that waste from about six months gained one each.
+- Two of the new places lie on the X chromosome, in the gene MTM1. Their texts say what a result means for a male, which has one copy,
+  and for a female, which has two.
+- Five of the fifteen mark no result as a risk, because the evidence is one dog or one litter.
 
 ## What changed in 0.1.13
 
@@ -616,7 +680,8 @@ The first release: ten places in the DNA, in four sections.
   PMID 41742529 for CASR; PMID 41057024 for ALOXE3;
   PMID 22719266 for SEL1L; PMID 25668033 for VLDLR; PMID 27566131 for SNX14; PMID 31083464 for SCN8A; PMID 24019744 for SAG;
   PMID 33606121 for IFT122; PMID 29643404 for NAPEPLD; PMID 32150563 for LAMP3; PMID 22384142 for PKP1; PMID 25659135 for HES7;
-  PMID 27485430 for P3H2; PMID 32183361 for YARS2; PMID 28107443 for PLA2G6; PMID 24001348 for SLC7A9. Positions and dog counts of the disease changes: Donner 2023 (PMID 36848397).
+  PMID 27485430 for P3H2; PMID 32183361 for YARS2; PMID 28107443 for PLA2G6; PMID 24001348 for SLC7A9;
+  PMID 34828429 for LAMA2; PMID 33407862 for SGCA; PMID 37628692 for SGCD; PMID 34654610 for LARGE1; PMID 23457621 for GAA; PMID 32028618 for UNC93B1; PMID 35244154 for DNM2; PMID 34791225 for ABHD5; PMID 26506231 for SLC27A4; PMID 32344723 for DSG1; PMID 34250689 for LAMA3; PMID 32906717 for LAMB3; PMID 27878870 for PLEC; PMID 25664165 and 32417001 for MTM1. Positions and dog counts of the disease changes: Donner 2023 (PMID 36848397).
 - **Positions.** The rows stand on CanFam3.1, the assembly their papers use. For the published tables each position is recomputed on
   the newest assembly, ROS_Cfam_1.0, and its letters are checked there. The papers for the brown and red changes print no position,
   so those four were worked out from the protein change on CanFam3.1; the solid black one comes from a later paper (PMID 31658272).
