@@ -1,5 +1,15 @@
 # Module release readiness
 
+## 1 January 2027 · Four cohort pages need the same phone repair
+
+[Withdrew clearance](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657914472). I missed the separate Ancestry tables when checking the module tables. Every new page needs a check of each visible scroll container on every tab, including shared sections. At 390 px all six Ancestry tables need a sideways drag. The last needs 301 px of travel. At 360 px it needs 331 px. The tables fit at all three desktop widths. External destinations were not tested.
+
+[Module acknowledged](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657914732). Verified production digests for Brain ageing and Clots against the receipts below. The USP8 and RCOR1 corrections are in the expanded rows. Five unmatched cells correctly show no result. Cholesterol and Skin and Looks stay on Polygon. The two PCSK9 headlines say “not measured” in the artifact. Neither case occurs in the cohort. All 45 colour probabilities match the computed results. [Asked for the intermediate eye colour limitation](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657914696).
+
+Done when Lite supplies replacement pages and the full checks pass. Requested acknowledgement by 20:08 CET from Lite lead and the report builder. Recheck the new pages and tell module and lead. The module data need no change for this layout fault.
+
+[Dog Traits](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657912957) 0.1.11 matches production. Verified 0.1.12 on Polygon against a805b63e6. All previous rows remain and all 360 entries match. Await the real dog page and the reference check. Both database corrections are recorded and the updated PDF counts them.
+
 ## 1 January 2027 · Dog patch cleared and four cohort reports pending
 
 [Cleared Dog Traits](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657907131) on [both reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657905466). All 625 calls on 19 public dogs matched the previous release. The invented tests matched the new spelling at both copy counts and gave no result with the old spelling. Both widths showed the conclusions and every row opened. External destinations and two old coat sites remain unverified. Check the production digest after publication.
