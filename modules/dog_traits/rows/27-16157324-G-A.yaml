@@ -1,0 +1,60 @@
+gene: YARS2
+group: young_heart_death_lead
+trait: young_heart_death
+verdict: added
+verdict_reason: >-
+  A change in YARS2, glutamate 352 to lysine, in three Belgian Shepherd puppies that died at about eight weeks with a
+  damaged heart muscle. Tier A: the three puppies had two copies; of 471 other Belgian Shepherds 128 had one copy and
+  none two, and none of 534 dogs of other breeds carried it (the paper's Table 3; pmid-32183361#q1, #q2). With about a
+  sixth of the Malinois' copies changed (pmid-32183361#q5), dogs with two copies would be expected among the living if
+  the pair were harmless, and none was found. Three puppies, two of them littermates, which the text says; the other
+  dogs' health was not examined in one way (pmid-32183361#q4); prediction only (pmid-32183361#q9, #q10). The paper's
+  Table 2 prints chromosome 27, 16,157,324, G to A, on CanFam 3.1 (pmid-32183361#q11): codon 352 of XM_543740.6,
+  forward strand.
+tier:
+  value: A
+  cites:
+  - pmid-32183361#q1
+  - pmid-32183361#q5
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-32183361#q2
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Puppy heart failure (Malinois): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene YARS2. In Belgian Shepherds, this pair was found in three
+    puppies that died at about eight weeks of age with a damaged heart muscle; two had vomited and struggled for
+    breath, and one had trembled. Among 471 other Belgian Shepherds in the study, 128 had one copy and not one had the
+    pair. Three puppies are few, and what the change does to the protein was not tested. A grown dog in good health
+    does not fit this picture, so ask for the test to be repeated; show your vet this result if a puppy is weak or
+    short of breath.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Puppy heart failure (Malinois): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene YARS2. One copy is common in Belgian Shepherds, above all in
+    Malinois: 128 of 471 dogs in the study had one, and the study ties no illness to one copy. A dog with one copy
+    passes it to about half of its puppies. Two dogs with one copy can have puppies that die young.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Puppy heart failure (Malinois): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version here in the gene YARS2, the ordinary pair, and none of the change
+    found in Belgian Shepherds. Heart illness in young dogs has other causes, and a weak or breathless puppy needs a
+    vet at once.
+studies:
+- note: pmid-32183361
+  quote: q1
+  role: anchor
+  trait: young_heart_death
+  population: >-
+    Belgian Shepherds: three puppies that died at about eight weeks and 471 other dogs of the breed; 534 dogs of 72
+    other breeds
+  study_design: case-control
+  statistical_test: >-
+    Finding the stretches of DNA the dead puppies share, reading the whole genome of one and counting copies of the
+    change
+  curator: claude-fable-5-2

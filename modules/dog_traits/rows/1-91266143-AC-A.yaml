@@ -1,0 +1,56 @@
+gene: VLDLR
+group: unsteady_walk_lead
+trait: unsteady_walk
+verdict: added
+verdict_reason: >-
+  A missing letter in VLDLR behind an underdeveloped cerebellum and an unsteady walk in Eurasiers. Tier A: in 34
+  Eurasiers all 9 sick dogs had two copies and none of 25 healthy ones, 11 of whom had one (the paper's Table 3,
+  pmid-25668033#q1); of 96 Eurasiers picked at random 15 had one copy and none two (pmid-25668033#q3, #q4); none of
+  more than 500 dogs of other breeds carried it (pmid-25668033#q2). A healthy mother carried the whole shared stretch
+  twice and the missing letter once (pmid-25668033#q10). One study of one breed; the harm is predicted
+  (pmid-25668033#q7, #q8). The paper prints the lost letter at 1:91,266,144 on CanFam 3 (pmid-25668033#q9 for the
+  numbering): as a row 1:91266143 AC>A, which shifts the frame at codon 572 of NM_001286978.1, forward strand, with a
+  stop ten codons on, as printed.
+tier:
+  value: A
+  cites:
+  - pmid-25668033#q1
+  - pmid-25668033#q4
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-25668033#q1
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Unsteady walk (Eurasier): two copies'
+  conclusion: >-
+    Your dog carries two copies of a missing letter in the gene VLDLR. In Eurasiers, this pair goes with an
+    underdeveloped cerebellum, the part of the brain that steers movement. All 9 sick dogs in the study had the pair,
+    and none of 25 healthy Eurasiers did. The dogs walk unsteadily from the time they first walk; some also tremble or
+    squint. The unsteady walk does not grow worse with age. Show your vet this result.
+- genotype: A/AC
+  state: neutral
+  phenotype: 'Unsteady walk (Eurasier): one copy'
+  conclusion: >-
+    Your dog carries one copy of a missing letter in the gene VLDLR. In the study, the parents of sick Eurasiers had
+    one copy and were well, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and
+    two carriers can have sick puppies. About 16 in 100 Eurasiers picked at random had one copy.
+- genotype: AC/AC
+  state: neutral
+  phenotype: 'Unsteady walk (Eurasier): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene VLDLR, and none of the missing letter found in Eurasiers. An
+    unsteady walk has other causes. A dog with these signs still needs a vet.
+studies:
+- note: pmid-25668033
+  quote: q1
+  role: anchor
+  trait: unsteady_walk
+  population: >-
+    Eurasiers: 9 sick dogs and 25 healthy ones, 6 of them parents of sick dogs; 96 more dogs of the breed picked at
+    random; more than 500 dogs of other breeds
+  study_design: case-control
+  statistical_test: >-
+    Finding the stretch of DNA the sick dogs share, reading the whole genome of one and counting copies of the change
+  curator: claude-fable-5-2

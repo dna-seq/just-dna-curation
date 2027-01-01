@@ -1,0 +1,65 @@
+gene: IFT122
+group: adult_sight_loss_lead
+trait: adult_sight_loss
+verdict: added
+verdict_reason: >-
+  A change in IFT122, arginine 1059 to histidine, in Lapponian Herders whose sight fails late in life. Tier A: all 10
+  dogs with failing retinas had two copies and none of 34 with healthy eyes at ten years or more, 13 of whom had one
+  (pmid-33606121#q1); among 519 more dogs of the breed 14 had two copies (pmid-33606121#q2), six of them with failing
+  retinas by a specialist's finding and five not examined (pmid-33606121#q3, #q4). The second group is the same
+  laboratory's and the same breed, so the tier is not S. Prediction only (pmid-33606121#q11). In Finnish Lapphunds the
+  change occurs, the one dog with two copies had healthy eyes at five (pmid-33606121#q5, #q6), and the sick Lapphunds
+  had none (pmid-33606121#q7); the text says so. The paper prints no place: 20:5648046 C>T is codon 1059 of
+  XM_533734.6, reverse strand, arginine to histidine, as printed (pmid-33606121#q12, #q13).
+tier:
+  value: A
+  cites:
+  - pmid-33606121#q1
+  - pmid-33606121#q2
+  - pmid-33606121#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-33606121#q1
+- token: 'position_from_codon'
+  cites:
+  - pmid-33606121#q12
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Late blindness (Lapponian Herder): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version here in the gene IFT122, the ordinary pair, and none of the change
+    found in Lapponian Herders. Seven Finnish Lapphunds with failing retinas in the study had none of it either, so
+    there are other causes. A dog that sees poorly still needs a vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Late blindness (Lapponian Herder): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene IFT122. In the study, 13 Lapponian Herders with one copy had
+    healthy eyes at ten years or older, so one copy is a carrier. A dog with one copy passes it to about half of its
+    puppies, and two carriers can have sick puppies. About 28 in 100 Lapponian Herders and 12 in 100 Finnish Lapphunds
+    tested had one copy.
+- genotype: T/T
+  state: risk
+  phenotype: 'Late blindness (Lapponian Herder): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene IFT122. In Lapponian Herders, this pair goes with sight
+    that fails late in life. All 10 dogs with failing retinas in the first group studied had the pair, and none of 34
+    dogs with healthy eyes at ten years or older did. The illness was found at about nine years of age on average.
+    Night blindness comes first and the loss is slow: some dogs still saw a little at thirteen. Finnish Lapphunds carry
+    the change too, and whether it harms them is not known: the one Lapphund with the pair had healthy eyes at five
+    years. Have a vet who specialises in eyes examine your dog from middle age on.
+studies:
+- note: pmid-33606121
+  quote: q1
+  role: anchor
+  trait: adult_sight_loss
+  population: >-
+    Lapponian Herders: 10 dogs with failing retinas and 34 with healthy eyes at ten years or older, then 519 more dogs
+    of the breed; 577 Finnish Lapphunds
+  study_design: case-control
+  statistical_test: >-
+    Comparing markers across the genome between sick and healthy dogs, reading the whole genome of one sick dog and
+    counting copies of the change
+  curator: claude-fable-5-2

@@ -1,0 +1,59 @@
+gene: P3H2
+group: gut_protein_loss_lead
+trait: gut_protein_loss
+verdict: added
+verdict_reason: >-
+  A change in P3H2 (LEPREL1 in the paper), glutamate 617 to glutamine, studied in Norwegian Lundehunds for the breed's
+  gut illness. Tier B: all 15 sick dogs had two copies (the paper's Table 3), and so did 7 of 15 healthy ones
+  (pmid-27485430#q1); three of six dogs thought sick did not (pmid-27485430#q2). So two copies do not tell a sick
+  Lundehund from a healthy one, no pair is marked a risk, and the text says this plainly. The authors suppose the
+  healthy dogs fall ill later (pmid-27485430#q4) and call it a possible cause of a leaning (pmid-27485430#q5).
+  Prediction only (pmid-27485430#q8). None of 186 dogs of other breeds carried it (pmid-27485430#q3). The paper's Table
+  2 prints chromosome 34, 22046092, C>G, read against CanFam 3.1 (pmid-27485430#q9): codon 617 of XM_535843.6, reverse
+  strand.
+tier:
+  value: B
+  cites:
+  - pmid-27485430#q1
+  - pmid-27485430#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-27485430#q3
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Lundehund gut illness: no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version here in the gene P3H2, the ordinary pair. In one study, 186 dogs of 17
+    other breeds all had this pair. Gut illness has many causes, and a dog with lasting diarrhoea or weight loss still
+    needs a vet.
+- genotype: C/G
+  state: neutral
+  phenotype: 'Lundehund gut illness: one copy'
+  conclusion: >-
+    Your dog carries one copy of the G version in the gene P3H2. In one study of Norwegian Lundehunds, 7 of 15 healthy
+    dogs had one copy, and none of the 15 dogs with the breed's gut illness did. The study is small, and the change's
+    part in the illness is not settled.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Lundehund gut illness: two copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene P3H2. In Norwegian Lundehunds this pair is common, and by
+    itself it does not tell a sick dog from a healthy one. In one study, all 15 Lundehunds with the breed's gut illness
+    had the pair, and so did 7 of 15 healthy ones. In that illness the gut loses protein: the dog has diarrhoea, vomits
+    and loses weight, with first signs between two and a half and ten and a half years of age. Whether the healthy dogs
+    with the pair fall ill later is not known. If your dog has diarrhoea that does not pass, or loses weight, see your
+    vet.
+studies:
+- note: pmid-27485430
+  quote: q1
+  role: anchor
+  trait: gut_protein_loss
+  population: >-
+    36 Norwegian Lundehunds: 15 with the gut illness, 15 healthy and 6 thought to be sick; 186 dogs of 17 other breeds
+  study_design: case-control
+  statistical_test: >-
+    Comparing markers across the genome between sick and healthy dogs, reading the whole genome of sick dogs and
+    counting copies of the change
+  curator: claude-fable-5-2

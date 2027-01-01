@@ -1781,3 +1781,16 @@ Written 2026-12-30, about 17:15 CET, at frida's word for Anton: Fable is nearly 
 - Next after that: CLCN1's other changes and the rest of the 122 papers fetched on 30 December; ATP7B with ATP7A (two places read together, conflicting evidence, a design question).
 - The allele check cannot read ARHGEF10 (`16-54349198-GCACGGTGAGC-G`): the stretch runs the other way on ROS_Cfam_1.0; the export writes it as 16:61913278 CGCTCACCGTG>C. Unknown, as the two coat places are.
 - The session is past 330,000 tokens. A reset is due: `watchdog.sh clear` could not type into this pane before, so it is the person's (`/clear`, then `/seats:seat curator`).
+
+## 2027-01-01, evening: the fifteenth dog batch
+
+- **Fifteen rows, 135 in all** (SEL1L, VLDLR, SNX14, SCN8A, PLA2G6, NAPEPLD twice, HES7, PKP1, LAMP3, SAG, IFT122, SLC7A9 Miniature Pinscher, P3H2, YARS2), thirteen new notes and a second reading of pmid-24001348, five new
+  sections. Scripts `dog/notes_d17.py`, `rows_d17.py`, `places_d17.py`, `readme/d17.txt` (the script numbers run two ahead of the batch numbers); logs in `dog/d17/`. Left out: MFN2 (a research colony) and KCNQ1 (new in one
+  mother, one litter), both read whole; PROGRESS says why.
+- **How the batch was picked:** the candidates of `scout/leads/rm48-dog-candidates.tsv` marked writable whose paper is held whole in the cache and whose gene has no row yet were 158 on this day; sixteen illness papers went to four
+  Opus 5.6 readers with one written brief (counts, course, function, place, doubts, 8 to 12 quotes each checked with `grep -F`). All their quotes were found by the note script at the first run.
+- **What is left of the 158:** about 140 candidates with a full text in the cache, among them COL5A1 (six changes), CYB5R3 (four), DMD (five), PKLR (four), FGF5 (four, a coat trait), IDUA (three). The same command lists them:
+  candidates with `writable_now` = yes, a cached text over 15,000 characters and no row for the gene.
+- **Public dogs that carry a new change** (file ERZ483497): EU008 (VLDLR, two copies), EU035 (VLDLR, one), LB1919 (NAPEPLD's Leonberger change, two), MA008 and MA094 (YARS2, one each). Told to the module seat for its page of public
+  dogs.
+- The check folder `r15` in the scratchpad held files of an older round when this one began; only the logs `run.sh` writes are this round's.

@@ -1,0 +1,57 @@
+gene: NAPEPLD
+group: spinal_cord_wasting_lead
+trait: spinal_cord_wasting
+verdict: added
+verdict_reason: >-
+  One added letter in NAPEPLD in Rottweilers with the same wasting of the spinal cord's white matter. Tier B: the four
+  sick Rottweilers had two copies (pmid-29643404#q9); of 229 other Rottweilers, 72 healthy and 157 of unknown health,
+  17 had one copy and none two (the paper's Table 2). The gene was read in Rottweilers because of the Leonberger
+  finding, so this is association only, on four dogs, and no pair is marked a risk. Great Danes carry it too, 24 of 262
+  with one copy and none with two (pmid-29643404#q10, #q11). The harm is predicted (pmid-29643404#q13). The paper
+  prints chr18:g.16987327_16987328insC on CanFam3.1 (pmid-29643404#q15, #q16); the added C follows a run of C, so the
+  row is the leftmost spelling, 18:16987323 G>GC, which shifts the frame at codon 116 of XM_005630979.3, forward
+  strand, glutamate to arginine, as printed.
+tier:
+  value: B
+  cites:
+  - pmid-29643404#q9
+  - pmid-29643404#q10
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-29643404#q9
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Possible spinal wasting (Rottweiler): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene NAPEPLD, and none of the added letter found in Rottweilers and
+    Great Danes. Weak or unsteady legs have other causes. A dog with these signs still needs a vet.
+- genotype: G/GC
+  state: neutral
+  phenotype: 'Possible spinal wasting (Rottweiler): one copy'
+  conclusion: >-
+    Your dog carries one copy of one added letter in the gene NAPEPLD. Eight healthy Rottweilers in the study had one
+    copy, and so did 24 of 262 Great Danes; no Great Dane with two copies has been seen. Illnesses of this kind mostly
+    take two changed copies. A dog with one copy passes it to about half of its puppies.
+- genotype: GC/GC
+  state: neutral
+  phenotype: 'Possible spinal wasting (Rottweiler): two copies'
+  conclusion: >-
+    Your dog carries two copies of one added letter in the gene NAPEPLD. In a study, all four Rottweilers with a
+    wasting of the white matter of the spinal cord had this pair, and none of 229 other Rottweilers did. Dogs with this
+    illness grow weak and unsteady while young and no longer know where their feet are. Another change in the same gene
+    goes with the same illness in Leonbergers. Four dogs are few. If your dog stumbles or drags its feet, show your vet
+    this result.
+studies:
+- note: pmid-29643404
+  quote: q9
+  role: anchor
+  trait: spinal_cord_wasting
+  population: >-
+    Rottweilers: four sick dogs, 72 healthy ones and 157 of unknown health; 262 Great Danes of unknown health
+  study_design: case-control
+  statistical_test: >-
+    Reading the gene in sick Rottweilers after a change in it was found in Leonbergers, and counting copies of the
+    change
+  curator: claude-fable-5-2

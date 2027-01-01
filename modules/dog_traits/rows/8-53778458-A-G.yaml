@@ -1,0 +1,60 @@
+gene: SEL1L
+group: unsteady_walk_lead
+trait: unsteady_walk
+verdict: added
+verdict_reason: >-
+  A change in SEL1L, serine 658 to proline, behind an unsteady walk from the first weeks of life in Finnish Hounds.
+  Tier A: all 13 sick puppies had two copies, their parents one (pmid-22719266#q1); none of 241 healthy Finnish Hounds
+  had two and 24 had one (pmid-22719266#q2); none of 349 dogs of other breeds carried it (pmid-22719266#q3). One study
+  of one breed. The protein was not tested; stress genes were more active in the cerebellum of five sick dogs against
+  one puppy of another breed (pmid-22719266#q8), which is indirect, so the tier is not F. One puppy thought sick had no
+  copy (pmid-22719266#q4); the authors say its signs were of another kind. The paper prints no place: 8:53778458 A>G is
+  codon 658 of XM_537530.6, reverse strand, serine to proline, as printed (pmid-22719266#q9).
+tier:
+  value: A
+  cites:
+  - pmid-22719266#q1
+  - pmid-22719266#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-22719266#q1
+- token: 'position_from_codon'
+  cites:
+  - pmid-22719266#q9
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Unsteady walk (Finnish Hound): no copies'
+  conclusion: >-
+    Your dog carries two copies of the A version here in the gene SEL1L, the ordinary pair, and none of the change
+    found in Finnish Hounds. An unsteady walk has other causes. A dog with these signs still needs a vet.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Unsteady walk (Finnish Hound): one copy'
+  conclusion: >-
+    Your dog carries one copy of the G version in the gene SEL1L. In the study, the parents of sick Finnish Hound
+    puppies had one copy and were well, so one copy is a carrier. A dog with one copy passes it to about half of its
+    puppies, and two carriers can have sick puppies. About 1 in 10 healthy Finnish Hounds in the study had one copy.
+- genotype: G/G
+  state: risk
+  phenotype: 'Unsteady walk (Finnish Hound): two copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene SEL1L. In Finnish Hounds, this pair goes with an unsteady
+    walk that begins at 4 to 12 weeks of age and grows worse fast: the puppy overreaches with its legs, sways, and
+    trembles when it reaches for something. All 13 sick puppies in the study had this pair, and none of 241 healthy
+    Finnish Hounds did. The ten puppies examined were all put to sleep. A grown dog that walks well does not fit this
+    picture, so ask for the test to be repeated; show your vet this result if a puppy is unsteady.
+studies:
+- note: pmid-22719266
+  quote: q1
+  role: anchor
+  trait: unsteady_walk
+  population: >-
+    Finnish Hounds: 13 sick puppies, their 13 parents and 20 healthy littermates; 241 healthy dogs of the breed picked
+    at random; 349 dogs of 51 other breeds
+  study_design: case-control
+  statistical_test: >-
+    Comparing markers across the genome between sick and healthy dogs, reading the genes of the shared stretch and
+    counting copies of the change
+  curator: claude-fable-5-2

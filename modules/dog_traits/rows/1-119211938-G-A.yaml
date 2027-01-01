@@ -1,0 +1,62 @@
+gene: SLC7A9
+group: cystine_stones_lead
+trait: cystine_stones
+verdict: added
+verdict_reason: >-
+  A change in SLC7A9, glycine 322 to arginine, in one family of Miniature Pinschers that leak cystine with one copy.
+  Tier B: one family of 13 (pmid-24001348#q6, #q7); the eight dogs with one copy all leaked cystine and four formed
+  stones (pmid-24001348#q9); dogs without it had ordinary urine (pmid-24001348#q10); no dog had two copies
+  (pmid-24001348#q8). One family and no mapping, so it is association only and no pair is marked a risk; prediction
+  only (pmid-24001348#q13), and how common the change is in the breed is unknown (pmid-24001348#q15). The paper prints
+  no place: 1:119211938 G>A is codon 322 of NM_001048109.1, forward strand, glycine to arginine, as printed
+  (pmid-24001348#q14).
+tier:
+  value: B
+  cites:
+  - pmid-24001348#q8
+  - pmid-24001348#q9
+  - pmid-24001348#q10
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-24001348#q6
+- token: 'position_from_codon'
+  cites:
+  - pmid-24001348#q14
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Cystine stones (Miniature Pinscher): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene SLC7A9. The change is known from one family of Miniature
+    Pinschers, in which dogs with one copy leaked a substance called cystine into the urine and half of them formed
+    bladder stones. No dog with two copies was seen, so what the pair does is not known. Your vet can test the urine
+    for cystine. A dog that strains and passes no urine needs a vet at once.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Cystine stones (Miniature Pinscher): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene SLC7A9. In one family of Miniature Pinschers, all eight dogs
+    with one copy leaked a substance called cystine into the urine, which can form stones in the bladder. Four of them
+    had formed stones, males and females alike; the first signs came at 11 months in one dog and at two years or later
+    in the others. The relatives without the change had ordinary urine and no stones. One family is little to go on,
+    and how many dogs with one copy form stones is not known. Your vet can test the urine for cystine. A dog that
+    strains and passes no urine needs a vet at once.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Cystine stones (Miniature Pinscher): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version here in the gene SLC7A9, the ordinary pair, and none of the change
+    found in one family of Miniature Pinschers. Other changes and other kinds of stones exist, so a dog that strains to
+    pass urine needs a vet at once.
+studies:
+- note: pmid-24001348
+  quote: q9
+  role: anchor
+  trait: cystine_stones
+  population: >-
+    One family of 13 Miniature Pinschers, eight of them with one copy of the change
+  study_design: family study
+  statistical_test: >-
+    Reading the two genes known for cystine stones and measuring cystine in the urine of the family
+  curator: claude-fable-5-2

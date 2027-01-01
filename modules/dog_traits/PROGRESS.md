@@ -35,6 +35,30 @@ The curator's order of work for this module, and why that order.
   The scout found it against OMIA and two reviews. Held here on the assembly: on NM_001002934.1 the new letters make a stop at codon 817 of 856, 40 residues lost, as pmid-30050836#q1 prints; the old ones made it at 821.
   The survey's counts for this change are no longer printed: its table spells the insertion two places off, so its counts cannot be given to the corrected change (the model-reviewer). Other rows that took a small insertion or deletion from that table: the scout compared them with OMIA and found no other wrong.
 
+- **Fifteen more rows, 2027-01-01, the fifteenth batch**, which makes 135 rows, in five new sections and five older ones. Tier F: SNX14 (one Vizsla litter), PKP1 (one Chesapeake Bay Retriever family). Tier A: SEL1L (Finnish
+  Hound), VLDLR (Eurasier), SCN8A (Alpine Dachsbracke), NAPEPLD's Leonberger change, LAMP3 (Airedale Terrier), SAG (Basenji), IFT122 (Lapponian Herder), YARS2 (Belgian Shepherd). Tier B, where no pair is marked a risk: PLA2G6
+  (Papillon), NAPEPLD's Rottweiler change, HES7 (one Miniature Schnauzer litter), SLC7A9 (one Miniature Pinscher family), P3H2 (Norwegian Lundehund). What to know about them:
+  - **All papers were read whole**, by helpers that returned counts and quotes; every quote was then found character for character in the cached text by the note script and by `check quotes`.
+  - **Healthy dogs with two copies are said where the paper has them.** NAPEPLD in Leonbergers: 6 of 574 dogs with no nerve trouble by eight years (pmid-29643404#q2). LAMP3: one healthy mother of six years (pmid-32150563#q3).
+    SAG: one dog with healthy eyes at 6.4 years, and two sick dogs with none of the change (pmid-24019744#q1, #q2). Each two-copy text gives these counts.
+  - **P3H2 (the paper's LEPREL1) is written to say what it does not show.** All 15 sick Lundehunds had two copies and so did 7 of 15 healthy ones (pmid-27485430#q1), so the pair does not tell a sick dog from a healthy one, and
+    the row says so in plain words. It is tier B; tier D is kept for a later study that contradicts an earlier one.
+  - **Changes that kill at birth or in the first weeks** (HES7, LAMP3, SEL1L, SNX14, SCN8A, PKP1, YARS2, PLA2G6): the two-copy text says a grown, healthy dog does not fit the picture and asks for the test to be repeated. Their use
+    is the one-copy result, for breeding.
+  - **SLC7A9 acts with one copy** in the one family known: all eight dogs with one copy leaked cystine and four formed stones (pmid-24001348#q9). One family, so the row is tier B and no pair is marked a risk; the one-copy text
+    carries the finding and the advice. The paper already had a note; it gained a second reading, quotes q6 to q16.
+  - **Places.** All fifteen were held against CanFam3.1 and the codon the paper prints (`dog/places_d17.py`): each reference letter agrees and each protein change comes out as printed. Two differences in naming, neither a fault:
+    NAPEPLD's added letter is printed by the paper at 16987327 and written here leftmost, at 16987323, after a run of C; SAG's paper names its stop codon 405 where its own figure counts 406.
+  - **Public dogs (file ERZ483497).** One Eurasier (EU008) carries VLDLR's missing letter twice and another (EU035) once; one Leonberger (LB1919) carries NAPEPLD's Leonberger change twice; two Malinois (MA008, MA094) carry YARS2's
+    change once. These are most likely dogs of the papers' own laboratories, which is not confirmed. A page of public dogs can show a carrier's result at these three places. At HES7's place 12 dogs could not be read, at
+    NAPEPLD's Leonberger place 26; no other public dog has a change at the fifteen places.
+  - **Left out, with the reason.** MFN2's three-letter deletion (pmid-21643798, read whole): known from a research colony of no named breed, in puppies that die at birth, so no pet dog is expected to carry it. KCNQ1's change
+    (pmid-25779927, read whole): it arose new in one English Springer Spaniel mother and is known from her one litter, all of whose carriers are dead; as with ASPRV1, a result would tell an owner nothing a second family has shown.
+    The paper numbers it T377K, the scout's table T257K on another transcript.
+  - **Slips in the papers**, none changing a result: SEL1L's paper says cytosine to thymine beside c.1972T>C; PLA2G6's table prints the protein change turned round and a legend prints residue 526; SAG's paper says tyrosine to
+    cysteine for thymine to cytosine; P3H2's abstract names the pair A/A for a C>G change and its text counts 17 sick dogs where the table has 15; YARS2's paper prints A>G once for G>A; HES7's discussion counts three dogs with one
+    copy where its results list four; PKP1's paper says 19 dogs were tested where its list adds up to 17. Each stands in its note.
+
 - **Seven more rows, 2027-01-01, the fourteenth batch**, which makes 120 rows, in five new sections and two older ones. Tier F: CARD9 (Miniature Schnauzer), ARHGEF10 (Leonberger, Saint Bernard). Tier A: COL11A1
   (Old English Sheepdog). Tier B, where no pair is marked a risk: AMPD2 (two Cirneco dell'Etna brothers), CLCN1 (two related French Bulldogs), CASR and ALOXE3 (one dog each). What to know about them:
   - **All papers were read whole**, by helpers that returned counts and quotes; every quote was then found character for character in the cached text by the note script and by `check quotes`.

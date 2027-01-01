@@ -1,0 +1,59 @@
+gene: NAPEPLD
+group: spinal_cord_wasting_lead
+trait: spinal_cord_wasting
+verdict: added
+verdict_reason: >-
+  A change in NAPEPLD, alanine 180 to proline, behind a wasting of the white matter of the spinal cord in young
+  Leonbergers. Tier A: all 27 sick dogs had two copies (the paper's Table 1); of 574 dogs with no nerve trouble by
+  eight years, by their owners' word (pmid-29643404#q1), 6 had two copies and 82 one (pmid-29643404#q2); no sick dog
+  had one copy (pmid-29643404#q4). One study of one breed; the harm is predicted (pmid-29643404#q12). Six healthy old
+  dogs with two copies mean that not every such dog falls ill, and two of eight dogs with two copies examined after
+  death had damage of another kind (pmid-29643404#q7, #q8); the text for two copies says the first. The paper prints
+  the place, chr18:g.16987520 G>C on CanFam3.1, codon 180 (pmid-29643404#q14, #q16).
+tier:
+  value: A
+  cites:
+  - pmid-29643404#q1
+  - pmid-29643404#q2
+  - pmid-29643404#q4
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-29643404#q1
+genotypes:
+- genotype: C/C
+  state: risk
+  phenotype: 'Spinal cord wasting (Leonberger): two copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene NAPEPLD. In Leonbergers, this pair goes with a wasting of
+    the white matter of the spinal cord, the sheathed nerve fibres that carry signals to the legs. All 27 sick
+    Leonbergers tested had the pair. Sick dogs in the study fell ill between about one and four years of age: they grew
+    weak and unsteady and no longer knew where their feet were. Not every dog with the pair falls ill: 6 of 574
+    Leonbergers with no nerve trouble by eight years of age had it too. If your dog stumbles or drags its feet, show
+    your vet this result.
+- genotype: C/G
+  state: neutral
+  phenotype: 'Spinal cord wasting (Leonberger): one copy'
+  conclusion: >-
+    Your dog carries one copy of the C version in the gene NAPEPLD. In a study of more than 7,000 Leonbergers, no dog
+    with one copy had the illness, so one copy is a carrier. A dog with one copy passes it to about half of its
+    puppies, and two carriers can have sick puppies. About 14 in 100 healthy old Leonbergers in the study had one copy.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Spinal cord wasting (Leonberger): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version here in the gene NAPEPLD, the ordinary pair, and none of the change
+    found in Leonbergers. Weak or unsteady legs have other causes. A dog with these signs still needs a vet.
+studies:
+- note: pmid-29643404
+  quote: q1
+  role: anchor
+  trait: spinal_cord_wasting
+  population: >-
+    Leonbergers: 27 sick dogs, 574 dogs with no nerve trouble by eight years of age by their owners' word, and 6,485
+    dogs of unknown health
+  study_design: case-control
+  statistical_test: >-
+    Comparing markers across the genome between sick and healthy dogs, reading the whole genome of sick dogs and
+    counting copies of the change
+  curator: claude-fable-5-2

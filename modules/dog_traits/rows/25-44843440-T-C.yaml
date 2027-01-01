@@ -1,0 +1,61 @@
+gene: SAG
+group: adult_sight_loss_lead
+trait: adult_sight_loss
+verdict: added
+verdict_reason: >-
+  A change in SAG that removes the gene's stop signal, in Basenjis whose sight fails in later life. Tier A: of 19 dogs
+  with failing retinas 17 had two copies and two none (pmid-24019744#q1); of 18 with healthy eyes one had two copies,
+  at 6.4 years, and 17 one or none (pmid-24019744#q2); none of 110 dogs of other breeds carried it (pmid-24019744#q4).
+  One study of one breed; no test (pmid-24019744#q8). The fit is not complete both ways, and the authors think a second
+  cause runs in the breed (pmid-24019744#q10); the texts say both. The paper prints the place on CanFam2
+  (pmid-24019744#q9): on CanFam3.1 it is 25:44843440 T>C, the first letter of the stop codon of NM_001003230.1, forward
+  strand, stop to arginine.
+tier:
+  value: A
+  cites:
+  - pmid-24019744#q1
+  - pmid-24019744#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-24019744#q1
+- token: 'position_from_codon'
+  cites:
+  - pmid-24019744#q9
+genotypes:
+- genotype: C/C
+  state: risk
+  phenotype: 'Late sight loss (Basenji): two copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene SAG. In Basenjis, this pair goes with sight that fails in
+    later life. Of 19 Basenjis with failing retinas in the study, 17 had the pair; of 18 with healthy eyes, one did, a
+    dog of six years. The first changes show at the back of the eye at about five years of age. Sight goes first in dim
+    light and then slowly; many dogs keep their daylight sight for years, some for life. Have a vet who specialises in
+    eyes examine your dog, and again every year or two.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Late sight loss (Basenji): one copy'
+  conclusion: >-
+    Your dog carries one copy of the C version in the gene SAG. Ten Basenjis with one copy in the study had healthy
+    eyes, and two had doubtful findings at the back of the eye. Illnesses of this kind mostly take two changed copies.
+    A dog with one copy passes it to about half of its puppies.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Late sight loss (Basenji): no copies'
+  conclusion: >-
+    Your dog carries two copies of the T version here in the gene SAG, the ordinary pair, and none of the change found
+    in Basenjis. Two Basenjis with failing retinas in the study had none of it either, so there are other causes. A dog
+    that sees poorly still needs a vet.
+studies:
+- note: pmid-24019744
+  quote: q1
+  role: anchor
+  trait: adult_sight_loss
+  population: >-
+    80 Basenjis: 19 with failing retinas, 18 with healthy eyes, 6 with doubtful findings and 37 not examined; 110 dogs
+    of 22 other breeds
+  study_design: case-control
+  statistical_test: >-
+    Comparing markers across the genome between sick and healthy dogs, reading the gene and counting copies of the
+    change
+  curator: claude-fable-5-2

@@ -84,6 +84,11 @@ traits:
   sight_loss_tremor: null      # sight loss with attacks of tremor in grown dogs
   high_calcium: null           # blood calcium that stays high in a dog with few signs
   tense_muscles: null          # thick muscles and trouble swallowing in puppies, from a gene that lets muscle relax
+  spinal_cord_wasting: null    # weak, unsteady legs in young dogs, from the spinal cord's white matter wasting (leukoencephalomyelopathy)
+  malformed_spine: null        # a short, malformed spine and ribs at birth (spondylocostal dysostosis)
+  peeling_skin: null           # skin that peels from birth, with a thin coat (skin fragility syndrome)
+  newborn_lungs: null          # lungs that fail in newborn puppies
+  gut_protein_loss: null       # a gut that loses protein, with diarrhoea and weight loss (Lundehund syndrome)
 
 tiers:
   - name: F
@@ -144,8 +149,8 @@ groups:
     method: expert-curated
     category: "Sight that fails in adult life, from the light-sensing cells dying"
     source: >-
-      the papers with PMID 16938425, 30889179, 31117272, 21738669, 26401321, 24015210, 34828377 and 11972042, with
-      positions and counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 16938425, 30889179, 31117272, 21738669, 26401321, 24015210, 34828377, 11972042, 24019744 and
+      33606121, with positions and counted dogs from Donner 2023 (PMID 36848397)
   retina_blisters_lead:
     method: expert-curated
     category: "Raised patches of fluid at the back of the eye, from puppyhood (multifocal retinopathy)"
@@ -224,8 +229,8 @@ groups:
     method: expert-curated
     category: "An unsteady walk that begins in youth (hereditary ataxia)"
     source: >-
-      the papers with PMID 29945969, 24708069, 25998802, 37905444, 24516392, 25875846 and 23741357, with positions and
-      counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 29945969, 24708069, 25998802, 37905444, 24516392, 25875846, 23741357, 22719266, 25668033,
+      27566131 and 31083464, with positions and counted dogs from Donner 2023 (PMID 36848397)
   eye_pressure_lead:
     method: expert-curated
     category: "High pressure in the eye, which hurts and can blind (glaucoma)"
@@ -375,7 +380,7 @@ groups:
     method: expert-curated
     category: "Failing nerve fibres, with a changed walk and mood before one year of age (neuroaxonal dystrophy)"
     source: >-
-      the paper with PMID 26555167, with positions and counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 26555167 and 28107443, with positions and counted dogs from Donner 2023 (PMID 36848397)
   movement_attacks_lead:
     method: expert-curated
     category: "Attacks of cramping legs in a dog that stays awake (paroxysmal dyskinesia)"
@@ -406,7 +411,7 @@ groups:
     method: expert-curated
     category: "Sudden death of young dogs, from a diseased heart muscle (dilated cardiomyopathy)"
     source: >-
-      the paper with PMID 37239348
+      the papers with PMID 37239348 and 32183361
   exercise_muscle_pain_lead:
     method: expert-curated
     category: "Collapse, muscle pain and dark urine after long exercise, from fats the muscles cannot burn"
@@ -503,6 +508,31 @@ groups:
     category: "Thick muscles and trouble swallowing in puppies, from a gene that lets muscle relax"
     source: >-
       the paper with PMID 38473107
+  spinal_cord_wasting_lead:
+    method: expert-curated
+    category: "Weak, unsteady legs in young dogs, from the white matter of the spinal cord wasting (leukoencephalomyelopathy)"
+    source: >-
+      the paper with PMID 29643404
+  malformed_spine_lead:
+    method: expert-curated
+    category: "A short, malformed spine and ribs at birth (spondylocostal dysostosis)"
+    source: >-
+      the paper with PMID 25659135
+  peeling_skin_lead:
+    method: expert-curated
+    category: "Skin that peels from birth, with a thin coat (skin fragility syndrome)"
+    source: >-
+      the paper with PMID 22384142
+  newborn_lungs_lead:
+    method: expert-curated
+    category: "Lungs that fail in newborn puppies"
+    source: >-
+      the paper with PMID 32150563
+  gut_protein_loss_lead:
+    method: expert-curated
+    category: "A gut that loses protein, with diarrhoea and weight loss (Lundehund syndrome)"
+    source: >-
+      the paper with PMID 27485430
 
 directions: [higher, lower, unknown]
 
@@ -534,7 +564,8 @@ weight_scales:
       soft_bones_lead, failing_lungs_lead, cloudy_eyes_bent_bones_lead,
       skin_blisters_lead, dancing_hind_legs_lead,
       weak_muscles_young_lead, weak_defence_lungs_lead,
-      body_wide_infection_lead, several_eye_defects_lead, sight_loss_tremor_lead, high_calcium_lead, tense_muscles_lead]
+      body_wide_infection_lead, several_eye_defects_lead, sight_loss_tremor_lead, high_calcium_lead, tense_muscles_lead,
+      spinal_cord_wasting_lead, malformed_spine_lead, peeling_skin_lead, newborn_lungs_lead, gut_protein_loss_lead]
 
 significance:
   # Not the human bars: 5e-8 belongs to a scan of a million tests, and these papers test one change in a few
@@ -775,5 +806,20 @@ heritability_unknown:
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs
   tense_muscles_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  spinal_cord_wasting_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  malformed_spine_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  peeling_skin_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  newborn_lungs_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  gut_protein_loss_lead: >-
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs

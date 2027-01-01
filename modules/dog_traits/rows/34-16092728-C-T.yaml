@@ -1,0 +1,59 @@
+gene: LAMP3
+group: newborn_lungs_lead
+trait: newborn_lungs
+verdict: added
+verdict_reason: >-
+  A change in LAMP3, glutamate 387 to lysine, behind lungs that fail in newborn Airedale Terriers. Tier A: among 371
+  Airedales the 25 with two copies were the sick puppies (pmid-32150563#q1), and the parents had one
+  (pmid-32150563#q2). One healthy mother of six years had two copies (pmid-32150563#q3, #q4), which the text for two
+  copies says. One study of one breed; the lung cells of a sick puppy held unfinished stores of the film that keeps the
+  air sacs open (pmid-32150563#q9), but the changed protein was present as usual (pmid-32150563#q10) and was not tested
+  (pmid-32150563#q11), so the tier is not F. A change in another gene travels with it in every dog. The paper's Table 1
+  prints chr34:16092728C>T on CanFam3.1, codon 387 of XM_843796.4 (pmid-32150563#q12), reverse strand.
+tier:
+  value: A
+  cites:
+  - pmid-32150563#q1
+  - pmid-32150563#q2
+  - pmid-32150563#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-32150563#q6
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Newborn lung failure (Airedale): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version here in the gene LAMP3, the ordinary pair, and none of the change
+    found in Airedale Terriers.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Newborn lung failure (Airedale): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene LAMP3. In the study, the parents of sick Airedale puppies
+    had one copy and were well, so one copy is a carrier. A dog with one copy passes it to about half of its puppies,
+    and two carriers can have sick puppies. In the families studied about 1 in 5 Airedales had one copy; the share in
+    the whole breed is not known.
+- genotype: T/T
+  state: risk
+  phenotype: 'Newborn lung failure (Airedale): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene LAMP3. In Airedale Terriers, this pair goes with lungs
+    that fail in the first days of life: the newborn puppy is weak, will not suckle and struggles for breath. All 25
+    sick puppies in the study had the pair, and all died or were put to sleep, most within four days. One grown
+    Airedale with the pair is known, a mother of sick puppies that was healthy at six years. So a grown dog can carry
+    the pair and be well; if yours is grown and healthy, ask for the test to be repeated. A dog with the pair passes
+    one copy to every puppy.
+studies:
+- note: pmid-32150563
+  quote: q1
+  role: anchor
+  trait: newborn_lungs
+  population: >-
+    Airedale Terriers: 25 sick newborn puppies and 346 relatives and other dogs of the breed; 6,940 dogs of 297 breeds
+  study_design: case-control
+  statistical_test: >-
+    Finding the stretch of DNA the sick puppies share, reading whole genomes and counting copies of the change; the
+    lungs of a sick puppy were examined under the electron microscope
+  curator: claude-fable-5-2

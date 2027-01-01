@@ -1,0 +1,60 @@
+gene: SNX14
+group: unsteady_walk_lead
+trait: unsteady_walk
+verdict: added
+verdict_reason: >-
+  A change at the edge of a coding piece of SNX14 in two Hungarian Vizsla littermates with an unsteady walk that grew
+  worse fast. Tier F: in the cerebellum of one sick dog the message ran on to an early stop (pmid-27566131#q7) and no
+  SNX14 protein was found (pmid-27566131#q8); both sick dogs had two copies (pmid-27566131#q1) and none of 133 other
+  Vizslas, three of whom had one (pmid-27566131#q2). It is one litter, the relatives were not tested
+  (pmid-27566131#q3), and the authors know of no other family (pmid-27566131#q10), which the text for two copies says.
+  The paper prints the place (pmid-27566131#q9): 12:45530566 on CanFam3.1, the first letter after a coding piece of
+  XM_532222.6, reverse strand, so the gene's G>A is C>T here.
+tier:
+  value: F
+  cites:
+  - pmid-27566131#q8
+  - pmid-27566131#q7
+  - pmid-27566131#q1
+  - pmid-27566131#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-27566131#q2
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Unsteady walk (Vizsla): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version here in the gene SNX14, the ordinary pair, and none of the change
+    found in one litter of Hungarian Vizslas. An unsteady walk has other causes. A dog with these signs still needs a
+    vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Unsteady walk (Vizsla): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene SNX14. Three Vizslas with one copy in the study were
+    healthy, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can
+    have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Unsteady walk (Vizsla): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene SNX14. This change was found in one litter of Hungarian
+    Vizslas. A brother and a sister with the pair walked unsteadily from two to three months of age, overreaching and
+    trembling; they grew worse over about two months and were put to sleep. In the brain of one of them, the protein
+    this gene makes was missing. None of 133 other Vizslas had the pair. Two dogs of one litter are little to go on. A
+    grown dog that walks well does not fit this picture, so ask for the test to be repeated; show your vet this result
+    if a puppy is unsteady.
+studies:
+- note: pmid-27566131
+  quote: q1
+  role: anchor
+  trait: unsteady_walk
+  population: >-
+    Hungarian Vizslas: two sick littermates and 133 other dogs of the breed
+  study_design: family study
+  statistical_test: >-
+    Reading the whole genome of one sick dog, counting copies of the change in the others, and testing the message and
+    the protein in the cerebellum of one sick dog
+  curator: claude-fable-5-2

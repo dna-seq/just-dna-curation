@@ -1,5 +1,9 @@
 ## 2027-01-01
 
+- **Dog traits: fifteen more rows, the fifteenth batch, 135 in all.** Four more changes behind an unsteady walk (SEL1L, VLDLR, SNX14, SCN8A), two behind sight that fails late (SAG, IFT122), two in NAPEPLD behind a wasting of
+  the spinal cord's white matter, and one each for lungs that fail in newborn Airedales (LAMP3), skin that peels from birth (PKP1), a heart that fails in Belgian Shepherd puppies (YARS2), failing nerve fibres in Papillons (PLA2G6),
+  a malformed spine at birth (HES7), cystine stones in Miniature Pinschers (SLC7A9) and the Lundehund's gut illness (P3H2), whose row says that the change does not tell a sick dog from a healthy one. Five new sections. Thirteen
+  new notes and a second reading of one.
 - **Two finished items leave the roadmap**: our colour model, and a model carried as a table of terms. Skin and looks 0.5.4 carries `model_terms.csv` in production,
   `curate check rows` checks it against `meta.csv`, and `docs/FORMATS.md` describes it.
 - **Skin and looks 0.5.4 is in production: the first version that gives the probability of each eye colour and each hair colour.** The model-reviewer cleared it on the

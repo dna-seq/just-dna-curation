@@ -1,0 +1,58 @@
+gene: PLA2G6
+group: nerve_fibre_decline_lead
+trait: nerve_fibre_decline
+verdict: added
+verdict_reason: >-
+  A change in PLA2G6, alanine 527 to threonine, in Papillons whose nerve fibres swell and fail in puppyhood. Tier B:
+  four sick dogs with two copies, two relatives with one, and 250 healthy dogs with none, 82 of them Papillons
+  (pmid-28107443#q1, #q2, #q3). The change was found by reading the coding parts of one sick dog's genome and its
+  parents', not by mapping, so it is association only; the enzyme was not tested (pmid-28107443#q7), and one sick dog
+  was never confirmed under the microscope. So no pair is marked a risk. The paper prints the place in its Table 2 and
+  the residue in its text (pmid-28107443#q8): 10:26544820 G>A is codon 527 of XM_005625890.3, forward strand, alanine
+  to threonine. The table and a legend print the protein change wrongly (pmid-28107443#q9).
+tier:
+  value: B
+  cites:
+  - pmid-28107443#q1
+  - pmid-28107443#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-28107443#q1
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Possible failing nerves (Papillon): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene PLA2G6. In a study of Papillons, all four sick dogs tested
+    had this pair, one of them a Papillon-Chihuahua cross, and none of 250 healthy dogs did. The sick puppies trembled
+    and overreached from about three to four months of age, then could no longer stand and lost sight and hearing; such
+    puppies usually die at seven or eight months. Four dogs are few, and what the change does to the protein was not
+    tested. A grown dog in good health does not fit this picture, so ask for the test to be repeated; show your vet
+    this result if a puppy trembles or is unsteady.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Possible failing nerves (Papillon): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene PLA2G6. Two relatives of sick Papillons had one copy and
+    were healthy. Illnesses of this kind mostly take two changed copies. A dog with one copy passes it to about half of
+    its puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Possible failing nerves (Papillon): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version here in the gene PLA2G6, the ordinary pair, and none of the change
+    found in Papillons. A tremor or an unsteady walk has other causes. A dog with these signs still needs a vet.
+studies:
+- note: pmid-28107443
+  quote: q1
+  role: anchor
+  trait: nerve_fibre_decline
+  population: >-
+    Three sick Papillons and one sick Papillon-Chihuahua cross, two relatives, and 250 healthy dogs: 82 Papillons, 49
+    Chihuahuas, one cross and 118 dogs of other breeds
+  study_design: case-control
+  statistical_test: >-
+    Reading the coding parts of the genome of one sick dog and its parents, and counting copies of the change in the
+    others
+  curator: claude-fable-5-2

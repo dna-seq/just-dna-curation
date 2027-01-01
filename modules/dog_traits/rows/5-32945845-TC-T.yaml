@@ -1,0 +1,56 @@
+gene: HES7
+group: malformed_spine_lead
+trait: malformed_spine
+verdict: added
+verdict_reason: >-
+  A missing letter in HES7 in one litter of Miniature Schnauzers born with a short, malformed spine and ribs. Tier B:
+  of 133 dogs only the three malformed puppies had two copies (pmid-25659135#q1); both parents and two relatives had
+  one (pmid-25659135#q2); 126 others, 117 Miniature Schnauzers among them, had none (pmid-25659135#q3, #q4). One
+  litter, so no pair is marked a risk; the harm is predicted (pmid-25659135#q8). The puppies died at birth
+  (pmid-25659135#q5), so a living dog with two copies is not expected, which the text says. The paper prints the place
+  on two assemblies (pmid-25659135#q9): as a row on CanFam3.1 it is 5:32945845 TC>T, which shifts the frame at codon 43
+  of XM_014113578.2, reverse strand, threonine to proline, as printed.
+tier:
+  value: B
+  cites:
+  - pmid-25659135#q1
+  - pmid-25659135#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-25659135#q1
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Malformed spine at birth: two copies'
+  conclusion: >-
+    Your dog carries two copies of a missing letter in the gene HES7. This change was found in one litter of Miniature
+    Schnauzers. Three puppies with this pair were born with a short body, misshapen bones of the spine and few, fused
+    ribs, and were stillborn or died within hours. No living dog with the pair has been described, so ask for the test
+    to be repeated.
+- genotype: T/TC
+  state: neutral
+  phenotype: 'Malformed spine at birth: one copy'
+  conclusion: >-
+    Your dog carries one copy of a missing letter in the gene HES7. In the one family studied, both parents of the
+    malformed puppies and two relatives had one copy and showed no outward sign. None of 117 other Miniature Schnauzers
+    carried it. A dog with one copy passes it to about half of its puppies. In that family, two dogs with one copy had
+    puppies that died at birth.
+- genotype: TC/TC
+  state: neutral
+  phenotype: 'Malformed spine at birth: no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene HES7, and none of the missing letter found in one family of
+    Miniature Schnauzers.
+studies:
+- note: pmid-25659135
+  quote: q1
+  role: anchor
+  trait: malformed_spine
+  population: >-
+    Miniature Schnauzers: three malformed puppies of one litter, seven relatives and 117 other adults; six Standard
+    Schnauzers
+  study_design: family study
+  statistical_test: >-
+    Reading the genome of the malformed puppies and counting copies of the change in the others
+  curator: claude-fable-5-2
