@@ -1,4 +1,4 @@
-# Skin and looks, version 0.5.2
+# Skin and looks, version 0.5.3
 
 A module about how skin, hair and eyes look, and about some common skin conditions. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **Most
@@ -144,6 +144,12 @@ The hair model was tested once, on 272 people set aside beforehand. Nearly all t
 For hair, the most likely colour matched for 69 % of people. That is little, because 65 % of the training people have brown hair, so calling everyone brown would do almost as well.
 It matched for 98 % of people with brown hair and for 45 % of people with black hair. It matched for 19 % of people with red hair and for none of the 47 blond people.
 These figures were measured with a missing DNA place filled in by the training people's average. A result here is given only when every place was read, so the figures describe it only roughly.
+
+## What changed in 0.5.3
+
+- **Two sentences about the eye test are corrected.** Close relatives were kept together in it, so nobody was predicted by a model fitted on a close relative; 0.5.2 said relatives were not checked at all.
+  And of the 995 people, 911 are of European descent and the largest other group has 34, so outside European descent the guess is as good as untested.
+- The model, every row and every figure are those of 0.5.2.
 
 ## What changed in 0.5.2
 
