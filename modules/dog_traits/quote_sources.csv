@@ -58,7 +58,9 @@ rsid,pmid,note,quote,depth,result,file
 15-55928283-GA-G,36848397,pmid-36848397,q80,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
 16-44501415-A-T,20736516,pmid-20736516,q1,abstract,located,pmid-20736516.txt
 16-44501415-A-T,36848397,pmid-36848397,q40,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
+16-54349198-GCACGGTGAGC-G,25275565,pmid-25275565,q1,full_text,located,pmid-25275565.txt
 16-58965448-TCCC-T,17947548,pmid-17947548,q1,abstract,located,pmid-17947548.txt
+16-6345550-A-AACAGACAG,38473107,pmid-38473107,q2,full_text,located,pmid-38473107.txt
 17-58703935-G-A,24086591,pmid-24086591,q1,full_text,located,pmid-24086591.txt
 17-58703935-G-A,24086591,pmid-24086591,q3,full_text,located,pmid-24086591.txt
 17-58703935-G-A,36848397,pmid-36848397,q54,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
@@ -190,6 +192,7 @@ rsid,pmid,note,quote,depth,result,file
 33-25078908-T-TG,33781914,pmid-33781914,q1,abstract,located,pmid-33781914.txt
 33-25078908-T-TG,36848397,pmid-36848397,q44,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
 33-25078908-T-TG,36848397,pmid-36848397,q48,supplement,located,pmid-36848397.txt
+33-25431276-G-A,41742529,pmid-41742529,q1,full_text,located,pmid-41742529.txt
 34-13952270-G-A,21131972,pmid-21131972,q1,full_text,located,pmid-21131972.txt
 34-13952270-G-A,36848397,pmid-36848397,q94,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
 35-22572768-G-A,32887425,pmid-32887425,q1,full_text,located,pmid-32887425.txt
@@ -220,6 +223,7 @@ rsid,pmid,note,quote,depth,result,file
 5-31705132-G-GC,26429099,pmid-26429099,q1,abstract,located,pmid-26429099.txt
 5-31705132-G-GC,36848397,pmid-36848397,q47,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
 5-32193689-C-A,29491033,pmid-29491033,q1,full_text,located,pmid-29491033.txt
+5-32931296-C-T,41057024,pmid-41057024,q1,full_text,located,pmid-41057024.txt
 5-41055619-G-C,24832243,pmid-24832243,q1,full_text,located,pmid-24832243.txt
 5-41055619-G-C,26747202,pmid-26747202,q2,full_text,located,pmid-26747202.txt
 5-41055619-G-C,36848397,pmid-36848397,q68,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
@@ -231,6 +235,8 @@ rsid,pmid,note,quote,depth,result,file
 5-9387327-G-A,36848397,pmid-36848397,q24,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
 6-16452327-G-A,27187611,pmid-27187611,q7,full_text,located,pmid-27187611.txt
 6-16452327-G-A,36848397,pmid-36848397,q55,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
+6-42241312-TC-T,38397227,pmid-38397227,q2,full_text,located,pmid-38397227.txt
+6-47611886-T-C,38153936,pmid-38153936,q1,full_text,located,pmid-38153936.txt
 6-55146549-T-TC,30889179,pmid-30889179,q1,full_text,located,pmid-30889179.txt
 6-55146549-T-TC,36848397,pmid-36848397,q11,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
 6-741429-C-T,14989549,pmid-14989549,q3,abstract,located,pmid-14989549.txt
@@ -252,6 +258,7 @@ rsid,pmid,note,quote,depth,result,file
 9-4188663-C-T,16938425,pmid-16938425,q2,full_text,located,pmid-16938425.txt
 9-4188663-C-T,16938425,pmid-16938425,q3,full_text,located,pmid-16938425.txt
 9-4188663-C-T,36848397,pmid-36848397,q8,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
+9-49115078-CAAG-C,38710903,pmid-38710903,q2,full_text,located,pmid-38710903.txt
 9-49931561-C-T,20862248,pmid-20862248,q1,full_text,located,pmid-20862248.txt
 9-49931561-C-T,28158899,pmid-28158899,q1,full_text,located,pmid-28158899.txt
 9-49931561-C-T,35850448,pmid-35850448,q1,abstract,located,pmid-35850448.txt
