@@ -19,7 +19,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 11 | immune_inflammation | curator | on hold on Anton's word (28 Dec: the chart's figures and the cat and dog reports come first); was ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 12 | metabolism_kidneys | curator | 0.1.6 in production (just-dna-seq, 29 Dec): urate, kidney stones and type 2 diabetes; the other traits follow |
 | 13 | cancer_risk | curator | 0.1.1 in production, its first public version (just-dna-seq, 28 Dec), a research report: prostate cancer only, each result a study's estimate; the other cancers follow |
-| 14 | lipidmetabolism | | 3.0.18 on the test registry (1 Jan): two copies of the two PCSK9 stop changes print no figure; waits for its page and review; 3.0.17 in production (29 Dec), with the step marked at two results |
+| 14 | lipidmetabolism | | 3.0.18 in production (1 Jan): two copies of the two PCSK9 stop changes print no figure; before it 3.0.17 in production (29 Dec), with the step marked at two results |
 | 15 | thrombophilia | | 3.0.17 in production (1 Jan): one figure reads 1.038; before it 3.0.16 in production (just-dna-seq, 29 Dec): two results with their next step marked, and headlines that say what each figure counts |
 | 16 | vo2max | | 3.0.7 in production (just-dna-seq, 26 Dec), the three deletions written backwards corrected; 152 variants, weak evidence flagged |
 | 17 | risk_impulsivity_snps | | not assessed: antonkulaga/risk_impulsivity_snps 2.0.4 on the main registry (474 variants); pull, check against the shared standard, re-curate |

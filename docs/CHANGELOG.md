@@ -1,5 +1,7 @@
 ## 2027-01-01
 
+- **Cholesterol 3.0.18 is in production**, cleared by the model-reviewer on the page with the repaired Ancestry tables. The reviewer passed the repaired pages of Brain ageing 0.1.6
+  and Clots 3.0.17 too, whose clearance it had withdrawn over those tables after both were out.
 - **Dog traits 0.1.12 is in production**, cleared by the model-reviewer on its page of nineteen public dogs: 120 places. No public dog carries one of the seven new changes,
   so a carrier's result at them has not been seen on a page.
 - **Skin and looks 0.5.4 is on the test registry.** Its two models are named `eye_colour` and `hair_colour` (they were `refitted_eye` and `refitted_hair`), so a report heads
