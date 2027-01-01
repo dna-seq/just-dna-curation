@@ -4,22 +4,6 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
-## RM66 — DPYD's rows: the curator writes them, now that the table is known to the checks and the export
-**State:** unattended
-**Owner:** curator (the rows), module (the spec table, `curate seed drug_response --add`, the build)
-**ETA:** 2026-12-31
-
-The export and the checks know `pharm_variants.csv` since 2026-12-30 (`docs/FORMATS.md`, "A pharm-variant row"). What
-is left is the rows themselves: three places of DPYD, each for fluorouracil and for capecitabine, from the 30 lines of
-the panel we pulled and CPIC's guideline. The module seat first copies the panel's table into the spec and grows the
-seed, and names the two drugs in `waiting_drugs` until the rows are reviewed.
-
-**What the table cannot say, and the rows must.** A line reads one place. A person with a change at two different
-places of DPYD has less enzyme activity than either line says alone, and CPIC's advice for that person is stronger
-than for one change. The table has no line for the combination, so every conclusion says that its result is for this
-place alone and that a change found at another DPYD place lowers activity further. The model-reviewer reads for that
-sentence before a DPYD row is released.
-
 ## RM55 — No phenytoin or fosphenytoin row is released until the compiler counts HLA genes (hold, 2026-12-27)
 **State:** parked, until our pins are at the 0.15 series and the twelve lines are drafted again
 **Owner:** lead
@@ -534,25 +518,6 @@ older modules. This is the opposite: a model published by its authors, carried w
 accuracy and its own reference distribution, and refused rather than approximated where a coefficient cannot be
 read. A coefficient nobody could obtain stays unknown and the model is not shipped half-filled.
 
-## RM29 — statin_response says what it assumes about a position missing from a file
-**State:** after RM45
-**Owner:** module
-**ETA:** on the test registry since 2026-12-26 as statin_response 0.3.8 (4daaa81e800c); it leaves this list when that version is public (module)
-
-Anton, 2026-12-22, reading Livia's report: "it is full-genome sequencing and the stuf fis known", of a line saying
-SLCO1B1's function is unknown because her file lists none of the 35 positions the result reads.
-
-**The reference bases are in, read 2026-12-25:** 304 of the 308 lines of `modules/statin_response/spec/haplotypes.csv`
-carry one. The four without are SLCO1B1 `*45`'s, at rs2306283 and rs4149056, added under RM45; the panel's other lines
-at rs4149056 are the place to read theirs from, and they are filled in the same rebuild.
-
-**What is left is a sentence for the reader.** A plain VCF carries only the places a person differs from the reference,
-so a position absent from it is read as the ordinary letter. A stretch that was never callable looks the same, and only
-coverage tells the two apart. The README's "What this module cannot say" speaks of missing gene copies and says nothing
-of this. It must say, in the reader's own words, that such a result rests on that assumption.
-
-**Done when** the four bases are filled, that sentence is in the module, and both are in a published version.
-
 ## RM32 — The rows that hold a number but not the right to scale it
 **State:** unattended
 **Owner:** curator
@@ -688,53 +653,3 @@ multiplication done on the percentage gives 52 when the answer is 46. Several bo
 **Cost, honestly:** about a working day for bones' 14 sections, well under one for statin's 3, and statin's are
 the weaker because drug response sections have no population rate the way a condition does.
 
-## RM45 — The 31 ambiguous panel positions, written in the spelling that validates
-**State:** unattended
-**Owner:** curator
-**ETA:** 2026-12-28 (curator)
-
-**Why it is work and not a one-line fix.** CPIC marks some positions of a star allele with an IUPAC ambiguity
-code: either base is consistent with that allele. Our panel copies keep only the determinative positions, and the
-matcher requires the reference base at any position a haplotype does not list. So "either" became "the reference",
-and a real carrier can be refused or misassigned. The curator's sweep found 8 haplotypes with 31 such positions
-across both panel modules; `*45` of SLCO1B1 is one, on rs4149056, the variant the statin guideline turns on.
-
-**The spelling, verified end to end rather than reasoned about.** `just-dna-format` 0.13 refuses `R`, `Y` and `N`
-in `allele`: it takes nucleotides or a symbolic allele. But the haplotype table's identity key is
-`(haplotype_name, variant_key, allele)`, so two rows for one haplotype at one position with different letters are
-distinct rows, not duplicates. Built on SLCO1B1 `*45` and run through our own commands: `check rows` exit 0,
-`export` exit 0, the export reporting each line parsed by just-dna-format 0.13.0. just-dna-lite's caller folds two
-such lines into "either" as of their commit 41688ae.
-
-**The trap, found by walking into it.** Putting the rows in `spec/haplotypes.csv` does nothing: the export writes
-a panel module's haplotype table from the frozen seed and **still exits 0**, so the edit disappears silently. They
-go in `panel_additions/haplotypes.csv`, which exists for definitions a pulled panel never carried; the export then
-names each one it appended. The frozen seed stays the panel's own words, as D29 requires, and each added line is
-declared in that module's `panel_additions/SOURCES.md` with CPIC as its source.
-
-**Format 0.14 adds a file for this, `haplotype_open_positions.csv`, and we do not use it yet** (just-dna-lite, 2026-12-25).
-Until just-dna-lite says that its caller reads the file, a position moved there is taken as the reference base and real
-carriers are missed, for example CYP2C19 `*2` with G/G at rs3758581. A position stated in both files is refused by the
-compiler, so the rows stay in `haplotypes.csv` alone.
-
-**What done means.** All 31 positions written this way across both modules, each cited; statin_response and
-drug_response rebuilt and published; and the two modules' reports checked for people who now match where they
-previously read "a combination the module does not list".
-
-## RM46 — Actinic keratosis as a section of skin_looks, written from its own figures
-**State:** unattended
-**Owner:** curator
-**ETA:** 2026-12-31 (curator)
-
-**Why it is worth a section.** Rough scaly patches that can turn into a skin cancer are something a reader can
-act on, by covering up and by having a patch looked at. That is a different thing to tell someone than "your skin
-burns easily", even where the same spots carry both (the curator, 654586350, from the scout's reading at
-6caf8557).
-
-**Why it is cheap, and where that stops.** The risk runs mostly through skin colour and skin cancer, so IRF4,
-MC1R and TYR do most of the work and skin_looks already reads all three. A row cannot borrow a trait, though: the
-new trait needs this paper's own effect size for each spot. So the work is real even where the spots repeat, and
-no figure here is inferred from the skin colour row sitting beside it.
-
-**When.** After the queue's current modules. It adds a condition to a module already in production rather than
-unblocking anything, which is the curator's recommendation and the lead's call.

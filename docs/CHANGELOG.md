@@ -1,5 +1,8 @@
 ## 2027-01-01
 
+- **Four finished items leave the roadmap**, each checked against the files: the 31 either-letter panel positions (28 in drug_response's additions, 3 in
+  statin_response's), the sun-patch section of skin_looks (77 rows, in production since 0.4.14 at the latest), DPYD's six rows (in 0.3.5 on the test registry), and
+  statin_response's sentence on places a file leaves out with its reference letters (0.3.8, in production).
 - **Cholesterol 3.0.18, Brain ageing 0.1.6 and Clots 3.0.17 are on the test registry** with the curator's three corrected rows. Brain ageing takes 0.1.6 because the
   registry had rebuilt 0.1.4 as 0.1.5 by itself, with the same content. Clots keeps its hand-corrected resolution table: a refresh lists one deletion both ways.
 - **Dog traits: seven more rows, the fourteenth batch, 120 in all.** CARD9 (a body-wide infection in Miniature Schnauzers), ARHGEF10 (nerves that fail young in Leonbergers and Saint Bernards), COL11A1 (several eye
