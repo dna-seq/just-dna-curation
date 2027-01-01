@@ -307,7 +307,7 @@ opposite things of one allele. The file serves a name its source retired as well
 CPIC made a sub-allele of `*3` and no longer defines, is `source_defines_none`.
 
 **A published multi-SNP prediction model** is carried by the format since 0.12 and checked here since RM34.
-`meta.csv` declares the model and its `link` (`identity` or `multinomial_logit`, and `versus` names the reference
+`meta.csv` declares the model, in `members` as `model_terms[model=NAME]`, and its `link` (`identity` or `multinomial_logit`, and `versus` names the reference
 class of a multinomial equation); `model_terms.csv` holds one coefficient per variant per outcome class, with the
 intercept in the same table as `covariate: constant`.
 

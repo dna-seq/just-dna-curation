@@ -2288,7 +2288,7 @@ The 06:05 table above still holds for cat_traits 0.1.3, cardio 2.1.6 and drug_re
   `check rows` reads that table against `vocab.yaml`, so check the two together.
 - **Dog traits 0.1.4**: the reviewer matched all 210 genotype results on the test registry with the export (656329127); the page on real dogs is asked for (656328520).
 
-## Until Friday: Sonnet 5.5 or wait
+## Until Friday: Sonnet 5.5 or wait (over since 1 Jan: the seat is back on Fable 5.2, and list 2 is open)
 
 Written 30 Dec, 17:10 CET, on the word of the machine's bosun, for Anton: Fable is nearly used up until Friday
 1 January, 09:00 CET, and this seat works on Sonnet 5.5 until then. Work only on list 1. If unsure, the job is in list 2.
@@ -2370,3 +2370,10 @@ recorded checks: enrich again, then refresh `resolution.csv`, then close.
 - Publish to production from a clean copy of the spec (no `logs/`, no `published.json`), after its content signature equals the reviewed one. Read the reviewer's whole message first.
 - A publish that the auto-mode classifier refuses: https://github.com/winternewt/agent-seat-blueprints/issues/2200.
 - A dog build needs its README sections before the export, which refuses without them. Its alleles check takes about half an hour and ends unknown (exit 4) over two old coat places.
+
+**Next, as of 1 Jan 17:30 CET**
+
+- **Skin and looks 0.5.0 is on the test registry** (1 Jan, digest `cd42cf93c493`, content signature `1c7339694500`) with the predicted eye and hair colour. It waits for the cohort report from just-dna-lite and then the review. Test registry only, on the lead's word; production is not asked for yet.
+- A scored model needs two tables: `model_terms.csv` and a `meta.csv` whose `members` cell reads `model_terms[model=NAME]`, one line per colour, the reference colour with an empty `versus`. The worked example is just-dna-format's `reference_examples/hirisplex`.
+- Open about the model: whether the report draws the probabilities at all, and what it shows for a file that lacks one of the places (the format then gives no probability; the fit used the training average). `training_ancestry` is `multi`, because the training people were not limited to one group.
+- The clone's kit pin is v0.8.51 (1 Jan). Medicines 0.3.5 still waits for Anton on https://github.com/longevity-genie/desk/issues/292.

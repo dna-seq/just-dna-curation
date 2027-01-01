@@ -1,8 +1,8 @@
-# Skin and looks, version 0.4.14
+# Skin and looks, version 0.5.0
 
 A module about how skin, hair and eyes look, and about some common skin conditions. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **Most
-associations are small. A few spots have stronger links to eye colour, red hair or melanoma. No single result predicts your colouring.** Not a diagnosis.
+associations are small. A few spots have stronger links to eye colour, red hair or melanoma. No single result predicts your colouring.** Since version 0.5.0 the module also carries a small model that gives the probability of each eye colour and each hair colour; how far to trust it is said below, under "Predicted eye and hair colour". Not a diagnosis.
 
 Curated in just-dna-curation from `modules/skin_looks/`: what the module reports and what counts as evidence are in
 its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`. Wrinkles come in a later version.
@@ -90,6 +90,54 @@ section holds rows of more than one trait, its row names each.
 | Skin colour (European) | not yet found | not yet found | Unknown, because it depends on the patch of skin: in one study of 134 twin pairs, genes mattered most on the upper arm, less on the forearm and not at all on the forehead, where sun made the difference |
 | Hand eczema | about 41 % (Danish twins, after allowing for atopic dermatitis) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Rough scaly patches from years of sun, which can turn into a skin cancer | not yet found | not yet found | Unknown: the study these rows come from measures no inherited share of its own, and its risk runs largely through skin colour and skin cancer. Of the skin cancers, this module reports only melanoma |
+
+## Predicted eye and hair colour
+
+**What this is.** A guess at eye colour (blue, intermediate or brown) and hair colour (blond, brown, red or black)
+from a few places in your DNA: five for eyes and sixteen for hair. The places are those of a published model. We
+fitted them again on other people, and we could not tell our version from the published one.
+
+**Who it was fitted on.** People who shared their DNA file and described themselves on openSNP, a public site that
+has since closed. They wrote their colour in their own words, and we sorted those words into classes by a rule
+written before any model was fitted. "Intermediate" means neither plainly blue nor plainly brown. For hair we took
+the adult colour, and any answer naming red counts as red.
+
+**Who it was tested on.** People set aside and looked at once: 497 for eyes and 272 for hair. Nearly all are of
+European descent. Every other group had under 30 people, so for them nothing is measured and the guess is untested.
+
+**How often it is right, by the colour people said they have.**
+
+| Trait | Colour | People | The model said the same |
+|---|---|---|---|
+| Eyes | blue | 146 | 129 (88 %) |
+| Eyes | intermediate | 196 | 71 (36 %) |
+| Eyes | brown | 155 | 133 (86 %) |
+| Hair | blond | 47 | 0 (0 %) |
+| Hair | brown | 177 | 173 (98 %) |
+| Hair | red | 26 | 5 (19 %) |
+| Hair | black | 22 | 10 (45 %) |
+
+Over all colours it agreed with 67 % of people for eyes and 69 % for hair. For hair that is little: 65 % of the
+training people have brown hair, so calling everyone brown would do almost as well, and the model's single best
+guess was never right for a blond person. The probabilities it gives say more than its single guess, so a
+result shows each colour's probability and never the single guess alone.
+
+**What we could not check.** We meant to repeat the test without people related to someone in the training group.
+The method marked almost everyone as related, which reflects shared European ancestry and not family, and too few
+people were left to compute anything. So we do not know whether the figures above are flattered by relatives.
+
+**What is not claimed.** That this is better than the published model: the difference was too small to tell either
+way. That it works outside European descent. Anything about skin colour, for which no model was fitted.
+
+**What you need in your file.** The model reads all of its places together. Where a file lacks one of them, the format this module is built in gives no probability for that trait, and nothing is guessed in its place.
+
+**How it sits beside the rows.** The rows of this module each report one DNA spot from a large study, and they are not added up. The model is separate: it is the only part of the module that combines places into a probability.
+
+## What changed in 0.5.0
+
+- **New: the probability of each eye colour and each hair colour.** A model of five DNA places gives the probability of blue, intermediate and brown eyes. A model of sixteen places gives the probability of blond, brown, red and black hair. The section "Predicted eye and hair colour" says who it was fitted and tested on and how often it is right. For hair that is seldom more often than calling everyone brown.
+- **A result shows every colour's probability, never the single most likely colour alone.** The single guess was right for none of the 47 blond people it was tested on.
+- No row changed: every spot, figure and text of 0.4.14 is as it was.
 
 ## What changed in 0.4.14
 
@@ -278,8 +326,9 @@ Two European sections join the East Asian skin lightness pilot of 0.1.0: eye col
 
 ## No weights
 
-The module carries **no per-variant weights**: each row shows the direction of its association and its tier. Summing
-small effects into a number would read as a prediction it is not.
+The rows carry **no per-variant weights**: each row shows the direction of its association and its tier. Summing
+the rows' small effects into a number would read as a prediction it is not. The one place where DNA places are combined is the
+eye and hair colour model, which has its own figures in `model_terms.csv` and its own section above.
 
 ## Reading the rows
 
@@ -309,6 +358,19 @@ terms apply to that text.
 |---|---|
 | `variants.csv` | 426 variants, 1278 lines |
 | `studies.csv` | the study rows, each with its table, verbatim quote and ancestry |
+| `model_terms.csv` | the eye and hair colour model: one figure per DNA place and colour, and one constant per colour |
+| `meta.csv` | which colours each model tells apart, and the colour the others are measured against (blue eyes, blond hair) |
 | `resolution.csv`, `literature.csv` | enricher-shaped and committed: coordinates and the citation checks travel with the module |
 
 `verification.json` names the enricher and its version, and what it checked for this version.
+
+## The predicted colours, for anyone checking this text
+
+This part is for people checking our work, and nothing in it is needed to read a result. The files it names are in https://github.com/dna-seq/just-dna-curation.
+
+- The counts are the rows of the tables headed "chosen" in `docs/COLOUR_RESULT.md`, each divided by its row's sum.
+- "Could not tell" is the interval of the difference in mean AUC, which holds zero for both traits.
+- The labelling rule is `docs/COLOUR_LABELS.md`; the data and what else was read of it, `docs/COLOUR_VALIDATION.md`.
+- The held-out people are not read again, so no figure here is refreshed by a rerun on them.
+- The model's figures are in `model_terms.csv` as they were fitted, per copy of the named letter on the forward strand. A place is named by its rs number alone, because the fit's positions are an older genome build's. `scripts/colour_model/terms.py` wrote the table and checked it against the fitted model on 2,000 drawn genotypes.
+- In the fit and in the test, a place a person's file lacked took the training people's average. A program that gives no probability when a place is missing, as this format does, was not what the figures above were measured with.

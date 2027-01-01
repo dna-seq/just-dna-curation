@@ -1658,12 +1658,14 @@ def check_heritability_table(folder: Path, module: str, vocab: Vocab, raw: dict)
 
 MODEL_TERMS, MODEL_META = "model_terms.csv", "meta.csv"
 INTERCEPT = "constant"  # just_dna_format.scoring: `covariate` holds `constant` for the intercept
+MODEL_MEMBER = re.compile(r"model_terms\[\s*model\s*=\s*([^\],]+?)\s*[\],]")
 
 
 def check_models(folder: Path, module: str) -> list[Finding]:
     """A published multi-SNP prediction model against the one thing that makes it a probability (RM34).
 
-    The format carries an IrisPlex-shaped model since 0.12: `meta.csv` declares the model and its `link`,
+    The format carries an IrisPlex-shaped model since 0.12: `meta.csv` declares the model (in `members`, as
+    `model_terms[model=X]`) and its `link`,
     `model_terms.csv` holds one coefficient per variant per outcome class, and the intercept rides in the same
     table as `covariate: constant`. A model whose link maps linear predictors to outcomes and whose terms carry no
     intercept is not a model a consumer can evaluate — it gives relative contributions, and the consumer has to
@@ -1682,9 +1684,10 @@ def check_models(folder: Path, module: str) -> list[Finding]:
     declared: dict[str, set[str]] = defaultdict(set)  # model -> the links its meta rows give it
     if meta_path is not None:
         for r in read(meta_path):
-            name = (r.get("model") or "").strip()
-            if name:
-                declared[name].add((r.get("link") or "").strip())
+            # meta.csv has no `model` column: a scored row binds its model in `members`, as
+            # `model_terms[model=X]`. Reading a column the format does not carry refused the first real model.
+            for name in MODEL_MEMBER.findall(r.get("members") or ""):
+                declared[name.strip()].add((r.get("link") or "").strip())
 
     intercepts: set[tuple[str, str]] = set()
     classes: set[tuple[str, str]] = set()

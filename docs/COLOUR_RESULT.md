@@ -249,7 +249,7 @@ Published places among the held-out people: {"rs1042602": {"read": 247, "filled_
 
 ## The refitted models as a table, written 2026-12-27
 
-`modules/skin_looks/colour_model/model_terms.csv` holds the two refitted models in the shape just-dna-format reads
+`modules/skin_looks/spec/model_terms.csv` (moved there on 2027-01-01) holds the two refitted models in the shape just-dna-format reads
 as model terms: one line per place per colour class, per copy of a named letter, and one constant per class. Blue
 eyes and blond hair are the classes the others stand against, so they carry no lines. `scripts/colour_model/terms.py`
 writes it from the models kept by the choice, which were fitted on the training people only; no person is read to
@@ -257,7 +257,7 @@ write it, and the held-out people stay read once.
 
 What a reader of the table should know:
 
-- **It is not in the module's `spec/`, on purpose.** A build would compile it, and a version that returns a colour
+- **Since 2027-01-01 it is in the module's `spec/`**, on Anton's word (https://github.com/longevity-genie/desk/issues/304), and version 0.5.0 on the test registry compiles it. What this point said until then: **It was not in the module's `spec/`, on purpose.** A build would compile it, and a version that returns a colour
   class is not published before the legal reading the roadmap names.
 - **It has fewer places than the published model.** The eye model stands on five of the published six, and the hair
   model on sixteen of the published twenty-two. The others were not typed or not filled in well enough in these

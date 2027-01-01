@@ -10,7 +10,7 @@ from pathlib import Path
 from just_dna_format.scoring import ModelTermRow
 
 REPO = Path(__file__).parent.parent
-TABLE = REPO / "modules/skin_looks/colour_model/model_terms.csv"
+TABLE = REPO / "modules/skin_looks/spec/model_terms.csv"
 FLIP = str.maketrans("ACGT", "TGCA")
 
 

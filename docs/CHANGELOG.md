@@ -11,6 +11,13 @@
 - **The mistakes document counts 12 suspected database mistakes, not 45 open questions**, and 15 suspected ones in papers. The scout read the
   papers behind the OMIA dog records: 34 of 44 doubts were our own comparison's or are settled, and one new slip was found. `scripts/mistakes_pdf.py`
   takes the state "mistake shown", and refuses a database line that does not wait for a second reader.
+- **Skin and looks 0.5.0 is on the test registry with the predicted eye and hair colour.** The refitted models moved into the spec as
+  `model_terms.csv`, and a new `meta.csv` declares them: three eye colours against blue, four hair colours against blond. The format compiles
+  them (63 model lines, 7 declarations). The README carries the whole of the statement a reader is given, and the part for people checking it
+  comes last under its own heading. No row changed. The format gives no probability to a file that lacks one of a model's places, while the
+  fit gave a missing place the training average; the README says so.
+- **`curate check rows` reads a model's name where the format writes it**, in the `members` cell of `meta.csv` as `model_terms[model=NAME]`.
+  It had looked for a `model` column, which the format does not have, so it refused the first real model as undeclared.
 
 ## 2026-12-31
 
