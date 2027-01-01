@@ -1773,8 +1773,11 @@ Written 2026-12-30, about 17:15 CET, at frida's word for Anton: Fable is nearly 
   Three modules need a patch build for them (cholesterol, brain ageing, clots), told to the lead and the module seat (657862311).
 - Landed: the Sloughi's PDE6B insertion respelled, `3-91747685-T-TGGACTTCA` (8d961a055), found by the scout; the module seat builds a patch. All 37 insertion and deletion rows of the dog module were then held against the
   protein change their paper prints (`dog/places_d16.py`, log in `dog/d16/places.log`): no other is wrong.
-- **In the worktree, not landed: the fourteenth dog batch**, seven rows (CARD9, ARHGEF10, COL11A1, AMPD2, CLCN1 French Bulldog, CASR, ALOXE3), eight notes, five new sections, PROGRESS and CHANGELOG text. Scripts `dog/notes_d14.py`,
+- **Landed 2027-01-01, about 21:30 CET: the fourteenth dog batch** (b29b525a3), announced with its README lines in the dog topic (657894606); dog traits 0.1.11 (the Sloughi patch) was built before it, so it goes into the build after. The worktree is clean. What follows describes it:
+- **The fourteenth dog batch**, seven rows (CARD9, ARHGEF10, COL11A1, AMPD2, CLCN1 French Bulldog, CASR, ALOXE3), eight notes, five new sections, PROGRESS and CHANGELOG text. Scripts `dog/notes_d14.py`,
   `rows_d14.py`, `places_d14.py`, `readme/d14.txt`; check folder `r14` in the scratchpad. It lands after the module seat says the PDE6B patch is built (the lead's order, 657874834). Before landing: `git restore` the README
   (changed for the check run only), and send the README lines of `readme/d14.txt` with the announcement.
 - The papers were read by three Opus 5.6 helpers that returned counts and verbatim quotes; `notes_d14.py` takes each quote from the cached file itself (function `X`), so odd spaces and hyphens come out as the file has them.
 - Next after that: CLCN1's other changes and the rest of the 122 papers fetched on 30 December; ATP7B with ATP7A (two places read together, conflicting evidence, a design question).
+- The allele check cannot read ARHGEF10 (`16-54349198-GCACGGTGAGC-G`): the stretch runs the other way on ROS_Cfam_1.0; the export writes it as 16:61913278 CGCTCACCGTG>C. Unknown, as the two coat places are.
+- The session is past 330,000 tokens. A reset is due: `watchdog.sh clear` could not type into this pane before, so it is the person's (`/clear`, then `/seats:seat curator`).
