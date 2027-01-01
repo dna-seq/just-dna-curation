@@ -1,5 +1,8 @@
 ## 2027-01-01
 
+- **Skin and looks 0.5.4 is in production: the first version that gives the probability of each eye colour and each hair colour.** The model-reviewer cleared it on the
+  seven-person page, and the lead lifted the test-only order on Anton's answer of 30 December (https://github.com/longevity-genie/desk/issues/304). On that page all seven
+  people get an eye colour and six a hair colour. Versions 0.5.0 to 0.5.3 stayed on the test registry.
 - **Cholesterol 3.0.18 is in production**, cleared by the model-reviewer on the page with the repaired Ancestry tables. The reviewer passed the repaired pages of Brain ageing 0.1.6
   and Clots 3.0.17 too, whose clearance it had withdrawn over those tables after both were out.
 - **Dog traits 0.1.12 is in production**, cleared by the model-reviewer on its page of nineteen public dogs: 120 places. No public dog carries one of the seven new changes,
