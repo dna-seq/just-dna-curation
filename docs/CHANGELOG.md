@@ -1,5 +1,7 @@
 ## 2027-01-01
 
+- **Dog traits 0.1.11 is on the test registry and replaces 0.1.10**, which the reviewer held. The Sloughi result carries no counts of carrier dogs any more, and its text
+  says the added letters stand near the end of the gene. It is the version meant for production.
 - **Skin and looks 0.5.3 is on the test registry** with the lead's two corrected README sentences on the eye test (relatives, ancestry). Model, rows and figures are those of 0.5.2.
 - **Dog traits 0.1.10 is on the test registry, and it corrects a result every earlier version missed.** The Sloughi's inherited blindness in PDE6B is now
   looked for as `T>TGGACTTCA`; versions up to 0.1.9 looked for other letters and would not have recognised a dog that carries it. The export changed the
