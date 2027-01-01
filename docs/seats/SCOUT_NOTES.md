@@ -415,3 +415,5 @@ mood_mind_habits:
 - 2026-12-31, the 160 lines marked `p_differs` in `modules/*/validation.csv` are no mistakes: in every one the paper prints both probabilities, from two analyses (discovery and combined, or neuroticism and one of
   its questions). Tools: `gwasp.py`, `gwasp3.py` in scout-tools/common. So of 650 comparisons with the GWAS Catalog none is a mistake; rs67622553 in the fitness module is the one candidate. Anton wants one
   document to download on all mistakes by category (657075363): `report.py` in scout-tools/mistakes; the numbers of just-prs, just-pipelines and manuscript-skills are asked for.
+- 2027-01-01: sweep of 29 December to 1 January done (19 papers in PubMed, 8 preprints): no published paper for the queue, three preprints queued to watch (first opioid dose, alcohol use disorder, inflamed fatty
+  liver). The next sweep starts from 2027/01/01. The mistakes document is the lead's (`scripts/mistakes_pdf.py`, `docs/MISTAKES_FOUND.pdf`), complete with all four teams. Kit pin is v0.8.47.
