@@ -1,4 +1,4 @@
-# Dog traits, version 0.1.9
+# Dog traits, version 0.1.11
 
 A module about one dog, for the person who lives with it. It reads 113 places in the dog's DNA, in 100 genes, and says what
 each is known to do. Of them, 105 have been linked to illness in dogs. They concern the eyes and ears, the heart, the lungs, the brain, nerves and
@@ -395,6 +395,12 @@ puppies, and the bladder stones of cystine.
   letters. We have not seen a dog's file with this change.
 - **The haemophilia result can be missed in a male.** He has one X chromosome, and some files write one letter there instead of
   two. The place may then be shown as not read, even in a dog that has the change.
+
+## What changed in 0.1.11
+
+- **The Sloughi blindness result no longer gives counts of dogs that carry the change.** Those counts came from a table that spells the change with other letters,
+  so nobody can say that they belong to the change this module now looks for.
+- The place itself is as corrected in 0.1.10, and no other place, figure or text changed.
 
 ## What changed in 0.1.10
 

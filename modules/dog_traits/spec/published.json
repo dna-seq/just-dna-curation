@@ -202,5 +202,17 @@
     "content_signature": "sha256:9424e1a89ca1132988d9ee6e6092c9a093709f532b1d79a09d9b105883f3b583",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2027-01-01T17:03:03+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/dog_traits@0.1.11",
+    "namespace": "test-just-dna-curation",
+    "name": "dog_traits",
+    "version": "0.1.11",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:d9efd47ea5b97c3a4e5757eda69752d591b1e330591d4cf466e257802811b5ea",
+    "content_signature": "sha256:df0054e8fe7f68d0740425fa68c580aa65792cd03c88c884d75eeeb897b73c36",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2027-01-01T17:16:58+00:00"
   }
 ]
