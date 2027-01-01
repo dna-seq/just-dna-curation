@@ -1,5 +1,7 @@
 ## 2027-01-01
 
+- **Cholesterol 3.0.18, Brain ageing 0.1.6 and Clots 3.0.17 are on the test registry** with the curator's three corrected rows. Brain ageing takes 0.1.6 because the
+  registry had rebuilt 0.1.4 as 0.1.5 by itself, with the same content. Clots keeps its hand-corrected resolution table: a refresh lists one deletion both ways.
 - **Dog traits: seven more rows, the fourteenth batch, 120 in all.** CARD9 (a body-wide infection in Miniature Schnauzers), ARHGEF10 (nerves that fail young in Leonbergers and Saint Bernards), COL11A1 (several eye
   defects in Old English Sheepdogs, a risk on one copy too), and four changes known from one or two dogs where no pair is marked a risk: AMPD2, CLCN1, CASR, ALOXE3. Five new sections. Eight notes, one of them for a change left out (ASPRV1).
 - **Dog traits 0.1.11 is on the test registry and replaces 0.1.10**, which the reviewer held. The Sloughi result carries no counts of carrier dogs any more, and its text

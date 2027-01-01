@@ -14,13 +14,13 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 6 | gut_liver_teeth | curator | 0.3.17 in production (29 Dec), with two next steps marked and "per copy" in the headlines at 209 more spots |
 | 7 | bones_joints_pain | curator | 0.1.9 in production (27 Dec) |
 | 8 | heart_vessels | curator | 0.1.6 in production (just-dna-seq, 28 Dec): blood pressure and atrial fibrillation; the other traits follow |
-| 9 | brain_ageing | curator | 0.1.4 in production (26 Dec) |
+| 9 | brain_ageing | curator | 0.1.6 on the test registry (1 Jan): one Parkinson's figure reads 0.94; waits for its page and review; 0.1.4 in production (26 Dec) |
 | 10 | mood_mind_habits | curator | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 11 | immune_inflammation | curator | on hold on Anton's word (28 Dec: the chart's figures and the cat and dog reports come first); was ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 12 | metabolism_kidneys | curator | 0.1.6 in production (just-dna-seq, 29 Dec): urate, kidney stones and type 2 diabetes; the other traits follow |
 | 13 | cancer_risk | curator | 0.1.1 in production, its first public version (just-dna-seq, 28 Dec), a research report: prostate cancer only, each result a study's estimate; the other cancers follow |
-| 14 | lipidmetabolism | | 3.0.17 in production (29 Dec), with the step marked at two results |
-| 15 | thrombophilia | | 3.0.16 in production (just-dna-seq, 29 Dec): two results with their next step marked, and headlines that say what each figure counts |
+| 14 | lipidmetabolism | | 3.0.18 on the test registry (1 Jan): two copies of the two PCSK9 stop changes print no figure; waits for its page and review; 3.0.17 in production (29 Dec), with the step marked at two results |
+| 15 | thrombophilia | | 3.0.17 on the test registry (1 Jan): one figure reads 1.038; waits for its page and review; 3.0.16 in production (just-dna-seq, 29 Dec): two results with their next step marked, and headlines that say what each figure counts |
 | 16 | vo2max | | 3.0.7 in production (just-dna-seq, 26 Dec), the three deletions written backwards corrected; 152 variants, weak evidence flagged |
 | 17 | risk_impulsivity_snps | | not assessed: antonkulaga/risk_impulsivity_snps 2.0.4 on the main registry (474 variants); pull, check against the shared standard, re-curate |
 | 18 | longevitymap | | 3.1.0 in production (just-dna-seq, 28 Dec): the report explains the evidence tiers; rows as re-curated in 3.0.1; not pulled into this repository yet |
