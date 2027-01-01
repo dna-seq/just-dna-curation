@@ -1,4 +1,4 @@
-# Brain ageing, version 0.1.4
+# Brain ageing, version 0.1.6
 
 A module about four conditions of the brain: dementia, stroke, epilepsy and Parkinson's disease. Each row says which
 version of a DNA spot was, on average, a little more or a little less common among people with the condition. **None of
@@ -101,6 +101,12 @@ found" means that no figure that can be read as a share for people in general ha
 | Epilepsy of any kind: repeated seizures a doctor diagnoses | 70 to 88 % (Danish twins, two studies) | about 17.7 % (15.5 to 19.9 %) | High overall: common spots explain about a fifth of the differences together, and the spots here only a part of that |
 | Generalised epilepsy: seizures that take in the whole brain from the start | not yet found | about 39.6 % (34.3 to 44.6 %) | Moderate; this is what common spots explain together, and the spots here explain only a part of it |
 | Parkinson's disease: common spots | 27 to 34 % (twins in the United States and Sweden) | about 22 % (18 to 26 %, in patients examined by a clinician) | Moderate: in the United States twin study, the inherited share was 83 % where the disease was found by the age of 50, and 19 % where it was found later. The 47 spots here explain only a part of it |
+
+## What changed in 0.1.6
+
+- **One Parkinson's disease figure moved in its last place.** At rs28648524, each copy of T now reads 0.94 times the odds, where it read 0.93.
+  The paper's own figure gives 0.94. The range around it now ends at 0.96, where it ended at 0.95.
+- No spot or direction of a result changed. The public version 0.1.5 is 0.1.4, rebuilt by the registry with the same content.
 
 ## What changed in 0.1.4
 
