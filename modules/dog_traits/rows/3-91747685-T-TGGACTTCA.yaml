@@ -32,8 +32,8 @@ genotypes:
   phenotype: 'Early blindness: two copies'
   conclusion: >-
     Your dog carries two copies of the lengthened version in the gene PDE6B. In Sloughis, this is the pair that goes
-    with an inherited blindness: eight extra letters land in the middle of the gene and the protein the rod cells
-    need is not built properly. The same work looked for this change in eleven other breeds with a similar blindness
+    with an inherited blindness: eight extra letters near the end of the gene cut the protein the rod cells
+    need 40 building blocks short. The same work looked for this change in eleven other breeds with a similar blindness
     and found that it is not the answer there, so what it means for a dog that is not a Sloughi is much less
     certain.
 - genotype: T/TGGACTTCA
