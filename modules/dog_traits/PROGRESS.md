@@ -35,6 +35,23 @@ The curator's order of work for this module, and why that order.
   The scout found it against OMIA and two reviews. Held here on the assembly: on NM_001002934.1 the new letters make a stop at codon 817 of 856, 40 residues lost, as pmid-30050836#q1 prints; the old ones made it at 821.
   The survey's counts for this change are no longer printed: its table spells the insertion two places off, so its counts cannot be given to the corrected change (the model-reviewer). Other rows that took a small insertion or deletion from that table: the scout compared them with OMIA and found no other wrong.
 
+- **Seven more rows, 2027-01-01, the fourteenth batch**, which makes 120 rows, in five new sections and two older ones. Tier F: CARD9 (Miniature Schnauzer), ARHGEF10 (Leonberger, Saint Bernard). Tier A: COL11A1
+  (Old English Sheepdog). Tier B, where no pair is marked a risk: AMPD2 (two Cirneco dell'Etna brothers), CLCN1 (two related French Bulldogs), CASR and ALOXE3 (one dog each). What to know about them:
+  - **All papers were read whole**, by helpers that returned counts and quotes; every quote was then found character for character in the cached text by the note script and by `check quotes`.
+  - **COL11A1 is the module's first change marked a risk on one copy with healthy carriers known.** Of 20 dogs with one copy, 14 had an eye fault and six had healthy eyes, all examined under three years; four more healthy dogs with one
+    copy stand in a second group (pmid-38153936#q3, #q4). The one-copy text gives those counts and says the study cannot say how many stay well.
+  - **ARHGEF10's one copy is neutral.** 21.8 % of sick and 14.9 % of healthy Leonbergers had one copy, and the authors leave open whether it adds risk (pmid-25275565#q3); the text gives both figures.
+  - **CARD9:** the paper's methods name one dog with two copies that was well, and its discussion says all such dogs fell ill (pmid-38710903#q8); the text says one was well and that the share is not known.
+  - **CLCN1's French Bulldog change:** the paper never showed that the muscles stay tense (pmid-38473107#q6), so the section is named by the signs seen, and the text says what was not tested.
+  - **Public dogs (file ERZ483497).** No dog of the 219 shows a change at any of the seven places; at CARD9 eleven dogs and at ARHGEF10 five could not be read there, so for those dogs it is unknown.
+  - **ARHGEF10 on the newest assembly.** The stretch runs the other way on ROS_Cfam_1.0, so the export writes the deletion there as 16:61913278 CGCTCACCGTG>C, the same ten letters read from the other strand. The allele check
+    cannot read such a place and says so (unknown, with the two coat places that were unread before): 117 computed, 3 unread.
+  - **Left out, with the reason.** ASPRV1's change (pmid-28249031) arose new in one German Shepherd Dog with one copy: as with COL6A3 c.6210+1G>A, a result would tell an owner nothing a second dog has shown. The public dog
+    DS043 carries one copy there; it is most likely the paper's own dog, which is not confirmed. ADAMTS3's change in Norwich Terriers (pmid-31095560, read whole): the paper says the stretch of the gene that holds it is missing from
+    CanFam3.1, so the place in the scout's table cannot be held against the assembly, and the paper shows a raised risk with two healthy dogs carrying the pair, not a settled illness.
+  - **Slips in the papers**, none changing a result: COL11A1's paper writes the coding letter as c.1775 and as c.4775; ALOXE3's figure legend says glycine 480 for 460; CASR's abstract counts wolves as dogs and calls a hormone raised
+    whose values lie in the normal range; AMPD2's paper says about 50 amino acids are lost where the shift at 711 of 826 loses about 100. Each stands in its note.
+
 - **Five more rows, 2026-12-30, the thirteenth batch**, which makes 113 rows, in two new sections and one older one. Tier F: COL6A3's deletion (two American Staffordshire Terriers). Tier A: COL6A1, CARMIL2, CDH23.
   Tier B: COL6A3's early stop found in one litter of Labradors, where no pair is marked a risk. What to know about them:
   - **All five papers were read whole.**

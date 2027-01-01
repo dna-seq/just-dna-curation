@@ -79,6 +79,11 @@ traits:
   dancing_hind_legs: null      # weak hind legs in grown dogs, with a shifting or crouched stance
   weak_muscles_young: null     # muscles that weaken in the first year, with stiff or loose joints (collagen VI muscular dystrophy)
   weak_defence_lungs: null     # lung infections from a weak defence (an inherited immune deficiency)
+  body_wide_infection: null    # an infection of the whole body by a germ of soil and water, from a weak defence
+  several_eye_defects: null    # several eye defects together: cataract, an enlarged eye, a loose retina (multiocular defect)
+  sight_loss_tremor: null      # sight loss with attacks of tremor in grown dogs
+  high_calcium: null           # blood calcium that stays high in a dog with few signs
+  tense_muscles: null          # thick muscles and trouble swallowing in puppies, from a gene that lets muscle relax
 
 tiers:
   - name: F
@@ -177,8 +182,8 @@ groups:
     method: expert-curated
     category: "Scaly, flaking skin from puppyhood (ichthyosis)"
     source: >-
-      the papers with PMID 22246504, 26178606 and 28122049, with positions and counted dogs from Donner 2023 (PMID
-      36848397)
+      the papers with PMID 22246504, 26178606, 28122049 and 41057024, with positions and counted dogs from
+      Donner 2023 (PMID 36848397)
   easy_bleeding_lead:
     method: expert-curated
     category: "Bleeding that is slow to stop (von Willebrand disease type 1)"
@@ -306,8 +311,8 @@ groups:
     method: expert-curated
     category: "Weak legs, a changed bark and noisy breathing, from nerves that fail (polyneuropathy)"
     source: >-
-      the papers with PMID 23393557, 33334662, 28464941, 35019187, 26607784, 26968732, 28841859, 31772832, 32738000 and
-      33261176, with positions and counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 23393557, 33334662, 28464941, 35019187, 26607784, 26968732, 28841859, 31772832, 32738000,
+      33261176 and 25275565, with positions and counted dogs from Donner 2023 (PMID 36848397)
   infections_bleeding_lead:
     method: expert-curated
     category: "Infections that keep coming back, with bleeding (leucocyte adhesion deficiency)"
@@ -473,6 +478,31 @@ groups:
     category: "Lung infections that healthy dogs do not get, from a weak defence (an inherited immune deficiency)"
     source: >-
       the paper with PMID 38535207
+  body_wide_infection_lead:
+    method: expert-curated
+    category: "An infection of the whole body by a germ of soil and water that healthy dogs resist (an inherited immune deficiency)"
+    source: >-
+      the paper with PMID 38710903
+  several_eye_defects_lead:
+    method: expert-curated
+    category: "Several eye defects together: cataract, an enlarged eye, a retina that comes loose (multiocular defect)"
+    source: >-
+      the paper with PMID 38153936
+  sight_loss_tremor_lead:
+    method: expert-curated
+    category: "Sight loss with attacks of tremor in grown dogs"
+    source: >-
+      the paper with PMID 38397227
+  high_calcium_lead:
+    method: expert-curated
+    category: "Blood calcium that stays high in a dog with few signs"
+    source: >-
+      the paper with PMID 41742529
+  tense_muscles_lead:
+    method: expert-curated
+    category: "Thick muscles and trouble swallowing in puppies, from a gene that lets muscle relax"
+    source: >-
+      the paper with PMID 38473107
 
 directions: [higher, lower, unknown]
 
@@ -503,7 +533,8 @@ weight_scales:
       day_blindness_lead, wasting_muscles_lead, short_legs_eye_defects_lead, puppy_brain_illness_lead,
       soft_bones_lead, failing_lungs_lead, cloudy_eyes_bent_bones_lead,
       skin_blisters_lead, dancing_hind_legs_lead,
-      weak_muscles_young_lead, weak_defence_lungs_lead]
+      weak_muscles_young_lead, weak_defence_lungs_lead,
+      body_wide_infection_lead, several_eye_defects_lead, sight_loss_tremor_lead, high_calcium_lead, tense_muscles_lead]
 
 significance:
   # Not the human bars: 5e-8 belongs to a scan of a million tests, and these papers test one change in a few
@@ -729,5 +760,20 @@ heritability_unknown:
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs
   weak_defence_lungs_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  body_wide_infection_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  several_eye_defects_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  sight_loss_tremor_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  high_calcium_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  tense_muscles_lead: >-
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs

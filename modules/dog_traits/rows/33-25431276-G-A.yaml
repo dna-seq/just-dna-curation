@@ -1,0 +1,54 @@
+gene: CASR
+group: high_calcium_lead
+trait: high_calcium
+verdict: added
+verdict_reason: >-
+  A change in CASR, glutamate 649 to lysine, in one Border Collie cross with blood calcium that stayed high. Tier B:
+  one dog with two copies (pmid-41742529#q1), no relative tested, and the change in none of 2,782 other dogs, wolves
+  and coyotes (pmid-41742529#q2, #q3). One dog, so no pair is marked a risk; the protein was not tested
+  (pmid-41742529#q7) and what one copy does is unknown (pmid-41742529#q8). The paper prints the place on another
+  assembly (pmid-41742529#q1): on CanFam3.1, 33:25431276 G>A is codon 649 of XM_014110142.2, forward strand, glutamate
+  to lysine, as printed.
+tier:
+  value: B
+  cites:
+  - pmid-41742529#q1
+  - pmid-41742529#q2
+flags:
+- token: 'position_from_codon'
+  cites:
+  - pmid-41742529#q1
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'High blood calcium: two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene CASR. This change is known from one dog, a Border Collie
+    cross with this pair. Its blood calcium stayed high from two and a half years of age while the dog showed almost no
+    signs, and neither an operation on the glands that steer calcium nor several medicines brought it down. The change
+    was found in no other dog of more than 2,700. One dog is little to go on. If a blood test finds high calcium in
+    your dog, show your vet this result before any operation is planned.
+- genotype: A/G
+  state: neutral
+  phenotype: 'High blood calcium: one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene CASR. This change is known from one dog, which had two
+    copies and blood calcium that stayed high. Whether one copy raises the calcium is not known. If a blood test finds
+    high calcium in your dog, show your vet this result.
+- genotype: G/G
+  state: neutral
+  phenotype: 'High blood calcium: no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version here in the gene CASR, the ordinary pair, and none of the change found
+    in one dog with high blood calcium. High calcium has other causes, some of them serious, and needs a vet.
+studies:
+- note: pmid-41742529
+  quote: q1
+  role: anchor
+  trait: high_calcium
+  population: >-
+    One Border Collie cross with high blood calcium; 2,782 other dogs, wolves and coyotes
+  study_design: case report
+  statistical_test: >-
+    Reading the gene in the sick dog and looking for the change in the genomes of the others
+  curator: claude-fable-5-2

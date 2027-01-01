@@ -1,0 +1,60 @@
+gene: COL11A1
+group: several_eye_defects_lead
+trait: several_eye_defects
+verdict: added
+verdict_reason: >-
+  A change in COL11A1, phenylalanine 1592 to serine, with several eye defects together in Old English Sheepdogs. Tier
+  A: all 17 dogs with the defects had one copy (4) or two (13) (pmid-38153936#q1); of 48 dogs with healthy eyes none
+  had two copies and six had one (pmid-38153936#q3). One study of one breed; no test of the protein (pmid-38153936#q7).
+  One copy is marked a risk because four dogs with one copy had the defects and ten more of the 20 had a cataract or
+  another eye fault (the paper's Table 3, pmid-38153936#q2), and the text says that ten dogs with one copy had healthy
+  eyes (pmid-38153936#q4). The paper prints the place (pmid-38153936#q8).
+tier:
+  value: A
+  cites:
+  - pmid-38153936#q1
+  - pmid-38153936#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-38153936#q1
+genotypes:
+- genotype: C/C
+  state: risk
+  phenotype: 'Several eye defects: two copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene COL11A1. In Old English Sheepdogs, this pair goes with
+    several eye defects together: a cataract in nearly every dog, and often an enlarged eye, a small lens or a retina
+    that comes loose. Of 18 dogs with the pair in the study, 13 had these defects together, 4 had an inherited cataract
+    and 1 another eye fault; none had healthy eyes. The defects can end in blindness or in painful pressure in the eye.
+    Have a vet who specialises in eyes examine your dog, and again every year.
+- genotype: C/T
+  state: risk
+  phenotype: 'Several eye defects: one copy'
+  conclusion: >-
+    Your dog carries one copy of the C version in the gene COL11A1. In Old English Sheepdogs, one copy can be enough
+    for eye defects. Of 20 dogs with one copy in the study, 4 had several defects together, 6 had a cataract, 4 another
+    eye fault, and 6 had healthy eyes when examined, all of them under three years old. In a second group, four more
+    dogs with one copy had healthy eyes. So some dogs with one copy keep healthy eyes, and the study cannot say how
+    many. Have a vet who specialises in eyes examine your dog. A dog with one copy passes it to about half of its
+    puppies.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Several eye defects: no copies'
+  conclusion: >-
+    Your dog carries two copies of the T version here in the gene COL11A1, the ordinary pair, and none of the change
+    found in Old English Sheepdogs. Cataracts have other causes: five Old English Sheepdogs with a cataract in the
+    study had none of this change. A dog with these signs still needs a vet.
+studies:
+- note: pmid-38153936
+  quote: q1
+  role: anchor
+  trait: several_eye_defects
+  population: >-
+    Old English Sheepdogs: 17 dogs with several eye defects, 21 with a cataract or another eye fault and 48 with
+    healthy eyes; 93 more dogs of the breed
+  study_design: case-control
+  statistical_test: >-
+    Comparing markers across the genome between sick and healthy dogs, reading the whole genome of sick dogs and
+    counting copies of the change
+  curator: claude-fable-5-2

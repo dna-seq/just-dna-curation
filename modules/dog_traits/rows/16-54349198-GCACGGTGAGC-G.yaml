@@ -1,0 +1,68 @@
+gene: ARHGEF10
+group: nerve_weakness_lead
+trait: nerve_weakness
+verdict: added
+verdict_reason: >-
+  A ten-letter deletion in ARHGEF10 behind an early, severe form of failing nerves in Leonbergers and Saint Bernards.
+  Tier F: the message read from the gene in a sick dog's nerve tissue lacked four letters (pmid-25275565#q7); 18 of 52
+  sick Leonbergers had two copies and none of 41 healthy old ones (pmid-25275565#q1, #q2), 37 of 206 against none of
+  201 with the second group; four sick Saint Bernards had two copies (pmid-25275565#q5). One copy is left neutral: 21.8
+  % of the sick and 14.9 % of the healthy had one (pmid-25275565#q3), sick dogs with one copy fell ill as late as those
+  with none (pmid-25275565#q4), and the authors leave the question open. The deletion explains about a fifth of the
+  breed's cases (pmid-25275565#q8), which the text for no copies says. The paper prints no place: 16:54349198
+  GCACGGTGAGC>G takes coding letters 1955 to 1958 of XM_005630036.3 and the six letters after them, forward strand, as
+  printed (pmid-25275565#q9).
+tier:
+  value: F
+  cites:
+  - pmid-25275565#q7
+  - pmid-25275565#q1
+  - pmid-25275565#q2
+  - pmid-25275565#q5
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-25275565#q1
+- token: 'position_from_codon'
+  cites:
+  - pmid-25275565#q9
+genotypes:
+- genotype: G/G
+  state: risk
+  phenotype: 'Nerves failing young (Leonberger): two copies'
+  conclusion: >-
+    Your dog carries two copies of ten missing letters in the gene ARHGEF10. In Leonbergers and Saint Bernards, this
+    pair goes with nerves that fail early in life: the dog tires quickly, lifts its hind feet high, loses muscle on the
+    hind legs, and breathes noisily because its voice box no longer opens well. Sick Leonbergers with the pair fell ill
+    before two years of age on average. Of 206 sick Leonbergers 37 had the pair, and none of 201 healthy old ones did.
+    Four sick Saint Bernards with the pair died of the illness by two years of age. The nerves cannot be mended, and an
+    operation on the voice box can ease the breathing. Show your vet this result.
+- genotype: G/GCACGGTGAGC
+  state: neutral
+  phenotype: 'Nerves failing young (Leonberger): one copy'
+  conclusion: >-
+    Your dog carries one copy of ten missing letters in the gene ARHGEF10. About 15 in 100 healthy old Leonbergers in
+    the study had one copy, and about 22 in 100 of those with failing nerves. The study could not settle whether one
+    copy adds to the chance of the illness. Sick dogs with one copy fell ill at about six years, as late as sick dogs
+    with none. A dog with one copy passes it to about half of its puppies, and two such dogs can have puppies with the
+    early illness.
+- genotype: GCACGGTGAGC/GCACGGTGAGC
+  state: neutral
+  phenotype: 'Nerves failing young (Leonberger): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene ARHGEF10, and none of the missing letters found in Leonbergers and
+    Saint Bernards. This change explains about one in five Leonbergers with failing nerves, so there are other causes.
+    A dog with these signs still needs a vet.
+studies:
+- note: pmid-25275565
+  quote: q1
+  role: anchor
+  trait: nerve_weakness
+  population: >-
+    Leonbergers: 206 dogs with failing nerves and 201 healthy dogs, most aged eight years or more; four sick Saint
+    Bernards
+  study_design: case-control
+  statistical_test: >-
+    Comparing markers across the genome between sick and healthy dogs, reading the gene, and counting copies of the
+    change in both groups
+  curator: claude-fable-5-2

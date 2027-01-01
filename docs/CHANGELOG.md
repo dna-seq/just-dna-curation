@@ -1,5 +1,7 @@
 ## 2027-01-01
 
+- **Dog traits: seven more rows, the fourteenth batch, 120 in all.** CARD9 (a body-wide infection in Miniature Schnauzers), ARHGEF10 (nerves that fail young in Leonbergers and Saint Bernards), COL11A1 (several eye
+  defects in Old English Sheepdogs, a risk on one copy too), and four changes known from one or two dogs where no pair is marked a risk: AMPD2, CLCN1, CASR, ALOXE3. Five new sections. Eight notes, one of them for a change left out (ASPRV1).
 - **Dog traits 0.1.11 is on the test registry and replaces 0.1.10**, which the reviewer held. The Sloughi result carries no counts of carrier dogs any more, and its text
   says the added letters stand near the end of the gene. It is the version meant for production.
 - **Skin and looks 0.5.3 is on the test registry** with the lead's two corrected README sentences on the eye test (relatives, ancestry). Model, rows and figures are those of 0.5.2.
