@@ -121,11 +121,11 @@ blocks of the night of 27 Dec; what they held and is still open is here.
 - **The mistakes document** (Anton, 31 Dec): `docs/MISTAKES_FOUND.pdf`, complete with all four teams' counts. Build it again with
   `scripts/mistakes_pdf.py` in the commit that changes the paper list, the database table or `scout/mistakes_reported.yaml`. The scout owns the first two.
 - **Catalyst grant, due 31 Dec** (Anton's direct message): four seats reviewed his draft; our shortened four-page version went to the group
-  chat (657115545), the source kept in the data folder `grant_catalyst_2026-12-31`. Licences for this repository and longevity-loci: desk question 308,
+  chat (657115545), the source kept in the data folder `grant_catalyst_2026-12-31`. Licences for this repository and longevity-loci: desk question 312 (308 withdrawn, its deadline passed),
   default nothing changes.
 - **Next:** supplement routes of other publishers wait for a paper a curator names. The colour build is the module seat's, 1 January, 09:00 CET.
 - **Waiting on Anton:** desk questions 292 (Medicines) and 284 (a paper to download).
-- Kit v0.8.41 is announced; the pin move is ours when the watchdog gives its batch line.
+- The clone pins kit v0.8.51 (1 Jan); this session runs v0.8.40 until its reload.
 
 ## State at 22:50 CET, 30 Dec (older)
 

@@ -84,15 +84,16 @@ def page() -> str:
     hit = pmids & full
     with (REPO / "scout/database-discrepancies.tsv").open() as fh:
         records = list(csv.DictReader(fh, delimiter="\t"))
-    if settled := [r["record"] for r in records if not r["state"].startswith(("open", "candidate"))]:
-        sys.exit(f"the page says that no database question is settled, and these are: {settled}")
+    waiting = ("open", "candidate", "mistake shown")
+    if settled := [r["record"] for r in records if not r["state"].startswith(waiting) or "second reader" not in r["state"]]:
+        sys.exit(f"the page says that every database mistake waits for a second reader, and these do not: {settled}")
     compared = sum(r["status"] in ("agrees", "p_differs") for f in (REPO / "modules").glob("*/validation.csv")
                    for r in csv.DictReader(f.open()))
 
     o = [f"<h1>Mistakes found in published papers and databases</h1><p class=by>just-dna-curation, {date.today():%d %B %Y}</p>"]
     o.append(f"<p><b>We found {len(checked)} confirmed mistakes in {len(papers)} published papers, and {len(suspected)} more are "
              f"suspected.</b> {sum(result(standing[n]) for n in checked)} of the confirmed ones change a result, such as which "
-             "version of a gene raises a risk. For databases we have open questions and no confirmed mistake yet. The counts of our other teams follow after them.</p>")
+             f"version of a gene raises a risk. For databases we have {len(records)} suspected mistakes and no confirmed one yet. The counts of our other teams follow after them.</p>")
     o.append("<h2>Papers, by type of mistake</h2>")
     rows = [[k, len(checked & set(ns)), len(suspected & set(ns)), sum(result(standing[n]) for n in ns if n in checked)]
             for k, ns in kinds.items()]
@@ -107,10 +108,10 @@ def page() -> str:
     o.append(f"<p>That is about {100 * len(hit) / len(full):.0f} in 100 papers read in full. The true share may be higher: we read "
              "the papers to build gene modules and did not check every table for mistakes. "
              f"Papers with a confirmed mistake and no reading note, left out of this share: {len(papers) - len(hit)}.</p>")
-    o.append("<h2>Databases</h2><p>We kept no list until 31 December 2026. These are questions to settle, and some may turn out "
-             "to be our own error.</p>")
-    o.append(table(["Database", "Open questions", "What does not fit"], [
-        ["OMIA, inherited traits of animals", sum(r["database"] == "OMIA" for r in records), "The printed protein change differs from the one we compute from the dog genome."],
+    o.append("<h2>Databases</h2><p>One reader found each of these by comparing the record with the paper behind it or with the genome. A second "
+             "reader has not checked them yet, so some may turn out to be our own error.</p>")
+    o.append(table(["Database", "Suspected mistakes", "What does not fit"], [
+        ["OMIA, inherited traits of animals", sum(r["database"] == "OMIA" for r in records), "The record of a dog variant differs from its paper, or from what the genome allows. Most often a residue name was turned into the wrong letter."],
         *([html.escape(r["database"]), 1, said(f"{r['record']}: {r['kind']}")] for r in records if r["database"] != "OMIA")]))
     o.append(f"<p>We compared {compared} results of the GWAS Catalog with our own rows. Where the probabilities differ, we "
              "read the papers: they print both numbers, from two analyses, so none of those is a mistake.</p>")

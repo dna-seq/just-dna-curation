@@ -1,3 +1,9 @@
+## 2027-01-01
+
+- **The mistakes document counts 12 suspected database mistakes, not 45 open questions**, and 15 suspected ones in papers. The scout read the
+  papers behind the OMIA dog records: 33 of 44 doubts were our own comparison's or are settled, and one new slip was found. `scripts/mistakes_pdf.py`
+  takes the state "mistake shown", and refuses a database line that does not wait for a second reader.
+
 ## 2026-12-31
 
 - **`scripts/mistakes_pdf.py` writes the mistakes found in papers and databases as one PDF, by type** (Anton's request). Every count is read from the

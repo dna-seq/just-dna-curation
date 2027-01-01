@@ -339,7 +339,7 @@ decided and is not asked again (Anton, 2026-12-23: "we have no money for that").
 add about 4,600 Europeans and need a signature and no money; asked, and nothing waits on it.
 
 ## RM47 — The other publishers' supplement routes, measured rather than guessed
-**State:** waits until a curator names a paper that needs a new route
+**State:** open
 **Owner:** lead
 **ETA:** the next route when a curator names a paper that needs one
 
@@ -653,7 +653,11 @@ rather than remove it.
 ## RM44 — How common is it: a baseline per report section, so an odds ratio means something
 **State:** unattended
 **Owner:** curator, scout finding the figures
-**ETA:** 2027-01-05 (curator); it waits on figures from the scout
+**ETA:** 2027-01-05 (curator)
+
+**The scout's figures are ready** (2027-01-01) in `scout/leads/how-common-age-sex.tsv`, each with its source, for sections
+of five modules whose README has no such table: sleep_rhythm_quirks, heart_vessels, metabolism_kidneys, lipidmetabolism
+and lactose_tolerance. Atrial fibrillation, type 2 diabetes and prostate cancer are there too. just-dna-lite reads its own copy.
 
 **Asked for by Anton on 2026-12-24**, reading the cohort report: an odds ratio beside nothing says little, because
 a reader cannot tell 1.3 times a rare thing from 1.3 times a common one. He asked for it per row where a paper
