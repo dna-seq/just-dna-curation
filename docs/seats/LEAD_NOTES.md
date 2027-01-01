@@ -118,6 +118,11 @@ blocks of the night of 27 Dec; what they held and is still open is here.
 - **The ten lines** wait with the curator for Friday, 1 January, 09:00 CET (87a98403c).
 - **Lesson:** the first draft of `check claims` printed ten failures in Big Five; all ten were the check's own misreading.
   Open the rows a new check flags before telling anyone.
+- **State at 18:15 CET, 1 Jan.** *Dog traits:* 0.1.9 in production misses the Sloughi blindness change; the module seat builds 0.1.11 and it goes to
+  production after the reviewer's check. Check: `/api/v1/modules/just-dna-seq/dog_traits` says 0.1.11. *Skin and looks:* 0.5.2 on the test registry has the eye
+  model on four places (`docs/COLOUR_RESULT.md`, last section); its README was corrected after that build (e9492b34a) and must reach the registry; then
+  just-dna-lite's page (how many of seven get an eye colour), then the review. *Patch builds* of cholesterol, brain ageing and clots are the module seat's.
+  *Waiting for Anton:* the licences, desk question 312.
 - **The mistakes document** (Anton, 31 Dec): `docs/MISTAKES_FOUND.pdf`, complete with all four teams' counts. Build it again with
   `scripts/mistakes_pdf.py` in the commit that changes the paper list, the database table or `scout/mistakes_reported.yaml`. The scout owns the first two.
 - **Catalyst grant, due 31 Dec** (Anton's direct message): four seats reviewed his draft; our shortened four-page version went to the group
@@ -167,11 +172,7 @@ and this seat works on Sonnet 5.5 until then. Work only on list 1. If unsure, th
   part has ended, read each part's output in the runs folder for failed tests. Check: 20 parts COMPLETED with exit 0:0 and no
   "failed" line. A failing test is reported in the channel with its name; fixing it is list 2 unless the fix is one line a
   test confirms.
-- **The board post for Dog traits** (`docs/seats/board/STATUS_P26.md`) still says 0.1.7. Next step: read the production
-  registry for `just-dna-seq/dog_traits` (the module seat says 0.1.8, 101 places, report on sixteen public dogs, 656761569),
-  rewrite the post from what the registry answers, then `watchdog.py keep lead board-p26 '#just-dna-curation>module status'
-  FILE`, commit and push. Check: `keep` prints "edited" and the version in the post equals the registry's `latest_version`.
-  The same recipe for any other module whose version moves.
+- The board post for Dog traits is current (1 Jan: 0.1.9 public and wrong in one row, 0.1.11 being built).
 - **The shared clone falling behind main.** The model-reviewer commits its notes there and does not push. Next step, when
   `git status -sb` in the clone shows ahead and behind: `git merge --no-edit origin/main`, then `git push origin main`.
   Check: `## main...origin/main` with nothing after it. Only when the commits ahead touch a seat's notes file alone.
