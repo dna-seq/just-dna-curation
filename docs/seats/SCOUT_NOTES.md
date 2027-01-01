@@ -436,3 +436,4 @@ mood_mind_habits:
   of PDE6B and chr35:22572768, which OMIA does not place. Entry 43 of the paper list. A place from one table is checked against the letters the first paper or a review prints.
   Open for the scout: the papers behind CNP (35447247) and ASPRV1 (38549226), both blocked to automated readers or held as an abstract; CACNA1F and GJC2, whose protein changes do not fit OMIA's place.
   Next: the literature sweep from 2027/01/01, and the cat list once the lead reopens it.
+  **An OMIA record's label and accession can name two genomes** (RETREG1, SPTB; the only two of 514): the accession is tried first, and the letter and the protein change decide. RETREG1 had been placed by the label and was wrong for two hours; corrected.
