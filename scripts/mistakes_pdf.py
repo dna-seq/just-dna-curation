@@ -84,9 +84,8 @@ def page() -> str:
     hit = pmids & full
     with (REPO / "scout/database-discrepancies.tsv").open() as fh:
         records = list(csv.DictReader(fh, delimiter="\t"))
-    waiting = ("open", "candidate", "mistake shown")
-    if settled := [r["record"] for r in records if not r["state"].startswith(waiting) or "second reader" not in r["state"]]:
-        sys.exit(f"the page says that every database mistake waits for a second reader, and these do not: {settled}")
+    if settled := [r["record"] for r in records if not r["state"].startswith("open") and "waits for a second reader" not in r["state"].replace("the second", "a second")]:
+        sys.exit(f"the page says that no second reader has checked a database record, and these are settled: {settled}")
     compared = sum(r["status"] in ("agrees", "p_differs") for f in (REPO / "modules").glob("*/validation.csv")
                    for r in csv.DictReader(f.open()))
 
