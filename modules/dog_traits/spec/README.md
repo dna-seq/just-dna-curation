@@ -396,6 +396,14 @@ puppies, and the bladder stones of cystine.
 - **The haemophilia result can be missed in a male.** He has one X chromosome, and some files write one letter there instead of
   two. The place may then be shown as not read, even in a dog that has the change.
 
+## What changed in 0.1.10
+
+- **A correction: every version up to 0.1.9 missed one result.** The inherited blindness of the Sloughi, in the gene PDE6B, is an insertion of eight
+  DNA letters. Earlier versions looked for the wrong eight letters, so a dog that carries the change was not recognised and got no result for it.
+  Version 0.1.10 looks for the right ones. If your Sloughi, or a dog with Sloughi ancestors, was read with an earlier version, please read it again.
+- The wrong letters came from a table of a large study of many dogs. Two reviews print the right ones, and only they shorten the protein as the first report describes.
+- No other place, figure or text changed.
+
 ## What changed in 0.1.9
 
 - **Twelve more places.** Seven sections are new: bones that do not harden in puppies, lungs that fail in young dogs, cloudy eyes

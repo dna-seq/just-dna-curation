@@ -176,7 +176,7 @@ rsid,pmid,note,quote,depth,result,file
 3-85210442-A-T,21829378,pmid-21829378,q2,full_text,located,pmid-21829378.txt
 3-85210442-A-T,25945683,pmid-25945683,q1,full_text,located,pmid-25945683.txt
 3-85210442-A-T,36848397,pmid-36848397,q70,supplement,located,pmid-36848397.supp-pgen.1010651.s001.txt
-3-91747685-T-TACTTCAGG,11124530,pmid-11124530,q2,abstract,located,pmid-11124530.txt
+3-91747685-T-TGGACTTCA,11124530,pmid-11124530,q2,abstract,located,pmid-11124530.txt
 3-91747714-C-T,8387203,pmid-8387203,q2,abstract,located,pmid-8387203.txt
 3-91747723-CTGT-C,24045995,pmid-24045995,q5,abstract,located,pmid-24045995.txt
 30-32247875-A-G,21234413,pmid-21234413,q2,full_text,located,pmid-21234413.txt

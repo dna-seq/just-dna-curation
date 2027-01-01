@@ -1,5 +1,8 @@
 ## 2027-01-01
 
+- **Dog traits 0.1.10 is on the test registry, and it corrects a result every earlier version missed.** The Sloughi's inherited blindness in PDE6B is now
+  looked for as `T>TGGACTTCA`; versions up to 0.1.9 looked for other letters and would not have recognised a dog that carries it. The export changed the
+  three lines of that place and nothing else.
 - **Skin and looks 0.5.1 is on the test registry.** Its README gained the section "How accurate is it", in sentences, which just-dna-lite's report shows beside the
   predicted colours. The model and the rows are those of 0.5.0. On the seven people of the cohort, three get an eye colour and six a hair colour: a file that lacks one
   of a model's places gets no probability.
