@@ -1,0 +1,62 @@
+gene: LARGE1
+group: muscle_dystrophy_lead
+trait: muscle_dystrophy
+verdict: added
+verdict_reason: >-
+  An early stop in LARGE1, at arginine 455, behind a muscle illness of newborn puppies in one family of Labrador
+  Retrievers. Tier F: in the sick puppies' muscle and heart the enzyme the gene makes did no work (pmid-34654610#q8);
+  all four sick puppies tested had two copies and their parents and littermates one (pmid-34654610#q1); of 87 close
+  relatives (pmid-34654610#q2) 25 had one copy and none two (pmid-34654610#q3); none of more than 1,300 dogs of 126
+  breeds carried it (pmid-34654610#q4). One wide family, which the text says; it belongs to a breeding programme, so 25
+  of 87 is not a figure for the breed, and the paper does not say whether the 87 were examined. The puppies died or
+  were put to sleep by six weeks (pmid-34654610#q6, #q7). The paper prints the place (pmid-34654610#q9, #q10): codon
+  455 of XM_531751.6, forward strand, arginine to a stop, as printed.
+tier:
+  value: F
+  cites:
+  - pmid-34654610#q8
+  - pmid-34654610#q1
+  - pmid-34654610#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-34654610#q1
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Muscle wasting (Labrador puppies): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version here in the gene LARGE1, the ordinary pair, and none of the change
+    found in one family of Labrador Retrievers. A puppy that fails to grow has other causes. A dog with these signs
+    still needs a vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Muscle wasting (Labrador puppies): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene LARGE1. In the study, the parents and the tested littermates
+    of the sick Labrador puppies had one copy and were healthy, so one copy is a carrier. A dog with one copy passes it
+    to about half of its puppies, and two carriers can have sick puppies. In the one family studied, 25 of 87 relatives
+    had one copy.
+- genotype: T/T
+  state: risk
+  phenotype: 'Muscle wasting (Labrador puppies): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene LARGE1. In one family of Labrador Retrievers, this pair
+    goes with a muscle illness of newborn puppies. All four sick puppies tested had the pair, and none of 87 close
+    relatives did. In their first week the puppies gained little weight and could not suckle or swallow well. Those
+    that lived to six weeks weighed half as much as their littermates and were put to sleep. In their muscle, the
+    enzyme this gene makes did no work. A grown, strong dog does not fit this picture, so ask for the test to be
+    repeated; show your vet this result if a puppy fails to grow.
+studies:
+- note: pmid-34654610
+  quote: q1
+  role: anchor
+  trait: muscle_dystrophy
+  population: >-
+    Labrador Retrievers of one family: four sick puppies, their four parents and littermates, and 87 close relatives;
+    more than 1,300 dogs of 126 breeds
+  study_design: family study
+  statistical_test: >-
+    Reading the whole genome of one sick puppy, counting copies of the change in the family and measuring the enzyme in
+    the sick puppies' muscle
+  curator: claude-fable-5-2

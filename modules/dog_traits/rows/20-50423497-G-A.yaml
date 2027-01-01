@@ -1,0 +1,64 @@
+gene: DNM2
+group: wasting_muscles_lead
+trait: wasting_muscles
+verdict: added
+verdict_reason: >-
+  A change in DNM2, arginine 465 to tryptophan, in one Border Collie with a muscle illness and in the litter bred from
+  him for research. Tier B: the father had one copy (pmid-35244154#q1); of his five puppies by a Beagle
+  (pmid-35244154#q2) four had one copy (pmid-35244154#q3) and all four lost muscle and walked slightly hampered
+  (pmid-35244154#q4), and the one without it was healthy (pmid-35244154#q5). The authors say one copy is enough and
+  that every carrier fell ill (pmid-35244154#q6). It is one dog and one litter, with no other dog of the breed tested,
+  so no pair is marked a risk and the one-copy text carries the finding. The protein was there in ordinary amounts
+  (pmid-35244154#q10) and was not tested further. No dog with two copies is described. The paper prints no place:
+  20:50423497 G>A is codon 465 of XM_005632882.3, reverse strand, arginine to tryptophan, as printed
+  (pmid-35244154#q11).
+tier:
+  value: B
+  cites:
+  - pmid-35244154#q3
+  - pmid-35244154#q4
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-35244154#q1
+- token: 'position_from_codon'
+  cites:
+  - pmid-35244154#q11
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Wasting muscles (Border Collie): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version here in the gene DNM2, the ordinary pair, and none of the change found
+    in one Border Collie. Weak or wasting muscles have other causes. A dog with these signs still needs a vet.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Wasting muscles (Border Collie): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene DNM2. This change was found in one Border Collie and in the
+    litter bred from him for research. In that family one copy was enough. The father collapsed on his hind legs after
+    exercise from about one year of age and walked with a short, stiff step. All four puppies with one copy lost
+    muscle, most at the jaw and along the back, and walked slightly hampered; the one puppy without it stayed healthy.
+    The illness was mild and grew worse slowly. No second family is known, so this is little to go on. Show your vet
+    this result if your dog tires or stiffens with exercise. A dog with one copy passes it to about half of its
+    puppies.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Wasting muscles (Border Collie): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene DNM2. No dog with two copies has been described. In the
+    one family studied, a Border Collie and the litter bred from him, one copy was enough for a mild, slowly worsening
+    muscle illness. What two copies do is unknown. Show your vet this result. A dog with two copies passes one to every
+    puppy.
+studies:
+- note: pmid-35244154
+  quote: q3
+  role: anchor
+  trait: wasting_muscles
+  population: >-
+    One Border Collie male with a muscle illness and the five puppies bred from him and a Beagle female
+  study_design: family study
+  statistical_test: >-
+    Reading four genes tied to such illnesses in the father, then counting copies of the change in the puppies and
+    examining their muscle
+  curator: claude-fable-5-2

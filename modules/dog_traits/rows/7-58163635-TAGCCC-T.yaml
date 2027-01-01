@@ -1,0 +1,56 @@
+gene: DSG1
+group: cracked_pads_lead
+trait: cracked_pads
+verdict: added
+verdict_reason: >-
+  Five missing letters in DSG1 in one Rottweiler with thick, cracked paw pads from puppyhood. Tier B: the sick dog had
+  two copies and none of 15 other Rottweilers carried it (pmid-32344723#q1), dogs nobody had reported pad trouble in
+  (pmid-32344723#q2); none of 647 other dogs carried it (pmid-32344723#q3). One dog, with no parent and no dog with one
+  copy at hand (pmid-32344723#q4), so no pair is marked a risk; the harm is predicted and was not tested
+  (pmid-32344723#q9), and the authors say the change may have caused the illness (pmid-32344723#q11). The paper prints
+  the five letters at 7:58,163,636 to 58,163,640 on CanFam3.1 (pmid-32344723#q10): as a row 7:58163635 TAGCCC>T, which
+  shifts the frame at codon 848 of NM_001002939.1, reverse strand, glycine to tryptophan and an early stop
+  (p.Gly848Trpfs*2), as printed.
+tier:
+  value: B
+  cites:
+  - pmid-32344723#q1
+  - pmid-32344723#q4
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-32344723#q1
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Cracked paw pads (Rottweiler): two copies'
+  conclusion: >-
+    Your dog carries two copies of five missing letters in the gene DSG1. This change was found in one Rottweiler. Its
+    paw pads looked unusual from eight weeks of age, and by six months all of them were thick with hard horn and
+    cracked. The horn had to be cut back every few months. Later the dog also itched and had ear and skin infections
+    again and again. No family and no second dog has been studied, so it is not settled that this change was the cause.
+    None of 15 other Rottweilers carried it. Show your vet this result if your dog's pads are thick or cracked.
+- genotype: T/TAGCCC
+  state: neutral
+  phenotype: 'Cracked paw pads (Rottweiler): one copy'
+  conclusion: >-
+    Your dog carries one copy of five missing letters in the gene DSG1. This change was found in one Rottweiler with
+    thick, cracked paw pads, which had two copies. No dog with one copy has been described, so what one copy does is
+    unknown. A dog with one copy passes it to about half of its puppies.
+- genotype: TAGCCC/TAGCCC
+  state: neutral
+  phenotype: 'Cracked paw pads (Rottweiler): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene DSG1, and none of the missing letters found in one Rottweiler.
+    Thick or cracked pads have other causes. A dog with these signs still needs a vet.
+studies:
+- note: pmid-32344723
+  quote: q1
+  role: anchor
+  trait: cracked_pads
+  population: >-
+    One Rottweiler with thick, cracked paw pads and 15 other Rottweilers; 647 other dogs and 8 wolves
+  study_design: case report
+  statistical_test: >-
+    Reading the whole genome of the sick dog and counting copies of the change in the others
+  curator: claude-fable-5-2

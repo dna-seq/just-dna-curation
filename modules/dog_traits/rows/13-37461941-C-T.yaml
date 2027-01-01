@@ -1,0 +1,62 @@
+gene: PLEC
+group: skin_blisters_lead
+trait: skin_blisters
+verdict: added
+verdict_reason: >-
+  An early stop in PLEC in one litter of Eurasiers with skin and a mouth that blistered and peeled in the first weeks.
+  Tier F: in the sick puppies' skin the protein the gene makes stained weakly or not at all (pmid-27878870#q8); the
+  three sick puppies had two copies (pmid-27878870#q1), both parents and two healthy littermates one, and one
+  littermate none (pmid-27878870#q2, #q3); none of 125 dogs of other breeds carried it (pmid-27878870#q4). One litter,
+  and no other Eurasier was tested, which the text says; some staining was left where the authors expected none
+  (pmid-27878870#q9). The paper prints no place and no name: a G to A that turns a tryptophan into a stop
+  (pmid-27878870#q10) and leaves 1,315 of 4,686 building blocks (pmid-27878870#q11). 13:37461941 C>T, reverse strand,
+  turns tryptophan 1321 of XM_005628052.3 into a stop; that protein is five building blocks longer than the paper's, so
+  it is codon 1316 by the paper's count.
+tier:
+  value: F
+  cites:
+  - pmid-27878870#q8
+  - pmid-27878870#q1
+  - pmid-27878870#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-27878870#q1
+- token: 'position_from_codon'
+  cites:
+  - pmid-27878870#q11
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Blistering skin (Eurasier): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version here in the gene PLEC, the ordinary pair, and none of the change found
+    in one litter of Eurasiers. Blistering skin has other causes. A dog with these signs still needs a vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Blistering skin (Eurasier): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene PLEC. In the one family studied, both parents and two
+    littermates of the sick puppies had one copy and were healthy, so one copy is a carrier. A dog with one copy passes
+    it to about half of its puppies, and two carriers can have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Blistering skin (Eurasier): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene PLEC. This change was found in one litter of Eurasiers.
+    Three puppies with this pair had ulcers on the lips, tongue, nose, pads and belly, and skin that came off when
+    rubbed. At 20 days they were half the size of their littermates and were put to sleep. In their skin, the protein
+    this gene makes was weak or missing. Only this litter is known. The illness shows in the first weeks, so a grown
+    dog with sound skin and this result should have the test repeated.
+studies:
+- note: pmid-27878870
+  quote: q1
+  role: anchor
+  trait: skin_blisters
+  population: >-
+    One litter of Eurasiers: three sick puppies, both parents and three healthy littermates; 125 dogs of four other
+    breeds and of mixed breed
+  study_design: family study
+  statistical_test: >-
+    Staining the skin's proteins, reading the gene in a sick puppy and counting copies of the change in the others
+  curator: claude-fable-5-2

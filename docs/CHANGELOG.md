@@ -1,3 +1,10 @@
+## 2027-01-02
+
+- **Dog traits: fifteen more rows, the sixteenth batch, 150 in all.** Illnesses of muscle and of skin. Four changes behind muscles that break down and waste (LAMA2, SGCA, SGCD, LARGE1), two on the X chromosome behind male
+  puppies that grow weak and die young (MTM1, in Rottweilers and in Boykin Spaniels), one behind Pompe disease in Lapphunds (GAA), one that acts with one copy in a Border Collie family (DNM2), two behind scaly skin (ABHD5 in Golden
+  Retrievers, SLC27A4 in Great Danes), three behind blistering skin, each from one litter (LAMA3, LAMB3, PLEC), one behind a skin illness of German Shorthaired Pointers in which the dog's own defence attacks the skin (UNC93B1), and
+  one in a Rottweiler with cracked paw pads (DSG1). Four new sections. Fifteen new notes.
+
 ## 2027-01-01
 
 - **Dog traits 0.1.13 is on the test registry** with the curator's fifteenth batch: fifteen more places, 135 in 121 genes, five new sections. The export added 45 variant

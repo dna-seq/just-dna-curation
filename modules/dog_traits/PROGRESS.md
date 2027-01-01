@@ -35,6 +35,36 @@ The curator's order of work for this module, and why that order.
   The scout found it against OMIA and two reviews. Held here on the assembly: on NM_001002934.1 the new letters make a stop at codon 817 of 856, 40 residues lost, as pmid-30050836#q1 prints; the old ones made it at 821.
   The survey's counts for this change are no longer printed: its table spells the insertion two places off, so its counts cannot be given to the corrected change (the model-reviewer). Other rows that took a small insertion or deletion from that table: the scout compared them with OMIA and found no other wrong.
 
+- **Fifteen more rows, 2027-01-02, the sixteenth batch**, which makes 150 rows, in four new sections and four older ones: illnesses of muscle and of skin. Tier F: LAMA2 (one Italian Greyhound), SGCA (Miniature Dachshund), LARGE1 (one
+  Labrador Retriever family), MTM1's Boykin Spaniel change, SLC27A4 (Great Dane), PLEC (one Eurasier litter). Tier A: MTM1's Rottweiler change, GAA (Lapphunds), ABHD5 (one Golden Retriever family), UNC93B1 (German Shorthaired
+  Pointer). Tier B, where no pair is marked a risk: DNM2 (one Border Collie and his litter), SGCD (one Lagotto Romagnolo), DSG1 (one Rottweiler), LAMA3 (one litter of Australian Cattle Dog crosses), LAMB3 (one Australian Shepherd
+  litter). What to know about them:
+  - **All papers were read whole**, by helpers that returned counts and quotes; every quote was then found character for character in the cached text by the note script and by `check quotes`. Two more helpers then held every row
+    and note against its paper, and the faults they found were corrected before the checks: signs given to the wrong dogs, an age range too narrow, and dogs called healthy or of other breeds where the paper
+    does not say so.
+  - **The two MTM1 rows are on the X chromosome.** Their results are named as F8's are: only the ordinary version, both versions detected, only the changed version. The text for the last says that a male has one copy, which a file
+    may write once or twice, and the text for both versions says that only a female can carry one of each and what that means for her sons.
+  - **DNM2 acts with one copy** in the one family known, a Border Collie and the litter bred from him for research: all five dogs with one copy were ill (pmid-35244154#q6). One family, so the row is tier B and no pair is marked
+    a risk; the one-copy text carries the finding and the advice, as SLC7A9's does.
+  - **Rows that rest on one dog.** LAMA2 is tier F because the protein the gene makes was missing from the sick dog's muscle and its mother carried one copy. SGCD is tier B although its protein was missing too: in that group of
+    illnesses the loss of one partner protein takes the others with it, no relative was tested, no dog with one copy is known and the dog came from a mating of close relatives. DSG1 is tier B: one dog, no family, no test of the
+    protein. Each two-copy text says that one dog is little to go on.
+  - **A sick dog without the change is said.** UNC93B1: one of 24 sick German Shorthaired Pointers had no copy (pmid-32028618#q2); the two-copy text counts 23 of 24.
+  - **Dogs with two copies and no outward sign.** SGCA: two of the sick Miniature Dachshunds showed only a very high muscle enzyme in the blood (pmid-33407862#q7); the two-copy text says so and names the blood test.
+  - **Changes that kill in the first weeks or months** (LARGE1, both MTM1, SLC27A4, LAMA3, LAMB3, PLEC): the text says a grown, healthy dog does not fit the picture and asks for the test to be repeated. Their use is the one-copy
+    result, for breeding.
+  - **Places.** All fifteen were held against CanFam3.1 and the codon the paper prints (`dog/places_d18.py`): each reference letter agrees and each protein change comes out as printed. Six papers print no place on CanFam3.1
+    (DNM2, SGCD, MTM1's Rottweiler change, GAA, SLC27A4, PLEC); those rows carry `position_from_codon`. ABHD5's missing letters are written leftmost, two letters before the paper's first.
+  - **Names the papers print that do not fit.** MTM1's Boykin Spaniel paper prints c.1467C>T and p.Arg512X beside its place; the two do not fit each other, and the place turns codon 461 into a stop. LAMA3's paper prints c.8615T>A
+    beside aspartate 2867, which is letter 8600. PLEC's paper prints no name; its count of 1,315 building blocks left fits the place on a transcript five building blocks longer. SLC27A4's paper numbers the change within the gene
+    only. Each row follows the place and says so.
+  - **Public dogs (file ERZ483497).** None of the 219 public dogs carries a change at any of the fifteen places.
+  - **Left out, with the reason.** KRT1's three missing letters (pmid-36251712, read whole): the change arose new in one Chinese Shar-Pei puppy, with neither parent carrying it, so as with ASPRV1 and KCNQ1 a result would tell an
+    owner nothing a second dog has shown.
+  - **Slips in the papers**, none changing a result: LAMA2's methods list 13 healthy dogs where its results count 14; SGCA's methods count six more sick dogs and its results five; MTM1's Rottweiler paper counts 14 dogs with DNA in
+    one place and 15 in another; the Boykin Spaniel paper says 17 more dogs were tested and lists 16; UNC93B1's methods count 55 healthy Vizslas and its table 56; LAMA3's abstract says a puppy died at one month and its text at
+    two; SLC27A4's abstract puts the signal at another spot on the chromosome than its results. Each stands in its note.
+
 - **Fifteen more rows, 2027-01-01, the fifteenth batch**, which makes 135 rows, in five new sections and five older ones. Tier F: SNX14 (one Vizsla litter), PKP1 (one Chesapeake Bay Retriever family). Tier A: SEL1L (Finnish
   Hound), VLDLR (Eurasier), SCN8A (Alpine Dachsbracke), NAPEPLD's Leonberger change, LAMP3 (Airedale Terrier), SAG (Basenji), IFT122 (Lapponian Herder), YARS2 (Belgian Shepherd). Tier B, where no pair is marked a risk: PLA2G6
   (Papillon), NAPEPLD's Rottweiler change, HES7 (one Miniature Schnauzer litter), SLC7A9 (one Miniature Pinscher family), P3H2 (Norwegian Lundehund). What to know about them:

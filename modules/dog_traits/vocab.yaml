@@ -89,6 +89,10 @@ traits:
   peeling_skin: null           # skin that peels from birth, with a thin coat (skin fragility syndrome)
   newborn_lungs: null          # lungs that fail in newborn puppies
   gut_protein_loss: null       # a gut that loses protein, with diarrhoea and weight loss (Lundehund syndrome)
+  muscle_dystrophy: null       # muscles that break down and waste from puppyhood or youth (muscular dystrophy)
+  weak_male_puppies: null      # male puppies that grow weak in their first weeks and die young (X-linked myotubular myopathy)
+  glycogen_storage: null       # a stored sugar that fills muscle and heart, with vomiting and weakness (Pompe disease)
+  skin_lupus: null             # scaling skin, hair loss and sore joints from the dog's own defence (exfoliative cutaneous lupus erythematosus)
 
 tiers:
   - name: F
@@ -187,8 +191,8 @@ groups:
     method: expert-curated
     category: "Scaly, flaking skin from puppyhood (ichthyosis)"
     source: >-
-      the papers with PMID 22246504, 26178606, 28122049 and 41057024, with positions and counted dogs from
-      Donner 2023 (PMID 36848397)
+      the papers with PMID 22246504, 26178606, 28122049, 41057024, 34791225 and 26506231, with positions and counted
+      dogs from Donner 2023 (PMID 36848397)
   easy_bleeding_lead:
     method: expert-curated
     category: "Bleeding that is slow to stop (von Willebrand disease type 1)"
@@ -344,7 +348,8 @@ groups:
     method: expert-curated
     category: "Paw pads that grow thick and crack (footpad hyperkeratosis)"
     source: >-
-      the papers with PMID 24832243 and 26747202, with positions and counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 24832243, 26747202 and 32344723, with positions and counted dogs from Donner 2023 (PMID
+      36848397)
 
   puppy_seizures_lead:
     method: expert-curated
@@ -436,7 +441,7 @@ groups:
     method: expert-curated
     category: "Muscles that waste from about six months of age (centronuclear myopathy)"
     source: >-
-      the paper with PMID 23754947, with positions and counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 23754947 and 35244154, with positions and counted dogs from Donner 2023 (PMID 36848397)
   short_legs_eye_defects_lead:
     method: expert-curated
     category: "Short, bent legs with eye defects from puppyhood (oculoskeletal dysplasia)"
@@ -466,7 +471,8 @@ groups:
     method: expert-curated
     category: "Skin and a mouth that blister from birth (epidermolysis bullosa)"
     source: >-
-      the paper with PMID 28493971, with positions and counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 28493971, 34250689, 32906717 and 27878870, with positions and counted dogs from Donner 2023
+      (PMID 36848397)
   dancing_hind_legs_lead:
     method: expert-curated
     category: "Weak hind legs in grown dogs, with a shifting or crouched stance (a myasthenic syndrome of Dobermans)"
@@ -533,6 +539,26 @@ groups:
     category: "A gut that loses protein, with diarrhoea and weight loss (Lundehund syndrome)"
     source: >-
       the paper with PMID 27485430
+  muscle_dystrophy_lead:
+    method: expert-curated
+    category: "Muscles that break down and waste from puppyhood or youth (muscular dystrophy)"
+    source: >-
+      the papers with PMID 34828429, 33407862, 37628692 and 34654610
+  weak_male_puppies_lead:
+    method: expert-curated
+    category: "Male puppies that grow weak in their first weeks and die young (X-linked myotubular myopathy)"
+    source: >-
+      the papers with PMID 25664165 and 32417001
+  glycogen_storage_lead:
+    method: expert-curated
+    category: "A stored sugar that fills muscle and heart, with vomiting and weakness (Pompe disease)"
+    source: >-
+      the paper with PMID 23457621
+  skin_lupus_lead:
+    method: expert-curated
+    category: "Scaling skin, hair loss and sore joints from the dog's own defence (exfoliative cutaneous lupus erythematosus)"
+    source: >-
+      the paper with PMID 32028618
 
 directions: [higher, lower, unknown]
 
@@ -565,7 +591,8 @@ weight_scales:
       skin_blisters_lead, dancing_hind_legs_lead,
       weak_muscles_young_lead, weak_defence_lungs_lead,
       body_wide_infection_lead, several_eye_defects_lead, sight_loss_tremor_lead, high_calcium_lead, tense_muscles_lead,
-      spinal_cord_wasting_lead, malformed_spine_lead, peeling_skin_lead, newborn_lungs_lead, gut_protein_loss_lead]
+      spinal_cord_wasting_lead, malformed_spine_lead, peeling_skin_lead, newborn_lungs_lead, gut_protein_loss_lead,
+      muscle_dystrophy_lead, weak_male_puppies_lead, glycogen_storage_lead, skin_lupus_lead]
 
 significance:
   # Not the human bars: 5e-8 belongs to a scan of a million tests, and these papers test one change in a few
@@ -821,5 +848,17 @@ heritability_unknown:
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs
   gut_protein_loss_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  muscle_dystrophy_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  weak_male_puppies_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  glycogen_storage_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  skin_lupus_lead: >-
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs

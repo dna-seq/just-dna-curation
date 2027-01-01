@@ -1,0 +1,65 @@
+gene: GAA
+group: glycogen_storage_lead
+trait: glycogen_storage
+verdict: added
+verdict_reason: >-
+  An early stop in GAA, at tryptophan 746, behind Pompe disease in Finnish and Swedish Lapphunds. Tier A: two sick
+  Finnish Lapphund littermates had two copies, their parents one, and their healthy littermates one or none
+  (pmid-23457621#q1); a Swedish Lapphund born in 1979 that had the illness had two copies (pmid-23457621#q2); among the
+  dogs screened, 5 of 95 healthy Finnish Lapphunds and 2 of 99 Lapponian Herders had one copy and none two
+  (pmid-23457621#q3), and none of 34 Swedish Lapphunds carried it (pmid-23457621#q4). The enzyme did little work in the
+  Swedish dog's blood cells (pmid-23457621#q9) and earlier work found the protein present and not working
+  (pmid-23457621#q10); in the Finnish dogs it was not measured, so the tier is not F. The five Finnish Lapphunds with
+  one copy trace to one family (pmid-23457621#q12). The paper prints no place: 9:1603730 C>T is codon 746 of
+  XM_845556.5, reverse strand, tryptophan to a stop, as printed (pmid-23457621#q11).
+tier:
+  value: A
+  cites:
+  - pmid-23457621#q1
+  - pmid-23457621#q2
+  - pmid-23457621#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-23457621#q3
+- token: 'position_from_codon'
+  cites:
+  - pmid-23457621#q11
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Muscle sugar storage (Lapphund): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version here in the gene GAA, the ordinary pair, and none of the change found
+    in Lapphunds. Vomiting and weakness have many other causes. A dog with these signs still needs a vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Muscle sugar storage (Lapphund): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene GAA. In the study, the parents of the sick Finnish Lapphunds
+    had one copy and were healthy, so one copy is a carrier. A dog with one copy passes it to about half of its
+    puppies, and two carriers can have sick puppies. About 5 in 100 healthy Finnish Lapphunds in the study had one
+    copy, and about 2 in 100 Lapponian Herders.
+- genotype: T/T
+  state: risk
+  phenotype: 'Muscle sugar storage (Lapphund): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene GAA. In Finnish and Swedish Lapphunds, this pair goes with
+    Pompe disease: the body cannot break down a stored sugar, glycogen, which then fills muscle and heart. All three
+    sick dogs tested had the pair, and no healthy dog did. The two Finnish Lapphunds fell ill at 7 and 12 months of
+    age: they vomited mucus, brought food back up, panted and grew weaker. One was put to sleep at 19 months, and the
+    other was not expected to live long at two years. The Swedish Lapphund was put to sleep at 14 months. Show your vet
+    this result.
+studies:
+- note: pmid-23457621
+  quote: q1
+  role: anchor
+  trait: glycogen_storage
+  population: >-
+    Finnish Lapphunds: two sick littermates, their parents, three healthy littermates and 18 more healthy relatives,
+    and 95 healthy dogs of the breed; one sick Swedish Lapphund and 34 other dogs of that breed; 99 Lapponian Herders;
+    304 dogs of 21 other breeds
+  study_design: family study
+  statistical_test: >-
+    Reading the gene in the sick dogs and counting copies of the change in the others
+  curator: claude-fable-5-2

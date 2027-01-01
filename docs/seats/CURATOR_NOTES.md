@@ -1805,3 +1805,17 @@ Written 2026-12-30, about 17:15 CET, at frida's word for Anton: Fable is nearly 
     a product of 1,315 residues fits a stop at 1316).
   - Weigh before writing: DSG1 (one Rottweiler, no family) and SGCD (one Lagotto, protein absent, none of 770 others carries it) as one-dog rows where no pair is marked a risk; KRT1 arose new in one Shar-Pei and is left out as
     ASPRV1 was. Both MTM1 rows are on the X chromosome: the text must say what one letter means for a male.
+
+## 2027-01-02: the sixteenth dog batch
+
+- **Fifteen rows, 150 in all**: DNM2, LAMA2, SGCA, SGCD, LARGE1, MTM1 twice (X chromosome, named as F8's results are), GAA, DSG1, ABHD5, SLC27A4, UNC93B1, LAMA3, LAMB3, PLEC; fifteen new notes; four new sections (`muscle_dystrophy`,
+  `weak_male_puppies`, `glycogen_storage`, `skin_lupus`). Scripts `dog/notes_d18.py`, `rows_d18.py`, `places_d18.py`, `readme/d18.txt`, the corrections `dog/d18/fix1.py`. KRT1 left out (new in one puppy).
+- **A second reading pays.** After the rows were written, two Opus 5.6 helpers held each row and note against its paper (brief: every factual statement of the reason, the owner texts and the study lines; report only faults, with a
+  fragment to grep). They found faults the first readers' reports had not prevented, all mine in the writing: a father's signs given to his puppies, "all four at seven to nine weeks" where two were, "healthy" and "of other breeds"
+  where the paper says neither, a count of dogs tested that the paper does not print. Do this for every batch, before the long checks.
+- **Genotypes are written with their letters sorted** (`A/G`, never `G/A`): `check rows` fails otherwise.
+- **Checks:** rows, reader, indels, quotes and export exit 0 with the README lines in place; alleles 147 computed, the same three older rows unread. On main `check rows` fails on four lines until the module seat adds the four new
+  sections to the README table. No public dog (ERZ483497) carries any of the fifteen.
+- The check folders in the scratchpad (`r15`, `r17`) may hold logs of older rounds; only the logs a run writes count.
+- **Next:** the seventeenth batch from the about 125 candidates left with a full text (COL5A1, DMD, PKLR, CYB5R3, IDUA among them); the session is large, so reset first (`watchdog.sh clear` has stopped on the input box several
+  times; the person's step is `/clear`, then `/seats:seat curator`).

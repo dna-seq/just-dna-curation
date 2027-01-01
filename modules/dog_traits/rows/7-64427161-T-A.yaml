@@ -1,0 +1,57 @@
+gene: LAMA3
+group: skin_blisters_lead
+trait: skin_blisters
+verdict: added
+verdict_reason: >-
+  A change in LAMA3, aspartate 2867 to valine, in one litter of Australian Cattle Dog crosses with skin that blistered
+  from birth. Tier B: the two sick puppies tested had two copies and one healthy littermate one (pmid-34250689#q3);
+  none of 582 dogs of 126 breeds carried it, six Australian Cattle Dogs among them (pmid-34250689#q4). One litter of
+  mixed breed with an unknown father (pmid-34250689#q1), so no pair is marked a risk; the harm is predicted and the
+  authors ask for studies of the protein (pmid-34250689#q8). The paper prints the place with the protein change
+  (pmid-34250689#q9): codon 2867 of XM_537297.6, reverse strand, aspartate to valine, as printed. It names the change
+  c.8615T>A (pmid-34250689#q10); codon 2867 holds letters 8599 to 8601, and the place is letter 8600.
+tier:
+  value: B
+  cites:
+  - pmid-34250689#q3
+  - pmid-34250689#q4
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-34250689#q1
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Blistering skin (Cattle Dog): no copies'
+  conclusion: >-
+    Your dog carries two copies of the T version here in the gene LAMA3, the ordinary pair, and none of the change
+    found in one litter of Australian Cattle Dog crosses. Blistering skin has other causes. A dog with these signs
+    still needs a vet.
+- genotype: A/T
+  state: neutral
+  phenotype: 'Blistering skin (Cattle Dog): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene LAMA3. In the one litter studied, a littermate with one copy
+    was healthy. Illnesses of this kind mostly take two changed copies. A dog with one copy passes it to about half of
+    its puppies.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Blistering skin (Cattle Dog): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene LAMA3. This change was found in one litter of Australian
+    Cattle Dog crosses. Two puppies with this pair had raw, blistered skin from birth, lost nearly all their claws and
+    grew poorly. From six weeks they breathed with growing trouble, and they were put to sleep after four months. Only
+    this litter is known. The blisters show at birth, so a grown dog with sound skin and this result should have the
+    test repeated.
+studies:
+- note: pmid-34250689
+  quote: q3
+  role: anchor
+  trait: skin_blisters
+  population: >-
+    One litter of Australian Cattle Dog crosses: two sick puppies and one healthy littermate; 522 dogs of 55 breeds and
+    582 dogs of 126 breeds
+  study_design: family study
+  statistical_test: >-
+    Reading the whole genome of one sick puppy and counting copies of the change in the others
+  curator: claude-fable-5-2

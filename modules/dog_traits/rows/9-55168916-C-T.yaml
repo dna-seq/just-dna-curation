@@ -1,0 +1,64 @@
+gene: SLC27A4
+group: scaly_skin_lead
+trait: scaly_skin
+verdict: added
+verdict_reason: >-
+  A change in SLC27A4 behind thick, wrinkled, scaly skin from birth in Great Dane puppies. Tier F: in sick puppies the
+  gene's message lacked 54 letters (pmid-26506231#q8) and the skin of the three tested held little or none of the
+  protein (pmid-26506231#q10); all 15 sick puppies had two copies (pmid-26506231#q1), while by the paper's Table 2 the
+  5 parents had one, 85 healthy relatives one (38) or none (47), and 144 other Great Danes none; no other breed carried
+  it (pmid-26506231#q2). Dogs with one copy were healthy and made both messages (pmid-26506231#q4). All sick puppies
+  were put to sleep by 40 days (pmid-26506231#q7). The paper prints no place on the chromosome, only a number within
+  the gene (pmid-26506231#q11): 9:55168916 C>T is codon 417 of XM_548438.6, reverse strand, arginine to glutamine, as
+  printed (pmid-26506231#q12).
+tier:
+  value: F
+  cites:
+  - pmid-26506231#q10
+  - pmid-26506231#q8
+  - pmid-26506231#q1
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-26506231#q2
+- token: 'position_from_codon'
+  cites:
+  - pmid-26506231#q12
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Scaly skin (Great Dane): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version here in the gene SLC27A4, the ordinary pair, and none of the change
+    found in Great Danes. Scaly skin has other causes. A dog with these signs still needs a vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Scaly skin (Great Dane): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene SLC27A4. In the study, the parents of the sick Great Dane
+    puppies had one copy and were healthy, so one copy is a carrier. A dog with one copy passes it to about half of its
+    puppies, and two carriers can have sick puppies. Among the healthy relatives of the sick puppies, 38 of 85 had one
+    copy. None of 144 other Great Danes did.
+- genotype: T/T
+  state: risk
+  phenotype: 'Scaly skin (Great Dane): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene SLC27A4. In Great Danes, this pair goes with thick, deeply
+    wrinkled, scaling skin from birth. All 15 sick puppies in the study had the pair, and none of 234 other Great Danes
+    did. The skin was worst around the eyes and nose, and some puppies could not open their eyes for the swelling. All
+    were put to sleep within six weeks. In the skin of the three puppies tested, little or none of the protein this
+    gene makes was found. The illness shows at birth, so a grown dog with sound skin and this result should have the
+    test repeated.
+studies:
+- note: pmid-26506231
+  quote: q1
+  role: anchor
+  trait: scaly_skin
+  population: >-
+    Great Danes: 15 sick puppies, 5 parents, 85 healthy relatives and 144 other dogs of the breed; 413 dogs of 35 other
+    breeds and 7 wolves
+  study_design: case-control
+  statistical_test: >-
+    Comparing markers across the genome between sick and healthy dogs, reading the gene, counting copies of the change
+    and testing the message and the protein in sick puppies
+  curator: claude-fable-5-2

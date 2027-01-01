@@ -1,0 +1,62 @@
+gene: SGCA
+group: muscle_dystrophy_lead
+trait: muscle_dystrophy
+verdict: added
+verdict_reason: >-
+  An early stop in SGCA, at tryptophan 75, behind wasting muscles in Miniature Dachshunds. Tier F: in the sick dogs'
+  muscle the protein the gene makes was not found, by staining (pmid-33407862#q10) and on a blot of one dog's muscle
+  (pmid-33407862#q11); every sick dog had two copies and the healthy parents one (pmid-33407862#q1), in families from
+  Australia and in single dogs from South Africa and California (pmid-33407862#q3); none of 110 other dachshunds
+  (pmid-33407862#q4) and none of more than 1,300 dogs of many breeds (pmid-33407862#q5) carried it. The paper describes
+  about twelve sick dogs (pmid-33407862#q2, #q3) and does not print for how many the change was counted, so the text
+  gives no number. Two dogs with two copies showed no outward sign and only a high muscle enzyme (pmid-33407862#q7),
+  which the text says. The paper prints the place (pmid-33407862#q12, #q13): codon 75 of XM_005624636.3, forward
+  strand, tryptophan to a stop, as printed.
+tier:
+  value: F
+  cites:
+  - pmid-33407862#q10
+  - pmid-33407862#q1
+  - pmid-33407862#q4
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-33407862#q4
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Muscle wasting (Miniature Dachshund): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version here in the gene SGCA, the ordinary pair, and none of the change found
+    in Miniature Dachshunds. Weak or wasting muscles have other causes. A dog with these signs still needs a vet.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Muscle wasting (Miniature Dachshund): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene SGCA. In the study, the parents of the sick Miniature
+    Dachshunds had one copy and were healthy, so one copy is a carrier. A dog with one copy passes it to about half of
+    its puppies, and two carriers can have sick puppies.
+- genotype: A/A
+  state: risk
+  phenotype: 'Muscle wasting (Miniature Dachshund): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene SGCA. In Miniature Dachshunds, this pair goes with muscles
+    that break down and waste (muscular dystrophy). Every sick dog tested had the pair, in families from Australia and
+    in single dogs from South Africa and California. None of 110 other dachshunds carried the change. The signs began
+    at 7 to 17 months and differed from dog to dog: weakness and dark urine after a long walk, trouble swallowing, or
+    no outward sign at all, with only a very high muscle enzyme in the blood. In the sick dogs' muscle, the protein
+    this gene makes was missing. Show your vet this result; a blood test for the muscle enzyme creatine kinase is a
+    first step.
+studies:
+- note: pmid-33407862
+  quote: q1
+  role: anchor
+  trait: muscle_dystrophy
+  population: >-
+    Miniature Dachshunds: about twelve sick dogs from Australia, South Africa and California, and their relatives; 110
+    other dachshunds; more than 1,300 dogs of many breeds
+  study_design: family study
+  statistical_test: >-
+    Reading the whole genome of one sick dog, counting copies of the change in the others and testing the protein in
+    the sick dogs' muscle
+  curator: claude-fable-5-2

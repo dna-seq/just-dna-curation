@@ -1,0 +1,63 @@
+gene: SGCD
+group: muscle_dystrophy_lead
+trait: muscle_dystrophy
+verdict: added
+verdict_reason: >-
+  A change in SGCD, leucine 242 to proline, in one Lagotto Romagnolo with a muscle illness that moved fast. Tier B: the
+  sick dog had two copies (pmid-37628692#q1) and none of 770 other dogs of the breed carried it even once
+  (pmid-37628692#q2), 741 of them without a health record (pmid-37628692#q3). One dog with no family tested
+  (pmid-37628692#q9), most likely from a mating of close relatives by its genome (pmid-37628692#q10), so no pair is
+  marked a risk. The protein the gene makes was not found in its muscle (pmid-37628692#q6); in this group of illnesses
+  the loss of one partner protein takes the others with it, so that alone does not name the gene, and the tier is not
+  F. The authors call the change the most likely cause (pmid-37628692#q11). The paper prints the place on another
+  assembly (pmid-37628692#q7): on CanFam3.1, 4:53267922 A>G is codon 242 of XM_014113050.2, reverse strand, leucine to
+  proline, as printed (pmid-37628692#q8).
+tier:
+  value: B
+  cites:
+  - pmid-37628692#q1
+  - pmid-37628692#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-37628692#q2
+- token: 'position_from_codon'
+  cites:
+  - pmid-37628692#q7
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Muscle wasting (Lagotto Romagnolo): no copies'
+  conclusion: >-
+    Your dog carries two copies of the A version here in the gene SGCD, the ordinary pair, and none of the change found
+    in one Lagotto Romagnolo. Weak or wasting muscles have other causes. A dog with these signs still needs a vet.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Muscle wasting (Lagotto Romagnolo): one copy'
+  conclusion: >-
+    Your dog carries one copy of the G version in the gene SGCD. This change was found in one Lagotto Romagnolo with a
+    severe muscle illness, which had two copies. No dog with one copy has been described: none of 770 other Lagotto
+    Romagnolo dogs carried it. Illnesses of this kind mostly take two changed copies. A dog with one copy passes it to
+    about half of its puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Muscle wasting (Lagotto Romagnolo): two copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene SGCD. This change was found in one Lagotto Romagnolo. At
+    seven months that dog moved unwillingly; within a month it could not walk and could hardly swallow, and it was put
+    to sleep. A muscle protein was missing from its muscle. No family and no second dog has been studied, and the dog
+    carried other changes of its own, so it is not settled that this change was the cause. None of 770 other Lagotto
+    Romagnolo dogs carried it. Show your vet this result. If your dog is grown and strong, ask for the test to be
+    repeated.
+studies:
+- note: pmid-37628692
+  quote: q1
+  role: anchor
+  trait: muscle_dystrophy
+  population: >-
+    One sick Lagotto Romagnolo, 770 other dogs of the breed and 931 dogs of other breeds
+  study_design: case report
+  statistical_test: >-
+    Reading the whole genome of the sick dog, counting copies of the change in the others and staining the protein in
+    the sick dog's muscle
+  curator: claude-fable-5-2

@@ -1,0 +1,60 @@
+gene: ABHD5
+group: scaly_skin_lead
+trait: scaly_skin
+verdict: added
+verdict_reason: >-
+  Fourteen missing letters in ABHD5 behind a second kind of scaly skin in Golden Retrievers, in one wide family in
+  North America. Tier A: all 14 sick dogs had two copies (pmid-34791225#q1), their 11 parents one (pmid-34791225#q2),
+  and the 61 other healthy relatives one or none (pmid-34791225#q3), so that no dog of the family fell outside the rule
+  (pmid-34791225#q5); none of 396 Golden Retrievers from Europe carried it (pmid-34791225#q4). One family with many
+  matings between relatives and a moderate score for the stretch (pmid-34791225#q10), which the text says; the harm is
+  predicted (pmid-34791225#q8). The paper prints the missing letters at 23:2,587,000 to 2,587,013 on CanFam3.1
+  (pmid-34791225#q9): written leftmost, 23:2586997 TTTCTGGTTGAAGTC>T, which shifts the frame at codon 336 of
+  XM_542689.5, reverse strand, aspartate to serine and an early stop (p.Asp336Serfs*6), as printed.
+tier:
+  value: A
+  cites:
+  - pmid-34791225#q1
+  - pmid-34791225#q5
+  - pmid-34791225#q4
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-34791225#q4
+genotypes:
+- genotype: T/T
+  state: risk
+  phenotype: 'Scaly skin (ABHD5): two copies'
+  conclusion: >-
+    Your dog carries two copies of 14 missing letters in the gene ABHD5. In Golden Retrievers, this pair goes with
+    scaly skin: large white to grey scales through the whole coat, some of them stuck to the skin. All 14 sick dogs in
+    the study had the pair, and none of 72 healthy relatives did. Breeders found it worse than the breed's better-known
+    scaly skin, which comes from another gene. The study was of one wide family in North America; none of 396 Golden
+    Retrievers from Europe carried the change. Show your vet this result.
+- genotype: T/TTTCTGGTTGAAGTC
+  state: neutral
+  phenotype: 'Scaly skin (ABHD5): one copy'
+  conclusion: >-
+    Your dog carries one copy of 14 missing letters in the gene ABHD5. In the study, the parents of the sick Golden
+    Retrievers had one copy and sound skin, so one copy is a carrier. A dog with one copy passes it to about half of
+    its puppies, and two carriers can have sick puppies.
+- genotype: TTTCTGGTTGAAGTC/TTTCTGGTTGAAGTC
+  state: neutral
+  phenotype: 'Scaly skin (ABHD5): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene ABHD5, and none of the missing letters found in one family of
+    Golden Retrievers. Golden Retrievers have a more common change behind scaly skin, in another gene, which this
+    result does not read.
+studies:
+- note: pmid-34791225
+  quote: q1
+  role: anchor
+  trait: scaly_skin
+  population: >-
+    Golden Retrievers: 14 sick dogs of one family in North America and 72 healthy relatives; 396 dogs of the breed from
+    Europe
+  study_design: family study
+  statistical_test: >-
+    Finding the stretch of DNA the sick dogs share, reading the whole genome of one and counting copies of the change
+    in the others
+  curator: claude-fable-5-2

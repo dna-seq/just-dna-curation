@@ -1,0 +1,61 @@
+gene: MTM1
+group: weak_male_puppies_lead
+trait: weak_male_puppies
+verdict: added
+verdict_reason: >-
+  A change in MTM1, glutamine 384 to proline, in one family of Rottweilers whose male puppies grew weak and were put to
+  sleep. Tier A: all four sick males carried it and their mother had one copy, while the other relatives had only the
+  ordinary letter (pmid-25664165#q1, #q2); none of 76 unrelated Rottweilers carried it, on more than 107 X chromosomes
+  (pmid-25664165#q3). One family, which the text says; the authors think the change arose in it (pmid-25664165#q11);
+  the harm is predicted (pmid-25664165#q8) and a blot hinted that the protein is still made (pmid-25664165#q9). The
+  gene is on the X chromosome: a male has one copy, and a file may write it as a pair. The paper prints no place:
+  X:118901282 A>C is codon 384 of XM_850116.5, forward strand, glutamine to proline, as printed (pmid-25664165#q10).
+tier:
+  value: A
+  cites:
+  - pmid-25664165#q2
+  - pmid-25664165#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-25664165#q11
+- token: 'position_from_codon'
+  cites:
+  - pmid-25664165#q10
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Weak puppies (Rottweiler): only ordinary version'
+  conclusion: >-
+    Your dog carries only the A version in the gene MTM1, the ordinary one, and none of the change found in one family
+    of Rottweilers. Other changes in this gene cause the same illness. A weak puppy has other causes too. A dog with
+    these signs still needs a vet.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Weak puppies (Rottweiler): both versions detected'
+  conclusion: >-
+    Your dog's file shows both the ordinary A version and the C version in the gene MTM1. This gene is on the X
+    chromosome, so only a female can carry one of each. In the one family studied, the mother with one copy was
+    healthy. About half of such a female's sons get the C version, and those sons fall ill as puppies. About half of
+    her daughters carry it as she does. If your dog is male, ask for the test to be repeated.
+- genotype: C/C
+  state: risk
+  phenotype: 'Weak puppies (Rottweiler): only changed version'
+  conclusion: >-
+    Your dog carries only the C version in the gene MTM1. The gene is on the X chromosome, so a male has one copy,
+    which a file may write once or twice. In one family of Rottweilers, all four male puppies with this result grew
+    weak from 7 to 11 weeks of age, could not hold their heads up, and were put to sleep at about three months or
+    sooner. None of 76 unrelated Rottweilers carried the change. No female with two copies has been described. The
+    illness shows in the first months of life, so a grown, strong dog does not fit this picture: ask for the test to be
+    repeated. Show your vet this result if a male puppy is weak.
+studies:
+- note: pmid-25664165
+  quote: q2
+  role: anchor
+  trait: weak_male_puppies
+  population: >-
+    Rottweilers: four sick male puppies of one family and ten healthy close relatives; 76 unrelated dogs of the breed
+  study_design: family study
+  statistical_test: >-
+    Reading the gene in a sick puppy and counting the change in the others
+  curator: claude-fable-5-2

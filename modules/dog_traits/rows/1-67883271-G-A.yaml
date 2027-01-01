@@ -1,0 +1,58 @@
+gene: LAMA2
+group: muscle_dystrophy_lead
+trait: muscle_dystrophy
+verdict: added
+verdict_reason: >-
+  An early stop in LAMA2, at tryptophan 1095, in one Italian Greyhound with wasting muscles from two months of age.
+  Tier F: in the sick dog's muscle the protein the gene makes was not found (pmid-34828429#q10); that dog had two
+  copies (pmid-34828429#q1), and of 14 healthy Italian Greyhounds (pmid-34828429#q2) only its mother had one copy
+  (pmid-34828429#q3) and 13 none (pmid-34828429#q4); none of 786 other dogs carried it (pmid-34828429#q5). It is one
+  sick dog, which the text for two copies says; the father was not tested (pmid-34828429#q6). The paper prints the
+  place (pmid-34828429#q11): codon 1095 of XM_022419950.1, forward strand, tryptophan to a stop, as printed.
+tier:
+  value: F
+  cites:
+  - pmid-34828429#q10
+  - pmid-34828429#q1
+  - pmid-34828429#q4
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-34828429#q2
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Muscle wasting (Italian Greyhound): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version here in the gene LAMA2, the ordinary pair, and none of the change
+    found in one Italian Greyhound. Weak or wasting muscles have other causes. A dog with these signs still needs a
+    vet.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Muscle wasting (Italian Greyhound): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene LAMA2. In the study, the mother of the one sick Italian
+    Greyhound had one copy and was healthy, so one copy is a carrier. A dog with one copy passes it to about half of
+    its puppies, and two carriers can have sick puppies.
+- genotype: A/A
+  state: risk
+  phenotype: 'Muscle wasting (Italian Greyhound): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene LAMA2. This change was found in one Italian Greyhound.
+    That dog walked with a short step, lost muscle all over and grew poorly from two months of age, and at eight months
+    its hind legs went lame at times. It was alive at a year and a half. In its muscle, the protein this gene makes was
+    missing. None of 14 healthy Italian Greyhounds had the pair. One dog is little to go on. Show your vet this result.
+    The signs begin in puppyhood, so if your dog is grown and strong, ask for the test to be repeated.
+studies:
+- note: pmid-34828429
+  quote: q1
+  role: anchor
+  trait: muscle_dystrophy
+  population: >-
+    One sick Italian Greyhound and 14 healthy ones, its mother among them; 786 other dogs of many breeds and nine
+    wolves
+  study_design: case report
+  statistical_test: >-
+    Reading the whole genome of the sick dog, counting copies of the change in the others and staining the protein in
+    the sick dog's muscle
+  curator: claude-fable-5-2

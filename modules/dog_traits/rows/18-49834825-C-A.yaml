@@ -1,0 +1,62 @@
+gene: UNC93B1
+group: skin_lupus_lead
+trait: skin_lupus
+verdict: added
+verdict_reason: >-
+  A change in UNC93B1, proline 480 to threonine, behind a skin illness of German Shorthaired Pointers in which the
+  dog's own defence attacks the skin. Tier A: 23 of 24 sick pointers and one sick Vizsla had two copies and none of 845
+  other dogs did (pmid-32028618#q1); of 520 other German Shorthaired Pointers none had two (pmid-32028618#q3) and, by
+  the paper's Table 2, 63 had one, as had 5 of 56 other Vizslas and 2 of 52 German Longhaired Pointers
+  (pmid-32028618#q4). The other dogs were not examined; nobody had reported such an illness in them, so the texts call
+  them dogs without the illness. One sick dog had no copy (pmid-32028618#q2); the authors think it had another illness
+  (pmid-32028618#q5), and the text for two copies gives the count as it is. The harm is predicted (pmid-32028618#q11).
+  The paper prints the place (pmid-32028618#q12): codon 480 of XM_540813.6, forward strand, proline to threonine, as
+  printed.
+tier:
+  value: A
+  cites:
+  - pmid-32028618#q1
+  - pmid-32028618#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-32028618#q4
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Skin lupus (Pointers): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version here in the gene UNC93B1, the ordinary pair, and none of the change
+    found in German Shorthaired Pointers. In the study, one sick pointer of 24 had this ordinary pair. Crusts and hair
+    loss have many other causes. A dog with these signs still needs a vet.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Skin lupus (Pointers): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene UNC93B1. In the study, no dog with one copy had the illness,
+    so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can have
+    sick puppies. About 12 in 100 German Shorthaired Pointers without the illness had one copy in the study, and about
+    9 in 100 such Vizslas.
+- genotype: A/A
+  state: risk
+  phenotype: 'Skin lupus (Pointers): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene UNC93B1. In German Shorthaired Pointers, this pair goes
+    with a skin illness in which the dog's own defence attacks the skin (exfoliative cutaneous lupus erythematosus). In
+    the study, 23 of 24 sick pointers had the pair, and none of 520 pointers without the illness did. One sick Vizsla
+    had it too. The illness starts in young dogs with hair loss, crusts and red patches of skin, and later the joints
+    often hurt badly. Medicines that calm the defence often help only for a time, and many dogs are put to sleep. Show
+    your vet this result.
+studies:
+- note: pmid-32028618
+  quote: q1
+  role: anchor
+  trait: skin_lupus
+  population: >-
+    German Shorthaired Pointers: 24 sick dogs and 520 without the illness; one sick Vizsla and 56 without it; 269 dogs
+    of three related breeds; 654 other genomes
+  study_design: case-control
+  statistical_test: >-
+    Comparing markers across the genome between sick and healthy dogs, reading the whole genome of sick dogs and
+    counting copies of the change
+  curator: claude-fable-5-2
