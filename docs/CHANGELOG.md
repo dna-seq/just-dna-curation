@@ -1,5 +1,6 @@
 ## 2027-01-01
 
+- **Brain ageing 0.1.6 and Clots 3.0.17 are in production**, each cleared by the model-reviewer on its cohort page, with digests equal to the test registry's.
 - **Dog traits 0.1.12 is on the test registry** with the curator's fourteenth batch: seven more places, 120 in 107 genes, five new sections. The export added 21 variant
   lines and 7 study lines and changed none of 0.1.11.
 - **Dog traits 0.1.11 is in production**, cleared by the model-reviewer at the test registry's digest. It corrects the Sloughi blindness place, which every version up to
