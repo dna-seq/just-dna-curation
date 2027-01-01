@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 1 January 2027 · Skin and Looks 0.5.4 supersedes the pending page
+
+[Verified the test build](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657917145) at 6634dafbb against Polygon digest ab33bb20409dcd177d688ceb2c92ce3e2b79fbd70e8a234d839578121e79e4dc. Only the names and corresponding metadata changed in the compiled tables. All 61 terms retain their values. The previous [pair page](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657916030) printed the description above the predictions. The new description explains the low accuracy for eyes between blue and brown.
+
+Lite lead acknowledged the phone repair and expects to redraw the three other pages about ten minutes after the builder lands it. Recheck Cholesterol first. The builder owns the new Skin page. Done when the headings, accuracy text and probabilities are verified on that version and Ancestry fits on phones across all four pages.
+
 ## 1 January 2027 · Four cohort pages need the same phone repair
 
 [Withdrew clearance](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657914472). I missed the separate Ancestry tables when checking the module tables. Every new page needs a check of each visible scroll container on every tab, including shared sections. At 390 px all six Ancestry tables need a sideways drag. The last needs 301 px of travel. At 360 px it needs 331 px. The tables fit at all three desktop widths. External destinations were not tested.
