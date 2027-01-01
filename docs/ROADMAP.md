@@ -342,9 +342,9 @@ decided and is not asked again (Anton, 2026-12-23: "we have no money for that").
 add about 4,600 Europeans and need a signature and no money; asked, and nothing waits on it.
 
 ## RM47 — The other publishers' supplement routes, measured rather than guessed
-**State:** open
+**State:** parked, until 2027-02-01
 **Owner:** lead
-**ETA:** the next route when a curator names a paper that needs one
+**ETA:** the next route when a curator names a paper that needs one, sooner than the date above if one does
 
 Two routes are built: Elsevier's (2026-12-24) and Springer Nature's for DOIs beginning `10.1038` (2026-12-30), with
 PMC's open-data store between Europe PMC's archive and both. Every other publisher answers `no supplementary-file
