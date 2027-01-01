@@ -1765,3 +1765,16 @@ Written 2026-12-30, about 17:15 CET, at frida's word for Anton: Fable is nearly 
   Also new: `check rows` wants, at an X-chromosome place, the sentence for people with one X beside "two copies"; every module passes, six mood_mind_habits rows are unverified.
 - 2026-12-31, 00:15 CET: the lead corrects one count in the claims check message (657006339): the first SEVEN warnings are about a figure, not six. For thrombophilia rs28519971 the record gives a logarithm,
   0.0371, which is 1.038 as odds, so the row's 1.037 looks cut and not rounded. Dog traits 0.1.9, all 113 places, is in production (the lead read the production registry). Kit v0.8.42 is held for the batch due 20:13 CET today.
+
+## 2027-01-01, back on Fable 5.2 (frida's line, about 16:00 CET)
+
+- List 2 is open again; the section "Until Friday" above is history.
+- Landed: the ten lines of `curate check claims` (d815819bc, 6688d0c5f: two PCSK9 headlines for two copies say "not measured"; brain_ageing rs28648524 is 0.94, thrombophilia rs28519971 is 1.038; five rows cite a quote that shows their figure).
+  Three modules need a patch build for them (cholesterol, brain ageing, clots), told to the lead and the module seat (657862311).
+- Landed: the Sloughi's PDE6B insertion respelled, `3-91747685-T-TGGACTTCA` (8d961a055), found by the scout; the module seat builds a patch. All 37 insertion and deletion rows of the dog module were then held against the
+  protein change their paper prints (`dog/places_d16.py`, log in `dog/d16/places.log`): no other is wrong.
+- **In the worktree, not landed: the fourteenth dog batch**, seven rows (CARD9, ARHGEF10, COL11A1, AMPD2, CLCN1 French Bulldog, CASR, ALOXE3), eight notes, five new sections, PROGRESS and CHANGELOG text. Scripts `dog/notes_d14.py`,
+  `rows_d14.py`, `places_d14.py`, `readme/d14.txt`; check folder `r14` in the scratchpad. It lands after the module seat says the PDE6B patch is built (the lead's order, 657874834). Before landing: `git restore` the README
+  (changed for the check run only), and send the README lines of `readme/d14.txt` with the announcement.
+- The papers were read by three Opus 5.6 helpers that returned counts and verbatim quotes; `notes_d14.py` takes each quote from the cached file itself (function `X`), so odd spaces and hyphens come out as the file has them.
+- Next after that: CLCN1's other changes and the rest of the 122 papers fetched on 30 December; ATP7B with ATP7A (two places read together, conflicting evidence, a design question).
