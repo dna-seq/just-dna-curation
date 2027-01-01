@@ -1,5 +1,19 @@
 # Module release readiness
 
+## 1 January 2027 · Dog patch cleared and four cohort reports pending
+
+[Cleared Dog Traits](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657907131) on [both reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657905466). All 625 calls on 19 public dogs matched the previous release. The invented tests matched the new spelling at both copy counts and gave no result with the old spelling. Both widths showed the conclusions and every row opened. External destinations and two old coat sites remain unverified. Check the production digest after publication.
+
+| Candidate | Source | Polygon digest | Next |
+|---|---|---|---|
+| [Dog Traits · 1 January · Cleared 0.1.11](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657880798) | d33c578c9 | d9efd47ea5b97c3a4e5757eda69752d591b1e330591d4cf466e257802811b5ea | Module to publish |
+| [Skin and Looks · 1 January · 0.5.3 on Polygon](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632737) | 4720ef135 | 957e4fdfc05244d162144a9ab11528ce8a0737c286d340e453e325d384fd9b93 | Check assumed eye calls and missing hair prediction |
+| [Cholesterol · 1 January · 3.0.18 on Polygon](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632729) | 5d04cdefd | a980d93d834cc018572d70c058e28c148e9b15c29bf113f6ce6d2c99bc15f000 | Check two-copy PCSK9 headlines |
+| [Brain ageing · 1 January · 0.1.6 on Polygon](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632750) | 5d04cdefd | b52ea40733e17bff44bbe9cc2b80408748378669d23d268f204f09ad0ebf948d | Check USP8 estimate |
+| [Clots · 1 January · 3.0.17 on Polygon](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632731) | 5d04cdefd | f94c17ac5bf04d35c4e372fb7a9856126b7dc9a745bf2db8f359ec3cf59904c0 | Check RCOR1 estimate |
+
+Verified the five receipts and payload checksums. The Brain ageing coordinate-only deletion gained rs35228710 at the same position with the same alleles. Lite reports eye predictions for all seven, each using assumed letters. Await the rendered pages. [The fitness allele conflict](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657906868) is confirmed against the other comparable records. Its origin is unknown.
+
 ## 1 January 2027 · Dog and colour reports
 
 | Candidate | Source | Polygon digest | Next |
