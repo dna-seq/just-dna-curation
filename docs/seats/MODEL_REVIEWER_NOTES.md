@@ -1,5 +1,16 @@
 # Module release readiness
 
+## 1 January 2027 · Dog and colour reports
+
+| Candidate | Source | Polygon digest | Next |
+|---|---|---|---|
+| [Dog traits 0.1.10](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657880798) | 6b2c9af52 | 89a6257fe0fc13fe79559954bcbdd3747f1cce24092a51bfa0d712b83cc997f3 | Hold. Check the rebuilt Sloughi texts on real dogs and marked test examples for both copy counts. |
+| [Skin and looks 0.5.2](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632737) | c0aa47a81 | 957e4fdfc05244d162144a9ab11528ce8a0737c286d340e453e325d384fd9b93 | Await Lite’s seven-person report. Check missing calls, controls, phone width and intermediate eye colour accuracy. |
+
+Matched Polygon checksums and exported genotypes, states, conclusions and annotations for both builds. [Dog](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657880629) has 339 rows. The Sloughi insertion now stops at 817 in NM_001002934.1 as expected, but the three texts still use counts from the disputed assay. The curator removed those in 77f06aad4. [Skin](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657880627) has 1,278 rows. All 61 terms matched the export. Eye figures use cross-validation and hair figures use people set aside.
+
+[Second read of paper entries](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657879931) and [database records](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657879932) from d67d9ae88. RETREG1 has the wrong assembly label. Keep C>T on the named accession. [SPTB](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657881046) has the wrong accession. Keep the CanFam3.1 coordinate. CNP remains open. The fitness supplement and catalogue disagree on the effect allele and probability, so the source of the difference remains unknown.
+
 ## 31 December · Cat survey and paper counts
 
 [Confirmed three discrepancies in Table S2](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657076357) against the published workbook and the coding sequences on Felis_catus_9.0. ARSB labels are exchanged. TRPV4 maps to a different codon and the printed ETFDH position falls outside its coding sequence. The sites tested in the laboratory remain unknown.
@@ -1634,7 +1645,7 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| skin_looks | 0.4.9 held | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632737) | Review corrected build. |
+| skin_looks | 0.5.2 on Polygon | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632737) | Check coverage and accuracy on the cohort page. |
 | eyes_ears | Published 0.3.11 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632744) | Monitor the next revision. |
 | gut_liver_teeth | Published 0.3.14 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632745) | Monitor the next revision. |
 | bones_joints_pain | Published 0.1.9 | [Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632746) | Monitor the next revision. |
