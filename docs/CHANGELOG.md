@@ -1,5 +1,7 @@
 ## 2027-01-01
 
+- **Dog traits 0.1.12 is on the test registry** with the curator's fourteenth batch: seven more places, 120 in 107 genes, five new sections. The export added 21 variant
+  lines and 7 study lines and changed none of 0.1.11.
 - **Dog traits 0.1.11 is in production**, cleared by the model-reviewer at the test registry's digest. It corrects the Sloughi blindness place, which every version up to
   0.1.9 missed. Read on four invented dogs (the corrected letters give a result, the old ones none) and on nineteen public dogs, where all 625 results equal 0.1.9.
 - **Four finished items leave the roadmap**, each checked against the files: the 31 either-letter panel positions (28 in drug_response's additions, 3 in
