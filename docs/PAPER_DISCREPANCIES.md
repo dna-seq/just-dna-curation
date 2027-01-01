@@ -8,10 +8,10 @@ the just-dna-seq paper (Anton, 2026-12-27; D47).
 
 | What | How many |
 |---|---|
-| Papers | 25 |
-| Entries | 38 |
+| Papers | 29 |
+| Entries | 42 |
 | Checked a second time against the paper | 24 |
-| Candidates, waiting for that second check or for the authors' explanation | 11 |
+| Candidates, waiting for that second check or for the authors' explanation | 15 |
 | Withdrawn, no mistake shown | 3 |
 | Change a result: checked, and candidates | 9, and 9 |
 | Sent | 0 |
@@ -21,13 +21,13 @@ the just-dna-seq paper (Anton, 2026-12-27; D47).
 
 | What is wrong in the paper | Checked | Candidate | Entries |
 |---|---|---|---|
-| Place or name of a variant or gene | 10 | 1 | 4, 5, 11, 14, 16, 18, 24, 34, 36, 37, 38 |
+| Place or name of a variant or gene | 10 | 4 | 4, 5, 11, 14, 16, 18, 24, 34, 36, 37, 38, 39, 41, 42 |
 | Counts of people or of findings do not add up | 6 | 0 | 8, 9, 10, 23, 27, 35 |
 | Effect, its interval and its probability do not fit together | 3 | 3 | 3, 15, 21, 22, 26, 33 |
-| A column or legend is labelled wrongly | 3 | 0 | 6, 7, 20 |
+| A column or legend is labelled wrongly | 3 | 1 | 6, 7, 20, 40 |
 | Which DNA letter or gene version raises the risk | 2 | 6 | 1, 2, 12, 13, 17, 28, 29, 30 |
 | Frequency far from the reference data | 0 | 1 | 31 |
-| **All** | **24** | **11** | |
+| **All** | **24** | **15** | |
 
 **Out of how many.** Of the 416 papers our notes say were read in full (96 of them with the supplement), 16 have a checked entry, about 4 in 100. One more paper with a checked entry (Jones 2017) has no note of ours.
 We read these papers to build modules and did not check every table for mistakes, so the true share may be higher. The 253 papers read as an abstract only are not counted.
@@ -75,6 +75,10 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 | 36 | [Anderson 2022](https://pubmed.ncbi.nlm.nih.gov/35709088/) | The cat survey exchanges the places of two ARSB variants | changes a result | checked |
 | 37 | [Anderson 2022](https://pubmed.ncbi.nlm.nih.gov/35709088/) | The cat survey places the folded-ear variant 31 letters off | changes a result | checked |
 | 38 | [Anderson 2022](https://pubmed.ncbi.nlm.nih.gov/35709088/) | The cat survey places an ETFDH variant 342 letters off | changes a result | checked |
+| 39 | [Jaffey 2020](https://pubmed.ncbi.nlm.nih.gov/33293645/) | The DNA change of a dog CYB5R3 variant cannot give its protein change | minor | candidate |
+| 40 | [Tsuboi 2017](https://pubmed.ncbi.nlm.nih.gov/28107443/) | The column of protein changes is written from new to old | minor | candidate |
+| 41 | [Mandigers 2021](https://pubmed.ncbi.nlm.nih.gov/33677640/) | The protein change of a dog SOD1 variant names the wrong residue | minor | candidate |
+| 42 | [Flatland 2011](https://pubmed.ncbi.nlm.nih.gov/21554370/) | The abstract names glutamine where the gene has glutamate | minor | candidate |
 | 12 | [Epilepsy consortium (ILAE) 2023](https://pubmed.ncbi.nlm.nih.gov/37653029/) | A supplement calls the opposite version the risk version at three places | would change a result | candidate |
 | 13 | [Piryaei 2015](https://pubmed.ncbi.nlm.nih.gov/26629484/) | The two versions of rs6725887 are swapped | would change a result | candidate |
 | 14 | [Donner 2023](https://pubmed.ncbi.nlm.nih.gov/36848397/) | A dog blindness test may be placed one letter off | would change a result | candidate |
@@ -540,6 +544,54 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Our results it touches:** rs7177107 in Coronary, carried from the older version of the module
 - **Class:** would change a result
 - **Second check:** the model-reviewer, 2026-12-27, confirms what is printed; the explanation is open
+- **State:** candidate
+
+### 39. The DNA change of a dog CYB5R3 variant cannot give its protein change
+
+- **Paper:** Jaffey 2020, Scientific reports, PMID 33293645, DOI 10.1038/s41598-020-78391-2
+- **Where:** The table of CYB5R3 variants, the line at 10:22,836,975
+- **Printed:** Genome change A>G, c.604A>C, p.Thr202Ala
+- **Probably should say:** c.604A>G
+- **How we know:** Codon 202 of NM_001048084.1 is ACC. A>G gives GCC, alanine. A>C gives CCC, proline. The genome change in the same line is A>G.
+- **Our results it touches:** the CYB5R3 line of the scout's dog table, which uses the genome change
+- **Class:** minor
+- **Second check:** none yet (found by the scout, 2027-01-01)
+- **State:** candidate
+
+### 40. The column of protein changes is written from new to old
+
+- **Paper:** Tsuboi 2017, PloS one, PMID 28107443, DOI 10.1371/journal.pone.0169002
+- **Where:** Table 2, the column "Protein level", all ten lines
+- **Printed:** c.1579G>A beside T527A, c.1516G>A beside I506V, c.2024T>C beside T675M
+- **Probably should say:** A527T, V506I and M675T
+- **How we know:** The text of the same paper says p.Ala527Thr for c.1579G>A. By the genetic code G>A at the first letter of that codon gives threonine from alanine, never the reverse.
+- **Our results it touches:** the PLA2G6 line of the scout's dog table, which follows the text
+- **Class:** minor
+- **Second check:** none yet (found by the scout, 2027-01-01)
+- **State:** candidate
+
+### 41. The protein change of a dog SOD1 variant names the wrong residue
+
+- **Paper:** Mandigers 2021, Human genetics, PMID 33677640, DOI 10.1007/s00439-021-02271-6
+- **Where:** Results, the annotation of the indel
+- **Printed:** c.12delinsCAC, p.Lys4Aspfs*6
+- **Probably should say:** p.(Lys4Asnfs*7)
+- **How we know:** Codon 4 of NM_001003035.1 is AAG. With its last letter replaced by CAC it reads AAC, asparagine. OMIA already prints the corrected form.
+- **Our results it touches:** none: CanFam3.1 does not hold this exon
+- **Class:** minor
+- **Second check:** none yet (found by the scout, 2027-01-01)
+- **State:** candidate
+
+### 42. The abstract names glutamine where the gene has glutamate
+
+- **Paper:** Flatland 2011, Veterinary clinical pathology, PMID 21554370, DOI 10.1111/j.1939-165X.2011.00320.x
+- **Where:** Abstract (the full text was not read)
+- **Printed:** "substitution of lysine for glutamine at the 1841 amino acid position"
+- **Probably should say:** lysine for glutamate
+- **How we know:** Codon 1841 of the dog gene reads for glutamate, and OMIA gives c.5521G>A, p.E1841. Glutamine cannot become lysine by G>A.
+- **Our results it touches:** the MYH9 line of the scout's dog table
+- **Class:** minor
+- **Second check:** none yet (found by the scout, 2027-01-01)
 - **State:** candidate
 
 ## Withdrawn: looked at, and no mistake shown

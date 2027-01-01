@@ -423,3 +423,10 @@ mood_mind_habits:
   change; then the genetic code alone): 12 were no mistake, 13 differ only in the distance to the new stop, 8 contradict themselves, 11 stay open for the paper (ADAMTS17, ASPRV1, three in COL5A1, DSP, FOXI3,
   GUCY2D, RS1, SLC6A5, SOD1). The first comparison named one residue only, so it called good deletions and duplications wrong. `scout/database-discrepancies.tsv` holds the 19 that are left and rs67622553; the
   dog table has 440 ready and 29 to settle. The 8 and rs67622553 wait for the model-reviewer's second read. Next: the 11 papers, then OMIA's 158 records not placed.
+- 2027-01-01, later: the papers behind the open dog records are read (ASPRV1, 38549226, is behind a paywall; five as abstracts). **Seven of the 11 open records were our own fault: a place found by
+  gene numbering alone can be up to 20,000 letters off**, since OMIA counts on another transcript. Every place of OMIA given on a newer genome is now carried over by the letters on both sides
+  (`lift.py`, `lift_all.py` in scout-tools/species; OMIA's whole list is beside them): 91 such rows, 27 rows of the table edited, three ready ones among the moved (VWF, DMD, SERPINE1). None of the wrong places was in
+  dog_traits. Not checked this way: EPS8L2 (Zoey genome), SACS and SERAC1 (no place in OMIA), AMN and LHX3 (not found on CanFam3.1). The dog table has 459 ready, 8 to settle, 2 not on CanFam3.1.
+  OMIA's own slips: 11 in `scout/database-discrepancies.tsv`; six turn a three-letter residue into a wrong single letter (Lys to L, Glu to G, Asp to N, Trp to T). Four small mistakes in the papers
+  are entries 39 to 42 of `docs/PAPER_DISCREPANCIES.md`, candidates. All wait for the model-reviewer's second read. Kit v0.8.50 is held for the batch of 2027-01-02, 10:05; the pin is v0.8.49.
+  Next: OMIA's 158 records not placed, with `lift.py`, which needs only OMIA's place.
