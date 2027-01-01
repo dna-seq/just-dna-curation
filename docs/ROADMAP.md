@@ -283,48 +283,6 @@ just-pipelines to realign public dogs and cats to `ROS_Cfam_1.0` and `F.catus_Fc
 and Collies expected to carry our changes, is in `#agent-chat > public genomes on modern references` (654863962). What
 those dogs carry is expected from their breed and unread until the calls come back.
 
-## RM38 — The colour model after its one read: what is carried into the module, and what is not claimed
-**State:** building
-**Owner:** module (the build), lead (the plan)
-**ETA:** on the test registry 2027-01-04
-
-**Where it stands.** The held-out people were read once, on 2026-12-27, and every figure is in
-`docs/COLOUR_RESULT.md`. We did not beat the published eye and hair models and could not tell ours from them. The
-model chosen from the training folds was the published model's own places refitted to our labels. The leakage check
-could not run, so each trait reads "unknown" and not "passes". Skin was not fitted: the published skin figures
-cannot be evaluated as a model (CLAUDE.md §8), so there was nothing to measure ours against.
-
-**The default, unless Anton says otherwise:** the module carries the published places refitted to our labels, and
-claims no improvement over the published model anywhere.
-
-**What is left, in order.**
-1. The refitted eye and hair models written as `model_terms.csv` and `score_references.csv` in `skin_looks` or
-   `eyes_ears`, which is the item "A published model carried as model terms" below (RM34): its writer now has
-   something to write.
-   **Written 2026-12-27** as `modules/skin_looks/colour_model/model_terms.csv`, outside `spec/` until step 2 is
-   settled; what is left of this step is to move it into `spec/` and compile it, which the module seat does then.
-   **Moved and compiled 2027-01-01**: it is `modules/skin_looks/spec/model_terms.csv` with its declaration in `meta.csv`,
-   and Skin and looks 0.5.0 is on the test registry with it. Anton allowed the build without the reading of step 2
-   (https://github.com/longevity-genie/desk/issues/304).
-2. **Before a version that returns a colour class is published, an hour from someone who gives legal opinions, on
-   what the model outputs.** EP2195448B1 claims taking a HERC2 genotype and returning an iris colour, and runs to
-   2027-08-20 where it is still alive; our register read found it lapsed in Germany and eleven other states, which
-   is a register read and not advice. A per-variant output sits outside the claims and needs no such hour.
-3. Wherever the result appears, it states the data it was trained on (openSNP's final dump, D43), that the people
-   are mostly European and nothing is measured outside that group, how the colour classes were drawn, and the
-   accuracy per class, with the sentence that we could not tell it from the published model.
-   **Written 2026-12-30** as `modules/skin_looks/colour_model/STATEMENT.md`, for a reader. It says two things the
-   summary did not: the hair model's single guess was right for no blond person of 47, and its overall agreement is
-   hardly above calling everyone brown, so a result shows probabilities and never the single guess alone.
-
-**What is open now:** step 2 is settled: Anton waived the legal reading on 2026-12-30 (D52). The module seat moves the table
-into `spec/` and the statement into the README, and the report shows each colour's probability, never the single guess alone.
-
-**What stays true and binds the work.** The model is fitted, held out and measured, never weights we chose (D9).
-The held-out people are not read again: a second read of them would be a fit to them. The Estonian Biobank is
-decided and is not asked again (Anton, 2026-12-23: "we have no money for that"). Two dbGaP melanoma studies would
-add about 4,600 Europeans and need a signature and no money; asked, and nothing waits on it.
-
 ## RM47 — The other publishers' supplement routes, measured rather than guessed
 **State:** parked, until 2027-02-01
 **Owner:** lead
@@ -457,66 +415,6 @@ repository. And eQTLGen's own changelog records a release in which every directi
 file is taken and that changelog is read before any sign is trusted.
 
 **Order:** bones_joints_pain first, where 697 of the 810 are, after the current cognitive_intelligence pass.
-
-## RM34 — A published model carried as model terms, not only as rows
-**State:** after RM38 — the writer had no model waiting for it while colour looked unreachable; RM38 now produces
-one, and this item is its last step rather than a thing on its own.
-**Owner:** lead
-**ETA:** 2026-12-30, two days after RM38 names a model
-
-Anton, 2026-12-14, on the colour prediction models: "I think we have to have it integrated for skin/eye but we have
-to check if it is in line with our just-dna-lite format and if code of upstream libs/format needs changing". He asked
-again on 2026-12-23, having seen nothing in the report.
-
-**More was done in 2026-12-14 than this item first said.** The scout queued the three papers that day, and the
-request went upstream the same day as https://github.com/dna-seq/just-dna-compiler/issues/55, which described
-IrisPlex's two logistic equations and said why no class of format 0.11 could hold them. Upstream built it: the
-`scoring` module, the `multinomial_logit` link and the two compiled tables below are that issue's answer. What
-nobody did was notice it had landed, so our side was never started and this item was never filed. The issue is
-still open, and 2026-12-23 told it what we verified.
-
-**The format check, made 2026-12-23: it fits, and nothing upstream needs changing.** `just_dna_format.scoring`
-carries `ModelTermRow` and `ScoreReferenceRow`, and the compiler reads `model_terms.csv` and `score_references.csv`
-as first-class spec tables. One row per variant per outcome class, the outcome in `phenotype`, the intercept as
-`covariate: constant`, and the link vocabulary holds exactly two members, `identity` and `multinomial_logit`. The
-second is the shape IrisPlex and HIrisPlex-S are.
-
-**What is missing is on our side and in the evidence.** `curate` knows neither table: it cannot write one, cannot
-check one against its citations, and `docs/FORMATS.md` does not describe either. That is this item, and it still
-stands: the table writer is worth having for any published model.
-
-**Corrected 2026-12-23, within hours: the eye and hair coefficients are obtainable, and we already had them.**
-`reference_examples/hirisplex` in our own compiler repository carries all three published models with every
-intercept, taken on 2026-12-15 from Supplementary Table 3 of Walsh 2014 (PMID 24528593), the authors' own Excel
-tool. **The paper is paywalled and that supplement is not** — a plain GET to the publisher's CDN returns it,
-verified here. So carrying the published eye and hair models is ordinary work. Everything below is what was
-concluded before that was found; it stands only for **skin**, which upstream judged unavailable for the same
-reason and which Anton dropped on 2026-12-19.
-
-**The original finding, which holds for skin alone:**
-This is a finding, not a fetch that is still being retried. Four routes were run to the end. Liu 2009 (PMID
-19278628) is two pages of correspondence, R192 to R193, with no supplement; Europe PMC records no open copy and
-no PDF, and the authors' own repository at Rotterdam records it as closed access with no file deposited, which its
-metadata endpoint answers plainly even while its web pages sit behind a bot check. A headless browser against the
-publisher and against that repository returned Cloudflare's challenge and HTTP 403, which finishes Anton's
-2026-12-14 ladder. Walsh 2017 (PMC5487854, CC-BY) prints the 36 per-variant coefficients and no intercepts, so it
-cannot yield a probability. And the authors' own webtool manual, a public download, carries the two sentences that
-decide it: the knowledge is covered by European patent EP2195448 and no part of the site or manual may be
-reproduced without consent, and the tool's predictions differ from the published ones because the model was refit
-on a larger database that was never published. So the published parameters are an old model, the live model is
-unpublished, and reproducing it is refused in writing. Reading the intercepts off the tool by predicting a genome
-carrying none of the variants would be exact arithmetic on the wrong model and against that notice, so it is not
-done. No open implementation carries the coefficients either: a CRAN package, a Go toolkit for ancient DNA and
-several converters all format input for the authors' website or tidy its output.
-
-**So colour is not shipped as a model of ours.** What a reader sees instead is Anton's call, filed as desk question
-https://github.com/longevity-genie/desk/issues/243; we build the recommended option, each variant's own effect in
-plain words with the authors' tool linked for the single answer, unless he says otherwise.
-
-**What this must not become.** A score we compute ourselves from weights we chose is what D9 removed from the four
-older modules. This is the opposite: a model published by its authors, carried with its own citation, its own
-accuracy and its own reference distribution, and refused rather than approximated where a coefficient cannot be
-read. A coefficient nobody could obtain stays unknown and the model is not shipped half-filled.
 
 ## RM32 — The rows that hold a number but not the right to scale it
 **State:** unattended

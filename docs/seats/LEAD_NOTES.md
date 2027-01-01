@@ -118,10 +118,9 @@ blocks of the night of 27 Dec; what they held and is still open is here.
 - **The ten lines** wait with the curator for Friday, 1 January, 09:00 CET (87a98403c).
 - **Lesson:** the first draft of `check claims` printed ten failures in Big Five; all ten were the check's own misreading.
   Open the rows a new check flags before telling anyone.
-- **State at 18:15 CET, 1 Jan.** *Dog traits:* 0.1.12 is in production with the Sloughi fix and the
-  fourteenth batch (read off the registry). *Skin and looks:* 0.5.2 on the test registry has the eye
-  model on four places (`docs/COLOUR_RESULT.md`, last section); its README was corrected after that build (e9492b34a) and must reach the registry; then
-  just-dna-lite's page (how many of seven get an eye colour), then the review. *Patch builds* of cholesterol, brain ageing and clots are the module seat's.
+- **State at 20:50 CET, 1 Jan.** *Dog traits:* 0.1.12 is in production with the Sloughi fix and the
+  fourteenth batch (read off the registry). *Skin and looks* 0.5.4, *Cholesterol* 3.0.18,
+  *Brain ageing* 0.1.6 and *Clots* 3.0.17 are in production (read off the registry, 20:50 CET), their pages linked on the board.
   *Waiting for Anton:* the licences, desk question 312.
 - **The mistakes document** (Anton, 31 Dec): `docs/MISTAKES_FOUND.pdf`, complete with all four teams' counts. Build it again with
   `scripts/mistakes_pdf.py` in the commit that changes the paper list, the database table or `scout/mistakes_reported.yaml`. The scout owns the first two.

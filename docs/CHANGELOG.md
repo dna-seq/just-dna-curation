@@ -1,5 +1,7 @@
 ## 2027-01-01
 
+- **Two finished items leave the roadmap**: our colour model, and a model carried as a table of terms. Skin and looks 0.5.4 carries `model_terms.csv` in production,
+  `curate check rows` checks it against `meta.csv`, and `docs/FORMATS.md` describes it.
 - **Skin and looks 0.5.4 is in production: the first version that gives the probability of each eye colour and each hair colour.** The model-reviewer cleared it on the
   seven-person page, and the lead lifted the test-only order on Anton's answer of 30 December (https://github.com/longevity-genie/desk/issues/304). On that page all seven
   people get an eye colour and six a hair colour. Versions 0.5.0 to 0.5.3 stayed on the test registry.
