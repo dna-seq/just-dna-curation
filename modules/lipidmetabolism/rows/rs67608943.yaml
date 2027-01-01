@@ -35,13 +35,12 @@ genotypes:
     A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: G/G
   state: protective
-  phenotype: 'Heart disease: 2 G (0.11× risk)'
+  phenotype: 'Heart disease: 2 G (not measured)'
   conclusion: At this spot near the PCSK9 gene you carry two copies of the G version. This is PCSK9 Y142X, a change that switches
-    off one copy of the gene and keeps LDL cholesterol low for life. In a study that followed 3,363 Black Americans for 15
+    off the copy of the gene it sits on, and you carry it on both copies. In a study that followed 3,363 Black Americans for 15
     years, people with one of the two such changes had LDL 28 % lower and far less coronary heart disease, which the study counted as heart attacks, deaths from it and operations on the heart's arteries taken together (hazard ratio 0.11, with
-    a wide range, 0.02 to 0.81). The change is found almost only in people of African ancestry. A routine blood
-    test shows your actual level, and that number, not this result, is what a doctor acts on. Two copies were not studied
-    apart.
+    a wide range, 0.02 to 0.81). Almost everyone in that group carried one copy, so the study gives no figure of its own for two copies. The change is found almost only in people of African ancestry. A routine blood
+    test shows your actual level, and that number, not this result, is what a doctor acts on.
 studies:
 - note: pmid-16554528
   quote: q4

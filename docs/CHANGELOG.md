@@ -1,5 +1,9 @@
 ## 2027-01-01
 
+- **Two PCSK9 rows of the cholesterol module no longer print a figure for two copies** (rs28362286, rs67608943). The study's hazard 0.11 is for
+  carriers, nearly all with one copy, and the text already said two copies were not studied apart: the headline for two copies now says
+  "not measured", and its text says the change sits on both copies. Found by `curate check claims`. Its one remaining warning there, that the
+  quote "names only A" at rs67608943, is the check reading the article "a" as a letter.
 - **The mistakes document counts 12 suspected database mistakes, not 45 open questions**, and 15 suspected ones in papers. The scout read the
   papers behind the OMIA dog records: 34 of 44 doubts were our own comparison's or are settled, and one new slip was found. `scripts/mistakes_pdf.py`
   takes the state "mistake shown", and refuses a database line that does not wait for a second reader.
