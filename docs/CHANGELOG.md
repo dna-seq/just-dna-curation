@@ -2,6 +2,9 @@
 
 - **`curate check claims` no longer reads the word "a" in "a 28 percent reduction" as the letter A.** Of 6,610 letter readings on main two change,
   both PCSK9 stop changes: one false warning, and one row that had passed on that word alone. Both say now that their quotes name no letter.
+- **Dog traits: the Sloughi's blindness change in PDE6B is spelled rightly now**, 3:91747685 T>TGGACTTCA where the row had T>TACTTCAGG from the million-dog study's table. The old spelling stood two
+  letters off, so a dog that carries the insertion would not have been recognised. Found by the scout; held here against the assembly: the new letters put a stop right after codon 816 and cut 40 residues, as a review prints
+  (new note pmid-30050836), and the old ones put it five codons on. The module needs a patch build.
 - **Two PCSK9 rows of the cholesterol module no longer print a figure for two copies** (rs28362286, rs67608943). The study's hazard 0.11 is for
   carriers, nearly all with one copy, and the text already said two copies were not studied apart: the headline for two copies now says
   "not measured", and its text says the change sits on both copies. Found by `curate check claims`. Its one remaining warning there, that the

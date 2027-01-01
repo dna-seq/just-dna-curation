@@ -5,9 +5,12 @@ verdict: added
 verdict_reason: >-
   An inherited blindness of the Sloughi, in which the eye's light-sensing cells die early, read for this module from
   pmid-11124530 (pmid-11124530#q1). Tier B: The paper shows the insertion travelling with the disease in one large
-  family and counts no dogs in its abstract, so the rung that holds without counts is tier B. The position,
-  chr3:91747685_91747686insACTTCAGG on CanFam3.1, comes from Donner 2023's Supplementary Table 1 (pmid-36848397#q5),
-  which states the build on the line; the paper that did the work prints its change in the gene's own numbering and
+  family and counts no dogs in its abstract, so the rung that holds without counts is tier B. The position
+  is 3:91747685 T>TGGACTTCA on CanFam3.1: on NM_001002934.1, reverse strand, those eight letters read TGAAGTCC and
+  stand right after codon 816, where they make a stop at once and cut 40 residues off the protein, as a review of
+  the breed's blindness prints it (pmid-30050836#q1). Donner 2023's Supplementary Table 1 (pmid-36848397#q5) prints
+  the same place with the letters ACTTCAGG, which would land inside codon 817 and put the stop five codons on; its
+  letters are two places off, and the row carried them until 2027-01-01 (found by the scout). The table states the build on the line; the paper that did the work prints its change in the gene's own numbering and
   never on a build, so the position and the evidence come from different papers and the row names both. The counts a
   reader meets come from Donner's screen of 1,054,293 dogs (pmid-36848397#q1), not from the study that found the
   change. No weight: this is one change a dog either carries twice or does not. Tier B is neutral here, so the report shows no warning colour: what the paper states is in the row's own words instead, and the colour follows once a study we can read counts the dogs.
@@ -27,7 +30,7 @@ flags:
   cites:
   - pmid-36848397#q5
 genotypes:
-- genotype: TACTTCAGG/TACTTCAGG
+- genotype: TGGACTTCA/TGGACTTCA
   state: neutral
   phenotype: 'Early blindness: two copies'
   conclusion: >-
@@ -36,7 +39,7 @@ genotypes:
     need is not built properly. The same work looked for this change in eleven other breeds with a similar blindness
     and found that it is not the answer there, so what it means for a dog that is not a Sloughi is much less
     certain. In a later screen of 1,054,293 dogs, 0 carried two copies.
-- genotype: T/TACTTCAGG
+- genotype: T/TGGACTTCA
   state: neutral
   phenotype: 'Early blindness: one copy'
   conclusion: >-
