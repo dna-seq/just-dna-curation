@@ -429,4 +429,10 @@ mood_mind_habits:
   dog_traits. Not checked this way: EPS8L2 (Zoey genome), SACS and SERAC1 (no place in OMIA), AMN and LHX3 (not found on CanFam3.1). The dog table has 459 ready, 8 to settle, 2 not on CanFam3.1.
   OMIA's own slips: 11 in `scout/database-discrepancies.tsv`; six turn a three-letter residue into a wrong single letter (Lys to L, Glu to G, Asp to N, Trp to T). Four small mistakes in the papers
   are entries 39 to 42 of `docs/PAPER_DISCREPANCIES.md`, candidates. All wait for the model-reviewer's second read. Kit pin is v0.8.51.
-  Next: OMIA's 158 records not placed, with `lift.py`, which needs only OMIA's place.
+  
+- 2027-01-01, evening: OMIA's dog list is done. `place_left.py` (scout-tools/species) placed the 249 records the table did not name: 85 were in it from their papers, 18 new ones are ready or to settle, four are not on CanFam3.1,
+  and about 120 are large changes, inversions or repeats that a file of small changes does not show. The dog table has 476 ready, 9 to settle, 6 not on CanFam3.1. **Found on the way: the Sloughi row of dog_traits
+  (PDE6B, 8 letters) was two letters off, taken from S1 Table of 36848397; told to the curator and the module seat (657870208).** Check that it was changed. 110 of the 113 published places agree with OMIA's own; the rest are the two
+  of PDE6B and chr35:22572768, which OMIA does not place. Entry 43 of the paper list. A place from one table is checked against the letters the first paper or a review prints.
+  Open for the scout: the papers behind CNP (35447247) and ASPRV1 (38549226), both blocked to automated readers or held as an abstract; CACNA1F and GJC2, whose protein changes do not fit OMIA's place.
+  Next: the literature sweep from 2027/01/01, and the cat list once the lead reopens it.
