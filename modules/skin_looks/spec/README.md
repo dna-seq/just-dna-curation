@@ -1,4 +1,4 @@
-# Skin and looks, version 0.5.0
+# Skin and looks, version 0.5.1
 
 A module about how skin, hair and eyes look, and about some common skin conditions. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **Most
@@ -132,6 +132,20 @@ way. That it works outside European descent. Anything about skin colour, for whi
 **What you need in your file.** The model reads all of its places together. Where a file lacks one of them, the format this module is built in gives no probability for that trait, and nothing is guessed in its place.
 
 **How it sits beside the rows.** The rows of this module each report one DNA spot from a large study, and they are not added up. The model is separate: it is the only part of the module that combines places into a probability.
+
+## How accurate is it
+
+This section is about the predicted eye and hair colour only; the rows of the module are not a prediction.
+The model was tested once, on people set aside beforehand: 497 for eyes and 272 for hair. Nearly all of them are of European descent, and outside that group nothing is measured.
+For eyes, the most likely colour matched what 67 % of these people said about themselves. It matched for 88 % of people with blue eyes and for 86 % of people with brown eyes. For eyes in between it matched for 36 %.
+For hair, the most likely colour matched for 69 % of people. That is little, because 65 % of the training people have brown hair, so calling everyone brown would do almost as well.
+It matched for 98 % of people with brown hair and for 45 % of people with black hair. It matched for 19 % of people with red hair and for none of the 47 blond people.
+These figures were measured with a missing DNA place filled in by the training people's average. A result here is given only when every place was read, so the figures describe it only roughly.
+
+## What changed in 0.5.1
+
+- **New section "How accurate is it"**, in sentences, so that a report can show it beside the predicted colours. It holds the figures of the table above and no new ones.
+- Nothing else changed: the model, every row and every figure are those of 0.5.0.
 
 ## What changed in 0.5.0
 

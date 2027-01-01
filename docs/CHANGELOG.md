@@ -1,5 +1,8 @@
 ## 2027-01-01
 
+- **Skin and looks 0.5.1 is on the test registry.** Its README gained the section "How accurate is it", in sentences, which just-dna-lite's report shows beside the
+  predicted colours. The model and the rows are those of 0.5.0. On the seven people of the cohort, three get an eye colour and six a hair colour: a file that lacks one
+  of a model's places gets no probability.
 - **`curate check claims` no longer reads the word "a" in "a 28 percent reduction" as the letter A.** Of 6,610 letter readings on main two change,
   both PCSK9 stop changes: one false warning, and one row that had passed on that word alone. Both say now that their quotes name no letter.
 - **Dog traits: the Sloughi's blindness change in PDE6B is spelled rightly now**, 3:91747685 T>TGGACTTCA where the row had T>TACTTCAGG from the million-dog study's table. The old spelling stood two
