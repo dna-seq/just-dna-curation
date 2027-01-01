@@ -11,7 +11,7 @@
 | Brain ageing | 0.1.6 | 54089b7f07c2 | 1392 |
 | Clots | 3.0.17 | 4525bdfb2b67 | 1366 |
 
-Five other Clots cells say no result. Neither two-copy PCSK9 case occurred. All colour probabilities match, the accuracy sentence appears and the missing hair prediction is explained. [Skin and Looks still needs the lead to lift the test-only instruction](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657926713). Verify both production digests after publication.
+Five other Clots cells say no result. Neither two-copy PCSK9 case occurred. All colour probabilities match, the accuracy sentence appears and the missing hair prediction is explained. [Skin and Looks still needs the lead to lift the test-only instruction](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657926713). Cholesterol matches the reviewed production digest. Verify Skin after publication.
 
 [Dog Traits 0.1.12](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657925474) matches the production digest 4c9854df0df73892603df3b2f63c824e325b953b50e57bc7ac22b7c98679129b. All 649 calls match, including the previous 625. New calls match the original files after filtering low depth. The ARHGEF10 sequence with and without the deletion matches across assemblies in reverse with ten flanking bases each side. The next base on one side differs. All displayed conclusions were present at five widths. No new carrier was represented. The two older coat reference checks remain unknown.
 
