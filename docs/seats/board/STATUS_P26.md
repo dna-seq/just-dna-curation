@@ -1,6 +1,7 @@
-🟢 **#26 Dog traits — version 0.1.11 is public**
-🚀 [The module in the catalog](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/dog_traits), version 0.1.11, read off the registry on 1 Jan. It is our first module for dogs.
-🔧 **Corrected in 0.1.11:** the inherited blindness of the Sloughi. Every version up to 0.1.9 looked for the wrong inserted letters and would not have recognised a dog that carries the change. We had copied them from a mistake in a published table. The curator checked all 37 rows of this kind, and it was the only wrong one.
-📊 **Coverage:** 113 places. Most are changes that can make a dog ill, and one of them makes some common medicines dangerous. A few decide the colour of the coat.
-📄 **Report:** [nineteen real public dogs on 0.1.11](https://longevity-genie.zulipchat.com/user_uploads/98843/lynPu7fDtH5u2sTwa_eDO71V/dogs-0.1.11-nineteen-public-dogs.html). The reviewer cleared it.
-➡️ **Next:** version 0.1.12 adds seven more places. Nothing waits on you.
+🟢 **#26 Dog traits — version 0.1.12 is public**
+🚀 [The module in the catalog](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/dog_traits), version 0.1.12, read off the registry on 1 Jan. It is our first module for dogs.
+📊 **Coverage:** 120 places, seven of them new. Most are changes that can make a dog ill, and one of them makes some common medicines dangerous. A few decide the colour of the coat.
+⚠️ **Thin evidence:** four of the seven new places rest on one or two dogs or a single litter. The text says so, and none of their results is marked a risk.
+📄 **Report:** [nineteen real public dogs on 0.1.12](https://longevity-genie.zulipchat.com/user_uploads/98843/E-Xwz0XA-DWpclpFwoZhh9M1/dog_traits_0.1.12_nineteen_dogs.html). The reviewer cleared it. None of these dogs carries one of the seven new changes, so we have not yet seen a carrier's result for them on a page.
+🔧 **Corrected on 1 Jan, in 0.1.11:** the inherited blindness of the Sloughi. Every version up to 0.1.9 looked for the wrong inserted letters and would not have recognised a dog that carries the change.
+➡️ **Next:** the next batch of places. Nothing waits on you.
