@@ -2371,7 +2371,7 @@ recorded checks: enrich again, then refresh `resolution.csv`, then close.
 - A publish that the auto-mode classifier refuses: https://github.com/winternewt/agent-seat-blueprints/issues/2200.
 - A dog build needs its README sections before the export, which refuses without them. Its alleles check takes about half an hour and ends unknown (exit 4) over two old coat places.
 
-**State, as of 1 Jan 22:40 CET** (rewritten before a reset; the seat runs on Fable 5.2 again, kit pin v0.8.52, v0.8.54 held for the batch of 2 Jan 10:05 CET)
+**State, as of 1 Jan 22:40 CET** (rewritten before a reset; the seat runs on Fable 5.2 again, kit pin v0.8.52, v0.8.55 held for the batch of 2 Jan 10:05 CET)
 
 In production since 1 Jan, each cleared by the model-reviewer and published from its clean copy under `cleared_specs/`:
 Dog traits 0.1.11 and 0.1.12 (120 places), Brain ageing 0.1.6, Clots 3.0.17, Cholesterol 3.0.18, Skin and looks 0.5.4 (the first version with the predicted eye and hair colour).
