@@ -355,5 +355,17 @@
     "content_signature": "sha256:1984a972a3f5c7a3519e3717bdd90e98ee6efcb31958f016c3cb252b420829e1",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2027-01-02T04:54:08+00:00"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/sleep_rhythm_quirks@1.0.22",
+    "namespace": "just-dna-seq",
+    "name": "sleep_rhythm_quirks",
+    "version": "1.0.22",
+    "owner": "just-dna-seq",
+    "artifact_digest": "sha256:994cffbfe3b06532baac50d0137700ee736939abc563d93059b502f65febcad4",
+    "content_signature": "sha256:1984a972a3f5c7a3519e3717bdd90e98ee6efcb31958f016c3cb252b420829e1",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2027-01-02T05:55:35+00:00"
   }
 ]

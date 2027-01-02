@@ -8,7 +8,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 |---|---|---|---|
 | 1 | coronary | | 2.4.19 in production, 351 spots (29 Dec), with three next steps marked |
 | 2 | big_five_personality_snps | | 3.2.20 in production (27 Dec) |
-| 3 | sleep_rhythm_quirks | | 1.0.21 in production (just-dna-seq, 30 Dec): headlines that say what each figure counts |
+| 3 | sleep_rhythm_quirks | | 1.0.22 in production (just-dna-seq, 2 Jan): the README says how common the conditions are and what the evidence letters mean, and the left-handedness texts are reworded; before it 1.0.21 (30 Dec) |
 | 4 | skin_looks | curator | 0.5.4 in production (just-dna-seq, 1 Jan) with the predicted eye and hair colour: seven of seven people get an eye colour, six a hair colour; before it 0.4.14 (29 Dec); no wrinkles section: the paper that could have reopened it reports perceived facial age (1bee3752) |
 | 5 | eyes_ears | curator | 0.3.14 in production, 643 spots (29 Dec), with two next steps marked |
 | 6 | gut_liver_teeth | curator | 0.3.17 in production (29 Dec), with two next steps marked and "per copy" in the headlines at 209 more spots |
