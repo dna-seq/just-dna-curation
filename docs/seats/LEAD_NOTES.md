@@ -118,17 +118,19 @@ blocks of the night of 27 Dec; what they held and is still open is here.
 - **The ten lines** wait with the curator for Friday, 1 January, 09:00 CET (87a98403c).
 - **Lesson:** the first draft of `check claims` printed ten failures in Big Five; all ten were the check's own misreading.
   Open the rows a new check flags before telling anyone.
-- **State at 03:25 CET, 2 Jan.** *Dog traits* 0.1.14 is in production (150 places), its page on 24 public dogs linked on
-  the board. 0.1.15 (163 places) is on the
-  test registry, waiting for its page and review. This clone's kit moved to v0.8.57 at 04:08 CET, before the daily batch.
-- **Public genomes, in `#just-dna-lite>validation`:** the 23 of Genom Austria and the 11 of the Personal Genome Project UK
-  went through the app. Anton sends each project the page that compares its people, and the project forwards it as it likes.
-  Both pages are made again with the quality limit of 15 that Anton approved (report-ui-builder: about 05:45 and 07:00 CET);
-  the emails wait for them. Both letter texts stand in the topic (658093335).
+- **State at 06:55 CET, 2 Jan.** *Dog traits* 0.1.15 is in production (163 places), its page linked on the board.
+- **Six human patch versions are on the test registry:** sleep 1.0.22, metabolism and kidneys 0.1.7, lactose 2.0.6, heart and vessels
+  0.1.7, cholesterol 3.0.19, statins 0.3.10. Each goes to production on the model-reviewer's pass. Statins are held for a
+  corrected page (the people's columns hidden on a phone; two rates both rounded to 27 in 100), asked of just-dna-lite. Then: their board posts.
+- **The curator** reads the gene each variant acts on for the rest of bones (terms in the roadmap) in turns with the eighteenth dog batch,
+  and gives the counts for bones before the other four modules. Bars for blood clots wait on the files of desk question 284.
+- **Asked of just-dna-lite:** an information button beside the evidence letters, from each README's table; "how common" figures read from
+  the module's README before their own copy of the scout's list.
+- **Public genomes, in `#just-dna-lite>validation`:** both letters are ready for Anton to send from Anton's own mail, with the two new
+  pages (658162994). All 34 new alignments and variant files are on disk in just-pipelines' run folders (seen 2 Jan).
 - **The Gmail connection of these sessions is not Anton's own mailbox.** Save no draft there for Anton; post the text in Zulip.
-  The one pair of drafts left in it is just-dna-lite/writer's.
-- **Asked and unanswered:** just-pipelines/lead, whether the new alignments of those 34 genomes are all kept, since the
-  letters offer them.
+- **Kit:** this clone runs v0.8.57; the next move is at the batch due 10:05 CET.
+- **The test suite runs as a batch array, one file a job** (script and logs in the runs folder `curation-lead-0102`): about five minutes.
 - **State at 20:50 CET, 1 Jan.** *Dog traits:* 0.1.12 is in production with the Sloughi fix and the
   fourteenth batch (read off the registry). *Skin and looks* 0.5.4, *Cholesterol* 3.0.18,
   *Brain ageing* 0.1.6 and *Clots* 3.0.17 are in production (read off the registry, 20:50 CET), their pages linked on the board.
