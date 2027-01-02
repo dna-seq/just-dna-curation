@@ -13,6 +13,9 @@
   and a Miniature Schnauzer), three behind bluish gums from blood that carries oxygen poorly (CYB5R3, in Pomeranians and other small dogs, in Pit Bull Terriers and in one dog of mixed breed), two on the X chromosome behind
   haemophilia B (F9, in a Hovawart family and a Newfoundland family), one behind platelets that do not clump (ITGA2B), one behind blood that does not clot in Miniature Wire-haired Dachshunds (FGA), one behind late bleeding after
   surgery in English Springer Spaniels (SERPINE1), and one in two Labrador Retriever littermates with an unusual anaemia and weak muscles (EHBP1L1). Five new sections. Eleven new notes.
+- **Dog traits 0.1.15 is in production** (2 Jan 06:04 CET): 163 places in 142 genes, with the curator's seventeenth batch and five new sections on the blood and how it clots. The model-reviewer cleared it on the
+  corrected page of 24 public dogs. The first page told 19 ordinary dogs at the FGA place that the module describes only other versions; just-dna-lite corrected its matching, and no row changed. The
+  production artifact has the digest of the rehearsed one.
 - **Dog traits 0.1.14 is in production** (2 Jan 02:57 CET): 150 places in 135 genes, with the curator's sixteenth batch and four new sections on muscles and skin. The model-reviewer cleared it on the page of 24 public dogs,
   none of which has a record at a new place. The production artifact has the digest of the rehearsed one.
 - **Dog traits 0.1.14 is on the test registry** with the curator's sixteenth batch: fifteen more places, 150 in 135 genes, four new sections, all about muscles or skin. The export added 45 variant
