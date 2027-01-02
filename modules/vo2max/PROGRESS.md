@@ -28,7 +28,7 @@ One plain sentence for each letter a reader meets beside a result. The letter sa
 | Letter | What it means |
 |---|---|
 | S | A strong effect that matters by itself and is well confirmed. No result in this module has this letter yet. |
-| A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. |
+| A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. No result in this module has this letter yet. |
 | B | Found in one very large study, at the strict standard such studies use, and not yet confirmed in a separate group of people. |
 | C | Not found at the strict standard that large studies use: a spot first linked to heart rate, a spot linked to how people respond to training, or a gene studied alone in small groups. |
 | D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. |

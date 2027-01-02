@@ -107,4 +107,4 @@ One plain sentence for each letter a reader meets beside a result. The letter sa
 | A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. |
 | B | Found in one very large study, at the strict standard such studies use, and not yet confirmed in a separate group of people. |
 | C | Reported, but below the strict standard that large studies use, so the link may be chance. |
-| D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. |
+| D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. No result in this module has this letter yet. |
