@@ -1,0 +1,51 @@
+gene: CYB5R3
+group: blue_gums_lead
+trait: blue_gums
+verdict: added
+verdict_reason: >-
+  A change in CYB5R3, threonine 202 to alanine, in one dog of mixed breed with bluish gums from methaemoglobinaemia.
+  Tier B: the one dog had two copies (pmid-33293645#q1) and the change was seen in that dog alone (pmid-33293645#q11);
+  no relative was tested, the change is reported for no healthy dog and no breed was surveyed (pmid-33293645#q3), so no
+  pair is marked a risk. The paper prints the place with the genome's letters A>G and, beside them, the cDNA change as
+  A>C (pmid-33293645#q12); only A>G turns threonine (ACC) into alanine (GCC), and the row follows the genome's letters:
+  codon 202 counted from the paper's start, forward strand; our copy of the coding sequence starts 20 letters late.
+tier:
+  value: B
+  cites:
+  - pmid-33293645#q1
+  - pmid-33293645#q11
+flags:
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Bluish gums (one dog): no copies'
+  conclusion: >-
+    Your dog carries two copies of the A version here in the gene CYB5R3, the ordinary pair, and none of the change
+    found in one dog of mixed breed with bluish gums. Bluish gums have other causes, some of them urgent. A dog with
+    these signs still needs a vet.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Bluish gums (one dog): one copy'
+  conclusion: >-
+    Your dog carries one copy of the G version in the gene CYB5R3. This change was found in one dog of mixed breed with
+    bluish gums, which had two copies. The study found no dog with one copy. Illnesses of this kind mostly take two
+    changed copies. A dog with one copy passes it to about half of its puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Bluish gums (one dog): two copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene CYB5R3. This change was found in one dog of mixed breed
+    with lasting bluish gums, from blood that carries oxygen poorly (methaemoglobinaemia). No relative and no second
+    dog has been studied, so this is little to go on. Other changes in the same gene bring this illness, which was
+    mostly mild in the dogs studied. Show your vet this result; a blood test for methaemoglobin is a first step.
+studies:
+- note: pmid-33293645
+  quote: q1
+  role: anchor
+  trait: blue_gums
+  population: >-
+    30 dogs with lasting bluish gums, of several breeds and of mixed breed; the enzyme was low in the 27 dogs measured
+  study_design: case series
+  statistical_test: >-
+    Measuring the enzyme in red cells and reading the gene
+  curator: claude-fable-5-2

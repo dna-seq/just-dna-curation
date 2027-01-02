@@ -1819,3 +1819,17 @@ Written 2026-12-30, about 17:15 CET, at frida's word for Anton: Fable is nearly 
 - The check folders in the scratchpad (`r15`, `r17`) may hold logs of older rounds; only the logs a run writes count.
 - **Next:** the seventeenth batch from the about 125 candidates left with a full text (COL5A1, DMD, PKLR, CYB5R3, IDUA among them); the session is large, so reset first (`watchdog.sh clear` has stopped on the input box several
   times; the person's step is `/clear`, then `/seats:seat curator`).
+
+## 2027-01-02: the seventeenth dog batch
+
+- **Thirteen rows, 163 in all**, blood and clotting: PKLR four times, CYB5R3 three times, F9 twice (X chromosome), ITGA2B, FGA, SERPINE1, EHBP1L1; eleven new notes; five new sections (`red_cell_anaemia`, `blue_gums`,
+  `haemophilia_b`, `weak_clots`, `anaemia_weak_muscles`). Scripts `dog/notes_d19.py`, `rows_d19.py`, `places_d19.py`, `d19/extra.py` (CYB5R3's frame, F9's promoter), `d19/pk.py` (PKLR's pieces, ITGA2B's leader), `readme/d19.txt`,
+  the corrections `dog/d19/fix1.py`. Reader reports `r18/A.md` to `D.md`, checker reports `r18/check1.md` to `check3.md` in the scratchpad; the briefs are `r18/brief.md` and `r18/check_brief.md`.
+- **The second reading found 56 faults in 13 rows**, most of them a word too strong. What to write differently from the start: "the study found no dog with one copy", never "no dog has been described"; a sign or an age goes to the
+  dog the paper gives it to, never to "both" or "the sick dogs"; "healthy" only where the paper says healthy (controls seen for other diseases are "without the illness"); what the authors doubt is named (the cause, or the way
+  it is passed on); a laboratory result says where it was got (in a dish, on the platelet's surface).
+- **A change a variant file cannot write in one piece gets no row**: F13A1's six letters replaced by four (pmid-42184124) waits with L2HGDH. Ask this of every change longer than one letter before reading its paper.
+- **`dogs_at.py` fails now and then with a KeyError on the chromosome name**; run the place again, it answers the second or third time.
+- **Never stop a check by its command line** (`pkill -f`): every seat here runs under the same account. I did it once on 2 January for my own run and said so in the dog topic. Stop by the process id.
+- **Left of the candidates:** DMD (five changes), COL5A1 (six), IDUA (three), the storage diseases (HEXB, GALC, MANBA, MAN2B1, PPT1), and the scout's two new records of 2 January (CACNA1F on the X chromosome, GJC2 in a repeat).
+

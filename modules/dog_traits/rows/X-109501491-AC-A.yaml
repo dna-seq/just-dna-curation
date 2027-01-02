@@ -1,0 +1,71 @@
+gene: F9
+group: haemophilia_b_lead
+trait: haemophilia_b
+verdict: added
+verdict_reason: >-
+  One letter missing just before the gene F9, in one family of Hovawarts whose males had haemophilia B. Tier F: a
+  protein that switches the gene on no longer bound the changed stretch (pmid-30846504#q8), and in liver cells in a
+  dish, with a helper protein added, the stretch drove about a third of the usual activity (pmid-30846504#q9), while
+  without the helper the two stretches did not differ (pmid-30846504#q13); the one sick male tested carried the
+  deletion, and his sister and a cousin did not (pmid-30846504#q1); his mother and grandmother had one copy
+  (pmid-30846504#q3); among 1,298 dogs, 720 unrelated Hovawarts among them, only the family carried it
+  (pmid-30846504#q4). Four more sick males of the family were not tested (pmid-30846504#q2) and were put to sleep after
+  repeated bleeding (pmid-30846504#q6). The authors assume that males recover at puberty (pmid-30846504#q11) and say it
+  remains to be seen (pmid-30846504#q12), so the text promises nothing. The gene is on the X chromosome: a male has one
+  copy, and a file may write it as a pair. The paper prints no place: the letter lies 73 letters before the start of
+  the coding sequence (pmid-30846504#q10), which on NM_001003323.2 is X:109501492, written X:109501491 AC>A.
+tier:
+  value: F
+  cites:
+  - pmid-30846504#q8
+  - pmid-30846504#q9
+  - pmid-30846504#q1
+  - pmid-30846504#q4
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-30846504#q4
+- token: 'position_from_codon'
+  cites:
+  - pmid-30846504#q10
+genotypes:
+- genotype: AC/AC
+  state: neutral
+  phenotype: 'Haemophilia B (Hovawart): only ordinary version'
+  conclusion: >-
+    Your dog has only the ordinary letters here, just before the gene F9, and none of the missing letter found in one
+    family of Hovawarts. Other changes in this gene cause the same illness. Bleeding that does not stop has other
+    causes, and it needs a vet at once.
+- genotype: A/AC
+  state: neutral
+  phenotype: 'Haemophilia B (Hovawart): both versions detected'
+  conclusion: >-
+    Your dog's file shows both the ordinary version and the version with one letter missing, just before the gene F9.
+    This gene is on the X chromosome, so only a female can carry one of each. In the one family studied, the mother and
+    the grandmother of the sick male carried one copy. About half of such a female's sons get the changed version, and
+    those sons have haemophilia B. About half of her daughters carry it as she does. If your dog is male, ask for the
+    test to be repeated.
+- genotype: A/A
+  state: risk
+  phenotype: 'Haemophilia B (Hovawart): only changed version'
+  conclusion: >-
+    Your dog carries only the version with one letter missing, just before the gene F9. The gene is on the X
+    chromosome, so a male has one copy, which a file may write once or twice. In one family of Hovawarts, the one sick
+    male tested had this result and made 2 % of the usual amount of clotting factor IX. Four more males of the family
+    bled again and again and were put to sleep; they could not be tested. In laboratory tests outside the dog, the
+    missing letter weakened the switch that turns the gene on. None of 720 unrelated Hovawarts carried it. The study's
+    text describes no female with two copies. Ask your vet to measure factor IX, and tell the vet before any operation,
+    injection into a muscle or tooth extraction, so that the vet can prepare for bleeding.
+studies:
+- note: pmid-30846504
+  quote: q1
+  role: anchor
+  trait: haemophilia_b
+  population: >-
+    Hovawarts: one family with five sick males, one of them tested, and 12 members of it tested in all; 720 unrelated
+    dogs of the breed and dogs of many other breeds
+  study_design: family study
+  statistical_test: >-
+    Reading the gene in two carrier females, counting the change in the others and testing the changed stretch in the
+    laboratory
+  curator: claude-fable-5-2

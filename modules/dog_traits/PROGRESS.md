@@ -35,6 +35,38 @@ The curator's order of work for this module, and why that order.
   The scout found it against OMIA and two reviews. Held here on the assembly: on NM_001002934.1 the new letters make a stop at codon 817 of 856, 40 residues lost, as pmid-30050836#q1 prints; the old ones made it at 821.
   The survey's counts for this change are no longer printed: its table spells the insertion two places off, so its counts cannot be given to the corrected change (the model-reviewer). Other rows that took a small insertion or deletion from that table: the scout compared them with OMIA and found no other wrong.
 
+- **Thirteen more rows, 2027-01-02, the seventeenth batch**, which makes 163 rows, in five new sections and one older one: illnesses of the blood and of clotting. Tier S: CYB5R3's isoleucine 194 change (Pomeranians and other small
+  dogs, two separate groups). Tier F: PKLR's Miniature Schnauzer change, F9's Hovawart change, ITGA2B (one litter of mixed breed), SERPINE1 (English Springer Spaniel). Tier A: PKLR's Beagle change, CYB5R3's arginine 219 change (Pit
+  Bull Terrier), F9's Newfoundland change, FGA (Miniature Wire-haired Dachshund). Tier B, where no pair is marked a risk: PKLR's Pug and Labrador Retriever changes, CYB5R3's threonine 202 change (one dog), EHBP1L1 (two Labrador
+  Retriever littermates). What to know about them:
+  - **All papers were read whole**, by four helpers that returned counts and quotes; every quote was then found character for character in the cached text by the note script and by `check quotes`. Three more helpers then held
+    every row and note against its paper, and the faults they found were corrected before the checks (`dog/d19/fix1.py`). The worst were mine in the writing: a sentence that made the authors of the EHBP1L1 paper doubt the cause,
+    where they doubt only the way it is passed on; two puppies put to sleep where the paper has three (F9, Newfoundland); two copies given to a brother whose count the paper does not state (ITGA2B); "no healthy dog was tested"
+    where healthy dogs gave blood and only their letters go unreported (CYB5R3); and "has been described", said of all dogs where only the one study is known.
+  - **The two F9 rows are on the X chromosome**, and their results are named as F8's and MTM1's are. The Hovawart change is one letter missing 73 letters before the gene's coding sequence; its row reads the genotypes `AC/AC`,
+    `A/AC` and `A/A`. The authors assume that males recover at puberty, as men with such a change do, and say it remains to be seen; four of five sick males were put to sleep, so the text promises nothing.
+  - **Sick dogs with one copy, or none.** CYB5R3's arginine 219 change: three sick Pit Bull Terriers had one copy and no second change was found; the one-copy text says so. SERPINE1: one of four sick English Springer Spaniels
+    did not carry the change; the text for no copies says so. CYB5R3's isoleucine 194 change: one sick dog had it once with a second change in the gene, glycine 76 to serine at 10:22832963, which was seen in that dog alone and
+    has no row.
+  - **Counts that disagree inside a paper.** PKLR's Beagle change: the results give 39 anaemic Beagles with two copies, the abstract 35 % of 68, which fits about 24. The row is tier A on the results' sentence, its owner text
+    gives no number, and the reason says why.
+  - **Rows that rest on one dog or one litter.** PKLR's Schnauzer change is tier F on one dog: her blood's message of the gene lacked a coding piece and the shortened enzyme did almost no work; she carried two blood parasites
+    when first seen, which the reason says. ITGA2B is tier F on one litter: the platelets of both dogs did not clump and showed none of the protein on their surface. The four tier B rows mark no pair a risk.
+  - **Places.** All thirteen were held against CanFam3.1 and the codon the paper prints (`dog/places_d19.py`, `dog/d19/extra.py`, `dog/d19/pk.py`): each reference letter agrees and each protein change comes out as printed.
+    Eight rows carry `position_from_codon` (the four PKLR rows, F9's Hovawart change, ITGA2B, SERPINE1, EHBP1L1): their papers print no place, or one on another assembly. Our copy of CYB5R3's coding sequence starts 20
+    letters late, so its codons are counted from the papers' start. F9's Newfoundland insertion is written leftmost, two letters before the paper's place.
+  - **Names that do not fit.** PKLR's Schnauzer change: OMIA lists c.975G>T; the paper prints only g.4978G>T and a stop TAA in the eighth coding piece, and exactly one G of that piece gives TAA in frame, c.973 at 7:42268906.
+    CYB5R3's threonine 202 change: the paper's table prints the genome's letters as A>G and the cDNA's as A>C; only A>G gives alanine, and the row follows the genome. ITGA2B: the paper counts the protein without its first 31
+    building blocks, so its codon 422 is codon 453 of the full protein. SERPINE1: the discussion calls the doubled letter an adenine where the printed protein change takes a G.
+  - **Public dogs (file ERZ483497).** None of the 219 public dogs carries any of the thirteen changes. At FGA's place two Labradors (LR1030, LR390) carry another change, four letters long (15:52240693 CAATT>C), which the row does
+    not read.
+  - **F13A1 waits, no row.** The Black and Tan Coonhound's change (pmid-42184124, read whole) replaces six letters by four, 35:6230201 CGGGCC>TTGA, in one dog. A variant file writes such a change as several smaller ones, as the
+    paper's own caller did, so a row keyed on the one-piece spelling would match no file. It waits with L2HGDH for a result that reads several places at once.
+  - **Slips in the papers**, none changing a result: PKLR's paper counts three Pugs in its abstract and four in its results, and gives the Pug's age once as 8 and once as 11 months; the Schnauzer paper gives the loss of enzyme
+    work as complete and as more than 95 %; the Pomeranian paper calls A to C a transition; the CYB5R3 cohort paper counts three sick dogs with one copy in its results and four in its discussion, and writes threonine 201 once;
+    the Newfoundland paper gives factor IX's length as 459 where its own subtraction fits 452; the FGA paper's table of Dachshunds does not add up to 393; the EHBP1L1 paper's conclusions call its stop change "missense".
+    Each stands in its note.
+
 - **Fifteen more rows, 2027-01-02, the sixteenth batch**, which makes 150 rows, in four new sections and four older ones: illnesses of muscle and of skin. Tier F: LAMA2 (one Italian Greyhound), SGCA (Miniature Dachshund), LARGE1 (one
   Labrador Retriever family), MTM1's Boykin Spaniel change, SLC27A4 (Great Dane), PLEC (one Eurasier litter). Tier A: MTM1's Rottweiler change, GAA (Lapphunds), ABHD5 (one Golden Retriever family), UNC93B1 (German Shorthaired
   Pointer). Tier B, where no pair is marked a risk: DNM2 (one Border Collie and his litter), SGCD (one Lagotto Romagnolo), DSG1 (one Rottweiler), LAMA3 (one litter of Australian Cattle Dog crosses), LAMB3 (one Australian Shepherd

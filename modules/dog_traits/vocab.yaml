@@ -93,6 +93,11 @@ traits:
   weak_male_puppies: null      # male puppies that grow weak in their first weeks and die young (X-linked myotubular myopathy)
   glycogen_storage: null       # a stored sugar that fills muscle and heart, with vomiting and weakness (Pompe disease)
   skin_lupus: null             # scaling skin, hair loss and sore joints from the dog's own defence (exfoliative cutaneous lupus erythematosus)
+  red_cell_anaemia: null       # anaemia because red blood cells break down too early (pyruvate kinase deficiency)
+  blue_gums: null              # bluish gums from blood that carries oxygen poorly (methaemoglobinaemia)
+  haemophilia_b: null          # bleeding because clotting factor IX is missing (haemophilia B)
+  weak_clots: null             # bleeding because clots do not form or dissolve too soon
+  anaemia_weak_muscles: null   # small, wrongly made red blood cells with weak, wasting muscles
 
 tiers:
   - name: F
@@ -270,8 +275,8 @@ groups:
     method: expert-curated
     category: "Heavy bleeding after surgery or injury, from platelets that do not work well"
     source: >-
-      the papers with PMID 26414452, 23061683, 21554368 and 28800150, with positions and counted dogs from Donner 2023
-      (PMID 36848397)
+      the papers with PMID 26414452, 23061683, 21554368, 28800150 and 26764135, with positions and counted dogs from
+      Donner 2023 (PMID 36848397)
   tiring_muscles_lead:
     method: expert-curated
     category: "Muscles that tire and grow weak from early life (congenital myasthenic syndrome)"
@@ -559,6 +564,31 @@ groups:
     category: "Scaling skin, hair loss and sore joints from the dog's own defence (exfoliative cutaneous lupus erythematosus)"
     source: >-
       the paper with PMID 32028618
+  red_cell_anaemia_lead:
+    method: expert-curated
+    category: "Lasting anaemia because red blood cells break down too early (pyruvate kinase deficiency)"
+    source: >-
+      the papers with PMID 22805166 and 41463922
+  blue_gums_lead:
+    method: expert-curated
+    category: "Bluish gums from blood that carries oxygen poorly (hereditary methaemoglobinaemia)"
+    source: >-
+      the papers with PMID 28963729, 29356095 and 33293645
+  haemophilia_b_lead:
+    method: expert-curated
+    category: "Bleeding that is hard to stop, because clotting factor IX is missing (haemophilia B)"
+    source: >-
+      the papers with PMID 30846504 and 34680886
+  weak_clots_lead:
+    method: expert-curated
+    category: "Bleeding because blood clots do not form, or dissolve too soon"
+    source: >-
+      the papers with PMID 34356081 and 40470612
+  anaemia_weak_muscles_lead:
+    method: expert-curated
+    category: "Small red blood cells with weak, wasting muscles from youth (dyserythropoietic anaemia with muscle illness)"
+    source: >-
+      the paper with PMID 36011338
 
 directions: [higher, lower, unknown]
 
@@ -592,7 +622,8 @@ weight_scales:
       weak_muscles_young_lead, weak_defence_lungs_lead,
       body_wide_infection_lead, several_eye_defects_lead, sight_loss_tremor_lead, high_calcium_lead, tense_muscles_lead,
       spinal_cord_wasting_lead, malformed_spine_lead, peeling_skin_lead, newborn_lungs_lead, gut_protein_loss_lead,
-      muscle_dystrophy_lead, weak_male_puppies_lead, glycogen_storage_lead, skin_lupus_lead]
+      muscle_dystrophy_lead, weak_male_puppies_lead, glycogen_storage_lead, skin_lupus_lead,
+      red_cell_anaemia_lead, blue_gums_lead, haemophilia_b_lead, weak_clots_lead, anaemia_weak_muscles_lead]
 
 significance:
   # Not the human bars: 5e-8 belongs to a scan of a million tests, and these papers test one change in a few
@@ -860,5 +891,20 @@ heritability_unknown:
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs
   skin_lupus_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  red_cell_anaemia_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  blue_gums_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  haemophilia_b_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  weak_clots_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  anaemia_weak_muscles_lead: >-
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs

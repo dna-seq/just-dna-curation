@@ -1,0 +1,59 @@
+gene: PKLR
+group: red_cell_anaemia_lead
+trait: red_cell_anaemia
+verdict: added
+verdict_reason: >-
+  An early stop in PKLR, at glutamine 267, in two Labrador Retriever littermates with severe anaemia from pyruvate
+  kinase deficiency. Tier B: both littermates had two copies (pmid-22805166#q14); five other anaemic Labradors had none
+  (pmid-22805166#q15), nor had one healthy Labrador, three Pugs and one dog of mixed breed (pmid-22805166#q16). One
+  litter with no parent tested and no dog with one copy seen, so no pair is marked a risk; the stop removes most of the
+  enzyme's working parts (pmid-22805166#q18), which is read from the change and was not tested (pmid-22805166#q21). The
+  authors think it may be a single family (pmid-22805166#q23). The paper prints no place: 7:42268632 C>T is codon 267
+  of NM_001256262.1 (pmid-22805166#q22), forward strand, CAA to TAA, as printed.
+tier:
+  value: B
+  cites:
+  - pmid-22805166#q14
+  - pmid-22805166#q15
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-22805166#q23
+- token: 'position_from_codon'
+  cites:
+  - pmid-22805166#q22
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Red cell anaemia (Labrador): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version here in the gene PKLR, the ordinary pair, and none of the change found
+    in two Labrador Retriever littermates. Other changes in this gene cause the same illness in other breeds. Pale gums
+    or tiring easily have other causes too. A dog with these signs still needs a vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Red cell anaemia (Labrador): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene PKLR. This change was found in two Labrador Retriever
+    littermates with severe anaemia, which had two copies. The study found no dog with one copy. Illnesses of this kind
+    mostly take two changed copies. A dog with one copy passes it to about half of its puppies.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Red cell anaemia (Labrador): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene PKLR. This change was found in two Labrador Retriever
+    littermates. Both had severe lasting anaemia, because their red blood cells broke down too early. One was put to
+    sleep at two years of age, and his liver was overloaded with iron. The change cuts the enzyme short. The study
+    found only this one litter, so this is little to go on. Show your vet this result; a blood count is a first step.
+    If your dog is grown and a blood count is normal, ask for the test to be repeated.
+studies:
+- note: pmid-22805166
+  quote: q14
+  role: anchor
+  trait: red_cell_anaemia
+  population: >-
+    Two anaemic Labrador Retriever littermates, five other anaemic Labradors and one healthy one
+  study_design: case report
+  statistical_test: >-
+    Reading the gene in the sick dogs and counting copies of the change in the others
+  curator: claude-fable-5-2

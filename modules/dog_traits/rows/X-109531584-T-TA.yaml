@@ -1,0 +1,66 @@
+gene: F9
+group: haemophilia_b_lead
+trait: haemophilia_b
+verdict: added
+verdict_reason: >-
+  One letter added in F9, which shifts the reading at asparagine 274 and ends the protein early, in one family of
+  Newfoundlands and their Standard Poodle crosses whose males had haemophilia B. Tier A: the first sick puppy carried
+  it (pmid-34680886#q11) and so did three more sick males, while their mothers, two Newfoundland sisters, had one copy
+  (pmid-34680886#q1); one male and three females of the family had only the ordinary letters (pmid-34680886#q3); none
+  of 75 Newfoundlands and 75 Poodles carried it (pmid-34680886#q4), and none of 582 sequenced dogs (pmid-34680886#q5).
+  Two more sick males, with a slow clotting test, were not tested for the change (pmid-34680886#q2). One family, which
+  the text says; the harm is predicted and the protein was not tested (pmid-34680886#q10). The gene is on the X
+  chromosome: a male has one copy, and a file may write it as a pair. The paper prints the place (pmid-34680886#q11),
+  between X:109,531,586 and 109,531,587; the added A follows two A's, so the leftmost spelling is X:109531584 T>TA,
+  codon 274 of NM_001003323.2, forward strand.
+tier:
+  value: A
+  cites:
+  - pmid-34680886#q1
+  - pmid-34680886#q3
+  - pmid-34680886#q4
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-34680886#q4
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Haemophilia B (Newfoundland): only ordinary version'
+  conclusion: >-
+    Your dog has only the ordinary letters here in the gene F9, and none of the added letter found in one family of
+    Newfoundlands. Other changes in this gene cause the same illness. Bleeding that does not stop has other causes, and
+    it needs a vet at once.
+- genotype: T/TA
+  state: neutral
+  phenotype: 'Haemophilia B (Newfoundland): both versions detected'
+  conclusion: >-
+    Your dog's file shows both the ordinary version and the version with one added letter in the gene F9. This gene is
+    on the X chromosome, so only a female can carry one of each. In the one family studied, two females carried one
+    copy, and the paper says that such a female does not bleed more than other dogs. About half of her sons get the
+    changed version, and those sons have haemophilia B. About half of her daughters carry it as she does. If your dog
+    is male, ask for the test to be repeated.
+- genotype: TA/TA
+  state: risk
+  phenotype: 'Haemophilia B (Newfoundland): only changed version'
+  conclusion: >-
+    Your dog carries only the version with one added letter in the gene F9. The gene is on the X chromosome, so a male
+    has one copy, which a file may write once or twice. In one family of Newfoundlands and their crosses with Standard
+    Poodles, all four sick males tested had this result. The sick males bled severely: into the chest, under the skin
+    and into joints, and from the gums when milk teeth fell out. The first was seen at three months; he and two others
+    were put to sleep, one of them after bleeding that followed a vaccination at eight weeks. None of 75 other
+    Newfoundlands carried the change. The study describes no female with two copies. If your dog is grown and has never
+    bled unusually, ask for the test to be repeated. Ask your vet to measure factor IX, and tell the vet before any
+    operation, so that the vet can prepare for bleeding.
+studies:
+- note: pmid-34680886
+  quote: q1
+  role: anchor
+  trait: haemophilia_b
+  population: >-
+    One family of Newfoundlands and their Standard Poodle crosses: four sick males, two carrier females and four
+    relatives without the change; 75 Newfoundlands and 75 Poodles
+  study_design: family study
+  statistical_test: >-
+    Reading the gene in the first sick puppy and counting the change in the others
+  curator: claude-fable-5-2

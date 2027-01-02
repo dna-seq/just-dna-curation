@@ -1,0 +1,73 @@
+gene: SERPINE1
+group: weak_clots_lead
+trait: weak_clots
+verdict: added
+verdict_reason: >-
+  One letter doubled in SERPINE1, the gene of a protein that protects clots (PAI-1), which shifts the reading at
+  alanine 35, in English Springer Spaniels and one Welsh Springer Spaniel that bled late or again after surgery or a
+  fall. Tier F: the protein was not found in the first dog's platelets and was found in her littermate's and in three
+  healthy dogs' (pmid-40470612#q9); she had two copies (pmid-40470612#q1), as had two more English Springer Spaniels
+  and the Welsh Springer Spaniel with unexplained bleeding, while a third English Springer Spaniel with such bleeding
+  had none (pmid-40470612#q2); the healthy littermate had one copy (pmid-40470612#q6), and of 196 English Springer
+  Spaniels with no known bleeding one had one copy (pmid-40470612#q3) and the rest none (pmid-40470612#q4). The change
+  does not explain all such bleeding in the breed, which the text for no copies says; the authors say the way it is
+  passed on is still to be shown (pmid-40470612#q11). The paper prints the place on another assembly (pmid-40470612#q1,
+  #q10): on CanFam3.1 it is 6:8726057 G>GC, codon 35 of NM_001197095.1, reverse strand, alanine to glycine and a stop
+  56 building blocks on, as printed.
+tier:
+  value: F
+  cites:
+  - pmid-40470612#q9
+  - pmid-40470612#q1
+  - pmid-40470612#q2
+  - pmid-40470612#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-40470612#q3
+- token: 'position_from_codon'
+  cites:
+  - pmid-40470612#q10
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Late bleeding (Springer Spaniel): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene SERPINE1, and none of the doubled letter found in English and Welsh
+    Springer Spaniels. In the study, one English Springer Spaniel that bled again and again after castration did not
+    carry it either, so such bleeding has other causes too. Bleeding that does not stop has other causes, and it needs
+    a vet at once.
+- genotype: G/GC
+  state: neutral
+  phenotype: 'Late bleeding (Springer Spaniel): one copy'
+  conclusion: >-
+    Your dog carries one copy of a doubled letter in the gene SERPINE1. In the study, the littermate of a sick English
+    Springer Spaniel had one copy; it did not bleed unusually after neutering, and the protein was found in its
+    platelets. One more dog with one copy was found among 196 English Springer Spaniels with no known bleeding. The
+    authors think the illness takes two copies and say this is still to be shown. A dog with one copy passes it to
+    about half of its puppies.
+- genotype: GC/GC
+  state: risk
+  phenotype: 'Late bleeding (Springer Spaniel): two copies'
+  conclusion: >-
+    Your dog carries two copies of a doubled letter in the gene SERPINE1. In English Springer Spaniels, this pair goes
+    with bleeding that starts or comes back days or weeks after an operation or an injury. In the first dog, tests
+    showed clots that dissolved too soon. Three English Springer Spaniels and one Welsh Springer Spaniel with such
+    bleeding had the pair, and none of about 200 English Springer Spaniels without known bleeding did. They bled into
+    the belly or under the skin, at seven to nine months or, in the Welsh Springer Spaniel, at four years, after
+    spaying, castration or a fall. The dogs were given transfusions and a medicine that protects clots, and some bled
+    again before the bleeding stopped. In the first dog's platelets the protein this gene makes was missing. Tell your
+    vet before any operation, so that the vet can prepare for late bleeding.
+studies:
+- note: pmid-40470612
+  quote: q1
+  role: anchor
+  trait: weak_clots
+  population: >-
+    English Springer Spaniels: four with unexplained bleeding, one healthy littermate and 199 with no known bleeding;
+    one Welsh Springer Spaniel with such bleeding
+  study_design: case series
+  statistical_test: >-
+    Reading the whole genome of the first sick dog, counting copies of the change in the others and looking for the
+    protein in platelets
+  curator: claude-fable-5-2

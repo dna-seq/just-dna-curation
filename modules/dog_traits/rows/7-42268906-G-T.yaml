@@ -1,0 +1,65 @@
+gene: PKLR
+group: red_cell_anaemia_lead
+trait: red_cell_anaemia
+verdict: added
+verdict_reason: >-
+  A change in PKLR in one Miniature Schnauzer with lasting severe anaemia; it makes a stop in the gene's eighth coding
+  piece and goes with the loss of that piece from the gene's message. Tier F: in the dog's blood the message lacked the
+  piece and one more letter (pmid-41463922#q7), which together shift the reading and end the protein at building block
+  326 (pmid-41463922#q9), and that shortened protein, made in bacteria, did almost no work (pmid-41463922#q8); the dog
+  had two copies (pmid-41463922#q1) and one healthy Schnauzer (pmid-41463922#q3) did not carry the change
+  (pmid-41463922#q2). One dog, which the text says, with no family tested, and the healthy dog is called a Schnauzer
+  without its kind; she carried two blood parasites when first seen (pmid-41463922#q10). Whether the change itself
+  removes the piece was not tested. The paper prints no chromosome place (pmid-41463922#q1): 7:42268906 G>T is the one
+  G of that coding piece of NM_001256262.1 that makes the stop TAA in the reading frame, at codon 325, forward strand.
+tier:
+  value: F
+  cites:
+  - pmid-41463922#q7
+  - pmid-41463922#q8
+  - pmid-41463922#q1
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-41463922#q3
+- token: 'position_from_codon'
+  cites:
+  - pmid-41463922#q1
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Red cell anaemia (Schnauzer): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version here in the gene PKLR, the ordinary pair, and none of the change found
+    in one Miniature Schnauzer. Other changes in this gene cause the same illness in other breeds. Pale gums or tiring
+    easily have other causes too. A dog with these signs still needs a vet.
+- genotype: G/T
+  state: neutral
+  phenotype: 'Red cell anaemia (Schnauzer): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene PKLR. This change was found in one Miniature Schnauzer with
+    severe anaemia, which had two copies. The study found no dog with one copy. Illnesses of this kind mostly take two
+    changed copies. A dog with one copy passes it to about half of its puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Red cell anaemia (Schnauzer): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene PKLR. This change was found in one Miniature Schnauzer. At
+    five months of age a routine check found a very low red cell count. She was given blood transfusions, and the
+    anaemia stayed for the two years she was followed. She was then put to sleep for an infection of the womb, and her
+    organs were found overloaded with iron. In her blood the gene's message lacked a piece, and the shortened enzyme
+    made from such a message did almost no work in the laboratory. One dog is little to go on, and no relative was
+    tested. Show your vet this result; a blood count is a first step. If your dog is grown and a blood count is normal,
+    ask for the test to be repeated.
+studies:
+- note: pmid-41463922
+  quote: q1
+  role: anchor
+  trait: red_cell_anaemia
+  population: >-
+    One Miniature Schnauzer with lasting severe anaemia and one healthy Schnauzer
+  study_design: case report
+  statistical_test: >-
+    Reading the gene and its message in the sick dog's blood and measuring the work of the shortened enzyme made in
+    bacteria
+  curator: claude-fable-5-2

@@ -1,0 +1,62 @@
+gene: ITGA2B
+group: platelet_bleeding_lead
+trait: platelet_bleeding
+verdict: added
+verdict_reason: >-
+  An early stop in ITGA2B, the gene of the platelet protein GPIIb, in two littermates of mixed breed with pinpoint
+  bleeding, lifelong in the female (Glanzmann thrombasthenia). Tier F: both dogs' platelets did not clump with anything
+  tried (pmid-26764135#q8) and showed none of the protein on their surface (pmid-26764135#q9); both carried the change
+  (pmid-26764135#q1, #q3), with no second version of any letter in the female's DNA (pmid-26764135#q2), which is two
+  copies in her, though the paper does not write the word; how many copies the brother had is not said. One litter,
+  which the text says; the parents were not tested, and one healthy dog served for comparison. The full message of the
+  gene was missing from the female's platelets, put down to its breakdown without that being shown (pmid-26764135#q10).
+  The paper prints no place and counts the protein without its first 31 building blocks (pmid-26764135#q1): 9:19057141
+  C>T is codon 453 of NM_001003163.2, forward strand, CGA to TGA, which is the paper's codon 422.
+tier:
+  value: F
+  cites:
+  - pmid-26764135#q9
+  - pmid-26764135#q8
+  - pmid-26764135#q1
+  - pmid-26764135#q3
+flags:
+- token: 'position_from_codon'
+  cites:
+  - pmid-26764135#q1
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Platelet bleeding (one litter): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version here in the gene ITGA2B, the ordinary pair, and none of the change
+    found in two littermates of mixed breed. Other changes in this gene cause the same illness in other breeds.
+    Bleeding that does not stop has other causes, and it needs a vet at once.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Platelet bleeding (one litter): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene ITGA2B. This change was found in two littermates of mixed
+    breed whose platelets did not clump; the female had two copies, and her brother carried the same change. The study
+    found no dog with one copy. Illnesses of this kind mostly take two changed copies. A dog with one copy passes it to
+    about half of its puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Platelet bleeding (one litter): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene ITGA2B. This change was found in two littermates of mixed
+    breed. The female had pinpoint bleeding in the skin all her life, which came and went, and bled heavily from the
+    gums when her teeth came through; her brother had pinpoint bleeding and bruises too. Their platelets did not clump,
+    and the protein this gene makes was not found on their surface. Both were alive when tested, the female at two
+    years. One litter is little to go on. Show your vet this result, and tell the vet before any operation or tooth
+    extraction, so that the vet can prepare for bleeding.
+studies:
+- note: pmid-26764135
+  quote: q1
+  role: anchor
+  trait: platelet_bleeding
+  population: >-
+    Two littermates of mixed breed with pinpoint bleeding and one healthy dog for comparison
+  study_design: case report
+  statistical_test: >-
+    Testing the dogs' platelets and reading the gene
+  curator: claude-fable-5-2

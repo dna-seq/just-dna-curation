@@ -1,0 +1,72 @@
+gene: CYB5R3
+group: blue_gums_lead
+trait: blue_gums
+verdict: added
+verdict_reason: >-
+  A change in CYB5R3, isoleucine 194 to leucine, behind bluish gums from blood that carries oxygen poorly
+  (methaemoglobinaemia) in Pomeranians and other small dogs. Tier S: in one family of Pomeranians the three sick dogs
+  tested had two copies (pmid-29356095#q1), and five Pomeranians without the illness and five healthy Beagles
+  (pmid-29356095#q3) none (pmid-29356095#q2); in a second, separate group 14 more sick dogs had two copies, five
+  Pomeranians, one Chihuahua, one Rat Terrier and seven small dogs of mixed breed (pmid-33293645#q14), six of the
+  mixed-breed dogs of that study taken to be close relatives (pmid-33293645#q15). For no healthy dog of the second
+  group is a result for the change reported, and no breed was surveyed (pmid-33293645#q3). The enzyme in the sick
+  Pomeranians' red cells did less than a third of the usual work (pmid-29356095#q7); the change itself was not tested,
+  and both programmes that paper asked called it harmless (pmid-29356095#q8, #q11). One more sick dog had one copy
+  together with one copy of another change in the gene (pmid-28963729#q1, pmid-33293645#q17), which the one-copy text
+  says. The place is printed (pmid-28963729#q1, pmid-33293645#q16): codon 194 counted from the start the later papers
+  use, ATC to CTC, forward strand; our copy of the coding sequence starts 20 letters late.
+tier:
+  value: S
+  cites:
+  - pmid-29356095#q1
+  - pmid-29356095#q2
+  - pmid-33293645#q14
+flags:
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Bluish gums (small dogs): no copies'
+  conclusion: >-
+    Your dog carries two copies of the A version here in the gene CYB5R3, the ordinary pair, and none of the change
+    found in Pomeranians and other small dogs with bluish gums. Bluish gums have other causes, some of them urgent. A
+    dog with these signs still needs a vet.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Bluish gums (small dogs): one copy'
+  conclusion: >-
+    Your dog carries one copy of the C version in the gene CYB5R3. The illness that goes with this change takes two
+    faulty copies of the gene, so a dog with one copy is expected to be a healthy carrier. One sick dog has been
+    described that had this change once together with a second change in the same gene. A dog with one copy passes it
+    to about half of its puppies. Two carriers can have sick puppies.
+- genotype: C/C
+  state: risk
+  phenotype: 'Bluish gums (small dogs): two copies'
+  conclusion: >-
+    Your dog carries two copies of the C version in the gene CYB5R3. In Pomeranians and other small dogs, this pair
+    goes with blood that carries oxygen poorly (methaemoglobinaemia): the gums and tongue look bluish and the blood
+    dark. Seventeen sick dogs in two studies had the pair: Pomeranians, a Chihuahua, a Rat Terrier and small dogs of
+    mixed breed. The signs were mostly mild, and some dogs fainted on exertion. Ten dogs without the illness had none
+    of the change; these studies report no larger group of healthy dogs. Show your vet this result; a blood test for
+    methaemoglobin is a first step.
+studies:
+- note: pmid-29356095
+  quote: q1
+  role: anchor
+  trait: blue_gums
+  population: >-
+    One family of Pomeranians, three sick dogs of it tested; five Pomeranians without the illness and five healthy
+    Beagles
+  study_design: family study
+  statistical_test: >-
+    Measuring the enzyme in red cells and reading the gene
+  curator: claude-fable-5-2
+- note: pmid-33293645
+  quote: q14
+  role: replication
+  trait: blue_gums
+  population: >-
+    30 dogs with lasting bluish gums, of several breeds and of mixed breed; the enzyme was low in the 27 dogs measured
+  study_design: case series
+  statistical_test: >-
+    Measuring the enzyme in red cells and reading the gene
+  curator: claude-fable-5-2

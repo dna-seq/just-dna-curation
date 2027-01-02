@@ -1,0 +1,62 @@
+gene: EHBP1L1
+group: anaemia_weak_muscles_lead
+trait: anaemia_weak_muscles
+verdict: added
+verdict_reason: >-
+  An early stop in EHBP1L1, at arginine 130, in two Labrador Retriever littermates with red blood cells made wrongly
+  from birth and weak, wasting muscles. Tier B: both brothers had two copies (pmid-36011338#q1); 14 Labradors, picked
+  from 389 because they carried the same stretch of chromosome once, or a like one (pmid-36011338#q2, #q3), were tested
+  and had none (pmid-36011338#q11), and none of more than 1,000 sequenced dogs carried it (pmid-36011338#q4). One
+  litter with no parent tested and no dog with one copy seen, so no pair is marked a risk; the authors say that two
+  copies in both brothers supports, and does not prove, that the illness takes two copies (pmid-36011338#q5); they see
+  strong support for the change being the cause (pmid-36011338#q12). The stop removes more than nine tenths of the
+  protein (pmid-36011338#q7), which was not tested (pmid-36011338#q8). The paper prints the place on another assembly
+  (pmid-36011338#q9, #q10): on CanFam3.1, 18:51626690 G>A is codon 130 of XM_005631476.3, reverse strand, arginine to a
+  stop, as printed.
+tier:
+  value: B
+  cites:
+  - pmid-36011338#q1
+  - pmid-36011338#q5
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-36011338#q2
+- token: 'position_from_codon'
+  cites:
+  - pmid-36011338#q9
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Anaemia, weak muscles (Labrador): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version here in the gene EHBP1L1, the ordinary pair, and none of the change
+    found in two Labrador Retriever littermates. Anaemia and weak muscles have other causes. A dog with these signs
+    still needs a vet.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Anaemia, weak muscles (Labrador): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene EHBP1L1. This change was found in two Labrador Retriever
+    littermates with an unusual anaemia and weak muscles; both had two copies. The study found no dog with one copy.
+    Illnesses of this kind mostly take two changed copies. A dog with one copy passes it to about half of its puppies.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Anaemia, weak muscles (Labrador): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene EHBP1L1. This change was found in two Labrador Retriever
+    brothers. Both were young when very small red blood cells were found by chance in their blood, and both had weak
+    hind legs and wasting muscles. The change cuts the protein short. The study found only this one litter. The authors
+    hold the change to be the cause, and say that the way it is passed on is not proven. Show your vet this result; a
+    blood count is a first step.
+studies:
+- note: pmid-36011338
+  quote: q1
+  role: anchor
+  trait: anaemia_weak_muscles
+  population: >-
+    Two sick Labrador Retriever brothers; 14 other Labradors tested for the change; more than 1,000 sequenced dogs
+  study_design: case report
+  statistical_test: >-
+    Reading the whole genome of one sick dog and counting copies of the change in the others
+  curator: claude-fable-5-2

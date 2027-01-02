@@ -1,0 +1,63 @@
+gene: FGA
+group: weak_clots_lead
+trait: weak_clots
+verdict: added
+verdict_reason: >-
+  One letter missing in FGA, which shifts the reading at isoleucine 555 and cuts the protein short, behind blood with
+  no measurable fibrinogen, which does not clot (afibrinogenaemia) in Miniature Wire-haired Dachshunds. Tier A: in the
+  one family with four sick dogs the deletion went with the illness without exception (pmid-34356081#q1), and the sick
+  puppies had two copies (pmid-34356081#q2); among 393 healthy Dachshunds of all nine kinds (pmid-34356081#q12) none
+  had two copies (pmid-34356081#q3) and three had one (pmid-34356081#q4); none of 72 dogs of 33 other breeds carried it
+  (pmid-34356081#q5). One family, which the text says. The harm is predicted (pmid-34356081#q10) and was not tested
+  (pmid-34356081#q11). The paper prints the place (pmid-34356081#q1), NC_006597.3:g.52240694delA, which from the letter
+  before is 15:52240693 CA>C: codon 555 of XM_532697.6, reverse strand. In the public file of 219 sequenced dogs
+  (ERZ483497, not part of the paper) two Labradors carry another change at this place, four letters long, which this
+  row does not read.
+tier:
+  value: A
+  cites:
+  - pmid-34356081#q1
+  - pmid-34356081#q2
+  - pmid-34356081#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-34356081#q5
+genotypes:
+- genotype: C/C
+  state: risk
+  phenotype: 'No fibrinogen (Dachshund): two copies'
+  conclusion: >-
+    Your dog carries two copies of a missing letter in the gene FGA. In Miniature Wire-haired Dachshunds, this pair
+    goes with blood that holds too little fibrinogen to measure, the protein that clots are made of, so it does not
+    clot (afibrinogenaemia). The sick dogs tested, all of one family, had the pair, and none of 393 healthy Dachshunds
+    did. Three littermates bled heavily at seven weeks, two days after a chip was set. One died within days; one was
+    alive at seven years with severe bleeding at times. A fourth dog died of bleeding into the belly after its spleen
+    tore. Ask your vet to measure fibrinogen, and tell the vet before any operation, injection or tooth extraction, so
+    that the vet can prepare for bleeding.
+- genotype: C/CA
+  state: neutral
+  phenotype: 'No fibrinogen (Dachshund): one copy'
+  conclusion: >-
+    Your dog carries one copy of a missing letter in the gene FGA. In the study, relatives with one copy showed no
+    unusual bleeding, three of 393 healthy Dachshunds had one copy, and no healthy dog had two, so one copy is a
+    carrier. A dog with one copy passes it to about half of its puppies, and two carriers can have sick puppies.
+- genotype: CA/CA
+  state: neutral
+  phenotype: 'No fibrinogen (Dachshund): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene FGA, and none of the missing letter found in Miniature Wire-haired
+    Dachshunds. Bleeding that does not stop has other causes, and it needs a vet at once.
+studies:
+- note: pmid-34356081
+  quote: q1
+  role: anchor
+  trait: weak_clots
+  population: >-
+    Miniature Wire-haired Dachshunds: one family with four sick dogs; 393 healthy Dachshunds of all kinds and 72 dogs
+    of 33 other breeds
+  study_design: family study
+  statistical_test: >-
+    Comparing two sick dogs with ten unrelated Dachshunds across the genome, reading three genes in the two sick dogs
+    and counting copies of the change in the family and in the others
+  curator: claude-fable-5-2

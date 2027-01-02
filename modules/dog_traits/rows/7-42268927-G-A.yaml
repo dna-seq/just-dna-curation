@@ -1,0 +1,60 @@
+gene: PKLR
+group: red_cell_anaemia_lead
+trait: red_cell_anaemia
+verdict: added
+verdict_reason: >-
+  A change in PKLR, glycine 332 to serine, behind pyruvate kinase deficiency in Beagles. Tier A: the first sick Beagle
+  and 38 other anaemic Beagles had two copies (pmid-22805166#q8); of 29 other Beagles two had one copy and the rest
+  none (pmid-22805166#q9). The abstract's figures, 35 % of the 68 dogs sick (pmid-22805166#q10), fit about 24 dogs with
+  two copies and not 39, and the paper does not explain the gap, so the owner's text gives no number of sick dogs. Most
+  of the samples were sent in because the illness was suspected (pmid-22805166#q11), so nothing here is a figure for
+  the breed. The harm is predicted (pmid-22805166#q13) and was not tested (pmid-22805166#q21). The paper prints no
+  place: 7:42268927 G>A is codon 332 of NM_001256262.1 (pmid-22805166#q22), forward strand, GGC to AGC, as printed.
+tier:
+  value: A
+  cites:
+  - pmid-22805166#q8
+  - pmid-22805166#q9
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-22805166#q8
+- token: 'position_from_codon'
+  cites:
+  - pmid-22805166#q22
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Red cell anaemia (Beagle): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version here in the gene PKLR, the ordinary pair, and none of the change found
+    in Beagles with this anaemia. Other changes in this gene cause the same illness in other breeds. Pale gums or
+    tiring easily have other causes too. A dog with these signs still needs a vet.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Red cell anaemia (Beagle): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene PKLR. In Beagles, two copies of it go with a lasting
+    anaemia. The illness takes two copies, so one copy is a carrier. A dog with one copy passes it to about half of its
+    puppies, and two carriers can have sick puppies.
+- genotype: A/A
+  state: risk
+  phenotype: 'Red cell anaemia (Beagle): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene PKLR. In Beagles, this pair goes with a lasting anaemia,
+    because the red blood cells break down too early (pyruvate kinase deficiency). The anaemic Beagles of the study had
+    the pair. They were found at two years of age on average, the youngest at seven months and the oldest at nine
+    years. The first dogs described with this illness, one each of three breeds, were pale with severe anaemia; their
+    signs were mostly mild, except tiring on exercise and occasional spells of severe weakness. The harm of the change
+    was not tested in the laboratory. Show your vet this result; a blood count is a first step.
+studies:
+- note: pmid-22805166
+  quote: q8
+  role: anchor
+  trait: red_cell_anaemia
+  population: >-
+    68 Beagles sent in for testing, 39 of them anaemic
+  study_design: case series
+  statistical_test: >-
+    Reading the gene in one sick dog and counting copies of the change in the others
+  curator: claude-fable-5-2
