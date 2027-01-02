@@ -62,7 +62,7 @@ Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on
 
 ## For the README: what the evidence letters mean (written 2027-01-02, for the module seat)
 
-One plain sentence for each letter a reader meets beside a result. The letter says how well a result is supported, never how large its effect is. It goes into the README as `## What the evidence letters mean`.
+One plain sentence for each letter a reader meets beside a result. The letter says how well a result is supported. Only S also says that the effect is large. It goes into the README as `## What the evidence letters mean`.
 
 | Letter | What it means |
 |---|---|
