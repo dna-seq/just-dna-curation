@@ -1,5 +1,8 @@
 ## 2027-01-02
 
+- **Dog traits 0.1.18 is in production** (2 Jan, 18:16 UTC, `just-dna-seq`), cleared by the model-reviewer on its page of the 24 public dogs and published from its clean copy, with the
+  digest of the test registry: 197 places in 153 genes. Ten dogs read the ordinary pair at one new place; no dog has a usable record at the other eleven, so the new texts were tried on
+  invented dogs only. Three older reference checks stay unknown, and external link destinations were not tested. The reviewer asked that "one copy is enough" be qualified in the next patch.
 - **Dog traits 0.1.18 is on the test registry** with the curator's twentieth batch: twelve more places, 197 places in 153 genes. Eight are in the collagen gene COL5A1, the
   module's first gene in which one copy is enough; two new sections have one place each (a severe tremor of Toy Poodle puppies, and an unsteady walk in one family of Belgian
   Malinois); sight loss and the malformed spine gain one place each. It waits for its page on the public dogs and the model-reviewer.
