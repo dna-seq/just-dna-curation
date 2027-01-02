@@ -1,5 +1,8 @@
 ## 2027-01-02
 
+- **Dog traits 0.1.16 is on the test registry** with the curator's eighteenth batch: fourteen more places, 177 in 148 genes, four new sections on illnesses in which a missing enzyme lets waste build up
+  in the cells, and two more places in the section on a slow failing of the brain. The export added 42 variant lines and 14 study lines, and changed one line of 0.1.15, the reworded one-copy text of the
+  Pit Bull Terrier change for bluish gums. It waits for its page on the public dogs and the review.
 - **Dog traits: fourteen more rows, the eighteenth batch, 177 in all.** Illnesses in which a missing enzyme lets waste build up in the cells. Five changes in IDUA behind cloudy eyes, loose joints and stunted growth (Plott Hound,
   Boston Terrier, American Pit Bull Terrier and two in dogs of mixed breed), two in HEXB behind Sandhoff disease (Toy Poodle, Shiba Inu), two in GALC behind Krabbe disease (West Highland White and Cairn Terriers, one family of mixed
   breed), two in MANBA and one in MAN2B1 behind mannosidosis (German Shepherd Dog, one stray, one Doberman Pinscher), and two in PPT1 behind a failing brain (one Cane Corso, one Miniature Dachshund). Four new sections. Twelve new

@@ -1,7 +1,7 @@
-# Dog traits, version 0.1.15
+# Dog traits, version 0.1.16
 
-A module about one dog, for the person who lives with it. It reads 163 places in the dog's DNA, in 142 genes, and says what
-each is known to do. Of them, 155 have been linked to illness in dogs. They concern the eyes and ears, the heart, the lungs, the brain, nerves and
+A module about one dog, for the person who lives with it. It reads 177 places in the dog's DNA, in 148 genes, and says what
+each is known to do. Of them, 169 have been linked to illness in dogs. They concern the eyes and ears, the heart, the lungs, the brain, nerves and
 muscles, the bones and joints, the bladder, the gut, the blood, the skin, the jaw, mouth and teeth, the paws, the defence against infections, and the way a dog handles
 some common medicines. One more
 goes with legs a little shorter than usual, and two with a blood test that can be misread in a healthy dog. Five decide the
@@ -168,7 +168,7 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
   from German Shepherds. The gene is on the X chromosome. A male has one X, so one copy is enough to make him ill. A female
   with one copy usually shows no signs, and about half of her sons are ill. All four dogs described with the change and no
   ordinary copy had the illness. A vet should know before any operation, tooth extraction or injection into a muscle.
-- **A slow failing of the brain that ends in death (ceroid lipofuscinosis):** five changes. Four are linked to the illness when a dog has
+- **A slow failing of the brain that ends in death (ceroid lipofuscinosis):** seven changes. Four are linked to the illness when a dog has
   two copies of the same change. The one in the gene CLN5 is known from Border Collies and Australian Cattle Dogs and begins at
   about one year of age. The one in the gene ATP13A2 begins at about six years; its evidence is three closely related
   Australian Cattle Dogs. The one in the gene MFSD8 is known from Chihuahuas and one Chinese Crested and begins at about one year.
@@ -176,6 +176,10 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
   months. All five dogs with two copies in the two studies were ill.
   The fifth, in the gene CLN6, was found in two sick Australian Shepherds, whose sight and balance failed before two years of age. No
   healthy dog of 637 of that breed had even one copy. Two dogs are little to go on, so the module marks no result for it as a risk.
+  Two more, in the gene PPT1, were each found in one dog with two copies. One was a Cane Corso whose sight failed from about eight
+  months of age and who was put to sleep at ten months. The other was a Miniature Dachshund that seemed blind by eight months and was
+  put to sleep at 14 months; none of 127 other Dachshunds carried his change. One dog is little to go on, so the module marks no
+  result for either as a risk.
   The studies we read describe no cure. A change in a dog's behaviour, balance or sight has many other
   causes, so it needs a vet.
 - **Deafness in both ears from early life:** three changes, linked to deafness when a dog has two copies of the same change. The one in
@@ -456,6 +460,36 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
   EHBP1L1, found in two Labrador Retriever brothers with two copies. Both were young when very small red blood cells were found by chance
   in their blood, and both had weak hind legs and wasting muscles. Only this one litter is known, and the authors say that the way the
   illness is passed on is not proven, so the module marks no result as a risk. A blood count is a first step at the vet.
+- **Cloudy eyes, loose joints and stunted growth in young dogs, from an enzyme that is missing (mucopolysaccharidosis I):** five
+  changes in the gene IDUA. The enzyme breaks down long sugars. Without it they build up in the dog's tissues. Four of the changes are
+  linked to the illness when a dog has two copies of the same change. The first is known from Plott Hounds. We hold only the summary
+  of the paper that found it, which gives no number of dogs. A later paper describes the illness of Plott Hounds as stunted growth
+  with severe, painful joint and bone disease, and changes in the heart, eyes and tongue. The second was found in two Boston Terriers,
+  which were unsteady and had deposits in the eyes; none of 120 other Boston Terriers carried it. The third was found in two American
+  Pit Bull Terriers with loose joints and cloudy eyes, one of which could no longer walk at about 23 months; none of 30 other dogs of
+  the breed or its mixes carried it. The fourth was found in two dogs of mixed breed from one group of seized dogs, both with cloudy
+  eyes and loose joints. The fifth was found in one dog of mixed breed, mostly Siberian Husky, with cloudy eyes, loose joints and back
+  pain. One dog is little to go on, so the module marks no result for it as a risk. A urine test for these sugars is a first step at
+  the vet.
+- **Tremor, unsteadiness and a failing brain in young dogs, from a fat that builds up in nerve cells (Sandhoff disease):** two changes
+  in the gene HEXB, each linked to the illness when a dog has two copies of it. The illness is fatal. One change is known from Toy
+  Poodles. We hold only the summary of its paper, which gives no number of dogs and does not describe their signs or ages. The other
+  was found in two related Shiba Inu. Their signs began at about 12 months of age and grew worse: both became unsteady, and between
+  them they showed trembling of the whole body, stiffness, poor sight and frequent falls. One was put to sleep at about 17 months and
+  the other died at about 20 months.
+- **Weak, unsteady hind legs that become paralysed in puppies, from an enzyme the nervous system lacks (Krabbe disease):** two changes
+  in the gene GALC, each linked to the illness when a dog has two copies of it. One is known from West Highland White Terriers and Cairn
+  Terriers. We hold only the summary of its paper, which gives no number of sick dogs and does not describe their signs or ages. The
+  other was found in one family of dogs of mixed breed, probably crossbred Border Collies. Four puppies whose illness was confirmed had
+  two copies. Their hind legs became weak and unsteady and then could hardly carry them, by four or five months of age, and all four
+  were put to sleep. Three more dogs of the family had two copies, and the study did not examine them.
+- **Unsteadiness, weakness and a failing brain in young dogs, from sugar chains that build up in the cells (mannosidosis):** three
+  changes in two genes. The first, in the gene MANBA, was found in one litter of German Shepherd Dogs. Three pups of the litter were
+  sick, and the two that were tested had two copies. All three were put to sleep at eight months. One litter is little to go on. The
+  second, also in MANBA, was found in one stray dog of mixed breed, which stumbled and was weak at about one year; none of 201 other
+  dogs tested carried it. The third, in the gene MAN2B1, was found in one Doberman Pinscher, which was unsteady from two months of age
+  and was put to sleep at 14 months; none of 180 other Doberman Pinschers had two copies. For the second and the third the module marks
+  no result as a risk, because each rests on one dog.
 - **Coat colour: brown, solid black, or red to yellow:** five changes that are read together. Brown needs two changes, from
   any of three places. One copy of the solid black change is enough. Two copies of the red change hide the other two in the coat,
   though not in the nose. A coat colour is neither good nor bad for the dog.
@@ -498,7 +532,7 @@ puppies, and the bladder stones of cystine.
 | Painful sores in the mouth, with gums that draw back and lost teeth (catalase deficiency) | not applicable | not applicable | One change goes with it in some dogs that carry it twice; how many such dogs stay well is not known |
 | Muscles that tire and grow weak from early life (congenital myasthenic syndrome) | not applicable | not applicable | One change goes with it in Jack Russell Terriers that carry it twice; a second change, in COLQ, goes with it in one family of Labrador Retrievers |
 | Bleeding that is hard to stop, because a clotting protein is missing (haemophilia A) | not applicable | not applicable | One change goes with it in German Shepherds; a male needs only one copy, and other changes cause the same illness |
-| A slow failing of the brain that ends in death (ceroid lipofuscinosis) | not applicable | not applicable | Four changes go with it in dogs that carry one of them twice: one from about one year of age in Border Collies and Australian Cattle Dogs, one from about six years in Australian Cattle Dogs, one from about one year in Chihuahuas, and one from eight to eleven months in Australian Shepherds and one German Shorthaired Pointer; one more change, in CLN6, was found in two Australian Shepherds, and no healthy dog of that breed carried it |
+| A slow failing of the brain that ends in death (ceroid lipofuscinosis) | not applicable | not applicable | Four changes go with it in dogs that carry one of them twice: one from about one year of age in Border Collies and Australian Cattle Dogs, one from about six years in Australian Cattle Dogs, one from about one year in Chihuahuas, and one from eight to eleven months in Australian Shepherds and one German Shorthaired Pointer; one more change, in CLN6, was found in two Australian Shepherds, and no healthy dog of that breed carried it; two more changes were each found in one dog, a Cane Corso and a Miniature Dachshund |
 | Deafness in both ears from early life | not applicable | not applicable | One change goes with it in Rottweilers and mixed dogs that carry it twice, and another, with poor balance, in Dobermans; one more change goes with it in Beaucerons that carry it twice; deafness has many other causes |
 | Short and often bent legs on a body of ordinary size (dwarfism) | not applicable | not applicable | One change goes with it in Norwegian Elkhounds and Karelian Bear Dogs that carry it twice |
 | Soft teeth that wear down and hurt | not applicable | not applicable | One change goes with it in Border Collies that carry it twice |
@@ -556,13 +590,17 @@ puppies, and the bladder stones of cystine.
 | Bleeding that is hard to stop, because clotting factor IX is missing (haemophilia B) | not applicable | not applicable | Two changes on the X chromosome go with it in males, one in a family of Hovawarts and one in a family of Newfoundlands and their crosses; females with one copy carry it |
 | Bleeding because blood clots do not form, or dissolve too soon | not applicable | not applicable | One change goes with blood that does not clot in Miniature Wire-haired Dachshunds that carry it twice, and another with late bleeding after surgery in English Springer Spaniels that carry it twice; one sick spaniel of five did not carry it |
 | Small red blood cells with weak, wasting muscles from youth (dyserythropoietic anaemia with muscle illness) | not applicable | not applicable | One change was found in two Labrador Retriever littermates |
+| Cloudy eyes, loose joints and stunted growth in young dogs, from an enzyme that is missing (mucopolysaccharidosis I) | not applicable | not applicable | Five changes in one gene: one known from Plott Hounds, one found in two Boston Terriers, one in two American Pit Bull Terriers, one in one group of dogs of mixed breed, and one in a single dog of mixed breed |
+| Tremor, unsteadiness and a failing brain in young dogs, from a fat that builds up in nerve cells (Sandhoff disease) | not applicable | not applicable | Two changes go with it in dogs that carry one of them twice: one in Toy Poodles, one in two related Shiba Inu |
+| Weak, unsteady hind legs that become paralysed in puppies, from an enzyme the nervous system lacks (Krabbe disease) | not applicable | not applicable | One change goes with it in West Highland White Terriers and Cairn Terriers that carry it twice, and another in one family of dogs of mixed breed |
+| Unsteadiness, weakness and a failing brain in young dogs, from sugar chains that build up in the cells (mannosidosis) | not applicable | not applicable | One change goes with it in one litter of German Shepherd Dogs; two more were each found in one dog, a stray of mixed breed and a Doberman Pinscher |
 | Coat colour: brown, solid black, or red to yellow | not applicable | not applicable | Each change sets the colour by itself or together with one of the others |
 
 ## What this module cannot tell you
 
 - **Nothing about how common a version is.** No reference collection for dogs supports a word such as "rare". Where a count is
   given, it is a count of the dogs in one named study or screen.
-- **Nothing about the genes left out.** This is an early version with 163 places. Many more inherited illnesses
+- **Nothing about the genes left out.** This is an early version with 177 places. Many more inherited illnesses
   are known and not yet in it, and so are the coat's pattern (ASIP) and the diluted blue or fawn coat (MLPH). Their absence
   says nothing about your dog.
 - **A place missing from a dog's file is not a result.** Many files list only the places where the dog differs from the reference
@@ -574,6 +612,17 @@ puppies, and the bladder stones of cystine.
   letters. We have not seen a dog's file with this change.
 - **The haemophilia result can be missed in a male.** He has one X chromosome, and some files write one letter there instead of
   two. The place may then be shown as not read, even in a dog that has the change.
+
+## What changed in 0.1.16
+
+- **Fourteen more places,** all of them about illnesses in which a missing enzyme lets waste build up in the cells. Four sections
+  are new: cloudy eyes, loose joints and stunted growth (mucopolysaccharidosis I), a fat that builds up in nerve cells (Sandhoff
+  disease), hind legs that become paralysed in puppies (Krabbe disease), and sugar chains that build up in the cells (mannosidosis).
+- The section on a slow failing of the brain gained two places.
+- Three of the new places rest on papers we could read only as their summaries, and their texts say so.
+- Five of the fourteen mark no result as a risk, because the evidence is one dog.
+- One text was reworded. For a dog with one copy of the Pit Bull Terrier change for bluish gums it now opens with what the study
+  found, and says that this result alone cannot tell whether the dog is a healthy carrier.
 
 ## What changed in 0.1.15
 
@@ -736,7 +785,8 @@ The first release: ten places in the DNA, in four sections.
   PMID 33606121 for IFT122; PMID 29643404 for NAPEPLD; PMID 32150563 for LAMP3; PMID 22384142 for PKP1; PMID 25659135 for HES7;
   PMID 27485430 for P3H2; PMID 32183361 for YARS2; PMID 28107443 for PLA2G6; PMID 24001348 for SLC7A9;
   PMID 34828429 for LAMA2; PMID 33407862 for SGCA; PMID 37628692 for SGCD; PMID 34654610 for LARGE1; PMID 23457621 for GAA; PMID 32028618 for UNC93B1; PMID 35244154 for DNM2; PMID 34791225 for ABHD5; PMID 26506231 for SLC27A4; PMID 32344723 for DSG1; PMID 34250689 for LAMA3; PMID 32906717 for LAMB3; PMID 27878870 for PLEC; PMID 25664165 and 32417001 for MTM1;
-  PMID 22805166 and 41463922 for PKLR; PMID 29356095 and 33293645 for CYB5R3; PMID 30846504 and 34680886 for F9; PMID 34356081 for FGA; PMID 40470612 for SERPINE1; PMID 36011338 for EHBP1L1; PMID 26764135 for ITGA2B. Positions and dog counts of the disease changes: Donner 2023 (PMID 36848397).
+  PMID 22805166 and 41463922 for PKLR; PMID 29356095 and 33293645 for CYB5R3; PMID 30846504 and 34680886 for F9; PMID 34356081 for FGA; PMID 40470612 for SERPINE1; PMID 36011338 for EHBP1L1; PMID 26764135 for ITGA2B;
+  PMID 28008682 and 20494602 for PPT1; PMID 22766310 and 28833537 for HEXB; PMID 37761886 for MAN2B1; PMID 43237432 and 1339393 and 32300136 for IDUA; PMID 31439511 and 30983534 for MANBA; PMID 8661004 and 37593836 for GALC. Positions and dog counts of the disease changes: Donner 2023 (PMID 36848397).
 - **Positions.** The rows stand on CanFam3.1, the assembly their papers use. For the published tables each position is recomputed on
   the newest assembly, ROS_Cfam_1.0, and its letters are checked there. The papers for the brown and red changes print no position,
   so those four were worked out from the protein change on CanFam3.1; the solid black one comes from a later paper (PMID 31658272).
