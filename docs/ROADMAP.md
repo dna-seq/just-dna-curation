@@ -384,7 +384,11 @@ have to be rewritten for the evidence that exists before a single row is curated
 ## RM36 — The gene a variant acts on, instead of the gene it sits next to
 **State:** unattended
 **Owner:** curator
-**ETA:** 2026-12-30 (curator)
+**ETA:** the sample of 30 places about 2027-01-03 (the lead's estimate); the rest after it
+
+**2027-01-02:** the count has grown to 1,405 results: bones_joints_pain 697, metabolism_kidneys 282, brain_ageing 220, heart_vessels 113,
+skin_looks 93. The curator asks Open Targets about 30 places of bones first, and reports how many get a clear gene and how
+often it is another one than we name; the other modules follow only if that is worth it.
 
 Anton, 2026-12-23, asked whether eQTLGen phase 1 could become a module or improve the ones we have. Three seats
 answered him; this is the one plan they converge on, so he gets a decision rather than three opinions.
@@ -417,20 +421,19 @@ file is taken and that changelog is read before any sign is trusted.
 **Order:** bones_joints_pain first, where 697 of the 810 are, after the current cognitive_intelligence pass.
 
 ## RM32 — The rows that hold a number but not the right to scale it
-**State:** unattended
+**State:** blocked: desk #284
 **Owner:** curator
-**ETA:** 2027-01-03 (curator: after RM44, RM43 and RM41)
+**ETA:** when the two papers' files arrive
 
 Anton, 2026-12-23, of odds printed as text where he expected a bar: "I think the lead was fucking lazy for those
 moduels". He is right for several of them. A bar needs a measured effect per copy; a row that does not state the
 model gives the report nothing to scale, so it falls back to words.
 
-**What is left, counted by the curator on 2027-01-02 from `index/conditions.csv`** (results with odds that do not say per copy):
-blood clots 214 of 218, gut, liver and teeth 209 of 434, sleep 64 of 191, metabolism and kidneys 55 of 95, skin and looks 24
-of 256, eyes and ears 13 of 201. Coronary is done: its last two, and the nine in lipidmetabolism, count carriers, which is
-their papers' own model. Blood clots wait for two papers: one closed (https://github.com/longevity-genie/desk/issues/284), and
-Table S1 of the other, tried through the fetch ladder on 2 January. For the other modules the methods of about 15 papers
-are read again for the model. A paper that does not say keeps its rows as they are: unknown is a finished answer here.
+**What is left, counted by the curator from the rows on 2027-01-02:** blood clots alone, 214 results of 218. 117 of them wait on the
+methods of two papers, both on https://github.com/longevity-genie/desk/issues/284: one is closed, and the other's files open only in
+an ordinary browser. 72 are carrier figures, which are not per copy by nature, 21 come from a catalogue record, 4 are others.
+Finished as an honest unknown, since the papers' methods name no model: kidney stones 55, restless legs 24, skin 23. The 12 in
+cholesterol, coronary and statin are carrier figures and right. Gut, and eyes and ears, have none left.
 
 The first measurement, of 2026-12-23, as history: measured across all 6,839 curated rows: 4,950 can carry a bar, 1,889 cannot. By module, worst first: thrombophilia
 1 %, coronary 36 %, gut_liver_teeth 48 %, skin_looks 63 %, sleep_rhythm_quirks 68 %, big_five 79 %.

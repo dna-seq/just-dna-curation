@@ -84,7 +84,7 @@ diabetes_mellitus_other_or_not_specified,Diabetes Mellitus: other or not specifi
 diabetic_eye_disease,Diabetic Eye Disease,Diseases of the Eye,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
 diabetic_neuropathy,Diabetic Neuropathy,Neurological conditions,MONDO_0006626,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
 dilated_heart_muscle,Dilated heart muscle,Diseases of the Circulatory System,MONDO_0005021,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
-diverticular_disease,Diverticular disease,Diseases of the Digestive System,EFO_0009959,gut_liver_teeth,gut_liver_teeth/diverticular_disease,133,0,133,OR,1.17,gut_liver_teeth/rs143378550,48,48,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+diverticular_disease,Diverticular disease,Diseases of the Digestive System,EFO_0009959,gut_liver_teeth,gut_liver_teeth/diverticular_disease,133,133,0,OR,1.17,gut_liver_teeth/rs143378550,48,48,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
 down_syndrome,Down Syndrome,Perinatal conditions,MONDO_0008608,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
 dupuytrens_disease,Dupuytren's disease,,EFO_0004229,bones_joints_pain,bones_joints_pain/dupuytren_disease,84,84,0,OR,2.59,bones_joints_pain/rs142243039,36,36,age_at_diagnosis_mean|age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI
 dysmenorrhoea,Dysmenorrhoea,Diseases of the Genitourinary system,,,,0,0,0,,,,11,11,age_at_first_record_median|period_prevalence,GB-ENG
@@ -106,18 +106,18 @@ fibromatosis,Fibromatosis,Musculoskeletal conditions,MONDO_0005031,,,0,0,0,,,,15
 fibromyalgia,Fibromyalgia,,MONDO_0005546,,,0,0,0,,,,32,32,age_at_first_record_median|cumulative_incidence|period_prevalence,FI
 folate_deficiency_anaemia,Folate Deficiency Anaemia,Haematological/Immunological conditions,MONDO_0001860,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
 frozen_shoulder,Frozen shoulder,,,,,0,0,0,,,,34,34,age_at_first_record_median|cumulative_incidence|period_prevalence,FI
-fuchs_corneal_dystrophy,Fuchs corneal dystrophy,,MONDO_0005321,eyes_ears,eyes_ears/fuchs_dystrophy,12,0,12,OR,7.15,eyes_ears/rs11659764,36,2,age_at_diagnosis_mean|age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI
+fuchs_corneal_dystrophy,Fuchs corneal dystrophy,,MONDO_0005321,eyes_ears,eyes_ears/fuchs_dystrophy,12,12,0,OR,7.15,eyes_ears/rs11659764,36,2,age_at_diagnosis_mean|age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI
 fungal_infection,Fungal Infection,Infectious Diseases,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
 gallstones,Gallstones,Diseases of the Digestive System,MONDO_0005346,gut_liver_teeth,gut_liver_teeth/gallstones,56,56,0,OR,2.01,gut_liver_teeth/rs11887534,56,56,age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI|GB-ENG
 gastritis,Gastritis,Diseases of the Digestive System,MONDO_0004966,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
 giant_cell_arteritis,Giant cell arteritis,Musculoskeletal conditions,MONDO_0008538,,,0,0,0,,,,42,42,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
-glaucoma,Glaucoma,Diseases of the Eye,MONDO_0005338,eyes_ears,eyes_ears/glaucoma,121,120,1,OR,5.47,eyes_ears/rs74315329,53,53,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
+glaucoma,Glaucoma,Diseases of the Eye,MONDO_0005338,eyes_ears,eyes_ears/glaucoma,121,121,0,OR,5.47,eyes_ears/rs74315329,53,53,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
 gout,Gout,Musculoskeletal conditions,MONDO_0005393,,,0,0,0,,,,52,52,age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI|GB-ENG
 graves_disease,Graves' disease,Diseases of the Endocrine System,MONDO_0005364,,,0,0,0,,,,54,39,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
-groin_hernia,Groin hernia,Diseases of the Digestive System,HP_0000023,gut_liver_teeth,gut_liver_teeth/inguinal_hernia,71,0,71,OR,0.8,gut_liver_teeth/rs145809264,59,44,age_at_first_record_median|cumulative_incidence|lifetime_risk|period_prevalence,FI|GB-ENG
+groin_hernia,Groin hernia,Diseases of the Digestive System,HP_0000023,gut_liver_teeth,gut_liver_teeth/inguinal_hernia,71,71,0,OR,0.8,gut_liver_teeth/rs145809264,59,44,age_at_first_record_median|cumulative_incidence|lifetime_risk|period_prevalence,FI|GB-ENG
 haemangioma,Haemangioma,Benign Neoplasm/CIN,MONDO_0006500,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
 haemorrhoids,Haemorrhoids,,MONDO_0004872,gut_liver_teeth,gut_liver_teeth/haemorrhoids,100,100,0,OR,0.87,gut_liver_teeth/rs145163454,6,6,age_at_first_record_median|ever_had|period_prevalence,FI
-hand_eczema,Hand eczema,,EFO_0022959,skin_looks,skin_looks/hand_eczema,1,0,1,OR,1.22,skin_looks/rs6011058,2,2,ever_had|prevalence,
+hand_eczema,Hand eczema,,EFO_0022959,skin_looks,skin_looks/hand_eczema,1,1,0,OR,1.22,skin_looks/rs6011058,2,2,ever_had|prevalence,
 hay_fever,Hay fever,Diseases of the Respiratory System,MONDO_0011786,,,0,0,0,,,,52,37,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
 hearing_loss,Hearing loss,Diseases of the Ear,MONDO_0005365,,,0,0,0,,,,58,15,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
 heart_attack,Heart attack,Diseases of the Circulatory System,MONDO_0005068,,,0,0,0,,,,45,15,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
@@ -157,7 +157,7 @@ insomnia,Insomnia,,EFO_0007876,sleep_rhythm_quirks,sleep_rhythm_quirks/insomnia,
 intellectual_disability,Intellectual Disability,Mental Health Disorders,MONDO_0001071,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
 intrauterine_hypoxia,Intrauterine Hypoxia,Perinatal conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
 iron_deficiency_anaemia,Iron deficiency anaemia,Haematological/Immunological conditions,MONDO_0001356,,,0,0,0,,,,57,57,age_at_first_record_median|cumulative_incidence|period_prevalence,FI|GB-ENG
-irritable_bowel_syndrome,Irritable bowel syndrome,Diseases of the Digestive System,MONDO_0005052,gut_liver_teeth,gut_liver_teeth/ibs,5,0,5,OR,1.05,gut_liver_teeth/rs1248825,59,59,age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI|GB-ENG
+irritable_bowel_syndrome,Irritable bowel syndrome,Diseases of the Digestive System,MONDO_0005052,gut_liver_teeth,gut_liver_teeth/ibs,5,5,0,OR,1.05,gut_liver_teeth/rs1248825,59,59,age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI|GB-ENG
 juvenile_arthritis,Juvenile Arthritis,Musculoskeletal conditions,,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
 keratitis,Keratitis,Diseases of the Eye,MONDO_0003085,,,0,0,0,,,,15,15,age_at_first_record_median|period_prevalence,GB-ENG
 keratoconus,Keratoconus,,MONDO_0015486,eyes_ears,eyes_ears/keratoconus,35,35,0,OR,2.14,eyes_ears/rs142493024,34,34,age_at_first_record_median|cumulative_incidence|period_prevalence|prevalence,FI
