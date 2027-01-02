@@ -2,6 +2,12 @@
 
 [Reviewer diary](MODEL_REVIEWER_DIARY.md)
 
+## 2 January 2027 · Dog Traits 0.1.16 awaits the cohort report
+
+The [Polygon candidate](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658262926) matched the published digest and the file hashes. All 531 genotype rows agreed with the export on state, conclusion, gene, phenotype and category. The export added 42 rows and removed none. Only the CYB5R3 conclusion changed among existing rows.
+
+When Lite supplies the report on 24 dogs, check the new sections, the one-copy wording where visible, the calls and controls at phone and desktop widths. Confirm the scope of the outstanding reference checks before clearance.
+
 ## 2 January 2027 · Six reports on the seven-person cohort
 
 The pages matched their Polygon digests. I checked the rendered Condition column against the module tables, opened the rows at phone and desktop widths and checked Ancestry separately. External destinations were not tested. No finding text disagreed among the single-site matches checked by identifier and genotype. The eleven unmatched cells in Sleep and Metabolism say no result. Two insertion checks in Metabolism and 22 panel checks in Statins remain unknown.
