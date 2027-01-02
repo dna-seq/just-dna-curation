@@ -419,13 +419,20 @@ file is taken and that changelog is read before any sign is trusted.
 ## RM32 — The rows that hold a number but not the right to scale it
 **State:** unattended
 **Owner:** curator
-**ETA:** 2027-01-02 (curator)
+**ETA:** 2027-01-03 (curator: after RM44, RM43 and RM41)
 
 Anton, 2026-12-23, of odds printed as text where he expected a bar: "I think the lead was fucking lazy for those
 moduels". He is right for several of them. A bar needs a measured effect per copy; a row that does not state the
 model gives the report nothing to scale, so it falls back to words.
 
-Measured across all 6,839 curated rows: 4,950 can carry a bar, 1,889 cannot. By module, worst first: thrombophilia
+**What is left, counted by the curator on 2027-01-02 from `index/conditions.csv`** (results with odds that do not say per copy):
+blood clots 214 of 218, gut, liver and teeth 209 of 434, sleep 64 of 191, metabolism and kidneys 55 of 95, skin and looks 24
+of 256, eyes and ears 13 of 201. Coronary is done: its last two, and the nine in lipidmetabolism, count carriers, which is
+their papers' own model. Blood clots wait for two papers: one closed (https://github.com/longevity-genie/desk/issues/284), and
+Table S1 of the other, tried through the fetch ladder on 2 January. For the other modules the methods of about 15 papers
+are read again for the model. A paper that does not say keeps its rows as they are: unknown is a finished answer here.
+
+The first measurement, of 2026-12-23, as history: measured across all 6,839 curated rows: 4,950 can carry a bar, 1,889 cannot. By module, worst first: thrombophilia
 1 %, coronary 36 %, gut_liver_teeth 48 %, skin_looks 63 %, sleep_rhythm_quirks 68 %, big_five 79 %.
 
 Three causes, and only the first is work we have not done:
@@ -446,8 +453,7 @@ Three causes, and only the first is work we have not done:
   result from a pair of gene versions, which has no per-copy size. What those need is a tier or a phenotype with
   an icon, which is the same complaint he made about a bare "1A" the same night.
 
-Order: thrombophilia and coronary first, both in production and both read on his and Livia's genomes; then
-gut_liver_teeth, skin_looks, sleep. Report the before and after count per module rather than a claim of done.
+Report the before and after count per module rather than a claim of done.
 
 ## RM12 — Coronary curation resumes from the scout queue
 **State:** unattended
@@ -467,7 +473,7 @@ New papers for every module in `modules/QUEUE.md`, queued in `scout/queue.md` un
 ## RM41 — statin_response 0.3.1: a diagnostic 0.13 raises that 0.12 never did
 **State:** unattended
 **Owner:** curator
-**ETA:** 2026-12-27 (curator, 2026-12-25)
+**ETA:** 2027-01-02 (curator: after RM44 and RM43, about two hours)
 
 **How it surfaced.** The 0.13 rebuild of statin_response, published to production as 0.3.0 on 2026-12-23, carries
 a note for the module's authors that no 0.12 build ever raised: `study_effect_units_disagree`, under the SLCO1B1
@@ -488,6 +494,7 @@ rows use legitimately, that goes to just-module-creator as a finding rather than
 ## RM43 — A reader is shown a tier letter and given nothing to read it with
 **State:** unattended
 **Owner:** curator
+**ETA:** 2027-01-02 (curator: after RM44, about an hour for the modules built first, then the rest)
 
 **What a reader actually meets.** The report's tier column is ours. Each row ships `flags: tier:B`, and 17 of our
 modules define those letters. A reader sees `B` in a results table beside their own genotype.
@@ -522,7 +529,7 @@ rather than remove it.
 ## RM44 — How common is it: a baseline per report section, so an odds ratio means something
 **State:** unattended
 **Owner:** curator, scout finding the figures
-**ETA:** 2027-01-05 (curator)
+**ETA:** 2027-01-02 (curator: first of the four, about two hours)
 
 **The scout's figures are ready** (2027-01-01) in `scout/leads/how-common-age-sex.tsv`, each with its source, for sections
 of five modules whose README has no such table: sleep_rhythm_quirks, heart_vessels, metabolism_kidneys, lipidmetabolism
