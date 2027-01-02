@@ -119,15 +119,15 @@ blocks of the night of 27 Dec; what they held and is still open is here.
 - **Lesson:** the first draft of `check claims` printed ten failures in Big Five; all ten were the check's own misreading.
   Open the rows a new check flags before telling anyone.
 - **State at 06:55 CET, 2 Jan.** *Dog traits* 0.1.15 is in production (163 places), its page linked on the board.
-- **Six human patch versions are on the test registry:** sleep 1.0.22, metabolism and kidneys 0.1.7, lactose 2.0.6, heart and vessels
-  0.1.7, cholesterol 3.0.19, statins 0.3.10. Each goes to production on the model-reviewer's pass. Statins are held for a
-  corrected page (the people's columns hidden on a phone; two rates both rounded to 27 in 100), asked of just-dna-lite. Then: their board posts.
+- **Six human patch versions:** metabolism and kidneys 0.1.7, lactose 2.0.6, heart and vessels 0.1.7 and cholesterol 3.0.19 are in
+  production, their board posts current. Sleep 1.0.22 and statins 0.3.10 are on the test registry, held for corrected pages asked of
+  just-dna-lite: a figure of another trait under Keeping time; 27.1 % and 26.6 % both shown as 27 in 100; columns hidden on a phone.
 - **The curator** reads the gene each variant acts on for the rest of bones (terms in the roadmap) in turns with the eighteenth dog batch,
   and gives the counts for bones before the other four modules. Bars for blood clots wait on the files of desk question 284.
 - **Asked of just-dna-lite:** an information button beside the evidence letters, from each README's table; "how common" figures read from
   the module's README before their own copy of the scout's list.
-- **Public genomes, in `#just-dna-lite>validation`:** both letters are ready for Anton to send from Anton's own mail, with the two new
-  pages (658162994). All 34 new alignments and variant files are on disk in just-pipelines' run folders (seen 2 Jan).
+- **Public genomes, in `#just-dna-lite>validation`:** both letters wait again. Their pages carry the wrong Keeping time figure; report-ui-builder
+  is asked to draw them again, and then Anton sends them from Anton's own mail. I had said too early that they can go (658162994). All 34 new alignments and variant files are on disk in just-pipelines' run folders (seen 2 Jan).
 - **The Gmail connection of these sessions is not Anton's own mailbox.** Save no draft there for Anton; post the text in Zulip.
 - **Kit:** this clone runs v0.8.57; the next move is at the batch due 10:05 CET.
 - **The test suite runs as a batch array, one file a job** (script and logs in the runs folder `curation-lead-0102`): about five minutes.

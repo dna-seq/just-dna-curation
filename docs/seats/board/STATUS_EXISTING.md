@@ -8,7 +8,7 @@
 ✅ **Replaced in production on 19 Dec**
 • lipidmetabolism went from 1.1.3 to 3.0.3 — 📄 [reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651967745)
 • coronary went from 1.1.3 to 2.4.1 — 📄 [reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651945745)
-• lactose_tolerance moved to just-dna-seq at 2.0.1 and now stands at 2.0.4 with the same rows; the registry recompiled it three times for newer tooling — 📄 [reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651945811). Its headlines give the share of the study's people who tested intolerant.
+• lactose_tolerance moved to just-dna-seq at 2.0.1 and now stands at 2.0.6 with the same results — 📄 [the family report for 2.0.6](https://longevity-genie.zulipchat.com/user_uploads/98843/8t-eyfKzD2ArFkTQ9yGxiy35/lactose_tolerance_2.0.6_seven_people.html), 2 Jan. Its headlines give the share of the study's people who tested intolerant.
 
 ✅ **Replaced in production on 16 Dec**
 • big_five_personality_snps moved to just-dna-seq at 3.2.6. The old copy is withdrawn once you run the command in message 650560870 with your key.
