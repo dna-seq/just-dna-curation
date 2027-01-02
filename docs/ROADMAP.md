@@ -528,12 +528,12 @@ rather than remove it.
 
 ## RM44 — How common is it: a baseline per report section, so an odds ratio means something
 **State:** unattended
-**Owner:** curator, scout finding the figures
-**ETA:** 2027-01-02 (curator: first of the four, about two hours)
+**Owner:** module
+**ETA:** 2027-01-03 (the lead's estimate)
 
-**The scout's figures are ready** (2027-01-01) in `scout/leads/how-common-age-sex.tsv`, each with its source, for sections
-of five modules whose README has no such table: sleep_rhythm_quirks, heart_vessels, metabolism_kidneys, lipidmetabolism
-and lactose_tolerance. Atrial fibrillation, type 2 diabetes and prostate cancer are there too. just-dna-lite reads its own copy.
+**The tables are written** (curator, 02387ed1d, 2027-01-02) for sleep_rhythm_quirks, heart_vessels, metabolism_kidneys,
+lipidmetabolism and lactose_tolerance, each in the module's `PROGRESS.md`. Left: the module seat copies them into the READMEs
+and builds a patch version of each, together with the sentences for the evidence letters (RM43).
 
 **Asked for by Anton on 2026-12-24**, reading the cohort report: an odds ratio beside nothing says little, because
 a reader cannot tell 1.3 times a rare thing from 1.3 times a common one. He asked for it per row where a paper
