@@ -214,3 +214,13 @@ def test_a_passage_that_names_the_title_is_a_quote(tmp_path: Path) -> None:
     longer = f"{note.title} {quote.text}"
     path.write_text(real.read_text().replace(f"> [{quote.qid}] {quote.text}", f"> [{quote.qid}] {longer}", 1))
     assert load_note(path).quotes[quote.qid].text == longer.strip()
+
+
+def test_a_quote_after_main_outcome_measures_glued_to_it_is_located() -> None:
+    """JAMA's abstracts head the outcomes "Main outcome measures", and Europe PMC runs it into the sentence after it
+    (pmid-11866648, 2027-01-02: the quote stood in the article letter for letter and was called not found)."""
+    forms = text_forms("at baseline (1976-1998).Main outcome measuresResidual lifetime risk for hypertension.ResultsThe risks")
+    assert located("Residual lifetime risk for hypertension.", forms)
+    assert not located("esidual lifetime risk", forms)             # starts inside a word
+    assert not located("residual lifetime risk for hypertension", text_forms("measuresresidual lifetime risk for hypertension"))
+    assert not located("Residual lifetime", text_forms("unmeasuresResidual lifetime"))  # only the whole heading counts

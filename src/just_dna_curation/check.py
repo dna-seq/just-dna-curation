@@ -2434,7 +2434,7 @@ def text_forms(text: str) -> tuple[str, str]:
 # A structured abstract's section heading as Europe PMC's abstractText runs it into the next sentence, no space.
 _HEADING = re.compile(
     r"(?:Background|Backgrounds|Introduction|Context|Importance|Objectives?|Aims?|Purpose|Rationale|Design|Setting|"
-    r"Settings|Participants|Subjects|Exposures?|Interventions?|Measurements?|Methods?|Materials and methods|"
+    r"Settings|Participants|Subjects|Exposures?|Interventions?|Measurements?|Measures|Methods?|Materials and methods|"
     r"Main outcomes? and measures?|Outcomes?|Results?|Findings|Discussion|Interpretation|Conclusions?|"
     r"Conclusions and relevance|Significance|Trial registration)$",
     re.IGNORECASE,

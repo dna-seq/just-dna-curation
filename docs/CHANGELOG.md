@@ -1,5 +1,7 @@
 ## 2027-01-02
 
+- **`curate check quotes` knows the heading "Main outcome measures".** Europe PMC glues a heading to the sentence after it, and the blood pressure quote of pmid-11866648 was called not found while it stood in the
+  article letter for letter.
 - **`curate check alleles` asks dbSNP when Ensembl's record lacks a panel's letter.** Two sites of statin_response, which define CYP2C9 `*23` and `*38`, failed as "printed on the reverse strand". They are not: Ensembl's
   record, asked again the same day, still lists one version where dbSNP lists two and three. Such a letter now passes only when dbSNP lists it and the line's reference base is the genome's; a dbSNP that does not answer
   leaves the failure standing. The messages say what was seen, "its complement is in the record", and no longer give the reverse strand as a fact.
