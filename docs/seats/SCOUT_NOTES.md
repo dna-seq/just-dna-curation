@@ -434,7 +434,7 @@ mood_mind_habits:
   and about 120 are large changes, inversions or repeats that a file of small changes does not show. The dog table has 476 ready, 9 to settle, 6 not on CanFam3.1. **Found on the way: the Sloughi row of dog_traits
   (PDE6B, 8 letters) was two letters off, taken from S1 Table of 36848397; told to the curator and the module seat (657870208).** Check that it was changed. 110 of the 113 published places agree with OMIA's own; the rest are the two
   of PDE6B and chr35:22572768, which OMIA does not place. Entry 43 of the paper list. A place from one table is checked against the letters the first paper or a review prints.
-  Open for the scout: the papers behind CNP (35447247) and ASPRV1 (38549226), both blocked to automated readers or held as an abstract; CACNA1F and GJC2, whose protein changes do not fit OMIA's place.
+  Open for the scout: the papers behind CNP (35447247) and ASPRV1 (38549226), both blocked to automated readers or held as an abstract.
   Next: the literature sweep from 2027/01/01, and the cat list once the lead reopens it.
   **An OMIA record's label and accession can name two genomes** (RETREG1, SPTB; the only two of 514): the accession is tried first, and the letter and the protein change decide. RETREG1 had been placed by the label and was wrong for two hours; corrected.
 - 2027-01-01, night: the model-reviewer confirmed 13 OMIA mistakes and two assembly mismatches, and entries 14 and 39 to 43 of the paper list (30 checked, 10 candidates). SPTB's accession is confirmed too. Still open: CNP, and
@@ -443,3 +443,4 @@ mood_mind_habits:
   counts as confirmed when it says "confirmed by". Write a journal's name the same way in every entry: the script counts papers by that line. Dog traits 0.1.11, with the Sloughi place corrected, is in production.
 - 2027-01-01, evening: the sweep was run again and queued nothing; the next starts from 2027/01/01, on 2 January or later. Kit pin is v0.8.52. v0.8.53 is held for the daily batch, due 2027-01-02 10:05 CET: the watchdog says when, then `move-to-tag.py --take`
   of the newest release, detached. The model-reviewer checked the totals of the mistakes PDF and they agree.
+- 2027-01-02: CACNA1F and GJC2 settled from their papers, both full text: 478 dog records ready, 7 to settle. CACNA1F moved to chrX:42308337 CA>C; its paper contradicts itself (entry 44, a candidate, waits for the model-reviewer). Kit v0.8.55 is now the newest release held for 10:05 CET.
