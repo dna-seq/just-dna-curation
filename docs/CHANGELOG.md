@@ -1,5 +1,7 @@
 ## 2027-01-02
 
+- **Heart and vessels: 35 rows now name the gene the spot most likely acts on**, by the same rule as bones (Open Targets, data version 26.09, all 113 rows that say "in or beside" asked). In 30 it is the gene the row already names, in 5
+  another gene that the curator read first. The other 78 keep their text. No evidence letter and no `gene` field moved.
 - **Brain ageing: 75 rows now name the gene the spot most likely acts on**, by the same rule as bones (Open Targets, data version 26.09, all 220 rows that say "in or beside" asked). In 71 it is the gene the row already names, in 4
   another gene that the curator read first. The other 145 keep their text, among them the stroke spot labelled HDAC9, where the prediction says TWIST1 and experiments point to both. No evidence letter and no `gene` field moved.
 - **Metabolism and kidneys: 122 rows now name the gene the spot most likely acts on**, by the same rule as bones (Open Targets, data version 26.09, all 282 rows that say "in or beside" asked). In 113 it is the gene the row

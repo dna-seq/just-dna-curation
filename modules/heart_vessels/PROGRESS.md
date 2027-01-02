@@ -71,3 +71,26 @@ One plain sentence for each letter a reader meets beside a result. The letter sa
 | B | Found in one very large study, at that study's own strict standard, and not yet confirmed in a separate group of people. |
 | C | Reported, but below the strict standard that large studies use, so the link may be chance. No result in this module has this letter yet. |
 | D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. No result in this module has this letter yet. |
+
+## The gene a spot most likely acts on (2027-01-02)
+
+Most spots here sit beside a gene and not inside one, and the row's gene is the label its paper prints. For every row whose text says "in or beside", Open Targets was asked which gene the spot most likely acts on (its public service, data version 26.09). A row counts as clear when every finding of the row's own trait at that place puts the same gene first, and every such score is at least 0.5.
+
+| Answer | Rows | What happened to the text |
+|---|---|---|
+| Clear, and the gene the row names | 30 | all gained the sentence |
+| Clear, and another gene | 10 | read one by one: 5 gained the sentence with the predicted gene, 5 keep their text |
+| One gene first, but a score under 0.5 | 24 | text kept |
+| The findings name different genes | 6 | text kept |
+| No finding of the row's own trait | 33 | text kept |
+| The place is not held there | 10 | text kept |
+
+So 35 of 113 rows, 105 results, now say after their first sentence: "The gene it most likely acts on is X. This is a prediction from the region and was not tested in an experiment." Each of those rows' `verdict_reason` names the data version, the number of findings and the scores. No evidence letter moved, and no `gene` field moved.
+
+The five that name another gene: MYL9, CD164, RARB and POU3F3, where our label is no protein-coding gene, and PRKAB1 for a blood-pressure spot labelled CIT (twelve findings). The named gene agrees in 30 of 40 clear answers, a little less often than in bones, because more labels in this module are no protein-coding gene.
+
+**Agreement is not proof.** The score counts the distance from the spot to the gene among its inputs, so it leans towards the nearest gene, which most of our labels are too.
+
+### For the README (for the module seat)
+
+> Some results name "the gene it most likely acts on". That is a prediction by Open Targets, a public database, from everything known about the region. No experiment tested it, and it can be wrong.

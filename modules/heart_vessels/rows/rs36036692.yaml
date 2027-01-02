@@ -5,12 +5,14 @@ trait: pulse_pressure
 verdict: added
 verdict_reason: >-
   A newly reported lead of Keaton 2024 for the gap between the two numbers of a blood pressure reading, Table 3
-  (pmid-38689001#q115): the table prints G as the effect allele at frequency 0.374, an effect of 0.1 millimetres
-  of mercury per copy with standard error 0.018, P 1.89 × 10−8, in a single-stage meta-analysis of 1,028,980
-  people of European ancestry (pmid-38689001#q1). Blood pressure was measured in each study and adjusted for age,
-  sex and body mass index (pmid-38689001#q2). Tier B: this study has no separate replication stage, so each lead
-  is a single-study finding (pmid-38689001#q2). No weight. Gene: ANGPT1, the gene the paper names the locus after,
-  a label and not a claim about cause.
+  (pmid-38689001#q115): the table prints G as the effect allele at frequency 0.374, an effect of 0.1 millimetres of
+  mercury per copy with standard error 0.018, P 1.89 × 10−8, in a single-stage meta-analysis of 1,028,980 people of
+  European ancestry (pmid-38689001#q1). Blood pressure was measured in each study and adjusted for age, sex and body
+  mass index (pmid-38689001#q2). Tier B: this study has no separate replication stage, so each lead is a single-study
+  finding (pmid-38689001#q2). No weight. Gene: ANGPT1, the gene the paper names the locus after, a label and not a claim
+  about cause. Gene the spot most likely acts on: ANGPT1, put first by Open Targets (data version 26.09) for the one
+  finding of this trait at this place, score 0.83; the same gene as the row names. It is a prediction that counts the
+  distance to the gene among its inputs, so agreement with the nearest gene proves nothing, and no experiment tested it.
 tier:
   value: B
   cites:
@@ -33,45 +35,48 @@ genotypes:
   state: risk
   phenotype: 'Pressure gap: 2 G (+0.100 mmHg/copy)'
   conclusion: >-
-    At this spot in or beside the ANGPT1 gene you carry two copies of G. Blood pressure is written as two numbers,
-    and this row is about the gap between the two numbers. In a study of up to 1,028,980 people of European
-    ancestry, each copy of G went with a gap 0.100 millimetres of mercury wider on average. G is on about 37 % of
-    chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do,
-    and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference here
-    is a fraction of a millimetre of mercury per copy, far smaller than the change between one reading and the next
-    in the same person. Everyone studied was of European ancestry, so the figure may read differently elsewhere. The
-    authors did compare their newly found spots, taken together, in about 145,000 Japanese people and 83,890 people
-    of African ancestry: about 70 % and 66 % of them pointed the same way there, where chance alone would give about
-    half. The paper's text does not say how this one spot did.
+    At this spot in or beside the ANGPT1 gene you carry two copies of G. The gene it most likely acts on is ANGPT1. This
+    is a prediction from the region and was not tested in an experiment. Blood pressure is written as two numbers, and
+    this row is about the gap between the two numbers. In a study of up to 1,028,980 people of European ancestry, each
+    copy of G went with a gap 0.100 millimetres of mercury wider on average. G is on about 37 % of chromosomes in the
+    study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do, and weight, salt,
+    alcohol, exercise and medicines move a reading far more than any one spot. The difference here is a fraction of a
+    millimetre of mercury per copy, far smaller than the change between one reading and the next in the same person.
+    Everyone studied was of European ancestry, so the figure may read differently elsewhere. The authors did compare
+    their newly found spots, taken together, in about 145,000 Japanese people and 83,890 people of African ancestry:
+    about 70 % and 66 % of them pointed the same way there, where chance alone would give about half. The paper's text
+    does not say how this one spot did.
 - genotype: C/G
   state: risk
   phenotype: 'Pressure gap: 1 G (+0.100 mmHg/copy)'
   conclusion: >-
-    At this spot in or beside the ANGPT1 gene you carry one copy of G and one of C. Blood pressure is written as two
+    At this spot in or beside the ANGPT1 gene you carry one copy of G and one of C. The gene it most likely acts on is
+    ANGPT1. This is a prediction from the region and was not tested in an experiment. Blood pressure is written as two
     numbers, and this row is about the gap between the two numbers. In a study of up to 1,028,980 people of European
     ancestry, each copy of G went with a gap 0.100 millimetres of mercury wider on average. G is on about 37 % of
-    chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do,
-    and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference here
-    is a fraction of a millimetre of mercury per copy, far smaller than the change between one reading and the next
-    in the same person. Everyone studied was of European ancestry, so the figure may read differently elsewhere. The
-    authors did compare their newly found spots, taken together, in about 145,000 Japanese people and 83,890 people
-    of African ancestry: about 70 % and 66 % of them pointed the same way there, where chance alone would give about
-    half. The paper's text does not say how this one spot did.
+    chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do, and
+    weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference here is a
+    fraction of a millimetre of mercury per copy, far smaller than the change between one reading and the next in the
+    same person. Everyone studied was of European ancestry, so the figure may read differently elsewhere. The authors
+    did compare their newly found spots, taken together, in about 145,000 Japanese people and 83,890 people of African
+    ancestry: about 70 % and 66 % of them pointed the same way there, where chance alone would give about half. The
+    paper's text does not say how this one spot did.
 - genotype: C/C
   state: neutral
   phenotype: 'Pressure gap: 0 G copies'
   conclusion: >-
-    At this spot in or beside the ANGPT1 gene you carry two copies of C, and none of the G version this study
-    measured. Blood pressure is written as two numbers, and this row is about the gap between the two numbers. In a
-    study of up to 1,028,980 people of European ancestry, each copy of G went with a gap 0.100 millimetres of
-    mercury wider on average. You carry none of that version, so nothing is added or taken away here. G is on about
-    37 % of chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file
-    can do, and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The
-    difference here is a fraction of a millimetre of mercury per copy, far smaller than the change between one
-    reading and the next in the same person. Everyone studied was of European ancestry, so the figure may read
-    differently elsewhere. The authors did compare their newly found spots, taken together, in about 145,000
-    Japanese people and 83,890 people of African ancestry: about 70 % and 66 % of them pointed the same way there,
-    where chance alone would give about half. The paper's text does not say how this one spot did.
+    At this spot in or beside the ANGPT1 gene you carry two copies of C, and none of the G version this study measured.
+    The gene it most likely acts on is ANGPT1. This is a prediction from the region and was not tested in an experiment.
+    Blood pressure is written as two numbers, and this row is about the gap between the two numbers. In a study of up to
+    1,028,980 people of European ancestry, each copy of G went with a gap 0.100 millimetres of mercury wider on average.
+    You carry none of that version, so nothing is added or taken away here. G is on about 37 % of chromosomes in the
+    study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do, and weight, salt,
+    alcohol, exercise and medicines move a reading far more than any one spot. The difference here is a fraction of a
+    millimetre of mercury per copy, far smaller than the change between one reading and the next in the same person.
+    Everyone studied was of European ancestry, so the figure may read differently elsewhere. The authors did compare
+    their newly found spots, taken together, in about 145,000 Japanese people and 83,890 people of African ancestry:
+    about 70 % and 66 % of them pointed the same way there, where chance alone would give about half. The paper's text
+    does not say how this one spot did.
 studies:
 - note: pmid-38689001
   quote: q115
