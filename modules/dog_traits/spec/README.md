@@ -1,4 +1,4 @@
-# Dog traits, version 0.1.18
+# Dog traits, version 0.1.19
 
 A module about one dog, for the person who lives with it. It reads 197 places in the dog's DNA, in 153 genes, and says what
 each is known to do. Of them, 189 have been linked to illness in dogs. They concern the eyes and ears, the heart, the lungs, the brain, nerves and
@@ -288,7 +288,7 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
   sleep before 13 weeks of age because of their wounds. The study does not say how the other five fared. The other two changes were each found
   in a single sick dog, a Doberman Pinscher and a Catahoula Leopard Dog, and no other dog was tested. So the module marks no result
   for those two as a risk.
-  The eight changes in the gene COL5A1 act differently: one copy is enough, and every sick dog described had one copy. Three are marked as a risk in one copy: one that arose newly in the mother of a sick Labrador Retriever, one found in two mixed-breed siblings and later in a German Shepherd Dog, and one in two Golden Retriever half-siblings whose healthy mother did not carry it. Five were each found in one dog whose parents were not tested: a mixed-breed dog, a Scottish Terrier, a Miniature Dachshund, a Beagle and a Maltese; for these the report describes the dog and marks no result as a risk. The illness ran very differently from dog to dog: one was put to sleep as a puppy, and several lived to twelve years or more.
+  The eight changes in the gene COL5A1 are of another kind: the affected dogs described in these studies each had one copy. We flag three changes as risks in one copy: one that arose newly in the mother of a sick Labrador Retriever, one found in two mixed-breed siblings and later in a German Shepherd Dog, and one in two Golden Retriever half-siblings whose healthy mother did not carry it. Five were each found in one dog whose parents were not tested: a mixed-breed dog, a Scottish Terrier, a Miniature Dachshund, a Beagle and a Maltese. For these five the evidence is too limited to tell whether the change caused the signs, so the report describes the dog and marks no result as a risk. The illness ran very differently from dog to dog: one was put to sleep as a puppy, and several lived to twelve years or more.
 - **A cleft of the lip and palate from birth, with joined toes:** a change in the gene ADAMTS20, known from Nova Scotia Duck Tolling
   Retrievers. All 13 puppies with both signs in the study had two copies. Two others with a cleft palate alone did not carry
   the change, so a cleft has other causes too. A puppy with a cleft palate cannot suckle well and needs a vet at once.
@@ -569,7 +569,7 @@ puppies, and the bladder stones of cystine.
 | Bones and teeth that break easily, from puppyhood (osteogenesis imperfecta) | not applicable | not applicable | One change goes with it in Dachshunds that carry it twice |
 | Sudden death of young dogs, from a diseased heart muscle (dilated cardiomyopathy) | not applicable | not applicable | One change goes with it in Manchester Terriers and English Toy Terriers that carry it twice; one more change was found in three Belgian Shepherd puppies that carried it twice |
 | Collapse, muscle pain and dark urine after long exercise, from fats the muscles cannot burn | not applicable | not applicable | One change goes with it in German Hunting Terriers that carry it twice |
-| Skin that tears and scars easily, with loose joints (Ehlers-Danlos syndrome) | not applicable | not applicable | One change goes with it in Alapaha Blue Blood Bulldogs and Pit Bull Terriers that carry it twice; two more were each found in a single dog, a Doberman Pinscher and a Catahoula Leopard Dog; eight more lie in another gene, where one copy is enough: three go with it in a Labrador Retriever, in three dogs of two studies and in two Golden Retrievers, and five were each found in one dog |
+| Skin that tears and scars easily, with loose joints (Ehlers-Danlos syndrome) | not applicable | not applicable | One change goes with it in Alapaha Blue Blood Bulldogs and Pit Bull Terriers that carry it twice; two more were each found in a single dog, a Doberman Pinscher and a Catahoula Leopard Dog; eight more lie in another gene, where the affected dogs described each had one copy: three are flagged as risks, found in a Labrador Retriever, in three dogs of two studies and in two Golden Retrievers; five were each found in one dog, too little to tell whether the change caused the signs |
 | A cleft of the lip and palate from birth, with joined toes | not applicable | not applicable | One change goes with it in Nova Scotia Duck Tolling Retrievers that carry it twice; the breed has clefts from other causes too |
 | Blindness in daylight from the first months of life, with sight kept in dim light (achromatopsia) | not applicable | not applicable | Two changes of one gene go with it in dogs that carry one of them twice: one in a family of Labrador Retrievers, one found in a single German Shepherd |
 | Muscles that waste from about six months of age (centronuclear myopathy) | not applicable | not applicable | One change goes with it in Great Danes that carry it twice; the evidence is five sick dogs; one more change was found in one Border Collie and the litter bred from him, where one copy was enough |
@@ -626,11 +626,17 @@ puppies, and the bladder stones of cystine.
 - **The haemophilia result can be missed in a male.** He has one X chromosome, and some files write one letter there instead of
   two. The place may then be shown as not read, even in a dog that has the change.
 
+## What changed in 0.1.19
+
+- **One passage reworded, no result changed.** The text on the eight changes in the gene COL5A1 no longer says that one copy is
+  enough for all eight. It now says what the studies show: the affected dogs described each had one copy, three changes are flagged
+  as risks, and for the other five the evidence is too limited to tell whether the change caused the signs.
+
 ## What changed in 0.1.18
 
-- **Twelve more places.** Eight are in the collagen gene COL5A1, in the section on skin that tears and loose joints. It is the
-  module's first gene in which one copy is enough: three of the eight mark one copy as a risk, and five, each found in one dog, mark
-  no result as a risk.
+- **Twelve more places.** Eight are in the collagen gene COL5A1, in the section on skin that tears and loose joints. The
+  affected dogs described each had one copy. Three of the eight mark one copy as a risk; for the other five, each found in one dog,
+  the evidence is too limited to tell whether the change caused the signs, and no result is marked as a risk.
 - **Two new sections,** each with one place: a severe tremor of Toy Poodle puppies (gene GJC2), and an unsteady walk with bouts of
   aggression in one family of Belgian Malinois (gene NECAP1), where only the summary of the paper is held and no result is marked a risk.
 - **One more place each** in two older sections: loss of sight in males of one family of English Cocker Spaniels (gene CACNA1F, on

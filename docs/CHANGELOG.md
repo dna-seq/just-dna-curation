@@ -1,5 +1,7 @@
 ## 2027-01-02
 
+- **Dog traits 0.1.19 is on the test registry**: one README passage reworded at the model-reviewer's request, with the curator's text. It no longer says that one copy is enough for all
+  eight changes in the gene COL5A1. No row changed, and the compiled module has the same digest as 0.1.18.
 - **Dog traits 0.1.18 is in production** (2 Jan, 18:16 UTC, `just-dna-seq`), cleared by the model-reviewer on its page of the 24 public dogs and published from its clean copy, with the
   digest of the test registry: 197 places in 153 genes. Ten dogs read the ordinary pair at one new place; no dog has a usable record at the other eleven, so the new texts were tried on
   invented dogs only. Three older reference checks stay unknown, and external link destinations were not tested. The reviewer asked that "one copy is enough" be qualified in the next patch.
