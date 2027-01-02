@@ -1,7 +1,7 @@
-# Dog traits, version 0.1.16
+# Dog traits, version 0.1.17
 
-A module about one dog, for the person who lives with it. It reads 177 places in the dog's DNA, in 148 genes, and says what
-each is known to do. Of them, 169 have been linked to illness in dogs. They concern the eyes and ears, the heart, the lungs, the brain, nerves and
+A module about one dog, for the person who lives with it. It reads 185 places in the dog's DNA, in 149 genes, and says what
+each is known to do. Of them, 177 have been linked to illness in dogs. They concern the eyes and ears, the heart, the lungs, the brain, nerves and
 muscles, the bones and joints, the bladder, the gut, the blood, the skin, the jaw, mouth and teeth, the paws, the defence against infections, and the way a dog handles
 some common medicines. One more
 goes with legs a little shorter than usual, and two with a blood test that can be misread in a healthy dog. Five decide the
@@ -393,7 +393,7 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
   All 15 sick Lundehunds in the study had two copies, and so did 7 of 15 healthy ones. So two copies do not tell a sick Lundehund from a
   healthy one, and the module marks no result as a risk. Whether the healthy dogs with two copies fall ill later is not known. A dog with
   diarrhoea that does not pass, or one that loses weight, needs a vet.
-- **Muscles that break down and waste from puppyhood or youth (muscular dystrophy):** four changes in four genes. The one in the gene
+- **Muscles that break down and waste from puppyhood or youth (muscular dystrophy):** twelve changes in five genes. The one in the gene
   SGCA was studied in Miniature Dachshunds: every sick dog tested had two copies, in families from Australia and in single dogs from South
   Africa and California, and none of 110 other dachshunds carried the change. The signs began at 7 to 17 months of age and differed from
   dog to dog: weakness and dark urine after a long walk, trouble swallowing, or no outward sign at all, with only a very high muscle
@@ -405,6 +405,12 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
   dogs of the breed carried it. No family of that dog was studied, so it is not settled that the change was the cause, and the module
   marks no result for it as a risk. For a dog with two copies of the SGCA change, a blood test for the muscle enzyme creatine kinase is a
   first step at the vet.
+  Eight more are in the gene DMD, which lies on the X chromosome, so a male has one copy of it and a female two. Two of them are shown
+  to spoil the gene's message: the change known from Golden Retrievers, and one found in three male Cavalier King Charles Spaniels, who
+  had trouble swallowing and a large tongue from an early age. One was found in two related male Brittany Spaniels. Five were each found
+  in one male dog or one line of dogs: a Norfolk Terrier, a second Cavalier King Charles Spaniel, a Border Collie, a French Bulldog and
+  a line of Australian Labradoodles; for these the report describes the dog and marks no result as a risk. A female whose file shows
+  both versions is a carrier, and about half of her sons get the changed version.
 - **Male puppies that grow weak in their first weeks and die young (X-linked myotubular myopathy):** two changes in the gene MTM1, which
   lies on the X chromosome. A male has one X chromosome and so one copy of this gene; a female has two. The first was found in one family
   of Rottweilers: all four male puppies with the change grew weak from 7 to 11 weeks of age, could not hold their heads up, and were put
@@ -581,7 +587,7 @@ puppies, and the bladder stones of cystine.
 | Skin that peels from birth, with a thin coat (skin fragility syndrome) | not applicable | not applicable | One change goes with it in one family of Chesapeake Bay Retrievers, in puppies that carry it twice |
 | Lungs that fail in newborn puppies | not applicable | not applicable | One change goes with it in Airedale Terriers that carry it twice; one grown dog with two copies was well |
 | A gut that loses protein, with diarrhoea and weight loss (Lundehund syndrome) | not applicable | not applicable | One change is carried twice by every sick Norwegian Lundehund studied and by about half of the healthy ones, so it does not tell them apart |
-| Muscles that break down and waste from puppyhood or youth (muscular dystrophy) | not applicable | not applicable | Three changes go with it in dogs that carry one of them twice: in Miniature Dachshunds, in one family of Labrador Retrievers and in one Italian Greyhound; a fourth was found in one sick Lagotto Romagnolo |
+| Muscles that break down and waste from puppyhood or youth (muscular dystrophy) | not applicable | not applicable | Three changes go with it in dogs that carry one of them twice: in Miniature Dachshunds, in one family of Labrador Retrievers and in one Italian Greyhound; a fourth was found in one sick Lagotto Romagnolo; eight more lie in a gene on the X chromosome, of which a male has one copy: three go with the illness in Golden Retrievers, Cavalier King Charles Spaniels and Brittany Spaniels, and five were each found in one dog or one line of dogs |
 | Male puppies that grow weak in their first weeks and die young (X-linked myotubular myopathy) | not applicable | not applicable | Two changes on the X chromosome go with it in male puppies, one in a family of Rottweilers and one in a family of Boykin Spaniels; females with one copy were healthy |
 | A stored sugar that fills muscle and heart, with vomiting and weakness (Pompe disease) | not applicable | not applicable | One change goes with it in Finnish and Swedish Lapphunds that carry it twice |
 | Scaling skin, hair loss and sore joints from the dog's own defence (exfoliative cutaneous lupus erythematosus) | not applicable | not applicable | One change goes with it in German Shorthaired Pointers and Vizslas that carry it twice; one sick dog of 24 did not carry it |
@@ -600,7 +606,7 @@ puppies, and the bladder stones of cystine.
 
 - **Nothing about how common a version is.** No reference collection for dogs supports a word such as "rare". Where a count is
   given, it is a count of the dogs in one named study or screen.
-- **Nothing about the genes left out.** This is an early version with 177 places. Many more inherited illnesses
+- **Nothing about the genes left out.** This is an early version with 185 places. Many more inherited illnesses
   are known and not yet in it, and so are the coat's pattern (ASIP) and the diluted blue or fawn coat (MLPH). Their absence
   says nothing about your dog.
 - **A place missing from a dog's file is not a result.** Many files list only the places where the dog differs from the reference
@@ -612,6 +618,14 @@ puppies, and the bladder stones of cystine.
   letters. We have not seen a dog's file with this change.
 - **The haemophilia result can be missed in a male.** He has one X chromosome, and some files write one letter there instead of
   two. The place may then be shown as not read, even in a dog that has the change.
+
+## What changed in 0.1.17
+
+- **Eight more places,** all in the gene DMD on the X chromosome, in the section on muscular dystrophy. Three mark a result as a risk:
+  the change known from Golden Retrievers, one found in three Cavalier King Charles Spaniels and one found in two related Brittany
+  Spaniels. Five describe one dog or one line of dogs and mark no result as a risk.
+- Their texts say what a result means for a male, which has one copy of the gene, and for a female, which has two.
+- Version 0.1.16 was not released by itself. Its changes are listed below and are part of this version.
 
 ## What changed in 0.1.16
 
@@ -786,7 +800,8 @@ The first release: ten places in the DNA, in four sections.
   PMID 27485430 for P3H2; PMID 32183361 for YARS2; PMID 28107443 for PLA2G6; PMID 24001348 for SLC7A9;
   PMID 34828429 for LAMA2; PMID 33407862 for SGCA; PMID 37628692 for SGCD; PMID 34654610 for LARGE1; PMID 23457621 for GAA; PMID 32028618 for UNC93B1; PMID 35244154 for DNM2; PMID 34791225 for ABHD5; PMID 26506231 for SLC27A4; PMID 32344723 for DSG1; PMID 34250689 for LAMA3; PMID 32906717 for LAMB3; PMID 27878870 for PLEC; PMID 25664165 and 32417001 for MTM1;
   PMID 22805166 and 41463922 for PKLR; PMID 29356095 and 33293645 for CYB5R3; PMID 30846504 and 34680886 for F9; PMID 34356081 for FGA; PMID 40470612 for SERPINE1; PMID 36011338 for EHBP1L1; PMID 26764135 for ITGA2B;
-  PMID 28008682 and 20494602 for PPT1; PMID 22766310 and 28833537 for HEXB; PMID 37761886 for MAN2B1; PMID 43237432 and 1339393 and 32300136 for IDUA; PMID 31439511 and 30983534 for MANBA; PMID 8661004 and 37593836 for GALC. Positions and dog counts of the disease changes: Donner 2023 (PMID 36848397).
+  PMID 28008682 and 20494602 for PPT1; PMID 22766310 and 28833537 for HEXB; PMID 37761886 for MAN2B1; PMID 43237432 and 1339393 and 32300136 for IDUA; PMID 31439511 and 30983534 for MANBA; PMID 8661004 and 37593836 for GALC;
+  PMID 37628610, 20072625, 28028563, 26401335, 30286978, 29843823 and 1577476 for DMD. Positions and dog counts of the disease changes: Donner 2023 (PMID 36848397).
 - **Positions.** The rows stand on CanFam3.1, the assembly their papers use. For the published tables each position is recomputed on
   the newest assembly, ROS_Cfam_1.0, and its letters are checked there. The papers for the brown and red changes print no position,
   so those four were worked out from the protein change on CanFam3.1; the solid black one comes from a later paper (PMID 31658272).

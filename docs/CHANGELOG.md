@@ -1,5 +1,7 @@
 ## 2027-01-02
 
+- **Dog traits 0.1.17 is on the test registry** with the curator's nineteenth batch: eight more places in the gene DMD on the X chromosome, 185 places in 149 genes, all in the section on muscular dystrophy. It
+  includes the changes of 0.1.16, which gets no page of its own. It waits for its page on the public dogs and the review.
 - **Five human modules are on the test registry with the curator's sentence on the gene a spot most likely acts on** (a prediction by Open Targets, read row by row by the curator): Bones, joints and pain 0.1.11
   (258 spots), Metabolism and kidneys 0.1.8 (122), Heart and vessels 0.1.8 (35), Skin and looks 0.5.5 (31) and Brain ageing 0.1.7 (75). Each README says what the sentence is and that no experiment tested it. In four
   modules every changed text gained that sentence and nothing else, and no study line changed. Bones also corrects a count of people in the texts of one UK Biobank study (373,611 for 373,661) and respells 33 internal marks.
