@@ -30,12 +30,12 @@ genotypes:
   state: neutral
   phenotype: 'Bluish gums (Pit Bull): one copy'
   conclusion: >-
-    Your dog carries one copy of the C version in the gene CYB5R3. The illness that goes with this change takes two
-    faulty copies of the gene, so a dog with one copy is expected to be a healthy carrier. In the one study, though,
-    three Pit Bull Terriers with bluish gums had one copy and no second change was found in them; the authors say that
-    they may have missed a second change. The study reports the change for no healthy dog, so how many healthy dogs
-    carry one copy is not known. Show your vet this result if your dog's gums look bluish. A dog with one copy passes
-    it to about half of its puppies.
+    Your dog carries one copy of the C version in the gene CYB5R3. In the one study, three Pit Bull Terriers with
+    bluish gums had one copy of this change, and no second change was found in them; the authors say that they may have
+    missed one. The illness usually takes two faulty copies of the gene, but this result alone cannot tell whether your
+    dog is a healthy carrier. The study reports the change for no healthy dog, so how many healthy dogs carry one copy
+    is not known. Show your vet this result if your dog's gums look bluish. A dog with one copy passes it to about half
+    of its puppies.
 - genotype: C/C
   state: risk
   phenotype: 'Bluish gums (Pit Bull): two copies'
