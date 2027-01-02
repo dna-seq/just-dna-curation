@@ -4,8 +4,11 @@ group: hair_colour_lead
 trait: hair_colour
 verdict: added
 verdict_reason: >-
-  A lead of Hysi 2018 for hair colour, Supplementary Table 2 (pmid-29662168#q22): allele A, beta 0.018 SD, meta-analysis P
-  7.62E-12; VisiGen Z 1.82, P 0.07 (pmid-29662168#q4): tier B, no weight. The gene is the paper's nearest gene, a label.
+  A lead of Hysi 2018 for hair colour, Supplementary Table 2 (pmid-29662168#q22): allele A, beta 0.018 SD, meta-analysis
+  P 7.62E-12; VisiGen Z 1.82, P 0.07 (pmid-29662168#q4): tier B, no weight. The gene is the paper's nearest gene, a
+  label. Gene the spot most likely acts on: TMEM163, put first by Open Targets (data version 26.09) for all 7 findings
+  of this trait at this place, scores 0.75 to 0.86; the same gene as the row names. It is a prediction that counts the
+  distance to the gene among its inputs, so agreement with the nearest gene proves nothing, and no experiment tested it.
 tier:
   value: B
   cites:
@@ -28,36 +31,39 @@ genotypes:
   state: neutral
   phenotype: 'Hair colour: cannot be matched'
   conclusion: >-
-    This result reads A twice at this spot, in or beside the gene TMEM163. The two letters here read the same
+    This result reads A twice at this spot, in or beside the gene TMEM163. The gene it most likely acts on is TMEM163.
+    This is a prediction from the region and was not tested in an experiment. The two letters here read the same
     whichever strand of the DNA was read, and both are common, so nobody can tell whether your A is the version the
-    study measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand
-    was read. In a study of 282,352 people of European ancestry (23andMe and UK Biobank) who reported their natural
-    adult hair colour, coded from blond (lowest) to black (highest), the A version went with a score +0.018 standard
+    study measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand was
+    read. In a study of 282,352 people of European ancestry (23andMe and UK Biobank) who reported their natural adult
+    hair colour, coded from blond (lowest) to black (highest), the A version went with a score +0.018 standard
     deviations compared with the T version; a plus means darker hair, a minus lighter. The paper places red hair
-    somewhere on that scale without saying where, so this result is not about red hair. A replication in 27,865
-    other Europeans was inconclusive. Your own hair colour tells you more than this spot does.
+    somewhere on that scale without saying where, so this result is not about red hair. A replication in 27,865 other
+    Europeans was inconclusive. Your own hair colour tells you more than this spot does.
 - genotype: A/T
   state: neutral
   phenotype: 'Darker hair: 1 A'
   conclusion: >-
-    At this spot near the TMEM163 gene you carry one copy of the A version and one of the T version. In a study of
+    At this spot near the TMEM163 gene you carry one copy of the A version and one of the T version. The gene it most
+    likely acts on is TMEM163. This is a prediction from the region and was not tested in an experiment. In a study of
     282,352 people of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded
-    from blond (lowest) to black (highest), the A version went with a score +0.018 standard deviations compared with
-    the T version; a plus means darker hair, a minus lighter. The paper places red hair somewhere on that scale
-    without saying where, so this result is not about red hair. A replication in 27,865 other Europeans was
-    inconclusive. Your own hair colour tells you more than this spot does.
+    from blond (lowest) to black (highest), the A version went with a score +0.018 standard deviations compared with the
+    T version; a plus means darker hair, a minus lighter. The paper places red hair somewhere on that scale without
+    saying where, so this result is not about red hair. A replication in 27,865 other Europeans was inconclusive. Your
+    own hair colour tells you more than this spot does.
 - genotype: T/T
   state: neutral
   phenotype: 'Hair colour: cannot be matched'
   conclusion: >-
-    This result reads T twice at this spot, in or beside the gene TMEM163. The two letters here read the same
+    This result reads T twice at this spot, in or beside the gene TMEM163. The gene it most likely acts on is TMEM163.
+    This is a prediction from the region and was not tested in an experiment. The two letters here read the same
     whichever strand of the DNA was read, and both are common, so nobody can tell whether your T is the version the
-    study measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand
-    was read. In a study of 282,352 people of European ancestry (23andMe and UK Biobank) who reported their natural
-    adult hair colour, coded from blond (lowest) to black (highest), the A version went with a score +0.018 standard
+    study measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand was
+    read. In a study of 282,352 people of European ancestry (23andMe and UK Biobank) who reported their natural adult
+    hair colour, coded from blond (lowest) to black (highest), the A version went with a score +0.018 standard
     deviations compared with the T version; a plus means darker hair, a minus lighter. The paper places red hair
-    somewhere on that scale without saying where, so this result is not about red hair. A replication in 27,865
-    other Europeans was inconclusive. Your own hair colour tells you more than this spot does.
+    somewhere on that scale without saying where, so this result is not about red hair. A replication in 27,865 other
+    Europeans was inconclusive. Your own hair colour tells you more than this spot does.
 flags:
 - token: strand_unconfirmed
 studies:

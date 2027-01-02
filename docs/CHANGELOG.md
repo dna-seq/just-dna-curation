@@ -1,5 +1,7 @@
 ## 2027-01-02
 
+- **Skin and looks: 31 rows now name the gene the spot most likely acts on**, by the same rule as bones (Open Targets, data version 26.09, all 93 rows that say "in or beside" asked). In 28 it is the gene the row already names, in 2
+  another gene that the curator read first, and one is the same gene renamed. The other 62 keep their text. No evidence letter and no `gene` field moved. With it all five modules of this order are done: 521 rows in all.
 - **Heart and vessels: 35 rows now name the gene the spot most likely acts on**, by the same rule as bones (Open Targets, data version 26.09, all 113 rows that say "in or beside" asked). In 30 it is the gene the row already names, in 5
   another gene that the curator read first. The other 78 keep their text. No evidence letter and no `gene` field moved.
 - **Brain ageing: 75 rows now name the gene the spot most likely acts on**, by the same rule as bones (Open Targets, data version 26.09, all 220 rows that say "in or beside" asked). In 71 it is the gene the row already names, in 4

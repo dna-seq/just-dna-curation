@@ -4,10 +4,13 @@ group: atopic_dermatitis_lead
 trait: atopic_dermatitis
 verdict: added
 verdict_reason: >-
-  A European lead of Budu-Aggrey 2023 for atopic dermatitis, Table 2 (pmid-37794016#q86, legend q3, q4): effect allele A,
-  OR 1.04 (1.02 to 1.05), P 2.5E−08 in 60,653 cases and 804,329 controls (q1); 23andMe European replication OR 1.03, P 5.1E−18
-  (2,904,664 people, not a discovery cohort: q10, q11; q2). Same direction in an independent sample: tier A, no weight (Decision
-  4). The gene is the paper's top-ranked one, a label, not a causal claim.
+  A European lead of Budu-Aggrey 2023 for atopic dermatitis, Table 2 (pmid-37794016#q86, legend q3, q4): effect allele
+  A, OR 1.04 (1.02 to 1.05), P 2.5E−08 in 60,653 cases and 804,329 controls (q1); 23andMe European replication OR 1.03,
+  P 5.1E−18 (2,904,664 people, not a discovery cohort: q10, q11; q2). Same direction in an independent sample: tier A,
+  no weight (Decision 4). The gene is the paper's top-ranked one, a label, not a causal claim. Gene the spot most likely
+  acts on: AQP3, put first by Open Targets (data version 26.09) for the one finding of this trait at this place, score
+  0.66; the same gene as the row names. It is a prediction that counts the distance to the gene among its inputs, so
+  agreement with the nearest gene proves nothing, and no experiment tested it.
 tier:
   value: A
   cites:
@@ -35,41 +38,42 @@ genotypes:
   state: neutral
   phenotype: 'Eczema: cannot be matched'
   conclusion: >-
-    This result reads A twice at this spot, in or beside the gene AQP3. The two letters here read the same whichever
+    This result reads A twice at this spot, in or beside the gene AQP3. The gene it most likely acts on is AQP3. This is
+    a prediction from the region and was not tested in an experiment. The two letters here read the same whichever
     strand of the DNA was read, and both are common, so nobody can tell whether your A is the version the study
-    measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand was
-    read. In 40 European studies together (60,653 people who had atopic dermatitis, the itchy skin condition often
-    called eczema, and 804,329 who had not), each copy of the A version went with 1.04 times the odds of having had
-    it; above 1 means higher odds, below 1 lower. A separate 23andMe study of 2.9 million people of European
-    ancestry found the same direction (odds ratio 1.03 per copy). The less common version here, A, is on about 40 %
-    of chromosomes in Europeans. The effect of one spot is small, and most eczema comes from many genes and the
-    environment together. A doctor, not a DNA file, diagnoses eczema, and good skin care matters far more than this
-    spot.
+    measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand was read.
+    In 40 European studies together (60,653 people who had atopic dermatitis, the itchy skin condition often called
+    eczema, and 804,329 who had not), each copy of the A version went with 1.04 times the odds of having had it; above 1
+    means higher odds, below 1 lower. A separate 23andMe study of 2.9 million people of European ancestry found the same
+    direction (odds ratio 1.03 per copy). The less common version here, A, is on about 40 % of chromosomes in Europeans.
+    The effect of one spot is small, and most eczema comes from many genes and the environment together. A doctor, not a
+    DNA file, diagnoses eczema, and good skin care matters far more than this spot.
 - genotype: A/T
   state: neutral
   phenotype: 'More eczema: 1 A (1.04× odds/copy)'
   conclusion: >-
-    At this spot near the AQP3 gene you carry one copy of the A version and one of the T version. In 40 European
-    studies together (60,653 people who had atopic dermatitis, the itchy skin condition often called eczema, and
-    804,329 who had not), each copy of the A version went with 1.04 times the odds of having had it; above 1 means
-    higher odds, below 1 lower. A separate 23andMe study of 2.9 million people of European ancestry found the same
-    direction (odds ratio 1.03 per copy). The less common version here, A, is on about 40 % of chromosomes in
-    Europeans. The effect of one spot is small, and most eczema comes from many genes and the environment together.
-    A doctor, not a DNA file, diagnoses eczema, and good skin care matters far more than this spot.
+    At this spot near the AQP3 gene you carry one copy of the A version and one of the T version. The gene it most
+    likely acts on is AQP3. This is a prediction from the region and was not tested in an experiment. In 40 European
+    studies together (60,653 people who had atopic dermatitis, the itchy skin condition often called eczema, and 804,329
+    who had not), each copy of the A version went with 1.04 times the odds of having had it; above 1 means higher odds,
+    below 1 lower. A separate 23andMe study of 2.9 million people of European ancestry found the same direction (odds
+    ratio 1.03 per copy). The less common version here, A, is on about 40 % of chromosomes in Europeans. The effect of
+    one spot is small, and most eczema comes from many genes and the environment together. A doctor, not a DNA file,
+    diagnoses eczema, and good skin care matters far more than this spot.
 - genotype: T/T
   state: neutral
   phenotype: 'Eczema: cannot be matched'
   conclusion: >-
-    This result reads T twice at this spot, in or beside the gene AQP3. The two letters here read the same whichever
+    This result reads T twice at this spot, in or beside the gene AQP3. The gene it most likely acts on is AQP3. This is
+    a prediction from the region and was not tested in an experiment. The two letters here read the same whichever
     strand of the DNA was read, and both are common, so nobody can tell whether your T is the version the study
-    measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand was
-    read. In 40 European studies together (60,653 people who had atopic dermatitis, the itchy skin condition often
-    called eczema, and 804,329 who had not), each copy of the A version went with 1.04 times the odds of having had
-    it; above 1 means higher odds, below 1 lower. A separate 23andMe study of 2.9 million people of European
-    ancestry found the same direction (odds ratio 1.03 per copy). The less common version here, A, is on about 40 %
-    of chromosomes in Europeans. The effect of one spot is small, and most eczema comes from many genes and the
-    environment together. A doctor, not a DNA file, diagnoses eczema, and good skin care matters far more than this
-    spot.
+    measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand was read.
+    In 40 European studies together (60,653 people who had atopic dermatitis, the itchy skin condition often called
+    eczema, and 804,329 who had not), each copy of the A version went with 1.04 times the odds of having had it; above 1
+    means higher odds, below 1 lower. A separate 23andMe study of 2.9 million people of European ancestry found the same
+    direction (odds ratio 1.03 per copy). The less common version here, A, is on about 40 % of chromosomes in Europeans.
+    The effect of one spot is small, and most eczema comes from many genes and the environment together. A doctor, not a
+    DNA file, diagnoses eczema, and good skin care matters far more than this spot.
 flags:
 - token: strand_unconfirmed
 studies:
