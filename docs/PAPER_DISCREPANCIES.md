@@ -29,7 +29,7 @@ the just-dna-seq paper (Anton, 2026-12-27; D47).
 | Frequency far from the reference data | 0 | 1 | 31 |
 | **All** | **32** | **10** | |
 
-**Out of how many.** Of the 479 papers our notes say were read in full (96 of them with the supplement), 20 have a checked entry, about 4 in 100. Five more papers with a checked entry (Jones 2017, Jaffey 2020, Mandigers 2021, Flatland 2011, Bionda 2026) have no note of ours.
+**Out of how many.** Of the 479 papers our notes say were read in full (96 of them with the supplement), 20 have a checked entry, about 4 in 100. Four more papers with a checked entry (Jones 2017, Mandigers 2021, Flatland 2011, Bionda 2026) have no note of ours.
 We read these papers to build modules and did not check every table for mistakes, so the true share may be higher. The 261 papers read as an abstract only are not counted.
 
 **How to read an entry.** "Checked" means that a second reader confirmed that the paper prints the contradiction. It does not mean
