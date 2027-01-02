@@ -119,9 +119,8 @@ blocks of the night of 27 Dec; what they held and is still open is here.
 - **Lesson:** the first draft of `check claims` printed ten failures in Big Five; all ten were the check's own misreading.
   Open the rows a new check flags before telling anyone.
 - **State at 06:55 CET, 2 Jan.** *Dog traits* 0.1.15 is in production (163 places), its page linked on the board.
-- **Six human patch versions:** sleep 1.0.22, metabolism and kidneys 0.1.7, lactose 2.0.6, heart and vessels 0.1.7 and cholesterol
-  3.0.19 are in production, their board posts current. Statins 0.3.10 is on the test registry, held for a corrected page asked of
-  just-dna-lite: 27.1 % and 26.6 % both shown as 27 in 100, and columns hidden on a phone.
+- **Six human patch versions are in production,** their board posts current: sleep 1.0.22, metabolism and kidneys 0.1.7, lactose 2.0.6,
+  heart and vessels 0.1.7, cholesterol 3.0.19, statins 0.3.10.
 - **The curator** reads the gene each variant acts on for the rest of bones (terms in the roadmap) in turns with the eighteenth dog batch,
   and gives the counts for bones before the other four modules. Bars for blood clots wait on the files of desk question 284.
 - **Asked of just-dna-lite:** an information button beside the evidence letters, from each README's table; "how common" figures read from

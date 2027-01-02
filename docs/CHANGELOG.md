@@ -1,5 +1,7 @@
 ## 2027-01-02
 
+- **Two roadmap items closed: how common a condition is, and the statin module's units note.** Sleep 1.0.22, Heart and vessels 0.1.7, Metabolism and kidneys 0.1.7, Cholesterol 3.0.19 and Lactose 2.0.6 are in production with
+  the table, and Statins 0.3.10 with its two exact units. In the report a tap on an evidence letter opens the module's own explanation.
 - **Statin response 0.3.10 is in production** (`just-dna-seq`, 2 January, 06:40 UTC, digest equal to the test registry's). Its README gained "What the evidence letters mean", and two study units at rs12975366 are exact. The
   model-reviewer first held it over the page's phone layout and its rounding of two rates, both corrected in just-dna-lite; the module did not change. The alleles check of its panel ends unknown over 22 records not read.
   With it, all six patch versions of 2 January are out.

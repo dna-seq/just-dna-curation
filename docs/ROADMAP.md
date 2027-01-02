@@ -476,35 +476,13 @@ work in `modules/coronary/PROGRESS.md`. The legacy rows' verdicts that say "weig
 
 New papers for every module in `modules/QUEUE.md`, queued in `scout/queue.md` under each module they bear on.
 
-## RM41 — statin_response 0.3.1: a diagnostic 0.13 raises that 0.12 never did
-**State:** unattended
-**Owner:** module
-**ETA:** with the statin module's next version, which carries its evidence letters too
-
-**Read on 2027-01-02** (curator, 32c9ca51e): the note fires at one place today, rs12975366 in LILRB5, where one paper measured seven
-different outcomes. The difference is real, every figure agrees with its quote, and nothing goes to the compiler's authors. SLCO1B1
-and CYP2C9 no longer raise it. Two units were made exact; left is the version that carries them.
-
-**How it surfaced.** The 0.13 rebuild of statin_response, published to production as 0.3.0 on 2026-12-23, carries
-a note for the module's authors that no 0.12 build ever raised: `study_effect_units_disagree`, under the SLCO1B1
-and CYP2C9 results. D31 recorded that 0.13.0 adds four diagnostic codes and that we had read none of the roughly
-10,700 changed lines behind them; this is the first of those codes to fire on our own work.
-
-**Why it is not urgent and not ignorable.** It is curator-facing, so no reader meets it, and the module is in
-production with a render the substitute reviewer compared against the cleared pair line by line. But a code
-saying two studies' effect units disagree is the kind of thing that is either a labelling slip in our rows or a
-real mismatch between what two papers measured, and only reading the rows against the papers tells which. A
-diagnostic that fires and is never read is worse than one that does not exist, because the next person assumes
-somebody looked.
-
-**What done means.** Each firing site read against its source, the disagreement either corrected in the rows or
-written down as real with the reason, and 0.3.1 published. If it turns out to be a false positive on a shape our
-rows use legitimately, that goes to just-module-creator as a finding rather than being silenced here.
-
 ## RM43 — A reader is shown a tier letter and given nothing to read it with
 **State:** unattended
 **Owner:** module
-**ETA:** 2027-01-03 for the five modules of RM44 (the lead's estimate); the others at their next builds
+**ETA:** with each module's next build
+
+**2027-01-02:** sleep, heart and vessels, metabolism and kidneys, cholesterol, lactose and statins carry the table in production, and the
+report opens it from the letter. Left: the table in the READMEs of the other modules, whose sentences stand in their `PROGRESS.md`.
 
 **What a reader actually meets.** The report's tier column is ours. Each row ships `flags: tier:B`, and 17 of our
 modules define those letters. A reader sees `B` in a results table beside their own genotype.
@@ -540,40 +518,4 @@ button in just-dna-lite's report.
 putting an information button beside it. Both are right, and the second needs this text to exist before anything
 can be wired to it: an information button with the `holds` line behind it would ship the jargon to a reader
 rather than remove it.
-
-## RM44 — How common is it: a baseline per report section, so an odds ratio means something
-**State:** unattended
-**Owner:** module
-**ETA:** 2027-01-03 (the lead's estimate)
-
-**The tables are written** (curator, 02387ed1d, 2027-01-02) for sleep_rhythm_quirks, heart_vessels, metabolism_kidneys,
-lipidmetabolism and lactose_tolerance, each in the module's `PROGRESS.md`. **The five READMEs carry them and are in production** (2027-01-02: sleep_rhythm_quirks 1.0.22, metabolism_kidneys 0.1.7,
-lactose_tolerance 2.0.6, heart_vessels 0.1.7, lipidmetabolism 3.0.19), each cleared on its page of seven people. Nothing is left for
-the module seat here; the lead closes the item or names what remains.
-
-**Asked for by Anton on 2026-12-24**, reading the cohort report: an odds ratio beside nothing says little, because
-a reader cannot tell 1.3 times a rare thing from 1.3 times a common one. He asked for it per row where a paper
-allows; just-dna-lite asked for it per section, keyed like the heritability table, with the baseline, the
-population and age range it holds for, and its source.
-
-**Per row is refused, with the measurement behind the refusal.** statin_response carries `n_cases` and
-`sample_size` together on 0 of its 21 study rows, so there is nothing to build from. bones_joints_pain carries
-both on 952 of 1,098, and that ratio is not a baseline: across those rows it runs from 0.007 to 0.532, median
-0.125. A balanced case-control GWAS gives 0.5 because of how it was sampled; a cohort gives something near the
-real rate; both sit in the same column with nothing marking which. A figure right for some rows and badly wrong
-for others, unmarked, is worse than none, because it reads as data.
-
-**So the shape is per section**, in the module's README as `## How common is it`, columns report section, how
-common, population, source, read the way `## How heritable is it` is read. A section with no defensible figure
-leaves its row out, and the report says no baseline is published rather than inventing one. Lifetime risk is what
-a reader wants and prevalence is usually what exists; for the age-dependent traits here a figure without its age
-range means nothing, which is why the age range is a column and not a note.
-
-**One thing the report must get right, said here because the rows are ours.** The translation from an odds ratio
-to "about N in 100" is only valid on the odds scale, and an odds ratio approximates a risk ratio only while the
-outcome is rare. At a baseline of 8 in 100 an odds ratio of 1.3 gives 10.2 in 100; at 40 in 100 the same
-multiplication done on the percentage gives 52 when the answer is 46. Several bones traits are not rare.
-
-**Cost, honestly:** about a working day for bones' 14 sections, well under one for statin's 3, and statin's are
-the weaker because drug response sections have no population rate the way a condition does.
 
