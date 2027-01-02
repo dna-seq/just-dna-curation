@@ -1,0 +1,77 @@
+gene: COL5A1
+group: fragile_skin_lead
+trait: fragile_skin
+verdict: added
+verdict_reason: >-
+  Glycine 1571 to arginine in COL5A1 in two mixed-breed siblings with skin that bruises and tears and, in a later
+  paper, one German Shepherd Dog with the classical form of Ehlers-Danlos syndrome; all three had one copy. Tier A:
+  both siblings carried one copy (pmid-31546637#q6) and none of 493 dogs of 66 breeds did (pmid-31546637#q7); the
+  German Shepherd Dog's change (pmid-39175162#q11) is the same letter by the curator's arithmetic, which its paper does
+  not say (pmid-39175162#q12), and none of 142 other genomes carried it (pmid-39175162#q2). Three sick dogs in two
+  unrelated reports fall short of tier S: no parent was tested in either (pmid-31546637#q8, pmid-39175162#q3), the
+  second report is one dog, and the authors of the first say the diagnosis is not strictly confirmed in the siblings
+  (pmid-31546637#q22). What the change does to the collagen is predicted (pmid-31546637#q18). One copy is marked a risk
+  because all three sick dogs had one; no dog with two is described. Two copies are marked a risk by inference only: a
+  dog with two has at least the one copy that went with the illness. That the German Shepherd Dog's change is this one
+  is said in the owner's text as our own reading. The first paper names c.4711G>A on XM_022423936.1 (pmid-31546637#q20)
+  with reads on CanFam3.1 (pmid-31546637#q21): 9:50832936 G>A, forward strand, the first letter of codon 1571. The
+  second paper's table prints 9:50116228G>A on another assembly (pmid-39175162#q10) and glycine 1369, which is the same
+  place counted 202 amino acids lower.
+tier:
+  value: A
+  cites:
+  - pmid-31546637#q6
+  - pmid-31546637#q7
+  - pmid-39175162#q11
+flags:
+- token: 'position_from_codon'
+  cites:
+  - pmid-31546637#q20
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Fragile skin (three dogs): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version here in the gene COL5A1, the ordinary pair, and none of the change
+    found in three dogs with fragile skin. Other changes, in this gene and others, bring fragile skin, and this result
+    does not read them all. A dog with these signs still needs a vet.
+- genotype: A/G
+  state: risk
+  phenotype: 'Fragile skin (three dogs): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene COL5A1, which builds a collagen of the skin. One copy went
+    with skin that stretches and tears easily in two mixed-breed siblings, young adults with bruises and skin tears
+    after light knocks; none of 493 other dogs in that study carried the change. A later study describes a change in
+    one German Shepherd Dog that is the same one by our own reading of its place; that study counts the place
+    differently and does not say so. That dog was seen at eight months of age for an abnormal gait and had a hip out of
+    joint, loose joints, wounds and scars; it lived to twelve years, and none of 142 other dogs in that study carried
+    the change. No parent of these dogs was tested; the siblings' mother was said to be unaffected. A dog with one copy
+    passes it to about half of its puppies. Show your vet this result.
+- genotype: A/A
+  state: risk
+  phenotype: 'Fragile skin (three dogs): two copies'
+  conclusion: >-
+    Your dog's file shows two copies of the A version in the gene COL5A1. No dog with two copies is described: each of
+    the three sick dogs had one copy, with skin that stretches and tears easily. Ask for the test to be repeated, and
+    show your vet this result.
+studies:
+- note: pmid-31546637
+  quote: q6
+  role: anchor
+  trait: fragile_skin
+  population: >-
+    Two mixed-breed full siblings with fragile skin; 493 dogs of 66 breeds
+  study_design: case series
+  statistical_test: >-
+    Reading the whole genome of one sick dog, testing its sibling, and looking for the change in the other dogs
+  curator: claude-fable-5-2
+- note: pmid-39175162
+  quote: q11
+  role: replication
+  trait: fragile_skin
+  population: >-
+    One German Shepherd Dog with fragile skin and loose joints; 142 whole genomes of other dogs
+  study_design: case report
+  statistical_test: >-
+    Reading the whole genome of the sick dog and looking for the change in the other genomes
+  curator: claude-fable-5-2

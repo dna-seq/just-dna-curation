@@ -1,5 +1,9 @@
 ## 2027-01-02
 
+- **Dog traits: twelve more rows, the twentieth batch, 197 in all.** Eight changes in the collagen gene COL5A1, behind skin that tears and loose joints, the first gene of the module where one copy is enough: three
+  are marked a risk in one copy (a Labrador Retriever's, one found in two siblings and a German Shepherd Dog, and two Golden Retrievers'), five were each found in one dog and mark no result. One change each in CACNA1F (sight
+  loss in males of one family of English Cocker Spaniels, on the X chromosome), GJC2 (a severe tremor of Toy Poodle puppies), DLL3 (a malformed spine in one mixed-breed litter) and NECAP1 (one family of Belgian Malinois,
+  abstract only). Two new sections, whose README lines go to the module seat. Seven new notes. The Toy Poodle deletion is spelled so that it reads the same on CanFam3.1 and on the assembly the module publishes on.
 - **Dog traits 0.1.17 is in production** (2 Jan, 14:48 UTC, `just-dna-seq`), cleared by the model-reviewer on its page of the 24 public dogs and published from its clean copy, with the
   digest of the test registry: 185 places in 149 genes, with four new sections on storage illnesses and eight places in the gene DMD. None of the 24 dogs has a record at the 22 new
   places, so no real dog tested the new texts; the DMD results were tried on invented dogs only. Three older reference checks stay unknown, and external link destinations were not tested.

@@ -1,0 +1,72 @@
+gene: CACNA1F
+group: adult_sight_loss_lead
+trait: adult_sight_loss
+verdict: added
+verdict_reason: >-
+  One missing letter in CACNA1F, on the X chromosome, in English Cocker Spaniels of one family with progressive retinal
+  atrophy. Tier A: four sick males carried it, and so did the father of both their mothers, whose sight was poor by his
+  owner's report (pmid-41882631#q1, #q2); four females with one copy were counted as unaffected (pmid-41882631#q3), one
+  of them examined and found free of the illness (pmid-41882631#q4); the paper's table counts 81 unaffected dogs of the
+  breed without it and 1,204 dogs of other breeds without it. One family, so a whole stretch of the chromosome travels
+  with the change; the study was built to find the change and not to count it, and says it allows no statement on how
+  common it is (pmid-41882631#q10); the early stop is predicted (pmid-41882631#q8), and the authors say likely
+  (pmid-41882631#q11). Their files disagree on one male ancestor: the supplementary list calls him normal and a carrier
+  of the deletion, while the pedigree drawing and the table count him clear; this cannot be settled from the files. The
+  gene is on the X chromosome: a male has one copy, and a file may write it as a pair. The place is printed on another
+  assembly as X:42,516,353 (pmid-41882631#q9), which is a C; the letter lost is the A after it, since only that gives
+  the protein of the authors' own supplementary file. On CanFam3.1 it is X:42308337 CA>C, reverse strand, with the
+  first changed place phenylalanine 1491 of XM_005642089.3 and a stop eight on.
+tier:
+  value: A
+  cites:
+  - pmid-41882631#q1
+  - pmid-41882631#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-41882631#q1
+- token: 'position_from_codon'
+  cites:
+  - pmid-41882631#q9
+genotypes:
+- genotype: CA/CA
+  state: neutral
+  phenotype: 'Sight loss (Cocker): only ordinary version'
+  conclusion: >-
+    Your dog has only the ordinary letters here in the gene CACNA1F, and not the missing letter found in one family of
+    English Cocker Spaniels. Other changes in other genes bring a like loss of sight, and this result does not read
+    them all. A dog whose sight fails still needs a vet.
+- genotype: C/CA
+  state: neutral
+  phenotype: 'Sight loss (Cocker): both versions detected'
+  conclusion: >-
+    Your dog's file shows both the ordinary version and one missing letter in the gene CACNA1F. This gene is on the X
+    chromosome, so only a female can carry one of each. In the study, four females with one copy were counted as
+    unaffected, and the eyes of one of them were examined and found free of inherited illness of the retina. About half
+    of such a female's sons get the changed version, and about half of her daughters get it from her too. If your dog
+    is male, ask for the test to be repeated.
+- genotype: C/C
+  state: risk
+  phenotype: 'Sight loss (Cocker): only changed version'
+  conclusion: >-
+    Your dog carries only the version with one missing letter in the gene CACNA1F. The gene is on the X chromosome, so
+    a male has one copy, which a file may write once or twice. In one family of English Cocker Spaniels, four males
+    with this change were losing their sight as the light-sensing cells of their eyes died. The signs were first seen
+    at about three to four years of age; in two of them the damage was advanced at three and a half years, so it very
+    likely began much earlier. The father of both their mothers carried the change too, and his sight was poor by his
+    owner's account. The study was built to find the change and not to count it, so it cannot say how common the change
+    is, and what it does to the protein is predicted. The study saw no female with two copies. Ask your vet for an eye
+    examination.
+studies:
+- note: pmid-41882631
+  quote: q1
+  role: anchor
+  trait: adult_sight_loss
+  population: >-
+    English Cocker Spaniels of one family: four males with progressive retinal atrophy and their relatives; 85
+    unaffected dogs of the breed and 1,204 dogs of other breeds
+  study_design: family study
+  statistical_test: >-
+    Reading the whole genome of two sick dogs and the two parents of one, testing the family and other dogs of the
+    breed for the deletion, and looking it up in the whole genomes of 1,204 dogs of other breeds
+  curator: claude-fable-5-2

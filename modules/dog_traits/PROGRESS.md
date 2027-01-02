@@ -35,6 +35,30 @@ The curator's order of work for this module, and why that order.
   The scout found it against OMIA and two reviews. Held here on the assembly: on NM_001002934.1 the new letters make a stop at codon 817 of 856, 40 residues lost, as pmid-30050836#q1 prints; the old ones made it at 821.
   The survey's counts for this change are no longer printed: its table spells the insertion two places off, so its counts cannot be given to the corrected change (the model-reviewer). Other rows that took a small insertion or deletion from that table: the scout compared them with OMIA and found no other wrong.
 
+- **Twelve more rows, 2027-01-02, the twentieth batch**, which makes 197 rows in 153 genes, in two new sections and three older ones. Tier A: COL5A1's Labrador deletion, its glycine 1571 change and the Golden Retrievers' early
+  stop; CACNA1F (English Cocker Spaniel, X chromosome); GJC2 (Toy Poodle); DLL3 (one mixed-breed litter). Tier B, where no result is marked a risk: five COL5A1 changes found in one dog each (a mixed-breed dog, a Scottish
+  Terrier, a Miniature Dachshund, a Beagle, a Maltese) and NECAP1's early stop in Belgian Malinois (abstract only). What to know about them:
+  - **COL5A1 is the module's first gene where one copy is enough.** Every sick dog in the three papers had one copy, so "one copy" is the result marked a risk in the three tier A rows, and "two copies", which no paper
+    describes, is marked a risk by inference and says so. The Labrador's change arose newly in his dam, who carried it in part of her cells, which is the strongest evidence one dog can give.
+  - **The glycine 1571 change stands on two papers that do not know of each other.** The 2024 paper prints its German Shepherd Dog's change as glycine 1369 on another assembly and calls it new; carried to CanFam3.1 it is the
+    same letter as the 2019 paper's. The owner's text says that this is our own reading.
+  - **The 2024 paper's places stand in its Supplemental Table 1 only**, which was opened; those four rows carry `position_from_elsewhere`. Its Beagle's amino acid number does not follow the shift of 202 that its other
+    numbers do, so that row is known by its place.
+  - **GJC2 is spelled so that it reads the same on both assemblies.** The deletion removes one of two neighbouring repeats of fourteen letters. CanFam3.1 reads a T just after the second repeat where the newer assemblies read a
+    G, so a file read against CanFam3.1 writes the sick dogs' sequence as 14:811630 GGGGCGGCGGGCGCT>G. The row is the leftmost spelling of one repeat missing, 14:811614 CCGGGGCGGCGGGCG>C, which the export carries to
+    ROS_Cfam_1.0 as 14:532528, the spelling a file read against that assembly gives. In the public file of 219 dog genomes (CanFam3.1) the place is unread in 88 dogs and two are written with the deletion on two and three
+    reads, one of them with two copies: too few reads to count for or against.
+  - **CACNA1F's supplementary files disagree on one dog**: a male ancestor is listed as normal and a carrier of the deletion, while the pedigree drawing and the paper's table count him clear. The row and the note say so. The
+    place printed is the letter before the one lost; only the A after it gives the protein of the authors' own file.
+  - **NECAP1's paper is held as its abstract**: the publisher's page would not serve the article to a program. The abstract gives no counts for the family, so no result is marked a risk.
+  - **PDGFRA's split nose (Çatalburun) has no row**: its authors call the change a candidate, the noses of the genotyped dogs were not recorded, and the place is intronic.
+  - **Two helpers held every row and note against its paper; 37 faults were corrected** (`dog/d22/fix1.py`). One was plainly wrong: a female dog called "his". Others: the four sick Cockers have two mothers, half-sisters by
+    one father, where I wrote "their mother's father"; "all from one kennel" where the paper says most; "lost sight" where the dogs were losing it; nerve fibres that "lack" their coating where it was reduced; a sentence on
+    one dog's joints that the paper says of five unnamed dogs; and the sentence "every dog described had one copy", which did not hold for the Labrador's dam.
+  - **One public dog genome of 219 carries one copy of the Labrador's deletion** (13 reads). The paper's own dog was deposited in a public archive; whether this sample is that dog is not known here. None carries any of the
+    other eleven.
+  - **For the README (the module seat's)**: `readme/d22.txt` of the curator's scripts, sent in the module's topic: two new sections with their lines for the heritability table, and additions to three older sections.
+
 - **Eight more rows, 2027-01-02, the nineteenth batch**, which makes 185 rows, all in the older section on muscular dystrophy: eight changes in DMD, the dystrophin gene on the X chromosome. Tier F: the Golden Retriever's
   splice change (abstract only) and the Cavalier King Charles Spaniel's splice change. Tier A: the Brittany Spaniel's early stop. Tier B, where no result is marked a risk: the Norfolk Terrier, the Cavalier's seven-letter deletion, the
   Border Collie, the French Bulldog (one male each) and the Australian Labradoodle (abstract only, no counts). What to know about them:

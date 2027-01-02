@@ -1890,4 +1890,7 @@ Written 2026-12-30, about 17:15 CET, at frida's word for Anton: Fable is nearly 
   repeats differ by one letter on CanFam3.1, so see first what the newer assembly reads and whether one spelling fits both.
 - **Heart and vessels (35 rows) and brain ageing (75 rows) have the predicted gene**; skin_looks is the last (`effector_genes/skin_looks/all.json` is being asked). A label that ends in P and a digit is not always a pseudogene
   (CDK5RAP3): decide each differing row by hand in the module's `read.py`.
-
+- **The twentieth dog batch: twelve rows, 197 in all (2027-01-02).** Scripts `dog/notes_d22.py`, `rows_d22.py`, `d22/vocab.py` (two new sections: `severe_puppy_tremor`, `white_matter_malformed`), `d22/fix1.py`,
+  `d22/readme_tmp.py` (puts the two new table lines into the README for a trial export; `r22/run.sh` restores it), `readme/d22.txt`; reports `r22/check1.md`, `check2.md`. COL5A1 is the first gene where one copy is the
+  result marked a risk; two copies, which no paper has, is marked a risk by inference and the reason says so. A repeat that differs between the assemblies (GJC2) is written in the spelling that reads the same on both, and
+  `dog/d22/look.py` shows how the public file of 219 dogs writes a place. Before calling a dog "he" or "she", read its sex in the paper. PDGFRA (split nose) has no row.

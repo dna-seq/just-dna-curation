@@ -1,0 +1,65 @@
+gene: GJC2
+group: severe_puppy_tremor_lead
+trait: severe_puppy_tremor
+verdict: added
+verdict_reason: >-
+  Fourteen missing letters in GJC2 in Toy Poodles with a severe tremor from birth and too little myelin in the brain.
+  Tier A: all five sick dogs tested had two copies (pmid-42543680#q1), and of 684 Poodles without the signs 671 had
+  none and 13 one (pmid-42543680#q2, #q3); ten more normal Poodles had none (pmid-42543680#q6). One breed and no second
+  set; no parent or littermate was tested, two of the sick dogs were littermates, only five known genes were read, and
+  the early stop is predicted (pmid-42543680#q10), so not tier S or F. The paper names c.920_933del on XM_038556433.1
+  (pmid-42543680#q11) and prints no place. The deletion removes one of two neighbouring repeats of fourteen letters.
+  The newer assemblies read the two repeats alike; CanFam3.1 reads a T just after the second where they read a G. The
+  row is the leftmost spelling of one repeat missing, 14:811614 CCGGGGCGGCGGGCG>C, which is the same on both
+  assemblies; a file read against CanFam3.1 may instead write 14:811630 GGGGCGGCGGGCGCT>G, which this row does not
+  match. A public file of 219 dog genomes read against CanFam3.1 writes it so: the place is unread in 88 of them, and
+  two dogs are written with the deletion, one with two copies, on two and three reads, which is too few to count for or
+  against the row.
+tier:
+  value: A
+  cites:
+  - pmid-42543680#q1
+  - pmid-42543680#q2
+  - pmid-42543680#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-42543680#q2
+- token: 'position_from_codon'
+  cites:
+  - pmid-42543680#q11
+genotypes:
+- genotype: CCGGGGCGGCGGGCG/CCGGGGCGGCGGGCG
+  state: neutral
+  phenotype: 'Severe tremor (Toy Poodle): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene GJC2, and none of the missing letters found in Toy Poodles with a
+    severe tremor. A tremor has other causes, and a puppy with one needs a vet.
+- genotype: C/CCGGGGCGGCGGGCG
+  state: neutral
+  phenotype: 'Severe tremor (Toy Poodle): one copy'
+  conclusion: >-
+    Your dog carries one copy of fourteen missing letters in the gene GJC2. Among 684 Poodles without the tremor, 13
+    had one copy; the sick puppies had two, so one copy is a carrier. A dog with one copy passes it to about half of
+    its puppies, and two carriers can have sick puppies.
+- genotype: C/C
+  state: risk
+  phenotype: 'Severe tremor (Toy Poodle): two copies'
+  conclusion: >-
+    Your dog carries two copies of fourteen missing letters in the gene GJC2. In Toy Poodles, this pair goes with a
+    severe tremor from shortly after birth: the head and body shake up and down, the puppies were unsteady, and most
+    had trouble standing. The nerve fibres of the brain have too little of their coating. All five sick puppies tested
+    had this pair, and none of 684 other Poodles did. The sick puppies were put to sleep at three to five months of
+    age, so the later course is not known. A puppy with such a tremor needs a vet.
+studies:
+- note: pmid-42543680
+  quote: q1
+  role: anchor
+  trait: severe_puppy_tremor
+  population: >-
+    Six Toy Poodles with a severe tremor, five of them tested; 684 Poodles without the signs and ten normal Poodles of
+    an animal hospital
+  study_design: case-control
+  statistical_test: >-
+    Reading five known genes in the sick dogs and counting copies of the deletion in the other dogs
+  curator: claude-fable-5-2

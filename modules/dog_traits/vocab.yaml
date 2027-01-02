@@ -102,6 +102,8 @@ traits:
   nerve_cell_fat: null         # a fat building up in nerve cells, with tremor and a failing brain in young dogs (Sandhoff disease)
   white_matter_loss: null      # weak, unsteady hind legs in puppies, from an enzyme the nervous system lacks (Krabbe disease)
   sugar_chain_storage: null    # unsteadiness, weakness and a failing brain in young dogs, from sugar chains building up in cells (mannosidosis)
+  severe_puppy_tremor: null    # a severe tremor from the first days of life, from nerve fibres that have too little of their coating (hypomyelinating leukodystrophy)
+  white_matter_malformed: null # an unsteady walk and bouts of aggression in young dogs, from malformed white matter of the brain (leukoencephalomyelopathy)
 
 tiers:
   - name: F
@@ -162,8 +164,8 @@ groups:
     method: expert-curated
     category: "Sight that fails in adult life, from the light-sensing cells dying"
     source: >-
-      the papers with PMID 16938425, 30889179, 31117272, 21738669, 26401321, 24015210, 34828377, 11972042, 24019744 and
-      33606121, with positions and counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 16938425, 30889179, 31117272, 21738669, 26401321, 24015210, 34828377, 11972042, 24019744,
+      33606121 and 41882631, with positions and counted dogs from Donner 2023 (PMID 36848397)
   retina_blisters_lead:
     method: expert-curated
     category: "Raised patches of fluid at the back of the eye, from puppyhood (multifocal retinopathy)"
@@ -435,7 +437,7 @@ groups:
     method: expert-curated
     category: "Skin that tears and scars easily, with loose joints (Ehlers-Danlos syndrome)"
     source: >-
-      the papers with PMID 31294848 and 36421833
+      the papers with PMID 31294848, 36421833, 31546637, 39175162 and 41472142
   cleft_lip_lead:
     method: expert-curated
     category: "A cleft of the lip and palate from birth, with joined toes"
@@ -532,7 +534,7 @@ groups:
     method: expert-curated
     category: "A short, malformed spine and ribs at birth (spondylocostal dysostosis)"
     source: >-
-      the paper with PMID 25659135
+      the papers with PMID 25659135 and 41751515
   peeling_skin_lead:
     method: expert-curated
     category: "Skin that peels from birth, with a thin coat (skin fragility syndrome)"
@@ -614,6 +616,16 @@ groups:
     category: "Unsteadiness, weakness and a failing brain in young dogs, from sugar chains that build up in the cells (mannosidosis)"
     source: >-
       the papers with PMID 30983534, 31439511 and 37761886
+  severe_puppy_tremor_lead:
+    method: expert-curated
+    category: "A severe tremor from the first days of life, from nerve fibres of the brain that have too little of their coating (hypomyelinating leukodystrophy)"
+    source: >-
+      the paper with PMID 42543680
+  white_matter_malformed_lead:
+    method: expert-curated
+    category: "An unsteady walk and bouts of aggression in young dogs, from malformed white matter of the brain (leukoencephalomyelopathy)"
+    source: >-
+      the paper with PMID 42366163, of which only the summary is held
 
 directions: [higher, lower, unknown]
 
@@ -649,7 +661,8 @@ weight_scales:
       spinal_cord_wasting_lead, malformed_spine_lead, peeling_skin_lead, newborn_lungs_lead, gut_protein_loss_lead,
       muscle_dystrophy_lead, weak_male_puppies_lead, glycogen_storage_lead, skin_lupus_lead,
       red_cell_anaemia_lead, blue_gums_lead, haemophilia_b_lead, weak_clots_lead, anaemia_weak_muscles_lead,
-      cloudy_eyes_loose_joints_lead, nerve_cell_fat_lead, white_matter_loss_lead, sugar_chain_storage_lead]
+      cloudy_eyes_loose_joints_lead, nerve_cell_fat_lead, white_matter_loss_lead, sugar_chain_storage_lead,
+      severe_puppy_tremor_lead, white_matter_malformed_lead]
 
 significance:
   # Not the human bars: 5e-8 belongs to a scan of a million tests, and these papers test one change in a few
@@ -944,5 +957,11 @@ heritability_unknown:
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs
   sugar_chain_storage_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  severe_puppy_tremor_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  white_matter_malformed_lead: >-
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs

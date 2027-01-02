@@ -1,0 +1,65 @@
+gene: DLL3
+group: malformed_spine_lead
+trait: malformed_spine
+verdict: added
+verdict_reason: >-
+  One letter changed at the splice site before a coding piece of DLL3 in one litter of mixed-breed puppies with a
+  short, malformed spine and fused ribs. Tier A: the two sick puppies had two copies and their littermate one
+  (pmid-41751515#q1), and none of 2,341 other dogs carried it (pmid-41751515#q3), among them 105 German Shepherd Dogs
+  and 76 Australian Cattle Dogs, the litter's main ancestry (pmid-41751515#q2). One litter with no parent tested; the
+  change lies in a shared stretch with three other protein changes, of which the authors name one as a possible
+  modifier (pmid-41751515#q11); and what it does to the gene's message is predicted, since the gene is not active in
+  tissue that could be sampled (pmid-41751515#q8, #q9). What one copy does is left open (pmid-41751515#q5): the
+  littermate's short tail is unexplained (pmid-41751515#q6), so its text says so and stays neutral. The paper names
+  c.650-2A>C on XM_038528906.1 (pmid-41751515#q10) on another assembly: on CanFam3.1 the coding piece that starts at
+  coding letter 650 lies on the reverse strand, and the letter two before it is 1:113741911, a T there, so A to C on
+  the gene's strand is written T>G.
+tier:
+  value: A
+  cites:
+  - pmid-41751515#q1
+  - pmid-41751515#q3
+flags:
+- token: 'position_from_codon'
+  cites:
+  - pmid-41751515#q10
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Malformed spine (mixed breed): no copies'
+  conclusion: >-
+    Your dog carries two copies of the T version here in the gene DLL3, the ordinary pair, and none of the change found
+    in one litter with a malformed spine. Other changes bring a like malformation, and this result does not read them
+    all.
+- genotype: G/T
+  state: neutral
+  phenotype: 'Malformed spine (mixed breed): one copy'
+  conclusion: >-
+    Your dog carries one copy of the G version at the edge of a coding piece of the gene DLL3. In the one litter
+    studied, the two sick puppies had two copies. Their littermate with one copy had a short tail and, on X-ray, a mild
+    flattening of the back of the skull, which the two sick puppies had too; nothing else was found, and why its tail
+    was short is not known. A dog with one copy passes it to about half of its puppies, and two such dogs can have sick
+    puppies.
+- genotype: G/G
+  state: risk
+  phenotype: 'Malformed spine (mixed breed): two copies'
+  conclusion: >-
+    Your dog carries two copies of the G version at the edge of a coding piece of the gene DLL3. In one litter of
+    mixed-breed puppies, mostly of German Shepherd Dog and Australian Cattle Dog ancestry, the two puppies with this
+    pair had a shortened neck and back, a short tail, misshapen and fused bones of the spine and fused ribs, and they
+    moved their necks less than usual. Both were thin and alive at 14 weeks of age. None of 2,341 other dogs carried
+    the change. One litter is little to go on, and what the change does to the gene's message was not tested. Show your
+    vet this result.
+studies:
+- note: pmid-41751515
+  quote: q1
+  role: anchor
+  trait: malformed_spine
+  population: >-
+    One litter of three mixed-breed puppies, two with a malformed spine; 2,341 other dogs, among them 105 German
+    Shepherd Dogs and 76 Australian Cattle Dogs
+  study_design: family study
+  statistical_test: >-
+    Reading the whole genome of the three puppies, keeping changes that both sick puppies carried twice and 173 other
+    dogs did not carry, and looking for the change in further dogs
+  curator: claude-fable-5-2

@@ -1,0 +1,65 @@
+gene: NECAP1
+group: white_matter_malformed_lead
+trait: white_matter_malformed
+verdict: added
+verdict_reason: >-
+  An early stop at codon 48 of NECAP1 in a family of Belgian Malinois, one of whose puppies had malformed white matter
+  of the brain (pmid-42366163#q4, #q5). Tier B: only the abstract is held, and it gives no number of sick dogs and no
+  genotype counts for the family, so no result is marked a risk. It says the change went with the illness in the family
+  in a recessive way and that none of 158 Belgian Malinois from Belgium carried it (pmid-42366163#q6); it calls those
+  dogs undiagnosed, which does not say they were examined. It describes one male puppy (pmid-42366163#q1, #q2, #q3). It
+  first names the change as "disease-associated" (pmid-42366163#q7) and its last sentence says "causes"
+  (pmid-42366163#q8). Another change in this gene, in Giant Schnauzers, goes with a loss of sight and has its own row.
+  The place is printed as NC_049248.1:g.8636271G>A (pmid-42366163#q7) with c.142C>T on XM_038576681.1: on CanFam3.1 the
+  41 letters around it are the same, and it is 27:37466455 C>T, forward strand there, the first letter of codon 48 of
+  XM_543832.5, a CGA for arginine that the change turns into a stop.
+tier:
+  value: B
+  cites:
+  - pmid-42366163#q5
+  - pmid-42366163#q6
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-42366163#q5
+- token: 'position_from_codon'
+  cites:
+  - pmid-42366163#q7
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Unsteady walk, aggression (Malinois): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version here in the gene NECAP1, the ordinary pair, and none of the change
+    found in one family of Belgian Malinois. Changes in behaviour or balance have many other causes, so they still need
+    a vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Unsteady walk, aggression (Malinois): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene NECAP1. We hold only the summary of the paper. It says the
+    change went with an illness of the brain in one family of Belgian Malinois in a recessive way, which means in dogs
+    with two copies, and it does not say what one copy does. A dog with one copy passes it to about half of its
+    puppies.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Unsteady walk, aggression (Malinois): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene NECAP1, which stops the protein early. This change was
+    found in one family of Belgian Malinois in which a puppy had malformed white matter of the brain. We hold only the
+    summary of the paper. It describes one male puppy, seen at seven months of age with a worsening unsteady walk, weak
+    legs and episodes of aggression, who was put to sleep; it does not say how many dogs were sick or tested. None of
+    158 other Belgian Malinois carried the change. Show your vet this result, and tell them of any change in walk or
+    behaviour.
+studies:
+- note: pmid-42366163
+  quote: q6
+  role: anchor
+  trait: white_matter_malformed
+  population: >-
+    One family of Belgian Malinois with a sick puppy, and 158 other Belgian Malinois from Belgium; the summary of the
+    paper gives no number of sick or tested relatives
+  study_design: family study
+  statistical_test: >-
+    Reading the whole genome and testing the family and the other dogs; the summary gives no counts for the family
+  curator: claude-fable-5-2

@@ -1,0 +1,63 @@
+gene: COL5A1
+group: fragile_skin_lead
+trait: fragile_skin
+verdict: added
+verdict_reason: >-
+  Three missing letters in COL5A1, which remove one glutamic acid, in one Beagle with the classical form of
+  Ehlers-Danlos syndrome (pmid-39175162#q15). Tier B: one sick dog with one copy (pmid-39175162#q1; which dog carries
+  which change, and in one copy, stands in the paper's Supplemental Table 1, which was opened) and no relative tested
+  (pmid-39175162#q3), so whether the change was new or inherited is not known (pmid-39175162#q4) and no result is
+  marked a risk. None of 142 other genomes carried it (pmid-39175162#q2), one Beagle among them by the paper's
+  supplementary file. The collagen fibres of its skin were less densely packed and bent (pmid-39175162#q28), a subtler
+  picture than with the changes that cut the protein short (pmid-39175162#q16); how the lost glutamic acid acts is
+  predicted. The place stands in that table only, as 9:50131166delGAG on another assembly (pmid-39175162#q10): carried
+  to CanFam3.1 by the letters on both sides it is 9:50847816 CGAG>C, forward strand, one GAG of the pair at codons 1971
+  and 1972 of XM_022423936.1. The table calls it glutamate 1766, which does not follow the shift of 202 that its other
+  counts do, so the change is known here by its place.
+tier:
+  value: B
+  cites:
+  - pmid-39175162#q15
+  - pmid-39175162#q3
+flags:
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-39175162#q10
+genotypes:
+- genotype: CGAG/CGAG
+  state: neutral
+  phenotype: 'Fragile skin (Beagle): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene COL5A1, and not the three missing letters found in one Beagle with
+    fragile skin. Other changes, in this gene and others, bring fragile skin, and this result does not read them all. A
+    dog with these signs still needs a vet.
+- genotype: C/CGAG
+  state: neutral
+  phenotype: 'Fragile skin (Beagle): one copy'
+  conclusion: >-
+    Your dog carries one copy of three missing letters in the gene COL5A1, which builds a collagen of the skin. The
+    change removes one building block of the protein and does not cut it short. The one dog known with it, a Beagle,
+    had one copy: wounds from light or unnoticed knocks since a young age by the owner's account, stretchy skin, scars
+    and mildly loose joints. It was alive at fourteen years, its skin sagging more with age. In its skin the collagen
+    fibres were less densely packed and bent. No relative of that dog was tested, so one dog is little to go on. Every
+    sick dog described with a change in this gene had one copy. A dog with one copy passes it to about half of its
+    puppies. Show your vet this result.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Fragile skin (Beagle): two copies'
+  conclusion: >-
+    Your dog's file shows two copies of three missing letters in the gene COL5A1. No dog with two copies is described:
+    the one dog known with this change had one copy, with skin that stretches and tears easily. Ask for the test to be
+    repeated, and show your vet this result.
+studies:
+- note: pmid-39175162
+  quote: q15
+  role: anchor
+  trait: fragile_skin
+  population: >-
+    One Beagle with fragile skin and mildly loose joints; 142 whole genomes of other dogs
+  study_design: case report
+  statistical_test: >-
+    Reading the whole genome of the sick dog, looking for the change in the other genomes, and looking at its skin
+    under the electron microscope
+  curator: claude-fable-5-2

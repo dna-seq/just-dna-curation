@@ -1,0 +1,59 @@
+gene: COL5A1
+group: fragile_skin_lead
+trait: fragile_skin
+verdict: added
+verdict_reason: >-
+  One missing letter in COL5A1 in one mixed-breed dog with the classical form of Ehlers-Danlos syndrome. Tier B: one
+  sick dog with one copy (pmid-39175162#q1; which dog carries which change, and in one copy, stands in the paper's
+  Supplemental Table 1, which was opened) and no relative tested (pmid-39175162#q3), so whether the change was new or
+  inherited is not known (pmid-39175162#q4) and no result is marked a risk. None of 142 other genomes carried it
+  (pmid-39175162#q2); the collagen fibrils of her skin were uneven (pmid-39175162#q30), and the loss of the gene's
+  message is predicted (pmid-39175162#q13, #q14). The place stands in that table only, as 9:50109824delT on another
+  assembly (pmid-39175162#q10): carried to CanFam3.1 by the letters on both sides and written leftmost it is 9:50826529
+  GT>G, forward strand, a shift at glutamate 1323 of XM_022423936.1 with a stop 364 on; the table counts it as
+  glutamate 1121.
+tier:
+  value: B
+  cites:
+  - pmid-39175162#q1
+  - pmid-39175162#q3
+flags:
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-39175162#q10
+genotypes:
+- genotype: GT/GT
+  state: neutral
+  phenotype: 'Fragile skin (mixed breed): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene COL5A1, and not the missing letter found in one mixed-breed dog
+    with fragile skin. Other changes, in this gene and others, bring fragile skin, and this result does not read them
+    all. A dog with these signs still needs a vet.
+- genotype: G/GT
+  state: neutral
+  phenotype: 'Fragile skin (mixed breed): one copy'
+  conclusion: >-
+    Your dog carries one copy of a missing letter in the gene COL5A1, which builds a collagen of the skin. The one dog
+    known with it, a mixed-breed dog, had one copy: many skin wounds from light knocks, fluid swellings under the skin
+    and loose joints, and at about nine years of age a good quality of life by the owner's account. No relative of that
+    dog was tested, so one dog is little to go on. Every sick dog described with a change in this gene had one copy. A
+    dog with one copy passes it to about half of its puppies. Show your vet this result.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Fragile skin (mixed breed): two copies'
+  conclusion: >-
+    Your dog's file shows two copies of a missing letter in the gene COL5A1. No dog with two copies is described: the
+    one dog known with this change had one copy, with skin that stretches and tears easily. Ask for the test to be
+    repeated, and show your vet this result.
+studies:
+- note: pmid-39175162
+  quote: q20
+  role: anchor
+  trait: fragile_skin
+  population: >-
+    One mixed-breed dog with fragile skin and loose joints; 142 whole genomes of other dogs
+  study_design: case report
+  statistical_test: >-
+    Reading the whole genome of the sick dog, looking for the change in the other genomes, and looking at her skin
+    under the electron microscope
+  curator: claude-fable-5-2

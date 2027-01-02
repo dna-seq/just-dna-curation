@@ -1,0 +1,60 @@
+gene: COL5A1
+group: fragile_skin_lead
+trait: fragile_skin
+verdict: added
+verdict_reason: >-
+  One missing letter in COL5A1 in one Scottish Terrier with the classical form of Ehlers-Danlos syndrome. Tier B: one
+  sick dog with one copy (pmid-39175162#q1; which dog carries which change, and in one copy, stands in the paper's
+  Supplemental Table 1, which was opened) and no relative tested (pmid-39175162#q3), so whether the change was new or
+  inherited is not known (pmid-39175162#q4) and no result is marked a risk. None of 142 other genomes carried it
+  (pmid-39175162#q2), and no Scottish Terrier is among them by the paper's supplementary file. No skin sample of this
+  dog was examined, and the loss of the gene's message is predicted (pmid-39175162#q13, #q14). The authors say of five
+  of their seven dogs, whom they do not name, that the syndrome may have made their bone and joint disease worse
+  (pmid-39175162#q32). The place stands in that table only, as 9:50114279delC on another assembly (pmid-39175162#q10):
+  carried to CanFam3.1 by the letters on both sides and written leftmost in a run of C it is 9:50830984 GC>G, forward
+  strand, a shift at proline 1501 of XM_022423936.1 with a stop 186 on; the table counts it as proline 1299.
+tier:
+  value: B
+  cites:
+  - pmid-39175162#q1
+  - pmid-39175162#q3
+flags:
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-39175162#q10
+genotypes:
+- genotype: GC/GC
+  state: neutral
+  phenotype: 'Fragile skin (Scottish Terrier): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene COL5A1, and not the missing letter found in one Scottish Terrier
+    with fragile skin. Other changes, in this gene and others, bring fragile skin, and this result does not read them
+    all. A dog with these signs still needs a vet.
+- genotype: G/GC
+  state: neutral
+  phenotype: 'Fragile skin (Scottish Terrier): one copy'
+  conclusion: >-
+    Your dog carries one copy of a missing letter in the gene COL5A1, which builds a collagen of the skin. The one dog
+    known with it, a Scottish Terrier, had one copy. He was first examined at about four years of age, with bowed legs,
+    slipped kneecaps, loose joints, stretchy skin and severe arthritis of the hips; two large skin tears healed poorly.
+    He was alive at about thirteen years. No relative of that dog was tested, so one dog is little to go on. Every sick
+    dog described with a change in this gene had one copy. A dog with one copy passes it to about half of its puppies.
+    Show your vet this result.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Fragile skin (Scottish Terrier): two copies'
+  conclusion: >-
+    Your dog's file shows two copies of a missing letter in the gene COL5A1. No dog with two copies is described: the
+    one dog known with this change had one copy, with skin that stretches and tears easily. Ask for the test to be
+    repeated, and show your vet this result.
+studies:
+- note: pmid-39175162
+  quote: q22
+  role: anchor
+  trait: fragile_skin
+  population: >-
+    One Scottish Terrier with fragile skin and loose joints; 142 whole genomes of other dogs
+  study_design: case report
+  statistical_test: >-
+    Reading the whole genome of the sick dog and looking for the change in the other genomes
+  curator: claude-fable-5-2

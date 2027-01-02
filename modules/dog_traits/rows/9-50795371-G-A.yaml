@@ -1,0 +1,62 @@
+gene: COL5A1
+group: fragile_skin_lead
+trait: fragile_skin
+verdict: added
+verdict_reason: >-
+  Glycine to glutamate in COL5A1 in one male Maltese with the classical form of Ehlers-Danlos syndrome and torn
+  cruciate ligaments in both knees. Tier B: one sick dog with one copy (pmid-41472142#q1), picked by eye among 43
+  protein-changing changes in one copy that were his alone against 1,664 other genomes because the gene is a known one
+  (pmid-41472142#q2, #q3); his parents were not tested, so that it is new is the authors' guess (pmid-41472142#q4,
+  #q5), and no result is marked a risk. The collagen fibrils of his skin were uneven and ragged (pmid-41472142#q9);
+  what the change does to the protein is predicted (pmid-41472142#q10). The report says the finding confirmed and
+  refined the diagnosis (pmid-41472142#q13) and leaves open whether the syndrome led to the torn ligaments
+  (pmid-41472142#q14). The place is printed on another assembly (pmid-41472142#q11, #q12) as glycine 743 on
+  XM_038548863.1: carried to CanFam3.1 by the letters on both sides it is 9:50795371 G>A, forward strand, a glycine
+  codon that the change turns into glutamate, counted as 941 on XM_022423936.1.
+tier:
+  value: B
+  cites:
+  - pmid-41472142#q1
+  - pmid-41472142#q4
+flags:
+- token: 'position_from_codon'
+  cites:
+  - pmid-41472142#q11
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Fragile skin (Maltese): no copies'
+  conclusion: >-
+    Your dog has the ordinary pair here in the gene COL5A1, and not the change found in one Maltese with fragile skin.
+    Other changes, in this gene and others, bring fragile skin, and this result does not read them all. A dog with
+    these signs still needs a vet.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Fragile skin (Maltese): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene COL5A1, which builds a collagen of the skin. The one dog
+    known with it, a male Maltese, had one copy. He was lame at eleven months of age with torn ligaments in both knees,
+    and his skin was so fragile that it tore when he was combed; it was stretchy, and his wrists and ankles were loose.
+    Five years after his knees were operated on he was not lame, though at times he sat down and was unwilling to walk.
+    Whether the skin illness led to the torn ligaments is not known. His parents were not tested, so one dog is little
+    to go on. Every sick dog described with a change in this gene had one copy. A dog with one copy passes it to about
+    half of its puppies. Show your vet this result.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Fragile skin (Maltese): two copies'
+  conclusion: >-
+    Your dog's file shows two copies of the A version in the gene COL5A1. No dog with two copies is described: the one
+    dog known with this change had one copy, with skin that stretches and tears easily. Ask for the test to be
+    repeated, and show your vet this result.
+studies:
+- note: pmid-41472142
+  quote: q1
+  role: anchor
+  trait: fragile_skin
+  population: >-
+    One male Maltese with fragile skin, loose joints and torn knee ligaments; 1,664 other dog genomes
+  study_design: case report
+  statistical_test: >-
+    Reading the whole genome of the sick dog, looking for the change in the other genomes, and looking at his skin
+    under the electron microscope
+  curator: claude-fable-5-2
