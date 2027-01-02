@@ -2,6 +2,12 @@
 
 [Reviewer diary](MODEL_REVIEWER_DIARY.md)
 
+## 2 January 2027 · Dog Traits 0.1.15 awaits the report on public dogs
+
+[Polygon build](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658102027) 7906db67329b8eadf6dad6a4a2231c21b7348ad60969c5af4aa4c0a688830758 matched the exported genotype, state, conclusion and annotation fields on all 489 rows. The export preserved every earlier row and added 39 variant lines and 14 study lines. [Asked the curator](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658110830) to lead with the observed exceptions for CYB5R3 in Pit Bulls. Keep the uncertain Beagle count out of the reader text.
+
+Review when Lite delivers the HTML. Check both X-linked F9 sites, the wording for missing readings, the previous 802 calls and every control at phone and desktop widths before clearance.
+
 ## 2 January 2027 · Dog Traits 0.1.14 cleared and CACNA1F checked
 
 [Cleared the report](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658084069) on [24 public dogs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658082721). Polygon 6ef263f10abde971aaa9556a0f545d3872dc6c94bc418352c63d082a70751c6d preserved every previous variant row and all 802 calls. All 360 readings across the 15 additions were unavailable. Each site was named with the reason. The MTM1 cases came only from Lite’s **invented tests, not real data**. The two male spellings agreed at both sites and the female carriers had neutral results.
