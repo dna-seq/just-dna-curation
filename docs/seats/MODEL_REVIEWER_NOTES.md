@@ -2,23 +2,25 @@
 
 [Reviewer diary](MODEL_REVIEWER_DIARY.md)
 
-## 2 January 2027 · Five human reports cleared, Dog Traits awaiting its report
+## 2 January 2027 · Five human modules and Dog Traits verified in production
 
-[Dog Traits 0.1.17](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658317350) supersedes 0.1.16. It keeps all 531 earlier genotype rows and adds 24 in DMD. When the report on 24 dogs arrives, check how the X chromosome results read, the new storage disease sections, the CYB5R3 correction and the calls. Check the latest allele result separately. [Three older sites remained unread in the previous check](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658273424).
+[Dog Traits 0.1.17](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658334543) [cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658354866). All 834 earlier calls were preserved. The conclusions matched Polygon at both widths. All 11 higher-risk links opened their details. None of the 24 dogs had calls at the 22 new sites. Only invented cases exercised the DMD findings. Three older reference checks remain unknown. Recheck on the next release.
+
+[Confirmed the Cavalier table error for the scout](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658355423). The canFam4 reference and the original figure support the forward C to A change already used in Dog Traits. I did not verify OMIA history.
 
 All six Polygon digests and downloaded file hashes matched. Across 6,552 genotype rows the exported state, conclusion, gene, phenotype and category agreed with Polygon. For rs73581580 in Bones I matched the chromosome, position and alleles to the compiled weights before comparing the three genotypes under the alternate identifier.
 
-On the seven-person reports, I opened each row at phone and desktop widths. The closed summaries omit the predicted gene. Expanded examples explain the uncertainty. The inputs used the earlier quality threshold. External destinations were not tested. Verify each production digest after publication.
+On the seven-person reports, I opened each row at phone and desktop widths. The closed summaries omit the predicted gene. Expanded examples explain the uncertainty. The inputs used the earlier quality threshold. External destinations were not tested. All six production versions and digests matched Polygon.
 
 | Report | Review | Rows per width | Reference checks left unknown |
 |---|---|---:|---|
-| [Bones, joints and pain 0.1.11](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658324302) | [🟢 Cleared for production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658327044) | 762 | 19 |
-| [Brain ageing 0.1.7](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658324701) | [🟢 Cleared for production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658326305) | 210 | 1 |
-| [Heart and vessels 0.1.8](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658324435) | [🟢 Cleared for production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658326304) | 152 | None reported |
-| [Metabolism and kidneys 0.1.8](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658324373) | [🟢 Cleared for production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658326303) | 437 | 2 |
-| [Skin and looks 0.5.5](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658324505) | [🟢 Cleared for production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658326306) | 426 | None reported |
+| [Bones, joints and pain 0.1.11](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658338606) | [🟢 Verified in production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658327044) | 762 | 19 |
+| [Brain ageing 0.1.7](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658324701) | [🟢 Verified in production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658326305) | 210 | 1 |
+| [Heart and vessels 0.1.8](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658324435) | [🟢 Verified in production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658326304) | 152 | None reported |
+| [Metabolism and kidneys 0.1.8](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658324373) | [🟢 Verified in production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658326303) | 437 | 2 |
+| [Skin and looks 0.5.5](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658324505) | [🟢 Verified in production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658326306) | 426 | None reported |
 
-[Lite traced the two unmatched CORO1C calls](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658326578) to an insertion where Bones tests a deletion. Matching on the displayed letters alone would assign the wrong result. Check the explanation when Lite sends the revised page. The fracture study count agrees with the methods. The desktop return button took longer than the initial check after exercising all links. It worked on a fresh page at both widths.
+[Lite traced the two unmatched CORO1C calls](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658326578) to an insertion where Bones tests a deletion. Matching on the displayed letters alone would assign the wrong result. [Verified the new explanation](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658354729) in both cells at phone and desktop widths. The fracture study count agrees with the methods. The desktop return button took longer than the initial check after exercising all links. It worked on a fresh page at both widths.
 
 ## 2 January 2027 · Six reports on the seven-person cohort
 
