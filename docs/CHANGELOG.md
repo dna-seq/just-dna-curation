@@ -1,5 +1,9 @@
 ## 2027-01-02
 
+- **Five human modules are on the test registry with the curator's sentence on the gene a spot most likely acts on** (a prediction by Open Targets, read row by row by the curator): Bones, joints and pain 0.1.11
+  (258 spots), Metabolism and kidneys 0.1.8 (122), Heart and vessels 0.1.8 (35), Skin and looks 0.5.5 (31) and Brain ageing 0.1.7 (75). Each README says what the sentence is and that no experiment tested it. In four
+  modules every changed text gained that sentence and nothing else, and no study line changed. Bones also corrects a count of people in the texts of one UK Biobank study (373,611 for 373,661) and respells 33 internal marks.
+  The READMEs of Bones, Brain ageing and Skin gain the table "What the evidence letters mean". Bones 0.1.10 was the registry's own rebuild. They wait for their pages and the review.
 - **Dog traits: eight more rows, the nineteenth batch, 185 in all.** Eight changes in the dystrophin gene on the X chromosome, behind muscular dystrophy: the Golden Retriever's, two in Cavalier King Charles Spaniels, and one each
   in a Norfolk Terrier, a Border Collie, a line of Australian Labradoodles, Brittany Spaniels and a French Bulldog. A male has one copy of this gene, and each result says what that means. Seven new notes; two papers are held as
   abstracts and their rows say so. The Cavalier's splice change is written as its paper prints it, which OMIA's record does not.

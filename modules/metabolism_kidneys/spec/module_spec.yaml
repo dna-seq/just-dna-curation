@@ -7,5 +7,5 @@ module:
     Urate is a waste product, and a level that stays high raises the chance of gout. Most effects are small, a blood
     test measures urate and blood sugar themselves, and no spot here says who will have gout, a stone or diabetes.
     Not a diagnosis.
-  version: 0.1.7
+  version: 0.1.8
 genome_build: GRCh38

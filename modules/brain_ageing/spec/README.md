@@ -1,4 +1,4 @@
-# Brain ageing, version 0.1.6
+# Brain ageing, version 0.1.7
 
 A module about four conditions of the brain: dementia, stroke, epilepsy and Parkinson's disease. Each row says which
 version of a DNA spot was, on average, a little more or a little less common among people with the condition. **None of
@@ -12,6 +12,9 @@ in it says nothing about APOE.
 **What a person can do matters more than any spot listed here.** For stroke that is blood pressure, smoking, an irregular
 heartbeat, diabetes, weight and exercise. For dementia it is blood pressure, hearing, physical activity, smoking and
 education. Sudden weakness on one side, a drooping face or speech that will not come is an emergency: call an ambulance.
+
+Some results name "the gene it most likely acts on". That is a prediction by Open Targets, a public database, from
+everything known about the region. No experiment tested it, and it can be wrong.
 
 ## What each section is
 
@@ -48,11 +51,18 @@ The report lists one section per entry below.
   study's, and it cannot confirm the first 38. Rare changes in genes such as LRRK2 and GBA have larger effects and are
   not in this module.
 
-## How to read the evidence letter
+## What the evidence letters mean
 
-- **Tiers.** The letter says how well a spot's link to the condition is supported, never how large its effect is.
-  **A**: found in a large study and seen again, pointing the same way, in a separate group of people. **B**: found in
-  one large study, and not firmly seen again. For some stroke spots a follow-up group pointed the same way, but weakly.
+The letter says how well a result is supported, never how large its effect is.
+
+| Letter | What it means |
+|---|---|
+| A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. |
+| B | Found in one very large study at the strict standard such studies use; a check in a separate group of people was not made, or pointed the same way without being strong enough to confirm it. |
+| C | Reported, but below the strict standard that large studies use: a weaker signal, one seen only in people whose parent had the illness, or a small study's finding. |
+| D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. No result in this module has this letter yet. |
+
+For some stroke spots a follow-up group pointed the same way, but weakly, and they have the letter B.
 
 ## The score for Alzheimer's disease
 
@@ -101,6 +111,14 @@ found" means that no figure that can be read as a share for people in general ha
 | Epilepsy of any kind: repeated seizures a doctor diagnoses | 70 to 88 % (Danish twins, two studies) | about 17.7 % (15.5 to 19.9 %) | High overall: common spots explain about a fifth of the differences together, and the spots here only a part of that |
 | Generalised epilepsy: seizures that take in the whole brain from the start | not yet found | about 39.6 % (34.3 to 44.6 %) | Moderate; this is what common spots explain together, and the spots here explain only a part of it |
 | Parkinson's disease: common spots | 27 to 34 % (twins in the United States and Sweden) | about 22 % (18 to 26 %, in patients examined by a clinician) | Moderate: in the United States twin study, the inherited share was 83 % where the disease was found by the age of 50, and 19 % where it was found later. The 47 spots here explain only a part of it |
+
+## What changed in 0.1.7
+
+- **75 spots now name the gene they most likely act on.** Many spots sit beside a gene and not inside one. For these 75, each
+  result says after its first sentence which gene that is, and that it is a prediction from the region which no experiment tested.
+  The prediction is by Open Targets, a public database. At 4 of the spots it names another gene than the one the study printed.
+- **"What the evidence letters mean" is now a table,** with one plain sentence for each letter printed beside a result.
+- No spot, figure, direction or letter changed.
 
 ## What changed in 0.1.6
 

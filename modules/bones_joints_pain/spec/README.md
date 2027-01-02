@@ -1,4 +1,4 @@
-# Bones, joints and pain, version 0.1.9
+# Bones, joints and pain, version 0.1.11
 
 A module about painful joints, long-lasting back pain, migraine, a squeezed nerve at the wrist, broken bones and
 fingers that curl into the palm. Each row says which version of a DNA spot went, on average, with higher or
@@ -13,6 +13,9 @@ It reports eleven of the twelve conditions its plan covers, in fourteen sections
 because osteoarthritis is reported at the hip, at the knee and across all joints, and a broken bone is reported
 at the forearm and at the hip as well as at any site. The twelfth, how likely a person is
 to fall, is not in the module yet.
+
+Some results name "the gene it most likely acts on". That is a prediction by Open Targets, a public database, from
+everything known about the region. No experiment tested it, and it can be wrong.
 
 Curated in just-dna-curation from `modules/bones_joints_pain/`: what the module reports and what counts as
 evidence are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`.
@@ -85,14 +88,21 @@ section per entry.
   who did not, all of European ancestry. Age, being male, diabetes, smoking and heavy drinking all bear on it,
   and a hand surgeon assesses a finger that no longer straightens.
 
-## How to read the evidence letter
+## What the evidence letters mean
 
-- **Tiers.** The letter says how well a spot's link to the condition is supported, never how large its effect is. **S**: it
-  doubles the odds or more, and was found again in a separate group of people; one spot here has it.
-  **A**: found in a large study and found again in a separate group of people. **B**: found in one large study, and not
-  shown to hold in a separate group of people. Where a second group was asked and did not confirm it, or its results conflict, the text
-  says so. For 69 migraine spots a later study of American veterans also found a signal. It printed no direction, so nobody can
-  tell from it whether the two agree.
+The letter says how well a result is supported. Only S also says that the effect is large.
+
+| Letter | What it means |
+|---|---|
+| S | A strong effect that matters by itself, at least double the odds for each copy, and well confirmed. |
+| A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. |
+| B | Found in one very large study, at that study's own strict standard, and not yet confirmed in a separate group of people. |
+| C | Reported, but below the strict standard that large studies use, so the link may be chance. No result in this module has this letter yet. |
+| D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. No result in this module has this letter yet. |
+
+One spot here has the letter S. Where a second group was asked and did not confirm a result, or its results conflict, the text
+says so. For 69 migraine spots a later study of American veterans also found a signal. It printed no direction, so nobody can
+tell from it whether the two agree.
 
 ## How heritable is it
 
@@ -145,6 +155,17 @@ because everyone has some number of them.
 | A weak grip in later life | almost half of people at age 80 | Great Britain, twelve studies; a mark close to the one this section uses (32 kg for men, 19 kg for women) | PMID 25474696 |
 | A finger that catches or locks | about 2 in 100 have been diagnosed with it | patients of health systems in the United States, 2015 to 2023 | PMID 42357875 |
 | Dupuytren's disease: fingers that slowly curl into the palm | 12 in 100 at age 55, 21 at 65 and 29 at 75 | Western countries, ten studies, early signs included | PMID 24263394 |
+
+## What changed in 0.1.11
+
+- **258 spots now name the gene they most likely act on.** Most spots here sit beside a gene and not inside one. For these 258, each
+  result says after its first sentence which gene that is, and that it is a prediction from the region which no experiment tested.
+  The prediction is by Open Targets, a public database. At 25 of the spots it names another gene than the one the study printed.
+- **"What the evidence letters mean" is now a table,** with one plain sentence for each letter printed beside a result.
+- **A count of people is corrected** in the texts of the broken-bone results from one UK Biobank study: 373,611 people had not broken
+  a bone, where earlier versions said 373,661.
+- No spot, effect figure, direction or letter changed. Version 0.1.10 was the registry's own rebuild of 0.1.9 after a format change, with
+  no change of content.
 
 ## What changed in 0.1.9
 

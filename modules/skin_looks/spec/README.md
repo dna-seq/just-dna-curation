@@ -1,4 +1,4 @@
-# Skin and looks, version 0.5.4
+# Skin and looks, version 0.5.5
 
 A module about how skin, hair and eyes look, and about some common skin conditions. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **Most
@@ -6,6 +6,9 @@ associations are small. A few spots have stronger links to eye colour, red hair 
 
 Curated in just-dna-curation from `modules/skin_looks/`: what the module reports and what counts as evidence are in
 its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`. Wrinkles come in a later version.
+
+Some results name "the gene it most likely acts on". That is a prediction by Open Targets, a public database, from
+everything known about the region. No experiment tested it, and it can be wrong.
 
 ## What each trait is
 
@@ -91,6 +94,18 @@ section holds rows of more than one trait, its row names each.
 | Hand eczema | about 41 % (Danish twins, after allowing for atopic dermatitis) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Rough scaly patches from years of sun, which can turn into a skin cancer | not yet found | not yet found | Unknown: the study these rows come from measures no inherited share of its own, and its risk runs largely through skin colour and skin cancer. Of the skin cancers, this module reports only melanoma |
 
+## What the evidence letters mean
+
+The letter says how well a result is supported. Only S also says that the effect is large.
+
+| Letter | What it means |
+|---|---|
+| S | A strong effect that matters by itself and is well confirmed: the spots that studies use to predict eye colour. No result in this module has this letter yet. |
+| A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. |
+| B | Found in one very large study, at the strict standard such studies use, and not yet confirmed in a separate group of people. |
+| C | Reported, but below the strict standard that large studies use, so the link may be chance. No result in this module has this letter yet. |
+| D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. No result in this module has this letter yet. |
+
 ## Predicted eye and hair colour
 
 **What this is.** A guess at eye colour (blue, intermediate or brown) and hair colour (blond, brown, red or black)
@@ -144,6 +159,14 @@ The hair model was tested once, on 272 people set aside beforehand. Nearly all t
 For hair, the most likely colour matched for 69 % of people. That is little, because 65 % of the training people have brown hair, so calling everyone brown would do almost as well.
 It matched for 98 % of people with brown hair and for 45 % of people with black hair. It matched for 19 % of people with red hair and for none of the 47 blond people.
 These figures were measured with a missing DNA place filled in by the training people's average. A result here is given only when every place was read, so the figures describe it only roughly.
+
+## What changed in 0.5.5
+
+- **31 spots now name the gene they most likely act on.** Many spots sit beside a gene and not inside one. For these 31, each
+  result says after its first sentence which gene that is, and that it is a prediction from the region which no experiment tested.
+  The prediction is by Open Targets, a public database. At 2 of the spots it names another gene than the one the study printed.
+- **A new table, "What the evidence letters mean",** gives one plain sentence for each letter printed beside a result.
+- No spot, figure, direction or letter changed.
 
 ## What changed in 0.5.4
 

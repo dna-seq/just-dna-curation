@@ -1,4 +1,4 @@
-# Metabolism and kidneys, version 0.1.7
+# Metabolism and kidneys, version 0.1.8
 
 A module about three things: the level of urate in the blood, kidney stones, and type 2 diabetes. Urate is a waste product the body makes as it recycles old cells and digests some
 foods, and the kidneys clear most of it. When the level stays high for years, crystals can form in a joint, which is
@@ -19,6 +19,9 @@ condition itself, and weight, exercise, diet and age matter far more than any si
 
 Its plan also covers gout as a diagnosis, kidney function, weight and waist, and fatty liver; those sections wait for their studies to be read, and
 will arrive in later versions.
+
+Some results name "the gene it most likely acts on". That is a prediction by Open Targets, a public database, from
+everything known about the region. No experiment tested it, and it can be wrong.
 
 Curated in just-dna-curation from `modules/metabolism_kidneys/`: what the module reports and what counts as evidence
 are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`.
@@ -86,6 +89,13 @@ The letter says how well a result is supported, never how large its effect is.
 | B | Found in one very large study, at the strict standard such studies use, and not yet confirmed in a separate group of people. |
 | C | Reported, but below the strict standard that large studies use, so the link may be chance. No result in this module has this letter yet. |
 | D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. No result in this module has this letter yet. |
+
+## What changed in 0.1.8
+
+- **122 spots now name the gene they most likely act on.** Many spots sit beside a gene and not inside one. For these 122, each
+  result says after its first sentence which gene that is, and that it is a prediction from the region which no experiment tested.
+  The prediction is by Open Targets, a public database. At 8 of the spots it names another gene than the one the study printed.
+- No spot, figure, direction or letter changed.
 
 ## What changed in 0.1.7
 

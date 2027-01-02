@@ -1,4 +1,4 @@
-# Heart and vessels, version 0.1.7
+# Heart and vessels, version 0.1.8
 
 A module about two things: blood pressure, and atrial fibrillation, an irregular and often fast heartbeat. Each row
 says which version of a DNA spot went, on average, with a slightly higher or lower blood pressure reading, or with
@@ -12,6 +12,9 @@ they stand in a minute, and a pulse check or a heart tracing finds atrial fibril
 
 The module's plan also covers the heart muscle and its valves, and the blood vessels; those sections wait for their
 studies to be read, and will arrive in later versions.
+
+Some results name "the gene it most likely acts on". That is a prediction by Open Targets, a public database, from
+everything known about the region. No experiment tested it, and it can be wrong.
 
 Curated in just-dna-curation from `modules/heart_vessels/`: what the module reports and what counts as evidence are
 in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`.
@@ -86,6 +89,13 @@ The letter says how well a result is supported. Only S also says that the effect
 | B | Found in one very large study, at that study's own strict standard, and not yet confirmed in a separate group of people. |
 | C | Reported, but below the strict standard that large studies use, so the link may be chance. No result in this module has this letter yet. |
 | D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. No result in this module has this letter yet. |
+
+## What changed in 0.1.8
+
+- **35 spots now name the gene they most likely act on.** Many spots sit beside a gene and not inside one. For these 35, each
+  result says after its first sentence which gene that is, and that it is a prediction from the region which no experiment tested.
+  The prediction is by Open Targets, a public database. At 5 of the spots it names another gene than the one the study printed.
+- No spot, figure, direction or letter changed.
 
 ## What changed in 0.1.7
 
