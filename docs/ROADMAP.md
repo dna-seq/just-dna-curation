@@ -487,7 +487,7 @@ rows use legitimately, that goes to just-module-creator as a finding rather than
 
 ## RM43 — A reader is shown a tier letter and given nothing to read it with
 **State:** unattended
-**Owner:** curator, with the lead on where the text lives
+**Owner:** curator
 
 **What a reader actually meets.** The report's tier column is ours. Each row ships `flags: tier:B`, and 17 of our
 modules define those letters. A reader sees `B` in a results table beside their own genotype.
@@ -508,8 +508,11 @@ names: the jargon did not come through a tool, it came from us, out of text writ
 
 **What done means.** Each tier gets a reader's sentence, written from scratch rather than cut down from `holds`,
 saying what the evidence behind the row actually is in plain words and how much weight to put on it. The letters
-stay for anyone checking our work. Then the lead settles where that text lives so it reaches a published module
-at all, since today nothing shipped explains them in a reader's register.
+stay for anyone checking our work.
+
+**Where the text lives (lead, 2027-01-02):** in the module's README, which is published with it, as `## What the evidence
+letters mean`, two columns: the letter, and its sentence. just-dna-lite already reads the heritability and baseline tables
+from there; it is asked to put this one behind the information button once the first module carries it.
 
 **Asked for by Anton on 2026-12-23**, who proposed naming the column "Evidence tier" rather than "Tier" and
 putting an information button beside it. Both are right, and the second needs this text to exist before anything
