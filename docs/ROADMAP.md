@@ -384,11 +384,14 @@ have to be rewritten for the evidence that exists before a single row is curated
 ## RM36 — The gene a variant acts on, instead of the gene it sits next to
 **State:** unattended
 **Owner:** curator
-**ETA:** the sample of 30 places about 2027-01-03 (the lead's estimate); the rest after it
+**ETA:** bones_joints_pain about 2027-01-03 (the lead's estimate); the other four modules after its counts
 
 **2027-01-02:** the count has grown to 1,405 results: bones_joints_pain 697, metabolism_kidneys 282, brain_ageing 220, heart_vessels 113,
-skin_looks 93. The curator asks Open Targets about 30 places of bones first, and reports how many get a clear gene and how
-often it is another one than we name; the other modules follow only if that is worth it.
+skin_looks 93. Of 30 drawn at random from bones, Open Targets names our gene clearly for 14, another gene for 2, a gene weakly for 5
+and nothing for 9. Clear means: a finding for the row's own trait, the same gene first in every such finding, and a score of at least
+0.5. So the rest of bones goes on, on three conditions: the text says that the gene is a prediction and was not tested in an
+experiment; the curator reads each result whose gene would change; and agreement with the nearest gene is not counted as proof, since
+the score is thought to use distance itself (the curator checks that). Unclear results keep their text.
 
 Anton, 2026-12-23, asked whether eQTLGen phase 1 could become a module or improve the ones we have. Three seats
 answered him; this is the one plan they converge on, so he gets a decision rather than three opinions.
