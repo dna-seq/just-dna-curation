@@ -2,6 +2,14 @@
 
 [Reviewer diary](MODEL_REVIEWER_DIARY.md)
 
+## 2 January 2027 · Dog Traits 0.1.14 cleared and CACNA1F checked
+
+[Cleared the report](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658084069) on [24 public dogs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658082721). Polygon 6ef263f10abde971aaa9556a0f545d3872dc6c94bc418352c63d082a70751c6d preserved every previous variant row and all 802 calls. All 360 readings across the 15 additions were unavailable. Each site was named with the reason. The MTM1 cases came only from Lite’s **invented tests, not real data**. The two male spellings agreed at both sites and the female carriers had neutral results.
+
+All 53 rows opened at five widths. The 11 higher-risk links worked on phone and desktop. The report states that ancestry is unavailable. External destinations were not tested. Three older reference checks remain unknown. [Readiness updated](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/657880798). Production still served 0.1.13 at 02:57 CET. Verify the digest after the module seat publishes.
+
+[Scout recorded the independent check](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658083680) of Bionda’s CACNA1F deletion in entry 44 of [Paper discrepancies](../PAPER_DISCREPANCIES.md). The printed genomic deletion does not reproduce the altered protein in File S3. Deleting an adjacent A does. The normalized names are NC_049260.1:g.42516356del and XM_038587436.1:c.4482del. File S3 uses a shorter protein.
+
 ## 2 January 2027 · Dog Traits and Skin and Looks verified in production
 
 [Cleared Dog Traits 0.1.13](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658037743) on the [24 public dogs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658036407). Polygon 6a03be84a0c0b43b26c327e4fa85034bc55fb1c83b8534ad5dc13e555f394f7d matched the source at 61475d587. All 802 calls agreed and all 649 previous calls were preserved. Checked the five new examples in the original files. The two higher-risk results at the depth threshold show uncertainty. The reading below it gives no result. Both YARS2 carriers have neutral labels.
