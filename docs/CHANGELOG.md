@@ -1,5 +1,7 @@
 ## 2027-01-02
 
+- **Dog traits 0.1.15 is on the test registry** with the curator's seventeenth batch: thirteen more places, 163 in 142 genes, five new sections, all about the blood and how it clots. The export added 39 variant
+  lines and 14 study lines and changed none of 0.1.14. It waits for its page on the public dogs and the review.
 - **Dog traits: thirteen more rows, the seventeenth batch, 163 in all.** Illnesses of the blood and of clotting. Four changes behind red blood cells that break down too early (PKLR, in Beagles, a Pug, two Labrador Retrievers
   and a Miniature Schnauzer), three behind bluish gums from blood that carries oxygen poorly (CYB5R3, in Pomeranians and other small dogs, in Pit Bull Terriers and in one dog of mixed breed), two on the X chromosome behind
   haemophilia B (F9, in a Hovawart family and a Newfoundland family), one behind platelets that do not clump (ITGA2B), one behind blood that does not clot in Miniature Wire-haired Dachshunds (FGA), one behind late bleeding after

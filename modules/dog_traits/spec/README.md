@@ -1,7 +1,7 @@
-# Dog traits, version 0.1.14
+# Dog traits, version 0.1.15
 
-A module about one dog, for the person who lives with it. It reads 150 places in the dog's DNA, in 135 genes, and says what
-each is known to do. Of them, 142 have been linked to illness in dogs. They concern the eyes and ears, the heart, the lungs, the brain, nerves and
+A module about one dog, for the person who lives with it. It reads 163 places in the dog's DNA, in 142 genes, and says what
+each is known to do. Of them, 155 have been linked to illness in dogs. They concern the eyes and ears, the heart, the lungs, the brain, nerves and
 muscles, the bones and joints, the bladder, the gut, the blood, the skin, the jaw, mouth and teeth, the paws, the defence against infections, and the way a dog handles
 some common medicines. One more
 goes with legs a little shorter than usual, and two with a blood test that can be misread in a healthy dog. Five decide the
@@ -149,7 +149,10 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
   wound. A change in the gene ANO6 is known from German Shepherds and is linked to bleeding with two copies. A change in the
   gene P2RY12 is known from Greater Swiss Mountain Dogs; with it a dog seldom bleeds by itself but can bleed heavily after an
   operation. One dog with a single copy of it bled too, so one copy carries a warning as a precaution. We do not know
-  whether this change alone caused the bleeding. A vet should know before any operation or tooth extraction.
+  whether this change alone caused the bleeding. A change in the gene ITGA2B was found in two littermates of mixed breed, which had pinpoint
+  bleeding in the skin and bruises; the female bled heavily from the gums when her teeth came through. Their platelets did not clump, and
+  the protein the gene makes was not found on them. One litter is little to go on. A vet should know before any operation or tooth
+  extraction.
 - **A clotting test that is slow in a dog that does not bleed (prekallikrein deficiency):** a change in the gene KLKB1, found in
   one dog. A common blood test, the aPTT, was slow in it, and yet it did not bleed. We have read only the study's summary. A
   vet should still look for other causes of a slow test, because some of them do make a dog bleed.
@@ -417,6 +420,42 @@ Curated in just-dna-curation from `modules/dog_traits/`: what the module reports
   copy at all, so the illness has another cause as well. It starts in young dogs with hair loss, crusts and red patches of skin, and later
   the joints often hurt badly. Medicines that calm the defence often help only for a time. About 12 in 100 German Shorthaired Pointers
   without the illness had one copy in the study, and no dog with one copy had the illness.
+- **Lasting anaemia because red blood cells break down too early (pyruvate kinase deficiency):** four changes in the gene PKLR. Red
+  blood cells carry oxygen, and anaemia means too few of them: the dog is pale and tires easily. The first was studied in Beagles, where
+  the anaemic dogs of the study had two copies. They were found at two years of age on average, the youngest at seven months and the
+  oldest at nine years. The other three are each known from one dog or one litter: one Miniature Schnauzer with two copies, whose very
+  low red cell count was found at five months and stayed for the two years she was followed; two Labrador Retriever littermates with two
+  copies and severe anaemia; and one Pug with two copies, which had severe anaemia in her first year and coped well with it at two years.
+  For the Labrador and the Pug changes the module marks no result as a risk, because one litter or one dog is little to go on. A blood
+  count is a first step at the vet. A grown dog with two copies and a normal blood count should have the test repeated.
+- **Bluish gums from blood that carries oxygen poorly (hereditary methaemoglobinaemia):** three changes in the gene CYB5R3. The gums
+  and tongue look bluish all the time and the blood is dark. The signs were mostly mild in the dogs studied, and some dogs fainted on
+  exertion. The first was found in Pomeranians and other small dogs: seventeen sick dogs in two studies had two copies, and ten dogs
+  without the illness had none of the change. The second was found in Pit Bull Terriers and dogs of mixed breed: seven sick Pit Bull
+  Terriers and four sick dogs of mixed breed had two copies. Three more sick Pit Bull Terriers had one copy only, and the authors say that
+  they may have missed a second change in them. The study reports this change for no healthy dog, so it is not known how many healthy dogs
+  carry it. The third was found in one dog of mixed breed with two copies, and the module marks no result for it as a risk. Bluish gums
+  have other causes, some of them urgent, so a dog with bluish gums needs a vet. A blood test for methaemoglobin is a first step.
+- **Bleeding that is hard to stop, because clotting factor IX is missing (haemophilia B):** two changes in the gene F9, which lies on
+  the X chromosome. A male has one X chromosome and so one copy of this gene; a female has two. The first is one missing letter just
+  before the gene, found in one family of Hovawarts. The one sick male tested made 2 % of the usual amount of clotting factor IX, and four
+  more males of the family bled again and again and were put to sleep. None of 720 unrelated Hovawarts carried it. The second is one added
+  letter, found in one family of Newfoundlands and their crosses with Standard Poodles. All four sick males tested had it, and they bled
+  severely: into the chest, under the skin and into joints. None of 75 other Newfoundlands carried it. Females with one changed copy
+  carried the change in both families. About half of such a female's sons get the change and have haemophilia B, and about half of her
+  daughters carry it as she does. A vet can measure factor IX, and should know of the result before any operation.
+- **Bleeding because blood clots do not form, or dissolve too soon:** two changes in two genes. The one in the gene FGA was studied in
+  Miniature Wire-haired Dachshunds. With two copies the blood holds too little fibrinogen to measure, the protein that clots are made of,
+  so it does not clot. The sick dogs tested, all of one family, had two copies, and none of 393 healthy Dachshunds did. Three littermates
+  bled heavily at seven weeks, two days after a chip was set. The one in the gene SERPINE1 was studied in English Springer Spaniels. With
+  two copies, bleeding starts or comes back days or weeks after an operation or an injury, because clots dissolve too soon. Three English
+  Springer Spaniels and one Welsh Springer Spaniel with such bleeding had two copies, and none of about 200 English Springer Spaniels
+  without known bleeding did. One English Springer Spaniel that bled again and again after castration did not carry the change, so such
+  bleeding has other causes too. A vet should know of two copies of either change before any operation, injection or tooth extraction.
+- **Small red blood cells with weak, wasting muscles from youth (dyserythropoietic anaemia with muscle illness):** a change in the gene
+  EHBP1L1, found in two Labrador Retriever brothers with two copies. Both were young when very small red blood cells were found by chance
+  in their blood, and both had weak hind legs and wasting muscles. Only this one litter is known, and the authors say that the way the
+  illness is passed on is not proven, so the module marks no result as a risk. A blood count is a first step at the vet.
 - **Coat colour: brown, solid black, or red to yellow:** five changes that are read together. Brown needs two changes, from
   any of three places. One copy of the solid black change is enough. Two copies of the red change hide the other two in the coat,
   though not in the nose. A coat colour is neither good nor bad for the dog.
@@ -454,7 +493,7 @@ puppies, and the bladder stones of cystine.
 | Legs a little shorter than usual on a body of ordinary length | not applicable | not applicable | One change goes with it in working Labradors that carry it twice; it is a matter of build, not an illness |
 | Bladder stones of cystine, from a leak the kidney cannot stop (cystinuria) | not yet found | not yet found | One change goes with the stones in Australian Cattle Dogs that carry it twice, and in some males that carry it once; for females with one copy the risk is uncertain, and how many dogs with one copy form stones is not known; another change goes with the stones in Newfoundlands that carry it twice, and carriers in the study showed no signs; one more change goes with a leak of cystine in one family of Miniature Pinschers that carry it once |
 | Paws that feel no pain and can be injured (acral mutilation syndrome) | not applicable | not applicable | One change goes with it in four sporting breeds, in dogs that carry it twice; in other breeds the risk is less certain |
-| Heavy bleeding after surgery or injury, from platelets that do not work well | not applicable | not applicable | One change goes with it in German Shepherds that carry it twice, and another in Greater Swiss Mountain Dogs, where a dog with one copy bled too |
+| Heavy bleeding after surgery or injury, from platelets that do not work well | not applicable | not applicable | One change goes with it in German Shepherds that carry it twice, and another in Greater Swiss Mountain Dogs, where a dog with one copy bled too; one more change was found in two littermates of mixed breed, whose platelets lacked the protein the gene makes |
 | A clotting test that is slow in a dog that does not bleed (prekallikrein deficiency) | not applicable | not applicable | One change was found in a single dog; it is not known to make a dog ill |
 | Painful sores in the mouth, with gums that draw back and lost teeth (catalase deficiency) | not applicable | not applicable | One change goes with it in some dogs that carry it twice; how many such dogs stay well is not known |
 | Muscles that tire and grow weak from early life (congenital myasthenic syndrome) | not applicable | not applicable | One change goes with it in Jack Russell Terriers that carry it twice; a second change, in COLQ, goes with it in one family of Labrador Retrievers |
@@ -512,13 +551,18 @@ puppies, and the bladder stones of cystine.
 | Male puppies that grow weak in their first weeks and die young (X-linked myotubular myopathy) | not applicable | not applicable | Two changes on the X chromosome go with it in male puppies, one in a family of Rottweilers and one in a family of Boykin Spaniels; females with one copy were healthy |
 | A stored sugar that fills muscle and heart, with vomiting and weakness (Pompe disease) | not applicable | not applicable | One change goes with it in Finnish and Swedish Lapphunds that carry it twice |
 | Scaling skin, hair loss and sore joints from the dog's own defence (exfoliative cutaneous lupus erythematosus) | not applicable | not applicable | One change goes with it in German Shorthaired Pointers and Vizslas that carry it twice; one sick dog of 24 did not carry it |
+| Lasting anaemia because red blood cells break down too early (pyruvate kinase deficiency) | not applicable | not applicable | One change goes with it in Beagles that carry it twice; three more were each found in one dog or one litter: a Pug, two Labrador Retriever littermates and a Miniature Schnauzer |
+| Bluish gums from blood that carries oxygen poorly (hereditary methaemoglobinaemia) | not applicable | not applicable | Two changes go with it in dogs that carry one of them twice: one in Pomeranians and other small dogs, one in Pit Bull Terriers, where three sick dogs had a single copy; a third was found in one dog of mixed breed |
+| Bleeding that is hard to stop, because clotting factor IX is missing (haemophilia B) | not applicable | not applicable | Two changes on the X chromosome go with it in males, one in a family of Hovawarts and one in a family of Newfoundlands and their crosses; females with one copy carry it |
+| Bleeding because blood clots do not form, or dissolve too soon | not applicable | not applicable | One change goes with blood that does not clot in Miniature Wire-haired Dachshunds that carry it twice, and another with late bleeding after surgery in English Springer Spaniels that carry it twice; one sick spaniel of five did not carry it |
+| Small red blood cells with weak, wasting muscles from youth (dyserythropoietic anaemia with muscle illness) | not applicable | not applicable | One change was found in two Labrador Retriever littermates |
 | Coat colour: brown, solid black, or red to yellow | not applicable | not applicable | Each change sets the colour by itself or together with one of the others |
 
 ## What this module cannot tell you
 
 - **Nothing about how common a version is.** No reference collection for dogs supports a word such as "rare". Where a count is
   given, it is a count of the dogs in one named study or screen.
-- **Nothing about the genes left out.** This is an early version with 150 places. Many more inherited illnesses
+- **Nothing about the genes left out.** This is an early version with 163 places. Many more inherited illnesses
   are known and not yet in it, and so are the coat's pattern (ASIP) and the diluted blue or fawn coat (MLPH). Their absence
   says nothing about your dog.
 - **A place missing from a dog's file is not a result.** Many files list only the places where the dog differs from the reference
@@ -530,6 +574,16 @@ puppies, and the bladder stones of cystine.
   letters. We have not seen a dog's file with this change.
 - **The haemophilia result can be missed in a male.** He has one X chromosome, and some files write one letter there instead of
   two. The place may then be shown as not read, even in a dog that has the change.
+
+## What changed in 0.1.15
+
+- **Thirteen more places,** all of them about the blood and how it clots. Five sections are new: anaemia from red blood cells that
+  break down too early, bluish gums from blood that carries oxygen poorly, haemophilia B, bleeding because clots do not form or dissolve
+  too soon, and small red blood cells with weak muscles.
+- The section on platelets that do not work well gained one place.
+- Two of the new places lie on the X chromosome, in the gene F9. Their texts say what a result means for a male, which has one copy,
+  and for a female, which has two.
+- Four of the thirteen mark no result as a risk, because the evidence is one dog or one litter.
 
 ## What changed in 0.1.14
 
@@ -681,7 +735,8 @@ The first release: ten places in the DNA, in four sections.
   PMID 22719266 for SEL1L; PMID 25668033 for VLDLR; PMID 27566131 for SNX14; PMID 31083464 for SCN8A; PMID 24019744 for SAG;
   PMID 33606121 for IFT122; PMID 29643404 for NAPEPLD; PMID 32150563 for LAMP3; PMID 22384142 for PKP1; PMID 25659135 for HES7;
   PMID 27485430 for P3H2; PMID 32183361 for YARS2; PMID 28107443 for PLA2G6; PMID 24001348 for SLC7A9;
-  PMID 34828429 for LAMA2; PMID 33407862 for SGCA; PMID 37628692 for SGCD; PMID 34654610 for LARGE1; PMID 23457621 for GAA; PMID 32028618 for UNC93B1; PMID 35244154 for DNM2; PMID 34791225 for ABHD5; PMID 26506231 for SLC27A4; PMID 32344723 for DSG1; PMID 34250689 for LAMA3; PMID 32906717 for LAMB3; PMID 27878870 for PLEC; PMID 25664165 and 32417001 for MTM1. Positions and dog counts of the disease changes: Donner 2023 (PMID 36848397).
+  PMID 34828429 for LAMA2; PMID 33407862 for SGCA; PMID 37628692 for SGCD; PMID 34654610 for LARGE1; PMID 23457621 for GAA; PMID 32028618 for UNC93B1; PMID 35244154 for DNM2; PMID 34791225 for ABHD5; PMID 26506231 for SLC27A4; PMID 32344723 for DSG1; PMID 34250689 for LAMA3; PMID 32906717 for LAMB3; PMID 27878870 for PLEC; PMID 25664165 and 32417001 for MTM1;
+  PMID 22805166 and 41463922 for PKLR; PMID 29356095 and 33293645 for CYB5R3; PMID 30846504 and 34680886 for F9; PMID 34356081 for FGA; PMID 40470612 for SERPINE1; PMID 36011338 for EHBP1L1; PMID 26764135 for ITGA2B. Positions and dog counts of the disease changes: Donner 2023 (PMID 36848397).
 - **Positions.** The rows stand on CanFam3.1, the assembly their papers use. For the published tables each position is recomputed on
   the newest assembly, ROS_Cfam_1.0, and its letters are checked there. The papers for the brown and red changes print no position,
   so those four were worked out from the protein change on CanFam3.1; the solid black one comes from a later paper (PMID 31658272).
