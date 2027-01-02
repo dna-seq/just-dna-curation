@@ -1,5 +1,8 @@
 ## 2027-01-02
 
+- **Metabolism and kidneys 0.1.7, Lactose tolerance 2.0.6 and Heart and vessels 0.1.7 are in production** (`just-dna-seq`, 2 January, 05:42 UTC), each with the digest the test registry gave it. Each README gained "How common is it" and
+  "What the evidence letters mean". The model-reviewer cleared each on its page of seven people. Lactose's eight texts no longer print a P value; nothing a reader meets changed in the other two. Sleep 1.0.22 and Statins
+  0.3.10 are held for a corrected page, both over a fault of the page and not of the module; Cholesterol 3.0.19 waits for its verdict.
 - **`curate check quotes` knows the heading "Main outcome measures".** Europe PMC glues a heading to the sentence after it, and the blood pressure quote of pmid-11866648 was called not found while it stood in the
   article letter for letter.
 - **`curate check alleles` asks dbSNP when Ensembl's record lacks a panel's letter.** Two sites of statin_response, which define CYP2C9 `*23` and `*38`, failed as "printed on the reverse strand". They are not: Ensembl's

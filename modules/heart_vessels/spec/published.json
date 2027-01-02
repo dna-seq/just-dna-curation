@@ -94,5 +94,17 @@
     "content_signature": "sha256:2af9cfd24ffd2fdd461ff4a74438fde7c7f2421d0cf924928a0c25cb67e46ac8",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2027-01-02T05:00:58+00:00"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/heart_vessels@0.1.7",
+    "namespace": "just-dna-seq",
+    "name": "heart_vessels",
+    "version": "0.1.7",
+    "owner": "just-dna-seq",
+    "artifact_digest": "sha256:14ed622dfaddb97784c26004dba0d5220181c0c16e22228793d83ecb583dfd8e",
+    "content_signature": "sha256:2af9cfd24ffd2fdd461ff4a74438fde7c7f2421d0cf924928a0c25cb67e46ac8",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2027-01-02T05:42:42+00:00"
   }
 ]
