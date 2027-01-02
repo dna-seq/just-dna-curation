@@ -1,4 +1,4 @@
-# Sleep, rhythm and quirks, version 1.0.21
+# Sleep, rhythm and quirks, version 1.0.22
 
 A curiosity module: common DNA variants associated with everyday traits of sleep, timing and small oddities. Each
 row says whether a person's version of a spot went, on average, with a little more or a little less of a trait in a
@@ -22,11 +22,14 @@ study line carries its effect unit; same variants, values and tiers. 1.0.7 says 
 ambidexterity. Where the paper states no dosage model (insomnia, handedness, restless legs; 121 variants) the row says so
 and makes no per-copy claim; same variants and values. For insomnia and handedness that was our mistake, corrected in 1.0.21.
 
-## How to read the evidence letter
+## What changed in 1.0.22
 
-- **Tiers.** The letter says how well a spot's link to the trait is supported, never how large its effect is.
-  **A**: found in a large study and found again in a separate group of people. **B**: found in one large study.
-  **C**: weak in this module's main study, although an earlier study had found it clearly.
+- **Two tables for the reader.** "How common is it" says how many people have insomnia, restless legs or the habit of napping, or write
+  with the left hand, each with the people it was counted in and its source. "What the evidence letters mean" gives one plain sentence for each letter
+  printed beside a result; it replaces the shorter note on letters that stood here.
+- **The 108 left-handedness texts say more plainly where their figure comes from.** The multiple of the odds for each copy comes from the participants of the
+  company 23andMe alone, and the strength of the result was measured across all the studies together. Both were said before, in a longer sentence.
+- Same variants, figures, headlines and letters as 1.0.21.
 
 ## What changed in 1.0.21
 
@@ -183,6 +186,30 @@ section holds rows of more than one trait, its row names each.
 | Restless legs: an urge to move the legs, from a diagnosis or a questionnaire | about 54 % (British adult twins who described their own symptoms; the range of uncertainty runs from 44 to 63 %) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Reaction time: how steady a person was on a short timed test | 28 to 50 % (twins) | about 3 % | Low |
 | Using both hands equally well, as people described it | not yet found | 12 to 15 % (a share of the underlying tendency, from two methods) | Low to moderate |
+
+## How common is it
+
+How many people have each trait or complaint at all, so that "higher odds" means something. Each figure is for the people named beside it, and it may
+differ where you live. Do not multiply a percentage here by the odds of a DNA spot: the answer would be wrong. Keeping time, reaction time, using both
+hands equally well and walking pace have no line: no figure for those exact measures has been read yet.
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Insomnia: trouble sleeping, as people described it themselves | about 12 in 100 by interview, 16 in 100 by their own answers | adults, 47 studies | PMID 40369835 |
+| Left-handedness: which hand people said they write with | about 11 in 100 | worldwide | PMID 32237881 |
+| Restless legs: an urge to move the legs, from a diagnosis or a questionnaire | about 5 in 100 women and 3 in 100 men | adults, 33 countries | PMID 36600470 |
+| Napping: how often people said they nap during the day | about 5 in 100 nap usually and 38 in 100 sometimes | 452,633 British adults of European ancestry, aged 40 to 69 when asked | PMID 33568662 |
+
+## What the evidence letters mean
+
+The letter says how well a result is supported, never how large its effect is.
+
+| Letter | What it means |
+|---|---|
+| A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. |
+| B | Found in one very large study, at the strict standard such studies use, and not yet confirmed in a separate group of people. |
+| C | Reported, but below the strict standard that large studies use, so the link may be chance. |
+| D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. No result in this module has this letter yet. |
 
 ## No weights
 

@@ -1,4 +1,4 @@
-# Metabolism and kidneys, version 0.1.6
+# Metabolism and kidneys, version 0.1.7
 
 A module about three things: the level of urate in the blood, kidney stones, and type 2 diabetes. Urate is a waste product the body makes as it recycles old cells and digests some
 foods, and the kidneys clear most of it. When the level stays high for years, crystals can form in a joint, which is
@@ -63,6 +63,35 @@ module, tells about one person.
 | Urate in the blood: a waste product that raises the chance of gout when it stays high | 30 to 70 % (as the study's introduction gives it from an earlier source, which this module has not read itself) | about 9 % in Europeans and about 12 % in East Asians (8.74 % and 11.87 %, in the study these rows come from) | Moderate: genes matter for the level, and the common spots found so far explain a small part of that |
 | Kidney stones: hard mineral lumps that form in the kidney and hurt when they move | 46 % in women and 57 % in men (a twin study, as a later paper of the same group cites it; this module has not read the twin study itself) | about 19 % (in the study these rows come from) | Moderate: about half of the differences between people in who gets a stone come from genes, and common spots explain under half of that |
 | Type 2 diabetes: blood sugar that stays too high because the body stops responding well to insulin | 69 % among people aged 35 to 60 (as the study these rows come from gives it from an earlier family study, which this module has not read itself) | about 19 % (as a second large study gives it from an earlier source, which this module has not read itself) | High in mid-life: most of the differences between people in who gets it by then come from genes, and common spots explain under a third of that |
+
+## How common is it
+
+How many people have each condition at all, so that "higher odds" means something. Each figure is for the people named beside it, and it may
+differ where you live. "Have it now" and "get it in their lifetime" are different questions. Do not multiply a percentage here by the odds of
+a DNA spot: the answer would be wrong.
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Urate in the blood: a waste product that raises the chance of gout when it stays high | 20 in 100 have high urate; 5 in 100 men and 3 in 100 women have gout | adults in the United States, 2015 to 2016 | PMID 30618180 |
+| Kidney stones: hard mineral lumps that form in the kidney and hurt when they move | 11 in 100 men and 7 in 100 women have had one | adults in the United States, 2007 to 2010, by their own answer | PMID 22498635 |
+| Type 2 diabetes: blood sugar that stays too high because the body stops responding well to insulin | about 31 in 100 get diabetes from age 45 on | Rotterdam, the Netherlands; diabetes of any type, nearly all of it type 2 at that age | PMID 26575606 |
+
+## What the evidence letters mean
+
+The letter says how well a result is supported, never how large its effect is.
+
+| Letter | What it means |
+|---|---|
+| A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. |
+| B | Found in one very large study, at the strict standard such studies use, and not yet confirmed in a separate group of people. |
+| C | Reported, but below the strict standard that large studies use, so the link may be chance. No result in this module has this letter yet. |
+| D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. No result in this module has this letter yet. |
+
+## What changed in 0.1.7
+
+- **Two tables for the reader.** "How common is it" says how many people have high urate, gout, a kidney stone or diabetes, each
+  with the people it was counted in and its source. "What the evidence letters mean" gives one plain sentence for each letter printed beside a result.
+- Same variants, figures, texts and letters as 0.1.6. Six lines at two urate spots write one internal mark without a space; no reader meets it.
 
 ## What changed in 0.1.6
 

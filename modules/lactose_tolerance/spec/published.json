@@ -37,5 +37,17 @@
     "registry_url": "https://module-registry.just-dna.life",
     "published_at": "2026-12-19T01:26:39+00:00",
     "source_commit": "9a5346ea"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/lactose_tolerance@2.0.6",
+    "namespace": "test-just-dna-curation",
+    "name": "lactose_tolerance",
+    "version": "2.0.6",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:51f610bc5c44a5d755f29c673d75cee32a654a48adf79b7030615ef51ab3effa",
+    "content_signature": "sha256:849efab56598147482e53c3a85b11bebddd08be1b4f0f05e2f2b9eb59471f622",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2027-01-02T04:53:30+00:00"
   }
 ]

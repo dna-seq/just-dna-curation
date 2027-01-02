@@ -1,4 +1,4 @@
-# Lactose tolerance and lactase persistence (version 2.0.1)
+# Lactose tolerance and lactase persistence (version 2.0.6)
 
 Babies digest milk sugar with the enzyme lactase. Most adults in the world lose most of that enzyme after childhood. In some
 populations one DNA change, in a switch near the lactase gene, keeps it working. This module reads whether you carry one.
@@ -23,6 +23,26 @@ section holds rows of more than one trait, its row names each.
 |---|---|---|---|
 | Lactase persistence | not yet found | not yet found | Unknown: one variant near the lactase gene largely decides whether lactase stays active in adults, so a heritability figure adds nothing to reading it |
 
+## How common is it
+
+How many people keep digesting milk sugar as adults at all. The figure is for the people named beside it, and it differs a great deal from one
+part of the world to another.
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Lactase persistence | about 72 in 100 in western, southern and northern Europe and 32 in 100 worldwide keep digesting milk sugar | people aged 10 and over, 89 countries; worked out from those who do not, 28 and 68 in 100 | PMID 28690131 |
+
+## What the evidence letters mean
+
+The letter says how well a result is supported, never how large its effect is.
+
+| Letter | What it means |
+|---|---|
+| S | The strongest: a change shown in the laboratory to keep the milk-sugar enzyme working, and linked to measured milk digestion in two or more separate groups of people. |
+| A | Linked to measured milk digestion in one group of people, at a strict standard, with support from a laboratory test. |
+| B | Linked to measured milk digestion only at a looser standard, or a marker that travels with a working change without being one itself. |
+| C | Support from a laboratory test or from how common the change is only, with no measured milk digestion behind it. No result in this module has this letter yet. |
+
 ## What is in it
 
 | Variant | Found mainly in | Tier | Source |
@@ -40,6 +60,14 @@ The papers name the letters on the gene's own strand. The results here use the l
 
 Many genome files list only the spots where a person differs from the reference genome. Where yours does not list one of
 these spots, the result is inferred as the reference version, not read from your DNA.
+
+## What changed in 2.0.6
+
+- **Two tables for the reader.** "How common is it" says how many people keep digesting milk sugar as adults, in Europe and
+  worldwide. "What the evidence letters mean" gives one plain sentence for each letter in the Tier column.
+- **The eight texts for carriers of the four African and Arabian versions no longer print a P value.** The counts of people stay, and they say the same thing
+  in plain numbers.
+- Same variants, results and letters as 2.0.1. Eleven study lines now begin with a capital letter. Versions 2.0.2 to 2.0.5 were the registry's own rebuilds of 2.0.1 after format changes, with no change of content.
 
 ## What changed in 2.0.1
 
