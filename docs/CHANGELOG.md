@@ -1,5 +1,8 @@
 ## 2027-01-02
 
+- **Statin response 0.3.10 is in production** (`just-dna-seq`, 2 January, 06:40 UTC, digest equal to the test registry's). Its README gained "What the evidence letters mean", and two study units at rs12975366 are exact. The
+  model-reviewer first held it over the page's phone layout and its rounding of two rates, both corrected in just-dna-lite; the module did not change. The alleles check of its panel ends unknown over 22 records not read.
+  With it, all six patch versions of 2 January are out.
 - **Sleep, rhythm and quirks 1.0.22 is in production** (`just-dna-seq`, 2 January, 05:55 UTC, digest equal to the test registry's). Its README gained "How common is it" and "What the evidence letters mean", and 108 texts
   on left-handedness are reworded. The model-reviewer first held it, because the page showed a figure of another condition under Keeping time; that figure was the page's, just-dna-lite removed it, and the module did not change.
 - **Cholesterol and blood fats 3.0.19 is in production** (`just-dna-seq`, 2 January, 05:45 UTC, digest equal to the test registry's), cleared by the model-reviewer on its page of seven people. Its README gained "How common

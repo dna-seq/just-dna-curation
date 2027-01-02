@@ -531,8 +531,10 @@ stay for anyone checking our work.
 letters mean`, two columns: the letter, and its sentence. just-dna-lite already reads the heritability and baseline tables
 from there; it was asked on 2 January to put this one behind the information button.
 
-**The sentences are written** (curator, fd01ef4b1) for 22 modules, in each `PROGRESS.md`. Left: the line above the table in the nine
-modules whose S also means a large effect, the README step, and the button in just-dna-lite's report.
+**The sentences are written** (curator, fd01ef4b1) for 22 modules, in each `PROGRESS.md`. **Six READMEs carry the table and are in
+production** (2027-01-02: sleep_rhythm_quirks 1.0.22, metabolism_kidneys 0.1.7, lactose_tolerance 2.0.6, heart_vessels 0.1.7,
+lipidmetabolism 3.0.19, statin_response 0.3.10). Left: the README step in the other sixteen modules, each at its next build, and the
+button in just-dna-lite's report.
 
 **Asked for by Anton on 2026-12-23**, who proposed naming the column "Evidence tier" rather than "Tier" and
 putting an information button beside it. Both are right, and the second needs this text to exist before anything
@@ -545,8 +547,9 @@ rather than remove it.
 **ETA:** 2027-01-03 (the lead's estimate)
 
 **The tables are written** (curator, 02387ed1d, 2027-01-02) for sleep_rhythm_quirks, heart_vessels, metabolism_kidneys,
-lipidmetabolism and lactose_tolerance, each in the module's `PROGRESS.md`. Left: the module seat copies them into the READMEs
-and builds a patch version of each, together with the sentences for the evidence letters (RM43).
+lipidmetabolism and lactose_tolerance, each in the module's `PROGRESS.md`. **The five READMEs carry them and are in production** (2027-01-02: sleep_rhythm_quirks 1.0.22, metabolism_kidneys 0.1.7,
+lactose_tolerance 2.0.6, heart_vessels 0.1.7, lipidmetabolism 3.0.19), each cleared on its page of seven people. Nothing is left for
+the module seat here; the lead closes the item or names what remains.
 
 **Asked for by Anton on 2026-12-24**, reading the cohort report: an odds ratio beside nothing says little, because
 a reader cannot tell 1.3 times a rare thing from 1.3 times a common one. He asked for it per row where a paper
