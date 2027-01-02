@@ -1875,3 +1875,8 @@ Written 2026-12-30, about 17:15 CET, at frida's word for Anton: Fable is nearly 
   (metabolism_kidneys, brain_ageing, heart_vessels, skin_looks) wait for the lead's word on the counts.
 - **The eighteenth dog batch is on main (33a1d9b0d) and announced (658260522).** `check quotes` wants a quote to end on a whole word: where the cached text runs a reference number on to the word ("inheritance16"), the quote
   takes the number (`dog/d20/fix2.py`). The note script's own check does not catch that.
+- **Bones has the predicted gene in 258 rows (2027-01-02).** `effector_genes/apply/apply.py MODULE ALL.tsv READ.tsv ALL.json [--write] [--skip KEYS]` puts the lead's sentence after the first sentence of each result's text and
+  one sentence at the end of `verdict_reason`; `apply/verify.py` shows that nothing else moved; `apply/first.py` lists the shapes of the first sentences beforehand. rs2598100 was skipped: its text names two genes (EPDR1 and
+  SFRP4). The `gene` field never moves. `check rows` and `check reader` exit 0, `check claims` exit 4 as before (unread only), export exit 0. The README sentence for the module seat is at the end of the module's PROGRESS.md.
+  The lead's roadmap line says the other four modules follow one at a time by the same rule, counts posted first, and I ask only where the agreement is much lower than in bones. Order: metabolism_kidneys, brain_ageing,
+  heart_vessels, skin_looks. For each: `ot_all.py MODULE OUT.json 5`, `ot_read.py`, a `read45.py` of its own for the rows with another gene, then `apply.py`. The kit release v0.8.60 is held for the batch of 3 January, 10:06 CET.

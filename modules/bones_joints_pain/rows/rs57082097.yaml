@@ -6,12 +6,14 @@ verdict: added
 verdict_reason: >-
   A genome-wide significant variant of Riesmeijer 2024 for Dupuytren's disease, Supplementary Data 3
   (pmid-38172110#q86): the table prints A as the effect allele, odds ratio 1.26 with an interval of 1.19-1.34, P
-  1.44x10-11, in a meta-analysis of six studies with 11,320 cases and 47,023 controls. Supplementary Data 5
-  prints its position on the current genome build, chromosome 20 at 40423486, its other allele G, the effect
-  allele on 6.88 % of chromosomes, and the gene nearest it (pmid-38172110#q174). Tier B: in FinnGen, the paper's
-  replication cohort, the effect does not meet this module's rule for a replication (pmid-38172110#q174). The
-  paper marks this variant in bold as newly reported. No weight. Gene: MAFB, the gene the paper names as nearest,
-  a label and not a claim about cause.
+  1.44x10-11, in a meta-analysis of six studies with 11,320 cases and 47,023 controls. Supplementary Data 5 prints its
+  position on the current genome build, chromosome 20 at 40423486, its other allele G, the effect allele on 6.88 % of
+  chromosomes, and the gene nearest it (pmid-38172110#q174). Tier B: in FinnGen, the paper's replication cohort, the
+  effect does not meet this module's rule for a replication (pmid-38172110#q174). The paper marks this variant in bold
+  as newly reported. No weight. Gene: MAFB, the gene the paper names as nearest, a label and not a claim about cause.
+  Gene the spot most likely acts on: MAFB, put first by Open Targets (data version 26.09) for the one finding of this
+  trait at this place, score 0.58; the same gene as the row names. It is a prediction that counts the distance to the
+  gene among its inputs, so agreement with the nearest gene proves nothing, and no experiment tested it.
 tier:
   value: B
   cites:
@@ -33,39 +35,42 @@ genotypes:
   state: risk
   phenotype: 'Dupuytren: 2 A (1.26× odds/copy)'
   conclusion: >-
-    At this spot in or beside the MAFB gene you carry two copies of A. Dupuytren's disease thickens the tissue just
-    under the skin of the palm, so that over years one or more fingers curl towards the palm and will not
-    straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of A went with 1.26
-    times the odds of having it. That is about 26 % higher odds per copy. A is on about 6.88 % of chromosomes in the
-    study. A separate Finnish study looked at this spot and did not confirm it: its result there was too weak to
-    tell from chance. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age,
-    being male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by
-    looking at and feeling the palm, which no DNA file can do.
+    At this spot in or beside the MAFB gene you carry two copies of A. The gene it most likely acts on is MAFB. This is
+    a prediction from the region and was not tested in an experiment. Dupuytren's disease thickens the tissue just under
+    the skin of the palm, so that over years one or more fingers curl towards the palm and will not straighten. In a
+    study of 11,320 people with the condition and 47,023 without it, each copy of A went with 1.26 times the odds of
+    having it. That is about 26 % higher odds per copy. A is on about 6.88 % of chromosomes in the study. A separate
+    Finnish study looked at this spot and did not confirm it: its result there was too weak to tell from chance.
+    Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being male, diabetes,
+    smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking at and feeling the
+    palm, which no DNA file can do.
 - genotype: A/G
   state: risk
   phenotype: 'Dupuytren: 1 A (1.26× odds/copy)'
   conclusion: >-
-    At this spot in or beside the MAFB gene you carry one copy of A and one of G. Dupuytren's disease thickens the
-    tissue just under the skin of the palm, so that over years one or more fingers curl towards the palm and will
-    not straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of A went with
-    1.26 times the odds of having it. That is about 26 % higher odds per copy. A is on about 6.88 % of chromosomes
-    in the study. A separate Finnish study looked at this spot and did not confirm it: its result there was too weak
-    to tell from chance. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age,
-    being male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by
-    looking at and feeling the palm, which no DNA file can do.
+    At this spot in or beside the MAFB gene you carry one copy of A and one of G. The gene it most likely acts on is
+    MAFB. This is a prediction from the region and was not tested in an experiment. Dupuytren's disease thickens the
+    tissue just under the skin of the palm, so that over years one or more fingers curl towards the palm and will not
+    straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of A went with 1.26
+    times the odds of having it. That is about 26 % higher odds per copy. A is on about 6.88 % of chromosomes in the
+    study. A separate Finnish study looked at this spot and did not confirm it: its result there was too weak to tell
+    from chance. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being male,
+    diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking at and
+    feeling the palm, which no DNA file can do.
 - genotype: G/G
   state: neutral
   phenotype: 'Dupuytren: 0 A copies'
   conclusion: >-
-    At this spot in or beside the MAFB gene you carry two copies of G, and none of the A version this study
-    measured. Dupuytren's disease thickens the tissue just under the skin of the palm, so that over years one or
-    more fingers curl towards the palm and will not straighten. In a study of 11,320 people with the condition and
-    47,023 without it, each copy of A went with 1.26 times the odds of having it. That is about 26 % higher odds per
-    copy. You carry none of that version, so nothing is added or taken away here. A is on about 6.88 % of
-    chromosomes in the study. A separate Finnish study looked at this spot and did not confirm it: its result there
-    was too weak to tell from chance. Everyone studied had European ancestry, so the figure may read differently
-    elsewhere. Age, being male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon
-    can see it by looking at and feeling the palm, which no DNA file can do.
+    At this spot in or beside the MAFB gene you carry two copies of G, and none of the A version this study measured.
+    The gene it most likely acts on is MAFB. This is a prediction from the region and was not tested in an experiment.
+    Dupuytren's disease thickens the tissue just under the skin of the palm, so that over years one or more fingers curl
+    towards the palm and will not straighten. In a study of 11,320 people with the condition and 47,023 without it, each
+    copy of A went with 1.26 times the odds of having it. That is about 26 % higher odds per copy. You carry none of
+    that version, so nothing is added or taken away here. A is on about 6.88 % of chromosomes in the study. A separate
+    Finnish study looked at this spot and did not confirm it: its result there was too weak to tell from chance.
+    Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being male, diabetes,
+    smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking at and feeling the
+    palm, which no DNA file can do.
 studies:
 - note: pmid-38172110
   quote: q86

@@ -6,12 +6,14 @@ verdict: added
 verdict_reason: >-
   A genome-wide significant variant of Riesmeijer 2024 for Dupuytren's disease, Supplementary Data 3
   (pmid-38172110#q50): the table prints A as the effect allele, odds ratio 0.79 with an interval of 0.76-0.82, P
-  6.96x10-32, in a meta-analysis of six studies with 11,320 cases and 47,023 controls. Supplementary Data 5
-  prints its position on the current genome build, chromosome 8 at 25987483, its other allele C, the effect
-  allele on 70.3 % of chromosomes, and the gene nearest it (pmid-38172110#q138). Tier A: it replicated in
-  FinnGen, an independent cohort, at the threshold the paper set for all 85 lookups, with the same allele and the
-  same direction (pmid-38172110#q138). No weight. Gene: EBF2, the gene the paper names as nearest, a label and
-  not a claim about cause.
+  6.96x10-32, in a meta-analysis of six studies with 11,320 cases and 47,023 controls. Supplementary Data 5 prints its
+  position on the current genome build, chromosome 8 at 25987483, its other allele C, the effect allele on 70.3 % of
+  chromosomes, and the gene nearest it (pmid-38172110#q138). Tier A: it replicated in FinnGen, an independent cohort, at
+  the threshold the paper set for all 85 lookups, with the same allele and the same direction (pmid-38172110#q138). No
+  weight. Gene: EBF2, the gene the paper names as nearest, a label and not a claim about cause. Gene the spot most
+  likely acts on: EBF2, put first by Open Targets (data version 26.09) for the one finding of this trait at this place,
+  score 0.89; the same gene as the row names. It is a prediction that counts the distance to the gene among its inputs,
+  so agreement with the nearest gene proves nothing, and no experiment tested it.
 tier:
   value: A
   cites:
@@ -33,36 +35,39 @@ genotypes:
   state: protective
   phenotype: 'Dupuytren: 2 A (0.79× odds/copy)'
   conclusion: >-
-    At this spot in or beside the EBF2 gene you carry two copies of A. Dupuytren's disease thickens the tissue just
-    under the skin of the palm, so that over years one or more fingers curl towards the palm and will not
+    At this spot in or beside the EBF2 gene you carry two copies of A. The gene it most likely acts on is EBF2. This is
+    a prediction from the region and was not tested in an experiment. Dupuytren's disease thickens the tissue just under
+    the skin of the palm, so that over years one or more fingers curl towards the palm and will not straighten. In a
+    study of 11,320 people with the condition and 47,023 without it, each copy of A went with 0.79 times the odds of
+    having it. That is about 21 % lower odds per copy. A is on about 70.3 % of chromosomes in the study. Everyone
+    studied had European ancestry, so the figure may read differently elsewhere. Age, being male, diabetes, smoking and
+    heavy drinking all bear on this condition, and a hand surgeon can see it by looking at and feeling the palm, which
+    no DNA file can do.
+- genotype: A/C
+  state: protective
+  phenotype: 'Dupuytren: 1 A (0.79× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the EBF2 gene you carry one copy of A and one of C. The gene it most likely acts on is
+    EBF2. This is a prediction from the region and was not tested in an experiment. Dupuytren's disease thickens the
+    tissue just under the skin of the palm, so that over years one or more fingers curl towards the palm and will not
     straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of A went with 0.79
     times the odds of having it. That is about 21 % lower odds per copy. A is on about 70.3 % of chromosomes in the
     study. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being male,
     diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking at and
     feeling the palm, which no DNA file can do.
-- genotype: A/C
-  state: protective
-  phenotype: 'Dupuytren: 1 A (0.79× odds/copy)'
-  conclusion: >-
-    At this spot in or beside the EBF2 gene you carry one copy of A and one of C. Dupuytren's disease thickens the
-    tissue just under the skin of the palm, so that over years one or more fingers curl towards the palm and will
-    not straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of A went with
-    0.79 times the odds of having it. That is about 21 % lower odds per copy. A is on about 70.3 % of chromosomes in
-    the study. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being
-    male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking
-    at and feeling the palm, which no DNA file can do.
 - genotype: C/C
   state: neutral
   phenotype: 'Dupuytren: 0 A copies'
   conclusion: >-
-    At this spot in or beside the EBF2 gene you carry two copies of C, and none of the A version this study
-    measured. Dupuytren's disease thickens the tissue just under the skin of the palm, so that over years one or
-    more fingers curl towards the palm and will not straighten. In a study of 11,320 people with the condition and
-    47,023 without it, each copy of A went with 0.79 times the odds of having it. That is about 21 % lower odds per
-    copy. You carry none of that version, so nothing is added or taken away here. A is on about 70.3 % of
-    chromosomes in the study. Everyone studied had European ancestry, so the figure may read differently elsewhere.
-    Age, being male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it
-    by looking at and feeling the palm, which no DNA file can do.
+    At this spot in or beside the EBF2 gene you carry two copies of C, and none of the A version this study measured.
+    The gene it most likely acts on is EBF2. This is a prediction from the region and was not tested in an experiment.
+    Dupuytren's disease thickens the tissue just under the skin of the palm, so that over years one or more fingers curl
+    towards the palm and will not straighten. In a study of 11,320 people with the condition and 47,023 without it, each
+    copy of A went with 0.79 times the odds of having it. That is about 21 % lower odds per copy. You carry none of that
+    version, so nothing is added or taken away here. A is on about 70.3 % of chromosomes in the study. Everyone studied
+    had European ancestry, so the figure may read differently elsewhere. Age, being male, diabetes, smoking and heavy
+    drinking all bear on this condition, and a hand surgeon can see it by looking at and feeling the palm, which no DNA
+    file can do.
 flags:
 - token: 'replicated_strictly'
   cites:

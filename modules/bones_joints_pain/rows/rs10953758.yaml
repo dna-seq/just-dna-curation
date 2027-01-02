@@ -6,11 +6,14 @@ verdict: added
 verdict_reason: >-
   An independently associated signal of Hatzikotoulas 2025 for osteoarthritis in any joint, Supplementary Table 3
   (pmid-40205036#q231): the table prints A as the effect allele at frequency 0.4878, odds ratio 1.02541 (1.0196 to
-  1.0312), P 3.206e-18, in 459,141 cases and 1,435,655 controls. It is the representative of its signal, the
-  variant with the lowest P across the three outcomes this module reports. Tier B: this meta-analysis has no
-  replication sample, and the earlier osteoarthritis scans that reported many of these loci are inside it, so
-  nothing here is replicated independently (pmid-40205036#q12). No weight. Gene: the gene the variant sits in or
-  beside, as Ensembl names it, a label and not a claim about cause.
+  1.0312), P 3.206e-18, in 459,141 cases and 1,435,655 controls. It is the representative of its signal, the variant
+  with the lowest P across the three outcomes this module reports. Tier B: this meta-analysis has no replication sample,
+  and the earlier osteoarthritis scans that reported many of these loci are inside it, so nothing here is replicated
+  independently (pmid-40205036#q12). No weight. Gene: the gene the variant sits in or beside, as Ensembl names it, a
+  label and not a claim about cause. Gene the spot most likely acts on: FOXP2, put first by Open Targets (data version
+  26.09) for all 7 findings of this trait at this place, scores 0.77 to 0.83; the same gene as the row names. It is a
+  prediction that counts the distance to the gene among its inputs, so agreement with the nearest gene proves nothing,
+  and no experiment tested it.
 tier:
   value: B
   cites:
@@ -33,43 +36,45 @@ genotypes:
   state: risk
   phenotype: 'Osteoarthritis: 2 A (1.025× odds/copy)'
   conclusion: >-
-    At this spot in or beside the FOXP2 gene you carry two copies of the A version. Osteoarthritis is joint disease:
+    At this spot in or beside the FOXP2 gene you carry two copies of the A version. The gene it most likely acts on is
+    FOXP2. This is a prediction from the region and was not tested in an experiment. Osteoarthritis is joint disease:
     the smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In a study that
-    pooled 87 datasets, 459,141 people with osteoarthritis in any joint and 1,435,655 people without, each copy of
-    the A version went with 1.025 times the odds of osteoarthritis in any joint — about 2.5 % higher odds per copy.
-    That is a small difference, and it is typical of this study: none of its hundreds of findings is large. The A
-    version is the less common one, on about 49 % of chromosomes in the study. The study pooled people of several
-    ancestries and is about seven in eight European. This is an average difference between large groups and cannot
-    tell you whether you will develop osteoarthritis in any joint: age, weight, injury and the work a joint has done
-    matter more than any one spot, and hundreds of spots like this one each add a little.
+    pooled 87 datasets, 459,141 people with osteoarthritis in any joint and 1,435,655 people without, each copy of the A
+    version went with 1.025 times the odds of osteoarthritis in any joint — about 2.5 % higher odds per copy. That is a
+    small difference, and it is typical of this study: none of its hundreds of findings is large. The A version is the
+    less common one, on about 49 % of chromosomes in the study. The study pooled people of several ancestries and is
+    about seven in eight European. This is an average difference between large groups and cannot tell you whether you
+    will develop osteoarthritis in any joint: age, weight, injury and the work a joint has done matter more than any one
+    spot, and hundreds of spots like this one each add a little.
 - genotype: A/G
   state: risk
   phenotype: 'Osteoarthritis: 1 A (1.025× odds/copy)'
   conclusion: >-
-    At this spot in or beside the FOXP2 gene you carry one copy of the A version and one of the G version.
+    At this spot in or beside the FOXP2 gene you carry one copy of the A version and one of the G version. The gene it
+    most likely acts on is FOXP2. This is a prediction from the region and was not tested in an experiment.
     Osteoarthritis is joint disease: the smooth cartilage that cushions a joint wears away, and the joint becomes
-    painful and stiff. In a study that pooled 87 datasets, 459,141 people with osteoarthritis in any joint and
-    1,435,655 people without, each copy of the A version went with 1.025 times the odds of osteoarthritis in any
-    joint — about 2.5 % higher odds per copy. That is a small difference, and it is typical of this study: none of
-    its hundreds of findings is large. The A version is the less common one, on about 49 % of chromosomes in the
-    study. The study pooled people of several ancestries and is about seven in eight European. This is an average
-    difference between large groups and cannot tell you whether you will develop osteoarthritis in any joint: age,
-    weight, injury and the work a joint has done matter more than any one spot, and hundreds of spots like this one
-    each add a little.
+    painful and stiff. In a study that pooled 87 datasets, 459,141 people with osteoarthritis in any joint and 1,435,655
+    people without, each copy of the A version went with 1.025 times the odds of osteoarthritis in any joint — about 2.5
+    % higher odds per copy. That is a small difference, and it is typical of this study: none of its hundreds of
+    findings is large. The A version is the less common one, on about 49 % of chromosomes in the study. The study pooled
+    people of several ancestries and is about seven in eight European. This is an average difference between large
+    groups and cannot tell you whether you will develop osteoarthritis in any joint: age, weight, injury and the work a
+    joint has done matter more than any one spot, and hundreds of spots like this one each add a little.
 - genotype: G/G
   state: neutral
   phenotype: 'Osteoarthritis: 0 A copies'
   conclusion: >-
-    At this spot in or beside the FOXP2 gene you carry two copies of the G version, and none of the A version this
-    study measured. Osteoarthritis is joint disease: the smooth cartilage that cushions a joint wears away, and the
-    joint becomes painful and stiff. In a study that pooled 87 datasets, 459,141 people with osteoarthritis in any
-    joint and 1,435,655 people without, each copy of the A version went with 1.025 times the odds of osteoarthritis
-    in any joint — about 2.5 % higher odds per copy. You carry none of that version, so nothing is added or taken
-    away here. That is a small difference, and it is typical of this study: none of its hundreds of findings is
-    large. The A version is the less common one, on about 49 % of chromosomes in the study. The study pooled people
-    of several ancestries and is about seven in eight European. This is an average difference between large groups
-    and cannot tell you whether you will develop osteoarthritis in any joint: age, weight, injury and the work a
-    joint has done matter more than any one spot, and hundreds of spots like this one each add a little.
+    At this spot in or beside the FOXP2 gene you carry two copies of the G version, and none of the A version this study
+    measured. The gene it most likely acts on is FOXP2. This is a prediction from the region and was not tested in an
+    experiment. Osteoarthritis is joint disease: the smooth cartilage that cushions a joint wears away, and the joint
+    becomes painful and stiff. In a study that pooled 87 datasets, 459,141 people with osteoarthritis in any joint and
+    1,435,655 people without, each copy of the A version went with 1.025 times the odds of osteoarthritis in any joint —
+    about 2.5 % higher odds per copy. You carry none of that version, so nothing is added or taken away here. That is a
+    small difference, and it is typical of this study: none of its hundreds of findings is large. The A version is the
+    less common one, on about 49 % of chromosomes in the study. The study pooled people of several ancestries and is
+    about seven in eight European. This is an average difference between large groups and cannot tell you whether you
+    will develop osteoarthritis in any joint: age, weight, injury and the work a joint has done matter more than any one
+    spot, and hundreds of spots like this one each add a little.
 studies:
 - note: pmid-40205036
   quote: q231

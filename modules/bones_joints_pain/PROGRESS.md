@@ -590,3 +590,26 @@ One plain sentence for each letter a reader meets beside a result. The letter sa
 | B | Found in one very large study, at that study's own strict standard, and not yet confirmed in a separate group of people. |
 | C | Reported, but below the strict standard that large studies use, so the link may be chance. No result in this module has this letter yet. |
 | D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. No result in this module has this letter yet. |
+
+## The gene a spot most likely acts on (2027-01-02)
+
+Most spots here sit beside a gene and not inside one, and the row's gene is the label its paper prints, usually the nearest gene. For every row whose text says "in or beside", Open Targets was asked which gene the spot most likely acts on (its public service, data version 26.09). A row counts as clear when every finding of the row's own trait at that place puts the same gene first, and every such score is at least 0.5.
+
+| Answer | Rows | What happened to the text |
+|---|---|---|
+| Clear, and the gene the row names | 233 | 232 gained the sentence; one, which names two genes, keeps its text |
+| Clear, and another gene | 45 | read one by one: 25 gained the sentence with the predicted gene, one is the same gene under a newer name and gained it, 19 keep their text |
+| One gene first, but a score under 0.5 | 160 | text kept |
+| The findings name different genes | 75 | text kept |
+| No finding of the row's own trait | 148 | text kept |
+| The place is not held there | 36 | text kept |
+
+So 258 rows, 774 results, now say after their first sentence: "The gene it most likely acts on is X. This is a prediction from the region and was not tested in an experiment." Each of those rows' `verdict_reason` names the data version, the number of findings and the scores. No evidence letter moved, and no `gene` field moved: it keeps the name the paper prints.
+
+**Agreement is not proof.** Open Targets' own documentation lists the distance from the spot to the gene among the inputs of its score, in four forms, so the score leans towards the nearest gene. That 233 clear answers agree with our labels says little, because most of our labels are the nearest gene too. The 19 kept against a clear answer are those with low scores, those with a single finding against a protein-coding gene of ours, and a few read by hand (a gene of sperm cells predicted for a hand condition; a region dense with genes where the prediction changes from spot to spot).
+
+### For the README (for the module seat)
+
+One sentence for the reader's part, where the README says what a result's text holds:
+
+> Some results name "the gene it most likely acts on". That is a prediction by Open Targets, a public database, from everything known about the region. No experiment tested it, and it can be wrong.

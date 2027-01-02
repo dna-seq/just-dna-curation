@@ -1,5 +1,10 @@
 ## 2027-01-02
 
+- **Bones, joints and pain: 258 rows now name the gene the spot most likely acts on.** Most spots sit beside a gene, and the row's gene is the label the paper prints. Open Targets (data version 26.09) was asked for all 697 such rows.
+  Where every finding of the row's own trait puts the same gene first with a score of at least 0.5, each result's text gained "The gene it most likely acts on is X. This is a prediction from the region and was not tested in an
+  experiment." In 232 rows that is the gene the row already names. In 25 it is another gene, each read by the curator first (for example DKK1 for a forearm-fracture spot labelled MBL2), and one is the same gene under its newer name.
+  The other 439 keep their text, 19 of them against a clear answer. No evidence letter and no `gene` field moved. The score counts distance to the gene among its inputs, so agreement with the nearest gene is not proof;
+  the module's PROGRESS.md has the counts.
 - **Dog traits 0.1.16 is on the test registry** with the curator's eighteenth batch: fourteen more places, 177 in 148 genes, four new sections on illnesses in which a missing enzyme lets waste build up
   in the cells, and two more places in the section on a slow failing of the brain. The export added 42 variant lines and 14 study lines, and changed one line of 0.1.15, the reworded one-copy text of the
   Pit Bull Terrier change for bluish gums. It waits for its page on the public dogs and the review.

@@ -5,13 +5,16 @@ trait: trigger_finger
 verdict: added
 verdict_reason: >-
   A genome-wide significant lead of Patel 2022 for trigger finger, appendix Table 3 (pmid-36043126#q17): the table
-  prints T as the effect allele at frequency 0.54, odds ratio 0.82 (0.78-0.86), P 2.76e-14, in a scan of 2,908
-  people treated for trigger finger against 436,579 others in the UK Biobank (pmid-36043126#q3). Tier B: the
-  Finnish sample of 1,485 people with trigger finger and 137,185 without it did not confirm this spot
-  (pmid-36043126#q24), so nothing here has been shown twice. The spot lies inside FTO, the gene best known for its
-  link to body weight. The Finnish sample pointed the same way with a probability of 0.0562, which just misses the
-  usual line of 0.05, so this row is not called replicated. No weight. Gene: FTO, a label for the place and not a
-  claim about cause. Everyone studied was of European ancestry (pmid-36043126#q4).
+  prints T as the effect allele at frequency 0.54, odds ratio 0.82 (0.78-0.86), P 2.76e-14, in a scan of 2,908 people
+  treated for trigger finger against 436,579 others in the UK Biobank (pmid-36043126#q3). Tier B: the Finnish sample of
+  1,485 people with trigger finger and 137,185 without it did not confirm this spot (pmid-36043126#q24), so nothing here
+  has been shown twice. The spot lies inside FTO, the gene best known for its link to body weight. The Finnish sample
+  pointed the same way with a probability of 0.0562, which just misses the usual line of 0.05, so this row is not called
+  replicated. No weight. Gene: FTO, a label for the place and not a claim about cause. Everyone studied was of European
+  ancestry (pmid-36043126#q4). Gene the spot most likely acts on: FTO, put first by Open Targets (data version 26.09)
+  for the one finding of this trait at this place, score 0.67; the same gene as the row names. It is a prediction that
+  counts the distance to the gene among its inputs, so agreement with the nearest gene proves nothing, and no experiment
+  tested it.
 tier:
   value: B
   cites:
@@ -33,45 +36,46 @@ genotypes:
   state: protective
   phenotype: 'Trigger finger: 2 T (0.82× odds/copy)'
   conclusion: >-
-    At this spot in or beside the FTO gene you carry two copies of T. Trigger finger is a finger or thumb that
-    catches, clicks or locks as it bends, because the tendon that pulls it no longer slides freely through its
-    sheath at the base of the finger. In a scan of 2,908 people treated for trigger finger and 436,579 without it,
-    all in the UK Biobank, each copy of T went with 0.82 times the odds of trigger finger. That is about 18.0 %
-    lower odds per copy. T is on about 54 % of chromosomes in the study. A Finnish group of 1,485 people with
-    trigger finger pointed the same way but did not confirm this spot: its result just missed the usual line for
-    ruling out chance. Everyone in the scan was of European ancestry in the United Kingdom, because too few people
-    of other ancestries in the cohort had the condition for a scan to work, so the figure may read differently
-    elsewhere. Hand use, diabetes and rheumatoid arthritis all bear on this condition, and a doctor can see a
-    catching finger directly, which no DNA file can do.
+    At this spot in or beside the FTO gene you carry two copies of T. The gene it most likely acts on is FTO. This is a
+    prediction from the region and was not tested in an experiment. Trigger finger is a finger or thumb that catches,
+    clicks or locks as it bends, because the tendon that pulls it no longer slides freely through its sheath at the base
+    of the finger. In a scan of 2,908 people treated for trigger finger and 436,579 without it, all in the UK Biobank,
+    each copy of T went with 0.82 times the odds of trigger finger. That is about 18.0 % lower odds per copy. T is on
+    about 54 % of chromosomes in the study. A Finnish group of 1,485 people with trigger finger pointed the same way but
+    did not confirm this spot: its result just missed the usual line for ruling out chance. Everyone in the scan was of
+    European ancestry in the United Kingdom, because too few people of other ancestries in the cohort had the condition
+    for a scan to work, so the figure may read differently elsewhere. Hand use, diabetes and rheumatoid arthritis all
+    bear on this condition, and a doctor can see a catching finger directly, which no DNA file can do.
 - genotype: C/T
   state: protective
   phenotype: 'Trigger finger: 1 T (0.82× odds/copy)'
   conclusion: >-
-    At this spot in or beside the FTO gene you carry one copy of T and one of C. Trigger finger is a finger or thumb
-    that catches, clicks or locks as it bends, because the tendon that pulls it no longer slides freely through its
-    sheath at the base of the finger. In a scan of 2,908 people treated for trigger finger and 436,579 without it,
-    all in the UK Biobank, each copy of T went with 0.82 times the odds of trigger finger. That is about 18.0 %
-    lower odds per copy. T is on about 54 % of chromosomes in the study. A Finnish group of 1,485 people with
-    trigger finger pointed the same way but did not confirm this spot: its result just missed the usual line for
-    ruling out chance. Everyone in the scan was of European ancestry in the United Kingdom, because too few people
-    of other ancestries in the cohort had the condition for a scan to work, so the figure may read differently
-    elsewhere. Hand use, diabetes and rheumatoid arthritis all bear on this condition, and a doctor can see a
-    catching finger directly, which no DNA file can do.
+    At this spot in or beside the FTO gene you carry one copy of T and one of C. The gene it most likely acts on is FTO.
+    This is a prediction from the region and was not tested in an experiment. Trigger finger is a finger or thumb that
+    catches, clicks or locks as it bends, because the tendon that pulls it no longer slides freely through its sheath at
+    the base of the finger. In a scan of 2,908 people treated for trigger finger and 436,579 without it, all in the UK
+    Biobank, each copy of T went with 0.82 times the odds of trigger finger. That is about 18.0 % lower odds per copy. T
+    is on about 54 % of chromosomes in the study. A Finnish group of 1,485 people with trigger finger pointed the same
+    way but did not confirm this spot: its result just missed the usual line for ruling out chance. Everyone in the scan
+    was of European ancestry in the United Kingdom, because too few people of other ancestries in the cohort had the
+    condition for a scan to work, so the figure may read differently elsewhere. Hand use, diabetes and rheumatoid
+    arthritis all bear on this condition, and a doctor can see a catching finger directly, which no DNA file can do.
 - genotype: C/C
   state: neutral
   phenotype: 'Trigger finger: 0 T copies'
   conclusion: >-
-    At this spot in or beside the FTO gene you carry two copies of C, and none of the T version this study measured.
-    Trigger finger is a finger or thumb that catches, clicks or locks as it bends, because the tendon that pulls it
-    no longer slides freely through its sheath at the base of the finger. In a scan of 2,908 people treated for
-    trigger finger and 436,579 without it, all in the UK Biobank, each copy of T went with 0.82 times the odds of
-    trigger finger. That is about 18.0 % lower odds per copy. T is on about 54 % of chromosomes in the study. You
-    carry none of that version, so nothing is added or taken away here. A Finnish group of 1,485 people with trigger
-    finger pointed the same way but did not confirm this spot: its result just missed the usual line for ruling out
-    chance. Everyone in the scan was of European ancestry in the United Kingdom, because too few people of other
-    ancestries in the cohort had the condition for a scan to work, so the figure may read differently elsewhere.
-    Hand use, diabetes and rheumatoid arthritis all bear on this condition, and a doctor can see a catching finger
-    directly, which no DNA file can do.
+    At this spot in or beside the FTO gene you carry two copies of C, and none of the T version this study measured. The
+    gene it most likely acts on is FTO. This is a prediction from the region and was not tested in an experiment.
+    Trigger finger is a finger or thumb that catches, clicks or locks as it bends, because the tendon that pulls it no
+    longer slides freely through its sheath at the base of the finger. In a scan of 2,908 people treated for trigger
+    finger and 436,579 without it, all in the UK Biobank, each copy of T went with 0.82 times the odds of trigger
+    finger. That is about 18.0 % lower odds per copy. T is on about 54 % of chromosomes in the study. You carry none of
+    that version, so nothing is added or taken away here. A Finnish group of 1,485 people with trigger finger pointed
+    the same way but did not confirm this spot: its result just missed the usual line for ruling out chance. Everyone in
+    the scan was of European ancestry in the United Kingdom, because too few people of other ancestries in the cohort
+    had the condition for a scan to work, so the figure may read differently elsewhere. Hand use, diabetes and
+    rheumatoid arthritis all bear on this condition, and a doctor can see a catching finger directly, which no DNA file
+    can do.
 studies:
 - note: pmid-36043126
   quote: q17
