@@ -1,4 +1,4 @@
-# Statins (version 0.3.8)
+# Statins (version 0.3.10)
 
 Statins are the commonest medicines for lowering cholesterol. They are taken daily, they work by slowing how much
 cholesterol the liver makes, and the genes here change how the body handles them rather than whether anyone needs one.
@@ -66,6 +66,16 @@ line, because a blood level, a fall in cholesterol and a pair of gene versions a
 |---|---|---|---|
 | Muscle symptoms on a statin | Over about four years, 27.1 % of people taking a statin reported muscle pain or weakness, compared with 26.6 % taking a dummy pill | 19 trials, 123,940 people, mean age 63. The statin caused a small excess, mostly mild; more than 90 % of the reports on a statin were not due to it | PMID 36049498 |
 
+## What the evidence letters mean
+
+The letter says how well a result is supported, never how large its effect is.
+
+| Letter | What it means |
+|---|---|
+| G | A gene and statin that a prescribing guideline acts on, or that a public reference on genes and medicines rates at its highest level. |
+| E | A research finding from a large study, with no guideline behind it; the report shows it in a group marked research findings. |
+| N | Well tested and not found: large trials saw no clear difference. |
+
 ## What is in it
 
 | Variant | Gene | Section | Tier |
@@ -79,9 +89,6 @@ line, because a blood level, a fall in cholesterol and a pair of gene versions a
 | rs11591147 | PCSK9 | LDL lowering | E |
 | rs20455 | KIF6 | LDL lowering | N |
 
-- **Tiers.** The letter says what kind of evidence stands behind a result. **G**: the clinical guideline's own
-  recommendation (CPIC, PMID 35152405). **E**: a research finding that no guideline uses. **N**: a well-tested result that
-  found no clear difference.
 - **No single-spot result here is marked as risk or protection**, whatever its letter. Read the headline and the text.
 
 Beside the variant rows, the module carries CPIC's SLCO1B1 star-allele tables as published: 122 lines that define its versions, 47
@@ -96,6 +103,13 @@ defer to the full SLCO1B1 result where the genome file gives one.
 - **LPA:** carriers can look like poor responders partly because routine LDL tests count cholesterol inside Lp(a), which
   statins do not lower.
 - **KIF6** is carried to give a settled negative to anyone holding an old test report.
+
+## What changed in 0.3.10
+
+- **A new table gives one plain sentence for each evidence letter** printed beside a result. It replaces the shorter note on letters under "What is in it".
+- **Two of the seven muscle figures at rs12975366 (LILRB5) say more exactly what they count.** One is the odds of a raised muscle enzyme together with stopping
+  the statin or changing it twice, as its paper defines it. The other now names the two groups it compares, as the other six do.
+- No spot, result, figure or guideline text changed. Version 0.3.9 was the registry's own rebuild of 0.3.8 after a format change, with no change of content.
 
 ## What changed in 0.3.8
 
