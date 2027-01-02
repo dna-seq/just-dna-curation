@@ -4,18 +4,21 @@ group: urate_lead
 trait: serum_urate
 verdict: added
 verdict_reason: >-
-  A lead of the cross-ancestry analysis of Cho 2024, Supplementary Data 2 (pmid-38658550#q345): the table prints T
-  as the effect allele against C, effect 0.0138 with a standard error of 0.0023, probability 2.422e-09, at
-  18:5599479 on GRCh37 (pmid-38658550#q7), which is where Ensembl's GRCh37 record puts this rs number. The table
-  prints no frequency. The summary statistics the authors deposited (pmid-38658550#q13) give T a frequency of
-  0.576 (db-gwas-catalog-gcst90319904#q323), on a line whose alleles, effect, standard error and probability equal
-  the table's. Unit: mg/dl, which the paper states for its own UK Biobank and Korean analyses (pmid-38658550#q5,
-  pmid-38658550#q6); it does not state the unit of the consortium results it pools with them. It states no dosage
-  model, so the texts attach the figure to the version and never to a count of copies. Tier B: genome-wide
-  significant in a pooled analysis (pmid-38658550#q2) that tested no lead in a separate group; the 22,607 further
-  Koreans served a score only (pmid-38658550#q8). The study contains UK Biobank and the kidney consortium's
-  earlier results, so a later study reusing either cannot confirm it. No weight. Gene: EPB41L3, from the table's
-  Associated Gene column (EPB41L3, intronic), a label and never a claim about cause.
+  A lead of the cross-ancestry analysis of Cho 2024, Supplementary Data 2 (pmid-38658550#q345): the table prints T as
+  the effect allele against C, effect 0.0138 with a standard error of 0.0023, probability 2.422e-09, at 18:5599479 on
+  GRCh37 (pmid-38658550#q7), which is where Ensembl's GRCh37 record puts this rs number. The table prints no frequency.
+  The summary statistics the authors deposited (pmid-38658550#q13) give T a frequency of 0.576
+  (db-gwas-catalog-gcst90319904#q323), on a line whose alleles, effect, standard error and probability equal the
+  table's. Unit: mg/dl, which the paper states for its own UK Biobank and Korean analyses (pmid-38658550#q5,
+  pmid-38658550#q6); it does not state the unit of the consortium results it pools with them. It states no dosage model,
+  so the texts attach the figure to the version and never to a count of copies. Tier B: genome-wide significant in a
+  pooled analysis (pmid-38658550#q2) that tested no lead in a separate group; the 22,607 further Koreans served a score
+  only (pmid-38658550#q8). The study contains UK Biobank and the kidney consortium's earlier results, so a later study
+  reusing either cannot confirm it. No weight. Gene: EPB41L3, from the table's Associated Gene column (EPB41L3,
+  intronic), a label and never a claim about cause. Gene the spot most likely acts on: EPB41L3, put first by Open
+  Targets (data version 26.09) for all 5 findings of this trait at this place, scores 0.79 to 0.82; the same gene as the
+  row names. It is a prediction that counts the distance to the gene among its inputs, so agreement with the nearest
+  gene proves nothing, and no experiment tested it.
 tier:
   value: B
   cites:
@@ -39,44 +42,45 @@ genotypes:
   state: neutral
   phenotype: 'Higher urate: carries T (+0.014 mg/dl)'
   conclusion: >-
-    At this spot, in or beside the gene EPB41L3, you carry two copies of T. Urate is a waste product the body
-    makes as it recycles old cells and digests some foods, and the kidneys clear most of it. When the level in the
-    blood stays high for years, crystals can form in a joint, which is gout. In a pooled study of about one
-    million people of several ancestries, the T version went with a urate level 0.0138 mg/dl higher than the C
-    version. People in the study's groups averaged between 4.7 and 5.4 mg/dl, so this is roughly 0.3 % of a usual
-    level. The study does not state how two copies compare with one. T is on about 58 % of chromosomes in the
-    study. The study did not check its findings again in a separate group of people, which would have made them
-    more certain. This is an average difference between large groups: it does not tell you your own level, which a
-    blood test measures. Kidney function, body weight, alcohol and some medicines move the level too. This is not
-    a diagnosis.
+    At this spot, in or beside the gene EPB41L3, you carry two copies of T. The gene it most likely acts on is EPB41L3.
+    This is a prediction from the region and was not tested in an experiment. Urate is a waste product the body makes as
+    it recycles old cells and digests some foods, and the kidneys clear most of it. When the level in the blood stays
+    high for years, crystals can form in a joint, which is gout. In a pooled study of about one million people of
+    several ancestries, the T version went with a urate level 0.0138 mg/dl higher than the C version. People in the
+    study's groups averaged between 4.7 and 5.4 mg/dl, so this is roughly 0.3 % of a usual level. The study does not
+    state how two copies compare with one. T is on about 58 % of chromosomes in the study. The study did not check its
+    findings again in a separate group of people, which would have made them more certain. This is an average difference
+    between large groups: it does not tell you your own level, which a blood test measures. Kidney function, body
+    weight, alcohol and some medicines move the level too. This is not a diagnosis.
 - genotype: C/T
   state: neutral
   phenotype: 'Higher urate: carries T (+0.014 mg/dl)'
   conclusion: >-
-    At this spot, in or beside the gene EPB41L3, you carry one copy of T and one of C. Urate is a waste product
-    the body makes as it recycles old cells and digests some foods, and the kidneys clear most of it. When the
-    level in the blood stays high for years, crystals can form in a joint, which is gout. In a pooled study of
-    about one million people of several ancestries, the T version went with a urate level 0.0138 mg/dl higher than
-    the C version. People in the study's groups averaged between 4.7 and 5.4 mg/dl, so this is roughly 0.3 % of a
-    usual level. The study does not state how two copies compare with one. T is on about 58 % of chromosomes in
-    the study. The study did not check its findings again in a separate group of people, which would have made
-    them more certain. This is an average difference between large groups: it does not tell you your own level,
-    which a blood test measures. Kidney function, body weight, alcohol and some medicines move the level too. This
-    is not a diagnosis.
+    At this spot, in or beside the gene EPB41L3, you carry one copy of T and one of C. The gene it most likely acts on
+    is EPB41L3. This is a prediction from the region and was not tested in an experiment. Urate is a waste product the
+    body makes as it recycles old cells and digests some foods, and the kidneys clear most of it. When the level in the
+    blood stays high for years, crystals can form in a joint, which is gout. In a pooled study of about one million
+    people of several ancestries, the T version went with a urate level 0.0138 mg/dl higher than the C version. People
+    in the study's groups averaged between 4.7 and 5.4 mg/dl, so this is roughly 0.3 % of a usual level. The study does
+    not state how two copies compare with one. T is on about 58 % of chromosomes in the study. The study did not check
+    its findings again in a separate group of people, which would have made them more certain. This is an average
+    difference between large groups: it does not tell you your own level, which a blood test measures. Kidney function,
+    body weight, alcohol and some medicines move the level too. This is not a diagnosis.
 - genotype: C/C
   state: neutral
   phenotype: 'Urate: 0 T copies'
   conclusion: >-
     At this spot, in or beside the gene EPB41L3, you carry two copies of C and none of the T version this study
-    measured. Urate is a waste product the body makes as it recycles old cells and digests some foods, and the
-    kidneys clear most of it. When the level in the blood stays high for years, crystals can form in a joint,
-    which is gout. In a pooled study of about one million people of several ancestries, the T version went with a
-    urate level 0.0138 mg/dl higher than the C version. People in the study's groups averaged between 4.7 and 5.4
-    mg/dl, so this is roughly 0.3 % of a usual level. The study does not state how two copies compare with one. T
-    is on about 58 % of chromosomes in the study, and you carry none of it. The study did not check its findings
-    again in a separate group of people, which would have made them more certain. This is an average difference
-    between large groups: it does not tell you your own level, which a blood test measures. Kidney function, body
-    weight, alcohol and some medicines move the level too. This is not a diagnosis.
+    measured. The gene it most likely acts on is EPB41L3. This is a prediction from the region and was not tested in an
+    experiment. Urate is a waste product the body makes as it recycles old cells and digests some foods, and the kidneys
+    clear most of it. When the level in the blood stays high for years, crystals can form in a joint, which is gout. In
+    a pooled study of about one million people of several ancestries, the T version went with a urate level 0.0138 mg/dl
+    higher than the C version. People in the study's groups averaged between 4.7 and 5.4 mg/dl, so this is roughly 0.3 %
+    of a usual level. The study does not state how two copies compare with one. T is on about 58 % of chromosomes in the
+    study, and you carry none of it. The study did not check its findings again in a separate group of people, which
+    would have made them more certain. This is an average difference between large groups: it does not tell you your own
+    level, which a blood test measures. Kidney function, body weight, alcohol and some medicines move the level too.
+    This is not a diagnosis.
 studies:
 - note: pmid-38658550
   quote: q345

@@ -1,5 +1,8 @@
 ## 2027-01-02
 
+- **Metabolism and kidneys: 122 rows now name the gene the spot most likely acts on**, by the same rule as bones (Open Targets, data version 26.09, all 282 rows that say "in or beside" asked). In 113 it is the gene the row
+  already names, in 8 another gene that the curator read first (UMOD for the kidney-stone spot labelled PDILT), and one is the same gene renamed. The other 160 keep their text. No evidence letter and no `gene` field moved.
+  In bones, the one row whose gene was renamed now names it as its own text does (MRVI1).
 - **Bones, joints and pain: 258 rows now name the gene the spot most likely acts on.** Most spots sit beside a gene, and the row's gene is the label the paper prints. Open Targets (data version 26.09) was asked for all 697 such rows.
   Where every finding of the row's own trait puts the same gene first with a score of at least 0.5, each result's text gained "The gene it most likely acts on is X. This is a prediction from the region and was not tested in an
   experiment." In 232 rows that is the gene the row already names. In 25 it is another gene, each read by the curator first (for example DKK1 for a forearm-fracture spot labelled MBL2), and one is the same gene under its newer name.

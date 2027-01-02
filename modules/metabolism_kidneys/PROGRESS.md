@@ -91,3 +91,26 @@ One plain sentence for each letter a reader meets beside a result. The letter sa
 | B | Found in one very large study, at the strict standard such studies use, and not yet confirmed in a separate group of people. |
 | C | Reported, but below the strict standard that large studies use, so the link may be chance. No result in this module has this letter yet. |
 | D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. No result in this module has this letter yet. |
+
+## The gene a spot most likely acts on (2027-01-02)
+
+Most spots here sit beside a gene and not inside one, and the row's gene is the label its paper prints. For every row whose text says "in or beside", Open Targets was asked which gene the spot most likely acts on (its public service, data version 26.09). A row counts as clear when every finding of the row's own trait at that place puts the same gene first, and every such score is at least 0.5.
+
+| Answer | Rows | What happened to the text |
+|---|---|---|
+| Clear, and the gene the row names | 113 | all gained the sentence |
+| Clear, and another gene | 18 | read one by one: 8 gained the sentence with the predicted gene, one is the same gene under a newer name and gained it, 9 keep their text |
+| One gene first, but a score under 0.5 | 59 | text kept |
+| The findings name different genes | 64 | text kept |
+| No finding of the row's own trait | 20 | text kept |
+| The place is not held there | 8 | text kept |
+
+So 122 of 282 rows, 366 results, now say after their first sentence: "The gene it most likely acts on is X. This is a prediction from the region and was not tested in an experiment." Each of those rows' `verdict_reason` names the data version, the number of findings and the scores. No evidence letter moved, and no `gene` field moved.
+
+The eight that name another gene: DDIT4L, TOX3, NUDT4, NFE2L3, TNK2 and FANCL, where our label is no protein-coding gene; UMOD for the kidney-stone spot labelled PDILT (ten findings); and HP for a urate spot labelled DHX38 (three findings, scores 0.98 to 0.99). The nine kept have low scores or a single finding against a protein-coding gene of ours.
+
+**Agreement is not proof.** The score counts the distance from the spot to the gene among its inputs, so it leans towards the nearest gene, which most of our labels are too.
+
+### For the README (for the module seat)
+
+> Some results name "the gene it most likely acts on". That is a prediction by Open Targets, a public database, from everything known about the region. No experiment tested it, and it can be wrong.

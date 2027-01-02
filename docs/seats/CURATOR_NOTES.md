@@ -1880,3 +1880,6 @@ Written 2026-12-30, about 17:15 CET, at frida's word for Anton: Fable is nearly 
   SFRP4). The `gene` field never moves. `check rows` and `check reader` exit 0, `check claims` exit 4 as before (unread only), export exit 0. The README sentence for the module seat is at the end of the module's PROGRESS.md.
   The lead's roadmap line says the other four modules follow one at a time by the same rule, counts posted first, and I ask only where the agreement is much lower than in bones. Order: metabolism_kidneys, brain_ageing,
   heart_vessels, skin_looks. For each: `ot_all.py MODULE OUT.json 5`, `ot_read.py`, a `read45.py` of its own for the rows with another gene, then `apply.py`. The kit release v0.8.60 is held for the batch of 3 January, 10:06 CET.
+- **Metabolism and kidneys has the predicted gene in 122 rows (2027-01-02)**: 113 clear and ours, 18 clear and another (8 taken, one renamed, 9 kept; `effector_genes/metabolism_kidneys/read.py`). The lead's 658286482: no word needed
+  between modules; stop and ask only if agreement is much lower than 233 of 278; each module goes out with its next build, no version for this alone. A renamed gene is named in the text by our own label. The trait words of all four
+  modules are in `effector_genes/kw_more.py`. Left: brain_ageing, heart_vessels, skin_looks.
