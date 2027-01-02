@@ -4,16 +4,18 @@ group: stroke_cardioembolic_lead
 trait: cardioembolic_stroke
 verdict: added
 verdict_reason: >-
-  A lead of the GIGASTROKE consortium's 2022 cross-ancestry meta-analysis, Supplementary Table 4A
-  (pmid-36180795#q104): the table prints A as the effect allele against T, frequency 0.1944, odds ratio 1.17 with an
-  interval of 1.13-1.21, probability 7.52e-18, in 12601 events out of 699746. The measured outcome is a stroke
-  caused by a clot that travelled to the brain from the heart. Tier A: Supplementary Table 14 gives this place a
-  confidence of high (pmid-36180795#q105), which means it was seen again in the separate set of 89,084 people the
-  authors gathered, in the same direction. The paper marks the locus as already known. No weight. Gene: ZFHX3, the
-  nearest label the paper gives, never a claim about cause. Supplementary Table 4A prints the identifier as
-  rs235917, which names a spot on chromosome 1 and not the one the table describes; Supplementary Table 14 names the
-  same position, 16:73053022, with the same allele pair and the same gene, as rs2359171, and that is the identifier
-  this row carries.
+  A lead of the GIGASTROKE consortium's 2022 cross-ancestry meta-analysis, Supplementary Table 4A (pmid-36180795#q104):
+  the table prints A as the effect allele against T, frequency 0.1944, odds ratio 1.17 with an interval of 1.13-1.21,
+  probability 7.52e-18, in 12601 events out of 699746. The measured outcome is a stroke caused by a clot that travelled
+  to the brain from the heart. Tier A: Supplementary Table 14 gives this place a confidence of high
+  (pmid-36180795#q105), which means it was seen again in the separate set of 89,084 people the authors gathered, in the
+  same direction. The paper marks the locus as already known. No weight. Gene: ZFHX3, the nearest label the paper gives,
+  never a claim about cause. Supplementary Table 4A prints the identifier as rs235917, which names a spot on chromosome
+  1 and not the one the table describes; Supplementary Table 14 names the same position, 16:73053022, with the same
+  allele pair and the same gene, as rs2359171, and that is the identifier this row carries. Gene the spot most likely
+  acts on: ZFHX3, put first by Open Targets (data version 26.09) for all 7 findings of this trait at this place, scores
+  0.82 to 0.94; the same gene as the row names. It is a prediction that counts the distance to the gene among its
+  inputs, so agreement with the nearest gene proves nothing, and no experiment tested it.
 tier:
   value: A
   cites:
@@ -36,48 +38,50 @@ genotypes:
   state: neutral
   phenotype: 'Higher heart-clot-stroke odds: 2 A (1.17×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene ZFHX3, you carry two copies of A. The study measured a stroke caused by a
-    clot that travelled to the brain from the heart. It compared 12,601 people who had it with the rest of 699,746
-    people, in people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each
-    copy of A went with 1.17 times the odds, about 17% higher odds per copy. A is carried on about 19.4% of
-    chromosomes in the study. The authors tested this spot again in a separate set of 89,084 people who had a
-    stroke, and it was seen again there in the same direction, though not strongly. That set could not tell the
-    kinds of stroke apart, so what was seen again is a link with stroke in general, which is a weaker test of this
-    one kind. This is an average difference between large groups and does not say whether you will have a stroke.
-    The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise,
-    and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or speech that
-    will not come is an emergency: call an ambulance at once.
+    At this spot, in or beside the gene ZFHX3, you carry two copies of A. The gene it most likely acts on is ZFHX3. This
+    is a prediction from the region and was not tested in an experiment. The study measured a stroke caused by a clot
+    that travelled to the brain from the heart. It compared 12,601 people who had it with the rest of 699,746 people, in
+    people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each copy of A went
+    with 1.17 times the odds, about 17% higher odds per copy. A is carried on about 19.4% of chromosomes in the study.
+    The authors tested this spot again in a separate set of 89,084 people who had a stroke, and it was seen again there
+    in the same direction, though not strongly. That set could not tell the kinds of stroke apart, so what was seen
+    again is a link with stroke in general, which is a weaker test of this one kind. This is an average difference
+    between large groups and does not say whether you will have a stroke. The things that matter most are blood
+    pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed or
+    treated. Sudden weakness on one side, a drooping face or speech that will not come is an emergency: call an
+    ambulance at once.
 - genotype: A/T
   state: neutral
   phenotype: 'Higher heart-clot-stroke odds: 1 A (1.17×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene ZFHX3, you carry one copy of A and one of T. The study measured a stroke
-    caused by a clot that travelled to the brain from the heart. It compared 12,601 people who had it with the rest
-    of 699,746 people, in people of European, East Asian, African American, South Asian and Hispanic ancestry
-    together. Each copy of A went with 1.17 times the odds, about 17% higher odds per copy. A is carried on about
-    19.4% of chromosomes in the study. The authors tested this spot again in a separate set of 89,084 people who had
-    a stroke, and it was seen again there in the same direction, though not strongly. That set could not tell the
-    kinds of stroke apart, so what was seen again is a link with stroke in general, which is a weaker test of this
-    one kind. This is an average difference between large groups and does not say whether you will have a stroke.
-    The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise,
-    and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or speech that
-    will not come is an emergency: call an ambulance at once.
+    At this spot, in or beside the gene ZFHX3, you carry one copy of A and one of T. The gene it most likely acts on is
+    ZFHX3. This is a prediction from the region and was not tested in an experiment. The study measured a stroke caused
+    by a clot that travelled to the brain from the heart. It compared 12,601 people who had it with the rest of 699,746
+    people, in people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each copy
+    of A went with 1.17 times the odds, about 17% higher odds per copy. A is carried on about 19.4% of chromosomes in
+    the study. The authors tested this spot again in a separate set of 89,084 people who had a stroke, and it was seen
+    again there in the same direction, though not strongly. That set could not tell the kinds of stroke apart, so what
+    was seen again is a link with stroke in general, which is a weaker test of this one kind. This is an average
+    difference between large groups and does not say whether you will have a stroke. The things that matter most are
+    blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed
+    or treated. Sudden weakness on one side, a drooping face or speech that will not come is an emergency: call an
+    ambulance at once.
 - genotype: T/T
   state: neutral
   phenotype: 'Heart-clot stroke: 0 A copies'
   conclusion: >-
-    At this spot, in or beside the gene ZFHX3, you carry two copies of T and none of the A version this study
-    measured. The study measured a stroke caused by a clot that travelled to the brain from the heart. It compared
-    12,601 people who had it with the rest of 699,746 people, in people of European, East Asian, African American,
-    South Asian and Hispanic ancestry together. Each copy of A went with 1.17 times the odds, about 17% higher odds
-    per copy. A is carried on about 19.4% of chromosomes in the study, and you carry none of it. The authors tested
-    this spot again in a separate set of 89,084 people who had a stroke, and it was seen again there in the same
-    direction, though not strongly. That set could not tell the kinds of stroke apart, so what was seen again is a
-    link with stroke in general, which is a weaker test of this one kind. This is an average difference between
-    large groups and does not say whether you will have a stroke. The things that matter most are blood pressure,
-    smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed or treated.
-    Sudden weakness on one side, a drooping face or speech that will not come is an emergency: call an ambulance at
-    once.
+    At this spot, in or beside the gene ZFHX3, you carry two copies of T and none of the A version this study measured.
+    The gene it most likely acts on is ZFHX3. This is a prediction from the region and was not tested in an experiment.
+    The study measured a stroke caused by a clot that travelled to the brain from the heart. It compared 12,601 people
+    who had it with the rest of 699,746 people, in people of European, East Asian, African American, South Asian and
+    Hispanic ancestry together. Each copy of A went with 1.17 times the odds, about 17% higher odds per copy. A is
+    carried on about 19.4% of chromosomes in the study, and you carry none of it. The authors tested this spot again in
+    a separate set of 89,084 people who had a stroke, and it was seen again there in the same direction, though not
+    strongly. That set could not tell the kinds of stroke apart, so what was seen again is a link with stroke in
+    general, which is a weaker test of this one kind. This is an average difference between large groups and does not
+    say whether you will have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat,
+    diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a
+    drooping face or speech that will not come is an emergency: call an ambulance at once.
 studies:
 - note: pmid-36180795
   quote: q104

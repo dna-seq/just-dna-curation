@@ -6,12 +6,14 @@ verdict: added
 verdict_reason: >-
   A new locus of Kim 2024, Table 2 (pmid-38155330#q19): the table prints C as the effect allele against G, a
   random-effects log odds ratio of 0.082 with a standard error of 0.014, probability 2.61e-09. The odds ratio is
-  exp(0.082) = 1.09, and its interval of 1.06-1.12 is worked out from that standard error. Tier B: it passes the
-  study's own bar of 5e-9 (pmid-38155330#q4), and no separate group confirms it. FinnGen is one of the seven sets
-  of data pooled, so it cannot serve as a check. The study counts first-degree relatives of people with the
-  disease as cases beside people who have it (pmid-38155330#q1), which the reader's text says. Not measured in
-  three of the seven sets (pmid-38155330#q10). No weight. Gene: FASN, the nearest coding gene as the paper names
-  it, never a claim about cause.
+  exp(0.082) = 1.09, and its interval of 1.06-1.12 is worked out from that standard error. Tier B: it passes the study's
+  own bar of 5e-9 (pmid-38155330#q4), and no separate group confirms it. FinnGen is one of the seven sets of data
+  pooled, so it cannot serve as a check. The study counts first-degree relatives of people with the disease as cases
+  beside people who have it (pmid-38155330#q1), which the reader's text says. Not measured in three of the seven sets
+  (pmid-38155330#q10). No weight. Gene: FASN, the nearest coding gene as the paper names it, never a claim about cause.
+  Gene the spot most likely acts on: FASN, put first by Open Targets (data version 26.09) for the one finding of this
+  trait at this place, score 0.79; the same gene as the row names. It is a prediction that counts the distance to the
+  gene among its inputs, so agreement with the nearest gene proves nothing, and no experiment tested it.
 tier:
   value: B
   cites:
@@ -38,50 +40,51 @@ genotypes:
   state: neutral
   phenotype: 'Higher Parkinson''s odds: 2 C (1.09×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene FASN, you carry two copies of C. Parkinson's disease slowly affects
-    movement: shaking, stiffness and slowness are its best-known signs. A study pooled seven sets of data from
-    people of European, East Asian, Latin American and African ancestry. It counted two kinds of person as a case:
-    49,049 people with the disease and 18,618 people who do not have it but have a close relative who does. So a
-    figure from it describes that mixed group rather than diagnosed people alone. Set against about 2.5 million
-    other people, each copy of C went with 1.09 times the odds, about 9 % higher odds per copy. The spot could not
-    be measured in three of the seven groups of data. Among Europeans, C is on about 17 % of chromosomes. The
-    authors found this place for the first time, and no separate group has confirmed it yet. Most people with the
-    disease in the study were of European ancestry, so the figure is less sure for others. This is an average
-    difference between large groups and does not say whether you will develop the disease. Rare changes in genes
-    such as LRRK2 and GBA have larger effects, and they are not in this section. Shaking, stiffness or slowness
-    that does not go away is for a doctor to look at.
+    At this spot, in or beside the gene FASN, you carry two copies of C. The gene it most likely acts on is FASN. This
+    is a prediction from the region and was not tested in an experiment. Parkinson's disease slowly affects movement:
+    shaking, stiffness and slowness are its best-known signs. A study pooled seven sets of data from people of European,
+    East Asian, Latin American and African ancestry. It counted two kinds of person as a case: 49,049 people with the
+    disease and 18,618 people who do not have it but have a close relative who does. So a figure from it describes that
+    mixed group rather than diagnosed people alone. Set against about 2.5 million other people, each copy of C went with
+    1.09 times the odds, about 9 % higher odds per copy. The spot could not be measured in three of the seven groups of
+    data. Among Europeans, C is on about 17 % of chromosomes. The authors found this place for the first time, and no
+    separate group has confirmed it yet. Most people with the disease in the study were of European ancestry, so the
+    figure is less sure for others. This is an average difference between large groups and does not say whether you will
+    develop the disease. Rare changes in genes such as LRRK2 and GBA have larger effects, and they are not in this
+    section. Shaking, stiffness or slowness that does not go away is for a doctor to look at.
 - genotype: C/G
   state: neutral
   phenotype: 'Higher Parkinson''s odds: 1 C (1.09×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene FASN, you carry one copy of C and one of G. Parkinson's disease slowly
-    affects movement: shaking, stiffness and slowness are its best-known signs. A study pooled seven sets of data
-    from people of European, East Asian, Latin American and African ancestry. It counted two kinds of person as a
-    case: 49,049 people with the disease and 18,618 people who do not have it but have a close relative who does.
-    So a figure from it describes that mixed group rather than diagnosed people alone. Set against about 2.5
-    million other people, each copy of C went with 1.09 times the odds, about 9 % higher odds per copy. The spot
-    could not be measured in three of the seven groups of data. Among Europeans, C is on about 17 % of
-    chromosomes. The authors found this place for the first time, and no separate group has confirmed it yet. Most
-    people with the disease in the study were of European ancestry, so the figure is less sure for others. This is
-    an average difference between large groups and does not say whether you will develop the disease. Rare changes
-    in genes such as LRRK2 and GBA have larger effects, and they are not in this section. Shaking, stiffness or
-    slowness that does not go away is for a doctor to look at.
+    At this spot, in or beside the gene FASN, you carry one copy of C and one of G. The gene it most likely acts on is
+    FASN. This is a prediction from the region and was not tested in an experiment. Parkinson's disease slowly affects
+    movement: shaking, stiffness and slowness are its best-known signs. A study pooled seven sets of data from people of
+    European, East Asian, Latin American and African ancestry. It counted two kinds of person as a case: 49,049 people
+    with the disease and 18,618 people who do not have it but have a close relative who does. So a figure from it
+    describes that mixed group rather than diagnosed people alone. Set against about 2.5 million other people, each copy
+    of C went with 1.09 times the odds, about 9 % higher odds per copy. The spot could not be measured in three of the
+    seven groups of data. Among Europeans, C is on about 17 % of chromosomes. The authors found this place for the first
+    time, and no separate group has confirmed it yet. Most people with the disease in the study were of European
+    ancestry, so the figure is less sure for others. This is an average difference between large groups and does not say
+    whether you will develop the disease. Rare changes in genes such as LRRK2 and GBA have larger effects, and they are
+    not in this section. Shaking, stiffness or slowness that does not go away is for a doctor to look at.
 - genotype: G/G
   state: neutral
   phenotype: 'Parkinson''s: 0 C copies'
   conclusion: >-
-    At this spot, in or beside the gene FASN, you carry two copies of G and none of the C version this study
-    measured. Parkinson's disease slowly affects movement: shaking, stiffness and slowness are its best-known
-    signs. A study pooled seven sets of data from people of European, East Asian, Latin American and African
-    ancestry. It counted two kinds of person as a case: 49,049 people with the disease and 18,618 people who do
-    not have it but have a close relative who does. So a figure from it describes that mixed group rather than
-    diagnosed people alone. Set against about 2.5 million other people, each copy of C went with 1.09 times the
-    odds, about 9 % higher odds per copy. The spot could not be measured in three of the seven groups of data.
-    Among Europeans, C is on about 17 % of chromosomes. The authors found this place for the first time, and no
-    separate group has confirmed it yet. Most people with the disease in the study were of European ancestry, so
-    the figure is less sure for others. This is an average difference between large groups and does not say
-    whether you will develop the disease. Rare changes in genes such as LRRK2 and GBA have larger effects, and
-    they are not in this section. Shaking, stiffness or slowness that does not go away is for a doctor to look at.
+    At this spot, in or beside the gene FASN, you carry two copies of G and none of the C version this study measured.
+    The gene it most likely acts on is FASN. This is a prediction from the region and was not tested in an experiment.
+    Parkinson's disease slowly affects movement: shaking, stiffness and slowness are its best-known signs. A study
+    pooled seven sets of data from people of European, East Asian, Latin American and African ancestry. It counted two
+    kinds of person as a case: 49,049 people with the disease and 18,618 people who do not have it but have a close
+    relative who does. So a figure from it describes that mixed group rather than diagnosed people alone. Set against
+    about 2.5 million other people, each copy of C went with 1.09 times the odds, about 9 % higher odds per copy. The
+    spot could not be measured in three of the seven groups of data. Among Europeans, C is on about 17 % of chromosomes.
+    The authors found this place for the first time, and no separate group has confirmed it yet. Most people with the
+    disease in the study were of European ancestry, so the figure is less sure for others. This is an average difference
+    between large groups and does not say whether you will develop the disease. Rare changes in genes such as LRRK2 and
+    GBA have larger effects, and they are not in this section. Shaking, stiffness or slowness that does not go away is
+    for a doctor to look at.
 studies:
 - note: pmid-38155330
   quote: q19

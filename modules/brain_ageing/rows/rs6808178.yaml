@@ -4,14 +4,17 @@ group: parkinsons_lead
 trait: parkinsons_disease
 verdict: added
 verdict_reason: >-
-  A new signal of Nalls 2019, Table 1 (pmid-31701892#q13): the table prints T as the effect allele against C,
-  frequency 0.379, odds ratio 1.07 with an interval of 1.05-1.09, fixed-effects probability 8.09e-12. Tier B: it
-  is genome-wide significant in that scan, which kept no separate group to confirm its signals (pmid-31701892#q4).
-  Checked against FinnGen R12 (the same direction, odds ratio 1.017 per T, P 0.374, db-finngen-r12#q62); the scan
-  includes Finnish patients and whether they are in FinnGen too is unknown, so an upgrade to tier A waits. The
-  study counts people with a first-degree relative who has the disease as cases beside people who have it
-  (pmid-31701892#q2), which the reader's text says. No weight. Gene: LINC00693, the nearest gene as the paper
-  names it, never a claim about cause.
+  A new signal of Nalls 2019, Table 1 (pmid-31701892#q13): the table prints T as the effect allele against C, frequency
+  0.379, odds ratio 1.07 with an interval of 1.05-1.09, fixed-effects probability 8.09e-12. Tier B: it is genome-wide
+  significant in that scan, which kept no separate group to confirm its signals (pmid-31701892#q4). Checked against
+  FinnGen R12 (the same direction, odds ratio 1.017 per T, P 0.374, db-finngen-r12#q62); the scan includes Finnish
+  patients and whether they are in FinnGen too is unknown, so an upgrade to tier A waits. The study counts people with a
+  first-degree relative who has the disease as cases beside people who have it (pmid-31701892#q2), which the reader's
+  text says. No weight. Gene: LINC00693, the nearest gene as the paper names it, never a claim about cause. Gene the
+  spot most likely acts on: AZI2, put first by Open Targets (data version 26.09) for the one finding of this trait at
+  this place, score 0.71; another gene than the label LINC00693, which stays in the gene field as the name the paper
+  prints; read by the curator before it was taken. It is a prediction that counts the distance to the gene among its
+  inputs, so agreement with the nearest gene proves nothing, and no experiment tested it.
 tier:
   value: B
   cites:
@@ -37,52 +40,52 @@ genotypes:
   state: neutral
   phenotype: 'Higher Parkinson''s odds: 2 T (1.07×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene LINC00693, you carry two copies of T. Parkinson's disease slowly
-    affects movement: shaking, stiffness and slowness are its best-known signs. The study counted two kinds of
-    person as a case: 37,688 people with the disease, some of whom reported it themselves, and 18,618 people
-    who do not have it but have a parent, brother, sister or child who does. So a figure from it describes
-    that mixed group rather than diagnosed people alone. Set against about 1.4 million other people, each copy
-    of T went with 1.07 times the odds, about 7 % higher odds per copy. T is on about 38 % of chromosomes in
-    the study. In FinnGen, a Finnish research project that links the DNA of about half a million volunteers to
-    their health records and has 5,861 people with a Parkinson's diagnosis on record, the direction was the
-    same, but too weakly to confirm it. Everyone in the study was of European ancestry, so the figure may read
-    differently elsewhere. This is an average difference between large groups and does not say whether you
-    will develop the disease. Rare changes in genes such as LRRK2 and GBA have larger effects, and they are
-    not in this section. Shaking, stiffness or slowness that does not go away is for a doctor to look at.
+    At this spot, in or beside the gene LINC00693, you carry two copies of T. The gene it most likely acts on is AZI2.
+    This is a prediction from the region and was not tested in an experiment. Parkinson's disease slowly affects
+    movement: shaking, stiffness and slowness are its best-known signs. The study counted two kinds of person as a case:
+    37,688 people with the disease, some of whom reported it themselves, and 18,618 people who do not have it but have a
+    parent, brother, sister or child who does. So a figure from it describes that mixed group rather than diagnosed
+    people alone. Set against about 1.4 million other people, each copy of T went with 1.07 times the odds, about 7 %
+    higher odds per copy. T is on about 38 % of chromosomes in the study. In FinnGen, a Finnish research project that
+    links the DNA of about half a million volunteers to their health records and has 5,861 people with a Parkinson's
+    diagnosis on record, the direction was the same, but too weakly to confirm it. Everyone in the study was of European
+    ancestry, so the figure may read differently elsewhere. This is an average difference between large groups and does
+    not say whether you will develop the disease. Rare changes in genes such as LRRK2 and GBA have larger effects, and
+    they are not in this section. Shaking, stiffness or slowness that does not go away is for a doctor to look at.
 - genotype: C/T
   state: neutral
   phenotype: 'Higher Parkinson''s odds: 1 T (1.07×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene LINC00693, you carry one copy of T and one of C. Parkinson's disease
-    slowly affects movement: shaking, stiffness and slowness are its best-known signs. The study counted two
-    kinds of person as a case: 37,688 people with the disease, some of whom reported it themselves, and 18,618
-    people who do not have it but have a parent, brother, sister or child who does. So a figure from it
-    describes that mixed group rather than diagnosed people alone. Set against about 1.4 million other people,
-    each copy of T went with 1.07 times the odds, about 7 % higher odds per copy. T is on about 38 % of
-    chromosomes in the study. In FinnGen, a Finnish research project that links the DNA of about half a
-    million volunteers to their health records and has 5,861 people with a Parkinson's diagnosis on record,
-    the direction was the same, but too weakly to confirm it. Everyone in the study was of European ancestry,
-    so the figure may read differently elsewhere. This is an average difference between large groups and does
-    not say whether you will develop the disease. Rare changes in genes such as LRRK2 and GBA have larger
-    effects, and they are not in this section. Shaking, stiffness or slowness that does not go away is for a
+    At this spot, in or beside the gene LINC00693, you carry one copy of T and one of C. The gene it most likely acts on
+    is AZI2. This is a prediction from the region and was not tested in an experiment. Parkinson's disease slowly
+    affects movement: shaking, stiffness and slowness are its best-known signs. The study counted two kinds of person as
+    a case: 37,688 people with the disease, some of whom reported it themselves, and 18,618 people who do not have it
+    but have a parent, brother, sister or child who does. So a figure from it describes that mixed group rather than
+    diagnosed people alone. Set against about 1.4 million other people, each copy of T went with 1.07 times the odds,
+    about 7 % higher odds per copy. T is on about 38 % of chromosomes in the study. In FinnGen, a Finnish research
+    project that links the DNA of about half a million volunteers to their health records and has 5,861 people with a
+    Parkinson's diagnosis on record, the direction was the same, but too weakly to confirm it. Everyone in the study was
+    of European ancestry, so the figure may read differently elsewhere. This is an average difference between large
+    groups and does not say whether you will develop the disease. Rare changes in genes such as LRRK2 and GBA have
+    larger effects, and they are not in this section. Shaking, stiffness or slowness that does not go away is for a
     doctor to look at.
 - genotype: C/C
   state: neutral
   phenotype: 'Parkinson''s: 0 T copies'
   conclusion: >-
-    At this spot, in or beside the gene LINC00693, you carry two copies of C and none of the T version this
-    study measured. Parkinson's disease slowly affects movement: shaking, stiffness and slowness are its
-    best-known signs. The study counted two kinds of person as a case: 37,688 people with the disease, some of
-    whom reported it themselves, and 18,618 people who do not have it but have a parent, brother, sister or
-    child who does. So a figure from it describes that mixed group rather than diagnosed people alone. Set
-    against about 1.4 million other people, each copy of T went with 1.07 times the odds, about 7 % higher
-    odds per copy. T is on about 38 % of chromosomes in the study, and you carry none of it. In FinnGen, a
-    Finnish research project that links the DNA of about half a million volunteers to their health records and
-    has 5,861 people with a Parkinson's diagnosis on record, the direction was the same, but too weakly to
-    confirm it. Everyone in the study was of European ancestry, so the figure may read differently elsewhere.
-    This is an average difference between large groups and does not say whether you will develop the disease.
-    Rare changes in genes such as LRRK2 and GBA have larger effects, and they are not in this section.
-    Shaking, stiffness or slowness that does not go away is for a doctor to look at.
+    At this spot, in or beside the gene LINC00693, you carry two copies of C and none of the T version this study
+    measured. The gene it most likely acts on is AZI2. This is a prediction from the region and was not tested in an
+    experiment. Parkinson's disease slowly affects movement: shaking, stiffness and slowness are its best-known signs.
+    The study counted two kinds of person as a case: 37,688 people with the disease, some of whom reported it
+    themselves, and 18,618 people who do not have it but have a parent, brother, sister or child who does. So a figure
+    from it describes that mixed group rather than diagnosed people alone. Set against about 1.4 million other people,
+    each copy of T went with 1.07 times the odds, about 7 % higher odds per copy. T is on about 38 % of chromosomes in
+    the study, and you carry none of it. In FinnGen, a Finnish research project that links the DNA of about half a
+    million volunteers to their health records and has 5,861 people with a Parkinson's diagnosis on record, the
+    direction was the same, but too weakly to confirm it. Everyone in the study was of European ancestry, so the figure
+    may read differently elsewhere. This is an average difference between large groups and does not say whether you will
+    develop the disease. Rare changes in genes such as LRRK2 and GBA have larger effects, and they are not in this
+    section. Shaking, stiffness or slowness that does not go away is for a doctor to look at.
 studies:
 - note: pmid-31701892
   quote: q13

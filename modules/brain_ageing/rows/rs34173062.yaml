@@ -6,11 +6,14 @@ verdict: added
 verdict_reason: >-
   An index variant of the European Alzheimer and Dementia Biobank's 2026 meta-analysis, Supplementary Table 2
   (pmid-42237039#q22): the table prints A as the effect allele against G, frequency 0.0781, odds ratio 1.13 with an
-  interval of 1.1-1.16, probability 3.31e-22. Tier B: it is genome-wide significant in that scan and the earlier
-  studies that found this locus share samples with it, so the requirements' rule holds and an upgrade waits while
-  independence is unknown. The paper marks the locus as already known. The study pools people with a diagnosis and
-  people reporting a parent or sibling with dementia (pmid-42237039#q1), which the reader's text says. No weight.
-  Gene: SHARPIN, the nearest label the paper gives, never a claim about cause.
+  interval of 1.1-1.16, probability 3.31e-22. Tier B: it is genome-wide significant in that scan and the earlier studies
+  that found this locus share samples with it, so the requirements' rule holds and an upgrade waits while independence
+  is unknown. The paper marks the locus as already known. The study pools people with a diagnosis and people reporting a
+  parent or sibling with dementia (pmid-42237039#q1), which the reader's text says. No weight. Gene: SHARPIN, the
+  nearest label the paper gives, never a claim about cause. Gene the spot most likely acts on: SHARPIN, put first by
+  Open Targets (data version 26.09) for all 12 findings of this trait at this place, scores 0.90 to 0.92; the same gene
+  as the row names. It is a prediction that counts the distance to the gene among its inputs, so agreement with the
+  nearest gene proves nothing, and no experiment tested it.
 tier:
   value: B
   cites:
@@ -35,48 +38,51 @@ genotypes:
   state: neutral
   phenotype: 'Higher dementia odds: 2 A (1.13×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene SHARPIN, you carry two copies of A. Dementia here is Alzheimer's disease or
-    a dementia related to it, and the study counted two kinds of person as a case: someone with the diagnosis, and
-    someone who reported a parent, brother or sister with dementia. So a figure from it describes that mixed group
-    rather than diagnosed people alone. Among 128,681 people with dementia or with a parent, brother or sister who
-    had it, compared with 849,833 other people, each copy of A went with 1.13 times the odds, about 13% higher odds
-    per copy. A is carried on about 7.8% of chromosomes in the study. Everyone studied was of European ancestry, so
-    the figure may read differently elsewhere. This is an average difference between large groups and does not say
-    whether you will develop dementia. Age is by far the largest factor, and the ones a person can move are blood
-    pressure, hearing, physical activity, smoking and education. The strongest inherited factor known for dementia,
-    the APOE type, is not in this section: reading it needs two spots rather than one, and a separate module does
-    that. Worries about memory go to a doctor, who can test things a DNA file cannot.
+    At this spot, in or beside the gene SHARPIN, you carry two copies of A. The gene it most likely acts on is SHARPIN.
+    This is a prediction from the region and was not tested in an experiment. Dementia here is Alzheimer's disease or a
+    dementia related to it, and the study counted two kinds of person as a case: someone with the diagnosis, and someone
+    who reported a parent, brother or sister with dementia. So a figure from it describes that mixed group rather than
+    diagnosed people alone. Among 128,681 people with dementia or with a parent, brother or sister who had it, compared
+    with 849,833 other people, each copy of A went with 1.13 times the odds, about 13% higher odds per copy. A is
+    carried on about 7.8% of chromosomes in the study. Everyone studied was of European ancestry, so the figure may read
+    differently elsewhere. This is an average difference between large groups and does not say whether you will develop
+    dementia. Age is by far the largest factor, and the ones a person can move are blood pressure, hearing, physical
+    activity, smoking and education. The strongest inherited factor known for dementia, the APOE type, is not in this
+    section: reading it needs two spots rather than one, and a separate module does that. Worries about memory go to a
+    doctor, who can test things a DNA file cannot.
 - genotype: A/G
   state: neutral
   phenotype: 'Higher dementia odds: 1 A (1.13×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene SHARPIN, you carry one copy of A and one of G. Dementia here is Alzheimer's
+    At this spot, in or beside the gene SHARPIN, you carry one copy of A and one of G. The gene it most likely acts on
+    is SHARPIN. This is a prediction from the region and was not tested in an experiment. Dementia here is Alzheimer's
     disease or a dementia related to it, and the study counted two kinds of person as a case: someone with the
-    diagnosis, and someone who reported a parent, brother or sister with dementia. So a figure from it describes
-    that mixed group rather than diagnosed people alone. Among 128,681 people with dementia or with a parent,
-    brother or sister who had it, compared with 849,833 other people, each copy of A went with 1.13 times the odds,
-    about 13% higher odds per copy. A is carried on about 7.8% of chromosomes in the study. Everyone studied was of
-    European ancestry, so the figure may read differently elsewhere. This is an average difference between large
-    groups and does not say whether you will develop dementia. Age is by far the largest factor, and the ones a
-    person can move are blood pressure, hearing, physical activity, smoking and education. The strongest inherited
-    factor known for dementia, the APOE type, is not in this section: reading it needs two spots rather than one,
-    and a separate module does that. Worries about memory go to a doctor, who can test things a DNA file cannot.
+    diagnosis, and someone who reported a parent, brother or sister with dementia. So a figure from it describes that
+    mixed group rather than diagnosed people alone. Among 128,681 people with dementia or with a parent, brother or
+    sister who had it, compared with 849,833 other people, each copy of A went with 1.13 times the odds, about 13%
+    higher odds per copy. A is carried on about 7.8% of chromosomes in the study. Everyone studied was of European
+    ancestry, so the figure may read differently elsewhere. This is an average difference between large groups and does
+    not say whether you will develop dementia. Age is by far the largest factor, and the ones a person can move are
+    blood pressure, hearing, physical activity, smoking and education. The strongest inherited factor known for
+    dementia, the APOE type, is not in this section: reading it needs two spots rather than one, and a separate module
+    does that. Worries about memory go to a doctor, who can test things a DNA file cannot.
 - genotype: G/G
   state: neutral
   phenotype: 'Dementia: 0 A copies'
   conclusion: >-
     At this spot, in or beside the gene SHARPIN, you carry two copies of G and none of the A version this study
-    measured. Dementia here is Alzheimer's disease or a dementia related to it, and the study counted two kinds of
-    person as a case: someone with the diagnosis, and someone who reported a parent, brother or sister with
-    dementia. So a figure from it describes that mixed group rather than diagnosed people alone. Among 128,681
-    people with dementia or with a parent, brother or sister who had it, compared with 849,833 other people, each
-    copy of A went with 1.13 times the odds, about 13% higher odds per copy. A is carried on about 7.8% of
-    chromosomes in the study, and you carry none of it. Everyone studied was of European ancestry, so the figure may
-    read differently elsewhere. This is an average difference between large groups and does not say whether you will
-    develop dementia. Age is by far the largest factor, and the ones a person can move are blood pressure, hearing,
-    physical activity, smoking and education. The strongest inherited factor known for dementia, the APOE type, is
-    not in this section: reading it needs two spots rather than one, and a separate module does that. Worries about
-    memory go to a doctor, who can test things a DNA file cannot.
+    measured. The gene it most likely acts on is SHARPIN. This is a prediction from the region and was not tested in an
+    experiment. Dementia here is Alzheimer's disease or a dementia related to it, and the study counted two kinds of
+    person as a case: someone with the diagnosis, and someone who reported a parent, brother or sister with dementia. So
+    a figure from it describes that mixed group rather than diagnosed people alone. Among 128,681 people with dementia
+    or with a parent, brother or sister who had it, compared with 849,833 other people, each copy of A went with 1.13
+    times the odds, about 13% higher odds per copy. A is carried on about 7.8% of chromosomes in the study, and you
+    carry none of it. Everyone studied was of European ancestry, so the figure may read differently elsewhere. This is
+    an average difference between large groups and does not say whether you will develop dementia. Age is by far the
+    largest factor, and the ones a person can move are blood pressure, hearing, physical activity, smoking and
+    education. The strongest inherited factor known for dementia, the APOE type, is not in this section: reading it
+    needs two spots rather than one, and a separate module does that. Worries about memory go to a doctor, who can test
+    things a DNA file cannot.
 studies:
 - note: pmid-42237039
   quote: q22

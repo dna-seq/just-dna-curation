@@ -184,3 +184,26 @@ One plain sentence for each letter a reader meets beside a result. The letter sa
 | B | Found in one very large study at the strict standard such studies use; a check in a separate group of people was not made, or pointed the same way without being strong enough to confirm it. |
 | C | Reported, but below the strict standard that large studies use: a weaker signal, one seen only in people whose parent had the illness, or a small study's finding. |
 | D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. No result in this module has this letter yet. |
+
+## The gene a spot most likely acts on (2027-01-02)
+
+Most spots here sit beside a gene and not inside one, and the row's gene is the label its paper prints. For every row whose text says "in or beside", Open Targets was asked which gene the spot most likely acts on (its public service, data version 26.09). A row counts as clear when every finding of the row's own trait at that place puts the same gene first, and every such score is at least 0.5.
+
+| Answer | Rows | What happened to the text |
+|---|---|---|
+| Clear, and the gene the row names | 71 | all gained the sentence |
+| Clear, and another gene | 19 | read one by one: 4 gained the sentence with the predicted gene, 15 keep their text |
+| One gene first, but a score under 0.5 | 41 | text kept |
+| The findings name different genes | 22 | text kept |
+| No finding of the row's own trait | 50 | text kept |
+| The place is not held there | 17 | text kept |
+
+So 75 of 220 rows, 225 results, now say after their first sentence: "The gene it most likely acts on is X. This is a prediction from the region and was not tested in an experiment." Each of those rows' `verdict_reason` names the data version, the number of findings and the scores. No evidence letter moved, and no `gene` field moved.
+
+The four that name another gene: SLC26A1 for an Alzheimer's spot labelled IDUA (six findings), SERPINF2 for one labelled WDR81, FCER1G for one labelled ADAMTS4, and AZI2 for a Parkinson's spot whose label is no protein-coding gene. Among the 15 kept is the stroke spot labelled HDAC9: all 27 findings put TWIST1 first, but experiments in the literature point to HDAC9 there as well, so the region is contested and the text stays. The rest have low scores or a single finding against a protein-coding gene of ours.
+
+**Agreement is not proof.** The score counts the distance from the spot to the gene among its inputs, so it leans towards the nearest gene, which most of our labels are too.
+
+### For the README (for the module seat)
+
+> Some results name "the gene it most likely acts on". That is a prediction by Open Targets, a public database, from everything known about the region. No experiment tested it, and it can be wrong.
