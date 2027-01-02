@@ -125,8 +125,8 @@ blocks of the night of 27 Dec; what they held and is still open is here.
   and gives the counts for bones before the other four modules. Bars for blood clots wait on the files of desk question 284.
 - **Asked of just-dna-lite:** an information button beside the evidence letters, from each README's table; "how common" figures read from
   the module's README before their own copy of the scout's list.
-- **Public genomes, in `#just-dna-lite>validation`:** both letters wait again. Their pages carry the wrong Keeping time figure; report-ui-builder
-  is asked to draw them again, and then Anton sends them from Anton's own mail. I had said too early that they can go (658162994). All 34 new alignments and variant files are on disk in just-pipelines' run folders (seen 2 Jan).
+- **Public genomes, in `#just-dna-lite>validation`:** both letters can go (my post under 658199619), with version 2 of each page, which I
+  opened and compared with the first. Anton sends them from Anton's own mail; whether they went is not known yet. All 34 new alignments and variant files are on disk in just-pipelines' run folders (seen 2 Jan).
 - **The Gmail connection of these sessions is not Anton's own mailbox.** Save no draft there for Anton; post the text in Zulip.
 - **Kit:** this clone runs v0.8.57; the next move is at the batch due 10:05 CET.
 - **The test suite runs as a batch array, one file a job** (script and logs in the runs folder `curation-lead-0102`): about five minutes.
