@@ -1,5 +1,7 @@
 ## 2027-01-02
 
+- **The roadmap item on the gene a variant acts on is closed**: 521 spots in five modules name the gene that Open Targets puts first with a clear score, as a prediction, and all five are in production. The other 884 that say "in or
+  beside" a gene keep their text, because the answer was unclear, missing, or not good enough to replace our gene. eQTLGen's raw files were not needed.
 - **Five human modules are in production** (2 Jan, 13:34 to 13:36 UTC, `just-dna-seq`), each cleared by the model-reviewer on its page of the usual seven people and published from its clean copy, with the digest of the
   test registry: Bones, joints and pain 0.1.11, Metabolism and kidneys 0.1.8, Heart and vessels 0.1.8, Skin and looks 0.5.5 and Brain ageing 0.1.7. Their results name the gene a spot most likely acts on, where the
   curator found the answer clear. The reviewer left unknown what the checks left unknown (19 allele records of Bones, two of Metabolism, one of Brain ageing) and did not test where external links lead.
