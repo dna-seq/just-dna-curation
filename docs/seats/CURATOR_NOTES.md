@@ -1846,3 +1846,7 @@ Written 2026-12-30, about 17:15 CET, at frida's word for Anton: Fable is nearly 
 - **Next: back to the dogs** (the eighteenth batch, see the section above), unless the lead gives another order.
 - The kit is at v0.8.57 since 04:13 CET; use its path for `watchdog.sh`.
 
+- **The gene a variant acts on: the bones sample is done** (2027-01-02, asked by the lead in 658144311). `curator-scripts/effector_genes/ot_sample.py MODULE N OUT.json` asks Open Targets' public GraphQL by place (variant id
+  `chrom_pos_ref_alt` from `spec/resolution.csv`; the alternative letters there are separated by commas), `ot_read.py` sorts the answers. Of 30 random bones rows: 14 clear and our gene, 2 clear and another gene (rs57525841
+  HBP1 for COG5, rs7506921 CTAGE1 for RBBP8), 5 weak or not agreed, 9 nothing. Clear = every finding of the row's own trait puts one gene first, score at least 0.5. Proposed to the lead: the rest of bones by script, text "most
+  likely acts on", no tier moves; wait for the lead's yes on the mark of 0.5 and the wording, then take it in turns with the eighteenth dog batch. The trait-to-keyword map in `ot_read.py` covers the sample's traits only.
