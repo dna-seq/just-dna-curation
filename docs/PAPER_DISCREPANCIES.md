@@ -10,10 +10,10 @@ the just-dna-seq paper (Anton, 2026-12-27; D47).
 |---|---|
 | Papers | 30 |
 | Entries | 44 |
-| Checked a second time against the paper | 30 |
-| Candidates, waiting for that second check or for the authors' explanation | 11 |
+| Checked a second time against the paper | 31 |
+| Candidates, waiting for that second check or for the authors' explanation | 10 |
 | Withdrawn, no mistake shown | 3 |
-| Change a result: checked, and candidates | 11, and 9 |
+| Change a result: checked, and candidates | 12, and 8 |
 | Sent | 0 |
 | Confirmed by the authors | 0 |
 
@@ -21,15 +21,15 @@ the just-dna-seq paper (Anton, 2026-12-27; D47).
 
 | What is wrong in the paper | Checked | Candidate | Entries |
 |---|---|---|---|
-| Place or name of a variant or gene | 15 | 1 | 4, 5, 11, 14, 16, 18, 24, 34, 36, 37, 38, 39, 41, 42, 43, 44 |
+| Place or name of a variant or gene | 16 | 0 | 4, 5, 11, 14, 16, 18, 24, 34, 36, 37, 38, 39, 41, 42, 43, 44 |
 | Counts of people or of findings do not add up | 6 | 0 | 8, 9, 10, 23, 27, 35 |
 | Effect, its interval and its probability do not fit together | 3 | 3 | 3, 15, 21, 22, 26, 33 |
 | A column or legend is labelled wrongly | 4 | 0 | 6, 7, 20, 40 |
 | Which DNA letter or gene version raises the risk | 2 | 6 | 1, 2, 12, 13, 17, 28, 29, 30 |
 | Frequency far from the reference data | 0 | 1 | 31 |
-| **All** | **30** | **11** | |
+| **All** | **31** | **10** | |
 
-**Out of how many.** Of the 425 papers our notes say were read in full (96 of them with the supplement), 17 have a checked entry, about 4 in 100. Five more papers with a checked entry (Jones 2017, Jaffey 2020, Tsuboi 2017, Mandigers 2021, Flatland 2011) have no note of ours.
+**Out of how many.** Of the 425 papers our notes say were read in full (96 of them with the supplement), 17 have a checked entry, about 4 in 100. Six more papers with a checked entry (Jones 2017, Jaffey 2020, Tsuboi 2017, Mandigers 2021, Flatland 2011, Bionda 2026) have no note of ours.
 We read these papers to build modules and did not check every table for mistakes, so the true share may be higher. The 253 papers read as an abstract only are not counted.
 
 **How to read an entry.** "Checked" means that a second reader confirmed that the paper prints the contradiction. It does not mean
@@ -81,6 +81,7 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 | 41 | [Mandigers 2021](https://pubmed.ncbi.nlm.nih.gov/33677640/) | The protein change of a dog SOD1 variant names the wrong residue | minor | checked |
 | 42 | [Flatland 2011](https://pubmed.ncbi.nlm.nih.gov/21554370/) | The abstract names glutamine where the gene has glutamate | minor | checked |
 | 43 | [Donner 2023](https://pubmed.ncbi.nlm.nih.gov/36848397/) | The million-dog study places the Sloughi blindness change two letters off | changes a result | checked |
+| 44 | [Bionda 2026](https://pubmed.ncbi.nlm.nih.gov/41882631/) | The genome position of a dog blindness change names the letter before the deleted one | changes a result | checked |
 | 12 | [Epilepsy consortium (ILAE) 2023](https://pubmed.ncbi.nlm.nih.gov/37653029/) | A supplement calls the opposite version the risk version at three places | would change a result | candidate |
 | 13 | [Piryaei 2015](https://pubmed.ncbi.nlm.nih.gov/26629484/) | The two versions of rs6725887 are swapped | would change a result | candidate |
 | 17 | [Kim 2024](https://pubmed.ncbi.nlm.nih.gov/38155330/) | One frequency belongs to the other version | minor | candidate |
@@ -91,7 +92,6 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 | 30 | [Hill 2020](https://pubmed.ncbi.nlm.nih.gov/30867560/) | The two letter columns may be exchanged | would change a result | candidate |
 | 31 | [Epilepsy consortium (ILAE) 2023](https://pubmed.ncbi.nlm.nih.gov/37653029/) | The printed frequency of one epilepsy variant is far from reference data | would change a result | candidate |
 | 33 | [Tcheandjieu 2022](https://pubmed.ncbi.nlm.nih.gov/35915156/) | The odds ratio and the logarithm do not match at three variants | would change a result | candidate |
-| 44 | [Bionda 2026](https://pubmed.ncbi.nlm.nih.gov/41882631/) | The genome position of a dog blindness change names the letter before the deleted one | would change a result | candidate |
 | 19 | [Riesmeijer 2024](https://pubmed.ncbi.nlm.nih.gov/38172110/) | Two variants carry a letter from the opposite strand | minor | withdrawn |
 | 25 | [Patel 2022](https://pubmed.ncbi.nlm.nih.gov/36043126/) | The number of patients may be counted two ways | minor | withdrawn |
 | 32 | [Aragam 2022](https://pubmed.ncbi.nlm.nih.gov/36474045/) | Reference panels disagree on how common one heart disease variant is | minor | withdrawn |
@@ -487,6 +487,18 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Second check:** the model-reviewer, 2027-01-01: confirms that the abstract should say glutamate
 - **State:** checked
 
+### 44. The genome position of a dog blindness change names the letter before the deleted one
+
+- **Paper:** Bionda 2026, BMC Veterinary Research, PMID 41882631, DOI 10.1186/s12917-026-05421-y
+- **Where:** Abstract, Results and Fig. 3, against File S3
+- **Printed:** UU_Cfam_GSD_1.0 NC_049260.1 g.42,516,353del; XM_038587436.1, c.4,481del; XP_038443364.1:Phe1482LeufsTer8
+- **Probably should say:** NC_049260.1:g.42516356del; XM_038587436.1:c.4482del; XP_038443364.1:p.(Phe1494LeufsTer9)
+- **How we know:** The genome reads CCCAAA there, and position 42516353 is the last C. Deleting a C gives a new ending of SSAHTE. File S3 prints LGSSAHTE, which only the deletion of an A gives, and the legend of Fig. 3 also names a "coding A". The printed c.4481del gives the same sequence as c.4482del; the naming rule takes the last of equal letters. Counted on XM_038587436.1, the first changed residue is 1494; the protein in File S3 is 11 residues shorter and has it at 1483.
+- **Our results it touches:** none yet; the row was waiting for this. OMIA variant 1881 repeats the position and the protein change.
+- **Class:** changes a result
+- **Second check:** the model-reviewer, 2027-01-02: confirms it, both deletions translated and compared with File S3; the printed position would be right as the base before the deletion in a VCF file, but not in this notation, and where it came from is not known
+- **State:** checked
+
 ## Candidates
 
 ### 12. A supplement calls the opposite version the risk version at three places
@@ -607,18 +619,6 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Our results it touches:** rs7177107 in Coronary, carried from the older version of the module
 - **Class:** would change a result
 - **Second check:** the model-reviewer, 2026-12-27, confirms what is printed; the explanation is open
-- **State:** candidate
-
-### 44. The genome position of a dog blindness change names the letter before the deleted one
-
-- **Paper:** Bionda 2026, BMC Veterinary Research, PMID 41882631, DOI 10.1186/s12917-026-05421-y
-- **Where:** Abstract, Results and Fig. 3, against File S3
-- **Printed:** UU_Cfam_GSD_1.0 NC_049260.1 g.42,516,353del; XM_038587436.1, c.4,481del; XP_038443364.1:Phe1482LeufsTer8
-- **Probably should say:** NC_049260.1:g.42516356del, and Phe1494LeufsTer9 on the protein it names
-- **How we know:** The genome reads CCCAAA there, and position 42516353 is the last C. Deleting a C gives a new ending of SSAHTE. File S3 prints LGSSAHTE, which only the deletion of an A gives, and the legend of Fig. 3 also names a "coding A". The transcript name fits the A. Counted on XM_038587436.1, the first changed residue is 1494; the protein in File S3 is 11 residues shorter and has it at 1483.
-- **Our results it touches:** none yet; the row was waiting for this. OMIA variant 1881 repeats the position and the protein change.
-- **Class:** would change a result
-- **Second check:** not yet
 - **State:** candidate
 
 ## Withdrawn: looked at, and no mistake shown
