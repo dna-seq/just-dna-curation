@@ -48,3 +48,14 @@ the lower, 31 for the gap between them.
   Anton asked on 2026-12-13 for a risk-to-protection picture in the report, which needs a state, so a copy of an
   allele that raises a reading is `risk` and one that lowers it is `protective`, while no weight is computed. The
   module's author can overturn this.
+
+## For the README: how common is it (written 2027-01-02, for the module seat)
+
+Every figure is quoted in its paper's note in `corpus/`. A blood pressure reading is something everyone has, so the two rows on it give how many people come to have high blood pressure, the illness a high reading is called; both numbers share one figure because the paper counts them together. No row for: Blood pressure: the gap between the two numbers.
+Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on this table).
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Blood pressure: the upper number | about 90 in 100 get high blood pressure after 55, if they live long enough | Framingham, United States, 1,298 people followed from 1976 to 1998; high means 140 over 90 or more, or taking medicine for it | PMID 11866648 |
+| Blood pressure: the lower number | about 90 in 100 get high blood pressure after 55, if they live long enough | the same people and the same mark | PMID 11866648 |
+| Atrial fibrillation: an irregular, often fast heartbeat that raises the chance of a stroke | from age 40 on, 26 in 100 men and 23 in 100 women get it | Framingham, United States; atrial flutter is counted with it | PMID 15313941 |

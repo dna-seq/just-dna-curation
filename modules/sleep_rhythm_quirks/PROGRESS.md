@@ -88,7 +88,7 @@ The curator's order of work for this module, and why that order.
 
 ## For the README: how common is it (written 2026-12-26, for the module seat)
 
-Every figure is quoted in its paper's note in `corpus/`. Keeping time is left out: the only figure found is for trouble with pitch. No row for: Keeping time: whether people said they can keep a beat; Napping: how often people said they nap during the day; Reaction time: how steady a person was on a short timed test; Using both hands equally well, as people described it; Walking pace: how fast people said they usually walk.
+Every figure is quoted in its paper's note in `corpus/`. Keeping time is left out: the only figure found is for trouble with pitch. No row for: Keeping time: whether people said they can keep a beat; Reaction time: how steady a person was on a short timed test; Using both hands equally well, as people described it; Walking pace: how fast people said they usually walk.
 Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on this table).
 
 | Report section | How common | Population | Source |
@@ -96,3 +96,4 @@ Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on
 | Insomnia: trouble sleeping, as people described it themselves | about 12 in 100 by interview, 16 in 100 by their own answers | adults, 47 studies | PMID 40369835 |
 | Left-handedness: which hand people said they write with | about 11 in 100 | worldwide | PMID 32237881 |
 | Restless legs: an urge to move the legs, from a diagnosis or a questionnaire | about 5 in 100 women and 3 in 100 men | adults, 33 countries | PMID 36600470 |
+| Napping: how often people said they nap during the day | about 5 in 100 nap usually and 38 in 100 sometimes | 452,633 British adults of European ancestry, aged 40 to 69 when asked | PMID 33568662 |

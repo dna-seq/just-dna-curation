@@ -24,9 +24,10 @@ The curator's order of work for this module, and why that order.
 
 ## For the README: how common is it (written 2026-12-26, for the module seat)
 
-Every figure is quoted in its paper's note in `corpus/`. A blood level is something everyone has. Raised lipoprotein(a), over 50 mg/dl, is quoted as 20 in 100 by a paper that did not measure it (PMID 27108248), so it waits for its source. No row for: Bad cholesterol, the LDL on a blood test; Blood fats, the triglycerides on a blood test; Good cholesterol, the HDL on a blood test; Lipoprotein(a), a fat particle you inherit; More spots for cholesterol and blood fats.
+Every figure is quoted in its paper's note in `corpus/`. A blood level is something everyone has. Raised lipoprotein(a) has its row since 2027-01-02, from the experts' statement that names the Copenhagen measurements (PMID 20965889). No row for: Bad cholesterol, the LDL on a blood test; Blood fats, the triglycerides on a blood test; Good cholesterol, the HDL on a blood test; More spots for cholesterol and blood fats.
 Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on this table).
 
 | Report section | How common | Population | Source |
 |---|---|---|---|
 | Rare strong changes to cholesterol and heart risk | about 1 in 300 carry inherited very high cholesterol, one of the conditions in this section | 42 studies of the general population | PMID 32468833 |
+| Lipoprotein(a), a fat particle you inherit | about 20 in 100 have a raised level, over about 50 mg/dL | about 6,000 Danish adults of the general population, 2003 to 2004 | PMID 20965889 |

@@ -79,3 +79,4 @@ Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on
 |---|---|---|---|
 | Urate in the blood: a waste product that raises the chance of gout when it stays high | 20 in 100 have high urate; 5 in 100 men and 3 in 100 women have gout | adults in the United States, 2015 to 2016 | PMID 30618180 |
 | Kidney stones: hard mineral lumps that form in the kidney and hurt when they move | 11 in 100 men and 7 in 100 women have had one | adults in the United States, 2007 to 2010, by their own answer | PMID 22498635 |
+| Type 2 diabetes: blood sugar that stays too high because the body stops responding well to insulin | about 31 in 100 get diabetes from age 45 on | Rotterdam, the Netherlands; diabetes of any type, nearly all of it type 2 at that age | PMID 26575606 |

@@ -1,5 +1,7 @@
 ## 2027-01-02
 
+- **How common is it: a table for heart and vessels, and three more rows.** High blood pressure and atrial fibrillation over a lifetime (Framingham), diabetes from age 45 (Rotterdam), a raised lipoprotein(a)
+  (Copenhagen) and daytime napping (UK Biobank), each read in its paper and quoted in a note. The tables stand in each module's PROGRESS.md for the module seat to carry into the README.
 - **Dog traits 0.1.15 is on the test registry** with the curator's seventeenth batch: thirteen more places, 163 in 142 genes, five new sections, all about the blood and how it clots. The export added 39 variant
   lines and 14 study lines and changed none of 0.1.14. It waits for its page on the public dogs and the review.
 - **Dog traits: thirteen more rows, the seventeenth batch, 163 in all.** Illnesses of the blood and of clotting. Four changes behind red blood cells that break down too early (PKLR, in Beagles, a Pug, two Labrador Retrievers
