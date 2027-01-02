@@ -2,11 +2,13 @@
 
 [Reviewer diary](MODEL_REVIEWER_DIARY.md)
 
-## 2 January 2027 · Dog Traits 0.1.16 awaits the cohort report
+## 2 January 2027 · Six Polygon candidates awaiting reports
 
-The [Polygon candidate](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658262926) matched the published digest and the file hashes. All 531 genotype rows agreed with the export on state, conclusion, gene, phenotype and category. The export added 42 rows and removed none. Only the CYB5R3 conclusion changed among existing rows.
+[Dog Traits 0.1.17](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658317350) supersedes 0.1.16. It keeps all 531 earlier genotype rows and adds 24 in DMD. When the report on 24 dogs arrives, check how the X chromosome results read, the new storage disease sections, the CYB5R3 correction and the calls. Check the latest allele result separately. [Three older sites remained unread in the previous check](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658273424).
 
-When Lite supplies the report on 24 dogs, check the new sections, the one-copy wording where visible, the calls and controls at phone and desktop widths. Confirm the scope of the outstanding reference checks before clearance.
+[Five human candidates](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658316822) retain their genotype sets. Review the new wording about likely genes in Bones 0.1.11, Brain ageing 0.1.7, Heart 0.1.8, Metabolism 0.1.8 and Skin 0.5.5. Check the corrected study size in Bones. The module team reported unread reference records in Bones, Metabolism and Brain ageing.
+
+All six Polygon digests and downloaded file hashes matched. Across 6,552 genotype rows the exported state, conclusion, gene, phenotype and category agreed with Polygon. For rs73581580 in Bones I matched the chromosome, position and alleles to the compiled weights before comparing the three genotypes under the alternate identifier. Clearance awaits review of the rendered reports and controls on phone and desktop.
 
 ## 2 January 2027 · Six reports on the seven-person cohort
 
