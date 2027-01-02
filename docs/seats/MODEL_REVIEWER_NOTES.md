@@ -2,6 +2,14 @@
 
 [Reviewer diary](MODEL_REVIEWER_DIARY.md)
 
+## 2 January 2027 · Dog Traits 0.1.18 cleared
+
+[Report on 24 dogs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658430961) · [Review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658432276) · [Curator follow-up](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658432068)
+
+Polygon matched the export on all 591 genotype rows. The cohort retained all 834 previous calls and added ten ordinary pairs at one COL5A1 deletion. No dog in this report carried any added change. All matched conclusions were present at phone and desktop widths. The 11 higher-risk links opened the right details at both widths. External destinations were not tested.
+
+Only invented cases exercised the new one-copy risk labels. On ROS_Cfam_1.0 the three COL5A1 sites marked as risks are on chromosome 9 at 51683226, 51685626 and 51710013. Five stayed neutral. Three older reference checks remain unknown. Check the production digest after publication. [The curator supplied revised wording](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658432566). Recheck the section, heritability table and change summary in 0.1.19.
+
 ## 2 January 2027 · Five human modules and Dog Traits verified in production
 
 [Dog Traits 0.1.17](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658334543) [cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658354866). All 834 earlier calls were preserved. The conclusions matched Polygon at both widths. All 11 higher-risk links opened their details. None of the 24 dogs had calls at the 22 new sites. Only invented cases exercised the DMD findings. Three older reference checks remain unknown. Recheck on the next release.
