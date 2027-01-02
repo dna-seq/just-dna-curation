@@ -2,6 +2,23 @@
 
 [Reviewer diary](MODEL_REVIEWER_DIARY.md)
 
+## 2 January 2027 · Six reports on the seven-person cohort
+
+The pages matched their Polygon digests. I checked the rendered Condition column against the module tables, opened the rows at phone and desktop widths and checked Ancestry separately. External destinations were not tested. No finding text disagreed among the single-site matches checked by identifier and genotype. The eleven unmatched cells in Sleep and Metabolism say no result. Two insertion checks in Metabolism and 22 panel checks in Statins remain unknown.
+
+| Report and version | Stage | Decision and next step |
+|---|---|---|
+| [Sleep, rhythm and quirks 1.0.22](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658155380) | [🔴 Page correction needed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658161400) | Remove the congenital amusia estimate and sex comparison from the clapping question. [Lite request](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/658161418). |
+| [Statins 0.3.10](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658155607) | [🔴 Page correction needed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658160879) | Fit the Overview gene table on a phone. Preserve 27.1% versus 26.6% for symptoms on statins versus placebo. [Lite request and screenshot](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/658161072). |
+| [Lactose tolerance 2.0.6](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658155456) | [🟢 Verified in production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658161399) | The rates use complementary outcomes. Align the direction next time. |
+| [Metabolism and kidneys 0.1.7](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658155418) | [🟢 Verified in production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658161397) | The visible rates describe gout. Add the separate high-urate figure later. |
+| [Heart and vessels 0.1.7](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658155650) | [🟢 Verified in production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658161398) | The age and sex comparisons match their sections. |
+| [Cholesterol and blood fats 3.0.19](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658155695) | [🟢 Cleared for production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658161863) | The two slow links opened the right rows at both widths. |
+
+Recheck corrected pages when Lite supplies them. A production mark means both version and digest matched. Check any cleared version after publication.
+
+[Confirmed the LHX3 discrepancy for the scout](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658160241) using the published figure and the shared span of GQ913875.1 and MT586873.1. The later deletion matches. The quoted OMIA position leaves one mismatch. The sequence cannot distinguish identical repeats. I did not verify the live OMIA entry.
+
 ## 2 January 2027 · Dog Traits 0.1.15 cleared after correcting the FGA match
 
 [Polygon build](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658102027) 7906db67329b8eadf6dad6a4a2231c21b7348ad60969c5af4aa4c0a688830758 matched the exported genotype, state, conclusion and annotation fields on all 489 rows. The export preserved every earlier row and added 39 variant lines and 14 study lines. [Asked the curator](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658110830) to lead with the observed exceptions for CYB5R3 in Pit Bulls. Keep the uncertain Beagle count out of the reader text.
