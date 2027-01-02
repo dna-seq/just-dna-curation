@@ -5,13 +5,14 @@ read from the real panel at run time."""
 from __future__ import annotations
 
 import csv
+import json
 import shutil
 from pathlib import Path
 
 import pytest
 import yaml
 
-from just_dna_curation.alleles import check_alleles, panel_lines
+from just_dna_curation.alleles import check_alleles, dbsnp_letters, haplotype_findings, panel_lines, panel_references
 from just_dna_curation.check import Kind
 
 REPO = Path(__file__).resolve().parent.parent
@@ -259,3 +260,59 @@ def test_added_letters_that_are_not_whole_copies_of_what_the_reference_ends_with
     assert _repeated_sequences(["CAC", "CACGT"]) == set()      # the reference does not end with what was added
     assert _repeated_sequences(["CAC", "CA"]) == set() == _repeated_sequences([])  # a deletion, and no record
 
+
+# ---- a letter Ensembl's record lacks, looked for in dbSNP: CYP2C9 *23 and *38, as both read on 2027-01-02
+
+LAGGING = [  # rsID, haplotype, its letter, Ensembl's record, dbSNP's letters (the reference first)
+    ("rs1216169538", "*23", "A", ["G", "T"], "GAT"),
+    ("rs761033063", "*38", "C", ["G", "T"], "GACT"),
+]
+
+
+def refsnp(letters: str) -> bytes:
+    """dbSNP's answer for one single-letter place, in the shape its refsnp service gives: GRCh38 beside GRCh37, whose
+    letters are made different here so that reading the wrong one shows."""
+    def place(assembly: str, read: str) -> dict:
+        return {"placement_annot": {"seq_id_traits_by_assembly": [{"assembly_name": assembly, "is_chromosome": True}]},
+                "alleles": [{"allele": {"spdi": {"deleted_sequence": read[0], "inserted_sequence": x}}} for x in read]}
+    return json.dumps({"primary_snapshot_data": {"placements_with_allele": [
+        place("GRCh37.p13", letters[0]), place("GRCh38.p14", letters)]}}).encode()
+
+
+@pytest.mark.parametrize(("rsid", "hap", "letter", "ensembl", "dbsnp"), LAGGING)
+def test_a_letter_ensembl_lacks_and_dbsnp_lists_passes_on_the_lines_own_reference(
+        tmp_path: Path, rsid: str, hap: str, letter: str, ensembl: list[str], dbsnp: str) -> None:
+    asked: list[str] = []
+    second = lambda: dbsnp_letters(rsid, tmp_path, lambda url: (asked.append(url), refsnp(dbsnp))[1])
+    def rules(ref: str, look=second) -> list[str]:
+        return [f.detail for f in haplotype_findings("CYP2C9", hap, rsid, letter, rec(ensembl), "m", Path("p"), ref, look)
+                if f.kind is Kind.RULE]
+    assert rules(dbsnp[0]) == [] == rules(dbsnp[0])
+    assert len(asked) == 1 and asked[0].endswith("/" + rsid[2:])  # asked once, then kept
+    # a reference that is not the forward strand's: dbSNP lists the letter, and that settles nothing
+    (reverse,) = rules(dbsnp[0].translate(str.maketrans("ACGT", "TGCA")))
+    assert "with reference " + dbsnp[0] in reverse
+    # no reference base: dbSNP is not asked, and the line says why
+    (unpinned,) = rules("", lambda: pytest.fail("dbSNP asked with no reference base"))
+    assert "dbSNP was not asked" in unpinned
+    # dbSNP silent, or without the letter: the line still fails
+    (silent,) = rules(dbsnp[0], lambda: None)
+    assert "dbSNP could not be read" in silent
+    (absent,) = rules(dbsnp[0], lambda: {"ref": dbsnp[0], "alleles": sorted(ensembl)})
+    assert f"dbSNP reads {'/'.join(sorted(ensembl))}" in absent
+
+
+def test_dbsnp_that_does_not_answer_or_reads_more_than_one_letter_is_unknown_and_not_kept(tmp_path: Path) -> None:
+    def refused(url: str) -> bytes:
+        raise OSError("no network")
+    assert dbsnp_letters("rs1216169538", tmp_path, refused) is None
+    longer = json.loads(refsnp("GAT"))
+    longer["primary_snapshot_data"]["placements_with_allele"][1]["alleles"][1]["allele"]["spdi"]["inserted_sequence"] = "GA"
+    assert dbsnp_letters("rs1216169538", tmp_path, lambda url: json.dumps(longer).encode()) is None
+    assert not (tmp_path / "dbsnp-curate").exists()
+
+
+def test_a_panels_reference_bases_come_from_its_fills(tree: Path) -> None:
+    folder = tree / "modules" / MODULE
+    write_fill(folder, "rs1216169538", "G", "CYP2C9", "*23")
+    assert panel_references(folder)[("CYP2C9", "*23", "rs1216169538")] == "G"

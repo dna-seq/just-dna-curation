@@ -78,7 +78,8 @@ def test_an_effect_allele_printed_on_the_reverse_strand_fails(tree: Path) -> Non
     rev = next(a for a in "ACGT" if a not in rec["alleles"] and a.translate(COMPLEMENT) in rec["alleles"])
     row["effect"]["effect_allele"] = rev
     got = [f for f in row_findings(row, rec, MODULE, Path("x.yaml")) if f.kind is Kind.RULE]
-    assert [(f.where, f.detail.split(":")[0]) for f in got] == [("effect.effect_allele", f"{rev} is printed on the reverse strand")]
+    assert [(f.where, f.detail.split(":")[0]) for f in got] == [("effect.effect_allele", f"{rev} is not in the record "
+                                                                      f"({'/'.join(rec['alleles'])}), its complement {rev.translate(COMPLEMENT)} is")]
 
 
 def test_an_allele_in_neither_strand_of_the_record_fails(tree: Path) -> None:

@@ -249,7 +249,9 @@ verdicts only.
   European frequencies (Ensembl, kept under `$CURATION_CACHE/ensembl-curate/`, ours alone; `ensembl/` is another
   tool's folder, read where it already holds a record and never written to); a record not read is unknown (exit 4). A
   diplotype row carries no rsid, so its alleles are checked through the sites its panel's `haplotypes.csv` defines,
-  and only for the haplotypes its rows actually name. **A module whose spec names a non-human build takes another
+  and only for the haplotypes its rows actually name. **A letter Ensembl's record lacks is looked for in dbSNP too**, and passes there only when
+  the line's reference base is the forward strand's: Ensembl lacked the letters that define CYP2C9 `*23` and `*38` while dbSNP
+  listed both (2027-01-02), and the check had called them printed on the reverse strand, which was a guess. **A module whose spec names a non-human build takes another
   route entirely**, because Ensembl's human record says nothing about a dog's position: each position-keyed row is
   held against the sequence of its own assembly, read from the folder `$CURATION_ASSEMBLIES` names (one folder per
   build as NCBI publishes it, a `*_genomic.fna.gz` beside its `*_assembly_report.txt`; the variable is set on the

@@ -2,7 +2,7 @@
 frequencies (ROADMAP RM18), the check the curator scripted by hand for every new source table.
 
 A row's effect allele is its effect's, else its anchor study's. Failures: an allele the record does not hold, on either
-strand (`rule`); an effect allele printed on the reverse strand, its complement in the record (`rule`); an A/T or C/G
+strand (`rule`); an effect allele whose complement alone is in the record (`rule`); an A/T or C/G
 pair at a European frequency between 0.4 and 0.6 without `strand_unconfirmed` (`rule`). A record that could not be read
 (no network, an rsid Ensembl does not know) is unknown, never a pass (`no_record`). Each record is read once and kept, trimmed, at
 <cache>/ensembl-curate/<rsid>.json; <cache>/ensembl/ is another tool's folder, read where it already holds a record
@@ -25,6 +25,7 @@ from .check import RSID, Finding, Kind, module_names
 
 ENSEMBL = "https://rest.ensembl.org/variation/human/{rsid}?pops=1;content-type=application/json"
 ENSEMBL_BATCH = "https://rest.ensembl.org/variation/homo_sapiens?pops=1"  # POST {"ids": [...]}, at most 200
+DBSNP = "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/{number}"
 GNOMAD = "https://gnomad.broadinstitute.org/api"  # POST a GraphQL query, one variant each
 EUR = "1000GENOMES:phase_3:EUR"
 COMPLEMENT = str.maketrans("ACGT", "TGCA")
@@ -96,6 +97,35 @@ def record(rsid: str, cache: Path, get: Callable[[str], bytes]) -> dict | None:
     return rec
 
 
+def dbsnp_letters(rsid: str, cache: Path, get: Callable[[str], bytes]) -> dict | None:
+    """The single-letter versions dbSNP lists for a place on GRCh38, {"ref": "G", "alleles": ["A", "G", "T"]}; None when it
+    cannot be read or the place is not one single letter. Kept at <cache>/dbsnp-curate/<rsid>.json.
+
+    Ensembl's record can lack a rare version that dbSNP lists: at rs1216169538 and rs761033063, which define CYP2C9 *23
+    and *38, Ensembl read G/T on 2027-01-02 where dbSNP listed G/A/T and G/A/C/T."""
+    path = cache / "dbsnp-curate" / f"{rsid}.json"
+    if path.is_file():
+        return json.loads(path.read_text())
+    try:
+        raw = json.loads(get(DBSNP.format(number=rsid.removeprefix("rs"))))
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError):
+        return None
+    for place in (raw.get("primary_snapshot_data") or {}).get("placements_with_allele") or []:
+        traits = (place.get("placement_annot") or {}).get("seq_id_traits_by_assembly") or []
+        if not any(str(t.get("assembly_name", "")).startswith("GRCh38") and t.get("is_chromosome") for t in traits):
+            continue
+        spdi = [a["allele"]["spdi"] for a in place.get("alleles") or [] if "spdi" in (a.get("allele") or {})]
+        refs = {x["deleted_sequence"] for x in spdi}
+        letters = {x["inserted_sequence"] for x in spdi}
+        if len(refs) != 1 or not all(x in {"A", "C", "G", "T"} for x in refs | letters):
+            return None
+        kept = {"ref": refs.pop(), "alleles": sorted(letters)}
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(kept, sort_keys=True))
+        return kept
+    return None
+
+
 def _effect_allele(row: dict) -> str | None:
     e = row.get("effect") if isinstance(row.get("effect"), dict) else {}
     if e.get("effect_allele"):
@@ -163,8 +193,10 @@ def row_findings(row: dict, rec: dict | None, module: str, path: Path) -> list[F
         return out
     for a in gt:
         if a not in alleles:
-            where = "the reverse strand of" if a.translate(COMPLEMENT) in alleles and len(a) == 1 else "not in"
-            out.append(Finding(Kind.RULE, module, path, "genotypes", f"allele {a} is {where} the record ({'/'.join(rec['alleles'])})"))
+            strand = (f", its complement {a.translate(COMPLEMENT)} is: printed on the reverse strand, or a version the record lacks"
+                      if len(a) == 1 and a.translate(COMPLEMENT) in alleles else "")
+            out.append(Finding(Kind.RULE, module, path, "genotypes",
+                               f"allele {a} is not in the record ({'/'.join(rec['alleles'])}){strand}"))
     eur = {a: f for a, f in (rec.get("eur") or {}).items() if len(a) == 1}
     top = sorted(eur, key=lambda a: (-eur[a], a))[:2]  # a third allele no study tested rightly gets no result
     common = sorted(a for a in top if eur[a] > COMMON and a not in gt)
@@ -176,8 +208,8 @@ def row_findings(row: dict, rec: dict | None, module: str, path: Path) -> list[F
     if e is not None and e not in alleles:
         if len(e) == 1 and e.translate(COMPLEMENT) in alleles:
             out.append(Finding(Kind.RULE, module, path, "effect.effect_allele",
-                               f"{e} is printed on the reverse strand: the record holds {e.translate(COMPLEMENT)} "
-                               f"({'/'.join(rec['alleles'])})"))
+                               f"{e} is not in the record ({'/'.join(rec['alleles'])}), its complement {e.translate(COMPLEMENT)} is: "
+                               f"printed on the reverse strand, or a version the record lacks"))
         else:
             out.append(Finding(Kind.RULE, module, path, "effect.effect_allele", f"{e} is not in the record ({'/'.join(rec['alleles'])})"))
     pair = set(gt)
@@ -280,9 +312,26 @@ def filled_ref_findings(where: str, ref: str, rec: dict | None, module: str, pat
                     "with itself")]
 
 
-def haplotype_findings(gene: str, name: str, rsid: str, allele: str, rec: dict | None, module: str,
-                       path: Path) -> list[Finding]:
-    """One haplotype line against its site's GRCh38 record (None: unknown)."""
+def panel_references(module_dir: Path) -> dict[tuple[str, str, str], str]:
+    """The reference base of each (gene, haplotype, rsid): the panel line's own where it has one, else the one its fill
+    writes, which `filled_ref_findings` holds against the genome."""
+    out: dict[tuple[str, str, str], str] = {}
+    for path in (module_dir / "panel_additions" / "fills" / "haplotypes.csv",
+                 *[module_dir / d / "haplotypes.csv" for d in ("seed", "spec") if (module_dir / d / "haplotypes.csv").is_file()][:1]):
+        if path.is_file():
+            with path.open(encoding="utf-8", newline="") as fh:
+                for r in csv.DictReader(fh):
+                    key = tuple((r.get(k) or "").strip() for k in ("gene", "haplotype_name", "rsid"))
+                    if key[2] and (r.get("ref") or "").strip():
+                        out[key] = r["ref"].strip()
+    return out
+
+
+def haplotype_findings(gene: str, name: str, rsid: str, allele: str, rec: dict | None, module: str, path: Path,
+                       ref: str = "", second: Callable[[], dict | None] = lambda: None) -> list[Finding]:
+    """One haplotype line against its site's GRCh38 record (None: unknown). A letter Ensembl's record lacks is looked
+    for in dbSNP (`second`) too, and passes there only when the line's reference base `ref` is the one dbSNP reads on
+    the forward strand: where a place has all four letters, the letter alone would pass on either strand."""
     where = f"{gene} {name} {rsid}"
     if rec is None:
         return [Finding(Kind.NO_RECORD, module, path, where, f"no GRCh38 record could be read: unknown")]
@@ -293,12 +342,22 @@ def haplotype_findings(gene: str, name: str, rsid: str, allele: str, rec: dict |
         return out  # a deletion: the panel writes the bases removed, the record the whole reference (RM30)
     if allele in _repeated_sequences(rec["alleles"]):
         return out  # an insertion: the panel writes the stretch that repeats, the record its neighbours too
-    if len(allele) == 1 and allele.translate(COMPLEMENT) in set(rec["alleles"]):
-        out.append(Finding(Kind.RULE, module, path, where, f"the defining base {allele} is printed on the reverse "
-                           f"strand: the record holds {allele.translate(COMPLEMENT)} ({'/'.join(rec['alleles'])})"))
-    else:
-        out.append(Finding(Kind.RULE, module, path, where,
-                           f"the defining base {allele} is not in the record ({'/'.join(rec['alleles'])})"))
+    said = f"the defining base {allele} is not in the record ({'/'.join(rec['alleles'])})"
+    if len(allele) == 1:
+        if allele.translate(COMPLEMENT) in set(rec["alleles"]):
+            said += (f", its complement {allele.translate(COMPLEMENT)} is: printed on the reverse strand, or a version the "
+                     "record lacks")
+        if not ref:
+            said += "; dbSNP was not asked, since the line has no reference base to settle the strand"
+        else:
+            other = second()
+            if other is None:
+                said += "; dbSNP could not be read"
+            elif allele in other["alleles"] and ref == other["ref"]:
+                return out
+            else:
+                said += f"; dbSNP reads {'/'.join(other['alleles'])} with reference {other['ref']}, the line {ref}"
+    out.append(Finding(Kind.RULE, module, path, where, said))
     return out
 
 
@@ -376,11 +435,13 @@ def check_alleles(root: Path, modules: list[str] | None, cache: Path, get: Calla
         for rsid, (where, _gene, ref) in fills:
             findings += filled_ref_findings(where, ref, record(rsid, cache, get), name, fill_path)
         seen: set[tuple[str, str, str]] = set()
+        refs = panel_references(d)
         for gene, hap, rsid, allele, hap_path in panels.get(name, []):
             if (gene, hap) not in wanted or (gene, hap, rsid) in seen:
                 continue
             seen.add((gene, hap, rsid))
-            findings += haplotype_findings(gene, hap, rsid, allele, record(rsid, cache, get), name, hap_path)
+            findings += haplotype_findings(gene, hap, rsid, allele, record(rsid, cache, get), name, hap_path,
+                                           refs.get((gene, hap, rsid), ""), lambda: dbsnp_letters(rsid, cache, get))
         for row, path in seeds.get(name, []):
             findings += row_findings(row, record(row["rsid"], cache, get), name, path)
     return findings

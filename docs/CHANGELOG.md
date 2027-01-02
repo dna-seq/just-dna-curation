@@ -1,5 +1,8 @@
 ## 2027-01-02
 
+- **`curate check alleles` asks dbSNP when Ensembl's record lacks a panel's letter.** Two sites of statin_response, which define CYP2C9 `*23` and `*38`, failed as "printed on the reverse strand". They are not: Ensembl's
+  record, asked again the same day, still lists one version where dbSNP lists two and three. Such a letter now passes only when dbSNP lists it and the line's reference base is the genome's; a dbSNP that does not answer
+  leaves the failure standing. The messages say what was seen, "its complement is in the record", and no longer give the reverse strand as a fact.
 - **The joint index is regenerated.** It was from 29 December and no longer matched the rows, so a count taken from `index/conditions.csv` was wrong for gut and for eyes and ears.
 - **Statin response: the compiler's note that two studies' units disagree is read.** It fires at one place today, rs12975366 in LILRB5, whose seven study lines are seven outcomes of one paper; each figure was held against its
   quote and agrees, so the difference is real and the compiled weights rightly carry no single unit. SLCO1B1 and CYP2C9 no longer raise it. Two of the seven units were made exact.
