@@ -1,8 +1,8 @@
-🟢 **#26 Dog traits — version 0.1.17 is public**
-🚀 [The module in the catalog](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/dog_traits), version 0.1.17, read off the registry on 2 Jan. It is our first module for dogs.
-📊 **Coverage:** 185 places in 149 genes, 22 of the places new. Fourteen of the new ones are about diseases in which cells cannot clear their waste, and eight are about muscular dystrophy. Most places are changes that can make a dog ill, and one of them makes some common medicines dangerous. A few decide the colour of the coat.
-📄 **Report:** [24 real public dogs on 0.1.17](https://longevity-genie.zulipchat.com/user_uploads/98843/RbP5ecJC9fKuhH_F0-cXeP8S/dog_traits_0.1.17_24_dogs.html). The reviewer cleared it. The dogs' file has no data at any of the 22 new places, so no real dog has tested them yet.
+🟢 **#26 Dog traits — version 0.1.18 is public**
+🚀 [The module in the catalog](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/dog_traits), version 0.1.18, read off the registry on 2 Jan. It is our first module for dogs.
+📊 **Coverage:** 197 places in 153 genes, twelve of the places new. Eight of the new ones are in a collagen gene, where changes lead to skin that tears and loose joints. The others concern sight loss, a severe tremor in puppies, a malformed spine and a brain illness. Most places are changes that can make a dog ill, and one of them makes some common medicines dangerous. A few decide the colour of the coat.
+📄 **Report:** [24 real public dogs on 0.1.18](https://longevity-genie.zulipchat.com/user_uploads/98843/TYVlOusd6Guo8MnUd72-DYsh/dog_traits_0.1.18_24_dogs.html). The reviewer cleared it. Of the 34 places added on 2 Jan, the dogs' file has usable data at only one, where ten dogs carry the ordinary version.
 ⚠️ **Uncertain readings:** a Eurasier and a Leonberger are marked higher risk for changes added in 0.1.13, but each result rests on only ten DNA reads. The page says that they are uncertain.
 ⚠️ **Thin evidence:** five places about muscles and skin, added in 0.1.14, mark no result as a risk, because each rests on one dog, one litter or one family.
 🔧 **Corrected on 1 Jan, in 0.1.11:** the inherited blindness of the Sloughi. Every version up to 0.1.9 looked for the wrong inserted letters and would not have recognised a dog that carries the change.
-➡️ **Next:** the next batch of places, in turns with work on the human modules. Nothing waits on you.
+➡️ **Next:** version 0.1.19 corrects one sentence in the description. It says too firmly that one copy of any of the eight collagen changes is enough to make a dog ill, and five of them were each seen in only one dog. The results are right. More places follow, in turns with work on the human modules. Nothing waits on you.
