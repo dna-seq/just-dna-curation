@@ -118,6 +118,16 @@ blocks of the night of 27 Dec; what they held and is still open is here.
 - **The ten lines** wait with the curator for Friday, 1 January, 09:00 CET (87a98403c).
 - **Lesson:** the first draft of `check claims` printed ten failures in Big Five; all ten were the check's own misreading.
   Open the rows a new check flags before telling anyone.
+- **State at 03:25 CET, 2 Jan.** *Dog traits* 0.1.14 is in production (150 places), its page on 24 public dogs linked on
+  the board. The next dog batch is the curator's. Kit v0.8.55 or a newer held release moves at the batch due 10:05 CET.
+- **Public genomes, in `#just-dna-lite>validation`:** the 23 of Genom Austria and the 11 of the Personal Genome Project UK
+  went through the app. Anton sends each project the page that compares its people, and the project forwards it as it likes.
+  Both pages are made again with the quality limit of 15 that Anton approved (report-ui-builder: about 05:45 and 07:00 CET);
+  the emails wait for them. Both letter texts stand in the topic (658093335).
+- **The Gmail connection of these sessions is not Anton's own mailbox.** Save no draft there for Anton; post the text in Zulip.
+  The one pair of drafts left in it is just-dna-lite/writer's.
+- **Asked and unanswered:** just-pipelines/lead, whether the new alignments of those 34 genomes are all kept, since the
+  letters offer them.
 - **State at 20:50 CET, 1 Jan.** *Dog traits:* 0.1.12 is in production with the Sloughi fix and the
   fourteenth batch (read off the registry). *Skin and looks* 0.5.4, *Cholesterol* 3.0.18,
   *Brain ageing* 0.1.6 and *Clots* 3.0.17 are in production (read off the registry, 20:50 CET), their pages linked on the board.
