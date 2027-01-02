@@ -1,0 +1,66 @@
+gene: GALC
+group: white_matter_loss_lead
+trait: white_matter_loss
+verdict: added
+verdict_reason: >-
+  A change in GALC, alanine 50 to valine, in one family of dogs of mixed breed, probably crossbred Border Collies by
+  their DNA, with Krabbe disease. Tier A: the four puppies whose illness was confirmed in tissue had two copies
+  (pmid-37593836#q1); in the family of 37 dogs seven had two copies and seven one (pmid-37593836#q2), which fits two
+  copies being needed (pmid-37593836#q6); none of five unrelated dogs (pmid-37593836#q4) and none of 278 dogs of five
+  breeds (pmid-37593836#q5) carried it. The three other dogs with two copies (pmid-37593836#q3) were not examined by
+  the authors (pmid-37593836#q13); three relatives later fell ill without being brought in, a number the paper says
+  fits (pmid-37593836#q14), and a figure's legend marks the dogs with two copies as showing signs, while the discussion
+  says illness in them cannot be confirmed. One family, perhaps closely inbred; the harm is predicted
+  (pmid-37593836#q9), and no test of the protein was done (pmid-37593836#q12). The place is printed on another assembly
+  (pmid-37593836#q10, #q15): on CanFam3.1 it is 8:59315666 G>A, reverse strand, alanine to valine (pmid-37593836#q11);
+  our copy of the gene starts 20 codons earlier, where the codon is 70.
+tier:
+  value: A
+  cites:
+  - pmid-37593836#q1
+  - pmid-37593836#q2
+  - pmid-37593836#q6
+flags:
+- token: 'position_from_codon'
+  cites:
+  - pmid-37593836#q10
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Nerve illness (mixed breed): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version here in the gene GALC, the ordinary pair, and none of the change found
+    in one family of dogs of mixed breed with Krabbe disease. Other changes and other illnesses bring the same signs. A
+    puppy with weak or unsteady legs still needs a vet.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Nerve illness (mixed breed): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene GALC. In one family of dogs of mixed breed, two copies of it
+    went with Krabbe disease. Seven dogs of the family had one copy; the study did not examine them. The illness takes
+    two copies, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers
+    can have sick puppies.
+- genotype: A/A
+  state: risk
+  phenotype: 'Nerve illness (mixed breed): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene GALC. In one family of dogs of mixed breed, probably
+    crossbred Border Collies, this pair went with Krabbe disease, which damages the nervous system. Four puppies whose
+    illness was confirmed had the pair. Three of them were seen at four months of age: over about eight to ten weeks
+    their hind legs had become weak and unsteady and then could hardly or no longer carry them, and they had lost
+    control of bladder and bowel. The fourth had the same signs at five months. All four were put to sleep. Three more
+    dogs of the family had the pair; the study did not examine them, and a figure of the paper marks them as showing
+    signs. The harm of the change was not tested in the laboratory. Show your vet this result.
+studies:
+- note: pmid-37593836
+  quote: q1
+  role: anchor
+  trait: white_matter_loss
+  population: >-
+    One family of 37 dogs of mixed breed, four of them puppies with Krabbe disease confirmed in tissue; 283 unrelated
+    dogs
+  study_design: family study
+  statistical_test: >-
+    Reading the gene in one sick puppy, a likely parent and an unrelated dog, then counting copies of the change in the
+    family and in the others
+  curator: claude-fable-5-2

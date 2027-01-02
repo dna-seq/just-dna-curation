@@ -1,0 +1,62 @@
+gene: MANBA
+group: sugar_chain_storage_lead
+trait: sugar_chain_storage
+verdict: added
+verdict_reason: >-
+  A change in MANBA, isoleucine 187 to asparagine, in one litter of German Shepherd Dogs with beta-mannosidosis. Tier
+  A: the two sick pups tested had two copies, both parents and one littermate had one, and two dogs of the same breeder
+  with other parents had none (pmid-30983534#q1), nor had one unrelated dog of the breed (pmid-30983534#q2); three of
+  the eleven pups were sick (pmid-30983534#q3), which fits two copies being needed (pmid-30983534#q4). In the liver of
+  one sick pup the enzyme did no work, against one normal dog (pmid-30983534#q7); the change itself was not tested. One
+  litter: the third sick pup's result is not given, and no dogs of the breed at large were tested, so how common the
+  change is there is not known. The place is printed on CanFam3.1 (pmid-30983534#q8) with the protein change
+  (pmid-30983534#q9); the paper writes the gene's letters, T to A, and the gene is on the reverse strand, so the row is
+  A>T.
+tier:
+  value: A
+  cites:
+  - pmid-30983534#q1
+  - pmid-30983534#q7
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-30983534#q1
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Storage illness (German Shepherd): no copies'
+  conclusion: >-
+    Your dog carries two copies of the A version here in the gene MANBA, the ordinary pair, and none of the change
+    found in one litter of German Shepherd Dogs. Other changes and other illnesses bring the same signs. Changes in
+    behaviour, balance or sight have many other causes, so they still need a vet.
+- genotype: A/T
+  state: neutral
+  phenotype: 'Storage illness (German Shepherd): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene MANBA. In one litter of German Shepherd Dogs, two copies of
+    it went with a storage illness. Both parents and one littermate had one copy; the study calls that littermate
+    unaffected. The litter fits an illness that takes two copies; if so, one copy is a carrier. A dog with one copy
+    passes it to about half of its puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Storage illness (German Shepherd): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene MANBA. In one litter of German Shepherd Dogs this pair
+    went with a storage illness (beta-mannosidosis): an enzyme is missing, and sugar chains build up in nerve cells and
+    other cells. Three pups of the litter were sick, and the two that were tested had the pair. The first grew slowly,
+    kept his milk teeth and seemed deaf; he was stiff and weak, unsteady on his hind legs, and had fits now and then.
+    All three were put to sleep at eight months. In the first pup's liver the enzyme did no work. One litter is little
+    to go on. Show your vet this result.
+studies:
+- note: pmid-30983534
+  quote: q1
+  role: anchor
+  trait: sugar_chain_storage
+  population: >-
+    One litter of eleven German Shepherd Dogs with three sick pups, two of them tested; their parents, one littermate,
+    two other dogs of the same breeder and one unrelated German Shepherd Dog
+  study_design: family study
+  statistical_test: >-
+    Reading the whole genome, measuring the enzyme in one sick pup's liver and counting copies of the change in the
+    others
+  curator: claude-fable-5-2

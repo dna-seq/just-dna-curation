@@ -1850,3 +1850,19 @@ Written 2026-12-30, about 17:15 CET, at frida's word for Anton: Fable is nearly 
   `chrom_pos_ref_alt` from `spec/resolution.csv`; the alternative letters there are separated by commas), `ot_read.py` sorts the answers. Of 30 random bones rows: 14 clear and our gene, 2 clear and another gene (rs57525841
   HBP1 for COG5, rs7506921 CTAGE1 for RBBP8), 5 weak or not agreed, 9 nothing. Clear = every finding of the row's own trait puts one gene first, score at least 0.5. Proposed to the lead: the rest of bones by script, text "most
   likely acts on", no tier moves; wait for the lead's yes on the mark of 0.5 and the wording, then take it in turns with the eighteenth dog batch. The trait-to-keyword map in `ot_read.py` covers the sample's traits only.
+
+## 2027-01-02: the eighteenth dog batch, and the gene a variant acts on
+
+- **Fourteen rows, 177 in all**, storage diseases: IDUA five times, HEXB twice, GALC twice, MANBA twice, MAN2B1, PPT1 twice; twelve new notes; four new sections (`cloudy_eyes_loose_joints`, `nerve_cell_fat`,
+  `white_matter_loss`, `sugar_chain_storage`), and PPT1 in `brain_decline`. Scripts `dog/notes_d20.py` (needs `--write`, and `TREE` set), `rows_d20.py`, `places_d20.py`, `d20/splice.py`, `d20/shiba.py`, `readme/d20.txt`, the
+  corrections `dog/d20/fix1.py`. Reader reports `r20/A.md` to `C.md`, checker reports `r20/check1.md` to `check3.md` in the scratchpad; the briefs are still `r18/brief.md` and `r18/check_brief.md`.
+- **What the second reading found this time, to write right from the start:** say what was read (the gene, or the whole genome) and in which dog; a sign goes to the dog and the age the paper gives; "fits two copies" stays
+  "fits"; a count of chromosomes carrying a letter may be the sick dog's own.
+- **Three Elsevier papers stay abstracts** (pmid-1339393, pmid-22766310, pmid-8661004): ScienceDirect answers the headless browser with a refusal page. Sage's page for pmid-30983534 is free to read and went into the cache
+  (`r20/page.py`, `r20/cache.py`).
+- **Left of the dog candidates:** DMD (eight changes, X chromosome), COL5A1 (eight), CACNA1F (X), GJC2, and the scout's records of 2 January (DLL3, NECAP1 c.142C>T, PDGFRA; LHX3 and AMN cannot be written on CanFam3.1).
+- **The gene a variant acts on (the lead's order, 658144311 and 658155754).** The lead agreed to the mark of 0.5 with three conditions: the text says it is a prediction; I read each result with another gene than ours
+  myself and the script does not change those alone; agreement is not counted as proof. Open Targets' documentation confirms that four of the score's inputs are distances to the gene, so it leans to the nearest gene.
+  `effector_genes/ot_all.py MODULE OUT.json 5` asks for every row that says "in or beside" (five at a time, resumes from its file; about eight rows a minute); `ot_read.py FILE` sorts the answers. Bones gets one new version for
+  all of it, and the lead wants the counts for bones before the other four modules start.
+

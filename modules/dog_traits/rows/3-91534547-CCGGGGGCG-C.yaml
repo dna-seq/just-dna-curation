@@ -1,0 +1,59 @@
+gene: IDUA
+group: cloudy_eyes_loose_joints_lead
+trait: cloudy_eyes_loose_joints
+verdict: added
+verdict_reason: >-
+  Eight letters missing near the start of IDUA in one dog of mixed breed, mostly Siberian Husky, with
+  mucopolysaccharidosis. Tier B: the one dog had two copies (pmid-43237432#q24); none of 50 Siberian Huskies
+  (pmid-43237432#q25) and none of 1,879 sequenced dogs (pmid-43237432#q4) carried it. One dog with no relative tested,
+  so no pair is marked a risk; his enzyme was not measured, his urine fitted type I or type II of the illness
+  (pmid-43237432#q29), and the DNA finding settled the type (pmid-43237432#q31); the effect is predicted
+  (pmid-43237432#q10). The change lies in a stretch that repeats (pmid-43237432#q32), beside the Boston Terrier's
+  insertion, which is another change with its own row. The place is printed on another assembly (pmid-43237432#q30,
+  #q21): on CanFam3.1 the eight letters are written leftmost as 3:91534547 CCGGGGGCG>C, reverse strand, proline 9 to
+  glycine with a stop 50 on when NM_001313883.1 is translated, as printed.
+tier:
+  value: B
+  cites:
+  - pmid-43237432#q24
+  - pmid-43237432#q25
+flags:
+- token: 'position_from_codon'
+  cites:
+  - pmid-43237432#q30
+genotypes:
+- genotype: CCGGGGGCG/CCGGGGGCG
+  state: neutral
+  phenotype: 'Cloudy eyes (Husky mix): no copies'
+  conclusion: >-
+    Your dog has only the ordinary letters here in the gene IDUA, and not the eight missing letters found in one dog of
+    mixed breed. Other changes in this gene cause the same illness. Cloudy eyes, stiff or loose joints and poor growth
+    have other causes too. A dog with these signs still needs a vet.
+- genotype: C/CCGGGGGCG
+  state: neutral
+  phenotype: 'Cloudy eyes (Husky mix): one copy'
+  conclusion: >-
+    Your dog carries one copy of eight missing letters in the gene IDUA. This change was found in one dog of mixed
+    breed, mostly Siberian Husky, which had two copies. The study found no dog with one copy. Illnesses of this kind
+    mostly take two changed copies. A dog with one copy passes it to about half of its puppies.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Cloudy eyes (Husky mix): two copies'
+  conclusion: >-
+    Your dog carries two copies of eight missing letters in the gene IDUA. This change was found in one dog of mixed
+    breed, mostly Siberian Husky. His eyes were cloudy when he was adopted at nine months; he was small, with loose
+    joints and back pain, and no clear worsening of these signs was reported. A heart murmur was found at 31 months,
+    and he walked normally at two years and nine months. His urine held the sugars of a storage illness
+    (mucopolysaccharidosis); the enzyme itself was not measured. One dog is little to go on. Show your vet this result;
+    a urine test for these sugars is a first step.
+studies:
+- note: pmid-43237432
+  quote: q24
+  role: anchor
+  trait: cloudy_eyes_loose_joints
+  population: >-
+    One dog of mixed breed, mostly Siberian Husky, with mucopolysaccharidosis; 50 Siberian Huskies
+  study_design: case report
+  statistical_test: >-
+    Reading the gene in the sick dog and counting copies of the change in the others
+  curator: claude-fable-5-2

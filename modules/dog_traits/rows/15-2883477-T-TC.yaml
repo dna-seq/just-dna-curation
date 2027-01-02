@@ -1,0 +1,64 @@
+gene: PPT1
+group: brain_decline_lead
+trait: brain_decline
+verdict: added
+verdict_reason: >-
+  One letter added in PPT1 in one Miniature Dachshund with early neuronal ceroid lipofuscinosis. Tier B: the one sick
+  dog had two copies (pmid-20494602#q1); his parents and his father's brother had one copy each (pmid-20494602#q2) and
+  no signs at over five years (pmid-20494602#q3); none of 127 unrelated Dachshunds carried it (pmid-20494602#q4); in
+  his brain the enzyme did 3 % of the work found in normal dogs (pmid-20494602#q7). One dog, so no pair is marked a
+  risk: he came from a mating of mother and son, and he carries twice a long insertion in the same gene, which the
+  authors judge harmless (pmid-20494602#q10); the shortened protein is predicted (pmid-20494602#q8). The paper prints
+  no place: a C added 10 letters into the eighth coding piece (pmid-20494602#q9), after glycine 245 (pmid-20494602#q8),
+  which on CanFam3.1 is 15:2883477 T>TC, forward strand, phenylalanine 246 to serine and a stop at 276 when
+  NM_001010944.1 is translated.
+tier:
+  value: B
+  cites:
+  - pmid-20494602#q1
+  - pmid-20494602#q2
+  - pmid-20494602#q7
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-20494602#q4
+- token: 'position_from_codon'
+  cites:
+  - pmid-20494602#q9
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Brain decline (Dachshund): no copies'
+  conclusion: >-
+    Your dog has only the ordinary letters here in the gene PPT1, and not the added letter found in one Miniature
+    Dachshund. Other changes and other illnesses bring the same signs. Changes in behaviour, balance or sight have many
+    other causes, so they still need a vet.
+- genotype: T/TC
+  state: neutral
+  phenotype: 'Brain decline (Dachshund): one copy'
+  conclusion: >-
+    Your dog carries one copy of one added letter in the gene PPT1. This change was found in one Miniature Dachshund
+    with a brain illness, which had two copies. His parents and an uncle had one copy each and showed no signs at over
+    five years of age. Illnesses of this kind mostly take two changed copies. A dog with one copy passes it to about
+    half of its puppies.
+- genotype: TC/TC
+  state: neutral
+  phenotype: 'Brain decline (Dachshund): two copies'
+  conclusion: >-
+    Your dog carries two copies of one added letter in the gene PPT1. This change was found in one Miniature Dachshund.
+    At seven months the back of his eyes was thinning, and by eight months he seemed blind. From before nine months
+    until his death he grew nervous, stopped knowing his name and his owner, circled and became unsteady. He was put to
+    sleep at 14 months. In his brain the enzyme did 3 % of the usual work, and waste had built up (neuronal ceroid
+    lipofuscinosis). None of 127 other Dachshunds carried the change. One dog is little to go on. Show your vet this
+    result.
+studies:
+- note: pmid-20494602
+  quote: q1
+  role: anchor
+  trait: brain_decline
+  population: >-
+    One Miniature Dachshund with neuronal ceroid lipofuscinosis, his parents and an uncle; 127 unrelated Dachshunds
+  study_design: case report
+  statistical_test: >-
+    Reading the gene in the sick dog, measuring the enzyme in his brain and counting copies of the change in the others
+  curator: claude-fable-5-2

@@ -1,5 +1,9 @@
 ## 2027-01-02
 
+- **Dog traits: fourteen more rows, the eighteenth batch, 177 in all.** Illnesses in which a missing enzyme lets waste build up in the cells. Five changes in IDUA behind cloudy eyes, loose joints and stunted growth (Plott Hound,
+  Boston Terrier, American Pit Bull Terrier and two in dogs of mixed breed), two in HEXB behind Sandhoff disease (Toy Poodle, Shiba Inu), two in GALC behind Krabbe disease (West Highland White and Cairn Terriers, one family of mixed
+  breed), two in MANBA and one in MAN2B1 behind mannosidosis (German Shepherd Dog, one stray, one Doberman Pinscher), and two in PPT1 behind a failing brain (one Cane Corso, one Miniature Dachshund). Four new sections. Twelve new
+  notes; three papers are held as abstracts and their rows say so.
 - **Two roadmap items closed: how common a condition is, and the statin module's units note.** Sleep 1.0.22, Heart and vessels 0.1.7, Metabolism and kidneys 0.1.7, Cholesterol 3.0.19 and Lactose 2.0.6 are in production with
   the table, and Statins 0.3.10 with its two exact units. In the report a tap on an evidence letter opens the module's own explanation.
 - **Statin response 0.3.10 is in production** (`just-dna-seq`, 2 January, 06:40 UTC, digest equal to the test registry's). Its README gained "What the evidence letters mean", and two study units at rs12975366 are exact. The

@@ -1,0 +1,63 @@
+gene: IDUA
+group: cloudy_eyes_loose_joints_lead
+trait: cloudy_eyes_loose_joints
+verdict: added
+verdict_reason: >-
+  A change at the first letter after IDUA's first coding piece, behind mucopolysaccharidosis I in dogs
+  (pmid-1339393#q5); a later paper names the breed, Plott Hounds (pmid-43237432#q33). Tier F: the gene's message keeps
+  the stretch that should be cut out, and an early stop follows (pmid-1339393#q2); the message pointed to that stretch,
+  and the change was then found in the DNA (pmid-1339393#q3). Only the abstract is held: it speaks of a dog model
+  (pmid-1339393#q4) and gives no number of dogs, no family and no signs, so the owner's text gives none; that two
+  copies are needed is said of the illness in general by the later paper (pmid-43237432#q5). The signs in the owner's
+  text are another paper's account of Plott Hounds (pmid-32300136#q13, #q14). The abstract prints no place: the letter
+  after coding letter 155 of NM_001313883.1 is 3:91534420 on CanFam3.1, reverse strand, so the G to A (pmid-1339393#q1)
+  is written C>T.
+tier:
+  value: F
+  cites:
+  - pmid-1339393#q1
+  - pmid-1339393#q2
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-1339393#q1
+- token: 'position_from_codon'
+  cites:
+  - pmid-43237432#q33
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Cloudy eyes (Plott Hound): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version here in the gene IDUA, the ordinary pair, and none of the change known
+    from Plott Hounds. Other changes in this gene cause the same illness. Cloudy eyes, stiff or loose joints and poor
+    growth have other causes too. A dog with these signs still needs a vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Cloudy eyes (Plott Hound): one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version in the gene IDUA. The illness that goes with this change takes two
+    copies, so one copy is a carrier. A dog with one copy passes it to about half of its puppies, and two carriers can
+    have sick puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Cloudy eyes (Plott Hound): two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene IDUA. This change is behind a storage illness known from
+    Plott Hounds (mucopolysaccharidosis I): an enzyme is missing, and long sugars that the body cannot break down build
+    up in its tissues. The change spoils the gene's message, which was shown in the laboratory. We hold only the
+    summary of the paper that found it, which gives no number of dogs and does not describe their signs. A later paper
+    describes the illness of Plott Hounds as stunted growth with severe, painful joint and bone disease and no signs
+    from the brain, with changes in the heart, eyes and tongue. Show your vet this result; a urine test for these
+    sugars is a first step.
+studies:
+- note: pmid-1339393
+  quote: q1
+  role: anchor
+  trait: cloudy_eyes_loose_joints
+  population: >-
+    The dog form of mucopolysaccharidosis I; the summary of the paper gives no number of dogs and names no breed
+  study_design: case report
+  statistical_test: >-
+    Reading the gene's message and then the gene itself; the summary does not say in which dogs
+  curator: claude-fable-5-2

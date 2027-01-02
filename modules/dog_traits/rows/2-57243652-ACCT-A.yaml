@@ -1,0 +1,62 @@
+gene: HEXB
+group: nerve_cell_fat_lead
+trait: nerve_cell_fat
+verdict: added
+verdict_reason: >-
+  Three letters missing in HEXB, which is predicted to remove one leucine from the enzyme, in two related Shiba Inu
+  with Sandhoff disease. Tier A: both sick dogs had two copies (pmid-28833537#q1); of 40 other Shiba Inu
+  (pmid-28833537#q2) three had one copy and 37 none (pmid-28833537#q3), their health not stated; none of 105 sequenced
+  dogs carried it (pmid-28833537#q4). In the brain of one sick dog the enzyme did far less work than in two control
+  dogs (pmid-28833537#q9); the change itself was not tested. Two related dogs (pmid-28833537#q5), with no ancestor's
+  DNA to check the path (pmid-28833537#q12); one was sequenced whole, and this change was chosen among 80 that passed
+  the filter (pmid-28833537#q13) for what the gene does. The place is printed on CanFam3.1 (pmid-28833537#q10); the
+  same deletion written leftmost is 2:57243652 ACCT>A. The paper names the leucine 317 of another protein record
+  (pmid-28833537#q11); on XM_022414769.1 it is leucine 284.
+tier:
+  value: A
+  cites:
+  - pmid-28833537#q1
+  - pmid-28833537#q3
+  - pmid-28833537#q9
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-28833537#q3
+genotypes:
+- genotype: ACCT/ACCT
+  state: neutral
+  phenotype: 'Failing brain (Shiba Inu): no copies'
+  conclusion: >-
+    Your dog has only the ordinary letters here in the gene HEXB, and not the three missing letters found in Shiba Inu
+    with Sandhoff disease. Other changes and other illnesses bring the same signs. Changes in behaviour, balance or
+    sight have many other causes, so they still need a vet.
+- genotype: A/ACCT
+  state: neutral
+  phenotype: 'Failing brain (Shiba Inu): one copy'
+  conclusion: >-
+    Your dog carries one copy of three missing letters in the gene HEXB. In two related Shiba Inu, two copies of it
+    went with Sandhoff disease. Three of 40 other Shiba Inu had one copy; the study does not describe their health. The
+    illness appears to take two copies; if so, one copy is a carrier. A dog with one copy passes it to about half of
+    its puppies.
+- genotype: A/A
+  state: risk
+  phenotype: 'Failing brain (Shiba Inu): two copies'
+  conclusion: >-
+    Your dog carries two copies of three missing letters in the gene HEXB. In two related Shiba Inu this pair went with
+    Sandhoff disease: a fat builds up in nerve cells, and the brain fails. Their signs began at about 12 months of age
+    and grew worse. Both became unsteady; between them they showed trembling of the whole body, stiffness, poor sight,
+    frequent falls and loss of house training. One was put to sleep at about 17 months and the other died at about 20
+    months. In the brain of the one dog measured, the enzyme did very little work. Show your vet this result.
+studies:
+- note: pmid-28833537
+  quote: q1
+  role: anchor
+  trait: nerve_cell_fat
+  population: >-
+    Two related Shiba Inu with Sandhoff disease; 40 other Shiba Inu and 105 sequenced dogs, normal or with other
+    diseases
+  study_design: case series
+  statistical_test: >-
+    Reading the whole genome of one sick dog, measuring the enzyme in the brain of the other and counting copies of the
+    change in the others
+  curator: claude-fable-5-2

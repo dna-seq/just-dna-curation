@@ -1,0 +1,60 @@
+gene: MANBA
+group: sugar_chain_storage_lead
+trait: sugar_chain_storage
+verdict: added
+verdict_reason: >-
+  Five letters doubled in MANBA in one stray dog of mixed breed from St. Kitts with beta-mannosidosis. Tier B: the one
+  dog read as having two copies (pmid-31439511#q1), and in his plasma the enzyme did 4.9 % of a healthy dog's work
+  (pmid-31439511#q7); none of 121 dogs from St. Kitts (pmid-31439511#q2) and none of 80 dogs from the Philadelphia
+  region (pmid-31439511#q3) carried it. One dog with no relative known, so no pair is marked a risk; the authors do not
+  rule out one copy with a large deletion on the other chromosome (pmid-31439511#q11), say some signs may come from
+  other changes he carried twice (pmid-31439511#q12), and did not test the shortened protein (pmid-31439511#q9). The
+  paper prints no place: on CanFam3.1 five letters doubled at 32:24057653, G>GTGATA, reverse strand, change the protein
+  from position 795 with six changed building blocks before a stop when XM_005639236.3 is translated, as printed
+  (pmid-31439511#q10).
+tier:
+  value: B
+  cites:
+  - pmid-31439511#q1
+  - pmid-31439511#q7
+flags:
+- token: 'position_from_codon'
+  cites:
+  - pmid-31439511#q10
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Storage illness (one dog): no copies'
+  conclusion: >-
+    Your dog has only the ordinary letters here in the gene MANBA, and not the five doubled letters found in one dog of
+    mixed breed. Other changes and other illnesses bring the same signs. Changes in behaviour, balance or sight have
+    many other causes, so they still need a vet.
+- genotype: G/GTGATA
+  state: neutral
+  phenotype: 'Storage illness (one dog): one copy'
+  conclusion: >-
+    Your dog carries one copy of five doubled letters in the gene MANBA. This change was found in one dog of mixed
+    breed, which read as having two copies. The study found no dog with one copy. Illnesses of this kind mostly take
+    two changed copies. A dog with one copy passes it to about half of its puppies.
+- genotype: GTGATA/GTGATA
+  state: neutral
+  phenotype: 'Storage illness (one dog): two copies'
+  conclusion: >-
+    Your dog carries two copies of five doubled letters in the gene MANBA. This change was found in one stray dog of
+    mixed breed on the island of St. Kitts. At about one year he stumbled, was weak and brought food back up, and he
+    was put to sleep a month later. In his blood the enzyme beta-mannosidase did about a twentieth of a healthy dog's
+    work, so that sugar chains build up in the cells (beta-mannosidosis). None of 201 other dogs tested carried the
+    change, and no relative was known, so this is little to go on. Show your vet this result.
+studies:
+- note: pmid-31439511
+  quote: q1
+  role: anchor
+  trait: sugar_chain_storage
+  population: >-
+    One stray dog of mixed breed with beta-mannosidosis; 121 dogs from the same island and 80 dogs from the
+    Philadelphia region
+  study_design: case report
+  statistical_test: >-
+    Reading the gene in the sick dog, measuring the enzyme in his plasma and counting copies of the change in the
+    others
+  curator: claude-fable-5-2

@@ -1,0 +1,65 @@
+gene: HEXB
+group: nerve_cell_fat_lead
+trait: nerve_cell_fat
+verdict: added
+verdict_reason: >-
+  One letter missing in HEXB in Toy Poodles with Sandhoff disease, a fatal storage illness that destroys nerve cells
+  (pmid-22766310#q5). Tier A: the one dog read had two copies (pmid-22766310#q1); in a family with the illness the test
+  result went with being sick (pmid-22766310#q3), and the change was rare in Toy Poodles picked at random
+  (pmid-22766310#q4). Only the abstract is held, and it gives no number for either, names no way of inheritance and
+  describes no signs, which the owner's text says; the authors' own word is that the results strongly suggest the
+  deletion is the cause (pmid-22766310#q7), and the stop is predicted (pmid-22766310#q6). The abstract's two numbers,
+  letter 283 and amino acid 59, do not fit one numbering, in a reading frame it calls putative and read without the
+  first coding piece (pmid-22766310#q2). On CanFam3.1 the missing G that turns a valine codon into a stop lies at
+  coding letter 391 of XM_022414769.1, codon 131, exactly 108 letters after the abstract's 283, where OMIA lists the
+  change: 2:57225683 TG>T, forward strand.
+tier:
+  value: A
+  cites:
+  - pmid-22766310#q1
+  - pmid-22766310#q3
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-22766310#q1
+- token: 'breed_limited'
+  cites:
+  - pmid-22766310#q4
+- token: 'position_from_codon'
+  cites:
+  - pmid-22766310#q1
+genotypes:
+- genotype: TG/TG
+  state: neutral
+  phenotype: 'Failing brain (Toy Poodle): no copies'
+  conclusion: >-
+    Your dog has only the ordinary letters here in the gene HEXB, and not the missing letter found in Toy Poodles with
+    Sandhoff disease. Other changes and other illnesses bring the same signs. Changes in behaviour, balance or sight
+    have many other causes, so they still need a vet.
+- genotype: T/TG
+  state: neutral
+  phenotype: 'Failing brain (Toy Poodle): one copy'
+  conclusion: >-
+    Your dog carries one copy of one missing letter in the gene HEXB. The sick Toy Poodle that the study read had two
+    copies. Illnesses of this kind mostly take two changed copies. A dog with one copy passes it to about half of its
+    puppies.
+- genotype: T/T
+  state: risk
+  phenotype: 'Failing brain (Toy Poodle): two copies'
+  conclusion: >-
+    Your dog carries two copies of one missing letter in the gene HEXB. In Toy Poodles this pair goes with Sandhoff
+    disease, a fatal illness in which a fat builds up in nerve cells and the brain fails. We hold only the summary of
+    the paper: the one sick dog it read had two copies, and in a family with the illness the test result went with
+    being sick. It gives no number of dogs and does not describe their signs or ages. Show your vet this result.
+studies:
+- note: pmid-22766310
+  quote: q1
+  role: anchor
+  trait: nerve_cell_fat
+  population: >-
+    Toy Poodles: one dog with Sandhoff disease, a family with the illness and dogs picked at random; the summary of the
+    paper gives no numbers
+  study_design: family study
+  statistical_test: >-
+    Reading the gene in one sick dog and testing the others for the change
+  curator: claude-fable-5-2

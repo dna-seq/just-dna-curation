@@ -98,6 +98,10 @@ traits:
   haemophilia_b: null          # bleeding because clotting factor IX is missing (haemophilia B)
   weak_clots: null             # bleeding because clots do not form or dissolve too soon
   anaemia_weak_muscles: null   # small, wrongly made red blood cells with weak, wasting muscles
+  cloudy_eyes_loose_joints: null  # cloudy eyes, loose joints and stunted growth from waste in the cells (mucopolysaccharidosis I)
+  nerve_cell_fat: null         # a fat building up in nerve cells, with tremor and a failing brain in young dogs (Sandhoff disease)
+  white_matter_loss: null      # weak, unsteady hind legs in puppies, from an enzyme the nervous system lacks (Krabbe disease)
+  sugar_chain_storage: null    # unsteadiness, weakness and a failing brain in young dogs, from sugar chains building up in cells (mannosidosis)
 
 tiers:
   - name: F
@@ -292,8 +296,8 @@ groups:
     method: expert-curated
     category: "A slow failing of the brain that ends in death (ceroid lipofuscinosis)"
     source: >-
-      the papers with PMID 16033706, 27203721, 31101435, 30956123, 25551667, 26762174, 27211611, 24953404, 31687336 and
-      21234413, with positions and counted dogs from Donner 2023 (PMID 36848397)
+      the papers with PMID 16033706, 27203721, 31101435, 30956123, 25551667, 26762174, 27211611, 24953404, 31687336,
+      21234413, 28008682 and 20494602, with positions and counted dogs from Donner 2023 (PMID 36848397)
   early_deafness_lead:
     method: expert-curated
     category: "Deafness in both ears from early life"
@@ -589,6 +593,26 @@ groups:
     category: "Small red blood cells with weak, wasting muscles from youth (dyserythropoietic anaemia with muscle illness)"
     source: >-
       the paper with PMID 36011338
+  cloudy_eyes_loose_joints_lead:
+    method: expert-curated
+    category: "Cloudy eyes, loose joints and stunted growth in young dogs, from an enzyme that is missing (mucopolysaccharidosis I)"
+    source: >-
+      the papers with PMID 1339393, 32300136 and 43237432
+  nerve_cell_fat_lead:
+    method: expert-curated
+    category: "Tremor, unsteadiness and a failing brain in young dogs, from a fat that builds up in nerve cells (Sandhoff disease)"
+    source: >-
+      the papers with PMID 22766310 and 28833537
+  white_matter_loss_lead:
+    method: expert-curated
+    category: "Weak, unsteady hind legs that become paralysed in puppies, from an enzyme the nervous system lacks (Krabbe disease)"
+    source: >-
+      the papers with PMID 8661004 and 37593836
+  sugar_chain_storage_lead:
+    method: expert-curated
+    category: "Unsteadiness, weakness and a failing brain in young dogs, from sugar chains that build up in the cells (mannosidosis)"
+    source: >-
+      the papers with PMID 30983534, 31439511 and 37761886
 
 directions: [higher, lower, unknown]
 
@@ -623,7 +647,8 @@ weight_scales:
       body_wide_infection_lead, several_eye_defects_lead, sight_loss_tremor_lead, high_calcium_lead, tense_muscles_lead,
       spinal_cord_wasting_lead, malformed_spine_lead, peeling_skin_lead, newborn_lungs_lead, gut_protein_loss_lead,
       muscle_dystrophy_lead, weak_male_puppies_lead, glycogen_storage_lead, skin_lupus_lead,
-      red_cell_anaemia_lead, blue_gums_lead, haemophilia_b_lead, weak_clots_lead, anaemia_weak_muscles_lead]
+      red_cell_anaemia_lead, blue_gums_lead, haemophilia_b_lead, weak_clots_lead, anaemia_weak_muscles_lead,
+      cloudy_eyes_loose_joints_lead, nerve_cell_fat_lead, white_matter_loss_lead, sugar_chain_storage_lead]
 
 significance:
   # Not the human bars: 5e-8 belongs to a scan of a million tests, and these papers test one change in a few
@@ -906,5 +931,17 @@ heritability_unknown:
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs
   anaemia_weak_muscles_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  cloudy_eyes_loose_joints_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  nerve_cell_fat_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  white_matter_loss_lead: >-
+    Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
+    share of the differences between dogs to divide up; other changes and causes bring the same signs
+  sugar_chain_storage_lead: >-
     Not applicable. Each result here is a single change that a dog carries none, one or two copies of, so there is no
     share of the differences between dogs to divide up; other changes and causes bring the same signs

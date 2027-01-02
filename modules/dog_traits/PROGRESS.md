@@ -35,6 +35,29 @@ The curator's order of work for this module, and why that order.
   The scout found it against OMIA and two reviews. Held here on the assembly: on NM_001002934.1 the new letters make a stop at codon 817 of 856, 40 residues lost, as pmid-30050836#q1 prints; the old ones made it at 821.
   The survey's counts for this change are no longer printed: its table spells the insertion two places off, so its counts cannot be given to the corrected change (the model-reviewer). Other rows that took a small insertion or deletion from that table: the scout compared them with OMIA and found no other wrong.
 
+- **Fourteen more rows, 2027-01-02, the eighteenth batch**, which makes 177 rows, in four new sections and one older one: illnesses in which a missing enzyme lets waste build up in the cells. Tier F: IDUA's Plott Hound change (abstract
+  only), IDUA's Boston Terrier insertion, GALC's terrier change (abstract only). Tier A: IDUA's one-letter deletion (American Pit Bull Terrier), IDUA's early stop (one seized group of mixed breed), HEXB's Toy Poodle deletion (abstract
+  only), HEXB's Shiba Inu deletion, GALC's alanine 50 change (one family of mixed breed), MANBA's German Shepherd change (one litter). Tier B, where no pair is marked a risk: IDUA's eight-letter deletion (one Husky mix), MANBA's
+  duplication (one stray), MAN2B1 (one Doberman Pinscher), PPT1's Cane Corso and Dachshund changes (one dog each, in the older section on the failing brain). What to know about them:
+  - **Nine papers were read whole and three as abstracts.** `curate fetch` served four as abstracts. The German Shepherd paper (pmid-30983534) was then read on its publisher's page with the headless browser and is in the cache. The
+    three Elsevier papers (pmid-1339393, pmid-22766310, pmid-8661004) are not open access by the literature tools, and the publisher's site answered the headless browser with a refusal page, so they stay abstracts: each of
+    those rows carries `abstract_only`, and its owner text says that we hold only the summary and gives no number of dogs. A person with library access could read them; nothing else in the batch waits on that.
+  - **Three helpers read the papers and three more held every row and note against its paper** before the checks; 35 faults were corrected (`dog/d20/fix1.py`). The kinds: "reading the whole genome" where only the gene was read (GALC,
+    MANBA's stray); "reading the gene in the sick dogs" where one was read and the other tested for the one change (IDUA twice); signs given to both dogs or to a fixed age where the paper gives them to one dog or to a span (HEXB's
+    Shiba Inu, PPT1's Dachshund, GALC's fourth puppy); "two copies are needed" where the paper says the family fits it; and a letter "seen in other dogs" that is most likely the sick dog's own (MAN2B1).
+  - **The Plott Hound row rests on three papers.** The 1992 abstract gives the change and what it does to the gene's message, and names neither a breed nor a number of dogs. The name c.155+1G>A and the breed come from the 2026 paper
+    (pmid-43237432), and the signs in the owner's text from the Boston Terrier paper's account of Plott Hounds (pmid-32300136).
+  - **HEXB's Toy Poodle place.** The abstract prints letter 283 and amino acid 59, which do not fit one numbering, in a reading frame it calls putative and read without the first coding piece. On CanFam3.1 the missing G that turns
+    a valine codon into a stop is coding letter 391 of XM_022414769.1, exactly 108 letters later, where OMIA lists the change. The row stands on that fit and says so; the full paper would settle it.
+  - **Sick dogs not tested, or dogs with two copies not examined.** GALC's family: three more dogs had two copies and were not examined; a figure's legend marks them as showing signs and the discussion says illness in them
+    cannot be confirmed; the owner's text gives both. IDUA's seized group: two more sick dogs have no result. MANBA's litter: the third sick pup has no result.
+  - **Places.** All fourteen were held against CanFam3.1 and the protein change the paper prints (`dog/places_d20.py`, `dog/d20/splice.py`, `dog/d20/shiba.py`; log `dog/d20/places.log`): each reference letter agrees. Our copy of GALC
+    starts 20 codons before the papers' start, for both of its changes alike. HEXB's Shiba Inu deletion is printed four letters to the right of the leftmost spelling, and is the same change. MANBA's German Shepherd change is
+    printed in the gene's letters, T to A, on the reverse strand, so the row is A>T. MAN2B1's place is printed three ways inside its paper; the row is the A of codon 104. Nine rows carry `position_from_codon`.
+  - **Public dogs (file ERZ483497).** None of the 219 public dogs carries any of the fourteen changes (`dog/d20/dogs.log`).
+  - **Slips in the papers**, none changing a result: the Boston Terrier paper counts 120 screened dogs of the breed in its results and 150 in its discussion; the German Shepherd paper calls T to A a transition and says two affected
+    dogs were sequenced where its methods say one and his mother; the Shiba Inu paper numbers its leucine 317 in the text and 137 in a legend; the Dachshund paper once calls the sick dog's enzyme value the control's. Each stands in its note.
+
 - **Thirteen more rows, 2027-01-02, the seventeenth batch**, which makes 163 rows, in five new sections and one older one: illnesses of the blood and of clotting. Tier S: CYB5R3's isoleucine 194 change (Pomeranians and other small
   dogs, two separate groups). Tier F: PKLR's Miniature Schnauzer change, F9's Hovawart change, ITGA2B (one litter of mixed breed), SERPINE1 (English Springer Spaniel). Tier A: PKLR's Beagle change, CYB5R3's arginine 219 change (Pit
   Bull Terrier), F9's Newfoundland change, FGA (Miniature Wire-haired Dachshund). Tier B, where no pair is marked a risk: PKLR's Pug and Labrador Retriever changes, CYB5R3's threonine 202 change (one dog), EHBP1L1 (two Labrador

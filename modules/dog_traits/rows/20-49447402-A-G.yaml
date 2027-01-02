@@ -1,0 +1,63 @@
+gene: MAN2B1
+group: sugar_chain_storage_lead
+trait: sugar_chain_storage
+verdict: added
+verdict_reason: >-
+  A change in MAN2B1, aspartate 104 to glycine, in one Doberman Pinscher with alpha-mannosidosis. Tier B: the one sick
+  dog had two copies (pmid-37761886#q1); of 183 samples of the breed (pmid-37761886#q2) his two parents had one copy
+  and the other 180, a sibling among them, none (pmid-37761886#q3), the parents and a littermate being called
+  unaffected (pmid-37761886#q4); in two parts of his brain the enzyme did no measurable work (pmid-37761886#q9). One
+  sick dog, so no pair is marked a risk; the authors call the change most likely causal (pmid-37761886#q10), and it was
+  not tested itself. Among the whole genomes of over 4,000 dogs the letter was seen on 2 of 8,024 chromosomes read
+  (pmid-37761886#q5); the abstract calls it unique (pmid-37761886#q12), so the two are most likely his own. The paper
+  prints the place on another assembly, and in more than one way (pmid-37761886#q10, #q11): on CanFam3.1 the A of codon
+  104 of XM_005632833.3 is 20:49447402, forward strand, and A>G gives glycine, as printed.
+tier:
+  value: B
+  cites:
+  - pmid-37761886#q1
+  - pmid-37761886#q3
+  - pmid-37761886#q9
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-37761886#q3
+- token: 'position_from_codon'
+  cites:
+  - pmid-37761886#q10
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Storage illness (Doberman): no copies'
+  conclusion: >-
+    Your dog carries two copies of the A version here in the gene MAN2B1, the ordinary pair, and none of the change
+    found in one Doberman Pinscher. Other changes and other illnesses bring the same signs. Changes in behaviour,
+    balance or sight have many other causes, so they still need a vet.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Storage illness (Doberman): one copy'
+  conclusion: >-
+    Your dog carries one copy of the G version in the gene MAN2B1. This change was found in one Doberman Pinscher with
+    a storage illness, which had two copies. His parents had one copy each and are described as unaffected. Illnesses
+    of this kind mostly take two changed copies. A dog with one copy passes it to about half of its puppies.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Storage illness (Doberman): two copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene MAN2B1. This change was found in one Doberman Pinscher. He
+    was unsteady and clumsy and fell often from two months of age; later his hind legs weakened, his sight weakened and
+    he lost his understanding, and he was put to sleep at 14 months. In his brain the enzyme alpha-mannosidase did no
+    measurable work, so that sugar chains build up in the cells (alpha-mannosidosis). None of 180 other Doberman
+    Pinschers tested had the pair. One dog is little to go on. Show your vet this result.
+studies:
+- note: pmid-37761886
+  quote: q1
+  role: anchor
+  trait: sugar_chain_storage
+  population: >-
+    One Doberman Pinscher with alpha-mannosidosis; 182 other samples of the breed, his parents and a sibling among them
+  study_design: case report
+  statistical_test: >-
+    Reading the whole genome of the sick dog, measuring the enzyme in his brain and counting copies of the change in
+    the others
+  curator: claude-fable-5-2

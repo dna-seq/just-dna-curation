@@ -1,0 +1,62 @@
+gene: GALC
+group: white_matter_loss_lead
+trait: white_matter_loss
+verdict: added
+verdict_reason: >-
+  A change in GALC, tyrosine 158 to serine, behind Krabbe disease in West Highland White Terriers and Cairn Terriers
+  (pmid-8661004#q6). Tier F: tested in cells in a dish, this change was named the cause (pmid-8661004#q5); affected
+  dogs carried a second change too, proline 639 to serine (pmid-8661004#q1); the abstract does not say whether every
+  dog had both, nor what the test showed for the second. Only the abstract is held: it gives no number of sick dogs, no
+  result of its test of over 100 dogs of the two breeds (pmid-8661004#q2) and no signs, which the owner's text says;
+  the signs given there are those of another family, with another change in the gene (pmid-37593836#q7). Two copies are
+  needed, said of the illness (pmid-8661004#q3). The abstract prints cDNA letter 473 (pmid-8661004#q1): on CanFam3.1
+  that is 8:59311801 T>G, reverse strand, tyrosine to serine; our copy of the gene (XM_014115649.2) starts 20 codons
+  earlier, where the codon is 178.
+tier:
+  value: F
+  cites:
+  - pmid-8661004#q1
+  - pmid-8661004#q5
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-8661004#q1
+- token: 'position_from_codon'
+  cites:
+  - pmid-8661004#q1
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Nerve illness (terriers): no copies'
+  conclusion: >-
+    Your dog carries two copies of the T version here in the gene GALC, the ordinary pair, and none of the change found
+    in West Highland White Terriers and Cairn Terriers with Krabbe disease. Other changes and other illnesses bring the
+    same signs. A puppy with weak or unsteady legs still needs a vet.
+- genotype: G/T
+  state: neutral
+  phenotype: 'Nerve illness (terriers): one copy'
+  conclusion: >-
+    Your dog carries one copy of the G version in the gene GALC. Krabbe disease takes two copies, so one copy is a
+    carrier. A dog with one copy passes it to about half of its puppies, and two carriers can have sick puppies.
+- genotype: G/G
+  state: risk
+  phenotype: 'Nerve illness (terriers): two copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene GALC. In West Highland White Terriers and Cairn Terriers
+    this change is behind Krabbe disease: an enzyme is lacking, and the nervous system is damaged. In cells in the
+    laboratory, the change was shown to be the cause. We hold only the summary of the paper, which gives no number of
+    sick dogs and does not describe their signs or ages. In a family of dogs of mixed breed that had this illness from
+    another change in the gene, puppies had weak, unsteady hind legs by four or five months of age. Show your vet this
+    result.
+studies:
+- note: pmid-8661004
+  quote: q1
+  role: anchor
+  trait: white_matter_loss
+  population: >-
+    West Highland White Terriers and Cairn Terriers with Krabbe disease, their number not given in the summary of the
+    paper; over 100 dogs of the two breeds tested for the change
+  study_design: case series
+  statistical_test: >-
+    Reading the gene's message in affected dogs and testing the changed gene in cells in a dish
+  curator: claude-fable-5-2

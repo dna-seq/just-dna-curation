@@ -1,0 +1,67 @@
+gene: IDUA
+group: cloudy_eyes_loose_joints_lead
+trait: cloudy_eyes_loose_joints
+verdict: added
+verdict_reason: >-
+  One letter missing in IDUA in two American Pit Bull Terriers with mucopolysaccharidosis I. Tier A: both sick dogs had
+  two copies (pmid-43237432#q1) and no measurable enzyme in serum (pmid-43237432#q9); none of 24 dogs of the breed and
+  6 mixes carried it (pmid-43237432#q3), nor any of 1,879 sequenced dogs (pmid-43237432#q4). A healthy sibling of one
+  sick dog was studied (pmid-43237432#q6), and a figure's legend shows a sibling with one copy (pmid-43237432#q2); the
+  text does not state its result. Two dogs, and whether they were related is not stated; the effect on the protein is
+  predicted (pmid-43237432#q10), the gene was read in one of the two, where a stretch of it could not be read
+  (pmid-43237432#q12), and the other was tested for this change alone. The place is printed on another assembly
+  (pmid-43237432#q11, #q21): on CanFam3.1 it is 3:91533958 CA>C, reverse strand, codon 55 of NM_001313883.1, leucine to
+  arginine with a stop 52 on, as printed.
+tier:
+  value: A
+  cites:
+  - pmid-43237432#q1
+  - pmid-43237432#q9
+  - pmid-43237432#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-43237432#q1
+- token: 'position_from_codon'
+  cites:
+  - pmid-43237432#q11
+genotypes:
+- genotype: CA/CA
+  state: neutral
+  phenotype: 'Cloudy eyes (Pit Bull): no copies'
+  conclusion: >-
+    Your dog has only the ordinary letters here in the gene IDUA, and not the missing letter found in two American Pit
+    Bull Terriers. Other changes in this gene cause the same illness. Cloudy eyes, stiff or loose joints and poor
+    growth have other causes too. A dog with these signs still needs a vet.
+- genotype: C/CA
+  state: neutral
+  phenotype: 'Cloudy eyes (Pit Bull): one copy'
+  conclusion: >-
+    Your dog carries one copy of one missing letter in the gene IDUA. In two American Pit Bull Terriers, two copies of
+    it went with a storage illness. The study shows a sibling of one sick dog with one copy, and describes a sibling of
+    that dog as healthy. The illness takes two copies, so one copy is a carrier. A dog with one copy passes it to about
+    half of its puppies, and two carriers can have sick puppies.
+- genotype: C/C
+  state: risk
+  phenotype: 'Cloudy eyes (Pit Bull): two copies'
+  conclusion: >-
+    Your dog carries two copies of one missing letter in the gene IDUA. In two American Pit Bull Terriers this pair
+    went with a storage illness (mucopolysaccharidosis I): an enzyme is missing, and long sugars that the body cannot
+    break down build up in its tissues. Neither dog had measurable enzyme in her blood. One had a malformed heart valve
+    at 12 weeks and, at nine months, weak hind legs, loose joints and cloudy eyes; what became of her is not known. The
+    other was stunted and stiff at seven months, with loose joints, cloudy eyes and a large head; she could no longer
+    walk at about 23 months and died at 28 months. None of 30 other dogs of the breed or its mixes carried the change.
+    Two dogs are little to go on. Show your vet this result; a urine test for these sugars is a first step.
+studies:
+- note: pmid-43237432
+  quote: q1
+  role: anchor
+  trait: cloudy_eyes_loose_joints
+  population: >-
+    Two American Pit Bull Terriers with mucopolysaccharidosis I and a sibling of one; 24 other dogs of the breed and 6
+    mixes
+  study_design: case series
+  statistical_test: >-
+    Reading the gene in one sick dog, testing the other for the change, measuring the enzyme in the blood of both and
+    counting copies of the change in the others
+  curator: claude-fable-5-2

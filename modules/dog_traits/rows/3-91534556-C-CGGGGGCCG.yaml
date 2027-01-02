@@ -1,0 +1,63 @@
+gene: IDUA
+group: cloudy_eyes_loose_joints_lead
+trait: cloudy_eyes_loose_joints
+verdict: added
+verdict_reason: >-
+  Eight letters added near the start of IDUA in two Boston Terriers with mucopolysaccharidosis I. Tier F: both sick
+  dogs had two copies (pmid-32300136#q1), and none of 120 unrelated Boston Terriers and 202 dogs of other breeds
+  carried it (pmid-32300136#q2); in the one dog's spleen no message of the gene was found, against one unaffected dog
+  of the breed (pmid-32300136#q7). The discussion gives the screen as 150 Boston Terriers (pmid-32300136#q3), which the
+  paper does not explain. Two dogs, both of coat colours the breed club does not accept (pmid-32300136#q1), with no
+  relative tested and no dog with one copy seen; the enzyme was not measured, and the shortened protein is read from
+  the change (pmid-32300136#q8). The authors say the breed may have more than one change behind the illness
+  (pmid-32300136#q12). The place is printed (pmid-32300136#q9) on canFam3 (pmid-32300136#q10); the stretch repeats, so
+  the insertion can be written at several places (pmid-32300136#q11).
+tier:
+  value: F
+  cites:
+  - pmid-32300136#q1
+  - pmid-32300136#q2
+  - pmid-32300136#q7
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-32300136#q2
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Cloudy eyes (Boston Terrier): no copies'
+  conclusion: >-
+    Your dog has only the ordinary letters here in the gene IDUA, and none of the eight added letters found in two
+    Boston Terriers. Other changes in this gene cause the same illness. Cloudy eyes, stiff or loose joints and poor
+    growth have other causes too. A dog with these signs still needs a vet.
+- genotype: C/CGGGGGCCG
+  state: neutral
+  phenotype: 'Cloudy eyes (Boston Terrier): one copy'
+  conclusion: >-
+    Your dog carries one copy of eight added letters in the gene IDUA. This change was found in two Boston Terriers
+    with a storage illness, which had two copies. The study found no dog with one copy. Illnesses of this kind mostly
+    take two changed copies. A dog with one copy passes it to about half of its puppies.
+- genotype: CGGGGGCCG/CGGGGGCCG
+  state: risk
+  phenotype: 'Cloudy eyes (Boston Terrier): two copies'
+  conclusion: >-
+    Your dog carries two copies of eight added letters in the gene IDUA. In two Boston Terriers this pair went with a
+    storage illness (mucopolysaccharidosis I): an enzyme is missing, and long sugars that the body cannot break down
+    build up in its tissues. One dog was unsteady and listless from four to six months of age; at 15 months she had
+    white deposits in both eyes, a broad head, loose joints and a large liver, and she was put to sleep as she got
+    worse. The other was seen at 21 months, unsteady and weak in all four legs, with deposits in the eyes, a heart
+    murmur and neck pain. In the first dog's spleen the gene's message was not found. None of 120 other Boston Terriers
+    carried the change. Two dogs are little to go on. Show your vet this result; a urine test for these sugars is a
+    first step.
+studies:
+- note: pmid-32300136
+  quote: q1
+  role: anchor
+  trait: cloudy_eyes_loose_joints
+  population: >-
+    Two Boston Terriers with mucopolysaccharidosis I; 120 other Boston Terriers and 202 dogs of other breeds
+  study_design: case report
+  statistical_test: >-
+    Reading the whole genome of one sick dog, looking for the gene's message in her spleen and counting copies of the
+    change in the others
+  curator: claude-fable-5-2

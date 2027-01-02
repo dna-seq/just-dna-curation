@@ -1,0 +1,56 @@
+gene: PPT1
+group: brain_decline_lead
+trait: brain_decline
+verdict: added
+verdict_reason: >-
+  A change at the first letter after the first coding piece of PPT1 in one Cane Corso with neuronal ceroid
+  lipofuscinosis. Tier B: the one sick dog had two copies, and none of 45 sequenced control dogs carried the change
+  (pmid-28008682#q1), nor any of 31 other Cane Corsos (pmid-28008682#q2). One dog, so no pair is marked a risk: her
+  parents were healthy (pmid-28008682#q9) and were not tested, and the effect is predicted, the message being expected
+  to keep the start of the stretch that should be cut out (pmid-28008682#q7), with no message and no enzyme measured in
+  her. The place is printed on CanFam3.1 in a table (pmid-28008682#q11), forward strand, an A for the reference G
+  (pmid-28008682#q10).
+tier:
+  value: B
+  cites:
+  - pmid-28008682#q1
+  - pmid-28008682#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-28008682#q2
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Brain decline (Cane Corso): no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version here in the gene PPT1, the ordinary pair, and none of the change found
+    in one Cane Corso. Other changes and other illnesses bring the same signs. Changes in behaviour, balance or sight
+    have many other causes, so they still need a vet.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Brain decline (Cane Corso): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene PPT1. This change was found in one Cane Corso with a brain
+    illness, which had two copies. The study found no dog with one copy. Illnesses of this kind mostly take two changed
+    copies. A dog with one copy passes it to about half of its puppies.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Brain decline (Cane Corso): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene PPT1. This change was found in one Cane Corso. From about
+    eight months of age her sight failed; about a month later she grew unsteady, and she was put to sleep at ten
+    months. Her brain and eyes held the stored waste of an illness of the brain (neuronal ceroid lipofuscinosis). The
+    change is expected to spoil the gene's message; that was not tested. No relative was tested, so this is little to
+    go on. Show your vet this result.
+studies:
+- note: pmid-28008682
+  quote: q1
+  role: anchor
+  trait: brain_decline
+  population: >-
+    One Cane Corso with neuronal ceroid lipofuscinosis; 31 other Cane Corsos and 45 sequenced dogs
+  study_design: case report
+  statistical_test: >-
+    Reading the whole genome of the sick dog and counting copies of the change in the others
+  curator: claude-fable-5-2

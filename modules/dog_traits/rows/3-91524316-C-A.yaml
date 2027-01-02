@@ -1,0 +1,65 @@
+gene: IDUA
+group: cloudy_eyes_loose_joints_lead
+trait: cloudy_eyes_loose_joints
+verdict: added
+verdict_reason: >-
+  An early stop in IDUA, at glutamate 298, in dogs of mixed breed that look like American Pit Bull Terriers, all from
+  one group of twelve seized dogs. Tier A: the two sick dogs examined had two copies (pmid-43237432#q20) and much
+  lowered enzyme (pmid-43237432#q19); of eight more dogs of the group seven had one copy and one none
+  (pmid-43237432#q13), and the seven had moderately less enzyme (pmid-43237432#q16). Only blood was at hand for those
+  eight (pmid-43237432#q14), so their health is not described. Two more dogs of the group had the same signs
+  (pmid-43237432#q15), and no result is given for them. How the dogs were related is unclear (pmid-43237432#q22), so
+  this is one group and may be one family; plasma values had no reference range of their own (pmid-43237432#q23); the
+  effect on the protein is predicted (pmid-43237432#q10). None of 30 unrelated dogs (pmid-43237432#q3) and none of
+  1,879 sequenced dogs (pmid-43237432#q4) carried it. The place is printed on another assembly (pmid-43237432#q20,
+  #q21): on CanFam3.1 it is 3:91524316 C>A, reverse strand, codon 298 of NM_001313883.1, glutamate to a stop, as
+  printed.
+tier:
+  value: A
+  cites:
+  - pmid-43237432#q20
+  - pmid-43237432#q13
+  - pmid-43237432#q19
+flags:
+- token: 'position_from_codon'
+  cites:
+  - pmid-43237432#q20
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Cloudy eyes (mixed breed): no copies'
+  conclusion: >-
+    Your dog carries two copies of the C version here in the gene IDUA, the ordinary pair, and none of the change found
+    in one group of dogs of mixed breed. Other changes in this gene cause the same illness. Cloudy eyes, stiff or loose
+    joints and poor growth have other causes too. A dog with these signs still needs a vet.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Cloudy eyes (mixed breed): one copy'
+  conclusion: >-
+    Your dog carries one copy of the A version in the gene IDUA. In one group of seized dogs, seven dogs with one copy
+    had about half as much of the enzyme in their blood as the one dog with none; the study does not describe their
+    health. The illness takes two copies, so one copy is a carrier. A dog with one copy passes it to about half of its
+    puppies, and two carriers can have sick puppies.
+- genotype: A/A
+  state: risk
+  phenotype: 'Cloudy eyes (mixed breed): two copies'
+  conclusion: >-
+    Your dog carries two copies of the A version in the gene IDUA. In two dogs of mixed breed from one group of seized
+    dogs, this pair went with a storage illness (mucopolysaccharidosis I): an enzyme is missing, and long sugars that
+    the body cannot break down build up in its tissues. Both had cloudy eyes, loose joints and a hernia at the navel,
+    and much less of the enzyme in their blood. One was put to sleep at about seven months of age; the other lived to
+    about four and a half years and was put to sleep for pain and trouble moving. The dogs came from one group and may
+    be related, so this is little to go on. Show your vet this result; a urine test for these sugars is a first step.
+studies:
+- note: pmid-43237432
+  quote: q20
+  role: anchor
+  trait: cloudy_eyes_loose_joints
+  population: >-
+    Twelve dogs of mixed breed seized together: two sick dogs examined and eight more tested from blood; 24 American
+    Pit Bull Terriers and 6 mixes
+  study_design: case series
+  statistical_test: >-
+    Reading the gene in one sick dog, testing the other for the change, measuring the enzyme in blood and counting
+    copies of the change in the others
+  curator: claude-fable-5-2
