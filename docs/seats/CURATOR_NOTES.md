@@ -1866,3 +1866,12 @@ Written 2026-12-30, about 17:15 CET, at frida's word for Anton: Fable is nearly 
   `effector_genes/ot_all.py MODULE OUT.json 5` asks for every row that says "in or beside" (five at a time, resumes from its file; about eight rows a minute); `ot_read.py FILE` sorts the answers. Bones gets one new version for
   all of it, and the lead wants the counts for bones before the other four modules start.
 
+- **Bones, asked in full (2027-01-02, Open Targets data version 26.09):** of 697 rows, 233 clear and our gene, 45 clear and another gene, 160 one gene under 0.5, 75 findings disagree, 148 no finding of the row's own trait, 36 not
+  held. "Clear" is the stricter reading: every finding of the row's own trait puts the same gene first and every such score is at least 0.5. The answers are `effector_genes/bones/bones_all.json` and `bones_all.tsv`; my reading
+  of the 45 is `effector_genes/bones/read45.py` and `read45.tsv` (25 taken, 19 kept as they are, one the same gene renamed). Reported to the lead as a reply to 658155754.
+  **Next: apply it to bones by script.** The 233, the 25 and the renamed one get the lead's sentence ("The gene it most likely acts on is X. This is a prediction from the region and was not tested in an experiment.") in
+  each genotype's text, and a line in `verdict_reason` naming the data version, the number of findings and the scores; the other 438 keep their text; no tier moves. Then `check rows`, `check reader`, `check claims` on bones, a
+  PROGRESS section with the counts and the note that four of the score's inputs are distances, the changelog, and the announcement to the module seat (one new version for all of it). The other four modules
+  (metabolism_kidneys, brain_ageing, heart_vessels, skin_looks) wait for the lead's word on the counts.
+- **The eighteenth dog batch is on main (33a1d9b0d) and announced (658260522).** `check quotes` wants a quote to end on a whole word: where the cached text runs a reference number on to the word ("inheritance16"), the quote
+  takes the number (`dog/d20/fix2.py`). The note script's own check does not catch that.
