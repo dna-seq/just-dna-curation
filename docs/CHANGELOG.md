@@ -1,5 +1,8 @@
 ## 2027-01-02
 
+- **Dog traits 0.1.18 is on the test registry** with the curator's twentieth batch: twelve more places, 197 places in 153 genes. Eight are in the collagen gene COL5A1, the
+  module's first gene in which one copy is enough; two new sections have one place each (a severe tremor of Toy Poodle puppies, and an unsteady walk in one family of Belgian
+  Malinois); sight loss and the malformed spine gain one place each. It waits for its page on the public dogs and the model-reviewer.
 - **Dog traits: twelve more rows, the twentieth batch, 197 in all.** Eight changes in the collagen gene COL5A1, behind skin that tears and loose joints, the first gene of the module where one copy is enough: three
   are marked a risk in one copy (a Labrador Retriever's, one found in two siblings and a German Shepherd Dog, and two Golden Retrievers'), five were each found in one dog and mark no result. One change each in CACNA1F (sight
   loss in males of one family of English Cocker Spaniels, on the X chromosome), GJC2 (a severe tremor of Toy Poodle puppies), DLL3 (a malformed spine in one mixed-breed litter) and NECAP1 (one family of Belgian Malinois,
