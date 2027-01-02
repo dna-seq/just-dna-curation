@@ -232,8 +232,8 @@ studies:
   effect_size: 1.96
   effect_measure: OR
   effect_unit: >-
-    odds of raised muscle enzyme together with stopping the statin, for two copies of T against everyone else, 95
-    per cent confidence interval 1.25 to 3.07
+    odds of raised muscle enzyme together with stopping the statin or changing it twice, for two copies of T
+    against everyone else, 95 per cent confidence interval 1.25 to 3.07
 - note: pmid-29020356
   quote: q3
   role: other
@@ -253,4 +253,5 @@ studies:
   effect_size: 1.36
   effect_measure: OR
   effect_unit: >-
-    odds of being unable to tolerate the lowest approved dose, 95 per cent confidence interval 1.07 to 1.73
+    odds of being unable to tolerate the lowest approved dose, for two copies of T against everyone else, 95 per
+    cent confidence interval 1.07 to 1.73

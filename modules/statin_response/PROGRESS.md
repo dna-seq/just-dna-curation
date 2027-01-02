@@ -163,3 +163,16 @@ One plain sentence for each letter a reader meets beside a result. The letter sa
 | G | A gene and statin that a prescribing guideline acts on, or that a public reference on genes and medicines rates at its highest level. |
 | E | A research finding from a large study, with no guideline behind it; the report shows it in a group marked research findings. |
 | N | Well tested and not found: large trials saw no clear difference. |
+
+## The warning that two studies' units disagree (read 2027-01-02)
+
+- **What fires today.** The compiler's note `study_effect_units_disagree` names one place, rs12975366 in LILRB5, with seven units (`just-dna-compiler validate modules/statin_response/spec`, run on main, 2027-01-02). SLCO1B1 and
+  CYP2C9, where the 0.3.0 build of 23 December raised it, no longer fire: at rs4149056 and rs59502379 one study line states a figure with its unit and the guideline's lines state none, and the check counts only stated units.
+  The CYP2C9 and SLCO1B1 results read from allele pairs carry no study figure at all.
+- **LILRB5 is a real difference, not a slip.** All seven lines are one paper's (pmid-29020356), and each is another outcome or another comparison: confirmed muscle damage (1.48, q11), the four studies pooled (1.34, q12), muscle pain
+  on the drug against the dummy pill in C carriers (1.23) and in people with two T (0.87, both q9), muscle pain for two T against the rest with both pills together (1.17, q8), a raised muscle enzyme with stopping or twice
+  changing the statin (1.96, q6) and not tolerating the lowest dose (1.36, q3). Each figure and interval was held against its quote: all agree. Seven units cannot be one, so the compiled weights rightly carry none; the row
+  has no weight (`weight_scale: none`) and the report prints each unit from its own study line.
+- **Two units made exact the same day:** the 1.96 line now says "stopping the statin or changing it twice", as the paper defines the outcome, and the 1.36 line now says which results it compares, as the other six do.
+- **Nothing to report to the compiler's authors:** the note is right about what it sees and says itself that a null unit may be accepted.
+

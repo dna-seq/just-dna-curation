@@ -1,5 +1,7 @@
 ## 2027-01-02
 
+- **Statin response: the compiler's note that two studies' units disagree is read.** It fires at one place today, rs12975366 in LILRB5, whose seven study lines are seven outcomes of one paper; each figure was held against its
+  quote and agrees, so the difference is real and the compiled weights rightly carry no single unit. SLCO1B1 and CYP2C9 no longer raise it. Two of the seven units were made exact.
 - **What the evidence letters mean: one plain sentence per letter, for 22 modules.** A reader sees a letter such as B beside a result; each module's PROGRESS.md now holds a two-column table, the letter and what it
   means, written for a reader and not copied from the vocabulary's own definitions, for the module seat to carry into the README. A letter no result carries yet says so.
 - **How common is it: a table for heart and vessels, and three more rows.** High blood pressure and atrial fibrillation over a lifetime (Framingham), diabetes from age 45 (Rotterdam), a raised lipoprotein(a)
