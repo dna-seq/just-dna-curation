@@ -97,3 +97,14 @@ Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on
 | Left-handedness: which hand people said they write with | about 11 in 100 | worldwide | PMID 32237881 |
 | Restless legs: an urge to move the legs, from a diagnosis or a questionnaire | about 5 in 100 women and 3 in 100 men | adults, 33 countries | PMID 36600470 |
 | Napping: how often people said they nap during the day | about 5 in 100 nap usually and 38 in 100 sometimes | 452,633 British adults of European ancestry, aged 40 to 69 when asked | PMID 33568662 |
+
+## For the README: what the evidence letters mean (written 2027-01-02, for the module seat)
+
+One plain sentence for each letter a reader meets beside a result. The letter says how well a result is supported, never how large its effect is. It goes into the README as `## What the evidence letters mean`.
+
+| Letter | What it means |
+|---|---|
+| A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. |
+| B | Found in one very large study, at the strict standard such studies use, and not yet confirmed in a separate group of people. |
+| C | Reported, but below the strict standard that large studies use, so the link may be chance. |
+| D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. |

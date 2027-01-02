@@ -1,5 +1,7 @@
 ## 2027-01-02
 
+- **What the evidence letters mean: one plain sentence per letter, for 22 modules.** A reader sees a letter such as B beside a result; each module's PROGRESS.md now holds a two-column table, the letter and what it
+  means, written for a reader and not copied from the vocabulary's own definitions, for the module seat to carry into the README. A letter no result carries yet says so.
 - **How common is it: a table for heart and vessels, and three more rows.** High blood pressure and atrial fibrillation over a lifetime (Framingham), diabetes from age 45 (Rotterdam), a raised lipoprotein(a)
   (Copenhagen) and daytime napping (UK Biobank), each read in its paper and quoted in a note. The tables stand in each module's PROGRESS.md for the module seat to carry into the README.
 - **Dog traits 0.1.15 is on the test registry** with the curator's seventeenth batch: thirteen more places, 163 in 142 genes, five new sections, all about the blood and how it clots. The export added 39 variant

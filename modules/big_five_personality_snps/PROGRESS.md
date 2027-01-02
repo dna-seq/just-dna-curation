@@ -247,3 +247,15 @@ Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on
 
 Worry stays "not yet found": a PubMed search on 2026-12-26 for twin studies of worry found one review, which gives none for worry itself (PMID 28867940).
 Wellbeing already has both its figures (PMID 25715755), so that point of the list above is closed.
+
+## For the README: what the evidence letters mean (written 2027-01-02, for the module seat)
+
+One plain sentence for each letter a reader meets beside a result. The letter says how well a result is supported, never how large its effect is. It goes into the README as `## What the evidence letters mean`.
+
+| Letter | What it means |
+|---|---|
+| A | A main result of the largest study of personality, and marked there as seen before in earlier work. |
+| B | A main result of the largest study of personality, and new there. |
+| C | Found at the strict standard in an earlier, smaller study of the same or a closely related trait, and not a main result of the largest study. |
+| D | Contradicted by the largest study, or never found at the strict standard that large studies use. No result in this module has this letter yet. |
+| U | Not checked: the earlier study's own table could not be reached, so the report shows no direction for this spot. |

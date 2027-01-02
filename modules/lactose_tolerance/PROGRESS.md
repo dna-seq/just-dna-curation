@@ -38,3 +38,14 @@ Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on
 | Report section | How common | Population | Source |
 |---|---|---|---|
 | Lactase persistence | about 72 in 100 in western, southern and northern Europe and 32 in 100 worldwide keep digesting milk sugar | people aged 10 and over, 89 countries; worked out from those who do not, 28 and 68 in 100 | PMID 28690131 |
+
+## For the README: what the evidence letters mean (written 2027-01-02, for the module seat)
+
+One plain sentence for each letter a reader meets beside a result. The letter says how well a result is supported, never how large its effect is. It goes into the README as `## What the evidence letters mean`.
+
+| Letter | What it means |
+|---|---|
+| S | The strongest: a change shown in the laboratory to keep the milk-sugar enzyme working, and linked to measured milk digestion in two or more separate groups of people. |
+| A | Linked to measured milk digestion in one group of people, at a strict standard, with support from a laboratory test. |
+| B | Linked to measured milk digestion only at a looser standard, or a marker that travels with a working change without being one itself. |
+| C | Support from a laboratory test or from how common the change is only, with no measured milk digestion behind it. No result in this module has this letter yet. |

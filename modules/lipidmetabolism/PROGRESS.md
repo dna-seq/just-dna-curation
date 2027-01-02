@@ -31,3 +31,15 @@ Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on
 |---|---|---|---|
 | Rare strong changes to cholesterol and heart risk | about 1 in 300 carry inherited very high cholesterol, one of the conditions in this section | 42 studies of the general population | PMID 32468833 |
 | Lipoprotein(a), a fat particle you inherit | about 20 in 100 have a raised level, over about 50 mg/dL | about 6,000 Danish adults of the general population, 2003 to 2004 | PMID 20965889 |
+
+## For the README: what the evidence letters mean (written 2027-01-02, for the module seat)
+
+One plain sentence for each letter a reader meets beside a result. The letter says how well a result is supported, never how large its effect is. It goes into the README as `## What the evidence letters mean`.
+
+| Letter | What it means |
+|---|---|
+| S | A strong effect that matters by itself: it moves a blood fat a good deal, or changes the odds of heart disease at least one and a half times, and is well confirmed. |
+| A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. No result in this module has this letter yet. |
+| B | Found in one very large study, at the strict standard such studies use, and not yet confirmed in a separate group of people. |
+| C | Reported, but below the strict standard that large studies use, so the link may be chance. |
+| D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. No result in this module has this letter yet. |

@@ -139,3 +139,15 @@ Each figure is quoted in its paper's note in `corpus/`.
 |---|---|---|---|
 | Haemorrhoids | 56 to 61 % | 2,060 pairs of women twins, United Kingdom | PMID 15744037 |
 | Eosinophilic oesophagitis | about 14.5 %; what the family shared explained 81 % | 63 affected twins and triplets | PMID 25258143 |
+
+## For the README: what the evidence letters mean (written 2027-01-02, for the module seat)
+
+One plain sentence for each letter a reader meets beside a result. The letter says how well a result is supported, never how large its effect is. It goes into the README as `## What the evidence letters mean`.
+
+| Letter | What it means |
+|---|---|
+| S | A strong effect that matters by itself, at least double the odds for each copy, and well confirmed. |
+| A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. |
+| B | Found in one very large study at the strict standard such studies use; a check in a separate group of people was not made, or did not confirm it. |
+| C | Reported, but below the strict standard that large studies use, so the link may be chance. The report shows these results in a group of their own, marked lower confidence. |
+| D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. No result in this module has this letter yet. |

@@ -80,3 +80,14 @@ Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on
 | Urate in the blood: a waste product that raises the chance of gout when it stays high | 20 in 100 have high urate; 5 in 100 men and 3 in 100 women have gout | adults in the United States, 2015 to 2016 | PMID 30618180 |
 | Kidney stones: hard mineral lumps that form in the kidney and hurt when they move | 11 in 100 men and 7 in 100 women have had one | adults in the United States, 2007 to 2010, by their own answer | PMID 22498635 |
 | Type 2 diabetes: blood sugar that stays too high because the body stops responding well to insulin | about 31 in 100 get diabetes from age 45 on | Rotterdam, the Netherlands; diabetes of any type, nearly all of it type 2 at that age | PMID 26575606 |
+
+## For the README: what the evidence letters mean (written 2027-01-02, for the module seat)
+
+One plain sentence for each letter a reader meets beside a result. The letter says how well a result is supported, never how large its effect is. It goes into the README as `## What the evidence letters mean`.
+
+| Letter | What it means |
+|---|---|
+| A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. |
+| B | Found in one very large study, at the strict standard such studies use, and not yet confirmed in a separate group of people. |
+| C | Reported, but below the strict standard that large studies use, so the link may be chance. No result in this module has this letter yet. |
+| D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. No result in this module has this letter yet. |

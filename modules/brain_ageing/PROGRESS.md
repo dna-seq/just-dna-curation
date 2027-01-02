@@ -173,3 +173,14 @@ Each figure is quoted in its paper's note in `corpus/`.
 Dementia and the three kinds of stroke stay "not yet found", now with a related figure in the reason (Alzheimer's with the APOE gene, furring of the neck
 arteries, atrial fibrillation, damage to the white matter): a related figure never goes in the table's own column. Generalised epilepsy has no share either;
 among Danish twins both had it in 65 % of identical and 12 % of other pairs (pmid-12948623#q2).
+
+## For the README: what the evidence letters mean (written 2027-01-02, for the module seat)
+
+One plain sentence for each letter a reader meets beside a result. The letter says how well a result is supported, never how large its effect is. It goes into the README as `## What the evidence letters mean`.
+
+| Letter | What it means |
+|---|---|
+| A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. |
+| B | Found in one very large study at the strict standard such studies use; a check in a separate group of people was not made, or pointed the same way without being strong enough to confirm it. |
+| C | Reported, but below the strict standard that large studies use: a weaker signal, one seen only in people whose parent had the illness, or a small study's finding. |
+| D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. No result in this module has this letter yet. |

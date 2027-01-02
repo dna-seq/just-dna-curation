@@ -128,3 +128,15 @@ Each figure is quoted in its paper's note in `corpus/`.
 | Remembering events | about 36 % for learning and recalling a word list | 573 pairs of men in their fifties | PMID 21463045 |
 | Memory for events and the KIBRA gene | the same 36 % | the same men | PMID 21463045 |
 | How quickly people answer a simple test | about 48 %; the section still has no rows | Australian twins aged 65 and over | PMID 21617952 |
+
+## For the README: what the evidence letters mean (written 2027-01-02, for the module seat)
+
+One plain sentence for each letter a reader meets beside a result. The letter says how well a result is supported, never how large its effect is. It goes into the README as `## What the evidence letters mean`.
+
+| Letter | What it means |
+|---|---|
+| A | Found in a very large study of thinking skills and found again in a separate group of people, with the same version of the spot pointing the same way. |
+| E | A gene studied by itself, over several groups pooled; its own authors say how little of the differences between people it accounts for, and the report gives that size. |
+| B | Found in one very large study of thinking skills, at the strict standard such studies use, and not yet confirmed in a separate group of people. |
+| N | Tested against a measure of thinking skills and nothing was found, or a larger study did not see what a smaller one reported. No result in this module has this letter yet. |
+| U | No measurement of thinking skills that we could read stands behind it: the source is a review, measures something else, or gives no figure for this spot. |

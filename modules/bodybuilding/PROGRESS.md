@@ -17,3 +17,14 @@ Each figure is quoted in its paper's note in `corpus/`.
 | Report section | Genes overall | Who was studied | Source |
 |---|---|---|---|
 | Lean mass | about 81 %, for arms and legs | women twins, United Kingdom | PMID 27144936 |
+
+## For the README: what the evidence letters mean (written 2027-01-02, for the module seat)
+
+One plain sentence for each letter a reader meets beside a result. The letter says how well a result is supported, never how large its effect is. It goes into the README as `## What the evidence letters mean`.
+
+| Letter | What it means |
+|---|---|
+| A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. |
+| B | Found in one very large study, at the strict standard such studies use, and not yet confirmed in a separate group of people. |
+| C | A gene studied by itself in small groups, whose pooled result does not hold in every population. |
+| D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. |

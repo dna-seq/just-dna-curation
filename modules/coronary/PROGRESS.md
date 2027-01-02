@@ -178,3 +178,15 @@ Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on
 | Report section | How common | Population | Source |
 |---|---|---|---|
 | Coronary artery disease | 49 in 100 men and 32 in 100 women, from age 40 on | Framingham, United States, people examined in the 1970s, an older generation; chest pain from the heart counts | PMID 10023892 |
+
+## For the README: what the evidence letters mean (written 2027-01-02, for the module seat)
+
+One plain sentence for each letter a reader meets beside a result. The letter says how well a result is supported, never how large its effect is. It goes into the README as `## What the evidence letters mean`.
+
+| Letter | What it means |
+|---|---|
+| S | A strong effect that matters by itself, odds at least one and a half times higher or a third lower, and well confirmed. |
+| A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. |
+| B | Found in one very large study, at the strict standard such studies use, and not yet confirmed in a separate group of people. |
+| C | Reported, but below the strict standard that large studies use, so the link may be chance. |
+| D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. |

@@ -28,3 +28,15 @@ Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on
 | Still sold in clotting test panels, no proven effect on clots | about 9 in 100 women and 8 in 100 men by age 100; by age 70 about 4 in 100 of each | the whole of Denmark, 1995 to 2016, a first clot in a leg or lung | PMID 34746973 |
 | The well-known inherited clotting changes | about 4 in 100 carry factor V Leiden and 3 in 100 the prothrombin change; a clot by age 100: about 9 in 100 women and 8 in 100 men, carriers or not | carriers: France, people with no clot in their history; clots: Denmark | PMID 19730248, PMID 34746973 |
 | Rare faults in the body's own clot brakes | 1 to 2 in 1,000 for protein C, and the same for antithrombin | blood donors, nearly all with a mild form; protein S not found | PMID 7740502, PMID 7947234 |
+
+## For the README: what the evidence letters mean (written 2027-01-02, for the module seat)
+
+One plain sentence for each letter a reader meets beside a result. The letter says how well a result is supported, never how large its effect is. It goes into the README as `## What the evidence letters mean`.
+
+| Letter | What it means |
+|---|---|
+| S | A strong effect that matters by itself, odds at least one and a half times higher or a third lower, and well confirmed: factor V Leiden is one. |
+| A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. |
+| B | Found in one very large study, at the strict standard such studies use, and not yet confirmed in a separate group of people. |
+| C | Reported, but below the strict standard that large studies use, so the link may be chance. |
+| D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. |

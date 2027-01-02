@@ -20,3 +20,15 @@ The curator's order of work for this module, and why that order.
   study's chromosomes, so a reader with one copy read "Higher fitness" while having less of it than most people. They count
   the other version now ("Lower fitness: 1 G", oriented_from, sign changed), and each text says most people carry two copies
   of the common one. These are the module's first "Lower fitness" headlines.
+
+## For the README: what the evidence letters mean (written 2027-01-02, for the module seat)
+
+One plain sentence for each letter a reader meets beside a result. The letter says how well a result is supported, never how large its effect is. It goes into the README as `## What the evidence letters mean`.
+
+| Letter | What it means |
+|---|---|
+| S | A strong effect that matters by itself and is well confirmed. No result in this module has this letter yet. |
+| A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. |
+| B | Found in one very large study, at the strict standard such studies use, and not yet confirmed in a separate group of people. |
+| C | Not found at the strict standard that large studies use: a spot first linked to heart rate, a spot linked to how people respond to training, or a gene studied alone in small groups. |
+| D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. |

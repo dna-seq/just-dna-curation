@@ -59,3 +59,15 @@ Nothing may multiply a percentage by an odds ratio (docs/ROADMAP.md, the item on
 | Blood pressure: the upper number | about 90 in 100 get high blood pressure after 55, if they live long enough | Framingham, United States, 1,298 people followed from 1976 to 1998; high means 140 over 90 or more, or taking medicine for it | PMID 11866648 |
 | Blood pressure: the lower number | about 90 in 100 get high blood pressure after 55, if they live long enough | the same people and the same mark | PMID 11866648 |
 | Atrial fibrillation: an irregular, often fast heartbeat that raises the chance of a stroke | from age 40 on, 26 in 100 men and 23 in 100 women get it | Framingham, United States; atrial flutter is counted with it | PMID 15313941 |
+
+## For the README: what the evidence letters mean (written 2027-01-02, for the module seat)
+
+One plain sentence for each letter a reader meets beside a result. The letter says how well a result is supported, never how large its effect is. It goes into the README as `## What the evidence letters mean`.
+
+| Letter | What it means |
+|---|---|
+| S | A strong effect that matters by itself and is well confirmed. No result in this module has this letter yet. |
+| A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. |
+| B | Found in one very large study, at that study's own strict standard, and not yet confirmed in a separate group of people. |
+| C | Reported, but below the strict standard that large studies use, so the link may be chance. No result in this module has this letter yet. |
+| D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. No result in this module has this letter yet. |

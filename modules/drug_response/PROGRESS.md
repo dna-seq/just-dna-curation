@@ -534,3 +534,14 @@ calculation.
 - **Passed the model-reviewer's recheck** (655565143): grades and phenotypes unchanged, the four ibuprofen warnings,
   the waits, monitoring and interaction cautions all kept. No further cut before the cohort page is read. For the
   next text edit: "the enzyme works more slowly" reads better than "reduced enzyme work".
+
+## For the README: what the evidence letters mean (written 2027-01-02, for the module seat)
+
+One plain sentence for each letter a reader meets beside a result. The letter says how well a result is supported, never how large its effect is. It goes into the README as `## What the evidence letters mean`.
+
+| Letter | What it means |
+|---|---|
+| S | An international expert group that writes prescribing guidance from genes (CPIC) gives a strong recommendation for this gene and medicine. |
+| A | The same expert group gives a recommendation for this gene and medicine that it grades moderate or optional. |
+| B | A public reference on genes and medicines (ClinPGx) rates the link at its highest level, and no prescribing recommendation exists for this case. |
+| C | The same reference rates the link at its second level, or a published finding stands alone: of research interest, not a basis for prescribing. |

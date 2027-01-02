@@ -192,3 +192,15 @@ Each figure is quoted in its paper's note in `corpus/`.
 | Fuchs corneal dystrophy | 30 % for severe disease, 37 to 39 % for how far it has gone | 322 families picked for having it | PMID 22045388 |
 
 Keratoconus stays "not yet found"; its reason no longer says that nothing has been published, and names the 18 pairs of twins (PMID 22682160).
+
+## For the README: what the evidence letters mean (written 2027-01-02, for the module seat)
+
+One plain sentence for each letter a reader meets beside a result. The letter says how well a result is supported, never how large its effect is. It goes into the README as `## What the evidence letters mean`.
+
+| Letter | What it means |
+|---|---|
+| S | A strong effect that matters by itself, at least double the odds, and confirmed in two or more separate groups of people. |
+| A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. |
+| B | Found in one very large study at the strict standard such studies use; a check in a separate group of people was not made, or did not confirm it. |
+| C | Reported, but below the strict standard that large studies use, so the link may be chance. No result in this module has this letter yet. |
+| D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. No result in this module has this letter yet. |

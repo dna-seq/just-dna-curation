@@ -1833,3 +1833,14 @@ Written 2026-12-30, about 17:15 CET, at frida's word for Anton: Fable is nearly 
 - **Never stop a check by its command line** (`pkill -f`): every seat here runs under the same account. I did it once on 2 January for my own run and said so in the dog topic. Stop by the process id.
 - **Left of the candidates:** DMD (five changes), COL5A1 (six), IDUA (three), the storage diseases (HEXB, GALC, MANBA, MAN2B1, PPT1), and the scout's two new records of 2 January (CACNA1F on the X chromosome, GJC2 in a repeat).
 
+## 2027-01-02: the lead's four items for the human modules (658135098), before any eighteenth dog batch
+
+- **1, how common is it: done** (02387ed1d). Tables stand in PROGRESS.md of sleep, heart_vessels, metabolism_kidneys, lipidmetabolism, lactose_tolerance; script `curator-scripts/common0102/common4.py`. The READMEs are the module
+  seat's, told in `curation order`.
+- **2, what the evidence letters mean: done for 22 modules**, a table in each PROGRESS.md; script `common0102/letters.py`. Told to the module seat.
+- **3, statin_response's warning that two studies use different units, at SLCO1B1 and CYP2C9: open.** Read each place against its paper, then correct or explain.
+- **4, results with a number and no bar: counted and told to the lead** (`index/conditions.csv`: thrombophilia 214, gut 209, sleep 64, metabolism 55, skin 24, eyes 13; coronary's 2 and lipid's 9 are carrier figures and
+  right). Open: read the methods of the about 15 papers behind gut, sleep, metabolism, skin and eyes for the model; try Table S1 of pmid-36154123 through the fetch ladder (56 clot places). The closed clot paper still waits
+  on https://github.com/longevity-genie/desk/issues/284.
+- The kit is at v0.8.57 since 04:13 CET; use its path for `watchdog.sh`.
+

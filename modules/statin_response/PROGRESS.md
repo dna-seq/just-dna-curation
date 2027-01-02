@@ -153,3 +153,13 @@ Every figure is quoted in its paper's note in `corpus/`. The other sections get 
 | Report section | How common | Population | Source |
 |---|---|---|---|
 | Muscle symptoms on a statin | 27.1 % on a statin and 26.6 % on a dummy pill reported muscle pain or weakness over about 4 years | 19 trials, 123,940 people, mean age 63; so most such pain is not caused by the statin | PMID 36049498 |
+
+## For the README: what the evidence letters mean (written 2027-01-02, for the module seat)
+
+One plain sentence for each letter a reader meets beside a result. The letter says how well a result is supported, never how large its effect is. It goes into the README as `## What the evidence letters mean`.
+
+| Letter | What it means |
+|---|---|
+| G | A gene and statin that a prescribing guideline acts on, or that a public reference on genes and medicines rates at its highest level. |
+| E | A research finding from a large study, with no guideline behind it; the report shows it in a group marked research findings. |
+| N | Well tested and not found: large trials saw no clear difference. |

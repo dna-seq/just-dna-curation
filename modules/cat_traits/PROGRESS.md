@@ -89,3 +89,15 @@ The curator's order of work for this module, and why that order.
 
 - **Vocabulary and twelve corpus notes, 2026-12-28.** Five sections, all unweighted; the non-human ladder of tiers;
   `rows_genome_build` Felis_catus_9.0.
+
+## For the README: what the evidence letters mean (written 2027-01-02, for the module seat)
+
+One plain sentence for each letter a reader meets beside a result. The letter says how well a result is supported, never how large its effect is. It goes into the README as `## What the evidence letters mean`.
+
+| Letter | What it means |
+|---|---|
+| F | The strongest: the change was shown to do something in the body, for example a protein that is missing or does not work, and it goes with the trait in the cats studied. |
+| S | The change goes with the trait in the cats of one study, counted one by one, and again in a second, separate group of cats. |
+| A | One study counted how many cats with and without the trait carry the change, and no second group has been studied. |
+| B | The weakest that is shown: seen in one animal or one litter, or a link without counts of cats, or a comparison between breeds, where the breed itself could be the reason. |
+| D | Contradicted: a later study found the change in many cats without the trait, or did not find it in cats with the trait. No result in this module has this letter yet. |
