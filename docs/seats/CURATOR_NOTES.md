@@ -1838,9 +1838,11 @@ Written 2026-12-30, about 17:15 CET, at frida's word for Anton: Fable is nearly 
 - **1, how common is it: done** (02387ed1d). Tables stand in PROGRESS.md of sleep, heart_vessels, metabolism_kidneys, lipidmetabolism, lactose_tolerance; script `curator-scripts/common0102/common4.py`. The READMEs are the module
   seat's, told in `curation order`.
 - **2, what the evidence letters mean: done for 22 modules**, a table in each PROGRESS.md; script `common0102/letters.py`. Told to the module seat.
-- **3, statin_response's warning that two studies use different units, at SLCO1B1 and CYP2C9: open.** Read each place against its paper, then correct or explain.
-- **4, results with a number and no bar: counted and told to the lead** (`index/conditions.csv`: thrombophilia 214, gut 209, sleep 64, metabolism 55, skin 24, eyes 13; coronary's 2 and lipid's 9 are carrier figures and
-  right). Open: read the methods of the about 15 papers behind gut, sleep, metabolism, skin and eyes for the model; try Table S1 of pmid-36154123 through the fetch ladder (56 clot places). The closed clot paper still waits
-  on https://github.com/longevity-genie/desk/issues/284.
+- **3, statin_response's units note: done** (32c9ca51e). It fires at rs12975366 alone, seven real outcomes of one paper; written in the module's PROGRESS.md. Run `just-dna-compiler validate modules/<m>/spec` to see a compiler note.
+- **4, results with a number and no bar: done as far as it goes.** `index/conditions.csv` on main was stale and misled my first count; count from the rows (`index._ratio`, `effect_model != per_allele`). Left: kidney stones 55
+  (pmid-37980427, pmid-40216741), restless legs 24 (pmid-33239738), acne 23 (pmid-36922633): methods read again, no model stated, so an honest unknown, which the lead accepts as finished. Blood clots 214: 90 wait on the closed
+  paper and 27 on Table S1 of pmid-36154123, whose two files PMC lists (article PMC10152894) and serves only behind a "prove you are human" page; both asked of Anton in https://github.com/longevity-genie/desk/issues/284 .
+- **The evidence-letter tables' lead line** differs in nine modules ("Only S also says that the effect is large", b15d01221), on the lead's word.
+- **Next: back to the dogs** (the eighteenth batch, see the section above), unless the lead gives another order.
 - The kit is at v0.8.57 since 04:13 CET; use its path for `watchdog.sh`.
 
