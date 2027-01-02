@@ -10,6 +10,8 @@
 
 The [24 public dogs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658126764) retained all 802 calls. At CYB5R3 the source gives 24 ordinary pairs. Only 13 passed quality checks. Both F9 sites were unread in the cohort. Lite’s **invented tests, not real data** agreed for both male spellings and kept the female carriers neutral. Three older reference checks remain unknown.
 
+[Lite corrected the matching logic](https://github.com/dna-seq/just-dna-lite/commit/79f5b021). I ran the changed function on the normalized inputs from the first run. Before correction no reference pair joined the FGA row. After correction all 19 joined the neutral CA/CA row. Neither longer deletion matched. [Told the module seat](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658137105). The release stays on hold until [Lite posts the rebuilt page](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/658136331) and I verify that it adds only these results, retains the five quality exclusions and passes the browser checks.
+
 Replayed the two public records outside the cohort, LR390 and LR1030, through the page build’s Lite source. Both CAATT>C calls remained unmatched (other_genotype) with no FGA text. Alternate read support was minimal, so this checks matching only.
 
 All 54 rows opened at five widths. The 11 higher-risk links worked on phone and desktop. No horizontal overflow. Ancestry explicitly unavailable. External destinations were not tested.
