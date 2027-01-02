@@ -35,6 +35,22 @@ The curator's order of work for this module, and why that order.
   The scout found it against OMIA and two reviews. Held here on the assembly: on NM_001002934.1 the new letters make a stop at codon 817 of 856, 40 residues lost, as pmid-30050836#q1 prints; the old ones made it at 821.
   The survey's counts for this change are no longer printed: its table spells the insertion two places off, so its counts cannot be given to the corrected change (the model-reviewer). Other rows that took a small insertion or deletion from that table: the scout compared them with OMIA and found no other wrong.
 
+- **Eight more rows, 2027-01-02, the nineteenth batch**, which makes 185 rows, all in the older section on muscular dystrophy: eight changes in DMD, the dystrophin gene on the X chromosome. Tier F: the Golden Retriever's
+  splice change (abstract only) and the Cavalier King Charles Spaniel's splice change. Tier A: the Brittany Spaniel's early stop. Tier B, where no result is marked a risk: the Norfolk Terrier, the Cavalier's seven-letter deletion, the
+  Border Collie, the French Bulldog (one male each) and the Australian Labradoodle (abstract only, no counts). What to know about them:
+  - **The X chromosome.** A male has one copy. Each row's three results are "only ordinary version", "both versions detected" (a female carrier; a male with this result is told to have the test repeated) and "only changed
+    version", as the two MTM1 rows are written.
+  - **The Cavalier's splice change is written C>A, against OMIA.** The paper prints G to T on the gene's own strand, twice, and no place; its test cuts the ordinary DNA at GTATAC, which on CanFam3.1 ends at X:26956239, the
+    fifth letter after the fiftieth coding piece. G to T there is C>A on the forward strand. OMIA's record writes C>T for it and a later paper's table G>A; neither fits. Told to the scout for the list of database slips.
+  - **Five papers were read whole and two as abstracts** (pmid-1577476 and pmid-30286978, both Elsevier, whose site refuses the headless browser). Their rows carry `abstract_only` and say that we hold only the summary.
+  - **One helper read the papers and two more held every row and note against its paper**; 42 faults were corrected (`dog/d21/fix1.py`). The gravest was a sentence of mine in every row, that the illness shows in the first months so
+    a grown, strong dog does not fit: no paper supports it, and two of them describe mildly affected dogs that live into adulthood. It is gone. The others: signs of single dogs given to all three Cavaliers; "no dystrophin" where
+    staining left a few fibres; "the study tested no female" where the sex of control dogs is not stated; dystrophin staining given to both Brittanys where the second has no result.
+  - **Places.** All eight were held against CanFam3.1 and the protein change the papers print (`dog/places_d21.py`, log `dog/d21/places.log`): each reference letter agrees. The Border Collie's T is printed at X:27,626,466 and is
+    written leftmost at X:27626461. Five rows carry `position_from_codon`.
+  - **Left out of this batch, read and waiting:** COL5A1 (nine changes in three papers, all in dogs with one copy, most newly arisen in one dog), CACNA1F, GJC2, DLL3, NECAP1's second change and PDGFRA. The reading reports are
+    `r21/B.md` and `r21/C.md` in the curator's scratchpad.
+
 - **Fourteen more rows, 2027-01-02, the eighteenth batch**, which makes 177 rows, in four new sections and one older one: illnesses in which a missing enzyme lets waste build up in the cells. Tier F: IDUA's Plott Hound change (abstract
   only), IDUA's Boston Terrier insertion, GALC's terrier change (abstract only). Tier A: IDUA's one-letter deletion (American Pit Bull Terrier), IDUA's early stop (one seized group of mixed breed), HEXB's Toy Poodle deletion (abstract
   only), HEXB's Shiba Inu deletion, GALC's alanine 50 change (one family of mixed breed), MANBA's German Shepherd change (one litter). Tier B, where no pair is marked a risk: IDUA's eight-letter deletion (one Husky mix), MANBA's

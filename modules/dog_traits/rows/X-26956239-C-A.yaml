@@ -1,0 +1,72 @@
+gene: DMD
+group: muscle_dystrophy_lead
+trait: muscle_dystrophy
+verdict: added
+verdict_reason: >-
+  One letter changed five letters after the fiftieth coding piece of DMD in three male Cavalier King Charles Spaniels
+  with muscular dystrophy. Tier F: all three sick males carried it (pmid-20072625#q1, #q2); the mother of one had one
+  copy and his father none (pmid-20072625#q3); none of 96 unrelated female Cavaliers carried it (pmid-20072625#q4); in
+  one dog's muscle the message lacked that coding piece, which brings an early stop (pmid-20072625#q9), and dystrophin
+  was missing from his skeletal and heart muscle (pmid-20072625#q10); by staining it was missing in all three apart
+  from a few scattered fibres. Whether the three were related is unknown (pmid-20072625#q5), though the authors think
+  one founder most likely; the message was read in one dog, and no other male of the breed is said to have been tested
+  apart from the one father, whose health is not stated. The gene is on the X chromosome: a male has one copy, and a
+  file may write it as a pair. The paper prints no place: it says G to T (pmid-20072625#q11) on the gene's strand,
+  against named records (pmid-20072625#q12), and its test rests on an enzyme site the change destroys. On CanFam3.1
+  that site, GTATAC, ends at X:26956239, the fifth letter after the coding piece that ends at coding letter 7294 of
+  XM_005641029.3, reverse strand, a C there: the change is written C>A. OMIA writes C>T for it and a later table G>A
+  (pmid-37628610#q10); the row follows the paper's own letters.
+tier:
+  value: F
+  cites:
+  - pmid-20072625#q2
+  - pmid-20072625#q9
+  - pmid-20072625#q10
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-20072625#q4
+- token: 'position_from_codon'
+  cites:
+  - pmid-20072625#q11
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Dystrophy (Cavalier, splice): only ordinary version'
+  conclusion: >-
+    Your dog carries only the C version here in the gene DMD, the ordinary one, and none of the change found in three
+    Cavalier King Charles Spaniels. Other changes in this gene cause the same illness, and weak or wasting muscles have
+    other causes too. A dog with these signs still needs a vet.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Dystrophy (Cavalier, splice): both versions detected'
+  conclusion: >-
+    Your dog's file shows both the ordinary C version and the A version in the gene DMD. This gene is on the X
+    chromosome, so only a female can carry one of each. In the study, the mother of one sick male had one copy; the
+    study does not say whether she had any signs. About half of such a female's sons get the changed version, and about
+    half of her daughters get it from her too. If your dog is male, ask for the test to be repeated.
+- genotype: A/A
+  state: risk
+  phenotype: 'Dystrophy (Cavalier, splice): only changed version'
+  conclusion: >-
+    Your dog carries only the A version in the gene DMD. The gene is on the X chromosome, so a male has one copy, which
+    a file may write once or twice. In three male Cavalier King Charles Spaniels this change went with a muscular
+    dystrophy: the muscles lack dystrophin, a protein that keeps muscle cells whole, so they break down and waste. All
+    three had trouble swallowing and a large tongue from an early age. One gagged from six weeks of age. Another was
+    small, poorly muscled and tired easily from two months; his trouble swallowing began at about seven months, and he
+    was put to sleep at 24 months as it worsened and brought pneumonia. What became of the other two is not stated. In
+    that dog's muscle the gene's message was cut wrongly, and dystrophin was missing from the muscle of all three apart
+    from a few scattered fibres. The study describes no female with two copies. Show your vet this result.
+studies:
+- note: pmid-20072625
+  quote: q2
+  role: anchor
+  trait: muscle_dystrophy
+  population: >-
+    Three male Cavalier King Charles Spaniels with muscular dystrophy, the mother and father of one, and 96 unrelated
+    females of the breed
+  study_design: case series
+  statistical_test: >-
+    Reading the gene's message in the muscle of one sick dog, looking for dystrophin in the muscle of all three, and
+    testing the dogs for the change
+  curator: claude-fable-5-2

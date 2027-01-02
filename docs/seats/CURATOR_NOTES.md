@@ -1883,3 +1883,11 @@ Written 2026-12-30, about 17:15 CET, at frida's word for Anton: Fable is nearly 
 - **Metabolism and kidneys has the predicted gene in 122 rows (2027-01-02)**: 113 clear and ours, 18 clear and another (8 taken, one renamed, 9 kept; `effector_genes/metabolism_kidneys/read.py`). The lead's 658286482: no word needed
   between modules; stop and ask only if agreement is much lower than 233 of 278; each module goes out with its next build, no version for this alone. A renamed gene is named in the text by our own label. The trait words of all four
   modules are in `effector_genes/kw_more.py`. Left: brain_ageing, heart_vessels, skin_looks.
+- **The nineteenth dog batch: eight DMD rows, 185 in all (2027-01-02).** Scripts `dog/places_d21.py`, `notes_d21.py`, `rows_d21.py`, `d21/fix1.py`, `readme/d21.txt`; reports `r21/A.md` (DMD), `check1.md`, `check2.md`. X rows follow
+  the MTM1 pattern; a label has at most three words there, because "only changed version" takes three of the six. Never write a general statement about age of onset that no paper of the row makes.
+  **Read and waiting for the twentieth batch:** `r21/B.md` (COL5A1: Labrador deletion with the dam a mosaic; G1571R in two siblings and, in the 2024 paper under another number, a German Shepherd; five single dogs; Golden
+  Retriever half-siblings; a Maltese) and `r21/C.md` (CACNA1F with a contradiction in its supplement, GJC2, DLL3, NECAP1 abstract, PDGFRA a candidate only: leave PDGFRA out). All COL5A1 dogs carry one copy. GJC2's two 14-letter
+  repeats differ by one letter on CanFam3.1, so see first what the newer assembly reads and whether one spelling fits both.
+- **Heart and vessels (35 rows) and brain ageing (75 rows) have the predicted gene**; skin_looks is the last (`effector_genes/skin_looks/all.json` is being asked). A label that ends in P and a digit is not always a pseudogene
+  (CDK5RAP3): decide each differing row by hand in the module's `read.py`.
+

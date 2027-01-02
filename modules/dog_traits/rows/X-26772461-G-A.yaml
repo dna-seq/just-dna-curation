@@ -1,0 +1,67 @@
+gene: DMD
+group: muscle_dystrophy_lead
+trait: muscle_dystrophy
+verdict: added
+verdict_reason: >-
+  An early stop at glutamine 2687 of DMD in two related male Brittany Spaniels, one with muscular dystrophy shown in
+  his muscle and one with its signs. Tier A: both carried it (pmid-37628610#q1, #q18), and the authors kept only
+  changes found in no other of 671 sequenced dogs of 63 breeds, three Brittanys among them (pmid-37628610#q4); in the
+  first dog staining found no dystrophin (pmid-37628610#q5), and no staining result is given for the second. One
+  family, with no mother and no healthy relative tested; a third sick Brittany did not carry it and has another change
+  in the gene (pmid-37628610#q3), so a clear result does not rule the illness out in the breed. The authors advise
+  testing Brittanys used for breeding (pmid-37628610#q6). The gene is on the X chromosome: a male has one copy, and a
+  file may write it as a pair. The place is printed on another assembly (pmid-37628610#q1, #q11): on CanFam3.1 it is
+  X:26772461 G>A, reverse strand, the first letter of codon 2687 of XM_005641029.3, glutamine to a stop, as printed.
+tier:
+  value: A
+  cites:
+  - pmid-37628610#q1
+  - pmid-37628610#q18
+  - pmid-37628610#q4
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-37628610#q4
+- token: 'position_from_codon'
+  cites:
+  - pmid-37628610#q1
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Dystrophy (Brittany): only ordinary version'
+  conclusion: >-
+    Your dog carries only the G version here in the gene DMD, the ordinary one, and none of the change found in two
+    Brittany Spaniels. A third sick Brittany in the same study did not carry it either. Other changes in this gene
+    cause the same illness, and weak or wasting muscles have other causes too. A dog with these signs still needs a
+    vet.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Dystrophy (Brittany): both versions detected'
+  conclusion: >-
+    Your dog's file shows both the ordinary G version and the A version in the gene DMD. This gene is on the X
+    chromosome, so only a female can carry one of each. The study describes no female with this change, so it says
+    nothing about a female with one copy. About half of such a female's sons get the changed version, and about half of
+    her daughters get it from her too. If your dog is male, ask for the test to be repeated.
+- genotype: A/A
+  state: risk
+  phenotype: 'Dystrophy (Brittany): only changed version'
+  conclusion: >-
+    Your dog carries only the A version in the gene DMD. The gene is on the X chromosome, so a male has one copy, which
+    a file may write once or twice. This change was found in two related male Brittany Spaniels. The first had a
+    muscular dystrophy: the muscles lack dystrophin, a protein that keeps muscle cells whole, so they break down and
+    waste; staining of his muscle found dystrophin missing or much reduced. The second had trouble swallowing from
+    eight weeks of age, then tired fast and had wasted muscles by six months. The authors picked the change because no
+    other of 671 sequenced dogs carried it. What became of the two dogs is not stated. The study describes no female
+    with two copies. Show your vet this result.
+studies:
+- note: pmid-37628610
+  quote: q1
+  role: anchor
+  trait: muscle_dystrophy
+  population: >-
+    Two related male Brittany Spaniels, one with muscular dystrophy shown in his muscle and one with its signs; 671
+    sequenced dogs of 63 breeds, three Brittanys among them
+  study_design: case series
+  statistical_test: >-
+    Reading the whole genome of one sick dog, testing the other, and looking for the change in the sequenced dogs
+  curator: claude-fable-5-2

@@ -1,0 +1,62 @@
+gene: DMD
+group: muscle_dystrophy_lead
+trait: muscle_dystrophy
+verdict: added
+verdict_reason: >-
+  The change behind Golden Retriever muscular dystrophy: one letter changed where the stretch before the seventh coding
+  piece of DMD ends (pmid-1577476#q2). Tier F: the gene's message leaves out that coding piece, and an early stop is
+  predicted from it (pmid-1577476#q3). Only the abstract is held: it calls the illness X-linked and fatal
+  (pmid-1577476#q1) and gives no number of dogs, no sex and no signs, so the owner's text gives none of its own. The
+  gene is on the X chromosome: a male has one copy, and a file may write it as a pair. The abstract prints no place and
+  no letters; a later paper's table lists the change as T>C (pmid-37628610#q9) on a newer assembly (pmid-37628610#q11).
+  On CanFam3.1 the letter two before the coding piece that starts at coding letter 531 of XM_005641029.3 is X:27926946,
+  reverse strand, a T there: A to G on the gene's strand is written T>C.
+tier:
+  value: F
+  cites:
+  - pmid-1577476#q2
+  - pmid-1577476#q3
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-1577476#q2
+- token: 'position_from_codon'
+  cites:
+  - pmid-37628610#q9
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Dystrophy (Golden Retriever): only ordinary version'
+  conclusion: >-
+    Your dog carries only the T version here in the gene DMD, the ordinary one, and none of the change known from
+    Golden Retrievers. Other changes in this gene cause the same illness, and weak or wasting muscles have other causes
+    too. A dog with these signs still needs a vet.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Dystrophy (Golden Retriever): both versions detected'
+  conclusion: >-
+    Your dog's file shows both the ordinary T version and the C version in the gene DMD. This gene is on the X
+    chromosome, so only a female can carry one of each. The C version is behind a fatal muscle illness of Golden
+    Retrievers. We hold only the summary of the paper that found it, which says nothing about females with one copy.
+    About half of such a female's sons get the changed version, and about half of her daughters get it from her too. If
+    your dog is male, ask for the test to be repeated.
+- genotype: C/C
+  state: risk
+  phenotype: 'Dystrophy (Golden Retriever): only changed version'
+  conclusion: >-
+    Your dog carries only the C version in the gene DMD. The gene is on the X chromosome, so a male has one copy, which
+    a file may write once or twice. This change is behind Golden Retriever muscular dystrophy, in which the protein
+    dystrophin is lacking. The change spoils the gene's message, which was shown in the laboratory. We hold only the
+    summary of the paper that found it: it calls the illness fatal and steadily worsening, and gives no number of dogs,
+    no ages and no signs. Show your vet this result.
+studies:
+- note: pmid-1577476
+  quote: q2
+  role: anchor
+  trait: muscle_dystrophy
+  population: >-
+    Golden Retrievers with muscular dystrophy and normal dogs; the summary of the paper gives no number of dogs
+  study_design: case report
+  statistical_test: >-
+    Reading the gene and the gene's message; the summary does not say in how many dogs
+  curator: claude-fable-5-2

@@ -1,0 +1,61 @@
+gene: DMD
+group: muscle_dystrophy_lead
+trait: muscle_dystrophy
+verdict: added
+verdict_reason: >-
+  Seven letters missing in the forty-second coding piece of DMD in one male Cavalier King Charles Spaniel with muscular
+  dystrophy (pmid-28028563#q1, #q10). Tier B: the one sick male carried it, one normal dog and one Golden Retriever
+  with that breed's own dystrophy did not (pmid-28028563#q2), and no dystrophin was found on a protein blot of his
+  muscle (pmid-28028563#q8), with a few scattered fibres holding it by staining. One dog with no relative tested, so no
+  result is marked a risk; the shift of the reading is predicted (pmid-28028563#q9), and he did not carry the breed's
+  other known change (pmid-28028563#q3), which has its own row. The gene is on the X chromosome: a male has one copy,
+  and a file may write it as a pair. The place is printed on CanFam3.1 (pmid-28028563#q10, #q11) as X:27,442,987 to
+  27,442,993, written here as X:27442986 GAGCATTA>G; the figure's seven letters are the forward strand's
+  (pmid-28028563#q12), the text's are not. On XM_005641029.3 the first changed place is asparagine 2021, with a stop 18
+  on; the paper counts on another record.
+tier:
+  value: B
+  cites:
+  - pmid-28028563#q10
+  - pmid-28028563#q8
+flags:
+genotypes:
+- genotype: GAGCATTA/GAGCATTA
+  state: neutral
+  phenotype: 'Dystrophy (Cavalier, deletion): only ordinary version'
+  conclusion: >-
+    Your dog has only the ordinary letters here in the gene DMD, and not the seven missing letters found in one
+    Cavalier King Charles Spaniel. Other changes in this gene cause the same illness, and weak or wasting muscles have
+    other causes too. A dog with these signs still needs a vet.
+- genotype: G/GAGCATTA
+  state: neutral
+  phenotype: 'Dystrophy (Cavalier, deletion): both versions detected'
+  conclusion: >-
+    Your dog's file shows both the ordinary version and seven missing letters in the gene DMD. This gene is on the X
+    chromosome, so only a female can carry one of each. The study describes no female with this change, so it says
+    nothing about a female with one copy. About half of such a female's sons get the changed version, and about half of
+    her daughters get it from her too. If your dog is male, ask for the test to be repeated.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Dystrophy (Cavalier, deletion): only changed version'
+  conclusion: >-
+    Your dog carries only the version with seven missing letters in the gene DMD. The gene is on the X chromosome, so a
+    male has one copy, which a file may write once or twice. This change was found in one male Cavalier King Charles
+    Spaniel with a muscular dystrophy: the muscles lack dystrophin, a protein that keeps muscle cells whole, so they
+    break down and waste. At three months he was smaller than his littermates and could not chew and swallow dry food
+    properly; at six months he drooled, had wasted muscles and a large tongue, and collapsed after a minute or two of
+    trotting. No dystrophin was found on a protein blot of his muscle, and staining showed only a few scattered fibres
+    with it. He lived to about five years and died of a complication of anaesthesia. No relative was tested, so one dog
+    is little to go on. Show your vet this result.
+studies:
+- note: pmid-28028563
+  quote: q10
+  role: anchor
+  trait: muscle_dystrophy
+  population: >-
+    One male Cavalier King Charles Spaniel with muscular dystrophy; one normal dog and one Golden Retriever with that
+    breed's dystrophy
+  study_design: case report
+  statistical_test: >-
+    Reading the whole genome of the sick dog and looking for dystrophin in his muscle
+  curator: claude-fable-5-2

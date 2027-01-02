@@ -1,0 +1,58 @@
+gene: DMD
+group: muscle_dystrophy_lead
+trait: muscle_dystrophy
+verdict: added
+verdict_reason: >-
+  One letter missing in the twentieth coding piece of DMD in one male Border Collie with muscular dystrophy
+  (pmid-29843823#q1, #q9). Tier B: the one sick male carried it, one normal dog did not (pmid-29843823#q2), and no
+  dystrophin was found in his muscle (pmid-29843823#q7). One dog whose family was unknown (pmid-29843823#q3), so no
+  result is marked a risk; he had other changes in the gene, which the authors set aside as swaps of single building
+  blocks, and they judge this one the most likely cause (pmid-29843823#q11); the stop is predicted (pmid-29843823#q8).
+  The gene is on the X chromosome: a male has one copy, and a file may write it as a pair. The place is printed on
+  CanFam3.1 (pmid-29843823#q9, #q10) as one T at X:27,626,466; the forward strand reads four T at X:27626462 to
+  27626465, so the missing letter is written leftmost, X:27626461 GT>G. On XM_005641029.3 the first changed place is
+  asparagine 852, which a later table also names (pmid-37628610#q13).
+tier:
+  value: B
+  cites:
+  - pmid-29843823#q9
+  - pmid-29843823#q7
+flags:
+genotypes:
+- genotype: GT/GT
+  state: neutral
+  phenotype: 'Dystrophy (Border Collie): only ordinary version'
+  conclusion: >-
+    Your dog has only the ordinary letters here in the gene DMD, and not the missing letter found in one Border Collie.
+    Other changes in this gene cause the same illness, and weak or wasting muscles have other causes too. A dog with
+    these signs still needs a vet.
+- genotype: G/GT
+  state: neutral
+  phenotype: 'Dystrophy (Border Collie): both versions detected'
+  conclusion: >-
+    Your dog's file shows both the ordinary version and one missing letter in the gene DMD. This gene is on the X
+    chromosome, so only a female can carry one of each. The study describes no female with this change, so it says
+    nothing about a female with one copy. About half of such a female's sons get the changed version, and about half of
+    her daughters get it from her too. If your dog is male, ask for the test to be repeated.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Dystrophy (Border Collie): only changed version'
+  conclusion: >-
+    Your dog carries only the version with one missing letter in the gene DMD. The gene is on the X chromosome, so a
+    male has one copy, which a file may write once or twice. This change was found in one male Border Collie with a
+    muscular dystrophy: the muscles lack dystrophin, a protein that keeps muscle cells whole, so they break down and
+    waste. At five months he had wasted muscles, a large tongue and a hopping gait, drooled and tired when walking. No
+    dystrophin was found in his muscle. At 22 months he was alive, and the authors call his illness fairly mild. He had
+    other changes in this gene, and the authors judged this one the most likely cause. No relative was tested, so one
+    dog is little to go on. Show your vet this result.
+studies:
+- note: pmid-29843823
+  quote: q9
+  role: anchor
+  trait: muscle_dystrophy
+  population: >-
+    One male Border Collie with muscular dystrophy; one normal dog
+  study_design: case report
+  statistical_test: >-
+    Reading the whole genome of the sick dog and looking for dystrophin in his muscle
+  curator: claude-fable-5-2

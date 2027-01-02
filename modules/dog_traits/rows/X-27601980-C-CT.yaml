@@ -1,0 +1,61 @@
+gene: DMD
+group: muscle_dystrophy_lead
+trait: muscle_dystrophy
+verdict: added
+verdict_reason: >-
+  One letter added in DMD in one male French Bulldog with muscular dystrophy (pmid-37628610#q7, #q19). Tier B: the one
+  sick male carried it, none of 22 other French Bulldogs among the sequenced dogs did (pmid-37628610#q14; the breed
+  list in the methods says 21), and no dystrophin was found by staining in the dogs studied (pmid-37628610#q17). One
+  dog with no relative tested, so no result is marked a risk: the authors allow that it is this dog's own change
+  (pmid-37628610#q16), and a sick French Bulldog reported in 2012 did not carry it (pmid-37628610#q15). The gene is on
+  the X chromosome: a male has one copy, and a file may write it as a pair. The place is printed on another assembly
+  (pmid-37628610#q19, #q11): on CanFam3.1 it is X:27601980 C>CT, reverse strand, which shifts the reading at
+  phenylalanine 1125 of XM_005641029.3 with a stop five on.
+tier:
+  value: B
+  cites:
+  - pmid-37628610#q19
+  - pmid-37628610#q14
+flags:
+- token: 'position_from_codon'
+  cites:
+  - pmid-37628610#q19
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Dystrophy (French Bulldog): only ordinary version'
+  conclusion: >-
+    Your dog has only the ordinary letters here in the gene DMD, and not the added letter found in one French Bulldog.
+    A second sick French Bulldog in the same study did not carry it either. Other changes in this gene cause the same
+    illness, and weak or wasting muscles have other causes too. A dog with these signs still needs a vet.
+- genotype: C/CT
+  state: neutral
+  phenotype: 'Dystrophy (French Bulldog): both versions detected'
+  conclusion: >-
+    Your dog's file shows both the ordinary version and one added letter in the gene DMD. This gene is on the X
+    chromosome, so only a female can carry one of each. The study describes no female with this change, so it says
+    nothing about a female with one copy. About half of such a female's sons get the changed version, and about half of
+    her daughters get it from her too. If your dog is male, ask for the test to be repeated.
+- genotype: CT/CT
+  state: neutral
+  phenotype: 'Dystrophy (French Bulldog): only changed version'
+  conclusion: >-
+    Your dog carries only the version with one added letter in the gene DMD. The gene is on the X chromosome, so a male
+    has one copy, which a file may write once or twice. This change was found in one male French Bulldog with a
+    muscular dystrophy: the muscles lack dystrophin, a protein that keeps muscle cells whole, so they break down and
+    waste. At three months he had trouble swallowing and breathing from a very large tongue, and was weak in all four
+    legs. His muscles tightened until he could not open his jaw or stand, and he was put to sleep. No dystrophin was
+    found in his muscle. None of 22 other French Bulldogs carried the change, and the authors allow that it is this one
+    dog's own. One dog is little to go on. Show your vet this result.
+studies:
+- note: pmid-37628610
+  quote: q19
+  role: anchor
+  trait: muscle_dystrophy
+  population: >-
+    One male French Bulldog with muscular dystrophy; a sick French Bulldog reported in 2012; 22 other French Bulldogs
+    among 671 sequenced dogs
+  study_design: case report
+  statistical_test: >-
+    Reading the whole genome of the sick dog and looking for the change in the sequenced dogs and in the dog of 2012
+  curator: claude-fable-5-2

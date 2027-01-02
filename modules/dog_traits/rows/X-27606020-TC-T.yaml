@@ -1,0 +1,59 @@
+gene: DMD
+group: muscle_dystrophy_lead
+trait: muscle_dystrophy
+verdict: added
+verdict_reason: >-
+  One letter missing in DMD in one male Norfolk Terrier with muscular dystrophy. Tier B: the one sick male carried it
+  and his mother had one copy (pmid-26401335#q3, #q4); in his muscle the gene's message was lowered (pmid-26401335#q7)
+  and no full-length dystrophin was found (pmid-26401335#q8). One dog and his mother (pmid-26401335#q2), so no result
+  is marked a risk: no other dog of the breed was tested, the control muscles were not matched (pmid-26401335#q11), the
+  short protein the change predicts was not seen (pmid-26401335#q9), and the authors' summary for lay readers says
+  likely (pmid-26401335#q12). The gene is on the X chromosome: a male has one copy, and a file may write it as a pair.
+  The paper prints the protein change and no place (pmid-26401335#q10): on CanFam3.1 it is X:27606020 TC>T, reverse
+  strand, glycine 1029 to aspartate with a stop at 1059 when XM_005641029.3 is translated.
+tier:
+  value: B
+  cites:
+  - pmid-26401335#q3
+  - pmid-26401335#q8
+flags:
+- token: 'position_from_codon'
+  cites:
+  - pmid-26401335#q10
+genotypes:
+- genotype: TC/TC
+  state: neutral
+  phenotype: 'Dystrophy (Norfolk Terrier): only ordinary version'
+  conclusion: >-
+    Your dog has only the ordinary letters here in the gene DMD, and not the missing letter found in one Norfolk
+    Terrier. Other changes in this gene cause the same illness, and weak or wasting muscles have other causes too. A
+    dog with these signs still needs a vet.
+- genotype: T/TC
+  state: neutral
+  phenotype: 'Dystrophy (Norfolk Terrier): both versions detected'
+  conclusion: >-
+    Your dog's file shows both the ordinary version and one missing letter in the gene DMD. This gene is on the X
+    chromosome, so only a female can carry one of each. In the study, the mother of the one sick male had one copy; the
+    study does not say whether she had any signs. About half of such a female's sons get the changed version, and about
+    half of her daughters get it from her too. If your dog is male, ask for the test to be repeated.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Dystrophy (Norfolk Terrier): only changed version'
+  conclusion: >-
+    Your dog carries only the version with one missing letter in the gene DMD. The gene is on the X chromosome, so a
+    male has one copy, which a file may write once or twice. This change was found in one male Norfolk Terrier with a
+    muscular dystrophy: the muscles lack dystrophin, a protein that keeps muscle cells whole, so they break down and
+    waste. At six months he had wasted muscles all over and hocks turned inwards. In his muscle there was less of the
+    gene's message and no full-length dystrophin. His mother had one copy. No other dog of the breed was tested, so one
+    dog is little to go on. Show your vet this result.
+studies:
+- note: pmid-26401335
+  quote: q3
+  role: anchor
+  trait: muscle_dystrophy
+  population: >-
+    One male Norfolk Terrier with muscular dystrophy and his mother
+  study_design: case report
+  statistical_test: >-
+    Reading the gene in the sick dog and his mother, and measuring the gene's message and dystrophin in his muscle
+  curator: claude-fable-5-2

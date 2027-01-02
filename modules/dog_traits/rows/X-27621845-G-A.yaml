@@ -1,0 +1,63 @@
+gene: DMD
+group: muscle_dystrophy_lead
+trait: muscle_dystrophy
+verdict: added
+verdict_reason: >-
+  A change in the twenty-first coding piece of DMD in a line of Australian Labradoodles with a severe muscular
+  dystrophy (pmid-30286978#q1). Tier B: only the abstract is held, and it gives no number of dogs and no genotype
+  counts, so no result is marked a risk; it describes the signs (pmid-30286978#q3), changes in the heart on ultrasound,
+  a fault of the heart's rhythm in one dog (pmid-30286978#q4) and the damage in the muscle (pmid-30286978#q6), and
+  calls the illness fast and severe (pmid-30286978#q5). It does not name the change: a later paper's table gives it as
+  a stop at arginine 890 (pmid-37628610#q12) on a newer assembly (pmid-37628610#q11). The gene is on the X chromosome:
+  a male has one copy, and a file may write it as a pair. On CanFam3.1 the first letter of codon 890 of XM_005641029.3
+  is X:27621845, reverse strand, a G there: the stop is written G>A.
+tier:
+  value: B
+  cites:
+  - pmid-30286978#q1
+flags:
+- token: 'abstract_only'
+  cites:
+  - pmid-30286978#q1
+- token: 'position_from_codon'
+  cites:
+  - pmid-37628610#q12
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Dystrophy (Australian Labradoodle): only ordinary version'
+  conclusion: >-
+    Your dog carries only the G version here in the gene DMD, the ordinary one, and none of the change found in a line
+    of Australian Labradoodles. Other changes in this gene cause the same illness, and weak or wasting muscles have
+    other causes too. A dog with these signs still needs a vet.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Dystrophy (Australian Labradoodle): both versions detected'
+  conclusion: >-
+    Your dog's file shows both the ordinary G version and the A version in the gene DMD. This gene is on the X
+    chromosome, so only a female can carry one of each. We hold only the summary of the paper, which says nothing about
+    females with one copy. About half of such a female's sons get the changed version, and about half of her daughters
+    get it from her too. If your dog is male, ask for the test to be repeated.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Dystrophy (Australian Labradoodle): only changed version'
+  conclusion: >-
+    Your dog carries only the A version in the gene DMD. The gene is on the X chromosome, so a male has one copy, which
+    a file may write once or twice. This change was found in a line of Australian Labradoodles with a muscular
+    dystrophy, in which muscle breaks down and wastes. We hold only the summary of the paper, which gives no number of
+    dogs and no ages. It describes poor weight gain and weight loss, an abnormal gait, tiring fast, wasting muscles, a
+    large tongue, drooling, trouble swallowing, a hunched back and standing flat on the hocks, with changes in the
+    heart on ultrasound and a fault of the heart's rhythm in one dog, and it calls the illness fast and severe. Show
+    your vet this result.
+studies:
+- note: pmid-30286978
+  quote: q1
+  role: anchor
+  trait: muscle_dystrophy
+  population: >-
+    A line of Australian Labradoodles with muscular dystrophy; the summary of the paper gives no number of dogs
+  study_design: case series
+  statistical_test: >-
+    The summary names a change in the gene and describes the dogs' signs, heart and muscle; it does not say how the
+    change was found
+  curator: claude-fable-5-2

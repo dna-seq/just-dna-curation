@@ -552,7 +552,8 @@ groups:
     method: expert-curated
     category: "Muscles that break down and waste from puppyhood or youth (muscular dystrophy)"
     source: >-
-      the papers with PMID 34828429, 33407862, 37628692 and 34654610
+      the papers with PMID 34828429, 33407862, 37628692, 34654610, 1577476, 20072625, 26401335, 28028563, 29843823,
+      30286978 and 37628610
   weak_male_puppies_lead:
     method: expert-curated
     category: "Male puppies that grow weak in their first weeks and die young (X-linked myotubular myopathy)"
