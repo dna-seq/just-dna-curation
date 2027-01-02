@@ -1,4 +1,4 @@
-# Cholesterol and blood fats (version 3.0.18)
+# Cholesterol and blood fats (version 3.0.19)
 
 **Read first: the 21 lipoprotein(a) spots lie close together in one gene and share one signal. Never add their effects up.**
 
@@ -24,6 +24,35 @@ section holds rows of more than one trait, its row names each.
 | Good cholesterol, the HDL on a blood test | about 27 % (Chinese adult twins) | not yet found | Low to moderate (genes overall; common spots not yet found) |
 | Lipoprotein(a), a fat particle you inherit | about 94 % (a study of women twins) | not yet found | High (genes overall; common spots not yet found) |
 | Rare strong changes to cholesterol and heart risk | bad cholesterol: about 66 % (Chinese adult twins); heart disease: 40 to 60 % (twins, deaths from heart disease) | heart disease: 30 to 36 % (a share of the underlying risk, in the Million Veteran Program) | Moderate |
+
+## How common is it
+
+How many people have each condition at all, so that "higher odds" means something. Each figure is for the people named beside it, and it may
+differ where you live. The four sections on good cholesterol, bad cholesterol and blood fats have no line, because a blood level is something
+that everyone has. Do not multiply a percentage here by the odds of a DNA spot: the answer would be wrong.
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Rare strong changes to cholesterol and heart risk | about 1 in 300 carry inherited very high cholesterol, one of the conditions in this section | 42 studies of the general population | PMID 32468833 |
+| Lipoprotein(a), a fat particle you inherit | about 20 in 100 have a raised level, over about 50 mg/dL | about 6,000 Danish adults of the general population, 2003 to 2004 | PMID 20965889 |
+
+## What the evidence letters mean
+
+The letter says how well a result is supported. Only S also says that the effect is large.
+
+| Letter | What it means |
+|---|---|
+| S | A strong effect that matters by itself: it moves a blood fat a good deal, or changes the odds of heart disease at least one and a half times, and is well confirmed. |
+| A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. No result in this module has this letter yet. |
+| B | Found in one very large study, at the strict standard such studies use, and not yet confirmed in a separate group of people. |
+| C | Reported, but below the strict standard that large studies use, so the link may be chance. |
+| D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. No result in this module has this letter yet. |
+
+## What changed in 3.0.19
+
+- **Two tables for the reader.** "How common is it" says how many people carry inherited very high cholesterol and how many have raised lipoprotein(a),
+  each with the people it was counted in and its source. "What the evidence letters mean" gives one plain sentence for each letter printed beside a result.
+- No spot, result, figure or text changed.
 
 ## What changed in 3.0.18
 

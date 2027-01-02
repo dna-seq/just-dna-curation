@@ -1,4 +1,4 @@
-# Heart and vessels, version 0.1.6
+# Heart and vessels, version 0.1.7
 
 A module about two things: blood pressure, and atrial fibrillation, an irregular and often fast heartbeat. Each row
 says which version of a DNA spot went, on average, with a slightly higher or lower blood pressure reading, or with
@@ -61,6 +61,37 @@ that exact measure: it never means that no DNA spots were found.
 The first column is about everything inherited, the second about all common spots together. Neither is the share that the 113 spots of
 this module explain: in the same 10,210 people that was less than a tenth of one percent for each blood pressure number.
 For atrial fibrillation, the share that the 40 spots listed here explain has not been measured.
+
+## How common is it
+
+How many people come to have each condition at all, so that "higher odds" means something. Each figure is for the people named beside it, and it
+may differ where you live. Everyone has a blood pressure reading, so the two blood pressure lines say how many people come to have high blood
+pressure; they share one figure, because its paper counts the two numbers together. The gap between the two numbers has no line. Do not
+multiply a percentage here by the odds of a DNA spot: the answer would be wrong.
+
+| Report section | How common | Population | Source |
+|---|---|---|---|
+| Blood pressure: the upper number | about 90 in 100 get high blood pressure after 55, if they live long enough | Framingham, United States, 1,298 people followed from 1976 to 1998; high means 140 over 90 or more, or taking medicine for it | PMID 11866648 |
+| Blood pressure: the lower number | about 90 in 100 get high blood pressure after 55, if they live long enough | the same people and the same mark | PMID 11866648 |
+| Atrial fibrillation: an irregular, often fast heartbeat that raises the chance of a stroke | from age 40 on, 26 in 100 men and 23 in 100 women get it | Framingham, United States; atrial flutter is counted with it | PMID 15313941 |
+
+## What the evidence letters mean
+
+The letter says how well a result is supported. Only S also says that the effect is large.
+
+| Letter | What it means |
+|---|---|
+| S | A strong effect that matters by itself and is well confirmed. No result in this module has this letter yet. |
+| A | Found in a very large study and found again in a separate group of people, with the same version of the spot pointing the same way. |
+| B | Found in one very large study, at that study's own strict standard, and not yet confirmed in a separate group of people. |
+| C | Reported, but below the strict standard that large studies use, so the link may be chance. No result in this module has this letter yet. |
+| D | Contradicted: a larger study found the opposite, or looked for the link and did not find it. No result in this module has this letter yet. |
+
+## What changed in 0.1.7
+
+- **Two tables for the reader.** "How common is it" says how many people come to have high blood pressure and atrial fibrillation, each with the people
+  it was counted in and its source. "What the evidence letters mean" gives one plain sentence for each letter printed beside a result.
+- Same variants, figures, texts and letters as 0.1.6. 27 lines at 9 blood pressure spots write one internal mark without a space; no reader meets it.
 
 ## What changed in 0.1.6
 

@@ -6,5 +6,5 @@ module:
   description: Spots in the DNA tied to blood pressure, read as its two numbers and the gap between them, and to
     atrial fibrillation, an irregular heartbeat that raises the chance of a stroke. Every effect is small, and a cuff
     or a heart tracing tells a person far more than any spot here.
-  version: 0.1.6
+  version: 0.1.7
 genome_build: GRCh38
