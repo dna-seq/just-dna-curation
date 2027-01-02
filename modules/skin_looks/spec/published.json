@@ -495,5 +495,17 @@
     "content_signature": "sha256:8db13818a1452cf9383e05fdc5fb26ad02f033a7d0a58d5d106a62728a89f687",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2027-01-02T12:59:26+00:00"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/skin_looks@0.5.5",
+    "namespace": "just-dna-seq",
+    "name": "skin_looks",
+    "version": "0.5.5",
+    "owner": "just-dna-seq",
+    "artifact_digest": "sha256:d008651f6057d399e5b499f77ec4a5039886f407d086f595fe95ca958e8df4e2",
+    "content_signature": "sha256:8db13818a1452cf9383e05fdc5fb26ad02f033a7d0a58d5d106a62728a89f687",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2027-01-02T13:35:23+00:00"
   }
 ]

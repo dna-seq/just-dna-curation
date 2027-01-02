@@ -1,5 +1,8 @@
 ## 2027-01-02
 
+- **Five human modules are in production** (2 Jan, 13:34 to 13:36 UTC, `just-dna-seq`), each cleared by the model-reviewer on its page of the usual seven people and published from its clean copy, with the digest of the
+  test registry: Bones, joints and pain 0.1.11, Metabolism and kidneys 0.1.8, Heart and vessels 0.1.8, Skin and looks 0.5.5 and Brain ageing 0.1.7. Their results name the gene a spot most likely acts on, where the
+  curator found the answer clear. The reviewer left unknown what the checks left unknown (19 allele records of Bones, two of Metabolism, one of Brain ageing) and did not test where external links lead.
 - **Dog traits 0.1.17 is on the test registry** with the curator's nineteenth batch: eight more places in the gene DMD on the X chromosome, 185 places in 149 genes, all in the section on muscular dystrophy. It
   includes the changes of 0.1.16, which gets no page of its own. It waits for its page on the public dogs and the review.
 - **Five human modules are on the test registry with the curator's sentence on the gene a spot most likely acts on** (a prediction by Open Targets, read row by row by the curator): Bones, joints and pain 0.1.11
