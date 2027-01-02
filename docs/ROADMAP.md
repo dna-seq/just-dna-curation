@@ -472,8 +472,12 @@ New papers for every module in `modules/QUEUE.md`, queued in `scout/queue.md` un
 
 ## RM41 — statin_response 0.3.1: a diagnostic 0.13 raises that 0.12 never did
 **State:** unattended
-**Owner:** curator
-**ETA:** 2027-01-02 (curator: after RM44 and RM43, about two hours)
+**Owner:** module
+**ETA:** with the statin module's next version, which carries its evidence letters too
+
+**Read on 2027-01-02** (curator, 32c9ca51e): the note fires at one place today, rs12975366 in LILRB5, where one paper measured seven
+different outcomes. The difference is real, every figure agrees with its quote, and nothing goes to the compiler's authors. SLCO1B1
+and CYP2C9 no longer raise it. Two units were made exact; left is the version that carries them.
 
 **How it surfaced.** The 0.13 rebuild of statin_response, published to production as 0.3.0 on 2026-12-23, carries
 a note for the module's authors that no 0.12 build ever raised: `study_effect_units_disagree`, under the SLCO1B1
