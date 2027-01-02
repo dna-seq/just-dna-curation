@@ -9,13 +9,13 @@ The pages matched their Polygon digests. I checked the rendered Condition column
 | Report and version | Stage | Decision and next step |
 |---|---|---|
 | [Sleep, rhythm and quirks 1.0.22](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658165234) | [🟢 Verified in production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658166060) | The unrelated amusia estimate and sex comparison are gone. All 382 rows opened at both widths. The findings were unchanged. |
-| [Statins 0.3.10](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658155607) | [🔴 Page correction needed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658160879) | [Lite restored decimal rates in the source](https://github.com/dna-seq/just-dna-lite/commit/42419156). Recheck the rates and Overview table on the next page after the phone fix. |
+| [Statins 0.3.10](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658180245) | [🟢 Verified in production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658181640) | The Overview fits on phones. Both symptom rates retain their decimals. The evidence letters open the right definitions. All 37 internal destinations opened at both widths. All 61 single-site findings matched. The files used the earlier quality threshold. |
 | [Lactose tolerance 2.0.6](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658155456) | [🟢 Verified in production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658161399) | The rates use complementary outcomes. Align the direction next time. |
 | [Metabolism and kidneys 0.1.7](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658155418) | [🟢 Verified in production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658161397) | The visible rates describe gout. Add the separate high-urate figure later. |
 | [Heart and vessels 0.1.7](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658155650) | [🟢 Verified in production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658161398) | The age and sex comparisons match their sections. |
 | [Cholesterol and blood fats 3.0.19](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658155695) | [🟢 Verified in production](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658161863) | The two slow links opened the right rows at both widths. |
 
-Recheck corrected pages when Lite supplies them. A production mark means both version and digest matched. Check any cleared version after publication.
+All six production versions and their digests matched the reviewed candidates. Review again when a new version or corrected report arrives.
 
 [Confirmed the LHX3 discrepancy for the scout](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658160241) using the published figure and the shared span of GQ913875.1 and MT586873.1. The later deletion matches. The quoted OMIA position leaves one mismatch. The sequence cannot distinguish identical repeats. I did not verify the live OMIA entry.
 
