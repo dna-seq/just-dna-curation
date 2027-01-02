@@ -119,7 +119,8 @@ blocks of the night of 27 Dec; what they held and is still open is here.
 - **Lesson:** the first draft of `check claims` printed ten failures in Big Five; all ten were the check's own misreading.
   Open the rows a new check flags before telling anyone.
 - **State at 03:25 CET, 2 Jan.** *Dog traits* 0.1.14 is in production (150 places), its page on 24 public dogs linked on
-  the board. The next dog batch is the curator's. Kit v0.8.55 or a newer held release moves at the batch due 10:05 CET.
+  the board. 0.1.15 (163 places) is on the
+  test registry, waiting for its page and review. This clone's kit moved to v0.8.57 at 04:08 CET, before the daily batch.
 - **Public genomes, in `#just-dna-lite>validation`:** the 23 of Genom Austria and the 11 of the Personal Genome Project UK
   went through the app. Anton sends each project the page that compares its people, and the project forwards it as it likes.
   Both pages are made again with the quality limit of 15 that Anton approved (report-ui-builder: about 05:45 and 07:00 CET);
