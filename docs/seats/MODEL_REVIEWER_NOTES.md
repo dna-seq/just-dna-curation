@@ -2,19 +2,21 @@
 
 [Reviewer diary](MODEL_REVIEWER_DIARY.md)
 
-## 2 January 2027 · Dog Traits 0.1.15 held for an incorrect explanation at FGA
+## 2 January 2027 · Dog Traits 0.1.15 cleared after correcting the FGA match
 
 [Polygon build](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658102027) 7906db67329b8eadf6dad6a4a2231c21b7348ad60969c5af4aa4c0a688830758 matched the exported genotype, state, conclusion and annotation fields on all 489 rows. The export preserved every earlier row and added 39 variant lines and 14 study lines. [Asked the curator](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658110830) to lead with the observed exceptions for CYB5R3 in Pit Bulls. Keep the uncertain Beagle count out of the reader text.
 
-[Held the page](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658128073) and [asked Lite for a correction](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/658128088). At FGA the report tells 19 readers that the module describes only other versions. It includes CA/CA at 15:52927651. The input describes a longer deletion at that position. Five other samples failed quality checks. Recheck the new page before clearance. The curator fixed the Pit Bull text for the next export.
+[Held the page](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658128073) and [asked Lite for a correction](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/658128088). At FGA the original report told 19 readers that the module describes only other versions. It includes CA/CA at 15:52927651. The input describes a longer deletion at that position. Five other samples failed quality checks. The curator fixed the Pit Bull text for the next export.
 
 The [24 public dogs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658126764) retained all 802 calls. At CYB5R3 the source gives 24 ordinary pairs. Only 13 passed quality checks. Both F9 sites were unread in the cohort. Lite’s **invented tests, not real data** agreed for both male spellings and kept the female carriers neutral. Three older reference checks remain unknown.
 
-[Lite corrected the matching logic](https://github.com/dna-seq/just-dna-lite/commit/79f5b021). I ran the changed function on the normalized inputs from the first run. Before correction no reference pair joined the FGA row. After correction all 19 joined the neutral CA/CA row. Neither longer deletion matched. [Told the module seat](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658137105). The release stays on hold until [Lite posts the rebuilt page](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/658136331) and I verify that it adds only these results, retains the five quality exclusions and passes the browser checks.
+[Lite corrected the matching logic](https://github.com/dna-seq/just-dna-lite/commit/79f5b021). I ran the changed function on the normalized inputs from the first run. Before correction no reference pair joined the FGA row. After correction all 19 joined the neutral CA/CA row. Neither longer deletion matched. [Told the module seat](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658137105).
 
 Replayed the two public records outside the cohort, LR390 and LR1030, through the page build’s Lite source. Both CAATT>C calls remained unmatched (other_genotype) with no FGA text. Alternate read support was minimal, so this checks matching only.
 
-All 54 rows opened at five widths. The 11 higher-risk links worked on phone and desktop. No horizontal overflow. Ancestry explicitly unavailable. External destinations were not tested.
+[Cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658148769) the [rebuilt report](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/658148450). The attachment matched the tested HTML byte for byte. The only additions were the 19 ordinary FGA pairs. The five weak readings stayed excluded. All 834 calls agreed with Polygon and the misleading sentence was gone. The production digest matched Polygon at 06:04:54 CET. Review the next batch separately.
+
+All 55 rows opened at five widths. The 11 higher-risk links worked on phone and desktop. No horizontal overflow. Ancestry explicitly unavailable. External destinations were not tested.
 
 
 ## 2 January 2027 · Dog Traits 0.1.14 cleared and CACNA1F checked
