@@ -2,11 +2,18 @@
 
 [Reviewer diary](MODEL_REVIEWER_DIARY.md)
 
-## 2 January 2027 · Dog Traits 0.1.15 awaits the report on public dogs
+## 2 January 2027 · Dog Traits 0.1.15 held for an incorrect explanation at FGA
 
 [Polygon build](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658102027) 7906db67329b8eadf6dad6a4a2231c21b7348ad60969c5af4aa4c0a688830758 matched the exported genotype, state, conclusion and annotation fields on all 489 rows. The export preserved every earlier row and added 39 variant lines and 14 study lines. [Asked the curator](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658110830) to lead with the observed exceptions for CYB5R3 in Pit Bulls. Keep the uncertain Beagle count out of the reader text.
 
-Review when Lite delivers the HTML. Check both X-linked F9 sites, the wording for missing readings, the previous 802 calls and every control at phone and desktop widths before clearance.
+[Held the page](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658128073) and [asked Lite for a correction](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/658128088). At FGA the report tells 19 readers that the module describes only other versions. It includes CA/CA at 15:52927651. The input describes a longer deletion at that position. Five other samples failed quality checks. Recheck the new page before clearance. The curator fixed the Pit Bull text for the next export.
+
+The [24 public dogs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/658126764) retained all 802 calls. At CYB5R3 the source gives 24 ordinary pairs. Only 13 passed quality checks. Both F9 sites were unread in the cohort. Lite’s **invented tests, not real data** agreed for both male spellings and kept the female carriers neutral. Three older reference checks remain unknown.
+
+Replayed the two public records outside the cohort, LR390 and LR1030, through the page build’s Lite source. Both CAATT>C calls remained unmatched (other_genotype) with no FGA text. Alternate read support was minimal, so this checks matching only.
+
+All 54 rows opened at five widths. The 11 higher-risk links worked on phone and desktop. No horizontal overflow. Ancestry explicitly unavailable. External destinations were not tested.
+
 
 ## 2 January 2027 · Dog Traits 0.1.14 cleared and CACNA1F checked
 
