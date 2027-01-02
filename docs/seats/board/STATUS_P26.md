@@ -5,4 +5,4 @@
 ⚠️ **Uncertain readings:** a Eurasier and a Leonberger are marked higher risk for changes added in 0.1.13, but each result rests on only ten DNA reads. The page says that they are uncertain.
 ⚠️ **Thin evidence:** five places about muscles and skin, added in 0.1.14, mark no result as a risk, because each rests on one dog, one litter or one family.
 🔧 **Corrected on 1 Jan, in 0.1.11:** the inherited blindness of the Sloughi. Every version up to 0.1.9 looked for the wrong inserted letters and would not have recognised a dog that carries the change.
-➡️ **Next:** the next batch of places, in turns with work on the human modules. Nothing waits on you.
+➡️ **Next:** version 0.1.16 is on the test registry, with fourteen more places, 177 in all, about diseases in which cells cannot clear their waste. It goes public once its page on the 24 dogs is drawn and reviewed. Nothing waits on you.
