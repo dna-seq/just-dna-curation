@@ -8,10 +8,10 @@ the just-dna-seq paper (Anton, 2026-12-27; D47).
 
 | What | How many |
 |---|---|
-| Papers | 30 |
-| Entries | 44 |
+| Papers | 31 |
+| Entries | 45 |
 | Checked a second time against the paper | 31 |
-| Candidates, waiting for that second check or for the authors' explanation | 10 |
+| Candidates, waiting for that second check or for the authors' explanation | 11 |
 | Withdrawn, no mistake shown | 3 |
 | Change a result: checked, and candidates | 12, and 8 |
 | Sent | 0 |
@@ -21,13 +21,13 @@ the just-dna-seq paper (Anton, 2026-12-27; D47).
 
 | What is wrong in the paper | Checked | Candidate | Entries |
 |---|---|---|---|
-| Place or name of a variant or gene | 16 | 0 | 4, 5, 11, 14, 16, 18, 24, 34, 36, 37, 38, 39, 41, 42, 43, 44 |
+| Place or name of a variant or gene | 16 | 1 | 4, 5, 11, 14, 16, 18, 24, 34, 36, 37, 38, 39, 41, 42, 43, 44, 45 |
 | Counts of people or of findings do not add up | 6 | 0 | 8, 9, 10, 23, 27, 35 |
 | Effect, its interval and its probability do not fit together | 3 | 3 | 3, 15, 21, 22, 26, 33 |
 | A column or legend is labelled wrongly | 4 | 0 | 6, 7, 20, 40 |
 | Which DNA letter or gene version raises the risk | 2 | 6 | 1, 2, 12, 13, 17, 28, 29, 30 |
 | Frequency far from the reference data | 0 | 1 | 31 |
-| **All** | **31** | **10** | |
+| **All** | **31** | **11** | |
 
 **Out of how many.** Of the 453 papers our notes say were read in full (96 of them with the supplement), 18 have a checked entry, about 4 in 100. Five more papers with a checked entry (Jones 2017, Jaffey 2020, Mandigers 2021, Flatland 2011, Bionda 2026) have no note of ours.
 We read these papers to build modules and did not check every table for mistakes, so the true share may be higher. The 253 papers read as an abstract only are not counted.
@@ -92,6 +92,7 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 | 30 | [Hill 2020](https://pubmed.ncbi.nlm.nih.gov/30867560/) | The two letter columns may be exchanged | would change a result | candidate |
 | 31 | [Epilepsy consortium (ILAE) 2023](https://pubmed.ncbi.nlm.nih.gov/37653029/) | The printed frequency of one epilepsy variant is far from reference data | would change a result | candidate |
 | 33 | [Tcheandjieu 2022](https://pubmed.ncbi.nlm.nih.gov/35915156/) | The odds ratio and the logarithm do not match at three variants | would change a result | candidate |
+| 45 | [Shelton 2023](https://pubmed.ncbi.nlm.nih.gov/37628610/) | A table of dog muscle diseases gives the wrong letters for the Cavalier change | minor | candidate |
 | 19 | [Riesmeijer 2024](https://pubmed.ncbi.nlm.nih.gov/38172110/) | Two variants carry a letter from the opposite strand | minor | withdrawn |
 | 25 | [Patel 2022](https://pubmed.ncbi.nlm.nih.gov/36043126/) | The number of patients may be counted two ways | minor | withdrawn |
 | 32 | [Aragam 2022](https://pubmed.ncbi.nlm.nih.gov/36474045/) | Reference panels disagree on how common one heart disease variant is | minor | withdrawn |
@@ -123,6 +124,7 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 | [Rayat 2022](https://doi.org/10.1186/s12872-022-02695-6) | BMC Cardiovascular Disorders | Saeid Morovvati | BMC Cardiovascular Disorders editorial office, address not verified yet | none listed in PubMed |
 | [Anderson 2022](https://doi.org/10.1371/journal.pgen.1009804) | PLOS Genetics | the corresponding author, not looked up yet | PLOS Genetics editorial office | not looked up yet |
 | [Bionda 2026](https://doi.org/10.1186/s12917-026-05421-y) | BMC Veterinary Research | the corresponding author, not looked up yet | BMC Veterinary Research editorial office, address not verified yet | not looked up yet |
+| [Shelton 2023](https://doi.org/10.3390/genes14081557) | Genes | G. Diane Shelton | Genes editorial office, address not verified yet | none listed in PubMed |
 | [Aragam 2022](https://doi.org/10.1038/s41588-022-01233-6) | Nature Genetics | Krishna Aragam, Adam Butterworth | [Nature Genetics](https://www.nature.com/ng/contact) | none listed in PubMed |
 
 ## Checked a second time
@@ -619,6 +621,18 @@ Nature journals describe this in their [correction policy](https://www.nature.co
 - **Our results it touches:** rs7177107 in Coronary, carried from the older version of the module
 - **Class:** would change a result
 - **Second check:** the model-reviewer, 2026-12-27, confirms what is printed; the explanation is open
+- **State:** candidate
+
+### 45. A table of dog muscle diseases gives the wrong letters for the Cavalier change
+
+- **Paper:** Shelton 2023, Genes, PMID 37628610, DOI 10.3390/genes14081557
+- **Where:** Table 1, the line of the Cavalier King Charles Spaniel
+- **Printed:** g.27,122,234G>A
+- **Probably should say:** g.27,122,234C>A
+- **How we know:** The table's footnote puts all positions on UU_Cfam_GSD_1.0, and that genome reads C there, not G. The place itself is right: it is the fifth letter after exon 50 of DMD, which runs on the reverse strand. The paper the table cites (PMID 20072625) prints G to T in the gene, and its Figure 2C shows it, so the forward strand changes from C to A. OMIA's record carried the same G>A until 2025.
+- **Our results it touches:** none; our row in Dog traits follows the first paper
+- **Class:** minor
+- **Second check:** not yet
 - **State:** candidate
 
 ## Withdrawn: looked at, and no mistake shown
